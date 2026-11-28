@@ -21,7 +21,7 @@
 | qiraat-tanawi-2 | القراءات — 2e secondaire | 28 | bloquee |
 | qiraat-tanawi-3 | القراءات — 3e secondaire | 23 | bloquee |
 | ulum-hadith-tanawi-3 | علوم الحديث — 3e secondaire | 27 | bloquee |
-| hadith-tanawi-3 | الحديث — 3e secondaire | 4 | local |
+| hadith-tanawi-3 | الحديث — 3e secondaire | 3 | local |
 
 ## Leçons restantes, livre par livre
 
@@ -252,12 +252,12 @@
 | ulum-hadith-tanawi-3 | 26 | pdf-mut23h31-554 | Le mathn Nuḫbat al-Fikr du ḥāfiẓ Ibn Ḥaǧar al-ʿAsqalānī | bloquee | https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/علوم-الحديث-الثالثة-ثانوي/B1C51.PDF | habous.gov.ma hors service ; titre absent de l'item archive.org 2251 (40 manuels vérifiés) ; doublon : 0 ; wayback dégradé au 28/11 — re-sonder (superviseur 30 min) |
 | ulum-hadith-tanawi-3 | 27 | pdf-mut23h31-555 | Liste des sources et références | bloquee | https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/علوم-الحديث-الثالثة-ثانوي/لائحة_المصادر_والمراجع.pdf | habous.gov.ma hors service ; titre absent de l'item archive.org 2251 (40 manuels vérifiés) ; doublon : 0 ; wayback dégradé au 28/11 — re-sonder (superviseur 30 min) |
 
-### hadith-tanawi-3 — الحديث — 3e secondaire (4 restantes : 4 local, 0 bloquee)
+### hadith-tanawi-3 — الحديث — 3e secondaire (3 restantes : 3 local, 0 bloquee)
 
 | livre | n° | docId | titre | statut | référence source | notes |
 |---|---|---|---|---|---|---|
 | hadith-tanawi-3 | 25 | pdf-mut23h2n-25 | Les règles de l'objet trouvé (luqaṭa) | prete | content/textbooks-src/hadith-3-thanawi_text.pdf pp.170-176 | livrée R785 (htmlFr 41 674 car, QA PASS) ; bornes validées à l'extraction |
-| hadith-tanawi-3 | 26 | pdf-mut23h2n-26 | Les règles de la bête égarée (ḍālla) | local | content/textbooks-src/hadith-3-thanawi_text.pdf pp.177-182 | statut calé par entêtes OCR 28/11 ; bornes à revalider à l'extraction |
+| hadith-tanawi-3 | 26 | pdf-mut23h2n-26 | Les règles de la bête égarée (ḍālla) | prete | content/textbooks-src/hadith-3-thanawi_text.pdf pp.177-182 | livrée R786 (htmlFr 27 296 car, QA PASS ; bornes validées : p.177 أهداف/تمهيد → p.182 الإعداد القبلي, p.183 = leçon 27) |
 | hadith-tanawi-3 | 27 | pdf-mut23h2n-27 | Dispositions du testament | local | content/textbooks-src/hadith-3-thanawi_text.pdf pp.183-189 | statut calé par entêtes OCR 28/11 ; bornes à revalider à l'extraction |
 | hadith-tanawi-3 | 28 | pdf-mut23h2n-28 | Dispositions du testament | local | content/textbooks-src/hadith-3-thanawi_text.pdf pp.190-194 | statut calé par entêtes OCR 28/11 ; bornes à revalider à l'extraction |
 | hadith-tanawi-3 | 29 | pdf-mut23h2n-29 | Liste des sources et références | local | content/textbooks-src/hadith-3-thanawi_text.pdf pp.195-200 (lāʾiḥa = bibliographie du livre) | statut calé par entêtes OCR 28/11 ; bornes à revalider à l'extraction |
