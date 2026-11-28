@@ -306,7 +306,7 @@ Méthode d’audit IA-3 (28/11/2026) :
 | tajwid-3es | 473 | pdf-mut23h2z-473 | Liste des sources et références | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
 | tajwid-3es | 474 | pdf-mut23h2z-474 | Le présent index | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
 | tafsir-3es | 586 | pdf-mut23h36-586 | Sixième leçon | prete | content/textbooks-src/tafsir-3-iadadi_text.pdf | livrée W67a (htmlFr 7 857 car, QA PASS) ; 586-598 jamais transcrites ; 603-606 livrées par IA-3 (W65a-d) ; 607-614 par le propriétaire |
-| tafsir-3es | 587 | pdf-mut23h36-587 | Cinquième leçon | local | content/textbooks-src/tafsir-3-iadadi_text.pdf | 586-598 jamais transcrites ; 603-606 livrées par IA-3 (W65a-d) ; 607-614 par le propriétaire |
+| tafsir-3es | 587 | pdf-mut23h36-587 | Cinquième leçon | prete | content/textbooks-src/tafsir-3-iadadi_text.pdf | livrée W67b (htmlFr 9 813 car, QA PASS) ; 586-598 jamais transcrites ; 603-606 livrées par IA-3 (W65a-d) ; 607-614 par le propriétaire |
 | tafsir-3es | 588 | pdf-mut23h36-588 | Quatrième leçon | local | content/textbooks-src/tafsir-3-iadadi_text.pdf | 586-598 jamais transcrites ; 603-606 livrées par IA-3 (W65a-d) ; 607-614 par le propriétaire |
 | tafsir-3es | 589 | pdf-mut23h36-589 | Troisième leçon | local | content/textbooks-src/tafsir-3-iadadi_text.pdf | 586-598 jamais transcrites ; 603-606 livrées par IA-3 (W65a-d) ; 607-614 par le propriétaire |
 | tafsir-3es | 590 | pdf-mut23h36-590 | Deuxième leçon | local | content/textbooks-src/tafsir-3-iadadi_text.pdf | 586-598 jamais transcrites ; 603-606 livrées par IA-3 (W65a-d) ; 607-614 par le propriétaire |
