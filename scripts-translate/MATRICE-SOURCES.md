@@ -386,13 +386,13 @@ Méthode d’audit IA-3 (28/11/2026) :
 | usul-fiqh-tanawi-3 | 109 | pdf-mut23h2q-109 | Activité éducative | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
 | usul-fiqh-tanawi-3 | 110 | pdf-mut23h2q-110 | Le mathn Murtqā al-Wuṣūl d'Ibn ʿĀṣim (poème des successions) | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
 | usul-fiqh-tanawi-3 | 111 | pdf-mut23h2q-111 | Index des sources et références | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| tafsir-tanawi-3 | 226 | pdf-mut23h2u-226 | Sourate Al-Kahf (versets : 1 à 5) | local | content/textbooks-src/tafsir-3-thanawi_text.pdf |  |
-| tafsir-tanawi-3 | 227 | pdf-mut23h2u-227 | Sourate Al-Kahf (versets : 6-9) | local | content/textbooks-src/tafsir-3-thanawi_text.pdf |  |
-| tafsir-tanawi-3 | 228 | pdf-mut23h2u-228 | Sourate Al-Kahf (versets : 10-12) | local | content/textbooks-src/tafsir-3-thanawi_text.pdf |  |
-| tafsir-tanawi-3 | 229 | pdf-mut23h2u-229 | Sourate Al-Kahf (versets 13-16) | local | content/textbooks-src/tafsir-3-thanawi_text.pdf |  |
-| tafsir-tanawi-3 | 230 | pdf-mut23h2u-230 | Sourate Al-Kahf (versets 17-18) | local | content/textbooks-src/tafsir-3-thanawi_text.pdf |  |
-| tafsir-tanawi-3 | 231 | pdf-mut23h2u-231 | Sourate Al-Kahf (versets 19-20) | local | content/textbooks-src/tafsir-3-thanawi_text.pdf |  |
-| tafsir-tanawi-3 | 232 | pdf-mut23h2u-232 | Sourate Al-Kahf (versets 21-24) | local | content/textbooks-src/tafsir-3-thanawi_text.pdf |  |
+| tafsir-tanawi-3 | 226 | pdf-mut23h2u-226 | Sourate Al-Kahf (versets : 1 à 5) | prete | livrée W69 (pilote IA-4 : al-Muḥarrar al-Wajīz éd. DKI 1422 H t.3 (Shamela=Turath 23632) pp. 494-496 ; htmlFr 9884 car, QA PASS) |
+| tafsir-tanawi-3 | 227 | pdf-mut23h2u-227 | Sourate Al-Kahf (versets : 6-9) | prete | livrée W69 (pilote IA-4 : al-Muḥarrar al-Wajīz éd. DKI 1422 H t.3 (Shamela=Turath 23632) pp. 496-498 ; htmlFr 9492 car, QA PASS) |
+| tafsir-tanawi-3 | 228 | pdf-mut23h2u-228 | Sourate Al-Kahf (versets : 10-12) | prete | livrée W69 (pilote IA-4 : al-Muḥarrar al-Wajīz éd. DKI 1422 H t.3 (Shamela=Turath 23632) pp. 498-500 ; htmlFr 13825 car, QA PASS) |
+| tafsir-tanawi-3 | 229 | pdf-mut23h2u-229 | Sourate Al-Kahf (versets 13-16) | prete | livrée W69 (pilote IA-4 : al-Muḥarrar al-Wajīz éd. DKI 1422 H t.3 (Shamela=Turath 23632) pp. 500-502 ; htmlFr 7522 car, QA PASS) |
+| tafsir-tanawi-3 | 230 | pdf-mut23h2u-230 | Sourate Al-Kahf (versets 17-18) | prete | livrée W69 (pilote IA-4 : al-Muḥarrar al-Wajīz éd. DKI 1422 H t.3 (Shamela=Turath 23632) pp. 502-505 ; htmlFr 10891 car, QA PASS) |
+| tafsir-tanawi-3 | 231 | pdf-mut23h2u-231 | Sourate Al-Kahf (versets 19-20) | prete | livrée W69 (pilote IA-4 : al-Muḥarrar al-Wajīz éd. DKI 1422 H t.3 (Shamela=Turath 23632) pp. 505-506 ; htmlFr 7993 car, QA PASS) |
+| tafsir-tanawi-3 | 232 | pdf-mut23h2u-232 | Sourate Al-Kahf (versets 21-24) | prete | livrée W69 (pilote IA-4 : al-Muḥarrar al-Wajīz éd. DKI 1422 H t.3 (Shamela=Turath 23632) pp. 506-507 ; htmlFr 5051 car, QA PASS) ; PARTIEL : couvre le v.21 seulement (titre JSON 21-24), v.22-24 à compléter |
 | tafsir-tanawi-3 | 233 | pdf-mut23h2u-233 | Sourate Al-Kahf (versets 25-27) | local | content/textbooks-src/tafsir-3-thanawi_text.pdf |  |
 | tafsir-tanawi-3 | 234 | pdf-mut23h2u-234 | Sourate Al-Kahf (versets : 28-29) | local | content/textbooks-src/tafsir-3-thanawi_text.pdf |  |
 | tafsir-tanawi-3 | 235 | pdf-mut23h2u-235 | Sourate Al-Kahf (versets : 30-31) | local | content/textbooks-src/tafsir-3-thanawi_text.pdf |  |
