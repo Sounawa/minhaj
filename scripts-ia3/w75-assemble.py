@@ -129,7 +129,9 @@ for did_num, a, b in BORNES:
     if not has_verses: errs.append('section versets absente')
     if not has_comm: errs.append('section commentaire absente')
     # les versets du range doivent apparaître (chiffres arabes-indiques ou latins)
-    if str(A).translate(AR_DIG) not in html and f'({A})' not in html and f' {A} ' not in html:
+    # format de marqueur du fascicule : [NN] (crochets, numérotation du fascicule lui-même)
+    if (str(A).translate(AR_DIG) not in html and f'({A})' not in html
+            and f' {A} ' not in html and f'[{A}]' not in html):
         errs.append(f'verset {A} absent')
     if errs:
         ko.append(f'{did}: ' + ' ; '.join(errs))
