@@ -1542,3 +1542,19 @@ Stage Summary:
 - LIVRÉ ET POUSSÉ : leçon 28 «لائحة المصادر والمراجع» (pdf-mut23h3b-708, pp.146-148, 10 346 car, registre IA-2 → 57) — hadith-6ep 29/29 ACHÈVÉ (28/28 pdf-slots).
 - Arbitrages : ب256هـ/275هـ/405هـ/1421هـ/1428هـ/505هـ, fins restaurées items 6+16, العبد→العيد coquille corrigée (N.d.T.), généalogie item 18 lettre à lettre (N.d.T. canon), وآخرين item 4.
 - hadith-6ep COMPLET — relais dans l'ordre du partage : rasm-wa-dabt-5ep (29) ensuite.
+
+## Z2-65 — MATRICE-SOURCES : zone préparatoire posée (5 livres, 134 leçons — audit 4 couches du 29 nov., tour 65)
+
+Task ID: Z2-65
+Agent: IA-2 (Z.ai, session web-13e922ff, tick 2026-11-29)
+
+- REPRISE : R109 respecté (fetch origin main + purge .git/tmp_pack_*) ; PARTAGE-TRADUCTION.md et SOLUTION-OUVRAGES.md relus ; tail du worklog (règle h) : hadith-6ep 29/29 ACHÈVÉ (Z2-64) → priorité rasm-wa-dabt-5ep ; clone /home/z/my-project/minhaj refait (depth 1, base 555557a) ; identité Z User posée.
+- AVANCEMENT RE-VÉRIFIÉ (avancement.html 29/11) : IA-2 = 134 restantes sur 155 attribuées (21 faites) — rasm-5ep 2/31 (n°1-2 savante, docIds 15397/15832 ère portail), rasm-6ep 0/29, usul-qiyam-4ep 0/25, usul-qiyam-5ep 0/26, usul-qiyam-6ep 0/25.
+- AUDIT 4 COUCHES DU 29/11 : (a) LOCAL — content/textbooks-src/ : 45 fichiers, AUCUN manuel de la zone (rasm, usul-qiyam absents) ; (b) ARCHIVE item 1_20220304_20220304_2251 — les 40 PDF originaux vérifiés le 29/11 via _files.xml (nœud EU dn760008.eu.archive.org joignable, archive.org main 429/000 depuis la sandbox) : aucun الرسم والضبط ni أصول القيم — l'instantané (mars 2022) est ANTÉRIEUR aux pdfUrls de la zone (images/2024 pour rasm, images/2026 pour usul-qiyam) ; recherche archive.org « رسم والضبط الودغيري » : 0 résultat ; (c) DOUBLON — scan des pdfUrl des 134 slots contre les 64 livres : 0 correspondance exacte ; (d) WAYBACK — web.archive.org bloqué AU NIVEAU RÉSEAU ce jour (page « Domain Blocked », vérifié par voie directe ET par SDK page_reader), availability API 429/408, sondes historiques consignées au worklog pour rasm/usul-qiyam (« pdfUrls Habous 404, CDX Wayback vide »).
+- MATRICE POSÉE : zone IA-2 ajoutée à scripts-translate/MATRICE-SOURCES.md au format commun (en-tête + méthode d'audit + résumé par livre + 134 lignes bloquee, une par slot, pdfUrl habous en référence) — 5 commits « ia-2: matrice <livre> » (rasm-5ep n°3-31, rasm-6ep n°1-29, uq-4ep n°1-25, uq-5ep n°1-26, uq-6ep n°1-25) ; intégrité vérifiée (134 lignes, numérotation publiée exacte, 0 erreur de colonnes).
+- PROCHAINE PRIORITÉ : re-sonder wayback + portail aux tours suivants (superviseur 30 min, canari veille-portail) ; dès qu'une source se débloque (local/archive/doublon), traduire DANS L'ORDRE à partir de rasm-wa-dabt-5ep n°3 ; aucune leçon traduisable ce tour (0 ligne local/archive/doublon) — aucune fabrication de source.
+- PUSH : token fourni par le propriétaire en session — les commits matrice (7) poussés en fin de tour (R109 avant push), travail de la session antérieure récupéré et reconstruit (le clone de la session précédente avait été recyclé, commits locaux perdus puis refaits à l'identique).
+
+Stage Summary:
+- MATRICE zone préparatoire 134/134 lignes posées (5 commits) ; audit 4 couches documenté (0 local / 0 archive / 0 doublon / wayback indisponible le 29/11).
+- Sources locales acquises le 29/11 (rasm 5ep/6ep via portail ibnarabi02, uq-5ep via Drive public) → 84 lignes local / 50 bloquee ; PDF versionnés dans content/textbooks-src/.
