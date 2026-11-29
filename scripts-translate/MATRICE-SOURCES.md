@@ -392,16 +392,16 @@ Méthode d’audit IA-3 (28/11/2026) :
 | tafsir-tanawi-3 | 229 | pdf-mut23h2u-229 | Sourate Al-Kahf (versets 13-16) | prete | livrée W69 (pilote IA-4 : al-Muḥarrar al-Wajīz éd. DKI 1422 H t.3 (Shamela=Turath 23632) pp. 500-502 ; htmlFr 7522 car, QA PASS) |
 | tafsir-tanawi-3 | 230 | pdf-mut23h2u-230 | Sourate Al-Kahf (versets 17-18) | prete | livrée W69 (pilote IA-4 : al-Muḥarrar al-Wajīz éd. DKI 1422 H t.3 (Shamela=Turath 23632) pp. 502-505 ; htmlFr 10891 car, QA PASS) |
 | tafsir-tanawi-3 | 231 | pdf-mut23h2u-231 | Sourate Al-Kahf (versets 19-20) | prete | livrée W69 (pilote IA-4 : al-Muḥarrar al-Wajīz éd. DKI 1422 H t.3 (Shamela=Turath 23632) pp. 505-506 ; htmlFr 7993 car, QA PASS) |
-| tafsir-tanawi-3 | 232 | pdf-mut23h2u-232 | Sourate Al-Kahf (versets 21-24) | prete | livrée W69 (pilote IA-4 : al-Muḥarrar al-Wajīz éd. DKI 1422 H t.3 (Shamela=Turath 23632) pp. 506-507 ; htmlFr 5051 car, QA PASS) ; PARTIEL : couvre le v.21 seulement (titre JSON 21-24), v.22-24 à compléter |
-| tafsir-tanawi-3 | 233 | pdf-mut23h2u-233 | Sourate Al-Kahf (versets 25-27) | local | content/textbooks-src/tafsir-3-thanawi_text.pdf |  |
-| tafsir-tanawi-3 | 234 | pdf-mut23h2u-234 | Sourate Al-Kahf (versets : 28-29) | local | content/textbooks-src/tafsir-3-thanawi_text.pdf |  |
-| tafsir-tanawi-3 | 235 | pdf-mut23h2u-235 | Sourate Al-Kahf (versets : 30-31) | local | content/textbooks-src/tafsir-3-thanawi_text.pdf |  |
-| tafsir-tanawi-3 | 236 | pdf-mut23h2u-236 | Sourate Al-Kahf (versets 32-35) | local | content/textbooks-src/tafsir-3-thanawi_text.pdf |  |
-| tafsir-tanawi-3 | 237 | pdf-mut23h2u-237 | Sourate Al-Kahf (versets : 36-43) | local | content/textbooks-src/tafsir-3-thanawi_text.pdf |  |
-| tafsir-tanawi-3 | 238 | pdf-mut23h2u-238 | Sourate Al-Kahf (versets : 44-45) | local | content/textbooks-src/tafsir-3-thanawi_text.pdf |  |
-| tafsir-tanawi-3 | 239 | pdf-mut23h2u-239 | Sourate Al-Kahf (versets 46-48) | local | content/textbooks-src/tafsir-3-thanawi_text.pdf |  |
-| tafsir-tanawi-3 | 240 | pdf-mut23h2u-240 | Sourate Al-Kahf (versets : 49 - 52) | local | content/textbooks-src/tafsir-3-thanawi_text.pdf |  |
-| tafsir-tanawi-3 | 241 | pdf-mut23h2u-241 | Sourate Al-Kahf (versets : 53-55) | local | content/textbooks-src/tafsir-3-thanawi_text.pdf |  |
+| tafsir-tanawi-3 | 232 | pdf-mut23h2u-232 | Sourate Al-Kahf (versets 21-24) | prete | complétée W71 (pilote IA-4 : al-Muḥarrar al-Wajīz éd. DKI 1422 H t.3 (Shamela=Turath 23632) pp.507-509 ; leçon v.21-24 maintenant complète, note PARTIEL retirée) |
+| tafsir-tanawi-3 | 233 | pdf-mut23h2u-233 | Sourate Al-Kahf (versets 25-27) | prete | livrée W71 (pilote IA-4 : al-Muḥarrar al-Wajīz éd. DKI 1422 H t.3 (Shamela=Turath 23632) pp.509-511 ; htmlFr 11 375 car, QA PASS) |
+| tafsir-tanawi-3 | 234 | pdf-mut23h2u-234 | Sourate Al-Kahf (versets : 28-29) | prete | livrée W71 (pilote IA-4 : al-Muḥarrar al-Wajīz éd. DKI 1422 H t.3 (Shamela=Turath 23632) pp.512-514 ; htmlFr 11 325 car, QA PASS) |
+| tafsir-tanawi-3 | 235 | pdf-mut23h2u-235 | Sourate Al-Kahf (versets : 30-31) | prete | livrée W71 (pilote IA-4 : al-Muḥarrar al-Wajīz éd. DKI 1422 H t.3 (Shamela=Turath 23632) pp.514-515 ; htmlFr 4 896 car, QA PASS) |
+| tafsir-tanawi-3 | 236 | pdf-mut23h2u-236 | Sourate Al-Kahf (versets 32-35) | prete | livrée W71 (pilote IA-4 : al-Muḥarrar al-Wajīz éd. DKI 1422 H t.3 (Shamela=Turath 23632) pp.515-517 ; htmlFr 8 643 car, QA PASS) |
+| tafsir-tanawi-3 | 237 | pdf-mut23h2u-237 | Sourate Al-Kahf (versets : 36-43) | prete | livrée W71 (pilote IA-4 : al-Muḥarrar al-Wajīz éd. DKI 1422 H t.3 (Shamela=Turath 23632) pp.517-519 ; htmlFr 11 428 car, QA PASS) |
+| tafsir-tanawi-3 | 238 | pdf-mut23h2u-238 | Sourate Al-Kahf (versets : 44-45) | prete | livrée W71 (pilote IA-4 : al-Muḥarrar al-Wajīz éd. DKI 1422 H t.3 (Shamela=Turath 23632) pp.518-520 ; htmlFr 4 302 car, QA PASS) |
+| tafsir-tanawi-3 | 239 | pdf-mut23h2u-239 | Sourate Al-Kahf (versets 46-48) | prete | livrée W71 (pilote IA-4 : al-Muḥarrar al-Wajīz éd. DKI 1422 H t.3 (Shamela=Turath 23632) pp.519-521 ; htmlFr 5 955 car, QA PASS) |
+| tafsir-tanawi-3 | 240 | pdf-mut23h2u-240 | Sourate Al-Kahf (versets : 49 - 52) | prete | livrée W71 (pilote IA-4 : al-Muḥarrar al-Wajīz éd. DKI 1422 H t.3 (Shamela=Turath 23632) pp.521-524 ; htmlFr 13 768 car, QA PASS) |
+| tafsir-tanawi-3 | 241 | pdf-mut23h2u-241 | Sourate Al-Kahf (versets : 53-55) | prete | livrée W71 (pilote IA-4 : al-Muḥarrar al-Wajīz éd. DKI 1422 H t.3 (Shamela=Turath 23632) pp.523-525 ; htmlFr 5 973 car, QA PASS) |
 | tafsir-tanawi-3 | 242 | pdf-mut23h2u-242 | Sourate Al-Kahf (versets 56-58) | local | content/textbooks-src/tafsir-3-thanawi_text.pdf |  |
 | tafsir-tanawi-3 | 243 | pdf-mut23h2u-243 | Sourate Al-Kahf (versets : 59-64) | local | content/textbooks-src/tafsir-3-thanawi_text.pdf |  |
 | tafsir-tanawi-3 | 244 | pdf-mut23h2u-244 | Sourate Al-Kahf (versets : 65-72) | local | content/textbooks-src/tafsir-3-thanawi_text.pdf |  |
