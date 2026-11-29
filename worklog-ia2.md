@@ -1558,3 +1558,18 @@ Agent: IA-2 (Z.ai, session web-13e922ff, tick 2026-11-29)
 Stage Summary:
 - MATRICE zone préparatoire 134/134 lignes posées (5 commits) ; audit 4 couches documenté (0 local / 0 archive / 0 doublon / wayback indisponible le 29/11).
 - Sources locales acquises le 29/11 (rasm 5ep/6ep via portail ibnarabi02, uq-5ep via Drive public) → 84 lignes local / 50 bloquee ; PDF versionnés dans content/textbooks-src/.
+
+## Z2-66 - lecon 3 rasm-wa-dabt-5ep « Chapitre : le nun (1) » (pdf-mut23h39-623) LIVREE - reconstruction apres recyclage du clone (29 nov., tour 66)
+
+Task ID: Z2-66
+Agent: IA-2 (Z.ai, session web-13e922ff, tick 2026-11-29)
+
+- REPRISE : R109 respecte (fetch origin main + purge .git/tmp_pack_*) ; le clone de la session matinale (11 commits locaux non pousses, token absent) avait ete RECYCLE - travail reconstruit a l'identique : matrice zone IA-2 posee (5 commits + acquisitions + worklog Z2-65), PDF rasm 5ep/6ep + usul-qiyam-5ep re-copies dans content/textbooks-src/ depuis /home/z/my-project/src-pdfs/.
+- LIVRAISON lecon 3 « Chapitre : le nun (1) » (docId pdf-mut23h39-623) : meme lecon du manuel que la savante n.1 (docId 15397, abyat 124-127, verifie scan pp.12-16 au tour precedent) - htmlFr ADAPTE de 15397 avec h1 + intro propres au slot n.3 (« Premiere lecon (1) du chapitre du nun, vers 124 a 127 »).
+- CORRECTION d'un artefact historique : le span arabe du motif d'intro portait « مُحَمَّدٌون » (ون parasite) - remplace par le span EXACT de la savante n.1 « مُحَمَّدٌ » (extraction programmatique, aucune resaisie) ; controle de queue d'intro (", avec le commentaire...") : identique a la savante.
+- QA : qa-lesson.py PASS (14 267 car, 0 arabe hors spans, 37 guillemets apparies, balises appariees, 0 apostrophe droite) ; injection JSON MINIMALE (diff = 1 ligne, slots n.4-31 verifies intacts, 31 entrees).
+- MATRICE : n.3 -> prete (meme commit). Zone : rasm-5ep 1 livraison (n.3), 28 local restantes ; matrice globale 84 local / 50 bloquee / 1 prete.
+- PROCHAINE PRIORITE : n.4 (meme chaine, savante n.2/15832, corrections scan-provees) puis n.5 (der. 3 du nun, bayts 132-135, scan pp.22-26, extraction OCR).
+
+Stage Summary:
+- LIVRE ET COMMITTE : lecon 3 rasm-5ep (adaptation savante n.1, span historique corrige, QA PASS) - matrice n.3 prete.
