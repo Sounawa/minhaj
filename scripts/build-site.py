@@ -810,6 +810,9 @@ def charger_livres(rep_books, manifest, avertissements):
                 'pdfUrl': (l.get('pdfUrl') or '').strip(),
                 'ok': ok,
                 'htmlFr': fr if ok else '',
+                # W75 : texte arabe du champ html (leçons du programme ar) — rendu dans
+                # page_lecon() via la bascule FR/العربية ; absent => aucune bascule.
+                'htmlAr': (nettoyer_apparat(l.get('html') or '') if ok else '').strip(),
                 'texte': texte_plain(fr) if ok else '',
             })
 
@@ -2047,7 +2050,34 @@ def page_lecon(livre, lecon, prec, suiv, programme_ar, date_fr):
     if '<h1' not in html_fr.lower():
         titre_h1 = (lecon['titleFr'] or lecon['titleAr'] or f"Leçon {lecon['num']}").strip()
         html_fr = f'<h1>{esc(titre_h1)}</h1>\n{html_fr}'
-    article = f'<article class="contenu">\n{html_fr}\n</article>'
+    html_ar = (lecon.get('htmlAr') or '').strip()
+    if html_ar:
+        if '<h1' not in html_ar.lower():
+            html_ar = f'<h1>{esc(lecon["titleAr"])}</h1>\n{html_ar}'
+        bascule = (
+            '<div class="bascule-lang" role="tablist">'
+            '<button type="button" class="actif" data-lang="fr" aria-pressed="true">Français</button>'
+            '<button type="button" data-lang="ar" aria-pressed="false">العربية</button></div>\n'
+            '<style>.bascule-lang{display:flex;gap:8px;margin:18px 0 0}'
+            '.bascule-lang button{font:inherit;padding:7px 18px;border-radius:99px;'
+            'border:1px solid var(--ligne-2,#d8cfb4);background:transparent;cursor:pointer}'
+            '.bascule-lang button.actif{background:var(--olive-f,#5b6a2c);color:#f2ecd9;'
+            'border-color:var(--olive-f,#5b6a2c)}'
+            '.contenu-ar{direction:rtl;text-align:right;line-height:1.9;font-size:1.06rem}'
+            '.contenu-ar ul{padding-right:1.6em;padding-left:0}'
+            '.contenu-ar h1,.contenu-ar h2,.contenu-ar h3,.contenu-ar h4{text-align:right}</style>\n'
+            '<script>(function(){var bs=document.querySelectorAll(".bascule-lang button");if(!bs.length)return;'
+            'var fr=document.querySelector(".lang-fr"),ar=document.querySelector(".lang-ar");'
+            'bs.forEach(function(b){b.addEventListener("click",function(){'
+            'bs.forEach(function(x){x.classList.toggle("actif",x===b);'
+            'x.setAttribute("aria-pressed",x===b?"true":"false")});'
+            'var a=b.dataset.lang==="ar";fr.hidden=a;ar.hidden=!a;});});})();</script>'
+        )
+        article = (f'{bascule}\n<article class="contenu lang-fr">\n{html_fr}\n</article>\n'
+                   f'<article class="contenu contenu-ar lang-ar" dir="rtl" lang="ar" hidden>'
+                   f'\n{html_ar}\n</article>')
+    else:
+        article = f'<article class="contenu">\n{html_fr}\n</article>'
     if MODE_COMM == 'commentaire' and bloc_comm:
         corps_centre = bloc_comm
     elif bloc_comm:
