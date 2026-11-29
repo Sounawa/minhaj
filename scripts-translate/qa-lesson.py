@@ -114,6 +114,16 @@ def main() -> None:
             resid.append(p[:60])
     if resid:
         errors.append(f"4. APOSTROPHE DROITE residuelle : " + " | ".join(resid[:3]))
+    # 5. parasites d'extraction (W74) — en-têtes de pilote et rappels de titre
+    #    fuis dans le corps lors des poses W70-W72 (26 leçons tafsir-tanawi-3) ;
+    #    contrôle dur depuis le cycle W74 (scripts/w73-repair.py, w74-verif.py).
+    for pat, label in (
+        ("htmlFr (français pur", "en-tête pilote « htmlFr (français pur…) »"),
+        ("<p>Sourate al-Kahf", "rappel de titre « Sourate al-Kahf : les versets… »"),
+        ("<p></p>", "paragraphe vide"),
+    ):
+        if pat in out:
+            errors.append(f"5. PARASITE d'extraction : {label}")
 
     if errors:
         print("ECHEC QA :")
