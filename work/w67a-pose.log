@@ -1,0 +1,7 @@
+htmlFr: 7857 car
+pdf-mut23h36-586: htmlFr posé — pdfOnly conservé, html absent (zone R777)
+registre IA-3: tafsir-3es/pdf-mut23h36-586 ajouté (hand 48)
+matrice: 586 local → prete
+worklog: W67a consigné
+commit: [main 988ad911] ia-3: leçon tafsir-3es pdf-mut23h36-586 (al-Shūrā 18-20, sixième leçon) — htmlFr 7 857 car QA PASS (0 arabe hors spans rtl ; versets vérifiés quran-cache 42:18-20) ; matrice 586 local→prete ; registre IA-3 hand 48 ; worklog W67a (découverte : docIds 586-590 décalés vs ordre du livre) ; poussé avec token fourni
+HEAD: 988ad911 ia-3: leçon tafsir-3es pdf-mut23h36-586 (al-Shūrā 18-20, sixième leçon) — htmlFr 7 857 car 

@@ -1,0 +1,24 @@
+=== DISQUE ===
+Filesystem                               Size  Used Avail Use% Mounted on
+c-6b09a162-1463cd94-f695d24e981e-rootfs  9.9G  8.7G  662M  94% /
+
+=== L28 : part1.html + ar.html ===
+part1.html: 12434 car
+  arabe résiduel: 0 (aucun) OK
+ar.html: 7687 car
+  arabe présent: True OK
+
+=== SCRIPTS ===
+w64-qa.py: True
+w64e-poser.py: True
+
+=== CLONE / REMOTE ===
+remote main: cd8a692647903217a5cebb2ff526e4b2658f6441	refs/heads/main
+fiqh-2es: 30 entrées | queue: ['pdf-27', 'pdf-28', '12164', '12431']
+pdf-28: titleFr = L’allaitement, la garde et la pension alimentaire
+  htmlFr 12434 car | arabe résiduel: 0
+  html 7687 car | arabe présent: True
+  page rendue: True
+  registre IA-3 (pdf-28): True
+  worklog W64e: True
+  worklog W64f: True

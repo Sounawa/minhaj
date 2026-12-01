@@ -1,0 +1,29 @@
+tafsir-3es/pdf-mut23h36-616: htmlFr posé (1875 car)
+tafsir-3es/pdf-mut23h36-617: htmlFr posé (1637 car)
+tafsir-3es/pdf-mut23h36-618: htmlFr posé (1848 car)
+tafsir-3es/pdf-mut23h36-619: htmlFr posé (1923 car)
+tafsir-3es/pdf-mut23h36-620: htmlFr posé (2174 car)
+matrice pdf-mut23h36-616: local → prete
+matrice pdf-mut23h36-617: local → prete
+matrice pdf-mut23h36-618: local → prete
+matrice pdf-mut23h36-619: local → prete
+matrice pdf-mut23h36-620: local → prete
+commit A: [main 0acc7c23] ia-3: tafsir-3es leçons 616-620 (al-Taḥrīm 5-12, leçons 24-28) — pilote IA-4 intégré, htmlFr harmonisés registre leçons الشورى, QA PASS x5 (versets vérifiés quran-cache 66:5-12) ; matrice local→prete x5 ; fascicules habous morts, source al-Tashīl al-Arqam ; poussé avec token fourni
+tafsir-tanawi-3/pdf-mut23h2u-226: htmlFr posé (9884 car)
+tafsir-tanawi-3/pdf-mut23h2u-227: htmlFr posé (9492 car)
+tafsir-tanawi-3/pdf-mut23h2u-228: htmlFr posé (13825 car)
+tafsir-tanawi-3/pdf-mut23h2u-229: htmlFr posé (7522 car)
+tafsir-tanawi-3/pdf-mut23h2u-230: htmlFr posé (10891 car)
+tafsir-tanawi-3/pdf-mut23h2u-231: htmlFr posé (7993 car)
+tafsir-tanawi-3/pdf-mut23h2u-232: htmlFr posé (5051 car)
+matrice pdf-mut23h2u-226: local → prete
+matrice pdf-mut23h2u-227: local → prete
+matrice pdf-mut23h2u-228: local → prete
+matrice pdf-mut23h2u-229: local → prete
+matrice pdf-mut23h2u-230: local → prete
+matrice pdf-mut23h2u-231: local → prete
+matrice pdf-mut23h2u-232: local → prete
+registre IA-3: hand 63
+worklog: W69 consigné
+commit B: [main 230727d1] ia-3: tafsir-tanawi-3 leçons 226-232 (al-Kahf 1-24, leçons 1-7) — pilote IA-4 intégré, htmlFr formatés, QA PASS x7 ; 232 PARTIEL (v.21, v.22-24 à compléter) ; matrice local→prete x7 ; registre IA-3 hand 63 ; worklog W69 ; poussé avec token fourni
+HEAD: 230727d1 ia-3: tafsir-tanawi-3 leçons 226-232 (al-Kahf 1-24, leçons 1-7) — pilote IA-4 intégré, htmlFr formatés, QA PASS x7 ; 232 PARTIEL (v.21, v.22-

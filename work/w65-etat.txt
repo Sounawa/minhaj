@@ -1,0 +1,8 @@
+livre: total | complet(html+htmlFr) | ar-seul(html sans fr) | pdfOnly-sans-html | pdfOnly-avec-html
+fiqh-3es: 30 | complet=0 | ar-seul=0 | po-sans-html=30 | po-avec-html=0
+tafsir-3es: 43 | complet=6 | ar-seul=0 | po-sans-html=37 | po-avec-html=0
+tafsir-tanawi-3: 29 | complet=0 | ar-seul=0 | po-sans-html=29 | po-avec-html=0
+tajwid-3es: 28 | complet=0 | ar-seul=0 | po-sans-html=28 | po-avec-html=0
+usul-fiqh-tanawi-2: 30 | complet=0 | ar-seul=0 | po-sans-html=30 | po-avec-html=0
+usul-fiqh-tanawi-3: 30 | complet=0 | ar-seul=0 | po-sans-html=30 | po-avec-html=0
+fikr-islami-tanawi-1: 28 | complet=0 | ar-seul=0 | po-sans-html=28 | po-avec-html=0

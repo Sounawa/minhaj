@@ -1,0 +1,12 @@
+htmlFr: 8117 car
+arabe hors balise rtl: 0 
+pdf-mut23h36-605: htmlFr posé (8117 car) — pdfOnly conservé, html absent (zone R777)
+registre IA-3: tafsir-3es/pdf-mut23h36-605 ajouté (hand)
+worklog: W65c consigné
+status: M  content/books/tafsir-3es.json
+M  scripts-ia3/savant-registry-ia3.json
+M  worklog-ia3.md
+pull: error: Please commit or stash them.
+commit: [main 2aa8c60] IA-3 : W65c — tafsir-3es pdf-mut23h36-605 (al-Shūrā 44-47, treizième leçon) posée : htmlFr seule (zone R777 traduction seule, sans html, pdfOnly conservé) ; source tafsir-3-iadadi_text.pdf pp.75-79 OCR 600 dpi bandes ; tafsīr أولاً الدعوة إلى الاستجابة (v.47) et ثانياً تفرد الله بالخلق (v.49-50, Ibn Kathīr 7/216 ; at-Tabarī 21/1558) ; istithmār (plus beaux noms) ; registre IA-3 hand + worklog W65c ; réserves consignées (objectif 1 illisible, bloc comparatif omis)
+push: hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+HEAD: 2aa8c60 IA-3 : W65c — tafsir-3es pdf-mut23h36-605 (al-Shūrā 44-47, treizième leçon) posée 

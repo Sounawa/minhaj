@@ -1,0 +1,7 @@
+htmlFr: 10995 car
+pdf-mut23h36-588: htmlFr posé — pdfOnly conservé, html absent (zone R777)
+registre IA-3: tafsir-3es/pdf-mut23h36-588 ajouté (hand 50)
+matrice: 588 local → prete
+worklog: W67c consigné
+commit: [main 4c1af8aa] ia-3: leçon tafsir-3es pdf-mut23h36-588 (al-Shūrā 11-13, quatrième leçon) — htmlFr 10 995 car QA PASS (0 arabe hors spans rtl ; versets vérifiés quran-cache 42:11-13 ; tafsīr couvre 11-15) ; matrice 588 local→prete ; registre IA-3 hand 50 ; worklog W67c ; poussé avec token fourni
+HEAD: 4c1af8aa ia-3: leçon tafsir-3es pdf-mut23h36-588 (al-Shūrā 11-13, quatrième leçon) — htmlFr 10 995 c

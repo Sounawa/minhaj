@@ -1,0 +1,9 @@
+htmlFr: 9920 car
+arabe hors balise rtl: 0 
+pdf-mut23h36-606: htmlFr posé (9920 car) — pdfOnly conservé, html absent (zone R777)
+registre IA-3: tafsir-3es/pdf-mut23h36-606 ajouté (hand)
+worklog: W65d consigné
+pull(1): error: Please commit or stash them.
+commit: [main 7adf8e7] IA-3 : W65d — tafsir-3es pdf-mut23h36-606 (al-Shūrā 48-50, quatorzième leçon) posée : htmlFr seule (zone R777 traduction seule, sans html, pdfOnly conservé) ; source tafsir-3-iadadi_text.pdf pp.80-84 OCR 600 dpi bandes ; tafsīr أولاً طرق الوحي (v.51 : ange/voile/direct + hadith Bukhārī + qirāʾa Nāfiʿ) et ثانياً القرآن روح وهدى (v.52-53, Fuṣṣilat, Abū Ḥayyān 9/352) ; istithmār (résumé de la sourate) ; registre IA-3 hand + worklog W65d ; réserves consignées (bloc 51-53, hadith restitué du standard)
+push:    7793e39..b7134cb  main -> main
+HEAD: b7134cb IA-3 : W65d — tafsir-3es pdf-mut23h36-606 (al-Shūrā 48-50, quatorzième leçon) posé

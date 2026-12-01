@@ -1,0 +1,11 @@
+htmlFr: 7720 car
+arabe hors balise rtl: 0 
+pdf-mut23h36-604: htmlFr posé (7720 car) — pdfOnly conservé, html absent (zone R777)
+registre IA-3: tafsir-3es/pdf-mut23h36-604 ajouté (hand)
+worklog: W65b consigné
+status: M  content/books/tafsir-3es.json
+M  scripts-ia3/savant-registry-ia3.json
+M  worklog-ia3.md
+commit: [main 43ed514] IA-3 : W65b — tafsir-3es pdf-mut23h36-604 (al-Shūrā 41-43, douzième leçon) posée : htmlFr seule (zone R777 traduction seule, sans html, pdfOnly conservé) ; source tafsir-3-iadadi_text.pdf pp.70-74 OCR 600 dpi bandes ; tafsīr أولاً أحوال الضالين (v.44 + Anʿām 27-28 + v.45 قولان) et ثانياً الخاسرون حقيقة (fin v.45 identifiée, Ibn Kathīr 7/215 ; at-Tabarī 21/555) ; istithmār Ibn ʿAǧība ; registre IA-3 hand + worklog W65b ; réserves consignées
+push: hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+HEAD: 43ed514 IA-3 : W65b — tafsir-3es pdf-mut23h36-604 (al-Shūrā 41-43, douzième leçon) posée : htmlFr se

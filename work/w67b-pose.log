@@ -1,0 +1,7 @@
+htmlFr: 9813 car
+pdf-mut23h36-587: htmlFr posé — pdfOnly conservé, html absent (zone R777)
+registre IA-3: tafsir-3es/pdf-mut23h36-587 ajouté (hand 49)
+matrice: 587 local → prete
+worklog: W67b consigné
+commit: [main 44ab2466] ia-3: leçon tafsir-3es pdf-mut23h36-587 (al-Shūrā 14-17, cinquième leçon) — htmlFr 9 813 car QA PASS (0 arabe hors spans rtl ; versets vérifiés quran-cache 42:14-17 ; Saba 29 et al-Ḥajj 47 canoniques) ; matrice 587 local→prete ; registre IA-3 hand 49 ; worklog W67b ; poussé avec token fourni
+HEAD: 44ab2466 ia-3: leçon tafsir-3es pdf-mut23h36-587 (al-Shūrā 14-17, cinquième leçon) — htmlFr 9 813 ca

@@ -1,0 +1,11 @@
+htmlFr: 11321 car
+arabe hors balise rtl: 0 
+pdf-mut23h36-603: htmlFr posé (11321 car) — pdfOnly conservé, html absent (zone R777)
+registre IA-3: tafsir-3es/pdf-mut23h36-603 ajouté (hand)
+worklog: W65a consigné
+status: M  content/books/tafsir-3es.json
+M  scripts-ia3/savant-registry-ia3.json
+M  worklog-ia3.md
+commit: [main 8edd745] IA-3 : W65a — tafsir-3es pdf-mut23h36-603 (al-Shūrā 37-40, onzième leçon) posée : htmlFr 12,4k car seule (zone R777 traduction seule, sans html, pdfOnly conservé) ; source tafsir-3-iadadi_text.pdf pp.63-69 OCR 600 dpi bandes (w65-ocr.py, tessdata_best restauré) ; tafsīr al-Nasafī 3/258-259 + Ibn Kathīr 7/212 (trois catégories, v.42) ; istithmār Ibn ʿAǧība 5/226 (quatre degrés du pardon, v.43) ; registre IA-3 hand + worklog W65a ; réserves consignées
+push:    cd8a692..8edd745  main -> main
+HEAD: 8edd745 IA-3 : W65a — tafsir-3es pdf-mut23h36-603 (al-Shūrā 37-40, onzième leçon) posée : htmlFr 12,4k car seule (zone R777 traduction seule, sans html, pdfOnly conservé) ; source tafsir-3-iadadi_text.pdf pp.63-69 OCR 600 dpi bandes (w65-ocr.py, tessdata_best restauré) ; tafsīr al-Nasafī 3/258-259 + Ibn Kathīr 7/212 (trois catégories, v.42) ; istithmār Ibn ʿAǧība 5/226 (quatre degrés du pardon, v.43) ; registre IA-3 hand + worklog W65a ; réserves consignées

@@ -1,0 +1,7 @@
+htmlFr: 12740 car
+pdf-mut23h36-615: htmlFr posé — pdfOnly conservé, html absent (zone R777)
+registre IA-3: tafsir-3es/pdf-mut23h36-615 ajouté (hand 47)
+matrice: 615 local → prete
+worklog: W66a consigné
+commit: [main 8edfb0df] ia-3: leçon tafsir-3es pdf-mut23h36-615 (aṭ-Taḥrīm 3-4, 23e leçon) — htmlFr 12 740 car QA PASS (0 arabe hors spans rtl ; versets vérifiés quran-cache 66:3-4) ; matrice 615 local→prete ; registre IA-3 hand 47 ; worklog W66a ; poussé avec token fourni (recréation après recyclage)
+HEAD: 8edfb0df ia-3: leçon tafsir-3es pdf-mut23h36-615 (aṭ-Taḥrīm 3-4, 23e leçon) — htmlFr 12 740 car QA P

@@ -1,0 +1,12 @@
+pdf-mut23h2u-252: htmlFr 10082 car + htmlAr 6410 car posés
+pdf-mut23h2u-253: htmlFr 12743 car + htmlAr 8594 car posés
+pdf-mut23h2u-254: htmlFr 12411 car + htmlAr 9563 car posés
+registre IA-3: hand 86
+matrice pdf-mut23h2u-252: local → prete
+matrice pdf-mut23h2u-253: local → prete
+matrice pdf-mut23h2u-254: local → prete
+worklog: W73 consigné
+QA 252-254 #252: QA OK : 10082 car — 0 arabe, guillemets apparies (12), balises appariees (7), 0 apostrophe droite
+QA 252-254 #253: QA OK : 12743 car — 0 arabe, guillemets apparies (13), balises appariees (6), 0 apostrophe droite
+QA 252-254 #254: QA OK : 12411 car — 0 arabe, guillemets apparies (3), balises appariees (6), 0 apostrophe droite
+commit: [main dcd9a63e] ia-3: tafsir-tanawi-3 252-254 (أنشطة التثبيت والدعم + فهارس) — le livre 29/29 COMPLET — production IA-3 depuis le fascicule miroir versionné (48 lectures VLM + OCR + cache coranique + fragments pilotes 28-29) ; htmlAr+htmlFr, QA PASS x3 ; matrice 252-254 local→prete ; registre IA-3 hand 86 ; worklog W73 (contrôle qualité IA-4 8/8, bug parasites 226-251 corrigé) ; poussé avec token fourni
