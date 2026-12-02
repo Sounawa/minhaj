@@ -266,7 +266,7 @@
 
 ## Zone IA-3 (cycle secondaire) — ajout IA-3 du 28/11/2026
 
-> Fusion du même jour : la matrice d’IA-1 est conservée telle quelle ; le titre du fichier a été généralisé aux trois zones (format et statuts inchangés). Le compte IA-3 : **166 leçons restantes** (local 50 + bloquee 116). fiqh-3es est achevé depuis le partage (0 restante).
+> Fusion du même jour : la matrice d’IA-1 est conservée telle quelle ; le titre du fichier a été généralisé aux trois zones (format et statuts inchangés). Le compte IA-3 (révisé le 02/12/2026, W88) : **0 restante actionnable (local)** ; 56 bloquee (tajwid-3es 28, fikr-islami-tanawi-1 28 — archive.org 429, à re-sonder). tafsir-3es (43/43), tafsir-tanawi-3 (29/29), usul-fiqh-tanawi-2 (30/30) et usul-fiqh-tanawi-3 (30/30) sont clos et vérifiés en ligne. Prochaines cibles IA-3 si déblocage : rasm-wa-dabt-5ep (27 local, source locale), rasm-wa-dabt-6ep (29 local, source locale), usul-qiyam-5ep (26 local, source locale). fiqh-3es est achevé depuis le partage (0 restante).
 
 Méthode d’audit IA-3 (28/11/2026) :
 
@@ -310,82 +310,82 @@ Méthode d’audit IA-3 (28/11/2026) :
 | tafsir-3es | 588 | pdf-mut23h36-588 | Quatrième leçon | prete | content/textbooks-src/tafsir-3-iadadi_text.pdf | livrée W67c (htmlFr 10 995 car, QA PASS) ; 586-598 jamais transcrites ; 603-606 livrées par IA-3 (W65a-d) ; 607-614 par le propriétaire |
 | tafsir-3es | 589 | pdf-mut23h36-589 | Troisième leçon | prete | content/textbooks-src/tafsir-3-iadadi_text.pdf | livrée W68 (htmlFr 8 335 car, QA PASS) ; 586-598 jamais transcrites ; 603-606 livrées par IA-3 (W65a-d) ; 607-614 par le propriétaire |
 | tafsir-3es | 590 | pdf-mut23h36-590 | Deuxième leçon | prete | content/textbooks-src/tafsir-3-iadadi_text.pdf | livrée W70 (htmlFr 10 466 car, QA PASS) ; 586-598 jamais transcrites ; 603-606 livrées par IA-3 (W65a-d) ; 607-614 par le propriétaire |
-| tafsir-3es | 591 | pdf-mut23h36-591 | Première leçon | local | content/textbooks-src/tafsir-3-iadadi_text.pdf | 586-598 jamais transcrites ; 603-606 livrées par IA-3 (W65a-d) ; 607-614 par le propriétaire |
-| tafsir-3es | 592 | pdf-mut23h36-592 | Exégèse de la sourate al-Šūrā, versets 1 à 4 | local | content/textbooks-src/tafsir-3-iadadi_text.pdf | 586-598 jamais transcrites ; 603-606 livrées par IA-3 (W65a-d) ; 607-614 par le propriétaire |
-| tafsir-3es | 593 | pdf-mut23h36-593 | Sourate Al-Shura (versets : 1 à 4) | local | content/textbooks-src/tafsir-3-iadadi_text.pdf | 586-598 jamais transcrites ; 603-606 livrées par IA-3 (W65a-d) ; 607-614 par le propriétaire |
-| tafsir-3es | 594 | pdf-mut23h36-594 | Sourate Al-Shura (versets : 5-7) | local | content/textbooks-src/tafsir-3-iadadi_text.pdf | 586-598 jamais transcrites ; 603-606 livrées par IA-3 (W65a-d) ; 607-614 par le propriétaire |
-| tafsir-3es | 595 | pdf-mut23h36-595 | Sourate Al-Shura (versets : 8-10) | local | content/textbooks-src/tafsir-3-iadadi_text.pdf | 586-598 jamais transcrites ; 603-606 livrées par IA-3 (W65a-d) ; 607-614 par le propriétaire |
-| tafsir-3es | 596 | pdf-mut23h36-596 | Sourate Al-Shura (versets : 11-13) | local | content/textbooks-src/tafsir-3-iadadi_text.pdf | 586-598 jamais transcrites ; 603-606 livrées par IA-3 (W65a-d) ; 607-614 par le propriétaire |
-| tafsir-3es | 597 | pdf-mut23h36-597 | Sourate Al-Shura (versets : 14-17) | local | content/textbooks-src/tafsir-3-iadadi_text.pdf | 586-598 jamais transcrites ; 603-606 livrées par IA-3 (W65a-d) ; 607-614 par le propriétaire |
-| tafsir-3es | 598 | pdf-mut23h36-598 | Sourate Al-Shura (versets : 18-20) | local | content/textbooks-src/tafsir-3-iadadi_text.pdf | 586-598 jamais transcrites ; 603-606 livrées par IA-3 (W65a-d) ; 607-614 par le propriétaire |
+| tafsir-3es | 591 | pdf-mut23h36-591 | Première leçon | prete | content/textbooks-src/tafsir-3-iadadi_text.pdf | 586-598 jamais transcrites ; 603-606 livrées par IA-3 (W65a-d) ; 607-614 par le propriétaire  déjà posée par le propriétaire/IA-1 (constat W88 — matrice périmée) |
+| tafsir-3es | 592 | pdf-mut23h36-592 | Exégèse de la sourate al-Šūrā, versets 1 à 4 | prete | content/textbooks-src/tafsir-3-iadadi_text.pdf | 586-598 jamais transcrites ; 603-606 livrées par IA-3 (W65a-d) ; 607-614 par le propriétaire  déjà posée par le propriétaire/IA-1 (constat W88 — matrice périmée) |
+| tafsir-3es | 593 | pdf-mut23h36-593 | Sourate Al-Shura (versets : 1 à 4) | prete | content/textbooks-src/tafsir-3-iadadi_text.pdf | 586-598 jamais transcrites ; 603-606 livrées par IA-3 (W65a-d) ; 607-614 par le propriétaire  déjà posée par le propriétaire/IA-1 (constat W88 — matrice périmée) |
+| tafsir-3es | 594 | pdf-mut23h36-594 | Sourate Al-Shura (versets : 5-7) | prete | content/textbooks-src/tafsir-3-iadadi_text.pdf | 586-598 jamais transcrites ; 603-606 livrées par IA-3 (W65a-d) ; 607-614 par le propriétaire  déjà posée par le propriétaire/IA-1 (constat W88 — matrice périmée) |
+| tafsir-3es | 595 | pdf-mut23h36-595 | Sourate Al-Shura (versets : 8-10) | prete | content/textbooks-src/tafsir-3-iadadi_text.pdf | 586-598 jamais transcrites ; 603-606 livrées par IA-3 (W65a-d) ; 607-614 par le propriétaire  déjà posée par le propriétaire/IA-1 (constat W88 — matrice périmée) |
+| tafsir-3es | 596 | pdf-mut23h36-596 | Sourate Al-Shura (versets : 11-13) | prete | content/textbooks-src/tafsir-3-iadadi_text.pdf | 586-598 jamais transcrites ; 603-606 livrées par IA-3 (W65a-d) ; 607-614 par le propriétaire  déjà posée par le propriétaire/IA-1 (constat W88 — matrice périmée) |
+| tafsir-3es | 597 | pdf-mut23h36-597 | Sourate Al-Shura (versets : 14-17) | prete | content/textbooks-src/tafsir-3-iadadi_text.pdf | 586-598 jamais transcrites ; 603-606 livrées par IA-3 (W65a-d) ; 607-614 par le propriétaire  déjà posée par le propriétaire/IA-1 (constat W88 — matrice périmée) |
+| tafsir-3es | 598 | pdf-mut23h36-598 | Sourate Al-Shura (versets : 18-20) | prete | content/textbooks-src/tafsir-3-iadadi_text.pdf | 586-598 jamais transcrites ; 603-606 livrées par IA-3 (W65a-d) ; 607-614 par le propriétaire  déjà posée par le propriétaire/IA-1 (constat W88 — matrice périmée) |
 | tafsir-3es | 615 | pdf-mut23h36-615 | Sourate Al-Tahrim (versets 3-4) | prete | content/textbooks-src/tafsir-3-iadadi_text.pdf | 586-598 jamais transcrites ; 603-606 livrées par IA-3 (W65a-d) ; 607-614 par le propriétaire |
 | tafsir-3es | 616 | pdf-mut23h36-616 | Sourate Al-Tahrim (verset 5) | prete | livrée W69 (pilote IA-4 : al-Tashīl éd. al-Arqam vol.2 (Shamela 23626, contre-éd. Ṭayba 30186) ; fascicules habous 2024 morts ; htmlFr 1875 car, QA PASS) |
 | tafsir-3es | 617 | pdf-mut23h36-617 | Sourate Al-Tahrim (versets 6-7) | prete | livrée W69 (pilote IA-4 : al-Tashīl éd. al-Arqam vol.2 (Shamela 23626, contre-éd. Ṭayba 30186) ; fascicules habous 2024 morts ; htmlFr 1637 car, QA PASS) |
 | tafsir-3es | 618 | pdf-mut23h36-618 | Sourate Al-Tahrim (verset 8) | prete | livrée W69 (pilote IA-4 : al-Tashīl éd. al-Arqam vol.2 (Shamela 23626, contre-éd. Ṭayba 30186) ; fascicules habous 2024 morts ; htmlFr 1848 car, QA PASS) |
 | tafsir-3es | 619 | pdf-mut23h36-619 | Sourate Al-Tahrim (versets 9-10) | prete | livrée W69 (pilote IA-4 : al-Tashīl éd. al-Arqam vol.2 (Shamela 23626, contre-éd. Ṭayba 30186) ; fascicules habous 2024 morts ; htmlFr 1923 car, QA PASS) |
 | tafsir-3es | 620 | pdf-mut23h36-620 | Sourate Al-Tahrim (versets 11-12) | prete | livrée W69 (pilote IA-4 : al-Tashīl éd. al-Arqam vol.2 (Shamela 23626, contre-éd. Ṭayba 30186) ; fascicules habous 2024 morts ; htmlFr 2174 car, QA PASS) |
-| tafsir-3es | 621 | pdf-mut23h36-621 | Index des figures citées | local | content/textbooks-src/tafsir-3-iadadi_text.pdf | 586-598 jamais transcrites ; 603-606 livrées par IA-3 (W65a-d) ; 607-614 par le propriétaire |
-| tafsir-3es | 622 | pdf-mut23h36-622 | Sources et références | local | content/textbooks-src/tafsir-3-iadadi_text.pdf | 586-598 jamais transcrites ; 603-606 livrées par IA-3 (W65a-d) ; 607-614 par le propriétaire |
-| usul-fiqh-tanawi-2 | 170 | pdf-mut23h2s-170 | Le Noble Coran, source première des preuves légales | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-2 | 171 | pdf-mut23h2s-171 | La transmission du Coran et les lectures acceptées | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-2 | 172 | pdf-mut23h2s-172 | Le catégorique (muḥkam) et l'équivoque (mutašābih) | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-2 | 173 | pdf-mut23h2s-173 | L'explicite (mubayyan), l'implicite (muǧmal), le texte (naṣṣ), l'apparent (ẓāhir) et l'interprété (muʾawwal) | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-2 | 174 | pdf-mut23h2s-174 | L'exposé (bayān) | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-2 | 175 | pdf-mut23h2s-175 | L'exposé (bayān) — suite | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-2 | 176 | pdf-mut23h2s-176 | La portée générale (ʿumūm) et ses questions | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-2 | 177 | pdf-mut23h2s-177 | La portée générale (ʿumūm) et ses questions — suite | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-2 | 178 | pdf-mut23h2s-178 | La restriction (taḫṣīṣ) | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-2 | 179 | pdf-mut23h2s-179 | La restriction (taḫṣīṣ) — suite | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-2 | 180 | pdf-mut23h2s-180 | Les règles de l'exception | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-2 | 181 | pdf-mut23h2s-181 | L'absolu (muṭlaq) et le qualifié (muqayyad) | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-2 | 182 | pdf-mut23h2s-182 | Les règles de l'injonction (amr) | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-2 | 183 | pdf-mut23h2s-183 | Les règles de la prohibition (nahy) | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-2 | 184 | pdf-mut23h2s-184 | Les règles de la prohibition (nahy) — suite | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-2 | 185 | pdf-mut23h2s-185 | L'abrogation (nasḫ) | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-2 | 186 | pdf-mut23h2s-186 | L'abrogation (nasḫ) — suite | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-2 | 187 | pdf-mut23h2s-187 | L'abrogation (nasḫ) — suite | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-2 | 188 | pdf-mut23h2s-188 | La Sunna et ses catégories | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-2 | 189 | pdf-mut23h2s-189 | Le récit massivement transmis (mutawātir) | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-2 | 190 | pdf-mut23h2s-190 | Les modes par lesquels le récit fait acquérir la science, et les niveaux de transmission du Compagnon | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-2 | 191 | pdf-mut23h2s-191 | Les termes équivoques et les niveaux de transmission des successeurs (tābiʿūn) | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-2 | 192 | pdf-mut23h2s-192 | Les modes de réception du hadith (taḥammul) et leurs niveaux | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-2 | 193 | pdf-mut23h2s-193 | Le récit singulier (ḫabar wāḥid) | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-2 | 194 | pdf-mut23h2s-194 | L'agrément et la critique des transmetteurs (taʿdīl wa-taǧrīḥ) | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-2 | 195 | pdf-mut23h2s-195 | Les motifs de rejet de la transmission (qawādiḥ) | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-2 | 196 | pdf-mut23h2s-196 | Le consensus (iǧmāʿ) | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-2 | 197 | pdf-mut23h2s-197 | Le consensus (iǧmāʿ) — suite | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-2 | 198 | pdf-mut23h2s-198 | Le consensus (iǧmāʿ) — suite — et la parole du Compagnon | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-2 | 199 | pdf-mut23h2s-199 | Liste des sources et références | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-3 | 82 | pdf-mut23h2p-82 | L'analogie (qiyās) : validité et domaines | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-3 | 83 | pdf-mut23h2p-83 | Les conditions des piliers de l'analogie | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-3 | 84 | pdf-mut23h2p-84 | Les espèces de l'analogie (qiyās) | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-3 | 85 | pdf-mut23h2p-85 | Les voies de la cause légale (masālik al-ʿilla) : consensus et texte | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-3 | 86 | pdf-mut23h2p-86 | Les voies de la cause légale : la déduction (istinbāṭ) | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-3 | 87 | pdf-mut23h2q-87 | Les voies de la cause légale : vérification du rapport (tanqīḥ al-manāṭ), concomitance et inversion | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-3 | 88 | pdf-mut23h2q-88 | Les vices de l'analogie (qawādiḥ al-qiyās) | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-3 | 89 | pdf-mut23h2q-89 | Les vices de l'analogie (qawādiḥ al-qiyās) | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-3 | 90 | pdf-mut23h2q-90 | L'intérêt (maṣlaḥa) et ses espèces | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-3 | 91 | pdf-mut23h2q-91 | La preuve (istidlāl) | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-3 | 92 | pdf-mut23h2q-92 | La présomption de permanence (istiṣḥāb) | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-3 | 93 | pdf-mut23h2q-93 | L'induction (istiqrāʾ) et l'équité (istiḥsān) | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-3 | 94 | pdf-mut23h2q-94 | La coutume (ʿurf), la fermeture des prétextes (sadd al-ḏarāʾiʿ) et les législations antérieures | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-3 | 95 | pdf-mut23h2q-95 | Activité éducative | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-3 | 96 | pdf-mut23h2q-96 | L'effort d'interprétation (iǧtihād) et ses questions | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-3 | 97 | pdf-mut23h2q-97 | Les conditions de l'iǧtihād | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-3 | 98 | pdf-mut23h2q-98 | Justesse et erreur dans l'iǧtihād | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-3 | 99 | pdf-mut23h2q-99 | Les règles de l'imitation (taqlīd) | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-3 | 100 | pdf-mut23h2q-100 | Les conditions de l'émission d'avis juridiques (iftāʾ) | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-3 | 101 | pdf-mut23h2q-101 | Le statut du questionneur (mustaftī) | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-3 | 102 | pdf-mut23h2q-102 | La contradiction (taʿāruḍ) et la pondération (tarǧīḥ) | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-3 | 103 | pdf-mut23h2q-103 | La pondération selon le contenu transmis | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-3 | 104 | pdf-mut23h2q-104 | La pondération selon le transmetteur | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-3 | 105 | pdf-mut23h2q-105 | La pondération des analogies | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-3 | 106 | pdf-mut23h2q-106 | La pondération des analogies | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-3 | 107 | pdf-mut23h2q-107 | Les causes de la divergence [des juristes] | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-3 | 108 | pdf-mut23h2q-108 | Les causes de la divergence [des juristes] — suite | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-3 | 109 | pdf-mut23h2q-109 | Activité éducative | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-3 | 110 | pdf-mut23h2q-110 | Le mathn Murtqā al-Wuṣūl d'Ibn ʿĀṣim (poème des successions) | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
-| usul-fiqh-tanawi-3 | 111 | pdf-mut23h2q-111 | Index des sources et références | bloquee | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| tafsir-3es | 621 | pdf-mut23h36-621 | Index des figures citées | prete | content/textbooks-src/tafsir-3-iadadi_text.pdf | 586-598 jamais transcrites ; 603-606 livrées par IA-3 (W65a-d) ; 607-614 par le propriétaire  livrée W88 (transcription VLM 300 dpi du fascicule tafsir-3-iadadi_text.pdf pp.167-173 croisée à la couche OCR ; réserves au worklog-ia3.md) |
+| tafsir-3es | 622 | pdf-mut23h36-622 | Sources et références | prete | content/textbooks-src/tafsir-3-iadadi_text.pdf | 586-598 jamais transcrites ; 603-606 livrées par IA-3 (W65a-d) ; 607-614 par le propriétaire  livrée W88 (transcription VLM 300 dpi du fascicule tafsir-3-iadadi_text.pdf pp.167-173 croisée à la couche OCR ; réserves au worklog-ia3.md) |
+| usul-fiqh-tanawi-2 | 170 | pdf-mut23h2s-170 | Le Noble Coran, source première des preuves légales | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-2 | 171 | pdf-mut23h2s-171 | La transmission du Coran et les lectures acceptées | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-2 | 172 | pdf-mut23h2s-172 | Le catégorique (muḥkam) et l'équivoque (mutašābih) | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-2 | 173 | pdf-mut23h2s-173 | L'explicite (mubayyan), l'implicite (muǧmal), le texte (naṣṣ), l'apparent (ẓāhir) et l'interprété (muʾawwal) | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-2 | 174 | pdf-mut23h2s-174 | L'exposé (bayān) | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-2 | 175 | pdf-mut23h2s-175 | L'exposé (bayān) — suite | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-2 | 176 | pdf-mut23h2s-176 | La portée générale (ʿumūm) et ses questions | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-2 | 177 | pdf-mut23h2s-177 | La portée générale (ʿumūm) et ses questions — suite | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-2 | 178 | pdf-mut23h2s-178 | La restriction (taḫṣīṣ) | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-2 | 179 | pdf-mut23h2s-179 | La restriction (taḫṣīṣ) — suite | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-2 | 180 | pdf-mut23h2s-180 | Les règles de l'exception | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-2 | 181 | pdf-mut23h2s-181 | L'absolu (muṭlaq) et le qualifié (muqayyad) | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-2 | 182 | pdf-mut23h2s-182 | Les règles de l'injonction (amr) | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-2 | 183 | pdf-mut23h2s-183 | Les règles de la prohibition (nahy) | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-2 | 184 | pdf-mut23h2s-184 | Les règles de la prohibition (nahy) — suite | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-2 | 185 | pdf-mut23h2s-185 | L'abrogation (nasḫ) | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-2 | 186 | pdf-mut23h2s-186 | L'abrogation (nasḫ) — suite | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-2 | 187 | pdf-mut23h2s-187 | L'abrogation (nasḫ) — suite | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-2 | 188 | pdf-mut23h2s-188 | La Sunna et ses catégories | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-2 | 189 | pdf-mut23h2s-189 | Le récit massivement transmis (mutawātir) | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-2 | 190 | pdf-mut23h2s-190 | Les modes par lesquels le récit fait acquérir la science, et les niveaux de transmission du Compagnon | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-2 | 191 | pdf-mut23h2s-191 | Les termes équivoques et les niveaux de transmission des successeurs (tābiʿūn) | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-2 | 192 | pdf-mut23h2s-192 | Les modes de réception du hadith (taḥammul) et leurs niveaux | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-2 | 193 | pdf-mut23h2s-193 | Le récit singulier (ḫabar wāḥid) | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-2 | 194 | pdf-mut23h2s-194 | L'agrément et la critique des transmetteurs (taʿdīl wa-taǧrīḥ) | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-2 | 195 | pdf-mut23h2s-195 | Les motifs de rejet de la transmission (qawādiḥ) | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-2 | 196 | pdf-mut23h2s-196 | Le consensus (iǧmāʿ) | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-2 | 197 | pdf-mut23h2s-197 | Le consensus (iǧmāʿ) — suite | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-2 | 198 | pdf-mut23h2s-198 | Le consensus (iǧmāʿ) — suite — et la parole du Compagnon | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-2 | 199 | pdf-mut23h2s-199 | Liste des sources et références | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-3 | 82 | pdf-mut23h2p-82 | L'analogie (qiyās) : validité et domaines | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-3 | 83 | pdf-mut23h2p-83 | Les conditions des piliers de l'analogie | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-3 | 84 | pdf-mut23h2p-84 | Les espèces de l'analogie (qiyās) | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-3 | 85 | pdf-mut23h2p-85 | Les voies de la cause légale (masālik al-ʿilla) : consensus et texte | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-3 | 86 | pdf-mut23h2p-86 | Les voies de la cause légale : la déduction (istinbāṭ) | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-3 | 87 | pdf-mut23h2q-87 | Les voies de la cause légale : vérification du rapport (tanqīḥ al-manāṭ), concomitance et inversion | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-3 | 88 | pdf-mut23h2q-88 | Les vices de l'analogie (qawādiḥ al-qiyās) | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-3 | 89 | pdf-mut23h2q-89 | Les vices de l'analogie (qawādiḥ al-qiyās) | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-3 | 90 | pdf-mut23h2q-90 | L'intérêt (maṣlaḥa) et ses espèces | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-3 | 91 | pdf-mut23h2q-91 | La preuve (istidlāl) | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-3 | 92 | pdf-mut23h2q-92 | La présomption de permanence (istiṣḥāb) | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-3 | 93 | pdf-mut23h2q-93 | L'induction (istiqrāʾ) et l'équité (istiḥsān) | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-3 | 94 | pdf-mut23h2q-94 | La coutume (ʿurf), la fermeture des prétextes (sadd al-ḏarāʾiʿ) et les législations antérieures | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-3 | 95 | pdf-mut23h2q-95 | Activité éducative | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-3 | 96 | pdf-mut23h2q-96 | L'effort d'interprétation (iǧtihād) et ses questions | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-3 | 97 | pdf-mut23h2q-97 | Les conditions de l'iǧtihād | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-3 | 98 | pdf-mut23h2q-98 | Justesse et erreur dans l'iǧtihād | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-3 | 99 | pdf-mut23h2q-99 | Les règles de l'imitation (taqlīd) | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-3 | 100 | pdf-mut23h2q-100 | Les conditions de l'émission d'avis juridiques (iftāʾ) | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-3 | 101 | pdf-mut23h2q-101 | Le statut du questionneur (mustaftī) | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-3 | 102 | pdf-mut23h2q-102 | La contradiction (taʿāruḍ) et la pondération (tarǧīḥ) | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-3 | 103 | pdf-mut23h2q-103 | La pondération selon le contenu transmis | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-3 | 104 | pdf-mut23h2q-104 | La pondération selon le transmetteur | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-3 | 105 | pdf-mut23h2q-105 | La pondération des analogies | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-3 | 106 | pdf-mut23h2q-106 | La pondération des analogies | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-3 | 107 | pdf-mut23h2q-107 | Les causes de la divergence [des juristes] | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-3 | 108 | pdf-mut23h2q-108 | Les causes de la divergence [des juristes] — suite | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-3 | 109 | pdf-mut23h2q-109 | Activité éducative | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-3 | 110 | pdf-mut23h2q-110 | Le mathn Murtqā al-Wuṣūl d'Ibn ʿĀṣim (poème des successions) | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
+| usul-fiqh-tanawi-3 | 111 | pdf-mut23h2q-111 | Index des sources et références | prete | — | archive.org injoignable (429/000) ce jour ; 0 doublon pdfUrl ; à revérifier |
 | tafsir-tanawi-3 | 226 | pdf-mut23h2u-226 | Sourate Al-Kahf (versets : 1 à 5) | prete | livrée W69 (pilote IA-4 : al-Muḥarrar al-Wajīz éd. DKI 1422 H t.3 (Shamela=Turath 23632) pp. 494-496 ; htmlFr 9884 car, QA PASS) ; W74 : corps re-raccordé au pilote 1 (mapping résolu sur les §1 des pilotes IA-4) ; W75 : arabe transcrit du fascicule (VLM verbatim IA-3) |
 | tafsir-tanawi-3 | 227 | pdf-mut23h2u-227 | Sourate Al-Kahf (versets : 6-9) | prete | livrée W69 (pilote IA-4 : al-Muḥarrar al-Wajīz éd. DKI 1422 H t.3 (Shamela=Turath 23632) pp. 496-498 ; htmlFr 9492 car, QA PASS) ; W74 : corps re-raccordé au pilote 2 (mapping résolu sur les §1 des pilotes IA-4) ; W75 : arabe transcrit du fascicule (VLM verbatim IA-3) |
 | tafsir-tanawi-3 | 228 | pdf-mut23h2u-228 | Sourate Al-Kahf (versets : 10-12) | prete | livrée W69 (pilote IA-4 : al-Muḥarrar al-Wajīz éd. DKI 1422 H t.3 (Shamela=Turath 23632) pp. 498-500 ; htmlFr 13825 car, QA PASS) ; W74 : corps re-raccordé au pilote 3 (mapping résolu sur les §1 des pilotes IA-4) ; W75 : arabe transcrit du fascicule (VLM verbatim IA-3) |
