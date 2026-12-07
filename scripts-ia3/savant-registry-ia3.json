@@ -1,5 +1,5 @@
 {
-  "note": "Registre IA-3 — ids qualifiés « livre/docId » ajoutés à chaque leçon livrée par IA-3 (même protocole que scripts-ia2/savant-registry-ia2.json). Alimente le badge « Par IA-3 » des pages de leçon (build-site.py). Partage des zones : scripts-translate/PARTAGE-TRADUCTION.md.",
+  "note": "Registre IA-3 — ids qualifiés « livre/docId » ajoutés à chaque leçon livrée par IA-3 (même protocole que scripts-ia2/savant-registry-ia2.json). Alimente le badge « Par IA-3 » des pages de leçon (build-site.py). Partage des zones : scripts-translate/PARTAGE-TRADUCTION.md. ⚠︎ R792-b (4e occurrence) : revendications hadith-tanawi-3/pdf-mut23h2n-27/-28 réintroduites par W102 — PÉRIMÉES (reposées par IA-1 R787/R788), retirées de nouveau ; tout push IA-3 doit être précédé d'un fetch (R109).",
   "hand": [
     "fiqh-3es/pdf-1",
     "fiqh-3es/pdf-2",
@@ -95,8 +95,6 @@
     "tafsir-3es/pdf-mut23h36-596",
     "tafsir-3es/pdf-mut23h36-597",
     "tafsir-3es/pdf-mut23h36-598",
-    "hadith-tanawi-3/pdf-mut23h2n-27",
-    "hadith-tanawi-3/pdf-mut23h2n-28",
     "usul-fiqh-tanawi-2/pdf-mut23h2s-182",
     "usul-fiqh-tanawi-2/pdf-mut23h2s-183",
     "usul-fiqh-tanawi-2/pdf-mut23h2s-185",
