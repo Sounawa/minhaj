@@ -1,280 +1,280 @@
 {
- "id": "taqtit-tanawi-2",
- "subject": "taqtit",
- "level": "tanawi-2",
- "subjectAr": "التوقيت",
- "levelAr": "التوقيت-الثانية-ثانوي",
- "titleAr": "التوقيت من منظومة عمدة أهل الثبت في علم الأوقات وسمت البيت",
- "titleFr": "Tawqīt — ʿUmdat Ahl al-Thabt (temps et orientations)",
- "pdfUrl": null,
- "intro": {
-  "docId": "18695",
-  "titleAr": "التوقيت من منظومة عمدة أهل الثبت في علم الأوقات وسمت البيت بشرح حل العقدة عن مقاصد العمدة لمحمد العلمي للسنة الثانية من التعليم الثانوي العتيق",
-  "titleFr": "Présentation du manuel",
-  "html": "<h1> التوقيت من منظومة عمدة أهل الثبت في علم الأوقات وسمت البيت بشرح حل العقدة عن مقاصد العمدة لمحمد العلمي س2 ثا</h1>\n <dl>\n <dt></dt>\n <dd>\n \n </dd>\n </dl>\n <p>&nbsp;</p>\n <p>كتاب التوقيت للسنة الثانية من التعليم الثانوي العتيق، اعتمادا على منظومة: «عمدة أهل الثبت في علم الأوقات وسمت البيت» بشرح «حل العقدة عن مقاصد العمدة» للعلامة الفلكي مَحمد بن محمد بن إبراهيم العلمي - رحمه الله- مع نصوص داعمة من مراجع متخصصة في هذا العلم.</p>\n <p>ويروم هذا الكتاب التعريف بأهم المصطلحات الفلكية التي لا غنى للمبتدئ عنها، وبيان صورتها في علم الهيئة، وكيفية حساب اللوغاريتم، وتحديد أوقات الصلاة، وتعيين سمت القبلة لجميع أطوال وعروض المعمور، وما يرتبط بذلك من قواعد علم التوقيت.</p>\n <p>الكتاب موجه لتلاميذ السنة الثانية من التعليم الثانوي العتيق.</p>\n \n <p>الحمد لله الذي جعل الليل والنهار آيتين، وسخر الشمس والقمر دائبين، والصلاة والسلام على سيدنا محمد سيد الرسل والأنبياء، وعلى آله نجوم الاهتداء، وأصحابه أئمة الاقتداء. <br>\n أيها التلاميذ، أيتها التلميذات،</p>\n <p>نضع بين أيديكم كتاب التوقيت للسنة الثانية من التعليم الثانوي العتيق، ليكون لكم سندا في بناء المعارف الفلكية، واكتساب الكفايات والمهارات، وتعزيز التعلم الذاتي، وإدراك جهود علماء التوقيت والفلك عبر العصور.<br>\n وقد اعتمدنا في تأليف هذا الكتاب منظومة: «عمدة أهل الثبت في علم الأوقات وسمت البيت» بشرح «حل العقدة عن مقاصد العمدة» للعلامة الفلكي مَحمد بن محمد بن إبراهيم العلمي - رحمه الله- مع نصوص داعمة من مراجع متخصصة في هذا العلم.</p>\n <p>ويروم هذا الكتاب التعريف بأهم المصطلحات الفلكية التي لا غنى للمبتدئ عنها، وبيان صورتها في علم الهيئة، وكيفية حساب اللوغاريتم، وتحديد أوقات الصلاة، وتعيين سمت القبلة لجميع أطوال وعروض المعمور، وما يرتبط بذلك من قواعد علم التوقيت.</p>\n <p>وقد اعتمدنا في بناء دروس هذا الكتاب مقاربة تربوية تحقق مبدأ الفاعلية الإيجابية، وتجعل المتعلم (ة) في قلب العملية التعليمية التعلمية، كما عززنا الكتاب بأنشطة تفاعلية متنوعة تتوخى إبراز الأثر العلمي والعملي لعلم التوقيت، وتثبيت التعلمات وترسيخها، وتنمية الكفايات التواصلية، وتقويم المكتسبات المعرفية والمهارية، واستثمارها في حل وضعيات جديدة.</p>\n <p>ونأمل أن تتفاعلوا مع أنشطة هذا الكتاب داخل الفصل وخارجه، فستجدون فيه ما يلبي حاجاتكم المعرفية، وما يمهد لكم السبيل لتستمروا في البحث والتحصيل والتعلم الذاتي.<br>\n نسأل الله تعالى أن يفتح بصائركم، وينور سرائركم، ويرزقكم التوفيق والنجاح</p>\n <h2>الكتاب</h2>\n <ul>\n <li>كيف أستعمل كتابي</li>\n <li>كفايات تدريس مادة أصول الفقه</li>\n <li>التوزيع الدوري والأسبوعي</li>\n <li>1 . طرق علم التوقيت</li>\n <li>2 . الأعمال الحسابية في الأنساب اللوغاريتمية</li>\n <li>3 . كيفية التعامل مع اللوغاريتم</li>\n <li>4 . العدد البياني وقاعدة التصرف فيه</li>\n <li>5 . معرفة الجيب المبسوط والمنكوس من القوس وعكسه</li>\n <li>6 . معرفـة الظل المبسوط والمنكوس مـن القوس وعكسه</li>\n <li>7 . أنشطـة لاستـثـمار التعلمات ودعـمها {من الدرس 1 إلى 6}</li>\n <li>8 . استخـراج درجـة الشمـس وبعدها عن أقرب الاعتدالين</li>\n <li>9 . استخراج الميل الجزئي للشمس ومعرفة عرض البلد وطوله</li>\n <li>10 . استخراج الغاية والأصل المطلق</li>\n <li>11 . استخراج بعد القطر ونصف الفضلة</li>\n <li>12 .استخراج حصتي الغروب والشروق</li>\n <li>13 .أنشطة لاستثمار التعلمــات ودعمها {من الدرس 8 إلى 12}</li>\n <li>14 . الدائر وفضله من الارتفاع</li>\n <li>15 . استخراج حـصتي الـظهـر الأول الظهر الثاني</li>\n <li>16 . استخراج حصة العصر الأول</li>\n <li>17 . استخراج حصة العصر الثاني</li>\n <li>18 . استخراج حصة العشاء</li>\n <li>19 . استخراج حصة الفجر</li>\n <li>20 . أنشطة لاستثمار التعلمات ودعمها {من الدرس 14 إلى 19}</li>\n <li>21 . سعــة المـشرق والمغرب والارتفاع الذي لا سمت له</li>\n <li>22 . حصة السمت للارتفاع الـمفروض وتعديله وسمت الارتفاع</li>\n <li>23 . فضل دائر الارتفاع اـذي لا سمت له والجهات الأربع</li>\n <li>24 . معرفة سمت مكة المشرفة</li>\n <li>25 . أنشطة لاستثمار التعلمات ودعمها {من الدرس 21 إلى 24}</li>\n <li>مَتْنُ العُمْدَة فـي التوقيت</li>\n <li>كشاف المصطلحات الفلكية والميقاتية</li>\n <li>تراجم الأعلام</li>\n <li>فهرس المصادر والمراجع</li>\n <li>غلاف الكتاب",
-  "htmlFr": "<h1>Le tawqīt : la manẓūma ʿUmdat ahl al-thabt fī ʿilm al-awqāt wa-samt al-bayt, avec le commentaire Ḥall al-ʿuqda ʿan maqāṣid al-ʿumda de Muḥammad al-ʿAlamī — 2ᵉ année de l’enseignement secondaire traditionnel</h1>\n<p>Livre du calcul des temps (tawqīt) pour la deuxième année de l’enseignement secondaire traditionnel, fondé sur la manẓūma <em>ʿUmdat ahl al-thabt fī ʿilm al-awqāt wa-samt al-bayt</em> [« Le soutien des gens de la transmission assurée en science des temps et en l’orientation de la maison »], avec le commentaire <em>Ḥall al-ʿuqda ʿan maqāṣid al-ʿumda</em> [« La résolution du nœud sur les visées du Soutien »] de l’illustre astronome Muḥammad ibn Muḥammad ibn Ibrāhīm al-ʿAlamī — que Dieu lui fasse miséricorde —, ainsi que sur des textes d’appui tirés de références spécialisées en cette science.</p>\n<p>Ce livre ambitionne de faire connaître les principaux termes d’astronomie indispensables au débutant, d’en exposer la figure dans la science de la configuration du monde (ʿilm al-hayʾa), d’enseigner le calcul du logarithme, la détermination des temps de la prière et la fixation de l’azimut (samt) de la qibla pour toutes les longitudes et latitudes du monde habité (al-maʿmūr), ainsi que les règles du calcul des temps qui s’y rattachent.</p>\n<p>Le livre est destiné aux élèves de la deuxième année de l’enseignement secondaire traditionnel.</p>\n<p>Louange à Dieu, qui a fait de la nuit et du jour deux signes, et qui a assujetti le soleil et la lune à un mouvement perpétuel, et prière et salut sur notre maître Muḥammad, maître des envoyés et des prophètes, ainsi que sur sa famille, astres du cheminement, et sur ses compagnons, imams du modèle à suivre. <br>\nÉlèves, écolières,</p>\n<p>nous plaçons entre vos mains le livre du calcul des temps (tawqīt) de la deuxième année de l’enseignement secondaire traditionnel, pour qu’il vous soit un appui dans la construction des connaissances astronomiques, l’acquisition des compétences et des habiletés, le renforcement de l’apprentissage autonome et la prise de conscience des efforts des savants du calcul des temps et de l’astronomie à travers les âges. <br>\nPour la composition de ce livre, nous nous sommes fondés sur la manẓūma <em>ʿUmdat ahl al-thabt</em> [« Le soutien des gens de la transmission assurée »], avec le commentaire <em>Ḥall al-ʿuqda</em> [« La résolution du nœud »] de l’illustre astronome Muḥammad ibn Muḥammad ibn Ibrāhīm al-ʿAlamī — que Dieu lui fasse miséricorde —, ainsi que sur des textes d’appui tirés de références spécialisées en cette science.</p>\n<p>Ce livre ambitionne de faire connaître les principaux termes d’astronomie indispensables au débutant, d’en exposer la figure dans la science de la configuration du monde (ʿilm al-hayʾa), d’enseigner le calcul du logarithme, la détermination des temps de la prière et la fixation de l’azimut (samt) de la qibla pour toutes les longitudes et latitudes du monde habité (al-maʿmūr), ainsi que les règles du calcul des temps qui s’y rattachent.</p>\n<p>Pour la construction des leçons de ce livre, nous avons adopté une approche éducative qui réalise le principe de l’agir positif et place l’apprenant(e) au cœur du processus d’enseignement-apprentissage ; nous avons en outre renforcé le livre d’activités interactives variées, visant à faire ressortir l’effet scientifique et pratique du calcul des temps (tawqīt), à fixer et à consolider les apprentissages, à développer les compétences communicationnelles, à évaluer les acquis cognitifs et habilitaires et à les exploiter dans la résolution de situations nouvelles.</p>\n<p>Nous espérons que vous interagirez avec les activités de ce livre, dans la classe comme en dehors d’elle : vous y trouverez de quoi satisfaire vos besoins de connaissance, et ce qui vous frayera la voie pour persévérer dans la recherche, l’étude et l’apprentissage autonome. <br>\nNous demandons à Dieu Très-Haut d’ouvrir vos consciences, d’illuminer vos secrets et de vous accorder la réussite et le succès.</p>\n<h2>Table des matières</h2>\n<ul>\n<li>1. Les méthodes de la science du calcul des temps (tawqīt)</li>\n<li>2. Les opérations arithmétiques sur les tables logarithmiques</li>\n<li>3. L’usage des logarithmes</li>\n<li>4. Le nombre exprimé en toutes lettres (ʿadad bayānī) et la règle de son usage</li>\n<li>5. Le sinus direct (mabsūṭ) et inversé (mankūs) d’un arc, et sa réciproque</li>\n<li>6. L’ombre (tangente) directe et inversée d’un arc, et sa réciproque</li>\n<li>7. Activités de valorisation et de consolidation des acquis {leçons 1 à 6}</li>\n<li>8. Le calcul du degré du soleil et de sa distance à l’équinoxe le plus proche</li>\n<li>9. Le calcul de la déclinaison partielle du soleil et la détermination de la latitude et de la longitude du lieu</li>\n<li>10. Le calcul de l’apogée (ġāya) et de l’origine absolue</li>\n<li>11. Le calcul de la distance du diamètre [orthogonal] et de la demi-équation (niṣf al-faḍla)</li>\n<li>12. Le calcul des parts du coucher (maġrib) et du lever (šurūq)</li>\n<li>13. Activités de valorisation et de consolidation des acquis {leçons 8 à 12}</li>\n<li>14. Le cercle de hauteur et son utilité</li>\n<li>15. Le calcul des parts du premier et du second ẓuhr</li>\n<li>16. Le calcul de la part du premier ʿaṣr</li>\n<li>17. Le calcul de la part du second ʿaṣr</li>\n<li>18. Le calcul de la part de la prière du ʿišāʾ</li>\n<li>19. Le calcul de la part de l’aube (faǧr)</li>\n<li>20. Activités de valorisation et de consolidation des acquis {leçons 14 à 19}</li>\n<li>21. L’amplitude [de lever] orientale et occidentale, et la hauteur sans azimut</li>\n<li>22. L’azimut pour une hauteur donnée, son ajustement et l’azimut de la hauteur</li>\n<li>23. La vertu d’un cercle de hauteur sans zénith et quatre directions</li>\n<li>24. La détermination de l’azimut de la Mecque honorée</li>\n<li>25. Activités de valorisation et de consolidation des acquis {leçons 21 à 24}</li>\n<li>26. Le mathn al-ʿUmda fī al-tawqīt (poème du calcul des heures)</li>\n<li>27. Lexique des termes d’astronomie et de calcul des temps (mīqāt)</li>\n<li>28. Notices biographiques des savants</li>\n<li>29. Index des sources et références</li>\n</ul>"
- },
- "lessons": [
-  {
-   "docId": "pdf-mut23h30-500",
-   "titleAr": "طرق علم التوقيت",
-   "titleFr": "Les méthodes de la science du calcul des temps (tawqīt)",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/1E0581.PDF",
-   "pdfOnly": true
+  "id": "taqtit-tanawi-2",
+  "subject": "taqtit",
+  "level": "tanawi-2",
+  "subjectAr": "التوقيت",
+  "levelAr": "التوقيت-الثانية-ثانوي",
+  "titleAr": "التوقيت من منظومة عمدة أهل الثبت في علم الأوقات وسمت البيت",
+  "titleFr": "Tawqīt — ʿUmdat Ahl al-Thabt (temps et orientations)",
+  "pdfUrl": null,
+  "intro": {
+    "docId": "18695",
+    "titleAr": "التوقيت من منظومة عمدة أهل الثبت في علم الأوقات وسمت البيت بشرح حل العقدة عن مقاصد العمدة لمحمد العلمي للسنة الثانية من التعليم الثانوي العتيق",
+    "titleFr": "Présentation du manuel",
+    "html": "<h1> التوقيت من منظومة عمدة أهل الثبت في علم الأوقات وسمت البيت بشرح حل العقدة عن مقاصد العمدة لمحمد العلمي س2 ثا</h1>\n <dl>\n <dt></dt>\n <dd>\n \n </dd>\n </dl>\n <p>&nbsp;</p>\n <p>كتاب التوقيت للسنة الثانية من التعليم الثانوي العتيق، اعتمادا على منظومة: «عمدة أهل الثبت في علم الأوقات وسمت البيت» بشرح «حل العقدة عن مقاصد العمدة» للعلامة الفلكي مَحمد بن محمد بن إبراهيم العلمي - رحمه الله- مع نصوص داعمة من مراجع متخصصة في هذا العلم.</p>\n <p>ويروم هذا الكتاب التعريف بأهم المصطلحات الفلكية التي لا غنى للمبتدئ عنها، وبيان صورتها في علم الهيئة، وكيفية حساب اللوغاريتم، وتحديد أوقات الصلاة، وتعيين سمت القبلة لجميع أطوال وعروض المعمور، وما يرتبط بذلك من قواعد علم التوقيت.</p>\n <p>الكتاب موجه لتلاميذ السنة الثانية من التعليم الثانوي العتيق.</p>\n \n <p>الحمد لله الذي جعل الليل والنهار آيتين، وسخر الشمس والقمر دائبين، والصلاة والسلام على سيدنا محمد سيد الرسل والأنبياء، وعلى آله نجوم الاهتداء، وأصحابه أئمة الاقتداء. <br>\n أيها التلاميذ، أيتها التلميذات،</p>\n <p>نضع بين أيديكم كتاب التوقيت للسنة الثانية من التعليم الثانوي العتيق، ليكون لكم سندا في بناء المعارف الفلكية، واكتساب الكفايات والمهارات، وتعزيز التعلم الذاتي، وإدراك جهود علماء التوقيت والفلك عبر العصور.<br>\n وقد اعتمدنا في تأليف هذا الكتاب منظومة: «عمدة أهل الثبت في علم الأوقات وسمت البيت» بشرح «حل العقدة عن مقاصد العمدة» للعلامة الفلكي مَحمد بن محمد بن إبراهيم العلمي - رحمه الله- مع نصوص داعمة من مراجع متخصصة في هذا العلم.</p>\n <p>ويروم هذا الكتاب التعريف بأهم المصطلحات الفلكية التي لا غنى للمبتدئ عنها، وبيان صورتها في علم الهيئة، وكيفية حساب اللوغاريتم، وتحديد أوقات الصلاة، وتعيين سمت القبلة لجميع أطوال وعروض المعمور، وما يرتبط بذلك من قواعد علم التوقيت.</p>\n <p>وقد اعتمدنا في بناء دروس هذا الكتاب مقاربة تربوية تحقق مبدأ الفاعلية الإيجابية، وتجعل المتعلم (ة) في قلب العملية التعليمية التعلمية، كما عززنا الكتاب بأنشطة تفاعلية متنوعة تتوخى إبراز الأثر العلمي والعملي لعلم التوقيت، وتثبيت التعلمات وترسيخها، وتنمية الكفايات التواصلية، وتقويم المكتسبات المعرفية والمهارية، واستثمارها في حل وضعيات جديدة.</p>\n <p>ونأمل أن تتفاعلوا مع أنشطة هذا الكتاب داخل الفصل وخارجه، فستجدون فيه ما يلبي حاجاتكم المعرفية، وما يمهد لكم السبيل لتستمروا في البحث والتحصيل والتعلم الذاتي.<br>\n نسأل الله تعالى أن يفتح بصائركم، وينور سرائركم، ويرزقكم التوفيق والنجاح</p>\n <h2>الكتاب</h2>\n <ul>\n <li>كيف أستعمل كتابي</li>\n <li>كفايات تدريس مادة أصول الفقه</li>\n <li>التوزيع الدوري والأسبوعي</li>\n <li>1 . طرق علم التوقيت</li>\n <li>2 . الأعمال الحسابية في الأنساب اللوغاريتمية</li>\n <li>3 . كيفية التعامل مع اللوغاريتم</li>\n <li>4 . العدد البياني وقاعدة التصرف فيه</li>\n <li>5 . معرفة الجيب المبسوط والمنكوس من القوس وعكسه</li>\n <li>6 . معرفـة الظل المبسوط والمنكوس مـن القوس وعكسه</li>\n <li>7 . أنشطـة لاستـثـمار التعلمات ودعـمها {من الدرس 1 إلى 6}</li>\n <li>8 . استخـراج درجـة الشمـس وبعدها عن أقرب الاعتدالين</li>\n <li>9 . استخراج الميل الجزئي للشمس ومعرفة عرض البلد وطوله</li>\n <li>10 . استخراج الغاية والأصل المطلق</li>\n <li>11 . استخراج بعد القطر ونصف الفضلة</li>\n <li>12 .استخراج حصتي الغروب والشروق</li>\n <li>13 .أنشطة لاستثمار التعلمــات ودعمها {من الدرس 8 إلى 12}</li>\n <li>14 . الدائر وفضله من الارتفاع</li>\n <li>15 . استخراج حـصتي الـظهـر الأول الظهر الثاني</li>\n <li>16 . استخراج حصة العصر الأول</li>\n <li>17 . استخراج حصة العصر الثاني</li>\n <li>18 . استخراج حصة العشاء</li>\n <li>19 . استخراج حصة الفجر</li>\n <li>20 . أنشطة لاستثمار التعلمات ودعمها {من الدرس 14 إلى 19}</li>\n <li>21 . سعــة المـشرق والمغرب والارتفاع الذي لا سمت له</li>\n <li>22 . حصة السمت للارتفاع الـمفروض وتعديله وسمت الارتفاع</li>\n <li>23 . فضل دائر الارتفاع اـذي لا سمت له والجهات الأربع</li>\n <li>24 . معرفة سمت مكة المشرفة</li>\n <li>25 . أنشطة لاستثمار التعلمات ودعمها {من الدرس 21 إلى 24}</li>\n <li>مَتْنُ العُمْدَة فـي التوقيت</li>\n <li>كشاف المصطلحات الفلكية والميقاتية</li>\n <li>تراجم الأعلام</li>\n <li>فهرس المصادر والمراجع</li>\n <li>غلاف الكتاب",
+    "htmlFr": "<h1>Le tawqīt : la manẓūma ʿUmdat ahl al-thabt fī ʿilm al-awqāt wa-samt al-bayt, avec le commentaire Ḥall al-ʿuqda ʿan maqāṣid al-ʿumda de Muḥammad al-ʿAlamī — 2ᵉ année de l’enseignement secondaire traditionnel</h1>\n<p>Livre du calcul des temps (tawqīt) pour la deuxième année de l’enseignement secondaire traditionnel, fondé sur la manẓūma <em>ʿUmdat ahl al-thabt fī ʿilm al-awqāt wa-samt al-bayt</em> [« Le soutien des gens de la transmission assurée en science des temps et en l’orientation de la maison »], avec le commentaire <em>Ḥall al-ʿuqda ʿan maqāṣid al-ʿumda</em> [« La résolution du nœud sur les visées du Soutien »] de l’illustre astronome Muḥammad ibn Muḥammad ibn Ibrāhīm al-ʿAlamī — que Dieu lui fasse miséricorde —, ainsi que sur des textes d’appui tirés de références spécialisées en cette science.</p>\n<p>Ce livre ambitionne de faire connaître les principaux termes d’astronomie indispensables au débutant, d’en exposer la figure dans la science de la configuration du monde (ʿilm al-hayʾa), d’enseigner le calcul du logarithme, la détermination des temps de la prière et la fixation de l’azimut (samt) de la qibla pour toutes les longitudes et latitudes du monde habité (al-maʿmūr), ainsi que les règles du calcul des temps qui s’y rattachent.</p>\n<p>Le livre est destiné aux élèves de la deuxième année de l’enseignement secondaire traditionnel.</p>\n<p>Louange à Dieu, qui a fait de la nuit et du jour deux signes, et qui a assujetti le soleil et la lune à un mouvement perpétuel, et prière et salut sur notre maître Muḥammad, maître des envoyés et des prophètes, ainsi que sur sa famille, astres du cheminement, et sur ses compagnons, imams du modèle à suivre. <br>\nÉlèves, écolières,</p>\n<p>nous plaçons entre vos mains le livre du calcul des temps (tawqīt) de la deuxième année de l’enseignement secondaire traditionnel, pour qu’il vous soit un appui dans la construction des connaissances astronomiques, l’acquisition des compétences et des habiletés, le renforcement de l’apprentissage autonome et la prise de conscience des efforts des savants du calcul des temps et de l’astronomie à travers les âges. <br>\nPour la composition de ce livre, nous nous sommes fondés sur la manẓūma <em>ʿUmdat ahl al-thabt</em> [« Le soutien des gens de la transmission assurée »], avec le commentaire <em>Ḥall al-ʿuqda</em> [« La résolution du nœud »] de l’illustre astronome Muḥammad ibn Muḥammad ibn Ibrāhīm al-ʿAlamī — que Dieu lui fasse miséricorde —, ainsi que sur des textes d’appui tirés de références spécialisées en cette science.</p>\n<p>Ce livre ambitionne de faire connaître les principaux termes d’astronomie indispensables au débutant, d’en exposer la figure dans la science de la configuration du monde (ʿilm al-hayʾa), d’enseigner le calcul du logarithme, la détermination des temps de la prière et la fixation de l’azimut (samt) de la qibla pour toutes les longitudes et latitudes du monde habité (al-maʿmūr), ainsi que les règles du calcul des temps qui s’y rattachent.</p>\n<p>Pour la construction des leçons de ce livre, nous avons adopté une approche éducative qui réalise le principe de l’agir positif et place l’apprenant(e) au cœur du processus d’enseignement-apprentissage ; nous avons en outre renforcé le livre d’activités interactives variées, visant à faire ressortir l’effet scientifique et pratique du calcul des temps (tawqīt), à fixer et à consolider les apprentissages, à développer les compétences communicationnelles, à évaluer les acquis cognitifs et habilitaires et à les exploiter dans la résolution de situations nouvelles.</p>\n<p>Nous espérons que vous interagirez avec les activités de ce livre, dans la classe comme en dehors d’elle : vous y trouverez de quoi satisfaire vos besoins de connaissance, et ce qui vous frayera la voie pour persévérer dans la recherche, l’étude et l’apprentissage autonome. <br>\nNous demandons à Dieu Très-Haut d’ouvrir vos consciences, d’illuminer vos secrets et de vous accorder la réussite et le succès.</p>\n<h2>Table des matières</h2>\n<ul>\n<li>1. Les méthodes de la science du calcul des temps (tawqīt)</li>\n<li>2. Les opérations arithmétiques sur les tables logarithmiques</li>\n<li>3. L’usage des logarithmes</li>\n<li>4. Le nombre exprimé en toutes lettres (ʿadad bayānī) et la règle de son usage</li>\n<li>5. Le sinus direct (mabsūṭ) et inversé (mankūs) d’un arc, et sa réciproque</li>\n<li>6. L’ombre (tangente) directe et inversée d’un arc, et sa réciproque</li>\n<li>7. Activités de valorisation et de consolidation des acquis {leçons 1 à 6}</li>\n<li>8. Le calcul du degré du soleil et de sa distance à l’équinoxe le plus proche</li>\n<li>9. Le calcul de la déclinaison partielle du soleil et la détermination de la latitude et de la longitude du lieu</li>\n<li>10. Le calcul de l’apogée (ġāya) et de l’origine absolue</li>\n<li>11. Le calcul de la distance du diamètre [orthogonal] et de la demi-équation (niṣf al-faḍla)</li>\n<li>12. Le calcul des parts du coucher (maġrib) et du lever (šurūq)</li>\n<li>13. Activités de valorisation et de consolidation des acquis {leçons 8 à 12}</li>\n<li>14. Le cercle de hauteur et son utilité</li>\n<li>15. Le calcul des parts du premier et du second ẓuhr</li>\n<li>16. Le calcul de la part du premier ʿaṣr</li>\n<li>17. Le calcul de la part du second ʿaṣr</li>\n<li>18. Le calcul de la part de la prière du ʿišāʾ</li>\n<li>19. Le calcul de la part de l’aube (faǧr)</li>\n<li>20. Activités de valorisation et de consolidation des acquis {leçons 14 à 19}</li>\n<li>21. L’amplitude [de lever] orientale et occidentale, et la hauteur sans azimut</li>\n<li>22. L’azimut pour une hauteur donnée, son ajustement et l’azimut de la hauteur</li>\n<li>23. La vertu d’un cercle de hauteur sans zénith et quatre directions</li>\n<li>24. La détermination de l’azimut de la Mecque honorée</li>\n<li>25. Activités de valorisation et de consolidation des acquis {leçons 21 à 24}</li>\n<li>26. Le mathn al-ʿUmda fī al-tawqīt (poème du calcul des heures)</li>\n<li>27. Lexique des termes d’astronomie et de calcul des temps (mīqāt)</li>\n<li>28. Notices biographiques des savants</li>\n<li>29. Index des sources et références</li>\n</ul>"
   },
-  {
-   "docId": "pdf-mut23h30-501",
-   "titleAr": "الأعمال الحسابية في الأنساب اللوغاريتمية",
-   "titleFr": "Les opérations arithmétiques sur les tables logarithmiques",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/237C61.PDF",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h30-502",
-   "titleAr": "كيفية التعامل مع اللوغاريتم",
-   "titleFr": "L'usage des logarithmes",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/3450E1.PDF",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h30-503",
-   "titleAr": "العدد البياني وقاعدة التصرف فيه",
-   "titleFr": "Le nombre exprimé en toutes lettres (ʿadad bayānī) et la règle de son usage",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/46CC51.PDF",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h30-504",
-   "titleAr": "معرفة الجيب المبسوط والمنكوس من القوس وعكسه",
-   "titleFr": "Le sinus direct (mabsūṭ) et inversé (mankūs) d'un arc, et sa réciproque",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/58B491.PDF",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h30-505",
-   "titleAr": "معرفة الظل المبسوط والمنكوس من القوس وعكسه",
-   "titleFr": "L'ombre (tangente) directe et inversée d'un arc, et sa réciproque",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/682AB1.PDF",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h30-506",
-   "titleAr": "أنشطة لاستثمار التعلمات ودعمها {من الدرس 1 إلى 6}",
-   "titleFr": "Activités de valorisation et de consolidation des acquis {leçons 1 à 6}",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/7161.PDF",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h30-507",
-   "titleAr": "استخراج درجة الشمس وبعدها عن أقرب الاعتدالين",
-   "titleFr": "Le calcul du degré du soleil et de sa distance à l'équinoxe le plus proche",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/8A6FE1.PDF",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h30-508",
-   "titleAr": "استخراج الميل الجزئي للشمس ومعرفة عرض البلد وطوله",
-   "titleFr": "Le calcul de la déclinaison partielle du soleil et la détermination de la latitude et de la longitude du lieu",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/922CA1.PDF",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h30-509",
-   "titleAr": "استخراج الغاية والأصل المطلق",
-   "titleFr": "Le calcul de l'apogée (ġāya) et de l'origine absolue",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/10E9CF1.PDF",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h30-510",
-   "titleAr": "استخراج بعد القطر ونصف الفضلة",
-   "titleFr": "Le calcul de la distance du diamètre [orthogonal] et de la demi-équation (niṣf al-faḍla)",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/1163631.PDF",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h30-511",
-   "titleAr": "استخراج حصتي الغروب والشروق",
-   "titleFr": "Le calcul des parts du coucher (maġrib) et du lever (šurūq)",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/125F611.PDF",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h30-512",
-   "titleAr": "أنشطة لاستثمار التعلمات ودعمها {من الدرس 8 إلى 12}",
-   "titleFr": "Activités de valorisation et de consolidation des acquis {leçons 8 à 12}",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/138121.PDF",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h30-513",
-   "titleAr": "الدائر وفضله من الارتفاع",
-   "titleFr": "Le cercle de hauteur et son utilité",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/14AE481.PDF",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h30-514",
-   "titleAr": "استخراج حصتي الظهر الأول الظهر الثاني",
-   "titleFr": "Le calcul des parts du premier et du second ẓuhr",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/1525D51.PDF",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h30-515",
-   "titleAr": "استخراج حصة العصر الأول",
-   "titleFr": "Le calcul de la part du premier ʿaṣr",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/16BE931.PDF",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h30-516",
-   "titleAr": "استخراج حصة العصر الثاني",
-   "titleFr": "Le calcul de la part du second ʿaṣr",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/17FFA01.PDF",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h30-517",
-   "titleAr": "استخراج حصة العشاء",
-   "titleFr": "Le calcul de la part de la prière du ʿišāʾ",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/1858F61.PDF",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h30-518",
-   "titleAr": "استخراج حصة الفجر",
-   "titleFr": "Le calcul de la part de l'aube (faǧr)",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/19A0A01.PDF",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h30-519",
-   "titleAr": "أنشطة لاستثمار التعلمات ودعمها {من الدرس 14 إلى 19}",
-   "titleFr": "Activités de valorisation et de consolidation des acquis {leçons 14 à 19}",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/201411.PDF",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h30-520",
-   "titleAr": "سعة المشرق والمغرب والارتفاع الذي لا سمت له",
-   "titleFr": "L'amplitude [de lever] orientale et occidentale, et la hauteur sans azimut",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/2179E01.PDF",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h30-521",
-   "titleAr": "حصة السمت للارتفاع المفروض وتعديله وسمت الارتفاع",
-   "titleFr": "L'azimut pour une hauteur donnée, son ajustement et l'azimut de la hauteur",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/22596C1.PDF",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h30-522",
-   "titleAr": "فضل دائر الارتفاع اذي لا سمت له والجهات الأربع",
-   "titleFr": "La vertu d'un cercle de hauteur sans zénith et quatre directions",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/234EC11.PDF",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h30-523",
-   "titleAr": "معرفة سمت مكة المشرفة",
-   "titleFr": "La détermination de l'azimut de la Mecque honorée",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/24FFAF1.PDF",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h30-524",
-   "titleAr": "أنشطة لاستثمار التعلمات ودعمها {من الدرس 21 إلى 24}",
-   "titleFr": "Activités de valorisation et de consolidation des acquis {leçons 21 à 24}",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/252121.PDF",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h30-525",
-   "titleAr": "متن العمدة في التوقيت",
-   "titleFr": "Le mathn al-ʿUmda fī al-tawqīt (poème du calcul des heures)",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/ED101.PDF",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h30-526",
-   "titleAr": "كشاف المصطلحات الفلكية والميقاتية",
-   "titleFr": "Lexique des termes d'astronomie et de calcul des temps (mīqāt)",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/248E1.PDF",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h30-527",
-   "titleAr": "تراجم الأعلام",
-   "titleFr": "Notices biographiques des savants",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/F3211.PDF",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h30-528",
-   "titleAr": "فهرس المصادر والمراجع",
-   "titleFr": "Index des sources et références",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/C5DD1.PDF",
-   "pdfOnly": true
-  }
- ]
+  "lessons": [
+    {
+      "docId": "pdf-mut23h30-500",
+      "titleAr": "طرق علم التوقيت",
+      "titleFr": "Les méthodes de la science du calcul des temps (tawqīt)",
+      "html": "",
+      "htmlFr": "<h1>Les méthodes de la science du calcul des temps (tawqīt)</h1>\n<dl class=\"lesson-meta\">\n<dt><em>Manẓūma</em> source</dt>\n<dd><em>ʿUmdat ahl ath-thabt</em> fī ʿilm al-awqāt wa-samt al-bayt — « L'Appui des gens de la constance dans la science des horaires et de l'azimut de la Kaʿba » —, la <em>manẓūma</em> didactique de l'astronome <em>Muḥammad</em> <span dir=\"rtl\" lang=\"ar\">(مُحَمَّدٌ)</span> al-ʿ<em>Ilmī</em>, glossée par son propre commentaire, <em>Ḥall al-ʿuqda ʿan maqāṣid al-ʿumda</em> — « La Résolution du nœud sur les desseins de l'Appui ». Le livre d'école pose ici les fondements de toute l'année : le <em>ḥukm</em> de la science des horaires, la hiérarchie de ses méthodes, et la place du <em>lūghārītum</em> — le logarithme — au sommet de leurs instruments.</dd>\n<dt>Niveau</dt>\n<dd>Deuxième année du cycle secondaire traditionnel (at-taʿlīm ath-thānawī al-ʿatīq) — l'ouvrage officiel du ministère des Habous et des Affaires islamiques, « livre de l'élève et de l'élève », approuvé par la commission des programmes et des manuels du Conseil supérieur de l'éducation, de la formation et de la recherche scientifique.</dd>\n<dt>Position dans l'imprimé</dt>\n<dd>La première leçon du livre selon son فهرس المحتويات (p. 219) : « طرق علم التوقيت — 12 », entre la table de répartition hebdomadaire (p. 10-11) et la deuxième leçon qui ouvre à la p. 19. La leçon occupe donc les pages 12 à 18 de l'imprimé ; c'est la pierre d'angle du programme — les méthodes de la science du calcul des temps avant tout calcul.</dd>\n</dl>\n<p class=\"lesson-badge\">Leçon 1 / 29</p>\n<p>La première leçon du livre ouvre l'année de <em>tawqīt</em> par son en-tête — « les méthodes de la science du calcul des temps » — et par trois objectifs tenus dans le médaillon d'ouverture : connaître le <em>ḥukm</em> de l'apprentissage des horaires et de l'azimut de la Kaʿba et ses méthodes ; distinguer ces méthodes les unes des autres ; et saisir l'importance du logarithme et ses bienfaits. Le programme de l'année entière est déjà plié dans ces trois lignes : un jugement de la <em>charīʿa</em>, une hiérarchie de méthodes, un instrument qui les couronne.</p>\n<h2>Le seuil du préambule (<em>at-tamhīd</em>)</h2>\n<p>Le préambule pose la question au seuil du cours : la connaissance des données astronomiques qui mènent à la science des horaires et de l'azimut de la Kaʿba a un <em>ḥukm</em> <em>charaʿī</em>, et des méthodes variées dont les auteurs ont traité chaque voie pour soi, en visant la vérification et la certitude par le logarithme. Quel est donc le <em>ḥukm</em> <em>charaʿī</em> de la science des horaires et de l'azimut de la Kaʿba ? Quelles sont ses méthodes ? Et quelles sont ses propriétés et ses bienfaits ? Trois questions, un programme : la leçon entière n'est que la réponse déployée.</p>\n<h2>Le matn</h2>\n<p>Le matn de la leçon est l'ouverture de la <em>manẓūma</em> elle-même : <em>Muḥammad</em> al-ʿ<em>Ilmī</em> — que Dieu lui fasse miséricorde — y loue Dieu, bénit le Prophète, puis déclare l'obligation de la science des horaires et nomme sa meilleure voie. Six bayts d'ouverture, posés ici à la ligne :</p>\n<table dir=\"ltr\" class=\"matn-table\">\n<tbody>\n<tr>\n<td>ʿalā hibātin fuq[?] ḥādil-ʿad[?] [?]</td>\n<td></td>\n<td><em>ḥamdā</em> <em>limustaḥiqqi</em> <em>kulli</em> <em>ḥamdin</em></td>\n</tr>\n<tr>\n<td>ʿalā n-nabiyyi wa-man ilayhi yunsabi</td>\n<td></td>\n<td>thumma ṣ-ṣalātu wa-s-salāmu ṭ-ṭayyibu</td>\n</tr>\n<tr>\n<td>ʿaynan wa-kawnuhu kifāyatan awjabu</td>\n<td></td>\n<td>wa-baʿdu fa-l-ʿilmu bil-awqāti wājibun</td>\n</tr>\n<tr>\n<td>l-lūghārītumu fa-udh min qudri bihā</td>\n<td></td>\n<td>wa-lahu ṭarīqun inna min afriḍihā</td>\n</tr>\n<tr>\n<td>min naẓminā dhil-awji l-ʿadīdati</td>\n<td></td>\n<td>fa-hāka fīhi jamālan mufīdan</td>\n</tr>\n<tr>\n<td>fī ʿilmi l-awqāti wa-samti l-bayti</td>\n<td></td>\n<td>sammaytuhā ʿumdata ahli th-thabti</td>\n</tr>\n</tbody>\n</table>\n<p>« Louange à Celui qui mérite toute louange, sur les dons… [?] ; ensuite la prière et le salut purs sur le Prophète et sur celui qui remonte vers lui. Puis : la science des horaires est obligatoire — à titre individuel, et son caractère de charge commune la rend plus obligatoire encore. Elle a une voie — et la meilleure de ses voies est le logarithme ; par lui qui l'atteint obtient [le succès]. Prends-y des bénéfices utiles, de notre poème aux multiples facettes ; je l'ai nommée ʿUmdat ahl ath-thabat, dans la science des horaires et de l'azimut de la Kaʿba. » Le premier hémistiche du premier bayt demeure à l'indétermination graphique malgré les relectures à haute résolution de ses deux instances imprimées (p. 12 et p. 205) — la réserve est consignée au travail ; le reste du poème est tenu lettre à lettre des re-citations normales du livre lui-même.</p>\n<h2>La compréhension (al-fahm) — le commentaire (ach-charḥ)</h2>\n<p>Le livre ouvre son commentaire par deux gloses de mots de la <em>manẓūma</em> : « <span dir=\"rtl\" lang=\"ar\">قَرَّ بِهَا</span> — sa pupille s'y est établie : c'est une <em>kināya</em>, une allusion sur le succès et la conquête de ce qu'on vise » ; et « <span dir=\"rtl\" lang=\"ar\">عُمْدَةُ أَهْلِ الثَّبْتِ</span> — l'Appui des gens de la constance : ce sur quoi s'appuient les gens du <em>thabt</em> et des <em>albāb</em>, les preuves et les maître sans hâte ». Le titre même de la <em>manẓūma</em> se charge ainsi de sens : un appui, ce qui porte celui qui veut s'établir sans précipitation.</p>\n<h3>L'extraction des contenus (<em>istikhlāṣ al-maḍāmīn</em>)</h3>\n<ul>\n<li>1. Par quoi le <em>nāẓim</em> a-t-il ouvert sa <em>manẓūma</em> ? Et à quoi cela renvoie-t-il ?</li>\n<li>2. J'extrais du <em>naẓm</em> le <em>ḥukm</em> de la science des horaires et de l'azimut de la Kaʿba.</li>\n<li>3. Je détermine les méthodes les plus proches de la science du <em>tawqīt</em>.</li>\n</ul>\n<h2>L'analyse (<em>at-taḥlīl</em>)</h2>\n<p>« Ce cours comprend ce qui suit », pose le livre, et déploie trois moments : le <em>ḥukm</em> de la science, ses méthodes, le logarithme.</p>\n<h3>Un — Le <em>ḥukm</em> de la science des horaires et de l'azimut de la Kaʿba</h3>\n<p>« Après avoir ouvert son <em>naẓm</em> nommé ʿUmdat ahl ath-thabat fī ʿilmi l-awqāti wa-samti l-bayt par la louange de Dieu — que Sa grandeur et Sa grâce soient élevées — et la prière et le salut sur Son noble Prophète et ceux qui se rattachent à sa religion droite », le <em>nāẓim</em> a déroulé « le <em>ḥukm</em> <em>charaʿī</em> de la science des horaires et de l'azimut de la Kaʿba, en montrant que la connaissance des règles et des méthodes qui mènent à connaître les horaires des prières prescrites est obligatoire à titre d'obligation individuelle sur chaque astreint ; car Dieu — le Très-Haut — lui a prescrit dans chaque jour et chaque nuit cinq prières, et donné à chaque prière un horaire déterminé qui conditionne son obligation, de sorte qu'il est obligé de rechercher la connaissance de ce qui y mène. En cela a suivi l'auteur de <em>al-Madkhal</em>, qui a dit que c'est là le <em>madhhab</em> de l'Imam Mālik — que Dieu lui fasse miséricorde. » Et c'est le sens de la parole du <em>nāẓim</em> — que l'imprimé re-cite au fil du commentaire, amputant l'hémistiche hors commentaire par des points : « ensuite, la science des horaires est obligatoire — à titre individuel… » ; puis, seconde re-citation symétrique : « … et le fait qu'elle soit une charge commune la rend plus obligatoire encore ».</p>\n<p>« Avant cela : la connaissance de cela est en réalité une <em>kifāya</em>, et c'est là le correct », poursuit le commentaire, « pour la parole d'al-Ḥaṭṭāb — que Dieu lui fasse miséricorde : “c'est le requis qui rend permise la délégation dans les horaires, comme l'ont explicitement déclaré plus d'un”. Et vers cela pointe le <em>nāẓim</em> par sa parole re-citée : “… et le fait qu'elle soit une charge commune la rend plus obligatoire encore”. » Le lieu du désaccord, précise encore le livre, est celui qui demeure en résidence — car il dispose de l'éminent capable de la délégation ; quant à celui que le voyage atteint sans que soit avec lui celui dont la délégation est permise, l'équitable et le connaisseur, « le désaccord mentionné ne le concerne pas : le voyage lui est plutôt interdit quand il mène à sortir la prière de son horaire ou à la poser avant son horaire, même avec un doute, et cela ne suffit pas. L'Imam al-Khalīl — que Dieu lui fasse miséricorde — a dit : “s'il doute de l'entrée de l'horaire, cela ne suffit pas, même si elle s'y est posée”. » Quant au <em>ḥukm</em> de la connaissance de l'azimut de la Qibla ou de sa direction : « c'est l'obligation d'exercer l'effort (<em>ijtihād</em>) pour le rechercher auprès de chacun, et la délégation n'y est pas permise excepté pour celui qui est incapable d'apprendre les méthodes qui y mènent ».</p>\n<h3>Deux — Les méthodes de la science des horaires et de l'azimut de la Qibla</h3>\n<p>« Pour connaître les horaires des prières et l'azimut de la Qibla honorée, les méthodes sont nombreuses et les modes variés : parmi elles, ce qui tient du rapprochement ; parmi elles, ce qui donne la vérification et la certitude. » Le livre en fait un double registre, puis un arbre récapitulatif.</p>\n<h4>Les méthodes qui donnent le rapprochement (<em>at-taqrīb</em>)</h4>\n<p>« Ce sont celles auxquelles l'<em>iḥtiyāṭ</em> et le soin font obligation ; tel est le travail par les instruments : le <em>rubʿ</em> universel (<em>al-majīb</em>), l'astrolabe et ce qui leur ressemble parmi les <em>ruwmayyāt</em>, et le <em>miẓwāl</em> — car l'instrument, même au sommet de son exactitude, n'est jamais vide de rapprochement ; ils diffèrent en qualité et en précision, et le rapprochement diminue et s'accroît selon cela. »</p>\n<h4>Les méthodes qui donnent la vérification et la certitude (<em>at-taḥqīq wa-l-qaṭʿ</em>)</h4>\n<p>« Ce sont les méthodes et les travaux de calcul qui aboutissent à trois espèces. »</p>\n<p>« <em>a</em> — Le calcul ouvert (<em>al-maftūḥ</em>) : c'est le calcul de la poussière (<em>ḥisāb al-ghubār</em>) ; et comme les travaux miqātologiques sont tous des fractions — car ils ne sont jamais vides de degrés, de minutes et de secondes, et ils exigent multiplication, division ou extraction de racine, ce qui est suspendu à leur développement — suivre cette voie est long. »</p>\n<p>« <em>b</em> — Le calcul sexagésimal de proportion (<em>ḥisāb an-nisba as-sittīniyya</em>) : c'est le calcul propre aux degrés, à leurs montées et à leurs descentes ; il est moins long, plus facile que le premier et plus proche, car les fractions s'y dispensent du développement. »</p>\n<p>« <em>c</em> — Le calcul des tables logarithmiques : c'est le plus important des méthodes de calcul, le meilleur d'entre elles et le plus rapproché de ce qui précède ; car l'œuvre de la multiplication s'y change en addition, la division en soustraction et l'extraction de racine en bisection. » C'est pourquoi le <em>nāẓim</em> a dit — que Dieu lui fasse miséricorde : « elle a une voie — et la meilleure de ses voies est le logarithme ; par lui qui l'atteint obtient [le succès] » — et le commentaire déroule : « <span dir=\"rtl\" lang=\"ar\">فَاذْ مِنْ قَدْرِ بِهَا</span> : c'est-à-dire qu'a obtenu le succès le bienheureux qui a su maîtriser la connaissance des méthodes de la science des horaires et de l'azimut de la Kaʿba toutes, ou spécialement la voie du logarithme. » Et <em>Muḥammad</em> al-ʿ<em>Ilmī</em> — que Dieu lui fasse miséricorde — a dit dans le <em>Ḥall al-ʿuqda ʿan maqāṣid al-ʿumda</em> : « Et le premier est plus digne encore » <span dir=\"rtl\" lang=\"ar\">(وَالْأَوْلُ أَوْلَى)</span>.</p>\n<p>L'arbre récapitulatif du livre ferme le double registre — un bandeau-titre, deux branches, trois verdicts :</p>\n<table class=\"matn-table\" dir=\"ltr\">\n<tbody>\n<tr>\n<td colspan=\"2\" style=\"text-align:center;\"><strong>Les méthodes de la science des horaires et de l'azimut de la Qibla</strong></td>\n</tr>\n<tr>\n<td><strong>Sur le rapprochement</strong></td>\n<td><strong>Sur la vérification et la précision</strong></td>\n</tr>\n<tr>\n<td>le travail par l'astrolabe<br>le travail par le <em>miẓwāl</em><br>le travail par les <em>ruwmayyāt</em><br>le travail par le <em>rubʿ</em> universel</td>\n<td>les règles de calcul — la proportion sexagésimale<br>les règles des tables logarithmiques<br>les travaux de calcul par le <em>ghubār</em></td>\n</tr>\n<tr>\n<td></td>\n<td>« plus facile et plus proche »<br>« plus ingénieux et plus rapide »<br>« long et pénible »</td>\n</tr>\n</tbody>\n</table>\n<p>[L'imprimé titre la branche des tables « <span dir=\"rtl\" lang=\"ar\">الأَنْسَابِ اللُّوْغَارِيْتِمِيَّةِ</span> » — particularité orthographique de l'ouvrage pour le mot attendu des tables <span dir=\"rtl\" lang=\"ar\">(الْجَدَاوِلِ)</span>, conservée sans restauration.]</p>\n<h3>Trois — Le logarithme (<em>al-lūghārītum</em>)</h3>\n<p>« 1. La définition du logarithme : le logarithme est l'instrument de calcul précis par lequel on est conduit aux fins miqātologiques et autres ; c'est la voie la plus proche avec la garantie de la vérification. »</p>\n<p>« 2. Son importance et ses bienfaits : l'importance et les bienfaits du logarithme resplendissent en ce qu'il est : »</p>\n<ul>\n<li>— le plus précis, le plus facile et le plus proche des méthodes de calcul disponibles ;</li>\n<li>— il donne la vérification, la précision et la certitude dans le calcul des résultats astronomiques et autres ;</li>\n<li>— il dispense l'élève de beaucoup de méthodes prolongées et le qualifie de se suffire à la charge des horaires ;</li>\n<li>— il aide à rapprocher les travaux de calcul complexes ;</li>\n<li>— il permet d'extraire les résultats astronomiques par une voie éprouvée, en une durée brève.</li>\n</ul>\n<p>« Pour cette importance et ces bienfaits qui distinguent le logarithme », le livre enchaîne, « l'astronome <em>Muḥammad</em> al-ʿ<em>Ilmī</em> en a versifié les joyaux dans son <em>arjūza</em>, et l'a rendue facile d'accès pour tout renouvelateur qui a voulu se parer d'elle » — deux bayts que l'imprimé pose de nouveau : « prends-y des bénéfices utiles, de notre poème aux multiples facettes ; je l'ai nommée ʿUmdat ahl ath-thabat, dans la science des horaires et de l'azimut de la Kaʿba » — et le commentaire déroule : « c'est-à-dire : prends, ô l'élève qui recherche dans la science des horaires, par la voie la plus proche d'entre elles, la plus précise et la plus facile — qui est la voie des tables logarithmiques — des bénéfices utiles pour son lecteur désireux de comprendre ses significations ; “de notre poème aux multiples facettes” : prends son contenu, du contenu de notre poème aux multiples facettes, dans beaucoup de chapitres ; “je l'ai nommée ʿUmdat ahl ath-thabat dans la science des horaires et de l'azimut de la Kaʿba” : c'est-à-dire qu'elle est ce sur quoi s'appuient les gens du <em>thabt</em> et de la vérification — et il y a là l'indication que ce <em>naẓm</em> doit être l'appui de celui qui affermit sa part dans cette science, et cela s'accompagne de ce qu'il faut faire précéder des sciences du calcul et des questions élémentaires. »</p>\n<h2>L'évaluation (<em>at-taqwīm</em>)</h2>\n<ol>\n<li>1. Je détermine le <em>ḥukm</em> de la science des horaires et de l'azimut de la Kaʿba.</li>\n<li>2. J'indique les méthodes de la science du <em>tawqīt</em> fondées sur la vérification et la précision.</li>\n<li>3. Je connais le logarithme et je détermine son importance et ses bienfaits.</li>\n</ol>\n<h2>L'exploitation (<em>al-istithmār</em>)</h2>\n<p>« Le miqātologue <em>Muḥammad</em> ar-R<em>amšānī</em> dit : “Sache que la proportion géométrique est composée de quatre nombres, la proportion du premier d'entre eux au deuxième étant comme la proportion du troisième au quatrième — tu dis : la proportion des deux au six est comme la proportion des trois aux neuf, ainsi : <span dir=\"rtl\" lang=\"ar\">٢ – ٦ : ٣ – ٩</span> ; les deux sont le premier, le six le deuxième, les trois le troisième et les neuf le quatrième. Quand nous ne connaissons pas le quatrième, nous multiplions les trois par le six et divisons par les deux : sort le quatrième, et c'est les neuf ; quand nous ne connaissons pas le troisième, nous multiplions les deux par les neuf et divisons par le six : sort le troisième, et c'est les trois ; quand nous ne connaissons pas le deuxième, nous multiplions le premier par le quatrième et divisons par le troisième : sort le deuxième ; et quand nous ne connaissons pas le premier, nous multiplions le deuxième par le troisième et divisons par le quatrième : sort le premier. (…) Il faut s'exercer à cette proportion sérieusement, car ses bienfaits sont grands et très importants, et le discours s'y étend : elle est le fondement de la géométrie et du <em>tawqīt</em>, et elle est le pôle de la science des successions.” — <em>Tadhkirat al-muwaqqitīn</em>, p. 11. »</p>\n<h2>La préparation (<em>al-iʿdād al-qablī</em>)</h2>\n<p>Je lis le texte et je réponds à ce qui suit :</p>\n<ol>\n<li>1. J'indique, à partir du texte, les bienfaits de la connaissance de la proportion géométrique.</li>\n<li>2. J'extrais la règle à laquelle le texte a fait allusion.</li>\n<li>3. Sur la base de cette règle, j'extrais l'inconnu dans les proportions suivantes :</li>\n</ol>\n<p><span dir=\"rtl\" lang=\"ar\">أ - 3 - 8 - مَجْهُول - 24</span>. — <span dir=\"rtl\" lang=\"ar\">ب - مَجْهُول - 6 - 12 - 36</span>. — <span dir=\"rtl\" lang=\"ar\">ج - 6 - 12 - 15 - مَجْهُول</span>.</p>\n<p>Je mémorise le matn du cours qui vient, puis j'accomplis ce qui suit — l'imprimé répète son bandeau au saut de page :</p>\n<ol>\n<li>1. Où sont les étapes de l'opération d'extraction de racine dans les travaux de calcul liés aux tables logarithmiques ?</li>\n<li>2. J'extrais du matn ce à quoi multiplication et division aboutissent dans le calcul du logarithme.</li>\n</ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/1E0581.PDF",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h30-501",
+      "titleAr": "الأعمال الحسابية في الأنساب اللوغاريتمية",
+      "titleFr": "Les opérations arithmétiques sur les tables logarithmiques",
+      "html": "",
+      "htmlFr": "",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/237C61.PDF",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h30-502",
+      "titleAr": "كيفية التعامل مع اللوغاريتم",
+      "titleFr": "L'usage des logarithmes",
+      "html": "",
+      "htmlFr": "",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/3450E1.PDF",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h30-503",
+      "titleAr": "العدد البياني وقاعدة التصرف فيه",
+      "titleFr": "Le nombre exprimé en toutes lettres (ʿadad bayānī) et la règle de son usage",
+      "html": "",
+      "htmlFr": "",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/46CC51.PDF",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h30-504",
+      "titleAr": "معرفة الجيب المبسوط والمنكوس من القوس وعكسه",
+      "titleFr": "Le sinus direct (mabsūṭ) et inversé (mankūs) d'un arc, et sa réciproque",
+      "html": "",
+      "htmlFr": "",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/58B491.PDF",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h30-505",
+      "titleAr": "معرفة الظل المبسوط والمنكوس من القوس وعكسه",
+      "titleFr": "L'ombre (tangente) directe et inversée d'un arc, et sa réciproque",
+      "html": "",
+      "htmlFr": "",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/682AB1.PDF",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h30-506",
+      "titleAr": "أنشطة لاستثمار التعلمات ودعمها {من الدرس 1 إلى 6}",
+      "titleFr": "Activités de valorisation et de consolidation des acquis {leçons 1 à 6}",
+      "html": "",
+      "htmlFr": "",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/7161.PDF",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h30-507",
+      "titleAr": "استخراج درجة الشمس وبعدها عن أقرب الاعتدالين",
+      "titleFr": "Le calcul du degré du soleil et de sa distance à l'équinoxe le plus proche",
+      "html": "",
+      "htmlFr": "",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/8A6FE1.PDF",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h30-508",
+      "titleAr": "استخراج الميل الجزئي للشمس ومعرفة عرض البلد وطوله",
+      "titleFr": "Le calcul de la déclinaison partielle du soleil et la détermination de la latitude et de la longitude du lieu",
+      "html": "",
+      "htmlFr": "",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/922CA1.PDF",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h30-509",
+      "titleAr": "استخراج الغاية والأصل المطلق",
+      "titleFr": "Le calcul de l'apogée (ġāya) et de l'origine absolue",
+      "html": "",
+      "htmlFr": "",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/10E9CF1.PDF",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h30-510",
+      "titleAr": "استخراج بعد القطر ونصف الفضلة",
+      "titleFr": "Le calcul de la distance du diamètre [orthogonal] et de la demi-équation (niṣf al-faḍla)",
+      "html": "",
+      "htmlFr": "",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/1163631.PDF",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h30-511",
+      "titleAr": "استخراج حصتي الغروب والشروق",
+      "titleFr": "Le calcul des parts du coucher (maġrib) et du lever (šurūq)",
+      "html": "",
+      "htmlFr": "",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/125F611.PDF",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h30-512",
+      "titleAr": "أنشطة لاستثمار التعلمات ودعمها {من الدرس 8 إلى 12}",
+      "titleFr": "Activités de valorisation et de consolidation des acquis {leçons 8 à 12}",
+      "html": "",
+      "htmlFr": "",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/138121.PDF",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h30-513",
+      "titleAr": "الدائر وفضله من الارتفاع",
+      "titleFr": "Le cercle de hauteur et son utilité",
+      "html": "",
+      "htmlFr": "",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/14AE481.PDF",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h30-514",
+      "titleAr": "استخراج حصتي الظهر الأول الظهر الثاني",
+      "titleFr": "Le calcul des parts du premier et du second ẓuhr",
+      "html": "",
+      "htmlFr": "",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/1525D51.PDF",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h30-515",
+      "titleAr": "استخراج حصة العصر الأول",
+      "titleFr": "Le calcul de la part du premier ʿaṣr",
+      "html": "",
+      "htmlFr": "",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/16BE931.PDF",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h30-516",
+      "titleAr": "استخراج حصة العصر الثاني",
+      "titleFr": "Le calcul de la part du second ʿaṣr",
+      "html": "",
+      "htmlFr": "",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/17FFA01.PDF",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h30-517",
+      "titleAr": "استخراج حصة العشاء",
+      "titleFr": "Le calcul de la part de la prière du ʿišāʾ",
+      "html": "",
+      "htmlFr": "",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/1858F61.PDF",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h30-518",
+      "titleAr": "استخراج حصة الفجر",
+      "titleFr": "Le calcul de la part de l'aube (faǧr)",
+      "html": "",
+      "htmlFr": "",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/19A0A01.PDF",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h30-519",
+      "titleAr": "أنشطة لاستثمار التعلمات ودعمها {من الدرس 14 إلى 19}",
+      "titleFr": "Activités de valorisation et de consolidation des acquis {leçons 14 à 19}",
+      "html": "",
+      "htmlFr": "",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/201411.PDF",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h30-520",
+      "titleAr": "سعة المشرق والمغرب والارتفاع الذي لا سمت له",
+      "titleFr": "L'amplitude [de lever] orientale et occidentale, et la hauteur sans azimut",
+      "html": "",
+      "htmlFr": "",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/2179E01.PDF",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h30-521",
+      "titleAr": "حصة السمت للارتفاع المفروض وتعديله وسمت الارتفاع",
+      "titleFr": "L'azimut pour une hauteur donnée, son ajustement et l'azimut de la hauteur",
+      "html": "",
+      "htmlFr": "",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/22596C1.PDF",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h30-522",
+      "titleAr": "فضل دائر الارتفاع اذي لا سمت له والجهات الأربع",
+      "titleFr": "La vertu d'un cercle de hauteur sans zénith et quatre directions",
+      "html": "",
+      "htmlFr": "",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/234EC11.PDF",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h30-523",
+      "titleAr": "معرفة سمت مكة المشرفة",
+      "titleFr": "La détermination de l'azimut de la Mecque honorée",
+      "html": "",
+      "htmlFr": "",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/24FFAF1.PDF",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h30-524",
+      "titleAr": "أنشطة لاستثمار التعلمات ودعمها {من الدرس 21 إلى 24}",
+      "titleFr": "Activités de valorisation et de consolidation des acquis {leçons 21 à 24}",
+      "html": "",
+      "htmlFr": "",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/252121.PDF",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h30-525",
+      "titleAr": "متن العمدة في التوقيت",
+      "titleFr": "Le mathn al-ʿUmda fī al-tawqīt (poème du calcul des heures)",
+      "html": "",
+      "htmlFr": "",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/ED101.PDF",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h30-526",
+      "titleAr": "كشاف المصطلحات الفلكية والميقاتية",
+      "titleFr": "Lexique des termes d'astronomie et de calcul des temps (mīqāt)",
+      "html": "",
+      "htmlFr": "",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/248E1.PDF",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h30-527",
+      "titleAr": "تراجم الأعلام",
+      "titleFr": "Notices biographiques des savants",
+      "html": "",
+      "htmlFr": "",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/F3211.PDF",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h30-528",
+      "titleAr": "فهرس المصادر والمراجع",
+      "titleFr": "Index des sources et références",
+      "html": "",
+      "htmlFr": "",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التوقيت-الثانية-ثانوي/C5DD1.PDF",
+      "pdfOnly": true
+    }
+  ]
 }
