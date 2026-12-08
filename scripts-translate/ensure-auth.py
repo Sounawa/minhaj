@@ -17,6 +17,9 @@ import sys
 
 HOME = "/home/z/my-project"
 AUTH = f"{HOME}/.auth/gh-token"
+# R797 (08-12) : le dépôt vit désormais à /home/z/my-project/minhaj (recyclage) ;
+# le token reste au chemin documenté, hors de l'arbre tracked du dépôt.
+REPO = f"{HOME}/minhaj"
 URL_BASE = "https://github.com/Sounawa/minhaj.git"
 
 
@@ -37,12 +40,12 @@ def main() -> None:
             return
         url = f"https://{tok}@github.com/Sounawa/minhaj.git"
         cur = subprocess.run(["git", "config", "--get", "remote.origin.url"],
-                             cwd=HOME, capture_output=True, text=True).stdout.strip()
+                             cwd=REPO, capture_output=True, text=True).stdout.strip()
         if cur == url:
             print("AUTH : remote déjà authentifié.")
             return
         subprocess.run(["git", "remote", "set-url", "origin", url],
-                       cwd=HOME, check=True, capture_output=True)
+                       cwd=REPO, check=True, capture_output=True)
         print("AUTH : remote origin authentifié (token jamais affiché).")
     except Exception as exc:  # noqa: BLE001 — ne jamais casser une passe pour l'auth
         print(f"AUTH : échec non bloquant ({type(exc).__name__}).")
