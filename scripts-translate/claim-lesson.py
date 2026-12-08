@@ -31,7 +31,7 @@ import os
 import sys
 import time
 
-HOME = "/home/z/my-project"
+HOME = "/home/z/my-project/minhaj"
 CLAIMS = f"{HOME}/tr-tmp/claims"
 EXPIRY = 50 * 60  # secondes
 
@@ -58,6 +58,12 @@ BOOKS = {
     "hadith-3es": {"registry": "hadith-3es.json",
                    "doc_prefix": "pdf-mut23h2x-", "claim_prefix": "hadith3-",
                    "numeric": False},
+    # extension v4 R797 : taqtit-tanawi-2 — docIds pdf-mut23h30-500..528
+    # (livre 2 secondaire : calcul des temps / tawqīt, PDF taqtit-2-thanawi.pdf
+    # 220 p., registre pré-mappé 29 entrées) ; slot = docId COMPLET.
+    "taqtit-tanawi-2": {"registry": "taqtit-tanawi-2.json",
+                        "doc_prefix": "pdf-mut23h30-", "claim_prefix": "taqtit2-",
+                        "numeric": False},
 }
 DEFAULT_BOOK = "tafsir-5ep"
 
