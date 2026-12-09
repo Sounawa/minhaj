@@ -32,3 +32,8 @@ tsconfig.json
 recherche-index.js
 tessdata/
 scripts-translate/tessdata/
+# R812-suite — scans de travail hors dépôt (checkout Pages < 1 Go) :
+# les scans restent dans le worktree local pour les recoupements VLM/confrontation,
+# mais ne sont plus poussés : content/textbooks-src faisait passer le checkout à ~1,4 Go
+# et le déploiement GitHub Pages expirait en syncing_files.
+content/textbooks-src/
