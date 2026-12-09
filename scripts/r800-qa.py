@@ -20,8 +20,9 @@ rep = []
 def w(line):
     rep.append(line); print(line)
 
+BOOKS = ("fikr-islami-tanawi-1", "tajwid-3es", "fikr-islami-tanawi-2", "qiraat-tanawi-2")
 results = {}
-for slug in ("fikr-islami-tanawi-1", "tajwid-3es"):
+for slug in BOOKS:
     path = f"{REPO}/content/books/{slug}.json"
     d = json.load(io.open(path, encoding="utf-8"))
     n_ok, n_fail, fails = 0, 0, []
@@ -56,8 +57,8 @@ for slug in ("fikr-islami-tanawi-1", "tajwid-3es"):
         if len(fr) < 600: probs.append(f"trop court ({len(fr)})")
         if "faut retenir" not in fr: probs.append("pas de rubrique retenir")
         if fr.count("«") != fr.count("»"): probs.append("guillemets désappariés")
-        if slug == "fikr-islami-tanawi-1" and "A REMPLACER" not in ar: probs.append("pas de marker")
-        if slug == "tajwid-3es" and "A REMPLACER" not in ar: probs.append("pas de marker")
+        if slug in ("fikr-islami-tanawi-1", "tajwid-3es", "fikr-islami-tanawi-2", "qiraat-tanawi-2") and "A REMPLACER" not in ar:
+            probs.append("pas de marker")
         if probs:
             fails.append((doc, "sondes: " + ", ".join(probs)))
         x["htmlFr"] = fr
@@ -70,7 +71,7 @@ for slug, (ok, nf, fl) in results.items():
         w(f"  FAIL {doc}: {msg}")
 
 n_slots = {}
-for slug in ("fikr-islami-tanawi-1", "tajwid-3es"):
+for slug in BOOKS:
     d = json.load(io.open(f"{REPO}/content/books/{slug}.json", encoding="utf-8"))
     n_slots[slug] = sum(1 for x in d["lessons"] if len(x.get("htmlFr", "") or "") > 200)
 w(f"poses finales: {n_slots}")

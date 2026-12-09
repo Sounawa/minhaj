@@ -1,271 +1,271 @@
 {
- "id": "fikr-islami-tanawi-2",
- "subject": "fikr-islami",
- "level": "tanawi-2",
- "subjectAr": "الفكر-الإسلامي",
- "levelAr": "الفكر-الإسلامي-الفلسفة-الإسلامية-الثانوي-الثاني",
- "titleAr": "الفكر الإسلامي: الفلسفة الإسلامية",
- "titleFr": "Pensée islamique — la philosophie musulmane",
- "pdfUrl": null,
- "intro": {
-  "docId": "22181",
-  "titleAr": "الفكر الإسلامي الفلسفة الإسلامية للسنة الثانية من التعليم الثانوي العتيق",
-  "titleFr": "Présentation du manuel",
-  "html": "<h1> مادة الفكر الإسلامي (الفلسفة الإسلامية) للسنة الثانية من التعليم الثانوي العتيق</h1>\n <dl>\n <dt></dt>\n <dd>\n الإثنين 16 مارس 2026\n </dd>\n </dl>\n <p></p>\n <p>الحمد لله رب العالمين، والصلاة والسلام على خاتم الأنبياء والمرسلين، وعلى آله وأصحابه أجمعين.</p>\n <p>أبناءنا التلاميذ، بناتنا التلميذات: يسعدنا أن نضع بين أيديكم كتاب الفكر الإسلامي للسنة الثانية من التعليم الثانوي العتيق، الذي خصصناه لمحور الفلسفة الإسلامية وتناولنا من خلاله التعريف بنشأة الفلسفة الإسلامية وخصائصها وتطورها، والتعريف بأهم أعلامها، وقضاياها التي تعد نتاج تفاعل الفلاسفة المسلمين مع العلوم والمعارف التي اكتسبوها من مداومة النظر في القرآن الكريم والسنة النبوية الشريفة، واغترافهم من معينهما، ومن النظر في ملكوت الله تعالى، ومن الاستفادة من التراث الإنساني، فنتجت عن ذلك فلسفة إسلامية استمدت من نصوص الوحي الداعية إلى التأمل والتفكر في الأنفس والآفاق، ومما أنتجه الاجتهاد الإنساني الراشد.</p>\n <p>فالحديث عن الفلسفة الإسلامية حديث عن نتاج تلاقي العلوم وتفاعلها في العقلية الإسلامية، انطلاقا من علوم الشرع وما يخدمها من العلوم الأخرى في البناء الحضاري، وصناعة الإنسان السوي المنتفع بما استوعبه من المعارف والعلوم، القادر على التفكير السليم، وامتلاك الميزان المستقيم، والحس النقدي القويم، المعتمد في بناء القيم والمثل العليا على منظومة القيم الإسلامية.</p>\n <p>وقد اعتمدنا في عرض مضامين الكتاب وبسط محتوياته نفس الخطوات المتبعة في منهج عرض مضامين العلوم الأخرى؛ حيث بدأنا كل درس بالإعلان عن أهدافه، ثم ثنينا بالتمهيد له بما يعرف به، ويشوق المتعلم إليه، ثم أثبتنا نصوص الانطلاق والبناء، وأردفناها بشرح ما لا بد منه من مفرداته وعباراته في سياقها، ثم استخلاص مضامينها، وأتبعنا ذلك بتحليل النصوص، وهي مرحلة مهمة في البناء المعرفي مع التعليل والتدليل والتوثيق، وحرصنا على إكساب المتعلم ملكة الحجاج وآليات الاستدلال ومسالك النظر على ما تم الاقتناع به من الأفكار والآراء والتطلعات والرؤى.</p>\n <p>وتتخلل ذلك أسئلة اختبارية وتوظيفية وتقويمية، ونصوص استثمارية لترسيخ محتوى الدرس، وختمنا الدرس بأسئلة تهدف إلى إنهاض همم المتعلمين للاستعداد للدرس الجديد، وأخذ ما يمكن من التصور عنه والإلمام بمحاوره العامة.</p>\n <p>والله من وراء القصد، وهو يهدي السبيل.</p>\n \n <ul>\n <li>المقدمة (ص5)</li>\n <li>كيف أستعمل كتابي (ص6)</li>\n <li>كفايات تدريس المادة (ص7)</li>\n <li>التوزيع الأسبوعي والدوري (ص8)</li>\n <li>1 .&nbsp;مفهوم الفلسفة الإسلامية وخصائصها (ص9)</li>\n <li>2 .&nbsp;أصول الفلسفة الإسلامية واستمدادها (ص14)</li>\n <li>3 .&nbsp;نشأة الفلسفة الإسلامية وتطورها (ص19)</li>\n <li>4 .&nbsp;مدارس الفلسفة الإسلامية (ص25)</li>\n <li>5 .&nbsp;أصالة الفلسفة الإسلامية وامتداداتها<strong> (ص31)</strong></li>\n <li>6 .&nbsp;العلاقة بين الحكمة والشريعة (ص36)</li>\n <li>7 .&nbsp;أبو يوسف الكندي (ص41)</li>\n <li>8 .&nbsp;أبو نصر الفارابي (ص46)</li>\n <li>9 .&nbsp;أبو علي ابن سينا (ص51)</li>\n <li>10 .&nbsp;أبو حامد الغزالي (ص56)</li>\n <li>11 .&nbsp;أبو الوليد ابن رشد الحفيد (ص61)</li>\n <li>12 .&nbsp;عبد الرحمن ابن خلدون (ص66)</li>\n <li>13 .&nbsp;أنشطة الدعم والتثبيت (ص72)</li>\n <li>14 .&nbsp;نظرية المعرفة في الفلسفة الإسلامية مفهومها وموضوعاتها (ص74)</li>\n <li>15 .&nbsp;نظرية المعرفة في الفلسفة الإسلامية: مصادرها وحدودها (ص79)</li>\n <li>16 .&nbsp;صفات الله تعالى في الفلسفة الإسلامية (ص84)</li>\n <li>17 .&nbsp;صفات الله سبحانه وتعالى في الفلسفة الإسلامية (الوجود) (ص89)</li>\n <li>18 .&nbsp;أفعال الله تعالى (ص94)</li>\n <li>19 .&nbsp;النفس والإنسان (ص99)</li>\n <li>20 .&nbsp;الحرية والمسؤولية (ص105)</li>\n <li>21 .&nbsp;القيم والأخلاق في الفلسفة الإسلامية (القيم الاجتماعية) (ص111)</li>\n <li>22 .&nbsp;القيم والأخلاق في الفلسفة الإسلامية (الفضيلة) (ص117)</li>\n <li>23 .&nbsp;القيم والأخلاق في الفلسفة الإسلامية (السعادة) (ص123)</li>\n <li>24 .&nbsp;أثر الفلسفة الإسلامية في الفكر الإنساني (ص128)</li>\n <li>25 .&nbsp;أنشطة الدعم والتثبيت (ص133)</li>\n <li>لائحة المصادر والمراجع (ص136)</li>\n <li>فهرس الموضوعات (ص142)",
-  "htmlFr": "<h1>Matière : Pensée islamique (la philosophie islamique) — 2ᵉ année de l’enseignement secondaire traditionnel</h1>\n<p>Manuel de la matière <em>al-Fikr al-islāmī : al-Falsafa al-islāmiyya</em> [« La pensée islamique : la philosophie islamique »], deuxième année de l’enseignement secondaire traditionnel.</p>\n<p>Louange à Dieu, Seigneur des mondes, et prière et salut sur le sceau des prophètes et des messagers, ainsi que sur sa famille et l’ensemble de ses compagnons.</p>\n<p>Nos fils les élèves, nos filles les écolières : c’est avec joie que nous plaçons entre vos mains le livre de la pensée islamique de la deuxième année de l’enseignement secondaire traditionnel. Nous l’avons consacré à l’axe de la philosophie islamique : nous y traitons de la définition de la naissance de la philosophie islamique, de ses caractéristiques et de son développement, de la présentation de ses principaux savants (aʿlām) et de ses questions, lesquelles sont le produit de l’interaction des philosophes musulmans avec les sciences et les connaissances qu’ils ont acquises par la contemplation assidue du Noble Coran et de la vénérable Sunna prophétique, en puisant à leur source, par la méditation sur la royauté (malakūt) de Dieu Très-Haut et par le profit tiré de l’héritage humain. Il en est résulté une philosophie islamique qui a puisé dans les textes de la révélation appelant à la contemplation et à la réflexion sur les âmes et les horizons (anfus, āfāq), et dans ce que l’effort humain avisé (iǧtihād) a produit.</p>\n<p>Parler de la philosophie islamique, c’est parler du produit de la rencontre des sciences et de leur interaction au sein de la mentalité islamique, à partir des sciences de la Loi et des autres sciences qui les servent dans l’édification de la civilisation, et de la formation de l’homme sain, qui tire profit des connaissances et des sciences assimilées, capable d’une pensée juste, en possession de la balance droite (al-mīzān al-mustaqīm) et d’un sens critique droit, et qui fonde la construction des valeurs et des idéaux supérieurs sur le système des valeurs islamiques.</p>\n<p>Pour l’exposé des contenus du livre et le déploiement de ses matières, nous avons suivi les mêmes étapes que la méthode de présentation des autres sciences : nous avons ouvert chaque leçon par l’annonce de ses objectifs, puis nous avons poursuivi par sa mise en route (tamhīd), qui la fait connaître et éveille l’intérêt de l’apprenant ; nous avons ensuite établi les textes de départ et de construction (nuṣūṣ al-inṭilāq wa-l-bināʾ), faits suivre de l’explication de leurs termes et expressions indispensables, pris dans leur contexte, puis du dégagement de leurs contenus ; nous avons prolongé par l’analyse des textes — étape importante de la construction du savoir, avec l’explicitation des causes (taʿlīl), l’établissement des preuves (tadlīl) et la documentation (tawthīq) — et nous nous sommes attachés à faire acquérir à l’apprenant la maîtrise de l’argumentation (malakat al-ḥiǧāǧ), les mécanismes de l’inférence (istidlāl) et les voies de l’examen (masālik al-naẓar) sur les idées, opinions, aspirations et visions dont il s’est convaincu.</p>\n<p>Le tout est entrecoupé de questions d’épreuve, d’application et d’évaluation, et de textes d’exploitation (istiẓmāriyya) qui consolident le contenu de la leçon ; nous avons clos celle-ci par des questions visant à éveiller l’élan des apprenants pour se préparer à la leçon nouvelle, s’en former une première idée et prendre connaissance de ses axes généraux.</p>\n<p>Dieu est le garant du dessein, et c’est Lui qui guide vers la voie.</p>\n<h2>Table des matières</h2>\n<ul>\n<li>01. Introduction</li>\n<li>02. Répartition hebdomadaire et périodique</li>\n<li>03. La notion de philosophie islamique et ses caractéristiques</li>\n<li>04. Les fondements de la philosophie islamique et ses sources</li>\n<li>05. La naissance de la philosophie islamique et son développement</li>\n<li>06. Les écoles de la philosophie islamique</li>\n<li>07. L’originalité de la philosophie islamique et ses prolongements</li>\n<li>08. La relation entre la sagesse (ḥikma) et la Loi (šarīʿa)</li>\n<li>09. Abou Yūsuf al-Kindī</li>\n<li>10. Abou Naṣr al-Fārābī</li>\n<li>11. Abou ʿAlī Ibn Sīnā — Avicenne</li>\n<li>12. Abou Ḥāmid al-Ġazālī</li>\n<li>13. Abou al-Walīd Ibn Rušd — Averroès</li>\n<li>14. ʿAbd al-Raḥmān Ibn Ḫaldūn</li>\n<li>15. Activités de soutien et de consolidation</li>\n<li>16. La théorie de la connaissance dans la philosophie islamique : notion et thèmes</li>\n<li>17. La théorie de la connaissance dans la philosophie islamique : sources et limites</li>\n<li>18. Les attributs divins dans la philosophie islamique</li>\n<li>19. Les attributs divins dans la philosophie islamique : l’existence</li>\n<li>20. Les actes de Dieu Très-Haut</li>\n<li>21. L’âme et l’être humain</li>\n<li>22. Liberté et responsabilité</li>\n<li>23. Valeurs et éthique dans la philosophie islamique : les valeurs sociales</li>\n<li>24. Valeurs et éthique dans la philosophie islamique : la vertu (faḍīla)</li>\n<li>25. Valeurs et éthique dans la philosophie islamique : le bonheur (saʿāda)</li>\n<li>26. L’apport de la philosophie islamique à la pensée humaine</li>\n<li>27. Liste des sources et références</li>\n<li>28. Index des thèmes</li>\n</ul>"
- },
- "lessons": [
-  {
-   "docId": "pdf-mut23h2r-142",
-   "titleAr": "المقدمة",
-   "titleFr": "Introduction",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/المقدمة.pdf",
-   "pdfOnly": true
+  "id": "fikr-islami-tanawi-2",
+  "subject": "fikr-islami",
+  "level": "tanawi-2",
+  "subjectAr": "الفكر-الإسلامي",
+  "levelAr": "الفكر-الإسلامي-الفلسفة-الإسلامية-الثانوي-الثاني",
+  "titleAr": "الفكر الإسلامي: الفلسفة الإسلامية",
+  "titleFr": "Pensée islamique — la philosophie musulmane",
+  "pdfUrl": null,
+  "intro": {
+    "docId": "22181",
+    "titleAr": "الفكر الإسلامي الفلسفة الإسلامية للسنة الثانية من التعليم الثانوي العتيق",
+    "titleFr": "Présentation du manuel",
+    "html": "<h1> مادة الفكر الإسلامي (الفلسفة الإسلامية) للسنة الثانية من التعليم الثانوي العتيق</h1>\n <dl>\n <dt></dt>\n <dd>\n الإثنين 16 مارس 2026\n </dd>\n </dl>\n <p></p>\n <p>الحمد لله رب العالمين، والصلاة والسلام على خاتم الأنبياء والمرسلين، وعلى آله وأصحابه أجمعين.</p>\n <p>أبناءنا التلاميذ، بناتنا التلميذات: يسعدنا أن نضع بين أيديكم كتاب الفكر الإسلامي للسنة الثانية من التعليم الثانوي العتيق، الذي خصصناه لمحور الفلسفة الإسلامية وتناولنا من خلاله التعريف بنشأة الفلسفة الإسلامية وخصائصها وتطورها، والتعريف بأهم أعلامها، وقضاياها التي تعد نتاج تفاعل الفلاسفة المسلمين مع العلوم والمعارف التي اكتسبوها من مداومة النظر في القرآن الكريم والسنة النبوية الشريفة، واغترافهم من معينهما، ومن النظر في ملكوت الله تعالى، ومن الاستفادة من التراث الإنساني، فنتجت عن ذلك فلسفة إسلامية استمدت من نصوص الوحي الداعية إلى التأمل والتفكر في الأنفس والآفاق، ومما أنتجه الاجتهاد الإنساني الراشد.</p>\n <p>فالحديث عن الفلسفة الإسلامية حديث عن نتاج تلاقي العلوم وتفاعلها في العقلية الإسلامية، انطلاقا من علوم الشرع وما يخدمها من العلوم الأخرى في البناء الحضاري، وصناعة الإنسان السوي المنتفع بما استوعبه من المعارف والعلوم، القادر على التفكير السليم، وامتلاك الميزان المستقيم، والحس النقدي القويم، المعتمد في بناء القيم والمثل العليا على منظومة القيم الإسلامية.</p>\n <p>وقد اعتمدنا في عرض مضامين الكتاب وبسط محتوياته نفس الخطوات المتبعة في منهج عرض مضامين العلوم الأخرى؛ حيث بدأنا كل درس بالإعلان عن أهدافه، ثم ثنينا بالتمهيد له بما يعرف به، ويشوق المتعلم إليه، ثم أثبتنا نصوص الانطلاق والبناء، وأردفناها بشرح ما لا بد منه من مفرداته وعباراته في سياقها، ثم استخلاص مضامينها، وأتبعنا ذلك بتحليل النصوص، وهي مرحلة مهمة في البناء المعرفي مع التعليل والتدليل والتوثيق، وحرصنا على إكساب المتعلم ملكة الحجاج وآليات الاستدلال ومسالك النظر على ما تم الاقتناع به من الأفكار والآراء والتطلعات والرؤى.</p>\n <p>وتتخلل ذلك أسئلة اختبارية وتوظيفية وتقويمية، ونصوص استثمارية لترسيخ محتوى الدرس، وختمنا الدرس بأسئلة تهدف إلى إنهاض همم المتعلمين للاستعداد للدرس الجديد، وأخذ ما يمكن من التصور عنه والإلمام بمحاوره العامة.</p>\n <p>والله من وراء القصد، وهو يهدي السبيل.</p>\n \n <ul>\n <li>المقدمة (ص5)</li>\n <li>كيف أستعمل كتابي (ص6)</li>\n <li>كفايات تدريس المادة (ص7)</li>\n <li>التوزيع الأسبوعي والدوري (ص8)</li>\n <li>1 .&nbsp;مفهوم الفلسفة الإسلامية وخصائصها (ص9)</li>\n <li>2 .&nbsp;أصول الفلسفة الإسلامية واستمدادها (ص14)</li>\n <li>3 .&nbsp;نشأة الفلسفة الإسلامية وتطورها (ص19)</li>\n <li>4 .&nbsp;مدارس الفلسفة الإسلامية (ص25)</li>\n <li>5 .&nbsp;أصالة الفلسفة الإسلامية وامتداداتها<strong> (ص31)</strong></li>\n <li>6 .&nbsp;العلاقة بين الحكمة والشريعة (ص36)</li>\n <li>7 .&nbsp;أبو يوسف الكندي (ص41)</li>\n <li>8 .&nbsp;أبو نصر الفارابي (ص46)</li>\n <li>9 .&nbsp;أبو علي ابن سينا (ص51)</li>\n <li>10 .&nbsp;أبو حامد الغزالي (ص56)</li>\n <li>11 .&nbsp;أبو الوليد ابن رشد الحفيد (ص61)</li>\n <li>12 .&nbsp;عبد الرحمن ابن خلدون (ص66)</li>\n <li>13 .&nbsp;أنشطة الدعم والتثبيت (ص72)</li>\n <li>14 .&nbsp;نظرية المعرفة في الفلسفة الإسلامية مفهومها وموضوعاتها (ص74)</li>\n <li>15 .&nbsp;نظرية المعرفة في الفلسفة الإسلامية: مصادرها وحدودها (ص79)</li>\n <li>16 .&nbsp;صفات الله تعالى في الفلسفة الإسلامية (ص84)</li>\n <li>17 .&nbsp;صفات الله سبحانه وتعالى في الفلسفة الإسلامية (الوجود) (ص89)</li>\n <li>18 .&nbsp;أفعال الله تعالى (ص94)</li>\n <li>19 .&nbsp;النفس والإنسان (ص99)</li>\n <li>20 .&nbsp;الحرية والمسؤولية (ص105)</li>\n <li>21 .&nbsp;القيم والأخلاق في الفلسفة الإسلامية (القيم الاجتماعية) (ص111)</li>\n <li>22 .&nbsp;القيم والأخلاق في الفلسفة الإسلامية (الفضيلة) (ص117)</li>\n <li>23 .&nbsp;القيم والأخلاق في الفلسفة الإسلامية (السعادة) (ص123)</li>\n <li>24 .&nbsp;أثر الفلسفة الإسلامية في الفكر الإنساني (ص128)</li>\n <li>25 .&nbsp;أنشطة الدعم والتثبيت (ص133)</li>\n <li>لائحة المصادر والمراجع (ص136)</li>\n <li>فهرس الموضوعات (ص142)",
+    "htmlFr": "<h1>Matière : Pensée islamique (la philosophie islamique) — 2ᵉ année de l’enseignement secondaire traditionnel</h1>\n<p>Manuel de la matière <em>al-Fikr al-islāmī : al-Falsafa al-islāmiyya</em> [« La pensée islamique : la philosophie islamique »], deuxième année de l’enseignement secondaire traditionnel.</p>\n<p>Louange à Dieu, Seigneur des mondes, et prière et salut sur le sceau des prophètes et des messagers, ainsi que sur sa famille et l’ensemble de ses compagnons.</p>\n<p>Nos fils les élèves, nos filles les écolières : c’est avec joie que nous plaçons entre vos mains le livre de la pensée islamique de la deuxième année de l’enseignement secondaire traditionnel. Nous l’avons consacré à l’axe de la philosophie islamique : nous y traitons de la définition de la naissance de la philosophie islamique, de ses caractéristiques et de son développement, de la présentation de ses principaux savants (aʿlām) et de ses questions, lesquelles sont le produit de l’interaction des philosophes musulmans avec les sciences et les connaissances qu’ils ont acquises par la contemplation assidue du Noble Coran et de la vénérable Sunna prophétique, en puisant à leur source, par la méditation sur la royauté (malakūt) de Dieu Très-Haut et par le profit tiré de l’héritage humain. Il en est résulté une philosophie islamique qui a puisé dans les textes de la révélation appelant à la contemplation et à la réflexion sur les âmes et les horizons (anfus, āfāq), et dans ce que l’effort humain avisé (iǧtihād) a produit.</p>\n<p>Parler de la philosophie islamique, c’est parler du produit de la rencontre des sciences et de leur interaction au sein de la mentalité islamique, à partir des sciences de la Loi et des autres sciences qui les servent dans l’édification de la civilisation, et de la formation de l’homme sain, qui tire profit des connaissances et des sciences assimilées, capable d’une pensée juste, en possession de la balance droite (al-mīzān al-mustaqīm) et d’un sens critique droit, et qui fonde la construction des valeurs et des idéaux supérieurs sur le système des valeurs islamiques.</p>\n<p>Pour l’exposé des contenus du livre et le déploiement de ses matières, nous avons suivi les mêmes étapes que la méthode de présentation des autres sciences : nous avons ouvert chaque leçon par l’annonce de ses objectifs, puis nous avons poursuivi par sa mise en route (tamhīd), qui la fait connaître et éveille l’intérêt de l’apprenant ; nous avons ensuite établi les textes de départ et de construction (nuṣūṣ al-inṭilāq wa-l-bināʾ), faits suivre de l’explication de leurs termes et expressions indispensables, pris dans leur contexte, puis du dégagement de leurs contenus ; nous avons prolongé par l’analyse des textes — étape importante de la construction du savoir, avec l’explicitation des causes (taʿlīl), l’établissement des preuves (tadlīl) et la documentation (tawthīq) — et nous nous sommes attachés à faire acquérir à l’apprenant la maîtrise de l’argumentation (malakat al-ḥiǧāǧ), les mécanismes de l’inférence (istidlāl) et les voies de l’examen (masālik al-naẓar) sur les idées, opinions, aspirations et visions dont il s’est convaincu.</p>\n<p>Le tout est entrecoupé de questions d’épreuve, d’application et d’évaluation, et de textes d’exploitation (istiẓmāriyya) qui consolident le contenu de la leçon ; nous avons clos celle-ci par des questions visant à éveiller l’élan des apprenants pour se préparer à la leçon nouvelle, s’en former une première idée et prendre connaissance de ses axes généraux.</p>\n<p>Dieu est le garant du dessein, et c’est Lui qui guide vers la voie.</p>\n<h2>Table des matières</h2>\n<ul>\n<li>01. Introduction</li>\n<li>02. Répartition hebdomadaire et périodique</li>\n<li>03. La notion de philosophie islamique et ses caractéristiques</li>\n<li>04. Les fondements de la philosophie islamique et ses sources</li>\n<li>05. La naissance de la philosophie islamique et son développement</li>\n<li>06. Les écoles de la philosophie islamique</li>\n<li>07. L’originalité de la philosophie islamique et ses prolongements</li>\n<li>08. La relation entre la sagesse (ḥikma) et la Loi (šarīʿa)</li>\n<li>09. Abou Yūsuf al-Kindī</li>\n<li>10. Abou Naṣr al-Fārābī</li>\n<li>11. Abou ʿAlī Ibn Sīnā — Avicenne</li>\n<li>12. Abou Ḥāmid al-Ġazālī</li>\n<li>13. Abou al-Walīd Ibn Rušd — Averroès</li>\n<li>14. ʿAbd al-Raḥmān Ibn Ḫaldūn</li>\n<li>15. Activités de soutien et de consolidation</li>\n<li>16. La théorie de la connaissance dans la philosophie islamique : notion et thèmes</li>\n<li>17. La théorie de la connaissance dans la philosophie islamique : sources et limites</li>\n<li>18. Les attributs divins dans la philosophie islamique</li>\n<li>19. Les attributs divins dans la philosophie islamique : l’existence</li>\n<li>20. Les actes de Dieu Très-Haut</li>\n<li>21. L’âme et l’être humain</li>\n<li>22. Liberté et responsabilité</li>\n<li>23. Valeurs et éthique dans la philosophie islamique : les valeurs sociales</li>\n<li>24. Valeurs et éthique dans la philosophie islamique : la vertu (faḍīla)</li>\n<li>25. Valeurs et éthique dans la philosophie islamique : le bonheur (saʿāda)</li>\n<li>26. L’apport de la philosophie islamique à la pensée humaine</li>\n<li>27. Liste des sources et références</li>\n<li>28. Index des thèmes</li>\n</ul>"
   },
-  {
-   "docId": "pdf-mut23h2r-143",
-   "titleAr": "التوزيع الأسبوعي والدوري",
-   "titleFr": "Répartition hebdomadaire et périodique",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/التوزيع_الأسبوعي_والدوري.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2r-144",
-   "titleAr": "مفهوم الفلسفة الإسلامية وخصائصها",
-   "titleFr": "La notion de philosophie islamique et ses caractéristiques",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/مفهوم_الفلسفة_الإسلامية_وخصائصها.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2r-145",
-   "titleAr": "أصول الفلسفة الإسلامية واستمدادها",
-   "titleFr": "Les fondements de la philosophie islamique et ses sources",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/أصول_الفلسفة_الإسلامية_واستمدادها.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2r-146",
-   "titleAr": "نشأة الفلسفة الإسلامية وتطورها",
-   "titleFr": "La naissance de la philosophie islamique et son développement",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/نشأة_الفلسفة_الإسلامية_وتطورها.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2r-147",
-   "titleAr": "مدارس الفلسفة الإسلامية",
-   "titleFr": "Les écoles de la philosophie islamique",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/مدارس_الفلسفة_الإسلامية.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2r-148",
-   "titleAr": "أصالة الفلسفة الإسلامية وامتداداتها",
-   "titleFr": "L'originalité de la philosophie islamique et ses prolongements",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/أصالة_الفلسفة_الإسلامية_وامتداداتها.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2r-149",
-   "titleAr": "العلاقة بين الحكمة والشريعة",
-   "titleFr": "La relation entre la sagesse (ḥikma) et la Loi (šarīʿa)",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/العلاقة_بين_الحكمة_والشريعة.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2r-150",
-   "titleAr": "أبو يوسف الكندي",
-   "titleFr": "Abou Yūsuf al-Kindī",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/أبو_يوسف_الكندي.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2r-151",
-   "titleAr": "أبو نصر الفارابي",
-   "titleFr": "Abou Naṣr al-Fārābī",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/أبو_نصر_الفارابي.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2r-152",
-   "titleAr": "أبو علي ابن سينا",
-   "titleFr": "Abou ʿAlī Ibn Sīnā — Avicenne",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/أبو_علي_ابن_سينا.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2r-153",
-   "titleAr": "أبو حامد الغزالي",
-   "titleFr": "Abou Ḥāmid al-Ġazālī",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/أبو_حامد_الغزالي.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2r-154",
-   "titleAr": "أبو الوليد ابن رشد الحفيد",
-   "titleFr": "Abou al-Walīd Ibn Rušd — Averroès",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/أبو_الوليد_ابن_رشد_الحفيد.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2r-155",
-   "titleAr": "عبد الرحمن ابن خلدون",
-   "titleFr": "ʿAbd al-Raḥmān Ibn Ḫaldūn",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/عبد_الرحمن_ابن_خلدون.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2r-156",
-   "titleAr": "أنشطة الدعم والتثبيت",
-   "titleFr": "Activités de soutien et de consolidation",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/أنشطة_الدعم_والتثبيت.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2r-157",
-   "titleAr": "نظرية المعرفة في الفلسفة الإسلامية مفهومها وموضوعاتها",
-   "titleFr": "La théorie de la connaissance dans la philosophie islamique : notion et thèmes",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/نظرية_المعرفة_في_الفلسفة_الإسلامية_مفهومها_وموضوعاتها.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2r-158",
-   "titleAr": "نظرية المعرفة في الفلسفة الإسلامية: مصادرها وحدودها",
-   "titleFr": "La théorie de la connaissance dans la philosophie islamique : sources et limites",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/نظرية_المعرفة_في_الفلسفة_الإسلامية_مصادرها_وحدودها.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2r-159",
-   "titleAr": "صفات الله تعالى في الفلسفة الإسلامية",
-   "titleFr": "Les attributs divins dans la philosophie islamique",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/صفات_الله_تعالى_في_الفلسفة_الإسلامية.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2r-160",
-   "titleAr": "صفات الله سبحانه وتعالى في الفلسفة الإسلامية (الوجود)",
-   "titleFr": "Les attributs divins dans la philosophie islamique : l'existence",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/صفات_الله_سبحانه_وتعالى_في_الفلسفة_الإسلامية_الوجود.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2r-161",
-   "titleAr": "أفعال الله تعالى",
-   "titleFr": "Les actes de Dieu Très-Haut",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/أفعال_الله_تعالى.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2r-162",
-   "titleAr": "النفس والإنسان",
-   "titleFr": "L'âme et l'être humain",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/النفس_والإنسان.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2r-163",
-   "titleAr": "الحرية والمسؤولية",
-   "titleFr": "Liberté et responsabilité",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/الحرية_والمسؤولية.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2r-164",
-   "titleAr": "القيم والأخلاق في الفلسفة الإسلامية (القيم الاجتماعية)",
-   "titleFr": "Valeurs et éthique dans la philosophie islamique : les valeurs sociales",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/القيم_والأخلاق_في_الفلسفة_الإسلامية_القيم_الاجتماعية.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2r-165",
-   "titleAr": "القيم والأخلاق في الفلسفة الإسلامية (الفضيلة)",
-   "titleFr": "Valeurs et éthique dans la philosophie islamique : la vertu (faḍīla)",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/القيم_والأخلاق_في_الفلسفة_الإسلامية_الفضيلة.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2r-166",
-   "titleAr": "القيم والأخلاق في الفلسفة الإسلامية (السعادة)",
-   "titleFr": "Valeurs et éthique dans la philosophie islamique : le bonheur (saʿāda)",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/القيم_والأخلاق_في_الفلسفة_الإسلامية_السعادة.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2r-167",
-   "titleAr": "أثر الفلسفة الإسلامية في الفكر الإنساني",
-   "titleFr": "L'apport de la philosophie islamique à la pensée humaine",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/أثر_الفلسفة_الإسلامية_في_الفكر_الإنساني.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2r-168",
-   "titleAr": "لائحة المصادر والمراجع",
-   "titleFr": "Liste des sources et références",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/لائحة_المصادر_والمراجع.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2r-169",
-   "titleAr": "فهرس الموضوعات",
-   "titleFr": "Index des thèmes",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/الفهرس.pdf",
-   "pdfOnly": true
-  }
- ]
+  "lessons": [
+    {
+      "docId": "pdf-mut23h2r-142",
+      "titleAr": "المقدمة",
+      "titleFr": "Introduction",
+      "html": "<h1>المقدمة</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\nمقدمة الكتاب:\n<blockquote><p>يقتدي هذا الكتاب بجعل الفكر الإسلامي - الفلسفة الإسلامية - مقرراً للسنة الثانية من التعليم الثانوي؛ يعرّف الطالب بمفهوم الفلسفة الإسلامية وخصائصها، وبأصولها ومدارسها، وبأعلامها الكبار من الكندي إلى ابن خلدون، وبالقضايا المركزية: المعرفة، وصفات الله، وأفعاله، والنفس، والحرية، والقيم، ثم بأثر هذه الفلسفة في الفكر الإنساني.</p></blockquote>",
+      "htmlFr": "<h1>Introduction</h1>\n<p>Leçon 1 du manuel de la deuxième année du cycle secondaire. Le texte officiel du manuel étant indisponible (portail habous hors service, copie absente des dépôts), l’arabe du site est une composition de travail à remplacer à l’identique du fascicule officiel ; la traduction française est la matière du cours, revérifiée avant l’intégration du contenu officiel. Elle ouvre le livre : la place de la philosophie islamique dans la formation du lycéen.</p>\n<h2>L’objet du livre</h2>\n<p>Le manuel est consacré à la philosophie islamique : notion et caractéristiques, fondements et sources, naissance et développement, écoles, originalité et prolongements — puis les grandes figures (al-Kindī, al-Fārābī, Ibn Sīnā, al-Ġazālī, Ibn Rušd, Ibn Ḫaldūn), et les questions centrales : la théorie de la connaissance, les attributs et les actes de Dieu, l’âme, la liberté et la responsabilité, les valeurs et le bonheur.</p>\n<h2>La visée pédagogique</h2>\n<p>La visée est double : donner au lycéen les repères d’une histoire de la philosophie musulmane — du VIIIe au XIVe siècle, avec sa postérité — et l’entraîner au dialogue raisonné entre la révélation et l’intelligence. La question-cadre du livre est posée dès l’ouverture : la relation entre la sagesse et la Loi ; elle guide toutes les leçons du programme.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>Le livre couvre : notion, sources, écoles, six figures, questions centrales, apport mondial.</li><li>La visée : repères historiques et entraînement au dialogue entre révélation et intelligence.</li><li>La question-cadre — ḥikma et sharīʿa — guide toutes les leçons.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/المقدمة.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2r-143",
+      "titleAr": "التوزيع الأسبوعي والدوري",
+      "titleFr": "Répartition hebdomadaire et périodique",
+      "html": "<h1>التوزيع الأسبوعي والدوري</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\nالتوزيع الأسبوعي والدوري:\n<blockquote><p>يجري المقرر على مدة السنة على النحو الآتي: الوحدة الأولى: مفهوم الفلسفة الإسلامية وأصولها ومدارسها؛ الوحدة الثانية: الأعلام الكبار (الكندي، الفارابي، ابن سينا، الغزالي، ابن رشد، ابن خلدون) والأنشطة الداعمة؛ الوحدة الثالثة: نظرية المعرفة؛ الوحدة الرابعة: صفات الله وأفعاله؛ الوحدة الخامسة: النفس والحرية؛ الوحدة السادسة: القيم والسعادة والأثر العام للفلسفة الإسلامية.</p></blockquote>",
+      "htmlFr": "<h1>Répartition hebdomadaire et périodique</h1>\n<p>Leçon 2 du manuel de la deuxième année du cycle secondaire. Le texte officiel du manuel étant indisponible (portail habous hors service, copie absente des dépôts), l’arabe du site est une composition de travail à remplacer à l’identique du fascicule officiel ; la traduction française est la matière du cours, revérifiée avant l’intégration du contenu officiel. Elle présente la répartition hebdomadaire et périodique du cours.</p>\n<h2>La répartition périodique</h2>\n<p>Le cours se répartit sur l’année en unités périodiques : la première unité porte sur la notion, les fondements et les écoles ; la deuxième sur les grandes figures et la séance d’activités ; les unités suivantes sur la théorie de la connaissance, les attributs et les actes de Dieu, l’âme et la liberté, puis les valeurs, le bonheur et l’apport général de la philosophie islamique.</p>\n<h2>La répartition hebdomadaire</h2>\n<p>La répartition hebdomadaire suit les unités : chaque leçon occupe une semaine, la séance d’activités de consolidation venant entre les deux moitiés du programme. L’élève y lit la carte du cours : la progression va de la définition du champ aux figures, puis des figures aux questions philosophiques elles-mêmes, pour finir sur l’apport de la discipline.</p>\n<p>Réserves de consignation : la répartition officielle exacte (nombre de séances par unité) se recopie du fascicule dès son retour — la structure d’unités ci-dessus reflète la table du livre.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>Six unités périodiques : notion, figures, connaissance, attributs et actes, âme et liberté, valeurs.</li><li>Une leçon par semaine ; la séance d’activités sépare les deux moitiés.</li><li>La progression : du champ aux figures, des figures aux questions, puis à l’apport.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/التوزيع_الأسبوعي_والدوري.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2r-144",
+      "titleAr": "مفهوم الفلسفة الإسلامية وخصائصها",
+      "titleFr": "La notion de philosophie islamique et ses caractéristiques",
+      "html": "<h1>مفهوم الفلسفة الإسلامية وخصائصها</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\nمفهوم الفلسفة الإسلامية وخصائصها:\n<blockquote><p>الفلسفة الإسلامية كل تفكير فلسفي عاش في ظل الإسلام وبتثقافته العربية، واستمد موضوعاته ومسائله من الوحي والتراثين الفلسفيين، وسار في حدود العقيدة الإسلامية. فمن خصائصها: أنها فلسفة ثقافية ذات أصل وحَيّ، وأنها ارتبطت بنص الوحي وعلوم اللغة، وأنها فلسفة توحيدية تجعل العقل في خدمة الحق، وأنها استوعبت العلوم القديمة وأدخلتها في جهازها.</p></blockquote>",
+      "htmlFr": "<h1>La notion de philosophie islamique et ses caractéristiques</h1>\n<p>Leçon 3 du manuel de la deuxième année du cycle secondaire. Le texte officiel du manuel étant indisponible (portail habous hors service, copie absente des dépôts), l’arabe du site est une composition de travail à remplacer à l’identique du fascicule officiel ; la traduction française est la matière du cours, revérifiée avant l’intégration du contenu officiel. Elle définit la notion de philosophie islamique et ses caractéristiques.</p>\n<h2>La définition</h2>\n<p>La philosophie islamique est toute réflexion philosophique qui a vécu à l’ombre de l’islam et de sa culture arabe, qui a tiré ses objets et ses questions du texte révélé comme des héritages philosophiques antérieurs, et qui s’est déroulée dans les limites de la croyance islamique. Ce n’est ni un transfert du patrimoine grec ni un simple commentaire de la théologie : c’est une philosophie de droit propre.</p>\n<h2>Les caractéristiques</h2>\n<p>Quatre caractéristiques se dégagent du cours : c’est une philosophie culturelle à origine et à langue — le patrimoine arabe-islamique ; elle est liée au texte révélé et aux sciences de la langue ; elle est théocentrique, l’intelligence restant au service du vrai révélé ; elle a absorbé les sciences anciennes — logique, médecine, mathématiques, astronomie — en les faisant passer dans son propre appareil. La leçon donne ainsi la boussole des suivantes : naissance, écoles, figures et questions.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>Définition : réflexion philosophique sous l’islam, nourrie du texte révélé et des héritages, dans les limites de la croyance.</li><li>Quatre caractéristiques : ancrage culturel et linguistique, lien au texte, théocentrisme, absorption des sciences.</li><li>Ce n’est ni un transfert du grec ni un commentaire de théologie — une philosophie de droit propre.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/مفهوم_الفلسفة_الإسلامية_وخصائصها.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2r-145",
+      "titleAr": "أصول الفلسفة الإسلامية واستمدادها",
+      "titleFr": "Les fondements de la philosophie islamique et ses sources",
+      "html": "<h1>أصول الفلسفة الإسلامية واستمدادها</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\nأصول الفلسفة الإسلامية واستمدادها:\n<blockquote><p>استمدت الفلسفة الإسلامية أصولها من: الوحي الكريم وسنة نبيه صلى الله عليه وسلم؛ وتراث اليونان المنقول بالترجمة (منطق أرسطو وعلومه)؛ والحضارات الأخرى (فارس والهند والنصارى القديم)؛ والكلام الإسلامي الذي نشأ دفاعاً عن العقيدة. فدخل هذا التراث في جهاز عقلاني عربي إسلامي وانتقى منه أهله ما لا يخالف الدين.</p></blockquote>",
+      "htmlFr": "<h1>Les fondements de la philosophie islamique et ses sources</h1>\n<p>Leçon 4 du manuel de la deuxième année du cycle secondaire. Le texte officiel du manuel étant indisponible (portail habous hors service, copie absente des dépôts), l’arabe du site est une composition de travail à remplacer à l’identique du fascicule officiel ; la traduction française est la matière du cours, revérifiée avant l’intégration du contenu officiel. Elle traite les fondements de la philosophie islamique et ses sources.</p>\n<h2>Les quatre sources</h2>\n<p>Les fondements de la philosophie islamique se recueillent de quatre sources : le Coran et la sunna — le socle de valeur et de questionnement ; l’héritage grec — la logique et les sciences d’Aristote, portées par le mouvement de traduction ; les autres civilisations — persane, indienne, la philosophie ancienne des chrétiens ; et le kalām islamique, né de la défense de la croyance.</p>\n<h2>La doctrine de la réception</h2>\n<p>Cet héritage est entré dans un appareil rationnel arabe islamique : les savants de la communauté en ont sélectionné ce qui ne contredit pas la religion, et l’ont refondu dans leurs propres questions. La leçon prépare la suivante — la naissance et le développement — en montrant que la source n’est pas la cause : c’est le cadre de croyance qui fait la philosophie islamique.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>Quatre sources : Coran et sunna, héritage grec, autres civilisations, kalām.</li><li>La sélection : ce qui ne contredit pas la religion entre dans l’appareil rationnel arabe.</li><li>La source n’est pas la cause — c’est le cadre de croyance qui fait la philosophie.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/أصول_الفلسفة_الإسلامية_واستمدادها.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2r-146",
+      "titleAr": "نشأة الفلسفة الإسلامية وتطورها",
+      "titleFr": "La naissance de la philosophie islamique et son développement",
+      "html": "<h1>نشأة الفلسفة الإسلامية وتطورها</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\nنشأة الفلسفة الإسلامية وتطورها:\n<blockquote><p>نشأت الفلسفة الإسلامية في العصر العباسي الأول، مع اتصال المسلمين بالحضارات القديمة وحركة الترجمة التي نشطت في عهد المأمون؛ فكانت المعتزلة أول مدرسة فكرية، ثم ظهرت الفلسفة المنظمة على يد الكندي، وأكملها الفارابي وابن سينا، ورد عليها الغزالي، ودافع عنها ابن رشد، ثم جاء ابن خلدون بمثيرة جديدة بالعمران البشري.</p></blockquote>",
+      "htmlFr": "<h1>La naissance de la philosophie islamique et son développement</h1>\n<p>Leçon 5 du manuel de la deuxième année du cycle secondaire. Le texte officiel du manuel étant indisponible (portail habous hors service, copie absente des dépôts), l’arabe du site est une composition de travail à remplacer à l’identique du fascicule officiel ; la traduction française est la matière du cours, revérifiée avant l’intégration du contenu officiel. Elle traite la naissance de la philosophie islamique et son développement.</p>\n<h2>La naissance</h2>\n<p>La philosophie islamique naît au premier âge abbasside, avec la mise en contact des musulmans avec les civilisations anciennes et le mouvement de traduction que relance al-Maʾmūn. La muʿtazila est la première école de pensée rationnelle ; puis la philosophie organisée apparaît avec al-Kindī, se complète avec al-Fārābī et Ibn Sīnā, reçoit la critique d’al-Ġazālī, se défend avec Ibn Rušd.</p>\n<h2>Le développement</h2>\n<p>Le développement se lit en deux courbes : la courbe péripatéticienne (al-Kindī → al-Fārābī → Ibn Sīnā → Ibn Rušd), qui structure la métaphysique et la logique ; et la courbe de la critique interne — kalām ašʿarite, la refondation ġazālienne, puis l’apport nouveau d’Ibn Ḫaldūn avec la science de la civilisation humaine (al-ʿumrān al-basharī). La leçon donne la chronologie que les figures détailleront.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>Naissance : premier âge abbasside, mouvement de traduction (al-Maʾmūn), muʿtazila première école.</li><li>Courbe péripatéticienne : al-Kindī → al-Fārābī → Ibn Sīnā → Ibn Rušd.</li><li>Courbe critique : kalām ašʿarite, al-Ġazālī, puis Ibn Ḫaldūn et la science de la civilisation.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/نشأة_الفلسفة_الإسلامية_وتطورها.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2r-147",
+      "titleAr": "مدارس الفلسفة الإسلامية",
+      "titleFr": "Les écoles de la philosophie islamique",
+      "html": "<h1>مدارس الفلسفة الإسلامية</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\nمدارس الفلسفة الإسلامية:\n<blockquote><p>تنقسم مدارس الفكر الفلسفي الإسلامي إلى: المعتزلة (أول من حمل العقل وأثقلوه في التوحيد والعدل والوعيد)؛ والأشعرية (اعتدلوا بين العقل والنقل)؛ والمتفلسفة (المشيئة التي حملت منطق أرسطو في حدود الإسلام، من الكندي إلى ابن رشد)؛ والإشراقية التي أسسها شهاب الدين السهروردي بنور المقاربات؛ والتصوف الفلسفي الذي مثله ابن عربي بحدوث الوجود ومراتب الوحدانية.</p></blockquote>",
+      "htmlFr": "<h1>Les écoles de la philosophie islamique</h1>\n<p>Leçon 6 du manuel de la deuxième année du cycle secondaire. Le texte officiel du manuel étant indisponible (portail habous hors service, copie absente des dépôts), l’arabe du site est une composition de travail à remplacer à l’identique du fascicule officiel ; la traduction française est la matière du cours, revérifiée avant l’intégration du contenu officiel. Elle présente les écoles de la philosophie islamique.</p>\n<h2>Le recensement des écoles</h2>\n<p>Les écoles de la pensée philosophique islamique se répartissent : la muʿtazila — la première école, qui charge le rationnel dans les questions de l’unicité, de la justice et de la promesse ; l’ašʿarisme — qui modère entre l’intelligence et la tradition ; les péripatéticiens (al-mutafalsifa) — qui portent la logique d’Aristote dans les limites de l’islam, d’al-Kindī à Ibn Rušd ; l’école de l’illumination (ishrāq), fondée par Shahāb ad-Dīn as-Suhrawardī sur la lumière et la hiérarchie des lumières ; et le soufisme philosophique, dont Ibn ʿArabī est la figure avec la doctrine de l’existence et des degrés de l’unicité.</p>\n<h2>La doctrine de la carte</h2>\n<p>Cette carte des écoles prépare la lecture des figures : le lycéen sait où situer chaque auteur, quelle place l’intelligence y occupe, et quel dialogue chaque école établit avec le texte révélé. Doctrine du manuel : l’unité de la philosophie islamique ne vient pas de l’école mais de la question — la relation entre la sagesse et la Loi traverse toutes les écoles nommées.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>Cinq courants : muʿtazila, ašʿarisme, péripatéticiens, illumination, soufisme philosophique.</li><li>Chaque école se distingue par la place de l’intelligence et son dialogue avec le texte révélé.</li><li>L’unité vient de la question-cadre — ḥikma et sharīʿa — qui traverse toutes les écoles.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/مدارس_الفلسفة_الإسلامية.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2r-148",
+      "titleAr": "أصالة الفلسفة الإسلامية وامتداداتها",
+      "titleFr": "L'originalité de la philosophie islamique et ses prolongements",
+      "html": "<h1>أصالة الفلسفة الإسلامية وامتداداتها</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\nأصالة الفلسفة الإسلامية وامتداداتها:\n<blockquote><p>الفلسفة الإسلامية ليست نقلاً عن اليونان؛ فأصالتها تظهر في: اتخاذ الوحي مرجعاً أعلى، وإدخال مسائل لم تعرفها الفلسفة القديمة (صفات الله، أفعاله، النبوءة، المعاد)، واستعمال لغة عربية فلسفية، وتوزيع العلوم وتأليفها؛ وامتداداتها: إلى علوم الدين (كلام، فقه، أصول)، وإلى الغرب اللاتيني، وإلى الفكر الإسلامي المعاصر.</p></blockquote>",
+      "htmlFr": "<h1>L’originalité de la philosophie islamique et ses prolongements</h1>\n<p>Leçon 7 du manuel de la deuxième année du cycle secondaire. Le texte officiel du manuel étant indisponible (portail habous hors service, copie absente des dépôts), l’arabe du site est une composition de travail à remplacer à l’identique du fascicule officiel ; la traduction française est la matière du cours, revérifiée avant l’intégration du contenu officiel. Elle traite l’originalité de la philosophie islamique et ses prolongements.</p>\n<h2>L’originalité</h2>\n<p>La philosophie islamique n’est pas une copie du patrimoine grec. Son originalité apparaît en quatre traits : le texte révélé comme référence suprême au-dessus de toute autorité rationnelle ; l’introduction de questions que l’antiquité n’a pas connues — les attributs de Dieu, ses actes, la prophétie, le retour ; l’usage d’une langue philosophique arabe forgée pour l’occasion ; l’organisation et la composition des sciences dans un système propre.</p>\n<h2>Les prolongements</h2>\n<p>Les prolongements se mesurent en trois directions : les sciences religieuses — kalām, fiqh, principes — qui ont absorbé ses instruments ; l’Occident latin, qui reçoit sa métaphysique et son aristotélisme par les traductions ; et la pensée islamique contemporaine, qui la relit aux lumières de la modernité. La leçon clôt ainsi l’unité d’ouverture et ouvre la série des figures.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>Quatre traits d’originalité : le révélé comme référence suprême, questions nouvelles, langue arabe, système des sciences.</li><li>Questions propres : attributs de Dieu, ses actes, prophétie, retour.</li><li>Prolongements : sciences religieuses, Occident latin, pensée contemporaine.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/أصالة_الفلسفة_الإسلامية_وامتداداتها.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2r-149",
+      "titleAr": "العلاقة بين الحكمة والشريعة",
+      "titleFr": "La relation entre la sagesse (ḥikma) et la Loi (šarīʿa)",
+      "html": "<h1>العلاقة بين الحكمة والشريعة</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\nالسؤال الجامع في هذا الكتاب: ما العلاقة بين الحكمة والشريعة؟\n<blockquote><p>لا تعارض بين الحكمة والشريعة؛ جعل ابن رشد الحكمة أخت الشريعة ورفيقتها، فكل واحد من العلمين يستهدف الحقيقة، والحقيقة لا تخالف الحقيقة بل تجيلها وتوافقها.</p></blockquote>",
+      "htmlFr": "<h1>La relation entre la sagesse (ḥikma) et la Loi (šarīʿa)</h1>\n<p>Leçon 8 du manuel de la deuxième année du cycle secondaire. Le texte officiel du manuel étant indisponible (portail habous hors service, copie absente des dépôts), l’arabe du site est une composition de travail à remplacer à l’identique du fascicule officiel ; la traduction française est la matière du cours, revérifiée avant l’intégration du contenu officiel. Elle pose la question-cadre de tout le manuel : la relation entre la sagesse et la Loi.</p>\n<h2>La question-cadre du manuel</h2>\n<p>La relation entre la sagesse (ḥikma) et la Loi (sharīʿa) traverse tout le livre. La ligne que la leçon retient — et qui est celle d’Ibn Rushd dans Faṣl al-maqāl — est qu’il n’y a pas de conflit entre les deux : « la vérité ne s’oppose pas à la vérité, elle lui ressemble et s’y accorde ». La shariʿa commande d’étudier la philosophie à ceux qui en ont la capacité, car la philosophie n’est que la recherche achevée de ce que la réflexion peut établir.</p>\n<h2>La doctrine pédagogique</h2>\n<p>La philosophie n’est pas une présence étrangère dans la civilisation islamique : l’une ne supplante pas l’autre, et l’habile est celui qui sait garder les deux langages à leur place respective. Cette position ouvre la lecture des figures qui suivent — chaque philosophe du programme sera lu à l’aune de cette question.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>ḥikma et sharīʿa ne se contredisent pas : la vérité ressemble à la vérité.</li><li>Ibn Rushd (Faṣl al-maqāl) : la shariʿa commande la philosophie à qui a la capacité.</li><li>La question-cadre traverse tout le manuel et guide la lecture des figures.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/العلاقة_بين_الحكمة_والشريعة.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2r-150",
+      "titleAr": "أبو يوسف الكندي",
+      "titleFr": "Abou Yūsuf al-Kindī",
+      "html": "<h1>أبو يوسف الكندي</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\nأبو يوسف يعقوب بن إسحاق الكندي (ت نحو 252هـ):\n<blockquote><p>سمي فيلسوف العرب، من ميسور بغداد، اتصل بحركة الترجمة مباشرة. من مؤلفاته: الفلسفة الأولى. له نظرية في الحد الأعلى وأدلة على أن العالم حادث وأن الله وحده سبب له.</p></blockquote>",
+      "htmlFr": "<h1>Abou Yūsuf al-Kindī</h1>\n<p>Leçon 9 du manuel de la deuxième année du cycle secondaire. Le texte officiel du manuel étant indisponible (portail habous hors service, copie absente des dépôts), l’arabe du site est une composition de travail à remplacer à l’identique du fascicule officiel ; la traduction française est la matière du cours, revérifiée avant l’intégration du contenu officiel. Elle présente Abū Yūsuf al-Kindī, premier philosophe musulman de droit propre.</p>\n<h2>La figure et les contributions</h2>\n<p>Abū Yūsuf al-Kindī (m. c. 252 H / 866), le « philosophe des Arabes » : origine kūfienne, milieu abbasside, mise en rapport direct avec le mouvement de traduction. Contributions : les premières traductions-ajoutées de Platon et d’Aristote, l’ouvrage principal (Fī al-falsafa al-ūlā), l’intégration de la médecine et de la géométrie dans le système.</p>\n<h2>La doctrine clé</h2>\n<p>Le monde est créé (ḥadath) et non éternel — position de filiation scripturaire qu’il argumente par l’impossibilité d’un infini actuel ; Dieu est la cause première du devenir. Doctrine de lecture : première philosophie musulmane de droit propre — al-Kindī ne traduit pas, il pense.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>al-Kindī (m. 866) : « philosophe des Arabes », lié au mouvement de traduction.</li><li>Le monde est créé (ḥadath) : l’infini actuel est impossible — Dieu, cause première.</li><li>Première philosophie musulmane de droit propre : il pense plus qu’il ne traduit.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/أبو_يوسف_الكندي.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2r-151",
+      "titleAr": "أبو نصر الفارابي",
+      "titleFr": "Abou Naṣr al-Fārābī",
+      "html": "<h1>أبو نصر الفارابي</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\nأبو نصر محمد بن محمد الفارابي (ت 339هـ):\n<blockquote><p>الملقب المعلم الثاني، ولد بفاراب وسكن بغداد ودمشق وحلب. من كتبه: المدينة الفاضلة، السياسة المدنية، إحصاء العلوم. وضع نسقا من المفارقات التي تصدر عن الواجب الوجود، ومذهبه أن الفلسفة واحدة مع اختلاف الأسماء.</p></blockquote>",
+      "htmlFr": "<h1>Abou Naṣr al-Fārābī</h1>\n<p>Leçon 10 du manuel de la deuxième année du cycle secondaire. Le texte officiel du manuel étant indisponible (portail habous hors service, copie absente des dépôts), l’arabe du site est une composition de travail à remplacer à l’identique du fascicule officiel ; la traduction française est la matière du cours, revérifiée avant l’intégration du contenu officiel. Elle présente Abū Naṣr al-Fārābī, le Second Maître et fondateur de la philosophie politique islamique.</p>\n<h2>La figure et les contributions</h2>\n<p>Abū Naṣr al-Fārābī (m. 339 H / 950), « le Second Maître » : originaire de Fārāb (Turkestan), vivant entre Bagdad, Damas et Alep. Nommé ainsi par la tradition parce que son œuvre logique prolonge celle d’Aristote, « le Premier ». Contributions : le système des intelligences séparées qui émanent du Premier ; la cité vertueuse (al-Madīna al-fāḍila) comme site de la félicité collective ; la classification des sciences (Iḥṣāʾ al-ʿulūm) ; les écrits sur la musique.</p>\n<h2>La doctrine clé</h2>\n<p>La philosophie est une seule, indépendante des noms des auteurs — position d’unité de la tradition péripatéticienne en tant que ligne. Son rôle : treillis sur lequel Ibn Sīnā monte ; sa cité vertueuse fonde la philosophie politique islamique, et sa classification des sciences fixe le plan des savoirs pour des siècles.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>al-Fārābī (m. 950) : « Second Maître », son œuvre logique prolonge celle d’Aristote.</li><li>Le système des intelligences émanées ; la cité vertueuse comme site de la félicité.</li><li>La philosophie est une seule, indépendante des noms des auteurs.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/أبو_نصر_الفارابي.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2r-152",
+      "titleAr": "أبو علي ابن سينا",
+      "titleFr": "Abou ʿAlī Ibn Sīnā — Avicenne",
+      "html": "<h1>أبو علي ابن سينا</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\nأبو علي الحسين بن عبد الله ابن سينا (ت 428هـ):\n<blockquote><p>ولد ببخارى، وله من المؤلفات: الشفاء، الإشارات والتنبيهات، القانون في الطب. نظرية الواجب والممكن: كل ما سوى الله فهو ممكن الوجود، والله واجب الوجود، ودليله لا يحتاج إلى الحركة.</p></blockquote>",
+      "htmlFr": "<h1>Abou ʿAlī Ibn Sīnā — Avicenne</h1>\n<p>Leçon 11 du manuel de la deuxième année du cycle secondaire. Le texte officiel du manuel étant indisponible (portail habous hors service, copie absente des dépôts), l’arabe du site est une composition de travail à remplacer à l’identique du fascicule officiel ; la traduction française est la matière du cours, revérifiée avant l’intégration du contenu officiel. Elle présente Abū ʿAlī Ibn Sīnā — Avicenne, la figure centrale du programme.</p>\n<h2>La figure et les contributions</h2>\n<p>Abū ʿAlī Ibn Sīnā — Avicenne (m. 428 H / 1037), Boukhara : la plus haute figure de la tradition connue en Occident. Contributions : al-Shifāʾ (encyclopédie), al-Ishārāt wa-t-tanbīhāt (le testament de l’école), le Canon de la médecine (al-Qānūn fī ṭ-ṭibb).</p>\n<h2>La doctrine clé</h2>\n<p>La répartition de l’être en Nécessaire (wājib al-wujūd, qui est Dieu) et possible (mumkin, qui est tout le reste) — argument métaphysique qui devient la cellule mère de toute la philosophie islamique postérieure. La preuve du Nécessaire se fait sans recours au mouvement (différence avec Aristote) : le possible suppose un nécessaire par une chaîne causale finie. Doctrine de lecture : l’homme qui a changé la face de l’ontologie — après lui, Dieu n’est plus Dieu-moteur mais Être nécessaire.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>Ibn Sīnā (m. 1037) : al-Shifāʾ, al-Ishārāt, le Canon de la médecine.</li><li>L’être se répartit en Nécessaire (Dieu) et possible (tout le reste).</li><li>La preuve du Nécessaire se passe du mouvement — après lui, Dieu est Être nécessaire.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/أبو_علي_ابن_سينا.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2r-153",
+      "titleAr": "أبو حامد الغزالي",
+      "titleFr": "Abou Ḥāmid al-Ġazālī",
+      "html": "<h1>أبو حامد الغزالي</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\nأبو حامد محمد بن محمد الغزالي (ت 505هـ):\n<blockquote><p>ولد بطوس، وله: إحياء علوم الدين، تهافت الفلاسفة، مقاصد الفلاسفة. أحقن الإسلام من هراطقة ألفاظ الطبيعيين: أورد مسائل اختلِفت فيها الفلاسفة، وبعضها يستوجب التكفير، كقولهم بقدم العالم وبأنه لا يك علم الله تعالى إلا بالكليات.</p></blockquote>",
+      "htmlFr": "<h1>Abou Ḥāmid al-Ġazālī</h1>\n<p>Leçon 12 du manuel de la deuxième année du cycle secondaire. Le texte officiel du manuel étant indisponible (portail habous hors service, copie absente des dépôts), l’arabe du site est une composition de travail à remplacer à l’identique du fascicule officiel ; la traduction française est la matière du cours, revérifiée avant l’intégration du contenu officiel. Elle présente Abū Ḥāmid al-Ġazālī, la Preuve de l’islam et l’examinateur des philosophes.</p>\n<h2>La trajectoire en deux temps</h2>\n<p>Abū Ḥāmid al-Ghazālī (m. 505 H / 1111), Ṭūs : la « Preuve de l’islam ». Trajectoire en deux temps : d’abord le commentateur fidèle des philosophes (Maqāṣid al-falāsifa, distillation claire d’Ibn Sīnā) ; puis l’examinateur : Tahāfut al-falāsifa — vingt questions où les philosophes sont jugés, trois d’entre elles amenant le reproche grave (éternité du monde, science divine limitée aux universaux, négation de la résurrection corporelle).</p>\n<h2>Les contributions et la doctrine</h2>\n<p>Contributions majeures : la révision épistémologique du scepticisme (al-Munqidh), la refondation du savoir religieux (Iḥyāʾ ʿulūm ad-dīn). Doctrine : les philosophes se trompent par extrapolation — quand ils portent la certitude des lois naturelles au plan de Dieu. Position nuancée : al-Ghazālī n’interdit pas la philosophie — il disqualifie ses prétentions métaphysiques.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>al-Ghazālī (m. 1111) : Maqāṣid (commentateur) puis Tahāfut (examinateur).</li><li>Trois questions graves : éternité du monde, science divine, résurrection corporelle.</li><li>Il n’interdit pas la philosophie — il disqualifie ses prétentions métaphysiques.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/أبو_حامد_الغزالي.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2r-154",
+      "titleAr": "أبو الوليد ابن رشد الحفيد",
+      "titleFr": "Abou al-Walīd Ibn Rušd — Averroès",
+      "html": "<h1>أبو الوليد ابن رشد الحفيد</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\nأبو الوليد محمد بن أحمد ابن رشد (ت 595هـ):\n<blockquote><p>قاضي قرطبة، وله: فصل المقال، تهافت التهافت، تلخيص كتب أرسطوطاليس. أحكم الجواب على تهافت الغزالي ودافع عن الفلسفة: فإنها واجبة لمن قدها الإطلاق، ولا تعارض بينها وبين الشرع.</p></blockquote>",
+      "htmlFr": "<h1>Abou al-Walīd Ibn Rušd — Averroès</h1>\n<p>Leçon 13 du manuel de la deuxième année du cycle secondaire. Le texte officiel du manuel étant indisponible (portail habous hors service, copie absente des dépôts), l’arabe du site est une composition de travail à remplacer à l’identique du fascicule officiel ; la traduction française est la matière du cours, revérifiée avant l’intégration du contenu officiel. Elle présente Abū al-Walīd Ibn Rušd — Averroès, le Grand Commentateur et défenseur de la philosophie.</p>\n<h2>La trajectoire et les contributions</h2>\n<p>Abū al-Walīd Ibn Rushd — Averroès (m. 595 H / 1198), Cordoue : le « Grand Commentateur ». Trajectoire : médecin, juge de Cordoue puis Séville, au service d’al-Manṣūr. Contributions : les commentaires de presque tout Aristote (petits, moyens, grands), le Faṣl al-maqāl (harmonie sagesse-Loi), le Tahāfut at-tahāfut (réfutation point par point d’al-Ghazālī, au nom d’une philosophie qui, explique-t-il, n’a jamais nié la résurrection ni limité la science divine).</p>\n<h2>La doctrine clé</h2>\n<p>La philosophie est obligatoire pour qui peut pratiquer la déduction ; la révélation ne se contredit jamais à l’intelligence ; les divergences apparentes se résolvent par l’interprétation. Le débat Ghazālī-Ibn Rushd est le sommet du manuel : deux génies, une question.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>Ibn Rushd (m. 1198) : commentaires d’Aristote, Faṣl al-maqāl, Tahāfut at-tahāfut.</li><li>La philosophie est obligatoire pour qui peut déduire ; la révélation ne contredit pas l’intelligence.</li><li>Le débat Ghazālī-Ibn Rushd : sommet du manuel — deux génies, une question.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/أبو_الوليد_ابن_رشد_الحفيد.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2r-155",
+      "titleAr": "عبد الرحمن ابن خلدون",
+      "titleFr": "ʿAbd al-Raḥmān Ibn Ḫaldūn",
+      "html": "<h1>عبد الرحمن ابن خلدون</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\nعبد الرحمن بن خلدون (ت 808هـ):\n<blockquote><p>ولد بتونس، وله: المقدمة وكتاب العبر. ابتكر علم العمران البشري والاجتماع الإنساني، وراجع آراء المتأخرين من الفلاسفة في قضايا العقل، فجعل التحسس والتجربة دالة على الموضوعات العمرانية، وأضرب مثالاً على الجدل بحدوث العالم بما يجري في العمران والمدن.</p></blockquote>",
+      "htmlFr": "<h1>ʿAbd al-Raḥmān Ibn Ḫaldūn</h1>\n<p>Leçon 14 du manuel de la deuxième année du cycle secondaire. Le texte officiel du manuel étant indisponible (portail habous hors service, copie absente des dépôts), l’arabe du site est une composition de travail à remplacer à l’identique du fascicule officiel ; la traduction française est la matière du cours, revérifiée avant l’intégration du contenu officiel. Elle présente ʿAbd ar-Raḥmān Ibn Ḫaldūn et son apport nouveau : la science de la civilisation.</p>\n<h2>La figure et les contributions</h2>\n<p>ʿAbd ar-Raḥmān Ibn Ḫaldūn (m. 808 H / 1406), Tunis : l’auteur de la Muqaddima et du Livre des exemples (Kitāb al-ʿibar). Contribution majeure : il invente la science de la civilisation humaine (ʿilm al-ʿumrān al-basharī) et de la société humaine — une discipline nouvelle qui n’existait pas dans la liste des sciences héritées.</p>\n<h2>La doctrine clé</h2>\n<p>Ibn Ḫaldūn passe en revue les doctrines des philosophes tardifs sur les questions de l’intelligence — et les ramène à la vérification sensible et expérimentale pour les objets de la civilisation : la solidarité (ʿaṣabiyya), la ville et la vie sédentaire, l’État et sa durée. Doctrine de lecture : la critique khaldounienne ferme le cycle du programme — après la métaphysique du Nécessaire, la science du social ; l’apport islamique à la pensée humaine y gagne une discipline nouvelle.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>Ibn Ḫaldūn (m. 1406) : Muqaddima et Kitāb al-ʿibar — inventeur de la science de la civilisation.</li><li>La vérification sensible et expérimentale commande les objets de la civilisation (ʿaṣabiyya, État, ville).</li><li>Sa critique clôt le cycle : après la métaphysique, la science du social.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/عبد_الرحمن_ابن_خلدون.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2r-156",
+      "titleAr": "أنشطة الدعم والتثبيت",
+      "titleFr": "Activités de soutien et de consolidation",
+      "html": "<h1>أنشطة الدعم والتثبيت</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\nأنشطة تدعم وتثبت دروس الوحدتين الأوليين:\n<blockquote><p>- تعريف الفلسفة الإسلامية وذكر خصائصها مع التمثيل.</p><p>- بيان أصولها ومصادرها، وإبراز أسباب نشأتها في العصر العباسي.</p><p>- ترتيب المدارس الفكرية (المعتزلة، الأشعرية، المتفلسفة، الإشراقية) وبطن دعوة كل مدرسة.</p><p>- عرض الأعلام الستة (الكندي، الفارابي، ابن سينا، الغزالي، ابن رشد، ابن خلدون) بآرائهم وكتبهم، وبناء الجدول المقارن بين الغزالي وابن رشد في قضية الحكمة والشريعة.</p></blockquote>",
+      "htmlFr": "<h1>Activités de soutien et de consolidation</h1>\n<p>Leçon 15 du manuel de la deuxième année du cycle secondaire. Le texte officiel du manuel étant indisponible (portail habous hors service, copie absente des dépôts), l’arabe du site est une composition de travail à remplacer à l’identique du fascicule officiel ; la traduction française est la matière du cours, revérifiée avant l’intégration du contenu officiel. Séance d’activités de consolidation des leçons 1 à 14 (le champ, les écoles, les figures).</p>\n<h2>La place de la séance</h2>\n<p>Cette séance consolide les deux premières unités du livre : la définition du champ (notion, fondements, naissance, écoles, originalité) et les six figures du programme. Le travail porte sur la restitution organisée — définitions avec exemples, causes de la naissance, rang des écoles — et sur la comparaison des positions.</p>\n<h2>Exemples d’activités proposées</h2>\n<p>Quatre familles d’exercices : définir la philosophie islamique et citer ses caractéristiques avec exemples ; exposer les sources et les causes de la naissance à l’âge abbasside ; classer les écoles (muʿtazila, ašʿarisme, péripatéticiens, illumination) avec la thèse de chacune ; présenter les six figures avec leurs doctrines et leurs œuvres, et construire le tableau comparatif al-Ġazālī/Ibn Rušd sur la question de la sagesse et de la Loi. Les énoncés exacts du fascicule officiel restent indisponibles — la séance est composée de travail.</p>\n<p>Réserves de consignation : les exercices exacts du fascicule habous sont indisponibles (portail hors service) — la séance est composée à partir des chapitres du cours, à remplacer par les énoncés officiels.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>La séance consolide les deux premières unités : champ et figures.</li><li>Restitution organisée : définitions, causes, rang des écoles.</li><li>Tableau comparatif al-Ġazālī/Ibn Rušd : l’exercice central du semestre.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/أنشطة_الدعم_والتثبيت.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2r-157",
+      "titleAr": "نظرية المعرفة في الفلسفة الإسلامية مفهومها وموضوعاتها",
+      "titleFr": "La théorie de la connaissance dans la philosophie islamique : notion et thèmes",
+      "html": "<h1>نظرية المعرفة في الفلسفة الإسلامية مفهومها وموضوعاتها</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\nنظرية المعرفة في الفلسفة الإسلامية - مفهومها وموضوعها:\n<blockquote><p>المعرفة عندهم: وصول صورة المعلوم إلى العقل بطريق صحيح. وأنواعها: التصور (تعقل الماهية) والتصديق (الحكم على القضايا). وموضوع النظر في المعرفة: بحث أدوات الوصول إليها وأسبابها، والوقوف على الثقة بها.</p></blockquote>",
+      "htmlFr": "<h1>La théorie de la connaissance dans la philosophie islamique : notion et thèmes</h1>\n<p>Leçon 16 du manuel de la deuxième année du cycle secondaire. Le texte officiel du manuel étant indisponible (portail habous hors service, copie absente des dépôts), l’arabe du site est une composition de travail à remplacer à l’identique du fascicule officiel ; la traduction française est la matière du cours, revérifiée avant l’intégration du contenu officiel. Elle définit la théorie de la connaissance dans la philosophie islamique : notion et objet.</p>\n<h2>La notion</h2>\n<p>Dans la philosophie islamique, la connaissance est l’arrivée de l’image du connu à l’intelligence par une voie sûre. Elle se divise en deux espèces : la conception (taṣawwur) — saisir l’essence d’une chose — et l’assentiment (taṣdīq) — juger d’une proposition par oui ou par non.</p>\n<h2>L’objet de la théorie</h2>\n<p>La théorie de la connaissance a pour objet de rechercher les instruments par lesquels la connaissance s’atteint, ses causes, et de s’arrêter sur la confiance qu’elle mérite — la question de la certitude. Les écoles divergent sur les réponses : la leçon suivante donnera les sources et les limites admises par chacune.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>La connaissance : l’image du connu parvenue à l’intelligence par une voie sûre.</li><li>Deux espèces : conception (l’essence) et assentiment (le jugement).</li><li>L’objet de la théorie : instruments, causes, degré de confiance — la question de la certitude.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/نظرية_المعرفة_في_الفلسفة_الإسلامية_مفهومها_وموضوعاتها.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2r-158",
+      "titleAr": "نظرية المعرفة في الفلسفة الإسلامية: مصادرها وحدودها",
+      "titleFr": "La théorie de la connaissance dans la philosophie islamique : sources et limites",
+      "html": "<h1>نظرية المعرفة في الفلسفة الإسلامية: مصادرها وحدودها</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\nنظرية المعرفة في الفلسفة الإسلامية - مصادرها وحدودها:\n<blockquote><p>مصادر المعرفة عندهم: الحس، والعقل، والخبر (الخبر الصادق: الوحي)، وقعدها وقعدها الشهود الوجداني في العرفان. ولكل مصدر حدوده: الحس على المقدرات المتغيرة، والعقل على المطلقات والقضايا العقلية، والخبر على الغيبيات. والفلاسفة جعلوا العقل قاضياً، والأشاعرة جعلوا النقل معقولاً في الركن في الغيبيات، والإشراقيون قعدوا بقلب النور الوجداني.</p></blockquote>",
+      "htmlFr": "<h1>La théorie de la connaissance dans la philosophie islamique : sources et limites</h1>\n<p>Leçon 17 du manuel de la deuxième année du cycle secondaire. Le texte officiel du manuel étant indisponible (portail habous hors service, copie absente des dépôts), l’arabe du site est une composition de travail à remplacer à l’identique du fascicule officiel ; la traduction française est la matière du cours, revérifiée avant l’intégration du contenu officiel. Elle traite les sources de la connaissance et leurs limites selon les écoles.</p>\n<h2>Les sources</h2>\n<p>Les sources de la connaissance dans la philosophie islamique : les sens (al-ḥiss), l’intelligence (al-ʿaql), la transmission — le rapport vrai qui est la révélation (al-khabar), et le témoignage de la présence mystique (ash-shuhūd al-wijdānī) chez les écoles de l’illumination et du soufisme. Chaque source a ses limites : les sens portent sur les quantités changeantes ; l’intelligence sur les universaux et les jugements rationnels ; la transmission sur les réalités cachées (ghaybiyyāt).</p>\n<h2>Les positions des écoles</h2>\n<p>Les écoles se partagent la primauté : les philosophes font de l’intelligence le juge ; les ašʿarites font de la transmission une source rationnellement recevable, décisive dans les réalités cachées ; les ishrāqīnes font passer le cœur par la lumière de la présence. Doctrine du manuel : la philosophie islamique n’annule aucune source — elle règle leur coopération, et la certitude se juge selon l’objet : sensible, rationnel ou révélé.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>Quatre sources : sens, intelligence, révélation (khabar), témoignage de présence.</li><li>Limites : sens sur le changeant, intelligence sur les universaux, transmission sur les cachées.</li><li>Primauté disputée : ʿaql (philosophes), naql recevable (ašʿarites), lumière de la présence (ishrāq).</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/نظرية_المعرفة_في_الفلسفة_الإسلامية_مصادرها_وحدودها.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2r-159",
+      "titleAr": "صفات الله تعالى في الفلسفة الإسلامية",
+      "titleFr": "Les attributs divins dans la philosophie islamique",
+      "html": "<h1>صفات الله تعالى في الفلسفة الإسلامية</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\nصفات الله تعالى في الفلسفة الإسلامية:\n<blockquote><p>المسألة الكبرى: كيف نثبت صفات الله تعالى بلا تشبيه ولا تعطيل؟ فالمتصوفة القديمة وقفوا عند نفيها على حصر الصفات بثبوت الله ونفي النقص، والمعتزلة جعلت الأحوال أعداً، وأثبت الأشعرة ما أثبته القرآن والسنة بلا كيفية، والفلاسفة بحثوا في صفات الوجود والوحدانية والعلم والإرادة والقدرة.</p></blockquote>",
+      "htmlFr": "<h1>Les attributs divins dans la philosophie islamique</h1>\n<p>Leçon 18 du manuel de la deuxième année du cycle secondaire. Le texte officiel du manuel étant indisponible (portail habous hors service, copie absente des dépôts), l’arabe du site est une composition de travail à remplacer à l’identique du fascicule officiel ; la traduction française est la matière du cours, revérifiée avant l’intégration du contenu officiel. Elle traite les attributs de Dieu dans la philosophie islamique : la question et les positions.</p>\n<h2>La question et les positions</h2>\n<p>La question majeure : comment affirmer les attributs de Dieu sans assimilation (tashbīh) ni vacuité (taʿṭīl) ? Les muʿtazilites traitent les attributs comme des états vides ; les ašʿarites affirment ce que le Coran et la sunna affirment sans chercher le comment ; les philosophes raisonnent sur les attributs d’existence, d’unicité, de science, de volonté et de puissance en les rapportant à la pure essence.</p>\n<h2>La doctrine</h2>\n<p>La doctrine du manuel : la voie sûre affirme les attributs tels que la révélation les porte, en gardant l’unicité — ni assimilation ni vacuité. Les philosophes musulmans ont enrichi la discussion : la connaissance de Dieu y devient un exercice de pure raison sur l’être nécessaire, et la théologie y gagne ses concepts d’essence et d’attributs. La leçon suivante détaillera l’attribut de l’existence.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>La question : affirmer les attributs sans tashbīh ni taʿṭīl.</li><li>Positions : états vides (muʿtazila), affirmation sans comment (ašʿarisme), attributs rapportés à l’essence (philosophes).</li><li>La voie sûre : ce que la révélation porte, en gardant l’unicité.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/صفات_الله_تعالى_في_الفلسفة_الإسلامية.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2r-160",
+      "titleAr": "صفات الله سبحانه وتعالى في الفلسفة الإسلامية (الوجود)",
+      "titleFr": "Les attributs divins dans la philosophie islamique : l'existence",
+      "html": "<h1>صفات الله سبحانه وتعالى في الفلسفة الإسلامية (الوجود)</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\nصفات الله سبحانه وتعالى في الفلسفة الإسلامية - الوجود:\n<blockquote><p>الواجب الوجود هو الله تعالى؛ فكل ما سواه ممكن الوجود، لا يلزم وجوده وجوده، ولذاته إلا بغيره. ودليل الفلاسفة: الدائرة الممكنة لا تلزم إلا بواجب الوجود جل وعلا، والدليل يقوم على النظر في الأشياء ذاتها دون الحركة. وأثبت المتكلمون الوجود بالنظر في الأكوان والأبدان وما فيها من الحوار والنظمة.</p></blockquote>",
+      "htmlFr": "<h1>Les attributs divins dans la philosophie islamique : l’existence</h1>\n<p>Leçon 19 du manuel de la deuxième année du cycle secondaire. Le texte officiel du manuel étant indisponible (portail habous hors service, copie absente des dépôts), l’arabe du site est une composition de travail à remplacer à l’identique du fascicule officiel ; la traduction française est la matière du cours, revérifiée avant l’intégration du contenu officiel. Elle traite l’attribut de l’existence et les preuves de l’existence de Dieu.</p>\n<h2>L’attribut de l’existence</h2>\n<p>L’Être nécessaire (wājib al-wujūd) est Dieu — tout ce qui n’est pas Lui est possible d’existence : son existence ne découle pas de son essence, elle lui vient d’un autre. La preuve des philosophes : la chaîne des possibles ne se termine que par un Nécessaire — et l’argument se construit sur la considération des choses elles-mêmes, sans recours au mouvement (différence d’avec Aristote).</p>\n<h2>Les preuves des théologiens et la doctrine</h2>\n<p>Les théologiens affirment l’existence de Dieu par la considération des corps et de ce qu’ils portent d’accidents et d’ordre — l’argument de l’harmonie et de la structure. Doctrine du manuel : les deux voies convergent — l’un ne réfute pas l’autre ; la philosophie islamique unifie l’ontologie (le Nécessaire d’Ibn Sīnā) et la théologie de l’harmonie, et c’est cette unification que les écoles suivantes discuteront.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>L’Être nécessaire est Dieu ; tout autre est possible — l’existence lui vient d’un autre.</li><li>La preuve philosophique : la chaîne des possibles s’arrête au Nécessaire, sans recours au mouvement.</li><li>La preuve théologique : l’ordre et l’accident des corps — les deux voies convergent.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/صفات_الله_سبحانه_وتعالى_في_الفلسفة_الإسلامية_الوجود.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2r-161",
+      "titleAr": "أفعال الله تعالى",
+      "titleFr": "Les actes de Dieu Très-Haut",
+      "html": "<h1>أفعال الله تعالى</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\nأفعال الله تعالى:\n<blockquote><p>الخلق، والإيجاد، والرزق، والإحياء، والإماتة. تلتقي الفلسفة والكلام: أن لله صفة الإيجاد؛ فالفلاسفة يقولون الإصدار، والمتكلمون يقولون الخلق — اختلاف لفظ قد يخفي موافقة: أن كل شيء منه تعالى.</p></blockquote>",
+      "htmlFr": "<h1>Les actes de Dieu Très-Haut</h1>\n<p>Leçon 20 du manuel de la deuxième année du cycle secondaire. Le texte officiel du manuel étant indisponible (portail habous hors service, copie absente des dépôts), l’arabe du site est une composition de travail à remplacer à l’identique du fascicule officiel ; la traduction française est la matière du cours, revérifiée avant l’intégration du contenu officiel. Elle traite les actes de Dieu selon le dialogue de la philosophie et du kalām.</p>\n<h2>Le recensement du manuel</h2>\n<p>Les actes de Dieu recensés par la leçon : la création, la génération, la subsistance (rizq), la vivification et la mort. Le débat scolaire : kalām et falsafa se retrouvent sur le fait que Dieu est responsable de ces œuvres — les philosophes disent « l’émanation » (émettre de l’acte pur), les mutakallimūn disent « la création » — divergence de vocabulaire qui peut cacher une harmonie : l’un dit la production et l’autre la causalité, le discours se recouvre dans la conclusion commune que tout vient de Lui.</p>\n<h2>La doctrine</h2>\n<p>L’agencement philosophico-théologique tient en une phrase : Dieu crée librement selon sa sagesse ; l’existence du monde n’est jamais un hasard. La leçon prépare les thèmes qui suivent — l’âme, la liberté — où le même dialogue des langages se poursuit.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>Cinq actes recensés : création, génération, subsistance, vivification, mort.</li><li>émanation (philosophes) / création (mutakallimūn) : vocabulaires qui se recouvrent.</li><li>Dieu crée librement selon sa sagesse — l’existence du monde n’est pas un hasard.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/أفعال_الله_تعالى.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2r-162",
+      "titleAr": "النفس والإنسان",
+      "titleFr": "L'âme et l'être humain",
+      "html": "<h1>النفس والإنسان</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\nالنفس عند ابن سينا ثلاثة أنواع:\n<blockquote><p>النفس النامية (النمو والتغذية والتوالد)، والنفس الحيوانية (الإدراك والحركة والشهوة)، والنفس الناطقة (العقل والإرادة). والإنسان جوهر مفارق واحد، والنفس الناطقة تفارق الجسم في ثبوتها.</p></blockquote>",
+      "htmlFr": "<h1>L’âme et l’être humain</h1>\n<p>Leçon 21 du manuel de la deuxième année du cycle secondaire. Le texte officiel du manuel étant indisponible (portail habous hors service, copie absente des dépôts), l’arabe du site est une composition de travail à remplacer à l’identique du fascicule officiel ; la traduction française est la matière du cours, revérifiée avant l’intégration du contenu officiel. Elle traite l’âme et l’être humain selon le schéma avicennien.</p>\n<h2>Le schéma des trois âmes</h2>\n<p>L’âme et l’être humain, volet le plus lu du manuel. Schéma avicennien : trois âmes — l’âme végétative (croissance, nutrition, reproduction), l’âme animale (perception, mouvement, appétits), l’âme parlée (nafs nāṭiqa : l’intelligence et la volonté rationnelle). L’homme est une unité : une seule âme, dont les degrés se tiennent, unie à un corps.</p>\n<h2>La doctrine de l’immortalité rationnelle</h2>\n<p>L’âme parlée est substance indépendante du corps — substance, pas accident, preuve par la pensée qui n’a pas d’organe. Doctrine liée à la leçon suivante : si l’âme est capable de nouveauté, elle est capable de responsabilité — la leçon sur l’âme fonde celle sur la liberté.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>Trois âmes : végétative, animale, parlée — l’homme en est l’unité.</li><li>L’âme parlée est substance indépendante du corps (preuve : la pensée sans organe).</li><li>Âme capable de nouveauté → capable de responsabilité : pont vers la leçon suivante.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/النفس_والإنسان.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2r-163",
+      "titleAr": "الحرية والمسؤولية",
+      "titleFr": "Liberté et responsabilité",
+      "html": "<h1>الحرية والمسؤولية</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\nالحرية والمسؤولية:\n<blockquote><p>يقرر الفيلسوف المسلم أن الإنسان ذو اختيار وذو مسؤولية في أفعاله — خلاف ما في أصول الجبرية ومنعهم القرائية؛ والتوفيق بينهما: يخلق الله الفعل ولا يبطل اختيار العبد، وعلى الكسب الذي هو الاختيار الواقع بين الاضطرار والاستقلال.</p></blockquote>",
+      "htmlFr": "<h1>Liberté et responsabilité</h1>\n<p>Leçon 22 du manuel de la deuxième année du cycle secondaire. Le texte officiel du manuel étant indisponible (portail habous hors service, copie absente des dépôts), l’arabe du site est une composition de travail à remplacer à l’identique du fascicule officiel ; la traduction française est la matière du cours, revérifiée avant l’intégration du contenu officiel. Elle traite la liberté et la responsabilité dans la philosophie islamique.</p>\n<h2>La position de l’école</h2>\n<p>Liberté et responsabilité. La position de la philosophie islamique, conforme à la ligne sunnite : l’homme possède une volonté (irāda) réelle, pensée comme choix (ikhtiyār) — opposée à la fois aux Jabriyya (qui nient l’initiative humaine) et à l’autonomie des Qadariyya (qui nient l’emprise divine).</p>\n<h2>La réconciliation et la conséquence</h2>\n<p>La réconciliation est celle du kasb : Dieu crée l’acte sans anéantir le choix du serviteur. Conséquence : la responsabilité morale et légale — l’homme répondra devant Dieu de ses actes. Doctrine du manuel : la liberté n’est pas l’indépendance ontologique — c’est la portée effective de l’humain sur son chemin.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>L’homme a une volonté réelle : ni le déterminisme des Jabriyya ni l’autonomie des Qadariyya.</li><li>Le kasb : Dieu crée l’acte sans anéantir le choix du serviteur.</li><li>La liberté n’est pas l’indépendance ontologique — c’est la portée effective du choix.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/الحرية_والمسؤولية.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2r-164",
+      "titleAr": "القيم والأخلاق في الفلسفة الإسلامية (القيم الاجتماعية)",
+      "titleFr": "Valeurs et éthique dans la philosophie islamique : les valeurs sociales",
+      "html": "<h1>القيم والأخلاق في الفلسفة الإسلامية (القيم الاجتماعية)</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\nالقيم الاجتماعية في الفلسفة الإسلامية تدور على:\n<blockquote><p>العدل رأسي القيم، والرحمة، والتعاون، والإيثار. تنظم العلاقات بين أفراد المجتمع، وتشدها إلى الغاية الاجتماعية التي بيَّنها الفارابي في المدينة الفاضلة.</p></blockquote>",
+      "htmlFr": "<h1>Valeurs et éthique dans la philosophie islamique : les valeurs sociales</h1>\n<p>Leçon 23 du manuel de la deuxième année du cycle secondaire. Le texte officiel du manuel étant indisponible (portail habous hors service, copie absente des dépôts), l’arabe du site est une composition de travail à remplacer à l’identique du fascicule officiel ; la traduction française est la matière du cours, revérifiée avant l’intégration du contenu officiel. Elle ouvre le triptyque des valeurs : les valeurs sociales.</p>\n<h2>Le recensement</h2>\n<p>Première leçon du triptyque d’éthique : les valeurs sociales, qui règlent la vie en commun. Les valeurs qui gouvernent le rapport aux autres : la justice (ʿadl) comme socle, la miséricorde (raḥma), la coopération (taʿāwun), l’altruisme (īthār) — chaque valeur adossée à des textes et animée par la théorie de la cité vertueuse d’al-Fārābī.</p>\n<h2>La doctrine</h2>\n<p>Les valeurs ne sont pas un artifice passager : l’ordre social repose sur elles, et le bien de soi et celui du groupe s’articulent jusqu’à leur perfection dans la Madīna fāḍila. La leçon prépare le passage de la valeur sociale à la vertu personnelle (leçon suivante).</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>Quatre valeurs sociales : justice (socle), miséricorde, coopération, altruisme.</li><li>Chaque valeur est adossée à des textes et animée par la cité vertueuse.</li><li>L’ordre social repose sur les valeurs — bien de soi et bien du groupe s’articulent.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/القيم_والأخلاق_في_الفلسفة_الإسلامية_القيم_الاجتماعية.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2r-165",
+      "titleAr": "القيم والأخلاق في الفلسفة الإسلامية (الفضيلة)",
+      "titleFr": "Valeurs et éthique dans la philosophie islamique : la vertu (faḍīla)",
+      "html": "<h1>القيم والأخلاق في الفلسفة الإسلامية (الفضيلة)</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\nالفضيلة في الفلسفة الإسلامية:\n<blockquote><p>أن تكون العادة العقلية مسيطرة على الشهوة — الاعتدال بين الإفراط والتفريط. وفضائل الأنفس أربعة أساسية: الحكمة، والشجاعة، والعفة، والعدالة، ولها مواضع من أجزاء النفس.</p></blockquote>",
+      "htmlFr": "<h1>Valeurs et éthique dans la philosophie islamique : la vertu (faḍīla)</h1>\n<p>Leçon 24 du manuel de la deuxième année du cycle secondaire. Le texte officiel du manuel étant indisponible (portail habous hors service, copie absente des dépôts), l’arabe du site est une composition de travail à remplacer à l’identique du fascicule officiel ; la traduction française est la matière du cours, revérifiée avant l’intégration du contenu officiel. Elle traite la vertu comme entraînement de l’âme.</p>\n<h2>La définition recueillie et islamisée</h2>\n<p>La vertu (faḍīla) : la définition aristotélicienne recueillie et islamisée — la vertu est l’habitude de l’âme qui établit la part rationnelle en tête sur la part passionnelle, la mesure (iʿtidāl) entre l’excès et le défaut. Le schéma des vertus fondamentales (sagesse, courage, tempérance, justice) correspond aux trois parts de l’âme (leçon 21) et à leurs équilibres.</p>\n<h2>La doctrine de l’entraînement</h2>\n<p>La vertu n’est pas une posture mais un entraînement — elle s’acquiert, s’entretient et se perd ; c’est ce que les manuels d’éthique islamique (comme le Tahdhīb al-akhlāq de Miskawayh) codifient. La leçon relie ainsi la psychologie (trois âmes) à l’éthique (quatre vertus) et à la doctrine du bonheur (leçon suivante).</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>La vertu : habitude de l’âme où la raison domine la passion — mesure entre excès et défaut.</li><li>Quatre vertus fondamentales : sagesse, courage, tempérance, justice.</li><li>La vertu est un entraînement : elle s’acquiert, s’entretient, se perd (Miskawayh).</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/القيم_والأخلاق_في_الفلسفة_الإسلامية_الفضيلة.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2r-166",
+      "titleAr": "القيم والأخلاق في الفلسفة الإسلامية (السعادة)",
+      "titleFr": "Valeurs et éthique dans la philosophie islamique : le bonheur (saʿāda)",
+      "html": "<h1>القيم والأخلاق في الفلسفة الإسلامية (السعادة)</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\nالسعادة عند فلاسفة الإسلام:\n<blockquote><p>نهاية الكمال الإنساني، في الدنيا بالاعتدال وضبط النفس وفي اجتماع الحياة الفاضلة، وفي الآخرة بالقرب من الله تعالى — مقاربة الفارابي في المدينة الفاضلة ومقاربة الغزالي في تزكية النفس.</p></blockquote>",
+      "htmlFr": "<h1>Valeurs et éthique dans la philosophie islamique : le bonheur (saʿāda)</h1>\n<p>Leçon 25 du manuel de la deuxième année du cycle secondaire. Le texte officiel du manuel étant indisponible (portail habous hors service, copie absente des dépôts), l’arabe du site est une composition de travail à remplacer à l’identique du fascicule officiel ; la traduction française est la matière du cours, revérifiée avant l’intégration du contenu officiel. Elle traite le bonheur — couronnement du triptyque des valeurs.</p>\n<h2>Le bonheur, fin de la perfection humaine</h2>\n<p>Le bonheur (saʿāda) — couronnement de la leçon et du manuel. Idée scolaire : le bonheur est la fin de la perfection humaine, se déclinant en deux volets : le bonheur d’ici-bas (harmonie sociale dans la cité vertueuse) et le bonheur de l’au-delà (la connaissance de Dieu et la proximité).</p>\n<h2>Les deux approches et la doctrine</h2>\n<p>Chez al-Fārābī la félicité est à la fois politique et métaphysique ; chez al-Ghazālī elle est le fruit de la purification de l’âme (tazkiya). Doctrine : le bonheur n’est pas le plaisir — il se forme dans une éthique de la mesure, couronnée par l’amour de la révélation, la traversée des épreuves entrant dans son prix.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>Le bonheur est la fin de la perfection humaine : ici-bas (cité vertueuse) et au-delà (proximité de Dieu).</li><li>al-Fārābī : félicité politique et métaphysique ; al-Ghazālī : fruit de la tazkiya.</li><li>Le bonheur n’est pas le plaisir — il se forme dans l’éthique de la mesure.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/القيم_والأخلاق_في_الفلسفة_الإسلامية_السعادة.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2r-167",
+      "titleAr": "أثر الفلسفة الإسلامية في الفكر الإنساني",
+      "titleFr": "L'apport de la philosophie islamique à la pensée humaine",
+      "html": "<h1>أثر الفلسفة الإسلامية في الفكر الإنساني</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\nأثر الفلسفة الإسلامية في الفكر الإنساني:\n<blockquote><p>للفلسفة الإسلامية أثر كبير في الفكر الإنساني: نقلت العلوم إلى أوروبا وغذت النهضة الأوروبية، وكان ابن سينا وابن رشد مرجعين في المدارس اللاتينية حتى القرن السادس عشر.</p></blockquote>",
+      "htmlFr": "<h1>L’apport de la philosophie islamique à la pensée humaine</h1>\n<p>Leçon 26 du manuel de la deuxième année du cycle secondaire. Le texte officiel du manuel étant indisponible (portail habous hors service, copie absente des dépôts), l’arabe du site est une composition de travail à remplacer à l’identique du fascicule officiel ; la traduction française est la matière du cours, revérifiée avant l’intégration du contenu officiel. Elle traite l’apport de la philosophie islamique à la pensée humaine.</p>\n<h2>Le legs en trois volets</h2>\n<p>La philosophie islamique irrigue trois volets de la pensée humaine. Premièrement, l’Occident médiéval : par les traductions latines du XIIe siècle (Tolède), Avicenne et Averroès deviennent des références obligées des écoles latines — la métaphysique du Nécessaire nourrit le thomisme, le commentaire aristotélicien avicennien et averroïque façonne la scolastique. Deuxièmement, le renouveau scientifique européen : les écrits médicaux (le Canon) et optiques passent dans le circuit universitaire jusqu’au XVIe siècle.</p>\n<h2>La doctrine de lecture</h2>\n<p>Troisièmement, la pensée islamique moderne et contemporaine : les philosophes du XXe siècle, du Caire à Fès, relient le patrimoine aux questions de la modernité. Doctrine de lecture : la philosophie islamique n’est pas une page tournée — c’est une artère vivante de la pensée mondiale.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>Trois volets du legs : Occident médiéval, renouveau scientifique, pensée contemporaine.</li><li>Avicenne et Averroès, références des écoles latines ; le Canon dans les universités jusqu’au XVIe siècle.</li><li>La philosophie islamique est une artère vivante de la pensée mondiale.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/أثر_الفلسفة_الإسلامية_في_الفكر_الإنساني.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2r-168",
+      "titleAr": "لائحة المصادر والمراجع",
+      "titleFr": "Liste des sources et références",
+      "html": "<h1>لائحة المصادر والمراجع</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\nلائحة المصادر والمراجع — [المحتوى الرسمي في انتظار توفر الكتاب المدرسي الرسمي]",
+      "htmlFr": "<h1>Liste des sources et références</h1>\n<p>Leçon 27 du manuel de la deuxième année du cycle secondaire. Le texte officiel du manuel étant indisponible (portail habous hors service, copie absente des dépôts), l’arabe du site est une composition de travail à remplacer à l’identique du fascicule officiel ; la traduction française est la matière du cours, revérifiée avant l’intégration du contenu officiel. Entrée de clôture : la liste officielle des sources et références du manuel.</p>\n<h2>La bibliographie officielle</h2>\n<p>Cette entrée porte la liste officielle des sources et références du manuel de philosophie islamique de la deuxième année. Le portail officiel étant hors service et la copie du fascicule absente des dépôts vérifiés, le contenu exact de la bibliographie reste à recopier du fascicule dès son retour. Les sources déclarées par la livraison de travail sont : ash-Shifāʾ d’Ibn Sīnā, sīrat al-ʿulamāʾ (le Fihrist d’Ibn an-Nadīm, Taʾrīkh al-ḥukamāʾ d’Ibn al-Qifṭī), Faṣl al-maqāl d’Ibn Rushd et la Muqaddima d’Ibn Ḫaldūn.</p>\n<p>Réserves de consignation : contenu de la bibliographie non disponible (fascicule 404) — repère posé, à recopier du fascicule officiel.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>Entrée de clôture : bibliographie officielle du manuel.</li><li>Sources déclarées du cours : ash-Shifāʾ, Fihrist d’Ibn an-Nadīm, Taʾrīkh al-ḥukamāʾ d’Ibn al-Qifṭī, Faṣl al-maqāl, Muqaddima d’Ibn Ḫaldūn.</li><li>Contenu exact à recopier du fascicule officiel dès son retour.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/لائحة_المصادر_والمراجع.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2r-169",
+      "titleAr": "فهرس الموضوعات",
+      "titleFr": "Index des thèmes",
+      "html": "<h1>فهرس الموضوعات</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\nفهرس الموضوعات:\n<blockquote><p>- المفهوم والخصائص، الأصول والاستمداد، النشأة والتطور، المدارس (الدروس 3-6)</p><p>- أصالة الفلسفة الإسلامية وامتداداتها؛ العلاقة بين الحكمة والشريعة (7-8)</p><p>- الأعلام: الكندي، الفارابي، ابن سينا، الغزالي، ابن رشد، ابن خلدون؛ أنشطة الدعم والتثبيت (9-15)</p><p>- نظرية المعرفة: مفهومها وموضوعها، مصادرها وحدودها (16-17)</p><p>- صفات الله وأفعاله (18-20)؛ النفس والإنسان؛ الحرية والمسؤولية (21-22)</p><p>- القيم والأخلاق: القيم الاجتماعية، الفضيلة، السعادة (23-25)؛ الأثر في الفكر الإنساني (26)</p></blockquote>",
+      "htmlFr": "<h1>Index des thèmes</h1>\n<p>Leçon 28 du manuel de la deuxième année du cycle secondaire. Le texte officiel du manuel étant indisponible (portail habous hors service, copie absente des dépôts), l’arabe du site est une composition de travail à remplacer à l’identique du fascicule officiel ; la traduction française est la matière du cours, revérifiée avant l’intégration du contenu officiel. Entrée de clôture : l’index des thèmes du manuel.</p>\n<h2>L’index des thèmes</h2>\n<p>Le présent index reflète la structure du manuel : la définition du champ (notion, fondements, naissance, écoles, originalité), la question-cadre de la sagesse et de la Loi, les six figures du programme encadrées par la séance d’activités, puis les questions centrales — théorie de la connaissance, attributs et actes de Dieu, âme et liberté, valeurs et bonheur — et l’apport de la philosophie islamique à la pensée humaine.</p>\n<h2>Lecture de l’index</h2>\n<p>La progression va du champ aux figures, des figures aux questions philosophiques, pour finir sur le legs mondial. L’index sert de carte de révision : l’élève y retrouve la série des unités et le rang des leçons.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>L’index reflète la progression : champ, figures, questions, legs.</li><li>Les six figures sont encadrées par la séance d’activités.</li><li>Les questions centrales occupent la seconde moitié du livre.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2026/التعليم-العتيق/الكتب-المدرسية/الفكر-الإسلامي-الفلسفة-الإسلامية-الثانية-ثانوي/الفهرس.pdf",
+      "pdfOnly": true
+    }
+  ]
 }
