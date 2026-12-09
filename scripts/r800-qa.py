@@ -20,7 +20,7 @@ rep = []
 def w(line):
     rep.append(line); print(line)
 
-BOOKS = ("fikr-islami-tanawi-1", "tajwid-3es", "fikr-islami-tanawi-2", "qiraat-tanawi-2", "qiraat-tanawi-3", "ulum-hadith-tanawi-3", "taqtit-tanawi-3")
+BOOKS = ("fikr-islami-tanawi-1", "tajwid-3es", "fikr-islami-tanawi-2", "qiraat-tanawi-2", "qiraat-tanawi-3", "ulum-hadith-tanawi-3", "taqtit-tanawi-3", "fikr-islami-tanawi-3")
 results = {}
 for slug in BOOKS:
     path = f"{REPO}/content/books/{slug}.json"
