@@ -1,271 +1,271 @@
 {
- "id": "tajwid-3es",
- "subject": "tajwid",
- "level": "3es",
- "subjectAr": "التجويد",
- "levelAr": "التجويد-الثالثة-إعدادي-عتيق",
- "titleAr": "التجويد من نظم الدرر اللوامع لابن بري بشرح النجوم الطوالع لإبراهيم المارغني",
- "titleFr": "Tajwīd — al-Durar al-Lawāmiʿ d'Ibn Barrī (suite)",
- "pdfUrl": null,
- "intro": {
-  "docId": "20267",
-  "titleAr": "التجويد من نظم الدرر اللوامع لابن بري بشرح النجوم الطوالع لإبراهيم المارغني للسنة الثالثة من التعليم الإعدادي العتيق",
-  "titleFr": "Présentation du manuel",
-  "html": "<h1> التجويد من نظم الدرر اللوامع لابن بري بشرح النجوم الطوالع لإبراهيم المارغني للسنة الثالثة من التعليم الإعدادي العتيق</h1>\n <dl>\n <dt></dt>\n <dd>\n \n </dd>\n </dl>\n <p></p>\n <p>&nbsp;الحمد لله الذي أنزل على عبده الكتاب ولم يجعل له عوجا، والصلاة والسلام على سيدنا محمد خير من تلا آيات الكتاب مجودا، وآله وصحبه الأخيار، ما تليت آيات القرآن الكريم آناء الليل وأطراف النهار.</p>\n <p>أيها التلميذ، أيتها التلميذة: يسعدنا أن نضع بين يديكما كتابكما هذا: «التجويد من نظم الدرر اللوامع لابن بري بشرح النجوم الطوالع لإبراهيم الـمارغني» للسنة الثالثة من التعليم الإعدادي العتيق، آملين أن يعينكما على ضبط الـمباحث التجويدية الجليلة التي يتضمنها، وتطبيقها في كل ما تتلوانه من آيات الكتاب الـمبين، ترجوان بذلك تجارة مع الله لن تبور، ويوفيكما أجركما، ويزيدكما من فضله؛ فهو الغفور الشكور.</p>\n <p>ويحتوي هذا الكتاب على أبواب مهمة، لا يستغني عنها من يريد التمهر في تلاوة كتاب الله تعالى، وهي متممة لما درستماه في السنتين الـماضيتين، وقد بذلنا وسعنا لتذليل الصعب، وتقريب البعيد، وحرصنا على إبراز اختلاف راوِيَيْ نافع؛ ورش وقالون، واعتمدنا نظم «الدرر اللوامع»، وشرحها «النجوم الطوالع»، ومراجع مساعدة.</p>\n <p>كما تضمّن الكتاب أنشطةً تعليمية متنوعة لـمساعدتكما على تنمية معارفكما، وتطوير مهاراتكما من خلال تداريب تطبيقية، وتحفيزكما على البحث والتعلم الذاتي.</p>\n <p>وحرصا على التخلق بالقرآن الكريم، الذي هو غاية الغايات؛ أدرجنا عنصر «أتدبر وأتخلق» لتهتديا بهدي الـمصطفى سيدنا محمد صلى الله عليه وسلم وهدي صحابته الكرام رضي الله عنهم، وتقتديا بأئمة القرآن الذين جمعوا بين العلم ومكارم الأخلاق.</p>\n <p>وفقكما الله، وحقق آمالكما، وجعلكما من أهل القرآن أهل الله وخاصته.</p>\n \n <ul>\n <li>كيف أستعمل كتابي هذا<br></li>\n <li>كفايات تدريس التجويد بالسنة الثالثة من التعليم الإعدادي العتيق</li>\n <li>التوزيع الدوري والأسبوعي للدروس <br></li>\n <li>1 . باب الفتح والإمالة: التعريف، وحكم ذوات الياء مما فيه راء</li>\n <li>2 . إمالة ذوات الياء وشبهها مما لا راء فيه</li>\n <li>3 . إمالة الـمرسوم بالياء ورؤوس الآي</li>\n <li>4 . إمالة ذوات الواو والألفات قبل الراء الـمكسورة</li>\n <li>5 . الإمالة في فواتح السور، وأنواع الإمالة عند ورش</li>\n <li>6 .ما يميله قالون</li>\n <li>7 .موانع الإمالة</li>\n <li>8 . حكم (ذكرى الدار) والـمقصور الـمنون</li>\n <li>9 . باب ترقيق الراءات: الترقيق بعد ياء ساكنة أو كسرة لازمة</li>\n <li>10. مستثنيات ترقيق الراء بعد الكسرة</li>\n <li>11 . حكم (بشرر) وحكم الراء الساكنة</li>\n <li>12 . ترقيق الراء الـمكسورة وأحكام الوقف على الراء</li>\n <li>13 . أنشطة تطبيقية</li>\n <li>14 . باب اللامات: شروط تغليظها عند الإمام ورش</li>\n <li>15 . باب اللامات: ما يجوز فيه الترقيق والتغليظ عند ورش</li>\n <li>16 . باب الوقف: تعريف الوقف وأنواعه</li>\n <li>17 . الإشمام: تعريفه- محله- موانعه</li>\n <li>18 . الوقف على مرسوم الخط</li>\n <li>19 . ياءات الإضافة</li>\n <li>20 . الياءات الزوائد عند نافع</li>\n <li>21 . ما انفرد به قالون وما انفرد به ورش من الياءات الزوائد</li>\n <li>22 . باب فرش الحروف الـمفردة (1)</li>\n <li>23 . فرش الحروف (2)</li>\n <li>24 . فرش الحروف (3)</li>\n <li>25 .أنشطة تطبيقية</li>\n <li>26 . الأبيات المقررة من متن الدرر اللوامع: من أول باب الإمالة إلى آخر الـمتن</li>\n <li>لائحة الـمصادر والـمراجع</li>\n <li>هذا الفهرس",
-  "htmlFr": "<h1>Le tajwīd : le poème al-Durar al-lawāmiʿ d’Ibn Barī avec le commentaire al-Nuǧūm al-ṭawāliʿ d’Ibrāhīm al-Mārġanī — 3ᵉ année de l’enseignement collégial traditionnel</h1>\n<dl>\n<dt></dt>\n<dd>\n</dd>\n</dl>\n<p></p>\n<p>Louange à Dieu, qui a fait descendre sur Son serviteur le Livre et n’y a point mis de tortuosité ; prière et salut sur notre maître Muḥammad, le meilleur de ceux qui psalmodièrent les versets du Livre selon les règles du tajwīd, ainsi que sur sa famille et ses nobles Compagnons, tant que seront récitées les versets du Noble Coran au long de la nuit et aux extrémités du jour.</p>\n<p>Ô élève, ô étudiante : c’est avec joie que nous plaçons entre vos mains votre livre : « Le tajwīd tiré du poème al-Durar al-lawāmiʿ d’Ibn Barī, avec le commentaire al-Nuǧūm al-ṭawāliʿ d’Ibrāhīm al-Mārġanī », de la troisième année de l’enseignement collégial traditionnel (<em>taʿlīm ʿatīq</em>). Nous espérons qu’il vous aidera à maîtriser les importants chapitres de tajwīd qu’il renferme et à les appliquer à tous les versets du Livre explicite que vous récitez — dans l’espoir d’un commerce avec Dieu qui jamais ne périt, Lui qui vous acquittera votre récompense et vous accroîtra de Sa grâce, car Il est le Pardonneur, le Très-Reconnaissant.</p>\n<p>Ce livre contient des chapitres essentiels, dont ne peut se passer quiconque veut exceller dans la récitation du Livre de Dieu Très-Haut ; ils complètent ce que vous avez étudié au cours des deux années écoulées. Nous avons déployé nos efforts pour aplanir les difficultés et rendre proche ce qui était lointain ; nous avons veillé à mettre en relief les divergences entre les deux transmetteurs de Nāfiʿ — Warš et Qālūn — et nous avons retenu le poème <em>al-Durar al-lawāmiʿ</em> (« Les perles étincelantes »), son commentaire <em>al-Nuǧūm al-ṭawāliʿ</em> (« Les étoiles levantes »), ainsi que des ouvrages de référence auxiliaires.</p>\n<p>Le livre comprend en outre des activités éducatives variées destinées à vous aider à enrichir vos connaissances et à développer vos compétences à travers des exercices d’application, et à vous encourager à la recherche et à l’apprentissage autonome.</p>\n<p>Dans le souci de se parer des qualités du Noble Coran — qui est la finalité des finalités —, nous avons intégré l’élément « Je médite et je m’approprie » (<em>atadabbaru wa-atakhallaqu</em>), afin que vous suiviez la guidance de l’Élu, notre maître Muḥammad — que Dieu prie sur lui et le salue — et celle de ses nobles Compagnons — que Dieu les agrée —, et que vous preniez pour modèles les imams de la lecture coranique, qui unirent la science et les nobles caractères.</p>\n<p>Que Dieu vous accorde la réussite, réalise vos espérances et vous compte parmi les gens du Coran, les gens de Dieu et Ses élus.</p>\n<ul>\n<li>Comment j’utilise ce livre<br></li>\n<li>Compétences d’enseignement du tajwīd en troisième année de l’enseignement collégial traditionnel</li>\n<li>Répartition périodique et hebdomadaire des cours<br></li>\n<li>1. Chapitre du fatḥ et de l’imāla : définition, et statut des mots à yāʾ contenant un rāʾ</li>\n<li>2. L’imāla des mots à yāʾ et de leurs semblables dépourvus de rāʾ</li>\n<li>3. L’imāla de ce qui est noté avec yāʾ, et des rimes des versets (ruʾūs al-āy)</li>\n<li>4. L’imāla des mots à wāw et des alif [placés] avant le rāʾ kasré</li>\n<li>5. L’imāla dans les ouvertures de sourates, et les types d’imāla selon Warš</li>\n<li>6. Ce que Qālūn soumet à l’imāla</li>\n<li>7. Les empêchements de l’imāla</li>\n<li>8. Le statut de « ḏikrā al-dār » et du nom apocopé indéterminé (al-maqṣūr al-munawwan)</li>\n<li>9. Chapitre de l’atténuation des rāʾ : après un yāʾ quiescent ou une kasra stable</li>\n<li>10. Les exceptions à l’atténuation du rāʾ après kasra</li>\n<li>11. Le statut [du rāʾ dans] « bušrur » et celui du rāʾ quiescent</li>\n<li>12. L’atténuation du rāʾ kasré et les règles de l’arrêt sur le rāʾ</li>\n<li>13. Activités pratiques</li>\n<li>14. Chapitre des lām : conditions de leur empâtement selon l’imam Warš</li>\n<li>15. Chapitre des lām : ce qui admet atténuation ou empâtement selon Warš</li>\n<li>16. Chapitre de l’arrêt (waqf) : définition et types</li>\n<li>17. L’išmām (inflexion mitigée) : définition, contexte et empêchements</li>\n<li>18. L’arrêt conforme à la graphie du muṣḥaf</li>\n<li>19. Les yāʾ de liaison (yaʾāt al-iḍāfa)</li>\n<li>20. Les yāʾ pléonastiques (zawāʾid) selon Nāfiʿ</li>\n<li>21. Les yāʾ pléonastiques propres à Qālūn et à Warš</li>\n<li>22. Chapitre du déploiement des lettres isolées (1)</li>\n<li>23. Le déploiement des lettres (farš al-ḥurūf) (2)</li>\n<li>24. Le déploiement des lettres (farš al-ḥurūf) (3)</li>\n<li>25. Activités pratiques</li>\n<li>26. Les vers prescrits du mathn al-Durar al-lawāmiʿ : du début du chapitre de l’imāla à la fin du poème</li>\n<li>Liste des sources et références</li>\n<li>Le présent index</li>\n</ul>"
- },
- "lessons": [
-  {
-   "docId": "pdf-mut23h2z-447",
-   "titleAr": "باب الفتح والإمالة: التعريف، وحكم ذوات الياء مما فيه راء",
-   "titleFr": "Chapitre du fatḥ et de l'imāla : définition, et statut des mots à yāʾ contenant un rāʾ",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/الدرس_1.pdf",
-   "pdfOnly": true
+  "id": "tajwid-3es",
+  "subject": "tajwid",
+  "level": "3es",
+  "subjectAr": "التجويد",
+  "levelAr": "التجويد-الثالثة-إعدادي-عتيق",
+  "titleAr": "التجويد من نظم الدرر اللوامع لابن بري بشرح النجوم الطوالع لإبراهيم المارغني",
+  "titleFr": "Tajwīd — al-Durar al-Lawāmiʿ d'Ibn Barrī (suite)",
+  "pdfUrl": null,
+  "intro": {
+    "docId": "20267",
+    "titleAr": "التجويد من نظم الدرر اللوامع لابن بري بشرح النجوم الطوالع لإبراهيم المارغني للسنة الثالثة من التعليم الإعدادي العتيق",
+    "titleFr": "Présentation du manuel",
+    "html": "<h1> التجويد من نظم الدرر اللوامع لابن بري بشرح النجوم الطوالع لإبراهيم المارغني للسنة الثالثة من التعليم الإعدادي العتيق</h1>\n <dl>\n <dt></dt>\n <dd>\n \n </dd>\n </dl>\n <p></p>\n <p>&nbsp;الحمد لله الذي أنزل على عبده الكتاب ولم يجعل له عوجا، والصلاة والسلام على سيدنا محمد خير من تلا آيات الكتاب مجودا، وآله وصحبه الأخيار، ما تليت آيات القرآن الكريم آناء الليل وأطراف النهار.</p>\n <p>أيها التلميذ، أيتها التلميذة: يسعدنا أن نضع بين يديكما كتابكما هذا: «التجويد من نظم الدرر اللوامع لابن بري بشرح النجوم الطوالع لإبراهيم الـمارغني» للسنة الثالثة من التعليم الإعدادي العتيق، آملين أن يعينكما على ضبط الـمباحث التجويدية الجليلة التي يتضمنها، وتطبيقها في كل ما تتلوانه من آيات الكتاب الـمبين، ترجوان بذلك تجارة مع الله لن تبور، ويوفيكما أجركما، ويزيدكما من فضله؛ فهو الغفور الشكور.</p>\n <p>ويحتوي هذا الكتاب على أبواب مهمة، لا يستغني عنها من يريد التمهر في تلاوة كتاب الله تعالى، وهي متممة لما درستماه في السنتين الـماضيتين، وقد بذلنا وسعنا لتذليل الصعب، وتقريب البعيد، وحرصنا على إبراز اختلاف راوِيَيْ نافع؛ ورش وقالون، واعتمدنا نظم «الدرر اللوامع»، وشرحها «النجوم الطوالع»، ومراجع مساعدة.</p>\n <p>كما تضمّن الكتاب أنشطةً تعليمية متنوعة لـمساعدتكما على تنمية معارفكما، وتطوير مهاراتكما من خلال تداريب تطبيقية، وتحفيزكما على البحث والتعلم الذاتي.</p>\n <p>وحرصا على التخلق بالقرآن الكريم، الذي هو غاية الغايات؛ أدرجنا عنصر «أتدبر وأتخلق» لتهتديا بهدي الـمصطفى سيدنا محمد صلى الله عليه وسلم وهدي صحابته الكرام رضي الله عنهم، وتقتديا بأئمة القرآن الذين جمعوا بين العلم ومكارم الأخلاق.</p>\n <p>وفقكما الله، وحقق آمالكما، وجعلكما من أهل القرآن أهل الله وخاصته.</p>\n \n <ul>\n <li>كيف أستعمل كتابي هذا<br></li>\n <li>كفايات تدريس التجويد بالسنة الثالثة من التعليم الإعدادي العتيق</li>\n <li>التوزيع الدوري والأسبوعي للدروس <br></li>\n <li>1 . باب الفتح والإمالة: التعريف، وحكم ذوات الياء مما فيه راء</li>\n <li>2 . إمالة ذوات الياء وشبهها مما لا راء فيه</li>\n <li>3 . إمالة الـمرسوم بالياء ورؤوس الآي</li>\n <li>4 . إمالة ذوات الواو والألفات قبل الراء الـمكسورة</li>\n <li>5 . الإمالة في فواتح السور، وأنواع الإمالة عند ورش</li>\n <li>6 .ما يميله قالون</li>\n <li>7 .موانع الإمالة</li>\n <li>8 . حكم (ذكرى الدار) والـمقصور الـمنون</li>\n <li>9 . باب ترقيق الراءات: الترقيق بعد ياء ساكنة أو كسرة لازمة</li>\n <li>10. مستثنيات ترقيق الراء بعد الكسرة</li>\n <li>11 . حكم (بشرر) وحكم الراء الساكنة</li>\n <li>12 . ترقيق الراء الـمكسورة وأحكام الوقف على الراء</li>\n <li>13 . أنشطة تطبيقية</li>\n <li>14 . باب اللامات: شروط تغليظها عند الإمام ورش</li>\n <li>15 . باب اللامات: ما يجوز فيه الترقيق والتغليظ عند ورش</li>\n <li>16 . باب الوقف: تعريف الوقف وأنواعه</li>\n <li>17 . الإشمام: تعريفه- محله- موانعه</li>\n <li>18 . الوقف على مرسوم الخط</li>\n <li>19 . ياءات الإضافة</li>\n <li>20 . الياءات الزوائد عند نافع</li>\n <li>21 . ما انفرد به قالون وما انفرد به ورش من الياءات الزوائد</li>\n <li>22 . باب فرش الحروف الـمفردة (1)</li>\n <li>23 . فرش الحروف (2)</li>\n <li>24 . فرش الحروف (3)</li>\n <li>25 .أنشطة تطبيقية</li>\n <li>26 . الأبيات المقررة من متن الدرر اللوامع: من أول باب الإمالة إلى آخر الـمتن</li>\n <li>لائحة الـمصادر والـمراجع</li>\n <li>هذا الفهرس",
+    "htmlFr": "<h1>Le tajwīd : le poème al-Durar al-lawāmiʿ d’Ibn Barī avec le commentaire al-Nuǧūm al-ṭawāliʿ d’Ibrāhīm al-Mārġanī — 3ᵉ année de l’enseignement collégial traditionnel</h1>\n<dl>\n<dt></dt>\n<dd>\n</dd>\n</dl>\n<p></p>\n<p>Louange à Dieu, qui a fait descendre sur Son serviteur le Livre et n’y a point mis de tortuosité ; prière et salut sur notre maître Muḥammad, le meilleur de ceux qui psalmodièrent les versets du Livre selon les règles du tajwīd, ainsi que sur sa famille et ses nobles Compagnons, tant que seront récitées les versets du Noble Coran au long de la nuit et aux extrémités du jour.</p>\n<p>Ô élève, ô étudiante : c’est avec joie que nous plaçons entre vos mains votre livre : « Le tajwīd tiré du poème al-Durar al-lawāmiʿ d’Ibn Barī, avec le commentaire al-Nuǧūm al-ṭawāliʿ d’Ibrāhīm al-Mārġanī », de la troisième année de l’enseignement collégial traditionnel (<em>taʿlīm ʿatīq</em>). Nous espérons qu’il vous aidera à maîtriser les importants chapitres de tajwīd qu’il renferme et à les appliquer à tous les versets du Livre explicite que vous récitez — dans l’espoir d’un commerce avec Dieu qui jamais ne périt, Lui qui vous acquittera votre récompense et vous accroîtra de Sa grâce, car Il est le Pardonneur, le Très-Reconnaissant.</p>\n<p>Ce livre contient des chapitres essentiels, dont ne peut se passer quiconque veut exceller dans la récitation du Livre de Dieu Très-Haut ; ils complètent ce que vous avez étudié au cours des deux années écoulées. Nous avons déployé nos efforts pour aplanir les difficultés et rendre proche ce qui était lointain ; nous avons veillé à mettre en relief les divergences entre les deux transmetteurs de Nāfiʿ — Warš et Qālūn — et nous avons retenu le poème <em>al-Durar al-lawāmiʿ</em> (« Les perles étincelantes »), son commentaire <em>al-Nuǧūm al-ṭawāliʿ</em> (« Les étoiles levantes »), ainsi que des ouvrages de référence auxiliaires.</p>\n<p>Le livre comprend en outre des activités éducatives variées destinées à vous aider à enrichir vos connaissances et à développer vos compétences à travers des exercices d’application, et à vous encourager à la recherche et à l’apprentissage autonome.</p>\n<p>Dans le souci de se parer des qualités du Noble Coran — qui est la finalité des finalités —, nous avons intégré l’élément « Je médite et je m’approprie » (<em>atadabbaru wa-atakhallaqu</em>), afin que vous suiviez la guidance de l’Élu, notre maître Muḥammad — que Dieu prie sur lui et le salue — et celle de ses nobles Compagnons — que Dieu les agrée —, et que vous preniez pour modèles les imams de la lecture coranique, qui unirent la science et les nobles caractères.</p>\n<p>Que Dieu vous accorde la réussite, réalise vos espérances et vous compte parmi les gens du Coran, les gens de Dieu et Ses élus.</p>\n<ul>\n<li>Comment j’utilise ce livre<br></li>\n<li>Compétences d’enseignement du tajwīd en troisième année de l’enseignement collégial traditionnel</li>\n<li>Répartition périodique et hebdomadaire des cours<br></li>\n<li>1. Chapitre du fatḥ et de l’imāla : définition, et statut des mots à yāʾ contenant un rāʾ</li>\n<li>2. L’imāla des mots à yāʾ et de leurs semblables dépourvus de rāʾ</li>\n<li>3. L’imāla de ce qui est noté avec yāʾ, et des rimes des versets (ruʾūs al-āy)</li>\n<li>4. L’imāla des mots à wāw et des alif [placés] avant le rāʾ kasré</li>\n<li>5. L’imāla dans les ouvertures de sourates, et les types d’imāla selon Warš</li>\n<li>6. Ce que Qālūn soumet à l’imāla</li>\n<li>7. Les empêchements de l’imāla</li>\n<li>8. Le statut de « ḏikrā al-dār » et du nom apocopé indéterminé (al-maqṣūr al-munawwan)</li>\n<li>9. Chapitre de l’atténuation des rāʾ : après un yāʾ quiescent ou une kasra stable</li>\n<li>10. Les exceptions à l’atténuation du rāʾ après kasra</li>\n<li>11. Le statut [du rāʾ dans] « bušrur » et celui du rāʾ quiescent</li>\n<li>12. L’atténuation du rāʾ kasré et les règles de l’arrêt sur le rāʾ</li>\n<li>13. Activités pratiques</li>\n<li>14. Chapitre des lām : conditions de leur empâtement selon l’imam Warš</li>\n<li>15. Chapitre des lām : ce qui admet atténuation ou empâtement selon Warš</li>\n<li>16. Chapitre de l’arrêt (waqf) : définition et types</li>\n<li>17. L’išmām (inflexion mitigée) : définition, contexte et empêchements</li>\n<li>18. L’arrêt conforme à la graphie du muṣḥaf</li>\n<li>19. Les yāʾ de liaison (yaʾāt al-iḍāfa)</li>\n<li>20. Les yāʾ pléonastiques (zawāʾid) selon Nāfiʿ</li>\n<li>21. Les yāʾ pléonastiques propres à Qālūn et à Warš</li>\n<li>22. Chapitre du déploiement des lettres isolées (1)</li>\n<li>23. Le déploiement des lettres (farš al-ḥurūf) (2)</li>\n<li>24. Le déploiement des lettres (farš al-ḥurūf) (3)</li>\n<li>25. Activités pratiques</li>\n<li>26. Les vers prescrits du mathn al-Durar al-lawāmiʿ : du début du chapitre de l’imāla à la fin du poème</li>\n<li>Liste des sources et références</li>\n<li>Le présent index</li>\n</ul>"
   },
-  {
-   "docId": "pdf-mut23h2z-448",
-   "titleAr": "إمالة ذوات الياء وشبهها مما لا راء فيه",
-   "titleFr": "L'imāla des mots à yāʾ et de leurs semblables dépourvus de rāʾ",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/الدرس_2_إمالة_ذوات_الياء.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2z-449",
-   "titleAr": "إمالة المرسوم بالياء ورؤوس الآي",
-   "titleFr": "L'imāla de ce qui est noté avec yāʾ et des rimes des versets (ruʾūs al-āy)",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/الدرس_3_إمالة_المرسوم_بالياء_ورؤوس_الآي.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2z-450",
-   "titleAr": "إمالة ذوات الواو والألفات قبل الراء المكسورة",
-   "titleFr": "L'imāla des mots à wāw et des alif [placés] avant le rāʾ kasré",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/الدرس_4_إمالة_ذوات_الواو_والألفات.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2z-451",
-   "titleAr": "الإمالة في فواتح السور، وأنواع الإمالة عند ورش",
-   "titleFr": "L'imāla dans les ouvertures de sourates, et ses types selon Warš",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/الدرس_5_الإمالة_في_فواتح_السور.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2z-452",
-   "titleAr": "ما يميله قالون",
-   "titleFr": "Ce que Qālūn soumet à l'imāla",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/الدرس_6_ما_يميله_قالون.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2z-453",
-   "titleAr": "موانع الإمالة",
-   "titleFr": "Les empêchements de l'imāla",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/الدرس_7_موانع_الإمالة.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2z-454",
-   "titleAr": "حكم (ذكرى الدار) والمقصور المنون",
-   "titleFr": "Le statut de « ḏikrā al-dār » et du nom apocopé indéterminé (al-maqṣūr al-munawwan)",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/الدرس_8_حكم_ذكرى_الدار.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2z-455",
-   "titleAr": "باب ترقيق الراءات: الترقيق بعد ياء ساكنة أو كسرة لازمة",
-   "titleFr": "Chapitre de l'atténuation des rāʾ : après un yāʾ quiescent ou une kasra stable",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/الدرس_9_باب_ترقيق_الراءات.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2z-456",
-   "titleAr": "مستثنيات ترقيق الراء بعد الكسرة",
-   "titleFr": "Les exceptions à l'atténuation du rāʾ après kasra",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/الدرس_10_مستنيات_ترقيق_الراء.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2z-457",
-   "titleAr": "حكم (بشرر) وحكم الراء الساكنة",
-   "titleFr": "Le statut [du rāʾ dans] « bušrur » et celui du rāʾ quiescent",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/الدرس_11_حكم_بشرر.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2z-458",
-   "titleAr": "ترقيق الراء المكسورة وأحكام الوقف على الراء",
-   "titleFr": "L'atténuation du rāʾ kasré et les règles de l'arrêt sur le rāʾ",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/الدرس_12_ترقيق_الراء_المكسورة.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2z-459",
-   "titleAr": "أنشطة تطبيقية",
-   "titleFr": "Activités pratiques",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/الدرس_13_أنشطة_تطبيقية.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2z-460",
-   "titleAr": "باب اللامات: شروط تغليظها عند الإمام ورش",
-   "titleFr": "Chapitre des lām : conditions de leur empâtement selon l'imam Warš",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/الدرس_14_باب_اللامات.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2z-461",
-   "titleAr": "باب اللامات: ما يجوز فيه الترقيق والتغليظ عند ورش",
-   "titleFr": "Chapitre des lām : ce qui admet atténuation ou empâtement selon Warš",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/الدرس_15_باب_اللامات_ما_يجوز_فيه_الترقيق_والتغليظ_عند_ورش.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2z-462",
-   "titleAr": "باب الوقف: تعريف الوقف وأنواعه",
-   "titleFr": "Chapitre de l'arrêt (waqf) : définition et types",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/الدرس_16_باب_الوقف_تعريف_الوقف_وأنواعه.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2z-463",
-   "titleAr": "الإشمام: تعريفه- محله- موانعه",
-   "titleFr": "L'išmām (inflexion mitigée) : définition, contexte et empêchements",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/الدرس_17_الإشمام_تعريفه_محله_موانعه.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2z-464",
-   "titleAr": "الوقف على مرسوم الخط",
-   "titleFr": "L'arrêt conforme à la graphie du muṣḥaf",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/الدرس_18_الوقف_على_مرسوم_الخط.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2z-465",
-   "titleAr": "ياءات الإضافة",
-   "titleFr": "Les yāʾ de liaison (yaʾāt al-iḍāfa)",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/الدرس_19_ياءات_الإضافة.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2z-466",
-   "titleAr": "الياءات الزوائد عند نافع",
-   "titleFr": "Les yāʾ pléonastiques (zawāʾid) selon Nāfiʿ",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/الدرس_20_الياءات_الزوائد_عند_نافع.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2z-467",
-   "titleAr": "ما انفرد به قالون وما انفرد به ورش من الياءات الزوائد",
-   "titleFr": "Les yāʾ pléonastiques propres à Qālūn et à Warš",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/الدرس_21_ما_انفرد_به_قالون_وما_انفرد_به_ورش_من_الياءات_الزوائد.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2z-468",
-   "titleAr": "باب فرش الحروف المفردة (1)",
-   "titleFr": "Chapitre du déploiement des lettres isolées (1)",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/الدرس_22_باب_فرش_الحروف_الـمفردة.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2z-469",
-   "titleAr": "فرش الحروف (2)",
-   "titleFr": "Le déploiement des lettres (farš al-ḥurūf) (2)",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/الدرس_23_فرش_الحروف.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2z-470",
-   "titleAr": "فرش الحروف (3)",
-   "titleFr": "Le déploiement des lettres (farš al-ḥurūf) (3)",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/الدرس_24_فرش_الحروف_3.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2z-471",
-   "titleAr": "أنشطة تطبيقية",
-   "titleFr": "Activités pratiques",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/الدرس_25_أنشطة_تطبيقية.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2z-472",
-   "titleAr": "الأبيات المقررة من متن الدرر اللوامع: من أول باب الإمالة إلى آخر المتن",
-   "titleFr": "Les vers prescrits du mathn al-Durar al-Lawāmiʿ : du début du chapitre de l'imāla à la fin du poème",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/الأبيات_المقررة_من_متن_الدرر_اللوامع.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2z-473",
-   "titleAr": "لائحة المصادر والمراجع",
-   "titleFr": "Liste des sources et références",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/لائحة_الـمصادر_والـمراجع.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2z-474",
-   "titleAr": "هذا الفهرس",
-   "titleFr": "Le présent index",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/فهرس_الموضوعات.pdf",
-   "pdfOnly": true
-  }
- ]
+  "lessons": [
+    {
+      "docId": "pdf-mut23h2z-447",
+      "titleAr": "باب الفتح والإمالة: التعريف، وحكم ذوات الياء مما فيه راء",
+      "titleFr": "Chapitre du fatḥ et de l'imāla : définition, et statut des mots à yāʾ contenant un rāʾ",
+      "html": "",
+      "htmlFr": "",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/الدرس_1.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2z-448",
+      "titleAr": "إمالة ذوات الياء وشبهها مما لا راء فيه",
+      "titleFr": "L'imāla des mots à yāʾ et de leurs semblables dépourvus de rāʾ",
+      "html": "",
+      "htmlFr": "",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/الدرس_2_إمالة_ذوات_الياء.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2z-449",
+      "titleAr": "إمالة المرسوم بالياء ورؤوس الآي",
+      "titleFr": "L'imāla de ce qui est noté avec yāʾ et des rimes des versets (ruʾūs al-āy)",
+      "html": "",
+      "htmlFr": "",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/الدرس_3_إمالة_المرسوم_بالياء_ورؤوس_الآي.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2z-450",
+      "titleAr": "إمالة ذوات الواو والألفات قبل الراء المكسورة",
+      "titleFr": "L'imāla des mots à wāw et des alif [placés] avant le rāʾ kasré",
+      "html": "",
+      "htmlFr": "",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/الدرس_4_إمالة_ذوات_الواو_والألفات.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2z-451",
+      "titleAr": "الإمالة في فواتح السور، وأنواع الإمالة عند ورش",
+      "titleFr": "L'imāla dans les ouvertures de sourates, et ses types selon Warš",
+      "html": "<h1>الإمالة في فواتح السور، وأنواع الإمالة عند ورش</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\n<p>نص النظم (فواتح السور وأنواع الإمالة — lecture conservatrice depuis la copie du commentaire) :</p>\n<blockquote><p>وَقَدْ رَوَى الْأَزْرَقُ عَنْهُ الْمَحْضَا <span style=\"color:gray\">[قراءة OCR غير مؤكدة]</span></p>\n<p>وَقَدْ حَكَى قَوْمٌ مِنَ الرُّوَاةِ — بَيْنَ بَيْنَ فِيهَا بِهَا طَهَ وَذَاكَ أَرْضَى <span style=\"color:gray\">[قراءة OCR غير مؤكدة]</span></p>\n<p>تَقْلِيلَ [هَايَا] عَنْهُ وَالتَّوْرَاةَ <span style=\"color:gray\">[قراءة OCR غير مؤكدة]</span></p></blockquote>",
+      "htmlFr": "<h1>L’imāla dans les ouvertures de sourates, et ses types selon Warš</h1>\n<p>Leçon 5 du manuel de tajwīr de la troisième année du cycle secondaire, sur le poème <em>ad-Durar al-lawāmiʿ</em>. Le texte officiel du manuel étant indisponible (portail habous hors service), les vers du poème sont consignés depuis la copie archive.org du commentaire avec balises de lecture OCR honnêtes, recroisement au commentaire al-Nujūm al-Ṭawāliʿ restant à faire dès réaccessibilité du dépôt. Elle traite le cas le plus fameux du chapitre — l’ouverture ṭā-hā — et inventorie les espèces d’imāla.</p>\n<h2>Le dossier de ṭā-hā</h2>\n<p>Les ouvertures de sourates portent le cas le plus fameux du chapitre : la lettre ṭā du mot ṭā-hā — et les lettres de même famille (ṣād, yā-sīn, rāʾ, hāʾ) — reçoivent l’imāla chez Warš. La transmission distingue les voies : l’imāla pleine (al-imāla al-maḥḍ) est rapportée de la voie d’al-Azraq ; d’autres transmetteurs rapportent l’imāla intermédiaire (bayna bayna), dont le poème fait le choix agréé pour ṭā-hā.</p>\n<h2>Les espèces d’imāla</h2>\n<p>L’inventaire des espèces reconnues chez Warš oppose l’imāla pleine à l’imāla partielle (at-taqlīl), appliquée notamment aux mots de la famille de hā-yāʾ et au dossier de la Tawrāt cité par le poème. La règle pratique pour l’élève : ṭā-hā reste l’exemple nominatif de l’espèce, et l’équilibre Warš/Qālūn se joue sur l’ampleur de l’inclinaison, non sur son principe. Réserve de consignation : les bays sont balisés OCR et le recroisement au commentaire al-Nujūm aṭ-Ṭawāliʿ reste à faire.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>Les ouvertures de sourates (ṭā-hā et sa famille) reçoivent l’imāla chez Warš.</li><li>Deux espèces : imāla pleine (voie d’al-Azraq) et imāla partielle (at-taqlīl) ; le poème agréé l’intermédiaire pour ṭā-hā.</li><li>Bays balisés OCR : recroisement au commentaire à faire.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/الدرس_5_الإمالة_في_فواتح_السور.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2z-452",
+      "titleAr": "ما يميله قالون",
+      "titleFr": "Ce que Qālūn soumet à l'imāla",
+      "html": "<h1>ما يميله قالون</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\n<p>نص النظم (ما يميله قالون — lecture conservatrice) :</p>\n<blockquote><p>وَاقْرَأْ جَمِيعَ الْبَابِ بِالْفَتْحِ <span style=\"color:gray\">[قراءة OCR غير مؤكدة]</span></p>\n<p>هَارٌ لِقَالُونَ فَمَحْضُهَا رُوَى <span style=\"color:gray\">[قراءة OCR غير مؤكدة]</span></p>\n<p>وَالصَّبْرُ وَاسْمُ اللَّهِ وَالْوَيْلَاتُ <span style=\"color:gray\">[قراءة OCR غير مؤكدة]</span></p></blockquote>",
+      "htmlFr": "<h1>Ce que Qālūn soumet à l’imāla</h1>\n<p>Leçon 6 du manuel de tajwīr de la troisième année du cycle secondaire, sur le poème <em>ad-Durar al-lawāmiʿ</em>. Le texte officiel du manuel étant indisponible (portail habous hors service), les vers du poème sont consignés depuis la copie archive.org du commentaire avec balises de lecture OCR honnêtes, recroisement au commentaire al-Nujūm al-Ṭawāliʿ restant à faire dès réaccessibilité du dépôt. Elle fixe la limite exacte du geste de Qālūn par rapport à Warš.</p>\n<h2>La répartition entre les deux transmetteurs de Nāfiʿ</h2>\n<p>Alors que Warš incline largement, le poème fixe ce que Qālūn incline pour sa part : la doctrine rapportée est que Qālūn restreint son imāla à certains cas nommés, et le poème cite les nominatifs où l’inclinaison est rapportée pour lui de façon pleine (maḥḍ). Le reste du chapitre se lit chez Qālūn au fatḥ — d’où le bay d’énumération cité en lecture conservatrice (ṣabr, nom de Dieu, wailāt).</p>\n<h2>La règle de lecture</h2>\n<p>L’intérêt pratique de la leçon : l’élève ne doit pas confondre « Warš incline » avec « tous les transmetteurs de Nāfiʿ inclinent » — la leçon canonise l’exacte limite du geste de Qālūn. Réserve de consignation : le verbatim des bays est fragile à l’OCR et la doctrine nominative se vérifie au commentaire (pp. ~102-103 du sharḥ), recroisement restant à faire.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>Qālūn restreint l’imāla à des cas nommés, lus de façon pleine (maḥḍ) ; le reste du chapitre au fatḥ.</li><li>Ne pas confondre l’inclinaison de Warš avec celle de tous les transmetteurs de Nāfiʿ.</li><li>Bays balisés OCR : recroisement au commentaire à faire.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/الدرس_6_ما_يميله_قالون.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2z-453",
+      "titleAr": "موانع الإمالة",
+      "titleFr": "Les empêchements de l'imāla",
+      "html": "<h1>موانع الإمالة</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\n<p>نص النظم (موانع الإمالة — lecture conservatrice) :</p>\n<blockquote><p>وَمَنِعَ الْإِمَالَةَ السُّكُونْ — حَمْلًا عَلَى الْوَصْلِ وَإِعْلَامًا</p>\n<p>فَإِنْ يَكُ السَّاكِنُ تَنْوِينًا وَفِي — حَقِّهِ ظَاهِرًا وَجَاءَ <span style=\"color:gray\">[قراءة OCR غير مؤكدة]</span></p>\n<p>فَصْلٌ وَلَا بِمَنْعِ وَقْفِ الرَّاء <span style=\"color:gray\">[قراءة OCR غير مؤكدة]</span></p></blockquote>",
+      "htmlFr": "<h1>Les empêchements de l’imāla</h1>\n<p>Leçon 7 du manuel de tajwīr de la troisième année du cycle secondaire, sur le poème <em>ad-Durar al-lawāmiʿ</em>. Le texte officiel du manuel étant indisponible (portail habous hors service), les vers du poème sont consignés depuis la copie archive.org du commentaire avec balises de lecture OCR honnêtes, recroisement au commentaire al-Nujūm al-Ṭawāliʿ restant à faire dès réaccessibilité du dépôt. Elle établit la règle reine du chapitre : ce qui barre le passage à l’imāla.</p>\n<h2>La règle reine : la sukūn empêche</h2>\n<p>L’imāla est bloquée par la sukūn — quand la lettre finale du mot est quiescente à l’arrêt, on ne l’incline pas : la récitation à l’arrêt porte le mot au waqf, où l’inclinaison cesse d’être exécutée sur la fin. Le poème donne la règle avec ses deux justifications (hamlan ʿalā l-waṣl, wa-iʿlāman) : l’inclinaison est un geste de jonction ; l’arrêt ferme le geste.</p>\n<h2>Les deux faces de la règle et le cas de la tanwīn</h2>\n<p>À la jonction (waṣl), la voyelle de la suite se substitue et l’imāla s’exécute ; à l’arrêt, la sukūn achève le mot. Si la lettre quiescente est la tanwīn, le dossier se complique et la règle exacte reste balisée en lecture conservatrice — le dossier du waqf sur le rāʾ cité par le poème ouvre la transition vers le chapitre suivant. Réserve : recroisement au commentaire à faire pour le verbatim du second bay.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>La sukūn de la finale empêche l’imāla : l’inclinaison est un geste de jonction.</li><li>À la jonction l’imāla s’exécute ; à l’arrêt la sukūn ferme le geste.</li><li>Le cas de la tanwīn quiescente reste balisé : recroisement à faire.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/الدرس_7_موانع_الإمالة.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2z-454",
+      "titleAr": "حكم (ذكرى الدار) والمقصور المنون",
+      "titleFr": "Le statut de « ḏikrā al-dār » et du nom apocopé indéterminé (al-maqṣūr al-munawwan)",
+      "html": "<h1>حكم (ذكرى الدار) والمقصور المنون</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\n<p>نص النظم (ذكرى الدار والمقصور المنون — lecture conservatrice) :</p>\n<blockquote><p>وَالْخِلَافُ فِي وَصْلِكَ ذِكْرَى — الدَّارِ عَلَى الْإِمَالَةِ وُرِيَ <span style=\"color:gray\">[قراءة OCR غير مؤكدة، الورد الثاني فُقد في المسح]</span></p></blockquote>",
+      "htmlFr": "<h1>Le statut de « ḏikrā al-dār » et du nom apocopé indéterminé (al-maqṣūr al-munawwan)</h1>\n<p>Leçon 8 du manuel de tajwīr de la troisième année du cycle secondaire, sur le poème <em>ad-Durar al-lawāmiʿ</em>. Le texte officiel du manuel étant indisponible (portail habous hors service), les vers du poème sont consignés depuis la copie archive.org du commentaire avec balises de lecture OCR honnêtes, recroisement au commentaire al-Nujūm al-Ṭawāliʿ restant à faire dès réaccessibilité du dépôt. Elle applique la règle de l’arrêt à deux mots-tests qui clôturent le chapitre.</p>\n<h2>Le mot-test dhikrā ad-dār</h2>\n<p>Le mot dhikrā ad-dār (sourate al-Aʿrāf) figure dans le poème comme mot-test de la divergence : les transmetteurs se partagent sur l’inclinaison ou le fatḥ du mot en jonction. Le cas règle l’application de la règle de l’arrêt (leçon 7) à un mot remarquable : sa place unique dans le verset a produit un dossier propre chez les transmetteurs, et le verdict nominatif se vérifie au commentaire.</p>\n<h2>Le nom apocopé indéterminé</h2>\n<p>La leçon se referme sur le nom apocopé indéterminé (al-maqṣūr al-munawwan) : son traitement dans l’arrêt et la jonction suit la même règle de clôture du chapitre — à l’arrêt la finale s’assied, à la jonction la règle nominative s’applique. Réserve de consignation : le bay du poème sur ce dernier point est perdu dans le scan (lecture non restituée) ; la consignation porte la rubrique et la doctrine, le verbatim reste à lever au sharḥ.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>Dhikrā ad-dār : mot-test de la divergence inclinaison/fatḥ en jonction.</li><li>Le maqṣūr munawwan suit la même règle de clôture du chapitre.</li><li>Réserve : le bay du maqṣūr est perdu à l’OCR — verbatim à lever au commentaire.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/الدرس_8_حكم_ذكرى_الدار.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2z-455",
+      "titleAr": "باب ترقيق الراءات: الترقيق بعد ياء ساكنة أو كسرة لازمة",
+      "titleFr": "Chapitre de l'atténuation des rāʾ : après un yāʾ quiescent ou une kasra stable",
+      "html": "",
+      "htmlFr": "",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/الدرس_9_باب_ترقيق_الراءات.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2z-456",
+      "titleAr": "مستثنيات ترقيق الراء بعد الكسرة",
+      "titleFr": "Les exceptions à l'atténuation du rāʾ après kasra",
+      "html": "",
+      "htmlFr": "",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/الدرس_10_مستنيات_ترقيق_الراء.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2z-457",
+      "titleAr": "حكم (بشرر) وحكم الراء الساكنة",
+      "titleFr": "Le statut [du rāʾ dans] « bušrur » et celui du rāʾ quiescent",
+      "html": "",
+      "htmlFr": "",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/الدرس_11_حكم_بشرر.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2z-458",
+      "titleAr": "ترقيق الراء المكسورة وأحكام الوقف على الراء",
+      "titleFr": "L'atténuation du rāʾ kasré et les règles de l'arrêt sur le rāʾ",
+      "html": "",
+      "htmlFr": "",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/الدرس_12_ترقيق_الراء_المكسورة.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2z-459",
+      "titleAr": "أنشطة تطبيقية",
+      "titleFr": "Activités pratiques",
+      "html": "<h1>أنشطة تطبيقية</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\n<p>مقطع الأنشطة (لا أبيات خاصة به — نشاط يقوي ما سبق من باب الفتح والإمالة وباب الراءات؛ وتفصيل التمارين من النشرة الرسمية):</p>",
+      "htmlFr": "<h1>Activités pratiques</h1>\n<p>Leçon 13 du manuel de tajwīr de la troisième année du cycle secondaire, sur le poème <em>ad-Durar al-lawāmiʿ</em>. Le texte officiel du manuel étant indisponible (portail habous hors service), les vers du poème sont consignés depuis la copie archive.org du commentaire avec balises de lecture OCR honnêtes, recroisement au commentaire al-Nujūm al-Ṭawāliʿ restant à faire dès réaccessibilité du dépôt. Séance d’application qui consolide les chapitres fatḥ/imāla et rāʾ.</p>\n<h2>Une séance d’application, pas de matière nouvelle</h2>\n<p>Treizième entrée du manuel : séance d’activités qui fait tourner ce qui a été étudié — le fatḥ et l’imāla, puis l’atténuation des rāʾ. Elle n’apporte pas de vers nouveau ; elle transforme les règles d’école en exercices : reprise des cas nominés (ṭā-hā et sa famille, dhikrā ad-dār, les exceptions du chapitre des rāʾ), tri fatḥ/imāla et tarqīq/tafkhīm sur listes contrôlées, lecture dirigée de versets.</p>\n<h2>Réserve de consignation</h2>\n<p>Le détail des exercices appartient au fascicule officiel, indisponible au moment de la consignation : la leçon est posée avec son cadre et son objet, à compléter si les supports redeviennent accessibles.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>La séance consolide les chapitres fatḥ/imāla et atténuation des rāʾ sans vers nouveau.</li><li>Exercices-types : tri fatḥ/imāla, tarqīq/tafkhīm sur les cas nominés du poème.</li><li>Le détail des exercices reste une réserve : fascicule officiel indisponible.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/الدرس_13_أنشطة_تطبيقية.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2z-460",
+      "titleAr": "باب اللامات: شروط تغليظها عند الإمام ورش",
+      "titleFr": "Chapitre des lām : conditions de leur empâtement selon l'imam Warš",
+      "html": "<h1>باب اللامات: شروط تغليظها عند الإمام ورش</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\n<p>نص النظم (تغليظ اللام — lecture conservatrice) :</p>\n<blockquote><p>وَفُخِّمَتْ فِي لَفْظِ الْجَلَالَةِ — إِذَا مَا دُمَّتْ أَوْ فُتِحَتْ <span style=\"color:gray\">[قراءة OCR غير مؤكدة]</span></p>\n<p>وَرْشٌ فُحِّطَتِ اللامُ يَلِي — إِذَا أُتِينَ مُتَحَرِّكَاتِ <span style=\"color:gray\">[قراءة OCR غير مؤكدة، والورد غير مأمون]</span></p></blockquote>",
+      "htmlFr": "<h1>Chapitre des lām : conditions de leur empâtement selon l’imam Warš</h1>\n<p>Leçon 14 du manuel de tajwīr de la troisième année du cycle secondaire, sur le poème <em>ad-Durar al-lawāmiʿ</em>. Le texte officiel du manuel étant indisponible (portail habous hors service), les vers du poème sont consignés depuis la copie archive.org du commentaire avec balises de lecture OCR honnêtes, recroisement au commentaire al-Nujūm al-Ṭawāliʿ restant à faire dès réaccessibilité du dépôt. Elle ouvre le chapitre des lām par la règle de l’empâtement.</p>\n<h2>La règle d’école incontestée</h2>\n<p>Le lām de lafd al-jalāla est épais après ḍamma et fatḥa, mince après kasra — même doctrine que dans les autres lectures, règle transmise universellement et sans dispute. L’empâtement ne procède pas d’une induction phonétique spontanée : il est un verdict consigné, lettre par lettre.</p>\n<h2>Le dossier disputé</h2>\n<p>Le reste du bay (la lām qui suit une voyellée chez Warš) est un dossier disputé : entre ou non dans l’empâtement selon la suite du mot, avec les cas nominés du poème (ṭal, faṣl) où le débat traverse les transmetteurs. Doctrine : le lām, lettre liquide, est par défaut mince ; l’épaisseur est l’exception que la transmission a posée. Réserve : le second bay est fragile à l’OCR, recroisement au commentaire à faire.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>Le lām de lafd al-jalāla : épais après ḍamma et fatḥa, mince après kasra.</li><li>Le lām est mince par défaut ; l’empâtement est un verdict transmis, pas une induction phonétique.</li><li>Le dossier de la lām après voyellée reste disputé et balisé OCR.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/الدرس_14_باب_اللامات.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2z-461",
+      "titleAr": "باب اللامات: ما يجوز فيه الترقيق والتغليظ عند ورش",
+      "titleFr": "Chapitre des lām : ce qui admet atténuation ou empâtement selon Warš",
+      "html": "<h1>باب اللامات: ما يجوز فيه الترقيق والتغليظ عند ورش</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\n<p>نص النظم (ترقيق اللامات — lecture conservatrice) :</p>\n<blockquote><p>وَفِي رُؤُوسِ الْآيَ خُذْ بِالتَّرْقِيقِ <span style=\"color:gray\">[قراءة صحيحة على الضبط]</span></p>\n<p>وَفِي الَّذِي يَسْكُنُ عِنْدَ <span style=\"color:gray\">[قراءة OCR غير مؤكدة، الورد الثاني فُقد]</span></p></blockquote>",
+      "htmlFr": "<h1>Chapitre des lām : ce qui admet atténuation ou empâtement selon Warš</h1>\n<p>Leçon 15 du manuel de tajwīr de la troisième année du cycle secondaire, sur le poème <em>ad-Durar al-lawāmiʿ</em>. Le texte officiel du manuel étant indisponible (portail habous hors service), les vers du poème sont consignés depuis la copie archive.org du commentaire avec balises de lecture OCR honnêtes, recroisement au commentaire al-Nujūm al-Ṭawāliʿ restant à faire dès réaccessibilité du dépôt. Elle traite le revers de la règle : l’atténuation et ses sites.</p>\n<h2>Le tarqīq en tête de verset</h2>\n<p>Théorème du poème : dans les têtes de versets (ruʾūs al-āy), prends le tarqīq — la position finale sécurise la lecture mince là où le doute planerait. La doctrine est donnée comme lecture d’école, ferme.</p>\n<h2>Le lām quiescent et la doctrine générale</h2>\n<p>Le lām quiescent dans les structures nominées du poème (second bay balisé) rejoint le même verdict. Doctrine générale : le lām est lettre légère par nature ; son épaisseur ne lui vient que là où une règle explicite l’a imposée (leçon 14) — partout ailleurs, et en tout cas en tête de verset, le tarqīq est la lecture d’école. Réserve : le second bay est perdu à l’OCR, verbatim à lever au commentaire.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>En tête de verset : prends le tarqīq — la position finale sécurise la lecture mince.</li><li>Le lām quiescent des structures nominées rejoint le même verdict.</li><li>L’épaisseur est l’exception posée par une règle explicite ; partout ailleurs le lām est mince.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/الدرس_15_باب_اللامات_ما_يجوز_فيه_الترقيق_والتغليظ_عند_ورش.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2z-462",
+      "titleAr": "باب الوقف: تعريف الوقف وأنواعه",
+      "titleFr": "Chapitre de l'arrêt (waqf) : définition et types",
+      "html": "<h1>باب الوقف: تعريف الوقف وأنواعه</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\n<p>نص النظم (الوقف وأنواعه — lecture conservatrice) :</p>\n<blockquote><p>قِفْ بِالسُّكُونِ فَهُوَ أَصْلْ <span style=\"color:gray\">[قراءة OCR غير مؤكدة]</span></p>\n<p>يَكُونُ فِي الْمَرْفُوعِ وَالْمَجْرُورِ — وَلَا يُرَى فِي النَّصْبِ لِلْقَرَّاءِ <span style=\"color:gray\">[قراءة OCR غير مؤكدة]</span></p></blockquote>",
+      "htmlFr": "<h1>Chapitre de l’arrêt (waqf) : définition et types</h1>\n<p>Leçon 16 du manuel de tajwīr de la troisième année du cycle secondaire, sur le poème <em>ad-Durar al-lawāmiʿ</em>. Le texte officiel du manuel étant indisponible (portail habous hors service), les vers du poème sont consignés depuis la copie archive.org du commentaire avec balises de lecture OCR honnêtes, recroisement au commentaire al-Nujūm al-Ṭawāliʿ restant à faire dès réaccessibilité du dépôt. Elle ouvre le chapitre de l’arrêt par sa définition et ses trois espèces.</p>\n<h2>La définition de l’arrêt</h2>\n<p>L’arrêt (al-waqf) est l’interruption de la récitation au moins un temps, avec reprise de souffle — pendant lequel la finale du mot s’assied selon les règles du chapitre. C’est l’opération qui distingue la lecture d’office de la récitation continue : le waqf ferme la voyelle finale et la reprise (al-ibtidāʾ) ouvre la suite. La leçon donne la définition et annonce les espèces.</p>\n<h2>Les trois espèces</h2>\n<p>Les espèces de l’arrêt chez Warš : l’iskān (la sukūn franche, l’origine), le rawm (la voyelle murmurée à demi) et l’ishmām (l’inflexion des lèvres sans voix). Le poème fixe le domaine : le rawm et l’ishmām se produisent dans le rafʿ et le jarr — où la voyelle disparue se récupère par geste — et n’ont pas lieu au naṣb, où la fatḥa n’admet pas de récupération. Les trois leçons suivantes traitent chaque espèce en détail.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>L’arrêt interrompt la récitation ; la finale s’assied selon les règles du chapitre.</li><li>Trois espèces : iskān (sukūn franche — l’origine), rawm (voyelle murmurée), ishmām (inflexion des lèvres).</li><li>Rawm et ishmām : domaine rafʿ et jarr seulement — pas de naṣb.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/الدرس_16_باب_الوقف_تعريف_الوقف_وأنواعه.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2z-463",
+      "titleAr": "الإشمام: تعريفه- محله- موانعه",
+      "titleFr": "L'išmām (inflexion mitigée) : définition, contexte et empêchements",
+      "html": "<h1>الإشمام: تعريفه- محله- موانعه</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\n<p>نص النظم (الوقف بالإشمام — lecture conservatrice) :</p>\n<blockquote><p>قِفْ بِالسُّكُونِ فَهُوَ أَصْلْ — وَإِنْ تَقَشَّعَ وَقَفْتَ لِلْإِمَامْ <span style=\"color:gray\">[قراءة OCR غير مؤكدة]</span></p>\n<p>يَكُونُ فِي الْمَرْفُوعِ وَالْمَجْرُورِ — وَلَا يُرَى فِي النَّصْبِ لِلْقَرَّاءِ</p>\n<p>وَصِفَةُ الْإِشْمَامِ إِطْبَاقُ — مِنْ غَيْرِ صَوْتٍ عِنْدَهُ</p></blockquote>",
+      "htmlFr": "<h1>L’išmām (inflexion mitigée) : définition, contexte et empêchements</h1>\n<p>Leçon 16 (suite) du manuel de tajwīr de la troisième année du cycle secondaire, sur le poème <em>ad-Durar al-lawāmiʿ</em>. Le texte officiel du manuel étant indisponible (portail habous hors service), les vers du poème sont consignés depuis la copie archive.org du commentaire avec balises de lecture OCR honnêtes, recroisement au commentaire al-Nujūm al-Ṭawāliʿ restant à faire dès réaccessibilité du dépôt. Elle traite la première espèce d’arrêt : l’ishmām.</p>\n<h2>La définition</h2>\n<p>L’ishmām est la fermeture des deux lèvres sans voix qui annonce la voyelle perdue : une inflexion mitigée de la finale, entre la voyelle pleine et la sukūn complète. La définition du poème (iṭbāq min ghayri ṣawt) porte les deux faces du geste : l’arrondissement des lèvres et l’absence de son.</p>\n<h2>Son domaine et ses limites</h2>\n<p>Son domaine : le rafʿ et le jarr — là où la ḍamma ou la kasra disparue se récupère par le geste des lèvres ; sa portée exclut le naṣb (pas d’ishmām pour la fatḥa chez les lecteurs). Doctrine d’école : Warš conserve l’ishmām là où il a été transmis de la voie du maître ; l’arrêt à la sukūn franche reste l’opération standard. Réserve : le premier bay est fragile à l’OCR (deux leçons du md IA-4 se superposaient ici ; la consignation est réattribuée aux titres du livre).</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>Ishmām : fermeture des lèvres sans voix qui annonce la voyelle perdue (iṭbāq sans son).</li><li>Domaine : rafʿ et jarr — exclu du naṣb.</li><li>Warš garde l’ishmām là où la transmission le porte ; le standard reste la sukūn franche.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/الدرس_17_الإشمام_تعريفه_محله_موانعه.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2z-464",
+      "titleAr": "الوقف على مرسوم الخط",
+      "titleFr": "L'arrêt conforme à la graphie du muṣḥaf",
+      "html": "<h1>الوقف على مرسوم الخط</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\n<p>نص النظم (الروم والإسكان ووقف الهاء — lecture conservatrice) :</p>\n<blockquote><p>وَالرَّوْمُ وَالْمَرْسُومُ فِي الْإِمَامِ — مُبَيِّنًا بِالرَّوْمِ وَالْإِشْمَامِ <span style=\"color:gray\">[قراءة OCR غير مؤكدة]</span></p>\n<p>مِنْ غَيْرِ أَنْ يَذْهَبَ رَأْسًا — مَعًا وَفِي الْمَضْمُومِ وَالْمَكْسُورِ <span style=\"color:gray\">[قراءة OCR غير مؤكدة]</span></p>\n<p>وَالْفَتْحُ لِلْخِفَّةِ وَالْخَفَاءِ <span style=\"color:gray\">[قراءة OCR غير مؤكدة]</span></p>\n<p>يَكُونُ فِي الْمَضْمُومِ وَالْمَرْفُوعِ — فِي هَاءِ تَأْنِيثٍ وَشَكْلٍ عَارِضْ <span style=\"color:gray\">[قراءة OCR غير مؤكدة]</span></p>\n<p>وَمَا مِنَ الْهَاءَاتِ تَاءً أَبْدِلَا</p></blockquote>",
+      "htmlFr": "<h1>L’arrêt conforme à la graphie du muṣḥaf</h1>\n<p>Leçon 17-18 du manuel de tajwīr de la troisième année du cycle secondaire, sur le poème <em>ad-Durar al-lawāmiʿ</em>. Le texte officiel du manuel étant indisponible (portail habous hors service), les vers du poème sont consignés depuis la copie archive.org du commentaire avec balises de lecture OCR honnêtes, recroisement au commentaire al-Nujūm al-Ṭawāliʿ restant à faire dès réaccessibilité du dépôt. Elle traite le rawm, l’iskān et l’arrêt sur le hāʾ écrit.</p>\n<h2>Le rawm et l’iskān</h2>\n<p>Le rawm voit la voyelle morte à moitié prononcée — sans que le son disparaisse complètement — dans le ḍamm et le kasr ; la fatḥa n’admet pas de rawm (légèreté et dissimulation), et l’ishmām le double par le geste des lèvres. Le rawm est l’intermédiaire parfait entre voyelle pleine et sukūn, exécuté à l’arrêt ; l’iskān est l’arrêt sans mélange — exécution complète. Les trois visages de l’arrêt se répartissent selon le site du mot.</p>\n<h2>L’arrêt sur le hāʾ</h2>\n<p>La clôture du chapitre : le hāʾ se lit à l’arrêt selon la voyelle de sa suite ; et quand il est hāʾ de féminin ou hāʾ d’état, la règle prend ses voies de recouvrement (ḍamma, kasra, ou les deux selon la graphie du muṣḥaf — d’où le titre « l’arrêt conforme à la graphie »). La loi fatale du poème : aucun hāʾ ne se change en tāʾ à l’arrêt chez celui qui suit la voie reçue. Réserve : les bays sont balisés OCR et le recroisement au commentaire reste à faire.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>Rawm : voyelle murmurée à demi dans le ḍamm et le kasr ; pas de rawm pour la fatḥa.</li><li>Les trois visages de l’arrêt (iskān, rawm, ishmām) se répartissent selon le site du mot.</li><li>Le hāʾ s’arrête selon la graphie du muṣḥaf ; aucun hāʾ ne se change en tāʾ.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/الدرس_18_الوقف_على_مرسوم_الخط.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2z-465",
+      "titleAr": "ياءات الإضافة",
+      "titleFr": "Les yāʾ de liaison (yaʾāt al-iḍāfa)",
+      "html": "<h1>ياءات الإضافة</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\n<p>نص النظم (الياءات للإضافة — lecture conservatrice) :</p>\n<blockquote><p>سَكَّنَ قَالُونٌ مِنَ الْيَاءَاتِ <span style=\"color:gray\">[قراءة OCR غير مؤكدة]</span></p>\n<p>وَيَاءَ أَوْزِعَنِي مَعًا وَفِي إِلَى — وَيَاءَ مَحْيَايَ وَوَرْشٌ اصْطَفَى <span style=\"color:gray\">[قراءة OCR غير مؤكدة]</span></p>\n<p>وَلِيُؤْمِنُوا بِي <span style=\"color:gray\">[قراءة OCR غير مؤكدة]</span></p></blockquote>",
+      "htmlFr": "<h1>Les yāʾ de liaison (yāʾāt al-iḍāfa)</h1>\n<p>Leçon 19 du manuel de tajwīr de la troisième année du cycle secondaire, sur le poème <em>ad-Durar al-lawāmiʿ</em>. Le texte officiel du manuel étant indisponible (portail habous hors service), les vers du poème sont consignés depuis la copie archive.org du commentaire avec balises de lecture OCR honnêtes, recroisement au commentaire al-Nujūm al-Ṭawāliʿ restant à faire dès réaccessibilité du dépôt. Elle ouvre le chapitre des yāʾ par la yāʾ du locuteur et sa répartition entre les transmetteurs.</p>\n<h2>La yāʾ du locuteur</h2>\n<p>Première porte du chapitre des yāʾ : le ya relatif (yāʾ al-iḍāfa, le ya du locuteur). Règle de répartition : Qālūn assourdit certains ya du pronom selon une liste nominée — c’est le munkhaf chez lui — là où Warš les fait vivre (le choix de la subsistance du ya selon le site). Cas nominés du poème : le ya de awziʿ-nī, celui de maḥyāya, puis le dossier li-yuʾminū bī.</p>\n<h2>La doctrine du chapitre</h2>\n<p>Le ya de locuteur est le cas le plus disputé du chapitre — la dispute n’est jamais gratuite : chaque transmetteur marque son territoire par la présence ou l’absence du ya à la jonction, et l’arrêt clôt tout. Réserve : les bays sont balisés OCR et le recroisement au commentaire al-Nujūm aṭ-Ṭawāliʿ (pp. ~122-125) reste à faire.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>Qālūn assourdit certains ya du locuteur (munkhaf) ; Warš les fait vivre selon le site.</li><li>Cas nominés : awziʿ-nī, maḥyāya, li-yuʾminū bī.</li><li>L’arrêt clôt la question du ya : la dispute ne vaut qu’à la jonction.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/الدرس_19_ياءات_الإضافة.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2z-466",
+      "titleAr": "الياءات الزوائد عند نافع",
+      "titleFr": "Les yāʾ pléonastiques (zawāʾid) selon Nāfiʿ",
+      "html": "<h1>الياءات الزوائد عند نافع</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\n<p>نص النظم (زوائد الياءات عند نافع — lecture conservatrice) :</p>\n<blockquote><p>لِنَافِعٍ زَوَائِدُ فِي الْوَصْلِ</p>\n<p>أُولَاهُنَّ دِينُ مُنْ أَتْبَعَكِ يَاءْ <span style=\"color:gray\">[قراءة OCR غير مؤكدة]</span></p>\n<p>وَالْمُهْتَدِ الْإِسْرَاءَ وَالْكَهْفِ <span style=\"color:gray\">[قراءة OCR غير مؤكدة]</span></p></blockquote>",
+      "htmlFr": "<h1>Les yāʾ pléonastiques (zawāʾid) selon Nāfiʿ</h1>\n<p>Leçon 20 du manuel de tajwīr de la troisième année du cycle secondaire, sur le poème <em>ad-Durar al-lawāmiʿ</em>. Le texte officiel du manuel étant indisponible (portail habous hors service), les vers du poème sont consignés depuis la copie archive.org du commentaire avec balises de lecture OCR honnêtes, recroisement au commentaire al-Nujūm al-Ṭawāliʿ restant à faire dès réaccessibilité du dépôt. Elle traite les ya ajoutées à la jonction, la marque la plus célèbre de la voie de Nāfiʿ.</p>\n<h2>Les ya ajoutées</h2>\n<p>L’entrée du dossier des ya ajoutées (zawāʾid al-yāʾāt), la marque la plus célèbre de la voie de Nāfiʿ : des ya non écrites qui s’ajoutent à la jonction dans des sites nommés un à un. Première fournée nominative du poème : le ya dans le site dīn (« man attabaʿa-ki »), le ya du muhtad (al-Isrāʾ et al-Kahf), taʿallamna, ātānī, aqdūna, al-juwāra... (liste nominative à recroiser).</p>\n<h2>La règle pratique</h2>\n<p>Ces ya n’existent qu’à la jonction ; à l’arrêt elles tombent — c’est la règle qui traverse tout le dossier. Doctrine : la loi fait chanter la ligne qurrāʾienne — l’élève apprend la fournée par cœur avec ses versets d’ancrage ; la portée de l’exercice est de marquer l’accent warshī sans indice du rasm (la lettre n’est pas écrite). Réserve : la liste nominale exacte se vérifie au commentaire, recroisement à faire.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>Zawāʾid : des ya non écrites ajoutées à la jonction — la marque célèbre de Nāfiʿ.</li><li>Sites nominés un à un (dīn, muhtad, taʿallamna, ātānī...) ; à l’arrêt les ya ajoutées tombent.</li><li>L’accent warshī se marque sans indice du rasm : mémorisation nominative obligatoire.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/الدرس_20_الياءات_الزوائد_عند_نافع.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2z-467",
+      "titleAr": "ما انفرد به قالون وما انفرد به ورش من الياءات الزوائد",
+      "titleFr": "Les yāʾ pléonastiques propres à Qālūn et à Warš",
+      "html": "<h1>ما انفرد به قالون وما انفرد به ورش من الياءات الزوائد</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\n<p>نص النظم (زوائد الياءات: انفراد قالون وورش — lecture conservatrice) :</p>\n<blockquote><p>وَأَحْرُفُ ثَلَاثَةٍ فِي الْفَجْرِ</p>\n<p>وَزَادَ قَالُونُ لَهُ إِنْ تَرَنِّي <span style=\"color:gray\">[قراءة OCR غير مؤكدة]</span></p>\n<p>وَوَرْشُ الدَّاعِ يَاءُ مُعَادِعَانِ <span style=\"color:gray\">[قراءة OCR غير مؤكدة]</span></p>\n<p>وَأَنْ يُكَذِّبُونَ قَالَ يُنْقِذُونْ</p>\n<p>وَالْوَادِ فِي الْفَجْرِ وَفِي التَّنَادِي — فَهَذِهِ فَإِنْ وَصَلْتَ زِدْتَهَا</p>\n<p>لَكِنْ وَقْفٌ فِي آتَانِي <span style=\"color:gray\">[قراءة OCR غير مؤكدة]</span></p></blockquote>",
+      "htmlFr": "<h1>Les yāʾ pléonastiques propres à Qālūn et à Warš</h1>\n<p>Leçon 21 du manuel de tajwīr de la troisième année du cycle secondaire, sur le poème <em>ad-Durar al-lawāmiʿ</em>. Le texte officiel du manuel étant indisponible (portail habous hors service), les vers du poème sont consignés depuis la copie archive.org du commentaire avec balises de lecture OCR honnêtes, recroisement au commentaire al-Nujūm al-Ṭawāliʿ restant à faire dès réaccessibilité du dépôt. Elle clôt le chapitre des ya ajoutées par les exclusivités de chaque transmetteur.</p>\n<h2>Les exclusivités de chaque transmetteur</h2>\n<p>Clôture des ya ajoutées : les fournées propres de Warš et de Qālūn au plus nommé. Cas consignés : les trois mots d’al-Fajr ; l’ajout propre de Qālūn sur un site nominé ; les deux ya de l’évocation warshie (daʿā...), le mot yukadhdhibūna et sa compagnie, le site al-wād dans al-Fajr et al-tanādī.</p>\n<h2>Le verdict de clôture</h2>\n<p>Quand survient la jonction, on ajoute ; mais à l’arrêt le ya ajouté tombe — le poème le fixe sur le site ātānī (« waqfun fī ātānī »). Doctrine d’école : l’ensemble des ḥurūf az-ziyāda forme le lexique clos du chapitre — l’élève le tient par énumération nominale, et la dispute entre Warš et Qālūn dans ces sites est la marque de fabrique de chaque chaîne. Réserve : la liste nominale exacte des mots est balisée bay par bay ; le recroisement du commentaire (pp. ~125-128) est indispensable, le poème condense ici une vingtaine de sites coraniques fragiles à l’OCR.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>Chaque transmetteur a ses exclusivités : trois mots d’al-Fajr, l’ajout propre de Qālūn, les sites warshis.</li><li>À la jonction on ajoute ; à l’arrêt le ya ajouté tombe (verdict sur ātānī).</li><li>Lexique clos des ḥurūf az-ziyāda : mémorisation nominale bay par bay, recroisement indispensable.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/الدرس_21_ما_انفرد_به_قالون_وما_انفرد_به_ورش_من_الياءات_الزوائد.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2z-468",
+      "titleAr": "باب فرش الحروف المفردة (1)",
+      "titleFr": "Chapitre du déploiement des lettres isolées (1)",
+      "html": "<h1>باب فرش الحروف المفردة (1)</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\n<p>نص النظم (فرش الحروف المفردة — lecture conservatrice) :</p>\n<blockquote><p>الْقَوْلُ فِي فَرْشِ حُرُوفٍ مُفْرَدَةْ — قَرَأَ وَهُوَ وَهِيَ بِالْإِسْكَانْ</p>\n<p>وَمِنْهُ ذَاكَ فَهُوَ فَهِيَ لَهُوْ — وَفِي بُيُوتٍ وَالْبُيُوتُ الْبَاءْ <span style=\"color:gray\">[قراءة OCR غير مؤكدة]</span></p>\n<p>وَاخْتَلَسَ الْعَيْنَ لَدَى نِعْمَا — وَهَا يَهْدِي ثُمَّ خَا صِمُونْ <span style=\"color:gray\">[قراءة OCR غير مؤكدة]</span></p></blockquote>",
+      "htmlFr": "<h1>Chapitre du déploiement des lettres isolées (1)</h1>\n<p>Leçon 22 du manuel de tajwīr de la troisième année du cycle secondaire, sur le poème <em>ad-Durar al-lawāmiʿ</em>. Le texte officiel du manuel étant indisponible (portail habous hors service), les vers du poème sont consignés depuis la copie archive.org du commentaire avec balises de lecture OCR honnêtes, recroisement au commentaire al-Nujūm al-Ṭawāliʿ restant à faire dès réaccessibilité du dépôt. Elle ouvre le dernier chapitre : les lectures mot par mot hors des grands systèmes.</p>\n<h2>Le tapis des lettres isolées</h2>\n<p>Entrée du dernier chapitre, farš al-ḥurūf al-mufrada — le déploiement des lettres isolées, où la lecture est assise mot par mot, hors des grands chapitres. Première fournée nominée : huwa, hiya et lahu lus à l’iskān (ḥurūf assourdis), puis le dossier des mots buyūt/buʾūt et le bay de la bāʾ.</p>\n<h2>L’ikhtilās et la doctrine</h2>\n<p>L’ikhtilās (le saisissement furtif de la voyelle) de la lettre ʿayn dans niʿmā, et la suite nominative (yahdī, khāṣimūn) reçoivent leur verdict. Doctrine d’école : après les grands systèmes (imāla, rāʾ, lām, arrêt, ya), le poème rassemble le reste — les accidents de lecture qui ne font pas chapitre — dans ce recueil à mémoriser nominativement ; chaque mot est un verdict transmis, non une règle déductible.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>Farš al-ḥurūf : les lectures mot par mot hors des grands chapitres.</li><li>Première fournée : huwa, hiya, lahu à l’iskān ; buyūt ; ikhtilās de la ʿayn dans niʿmā.</li><li>Chaque mot est un verdict transmis à mémoriser, non une règle déductible.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/الدرس_22_باب_فرش_الحروف_الـمفردة.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2z-469",
+      "titleAr": "فرش الحروف (2)",
+      "titleFr": "Le déploiement des lettres (farš al-ḥurūf) (2)",
+      "html": "<h1>فرش الحروف (2)</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\n<p>نص النظم (ياءات الفرش والموصول — lecture conservatrice) :</p>\n<blockquote><p>وَمِنَ الْمَوْصُولِ لَفْظًا — مِنْهُ وَإِنْ ضَعِفَهُ الْقِيَاسُ</p>\n<p>فَخُذْ وَفَاقَهُ وَخُذْ خِلَافَهُ — تِسْعًا تَثْتَ فِي الْخَطِّ ثَابِتَاتِ <span style=\"color:gray\">[قراءة OCR غير مؤكدة]</span></p>\n<p>وَلِيَ فِيهَا مِنْ مَعِيّ فِي الظِّلَّةَ — رَبِّي بِمُصِلَاتِ خِلَافٍ فَصِلَا <span style=\"color:gray\">[قراءة OCR غير مؤكدة]</span></p></blockquote>",
+      "htmlFr": "<h1>Le déploiement des lettres (farš al-ḥurūf) (2)</h1>\n<p>Leçon 23 du manuel de tajwīr de la troisième année du cycle secondaire, sur le poème <em>ad-Durar al-lawāmiʿ</em>. Le texte officiel du manuel étant indisponible (portail habous hors service), les vers du poème sont consignés depuis la copie archive.org du commentaire avec balises de lecture OCR honnêtes, recroisement au commentaire al-Nujūm al-Ṭawāliʿ restant à faire dès réaccessibilité du dépôt. Elle traite les yāʾ à l’intérieur du tapis et la règle d’atelier du poème.</p>\n<h2>La morale d’atelier</h2>\n<p>« Prends l’accord, prends la divergence » — là où les transmetteurs s’accordent et se divisent, le texte (le rasm) est le repère. La règle d’atelier du poème : neuf lettres fixes dans le tracé ancrent la leçon (bay balisé), puis les mots nominés (bi-ḥaqq ẓilla, rabbī, muṣilāt) reçoivent leur verdict.</p>\n<h2>Le classement des ya ajoutées</h2>\n<p>Dans ce tapis, les ya ajoutées des leçons 20-21 sont rangées dans leur cas concret — l’accent mis sur l’exactitude à la lettre près, parce qu’une lettre de plus est un fait d’école transmis, pas une équivalence. Réserve : les bays sont balisés OCR, recroisement au commentaire à faire.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>« Prends l’accord, prends la divergence » : le rasm est le repère entre les transmetteurs.</li><li>Neuf lettres fixes dans le tracé ancrent la leçon ; les mots nominés reçoivent leur verdict.</li><li>Une lettre de plus est un fait d’école transmis, jamais une équivalence.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/الدرس_23_فرش_الحروف.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2z-470",
+      "titleAr": "فرش الحروف (3)",
+      "titleFr": "Le déploiement des lettres (farš al-ḥurūf) (3)",
+      "html": "<h1>فرش الحروف (3)</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\n<p>نص النظم (ختام الفرش وختمة المتن — lecture conservatrice) :</p>\n<blockquote><p>قَالُونَ حَيْثُ جَاءَ فِي الْقُرْآنِ — وَلِيَ أَيْضًا مِثْلَهُ ثُمَّ هُوْ <span style=\"color:gray\">[قراءة OCR غير مؤكدة]</span></p>\n<p>وَفِي النِّسَاءِ لَا تَعْدُوا ثَا — إِذْ مَا اخْتُلِسَ فِي الْكُلِّ <span style=\"color:gray\">[قراءة OCR غير مؤكدة]</span></p>\n<p>وَسَكِّنِ الرَّاءَ الَّتِي فِي التَّوْبَةِ <span style=\"color:gray\">[الورد الثاني فُقد في المسح]</span></p>\n<p>وَنُونَ تَأْمُنَا وَبِالْإِخْفَاءِ — أَخَذَهُ لَهُ أُولُو الْأَدَاءْ <span style=\"color:gray\">[قراءة OCR غير مؤكدة]</span></p>\n<p>وَهَهُنَا انْتَهَى كَلَامِي — فَالْحَمْدُ للهِ عَلَى مَا أَنْعَمَا</p></blockquote>",
+      "htmlFr": "<h1>Le déploiement des lettres (farš al-ḥurūf) (3)</h1>\n<p>Leçon 24 du manuel de tajwīr de la troisième année du cycle secondaire, sur le poème <em>ad-Durar al-lawāmiʿ</em>. Le texte officiel du manuel étant indisponible (portail habous hors service), les vers du poème sont consignés depuis la copie archive.org du commentaire avec balises de lecture OCR honnêtes, recroisement au commentaire al-Nujūm al-Ṭawāliʿ restant à faire dès réaccessibilité du dépôt. Elle achève le chapitre et le poème : derniers verdicts et sceau.</p>\n<h2>Les derniers verdicts</h2>\n<p>Fin du chapitre et du poème. Derniers verdicts nominés : le rāʾ d’at-Tawba assourdi (le bay se perd dans le scan — réserve), le nūn de nūn taʾmanā lu à l’ikhfāʾ pour les « maîtres de l’adāʾ » — les lettres reines du canon warshī —, et le dossier complet des mots d’an-Nisāʾ avec l’ikhtilās général.</p>\n<h2>Le sceau du poème</h2>\n<p>Le poème se referme sur sa bénédiction : « ici finit mon dire ; louange à Dieu pour le bienfait de Son accomplissement » (wa-hahunā ntahā kalāmī). Doctrine d’école : le farš ferme le livre parce qu’il a tout rangé — la lecture est désormais en règle jusqu’au dernier mot mémorisé ; l’élève qui a retenu le poème a fait le tour complet de l’école de Warš.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>Derniers verdicts : le rāʾ d’at-Tawba assourdi (bay perdu — réserve), le nūn de nūn taʾmanā à l’ikhfāʾ.</li><li>Le dossier d’an-Nisāʾ et l’ikhtilās général achèvent le tapis.</li><li>Sceau : « ici finit mon dire » — le poème boucle la formation complète de l’école de Warš.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/الدرس_24_فرش_الحروف_3.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2z-471",
+      "titleAr": "أنشطة تطبيقية",
+      "titleFr": "Activités pratiques",
+      "html": "<h1>أنشطة تطبيقية</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\n<p>مقطع الأنشطة النهائية (لا أبيات جديدة — نشاط يقيّم مجموع الكتاب؛ وتفصيل التمارين من النشرة الرسمية):</p>",
+      "htmlFr": "<h1>Activités pratiques</h1>\n<p>Leçon 25 du manuel de tajwīr de la troisième année du cycle secondaire, sur le poème <em>ad-Durar al-lawāmiʿ</em>. Le texte officiel du manuel étant indisponible (portail habous hors service), les vers du poème sont consignés depuis la copie archive.org du commentaire avec balises de lecture OCR honnêtes, recroisement au commentaire al-Nujūm al-Ṭawāliʿ restant à faire dès réaccessibilité du dépôt. Séance d’activités de fin de volume.</p>\n<h2>Une séance d’application, pas de matière nouvelle</h2>\n<p>Vingt-cinquième entrée : séance d’activités de fin de volume. Elle fait tourner l’ensemble : fatḥ/imāla, atténuation et empâtement des rāʾ, des lām, règles de l’arrêt (iskān, rawm, ishmām), ya relative et ajoutées, lettres isolées du farš. Pas de matière nouvelle — la séance transforme le poème en matrice d’examen.</p>\n<h2>Réserve de consignation</h2>\n<p>Le détail des exercices appartient au fascicule officiel, indisponible au moment de la consignation : matrice d’examen à compléter après récupération des supports officiels.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>La séance fait tourner tous les chapitres du poème sans matière nouvelle.</li><li>Le poème devient matrice d’examen : chaque règle retrouve ses cas nominés.</li><li>Le détail des exercices reste une réserve : fascicule officiel indisponible.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/الدرس_25_أنشطة_تطبيقية.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2z-472",
+      "titleAr": "الأبيات المقررة من متن الدرر اللوامع: من أول باب الإمالة إلى آخر المتن",
+      "titleFr": "Les vers prescrits du mathn al-Durar al-Lawāmiʿ : du début du chapitre de l'imāla à la fin du poème",
+      "html": "<h1>الأبيات المقررة من متن الدرر اللوامع: من أول باب الإمالة إلى آخره</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\n<p>بنية الحفظ (مقرر الأبيات — ستة أبواب بالترتيب):</p>",
+      "htmlFr": "<h1>Les vers prescrits du matn ad-Durar al-lawāmiʿ : du début du chapitre de l’imāla à sa fin</h1>\n<p>Leçon 26 du manuel de tajwīr de la troisième année du cycle secondaire, sur le poème <em>ad-Durar al-lawāmiʿ</em>. Le texte officiel du manuel étant indisponible (portail habous hors service), les vers du poème sont consignés depuis la copie archive.org du commentaire avec balises de lecture OCR honnêtes, recroisement au commentaire al-Nujūm al-Ṭawāliʿ restant à faire dès réaccessibilité du dépôt. Elle recense les passages du poème que l’élève doit porter en mémoire.</p>\n<h2>Recenser, pas apprendre</h2>\n<p>Dernière leçon : la liste des vers prescrits. Son objet n’est pas d’apprendre mais de recenser — les passages du poème ad-Durar al-lawāmiʿ que l’élève doit porter en mémoire. Le programme est mesurable : six chapitres, six blocs de vers, couverts par les leçons précédentes du livre.</p>\n<h2>Les six blocs du programme</h2>\n<p>Dans l’ordre : le chapitre du fatḥ et de l’imāla (de « al-qawl fī l-maftūḥi wa-l-mumāl » jusqu’à la clôture dhikrā ad-dār) ; le chapitre de l’atténuation des rāʾ (de « al-qawl fī t-tarqīq li-r-rāʾāt ») ; le chapitre des lām (« al-qawl fī t-taghliẓ li-l-lāmāt ») ; le chapitre de l’arrêt (espèces ishmām, rawm, iskān) ; le chapitre des yāʾ (yāʾāt al-iḍāfa et zawāʾid) ; le chapitre du farš (« al-qawl fī farš ḥurūfin mufrada ») jusqu’au sceau « wa-hahunā ntahā kalāmī ». Réserve : le décompte exact de vers par leçon reste à ancrer au commentaire — ne pas figer un nombre sans validation.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>La leçon recense les passages prescrits du poème ad-Durar al-lawāmiʿ.</li><li>Six chapitres prescrits : imāla, rāʾ, lām, arrêt, yāʾ, farš — jusqu’au sceau « wa-hahunā ntahā kalāmī ».</li><li>Réserve : décompte de vers par leçon à ancrer au commentaire avant de figer un nombre.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/الأبيات_المقررة_من_متن_الدرر_اللوامع.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2z-473",
+      "titleAr": "لائحة المصادر والمراجع",
+      "titleFr": "Liste des sources et références",
+      "html": "",
+      "htmlFr": "",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/لائحة_الـمصادر_والـمراجع.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2z-474",
+      "titleAr": "هذا الفهرس",
+      "titleFr": "Le présent index",
+      "html": "",
+      "htmlFr": "",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/التجويد-الثالثة-إعدادي/فهرس_الموضوعات.pdf",
+      "pdfOnly": true
+    }
+  ]
 }
