@@ -20,7 +20,7 @@ BOOKS = ("fikr-islami-tanawi-1", "tajwid-3es", "fikr-islami-tanawi-2", "qiraat-t
          "usul-qiyam-6ep", "usul-qiyam-5ep", "usul-qiyam-4ep", "hadith-tanawi-2")
 MARKER_BOOKS = ("fikr-islami-tanawi-1", "tajwid-3es", "fikr-islami-tanawi-2", "qiraat-tanawi-2",
                 "rasm-wa-dabt-6ep", "usul-qiyam-6ep", "usul-qiyam-5ep", "usul-qiyam-4ep", "hadith-tanawi-2")
-INTROS = {"pdf-mut23h2z-475", "pdf-mut23h2t-200", "pdf-mut23h2n-30"}  # pages authentiques, sans balise
+INTROS = {"pdf-mut23h2z-475", "pdf-mut23h2t-200", "pdf-mut23h2n-30", "pdf-mut23h2t-201"}  # pages authentiques, sans balise (R813 : التوزيع retranscrit du scan officiel)
 results = {}
 for slug in BOOKS:
     path = f"{REPO}/content/books/{slug}.json"
