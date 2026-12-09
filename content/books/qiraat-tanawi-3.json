@@ -1,226 +1,226 @@
 {
- "id": "qiraat-tanawi-3",
- "subject": "qiraat",
- "level": "tanawi-3",
- "subjectAr": "القراءات",
- "levelAr": "القراءات-الثالثة-ثانوي-عتيق",
- "titleAr": "القراءات من متن حرز الأماني ووجه التهاني لأبي القاسم الشاطبي",
- "titleFr": "Qirāʾāt — Ḥirz al-Amānī (al-Shāṭibiyya, 3ᵉ lycée)",
- "pdfUrl": null,
- "intro": {
-  "docId": "20304",
-  "titleAr": "القراءات من متن حرز الأماني ووجه التهاني لأبي القاسم الشاطبي للسنة الثالثة من التعليم الثانوي العتيق",
-  "titleFr": "Présentation du manuel",
-  "html": "<h1> القراءات من متن حرز الأماني ووجه التهاني لأبي القاسم الشاطبي للسنة الثالثة من التعليم الثانوي العتيق</h1>\n <dl>\n <dt></dt>\n <dd>\n \n </dd>\n </dl>\n <p></p>\n <p>الحمد لله الذي أنزل القرءان بالأحرف السبعة، وجعله للناس منهاجا وشرعة، والصلاة والسلام على سيدنا محمد المخصوص بالجاه العظيم والرفعة، وعلى ءاله وأصحابه والتابعين ومن تبعهم بإحسان إلى يوم الدين.<br>\n وبعد: أبناءنا التلاميذ والتلميذات.</p>\n <p>يسرنا أن نقدم بين أيديكم كتاب القراءات للسنة الثالثة من التعليم الثانوي العتيق، من خلال نظم «حرز الأماني ووجه التهاني» لإمام القراء والمقرئين أبي القاسـم الشاطبـي رحمــه اللــه (ت 590هـ) بشرح «سراج القارئ المبتدي، وتَذكار المقرئ المنتهي» لأبي البقاء علي بن عثمان الشهير بابن القاصح رحمه الله (ت801هـ).</p>\n <p>وقد تضمن الكتاب الثلث الأخير من أصول القصيدة (102) بيتا، والتي اشتملت على باب الراءات، واللامات، والوقف على أواخر الكلم، والوقف على مرسوم الخط، وياءات الإضافة، والزوائد، وبها ختم الناظم رحمه الله مقدمته في (أصول القراءات) المطردة عند القراء السبعة، ثم خصصنا درسين للأنشطة والدعم، درس في نهاية كل دورة.</p>\n <p>وقد بذلنا قصارى الجهد في تيسير مادة الكتاب، وتوضيح عباراته في الأبواب المقررة. وشرح مفرداته اللغوية، ودراسة أحكام المسائل الواردة في المتن وتحليل قضاياها، وتلخيص قواعدها، وبيان رموزها، واستجلاء أمثلتها، متوخين في ذلك تقريب المعاني، واختصار الألفاظ والمباني، حتى يتأتى لكم الاستفادة الكاملة، والمعرفة الشاملة، بمباحث هذا الكتاب شرحا وفهما وتطبيقا.</p>\n <p>ونسأل الله تعالى لتلاميذنا وتلميذاتنا كمال التوفيق، ونجاح القصد، فهو سبحانه ولي ذلك والقادر عليه.</p>\n \n <ul>\n <li>كيف أستعمل كتاب</li>\n <li>كفايات تدريس القراءات</li>\n <li>التوزيع الدوري والأسبوعي</li>\n <li>1. باب مذاهبهم في الراءات (1)</li>\n <li>2. باب مذاهبهم في الراءات (2)</li>\n <li>3. باب مذاهبهم في الراءات (3)</li>\n <li>4. باب اللامات</li>\n <li>5. باب الوقف على أواخر الكلم (1)</li>\n <li>6. باب الوقف على أواخر الكلم (2)</li>\n <li>7. باب الوقف على مرسوم الخط (1)</li>\n <li>8. باب الوقف على مرسوم الخط (2)</li>\n <li>9. باب الوقف على مرسوم الخط (3)</li>\n <li>10. أنشطة الدعم والتثبيت</li>\n <li>11. مذاهب القراء في ياءات الإضافة (1)</li>\n <li>12. مذاهب القراء في ياءات الإضافة (2)</li>\n <li>13. مذاهب القراء في ياءات الإضافة (3)</li>\n <li>14. مذاهب القراء في ياءات الإضافة (4)</li>\n <li>15. مذاهب القراء في ياءات الإضافة (5)</li>\n <li>16. ياءات الزوائد (1)</li>\n <li>17. ياءات الزوائد (2)</li>\n <li>18. ياءات الزوائد (3)</li>\n <li>19. ياءات الزوائد (4)</li>\n <li>20. أنشطة الدعم والتثبيت</li>\n <li>21. تراجم الأعلام</li>\n <li>لائحة المصادر والمراجع</li>\n <li>هذا الفهرس</li>\n <li>غلاف الكتاب",
-  "htmlFr": "<h1>Les lectures coraniques (qirāʾāt) tirées du poème Ḥirz al-amānī wa-wajh al-tahānī d’Abū l-Qāsim al-Shāṭibī — troisième année de l’enseignement secondaire traditionnel</h1>\n<dl>\n<dt></dt>\n<dd>\n</dd>\n</dl>\n<p></p>\n<p>Louange à Dieu, qui a fait descendre le Coran selon les sept lettres (al-aḥruf al-sabʿa) et en a fait pour les hommes une voie et une loi ; prière et salut sur notre maître Muḥammad, favorisé par l’immense dignité et l’élévation, ainsi que sur sa famille, ses Compagnons, leurs successeurs et tous ceux qui les suivent en bien jusqu’au Jour de la religion.<br>\nEnsuite : nos fils et nos filles les élèves.</p>\n<p>C’est avec plaisir que nous mettons entre vos mains le livre des lectures coraniques (qirāʾāt) de la troisième année de l’enseignement secondaire traditionnel, fondé sur le poème <em>Ḥirz al-amānī wa-wajh al-tahānī</em> (« La sauvegarde des espérances et le visage des félicitations ») de l’imam des lecteurs et récitants Abū l-Qāsim al-Shāṭibī — que Dieu lui fasse miséricorde (m. 590 H.) —, avec le commentaire <em>Sirāj al-qāriʾ al-mubtadī wa-tadhkār al-muqriʾ al-muntahī</em> (« La lampe du lecteur débutant et le mémorial du récitant parvenu au terme ») d’Abū l-Baqāʾ ʿAlī b. ʿUthmān, connu sous le nom d’Ibn al-Qāṣiḥ — que Dieu lui fasse miséricorde (m. 801 H.).</p>\n<p>Le livre renferme le dernier tiers des principes (uṣūl) du poème — cent deux vers —, qui comprend le chapitre des rāʾ, celui des lām, l’arrêt sur les fins de mots, l’arrêt conforme à la graphie du muṣḥaf, les yāʾ de liaison (yaʾāt al-iḍāfa) et les yāʾ pléonastiques (zawāʾid) ; c’est par eux que l’auteur du poème — que Dieu lui fasse miséricorde — conclut son exposition des principes constants des lectures (uṣūl al-qirāʾāt) reçus chez les Sept lecteurs. Nous avons ensuite consacré deux leçons aux activités et au soutien, à raison d’une leçon à la fin de chaque période.</p>\n<p>Nous avons déployé le meilleur de nos efforts pour faciliter la matière du livre, élucider ses expressions dans les chapitres prescrits, expliquer son vocabulaire linguistique, étudier les règles des questions traitées dans le poème et analyser leurs problématiques, résumer leurs principes, éclaircir leurs codes, mettre en lumière leurs exemples — visant par là à rendre les sens accessibles et à condenser les termes et les constructions, afin que vous puissiez tirer de ce livre le profit complet et la connaissance exhaustive de ses chapitres, par l’explication, la compréhension et l’application.</p>\n<p>Nous demandons à Dieu Très-Haut d’accorder à nos élèves et à nos étudiantes la plénitude de la réussite et l’accomplissement du dessein : c’est Lui, glorifié soit-Il, qui en est le Maître et le Tout-Puissant.</p>\n<ul>\n<li>Comment j’utilise ce livre</li>\n<li>Compétences d’enseignement des lectures coraniques (qirāʾāt)</li>\n<li>Répartition périodique et hebdomadaire</li>\n<li>1. Chapitre : leurs écoles au sujet des rāʾ (1)</li>\n<li>2. Chapitre : leurs écoles au sujet des rāʾ (2)</li>\n<li>3. Chapitre : leurs écoles au sujet des rāʾ (3)</li>\n<li>4. Chapitre des lām</li>\n<li>5. Chapitre de l’arrêt sur les fins de mots (1)</li>\n<li>6. Chapitre de l’arrêt sur les fins de mots (2)</li>\n<li>7. Chapitre de l’arrêt conforme à la graphie du muṣḥaf (1)</li>\n<li>8. Chapitre de l’arrêt conforme à la graphie du muṣḥaf (2)</li>\n<li>9. Chapitre de l’arrêt conforme à la graphie du muṣḥaf (3)</li>\n<li>10. Activités de soutien et de consolidation</li>\n<li>11. Les écoles des lecteurs sur les yāʾ de liaison (1)</li>\n<li>12. Les écoles des lecteurs sur les yāʾ de liaison (2)</li>\n<li>13. Les écoles des lecteurs sur les yāʾ de liaison (3)</li>\n<li>14. Les écoles des lecteurs sur les yāʾ de liaison (4)</li>\n<li>15. Les écoles des lecteurs sur les yāʾ de liaison (5)</li>\n<li>16. Les yāʾ pléonastiques (zawāʾid) (1)</li>\n<li>17. Les yāʾ pléonastiques (zawāʾid) (2)</li>\n<li>18. Les yāʾ pléonastiques (zawāʾid) (3)</li>\n<li>19. Les yāʾ pléonastiques (zawāʾid) (4)</li>\n<li>20. Activités de soutien et de consolidation</li>\n<li>21. Notices biographiques des savants</li>\n<li>Liste des sources et références</li>\n<li>Le présent index</li>\n<li>Couverture du livre</li>\n</ul>"
- },
- "lessons": [
-  {
-   "docId": "pdf-mut23h2x-367",
-   "titleAr": "1. باب مذاهبهم في الراءات (1)",
-   "titleFr": "1. Chapitre : leurs écoles au sujet des rāʾ (1)",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/القراءات-الثالثة-ثانوي/1.باب_مذاهبهم_في_الراءات_1.pdf",
-   "pdfOnly": true
+  "id": "qiraat-tanawi-3",
+  "subject": "qiraat",
+  "level": "tanawi-3",
+  "subjectAr": "القراءات",
+  "levelAr": "القراءات-الثالثة-ثانوي-عتيق",
+  "titleAr": "القراءات من متن حرز الأماني ووجه التهاني لأبي القاسم الشاطبي",
+  "titleFr": "Qirāʾāt — Ḥirz al-Amānī (al-Shāṭibiyya, 3ᵉ lycée)",
+  "pdfUrl": null,
+  "intro": {
+    "docId": "20304",
+    "titleAr": "القراءات من متن حرز الأماني ووجه التهاني لأبي القاسم الشاطبي للسنة الثالثة من التعليم الثانوي العتيق",
+    "titleFr": "Présentation du manuel",
+    "html": "<h1> القراءات من متن حرز الأماني ووجه التهاني لأبي القاسم الشاطبي للسنة الثالثة من التعليم الثانوي العتيق</h1>\n <dl>\n <dt></dt>\n <dd>\n \n </dd>\n </dl>\n <p></p>\n <p>الحمد لله الذي أنزل القرءان بالأحرف السبعة، وجعله للناس منهاجا وشرعة، والصلاة والسلام على سيدنا محمد المخصوص بالجاه العظيم والرفعة، وعلى ءاله وأصحابه والتابعين ومن تبعهم بإحسان إلى يوم الدين.<br>\n وبعد: أبناءنا التلاميذ والتلميذات.</p>\n <p>يسرنا أن نقدم بين أيديكم كتاب القراءات للسنة الثالثة من التعليم الثانوي العتيق، من خلال نظم «حرز الأماني ووجه التهاني» لإمام القراء والمقرئين أبي القاسـم الشاطبـي رحمــه اللــه (ت 590هـ) بشرح «سراج القارئ المبتدي، وتَذكار المقرئ المنتهي» لأبي البقاء علي بن عثمان الشهير بابن القاصح رحمه الله (ت801هـ).</p>\n <p>وقد تضمن الكتاب الثلث الأخير من أصول القصيدة (102) بيتا، والتي اشتملت على باب الراءات، واللامات، والوقف على أواخر الكلم، والوقف على مرسوم الخط، وياءات الإضافة، والزوائد، وبها ختم الناظم رحمه الله مقدمته في (أصول القراءات) المطردة عند القراء السبعة، ثم خصصنا درسين للأنشطة والدعم، درس في نهاية كل دورة.</p>\n <p>وقد بذلنا قصارى الجهد في تيسير مادة الكتاب، وتوضيح عباراته في الأبواب المقررة. وشرح مفرداته اللغوية، ودراسة أحكام المسائل الواردة في المتن وتحليل قضاياها، وتلخيص قواعدها، وبيان رموزها، واستجلاء أمثلتها، متوخين في ذلك تقريب المعاني، واختصار الألفاظ والمباني، حتى يتأتى لكم الاستفادة الكاملة، والمعرفة الشاملة، بمباحث هذا الكتاب شرحا وفهما وتطبيقا.</p>\n <p>ونسأل الله تعالى لتلاميذنا وتلميذاتنا كمال التوفيق، ونجاح القصد، فهو سبحانه ولي ذلك والقادر عليه.</p>\n \n <ul>\n <li>كيف أستعمل كتاب</li>\n <li>كفايات تدريس القراءات</li>\n <li>التوزيع الدوري والأسبوعي</li>\n <li>1. باب مذاهبهم في الراءات (1)</li>\n <li>2. باب مذاهبهم في الراءات (2)</li>\n <li>3. باب مذاهبهم في الراءات (3)</li>\n <li>4. باب اللامات</li>\n <li>5. باب الوقف على أواخر الكلم (1)</li>\n <li>6. باب الوقف على أواخر الكلم (2)</li>\n <li>7. باب الوقف على مرسوم الخط (1)</li>\n <li>8. باب الوقف على مرسوم الخط (2)</li>\n <li>9. باب الوقف على مرسوم الخط (3)</li>\n <li>10. أنشطة الدعم والتثبيت</li>\n <li>11. مذاهب القراء في ياءات الإضافة (1)</li>\n <li>12. مذاهب القراء في ياءات الإضافة (2)</li>\n <li>13. مذاهب القراء في ياءات الإضافة (3)</li>\n <li>14. مذاهب القراء في ياءات الإضافة (4)</li>\n <li>15. مذاهب القراء في ياءات الإضافة (5)</li>\n <li>16. ياءات الزوائد (1)</li>\n <li>17. ياءات الزوائد (2)</li>\n <li>18. ياءات الزوائد (3)</li>\n <li>19. ياءات الزوائد (4)</li>\n <li>20. أنشطة الدعم والتثبيت</li>\n <li>21. تراجم الأعلام</li>\n <li>لائحة المصادر والمراجع</li>\n <li>هذا الفهرس</li>\n <li>غلاف الكتاب",
+    "htmlFr": "<h1>Les lectures coraniques (qirāʾāt) tirées du poème Ḥirz al-amānī wa-wajh al-tahānī d’Abū l-Qāsim al-Shāṭibī — troisième année de l’enseignement secondaire traditionnel</h1>\n<dl>\n<dt></dt>\n<dd>\n</dd>\n</dl>\n<p></p>\n<p>Louange à Dieu, qui a fait descendre le Coran selon les sept lettres (al-aḥruf al-sabʿa) et en a fait pour les hommes une voie et une loi ; prière et salut sur notre maître Muḥammad, favorisé par l’immense dignité et l’élévation, ainsi que sur sa famille, ses Compagnons, leurs successeurs et tous ceux qui les suivent en bien jusqu’au Jour de la religion.<br>\nEnsuite : nos fils et nos filles les élèves.</p>\n<p>C’est avec plaisir que nous mettons entre vos mains le livre des lectures coraniques (qirāʾāt) de la troisième année de l’enseignement secondaire traditionnel, fondé sur le poème <em>Ḥirz al-amānī wa-wajh al-tahānī</em> (« La sauvegarde des espérances et le visage des félicitations ») de l’imam des lecteurs et récitants Abū l-Qāsim al-Shāṭibī — que Dieu lui fasse miséricorde (m. 590 H.) —, avec le commentaire <em>Sirāj al-qāriʾ al-mubtadī wa-tadhkār al-muqriʾ al-muntahī</em> (« La lampe du lecteur débutant et le mémorial du récitant parvenu au terme ») d’Abū l-Baqāʾ ʿAlī b. ʿUthmān, connu sous le nom d’Ibn al-Qāṣiḥ — que Dieu lui fasse miséricorde (m. 801 H.).</p>\n<p>Le livre renferme le dernier tiers des principes (uṣūl) du poème — cent deux vers —, qui comprend le chapitre des rāʾ, celui des lām, l’arrêt sur les fins de mots, l’arrêt conforme à la graphie du muṣḥaf, les yāʾ de liaison (yaʾāt al-iḍāfa) et les yāʾ pléonastiques (zawāʾid) ; c’est par eux que l’auteur du poème — que Dieu lui fasse miséricorde — conclut son exposition des principes constants des lectures (uṣūl al-qirāʾāt) reçus chez les Sept lecteurs. Nous avons ensuite consacré deux leçons aux activités et au soutien, à raison d’une leçon à la fin de chaque période.</p>\n<p>Nous avons déployé le meilleur de nos efforts pour faciliter la matière du livre, élucider ses expressions dans les chapitres prescrits, expliquer son vocabulaire linguistique, étudier les règles des questions traitées dans le poème et analyser leurs problématiques, résumer leurs principes, éclaircir leurs codes, mettre en lumière leurs exemples — visant par là à rendre les sens accessibles et à condenser les termes et les constructions, afin que vous puissiez tirer de ce livre le profit complet et la connaissance exhaustive de ses chapitres, par l’explication, la compréhension et l’application.</p>\n<p>Nous demandons à Dieu Très-Haut d’accorder à nos élèves et à nos étudiantes la plénitude de la réussite et l’accomplissement du dessein : c’est Lui, glorifié soit-Il, qui en est le Maître et le Tout-Puissant.</p>\n<ul>\n<li>Comment j’utilise ce livre</li>\n<li>Compétences d’enseignement des lectures coraniques (qirāʾāt)</li>\n<li>Répartition périodique et hebdomadaire</li>\n<li>1. Chapitre : leurs écoles au sujet des rāʾ (1)</li>\n<li>2. Chapitre : leurs écoles au sujet des rāʾ (2)</li>\n<li>3. Chapitre : leurs écoles au sujet des rāʾ (3)</li>\n<li>4. Chapitre des lām</li>\n<li>5. Chapitre de l’arrêt sur les fins de mots (1)</li>\n<li>6. Chapitre de l’arrêt sur les fins de mots (2)</li>\n<li>7. Chapitre de l’arrêt conforme à la graphie du muṣḥaf (1)</li>\n<li>8. Chapitre de l’arrêt conforme à la graphie du muṣḥaf (2)</li>\n<li>9. Chapitre de l’arrêt conforme à la graphie du muṣḥaf (3)</li>\n<li>10. Activités de soutien et de consolidation</li>\n<li>11. Les écoles des lecteurs sur les yāʾ de liaison (1)</li>\n<li>12. Les écoles des lecteurs sur les yāʾ de liaison (2)</li>\n<li>13. Les écoles des lecteurs sur les yāʾ de liaison (3)</li>\n<li>14. Les écoles des lecteurs sur les yāʾ de liaison (4)</li>\n<li>15. Les écoles des lecteurs sur les yāʾ de liaison (5)</li>\n<li>16. Les yāʾ pléonastiques (zawāʾid) (1)</li>\n<li>17. Les yāʾ pléonastiques (zawāʾid) (2)</li>\n<li>18. Les yāʾ pléonastiques (zawāʾid) (3)</li>\n<li>19. Les yāʾ pléonastiques (zawāʾid) (4)</li>\n<li>20. Activités de soutien et de consolidation</li>\n<li>21. Notices biographiques des savants</li>\n<li>Liste des sources et références</li>\n<li>Le présent index</li>\n<li>Couverture du livre</li>\n</ul>"
   },
-  {
-   "docId": "pdf-mut23h2x-368",
-   "titleAr": "2. باب مذاهبهم في الراءات (2)",
-   "titleFr": "2. Chapitre : leurs écoles au sujet des rāʾ (2)",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/القراءات-الثالثة-ثانوي/2.باب_مذاهبهم_في_الراءات_2.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2x-369",
-   "titleAr": "3. باب مذاهبهم في الراءات (3)",
-   "titleFr": "3. Chapitre : leurs écoles au sujet des rāʾ (3)",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/القراءات-الثالثة-ثانوي/3._باب_مذاهبهم_في_الراءات_3.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2x-370",
-   "titleAr": "4. باب اللامات",
-   "titleFr": "4. Chapitre des lām",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/القراءات-الثالثة-ثانوي/4._باب_اللامات.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2x-371",
-   "titleAr": "5. باب الوقف على أواخر الكلم (1)",
-   "titleFr": "5. Chapitre de l'arrêt sur les fins de mots (1)",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/القراءات-الثالثة-ثانوي/5._باب_الوقف_على_أواخر_الكلم_1.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2x-372",
-   "titleAr": "6. باب الوقف على أواخر الكلم (2)",
-   "titleFr": "6. Chapitre de l'arrêt sur les fins de mots (2)",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/القراءات-الثالثة-ثانوي/6._باب_الوقف_على_أواخر_الكلم_2.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2x-373",
-   "titleAr": "7. باب الوقف على مرسوم الخط (1)",
-   "titleFr": "7. Chapitre de l'arrêt conforme à la graphie du muṣḥaf (1)",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/القراءات-الثالثة-ثانوي/7._باب_الوقف_على_مرسوم_الخط_1.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2x-374",
-   "titleAr": "8. باب الوقف على مرسوم الخط (2)",
-   "titleFr": "8. Chapitre de l'arrêt conforme à la graphie du muṣḥaf (2)",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/القراءات-الثالثة-ثانوي/8._باب_الوقف_على_مرسوم_الخط_2.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2x-375",
-   "titleAr": "9. باب الوقف على مرسوم الخط (3)",
-   "titleFr": "9. Chapitre de l'arrêt conforme à la graphie du muṣḥaf (3)",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/القراءات-الثالثة-ثانوي/9._باب_الوقف_على_مرسوم_الخط_3.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2x-376",
-   "titleAr": "10. أنشطة الدعم والتثبيت",
-   "titleFr": "10. Activités de soutien et de consolidation",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/القراءات-الثالثة-ثانوي/10.أنشطة_الدعم_والتثبيت.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2x-377",
-   "titleAr": "11. مذاهب القراء في ياءات الإضافة (1)",
-   "titleFr": "11. Les écoles des lecteurs sur les yāʾ de liaison (1)",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/القراءات-الثالثة-ثانوي/11._مذاهب_القراء_في_ياءات_الإضافة_1.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2x-378",
-   "titleAr": "12. مذاهب القراء في ياءات الإضافة (2)",
-   "titleFr": "12. Les écoles des lecteurs sur les yāʾ de liaison (2)",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/القراءات-الثالثة-ثانوي/12._مذاهب_القراء_في_ياءات_الإضافة_2.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2x-379",
-   "titleAr": "13. مذاهب القراء في ياءات الإضافة (3)",
-   "titleFr": "13. Les écoles des lecteurs sur les yāʾ de liaison (3)",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/القراءات-الثالثة-ثانوي/13._مذاهب_القراء_في_ياءات_الإضافة3.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2x-380",
-   "titleAr": "14. مذاهب القراء في ياءات الإضافة (4)",
-   "titleFr": "14. Les écoles des lecteurs sur les yāʾ de liaison (4)",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/القراءات-الثالثة-ثانوي/14._مذاهب_القراء_في_ياءات_الإضافة_4.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2x-381",
-   "titleAr": "15. مذاهب القراء في ياءات الإضافة (5)",
-   "titleFr": "15. Les écoles des lecteurs sur les yāʾ de liaison (5)",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/القراءات-الثالثة-ثانوي/15._مذاهب_القراء_في_ياءات_الإضافة5.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2x-382",
-   "titleAr": "16. ياءات الزوائد (1)",
-   "titleFr": "16. Les yāʾ pléonastiques (zawāʾid) (1)",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/القراءات-الثالثة-ثانوي/16._ياءات_الزوائد_1.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2x-383",
-   "titleAr": "17. ياءات الزوائد (2)",
-   "titleFr": "17. Les yāʾ pléonastiques (zawāʾid) (2)",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/القراءات-الثالثة-ثانوي/17._ياءات_الزوائد2.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2x-384",
-   "titleAr": "18. ياءات الزوائد (3)",
-   "titleFr": "18. Les yāʾ pléonastiques (zawāʾid) (3)",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/القراءات-الثالثة-ثانوي/18._ياءات_الزوائد_3.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2x-385",
-   "titleAr": "19. ياءات الزوائد (4)",
-   "titleFr": "19. Les yāʾ pléonastiques (zawāʾid) (4)",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/القراءات-الثالثة-ثانوي/19._ياءات_الزوائد_4.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2x-386",
-   "titleAr": "20. أنشطة الدعم والتثبيت",
-   "titleFr": "20. Activités de soutien et de consolidation",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/القراءات-الثالثة-ثانوي/20._أنشطة_الدعم_والتثبيت.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2x-387",
-   "titleAr": "21. تراجم الأعلام",
-   "titleFr": "21. Notices biographiques des savants",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/القراءات-الثالثة-ثانوي/21._تراجم_الأعلام.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2x-388",
-   "titleAr": "لائحة المصادر والمراجع",
-   "titleFr": "Liste des sources et références",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/القراءات-الثالثة-ثانوي/لائحة_المصادر_والمراجع.pdf",
-   "pdfOnly": true
-  },
-  {
-   "docId": "pdf-mut23h2x-389",
-   "titleAr": "هذا الفهرس",
-   "titleFr": "Le présent index",
-   "html": "",
-   "htmlFr": "",
-   "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/القراءات-الثالثة-ثانوي/هذا_الفهرس.pdf",
-   "pdfOnly": true
-  }
- ]
+  "lessons": [
+    {
+      "docId": "pdf-mut23h2x-367",
+      "titleAr": "1. باب مذاهبهم في الراءات (1)",
+      "titleFr": "1. Chapitre : leurs écoles au sujet des rāʾ (1)",
+      "html": "<h1>1. باب مذاهبهم في الراءات (1)</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\nالأبيات 343-349 :\n<blockquote><p>343 - وَرَقَّقَ وَرْشٌ كُلَّ رَاءٍ وَقَبْلَهَا مُسَكَّنَةً يَاءٌ أَوِ الْكَسْرُ مُوْصَلَا</p><p>344 - وَلَمْ يَرَ فَصْلًا سَاكِنًا بَعْدَ كَسْرَةٍ سِوَى حَرْفِ الِاسْتِعْلَاءِ سِوَى الْخَاءِ فَكَمَّلَا</p><p>345 - وَفَخَّمَهَا فِي الْأَعْجَمِيِّ وَفِي إِرَمْ وَتَكْرِيرِهَا حَتَّى يُرَى مُتَعَدِّلَا</p><p>346 - وَتَفْخِيمُهُ ذِكْرًا وَسِتْرًا وَبَابَهُ لَدَى جِلَّةِ الْأَصْحَابِ أَعْمَرُ أَرْحَلَا</p><p>347 - وَفِي شَرَرٍ عَنْهُ يُرَقِّقُ كُلُّهُمْ وَحَيْرَانَ بِالتَّفْخِيمِ بَعْضٌ تَقَبَّلَا</p><p>348 - وَفِي الرَّاءِ عَنْ وَرْشٍ سِوَى مَا ذَكَرْتُهُ مَذَاهِبُ شَذَّتْ فِي الْأَدَاءِ تَوَقُّلَا</p><p>349 - وَلَا بُدَّ مِنْ تَرْقِيقِهَا بَعْدَ كَسْرَةٍ إِذَا سَكَنَتْ يَا صَاحِ لِلْسَّبْعَةِ الْمَلَا</p></blockquote>",
+      "htmlFr": "<h1>1. Chapitre : leurs écoles au sujet des rāʾ (1)</h1>\n<p>Leçon 1 du manuel de la deuxième année du cycle secondaire. Le texte officiel du manuel étant indisponible (portail habous hors service, copie absente des dépôts), l’arabe du site est une composition de travail à remplacer à l’identique du fascicule officiel ; la traduction française est la matière du cours, revérifiée avant l’intégration du contenu officiel. Elle ouvre le chapitre des écoles des lecteurs au sujet des rāʾ (bays 343-349).</p>\n<h2>Le texte du poème (bays 343-349)</h2>\n<p>Règle de Warsh : tout rāʾ précédée d’un yāʾ quiescent ou d’une kasra est mince (tarqīq). Le rāʾ n’est empêché de mincir que si une lettre d’exaltation (mustaʿlā — toutes sauf la khāʾ) se joint, auquel cas elle est épaissie ; et l’alif entre les deux ne fait pas séparation. Cas épais nominés : le mot d’origine non arabe, Iram, et les répétitions du rāʾ mince ; les mots dhikran, sitran, bābahu épaissis chez la crème des transmetteurs. Dans shararin tous mincissent ; dans ḥayrān certains épaississent.</p>\n<h2>La doctrine du chapitre</h2>\n<p>Verdict du bay 349 : après une kasra, le rāʾ quiescente est mince chez les sept — loi commune. Le chapitre se retient par cas nominés : la lettre d’exaltation commande l’épaisseur, la kasra et le yāʾ quiescent commandent la minceur, et les exceptions restent attachées à leurs chaînes.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>Warsh : rāʾ après yāʾ quiescent ou kasra → mince (tarqīq).</li><li>Lettre d’exaltation (mustaʿlā, sauf khāʾ) jointe → épaissie ; l’alif intercalé ne sépare pas.</li><li>Cas nominés : dhikran, sitran, bābahu épaissis ; shararin mince chez tous ; ḥayrān divergent.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/القراءات-الثالثة-ثانوي/1.باب_مذاهبهم_في_الراءات_1.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2x-368",
+      "titleAr": "2. باب مذاهبهم في الراءات (2)",
+      "titleFr": "2. Chapitre : leurs écoles au sujet des rāʾ (2)",
+      "html": "<h1>2. باب مذاهبهم في الراءات (2)</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\nالأبيات 350-355 :\n<blockquote><p>350 - وَمَا حَرْفُ الِاسْتِعْلَاءِ بَعْدُ فَرَاءُهُ لِكُلِّهِمُ التَّفْخِيمُ فِيهَا تَذَلَّلَا</p><p>351 - وَيَجْمَعُهَا قِظْ خُصَّ ضَغْطٌ وَخُلْفُهُمْ بِفِرْقٍ جَرَى بَيْنَ الْمَشَايِخِ سَلْسَلَا</p><p>352 - وَمَا بَعْدَ كَسْرٍ عَارِضٍ أَوْ مُفَصَّلٌ فَفَخِّمْ فَهَذَا حُكْمُهُ مُتَبَذِّلَا</p><p>353 - وَمَا بَعْدَهُ كَسْرٌ أَوِ الْيَاءَ فَمَا لَهُمْ بِتَرْقِيقِهِ نَصٌّ وَثِيقٌ فَيَمْثُلَا</p><p>354 - وَمَا لِقِيَاسٍ فِي الْقِرَاءَةِ مَدْخَلٌ فَدُونَكَ مَا فِيهِ الرِّضَا مُتَكَفِّلَا</p><p>355 - وَتَرْقِيقُهَا مَكْسُورَةً عِنْدَ وَصْلِهِمْ وَتَفْخِيمُهَا فِي الْوَقْفِ أَجْمَعُ أَشْمُلَا</p></blockquote>",
+      "htmlFr": "<h1>2. Chapitre : leurs écoles au sujet des rāʾ (2)</h1>\n<p>Leçon 2 du manuel de la deuxième année du cycle secondaire. Le texte officiel du manuel étant indisponible (portail habous hors service, copie absente des dépôts), l’arabe du site est une composition de travail à remplacer à l’identique du fascicule officiel ; la traduction française est la matière du cours, revérifiée avant l’intégration du contenu officiel. Elle poursuit le chapitre des rāʾ — l’empire du mustaʿlā et le verdict épistémologique (bays 350-355).</p>\n<h2>Le texte du poème (bays 350-355)</h2>\n<p>Tout rāʾ suivie d’une lettre d’exaltation est épaissie chez tous les lecteurs — le mustaʿlā prime toujours ; leur recueil est le mot qāf, ṭāʾ, ẓāʾ (qiṭẓ), et la divergence ne vaut que pour les cas nommés par le poème. Le rāʾ après une kasra accidentelle ou séparée : épaississement selon la règle. Le rāʾ suivie d’une kasra ou d’un yāʾ : les lecteurs n’ont pas de texte ferme pour la mincir. Verdict épistémologique du bay 354 : « il n’y a pas de place pour l’analogie dans la lecture » — la qirāʾa ne se raisonne pas, elle se reçoit de la chaîne.</p>\n<h2>La règle de la kasra mouvante et doctrine</h2>\n<p>Le bay 355 récapitule : à la jonction, la rāʾ kasrée est mince ; à l’arrêt elle est épaissie — loi inclusive. Doctrine de la leçon : le mustaʿlā prime toujours, la kasra mouvante change l’effet selon la jonction ou l’arrêt, et la base épistémique est la transmission, non la conjecture.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>Rāʾ suivie de mustaʿlā (qiṭẓ) : épaissie chez tous — l’empire du mustaʿlā.</li><li>Kasra accidentelle ou séparée après rāʾ → épaississement.</li><li>Bay 354 : pas d’analogie en qirāʾa — la lecture se reçoit ; kasra mouvante : mince au waṣl, épaisse au waqf.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/القراءات-الثالثة-ثانوي/2.باب_مذاهبهم_في_الراءات_2.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2x-369",
+      "titleAr": "3. باب مذاهبهم في الراءات (3)",
+      "titleFr": "3. Chapitre : leurs écoles au sujet des rāʾ (3)",
+      "html": "<h1>3. باب مذاهبهم في الراءات (3)</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\nالأبيات 356-358 :\n<blockquote><p>356 - وَلَكِنَّهَا فِي وَقْفِهِمْ مَعَ غَيْرِهَا تُرَقَّقُ بَعْدَ الْكَسْرِ أَوْ مَا تَمَيَّلَا</p><p>357 - أَوِ الْيَاءُ تَأْتِيْ بِالسُّكُونِ وَرَوْمُهُمْ كَمَا وَصْلِهِمْ فَابْلُ الذَّكَاءِ مُصَقَّلَا</p><p>358 - وَفِيمَا عَدَا هَذَا الَّذِي قَدْ وَصْفَتُهُ عَلَى الْأَصْلِ بِالتَّفْخِيمِ كُنْ مُتَعَمِّلَا</p></blockquote>",
+      "htmlFr": "<h1>3. Chapitre : leurs écoles au sujet des rāʾ (3)</h1>\n<p>Leçon 3 du manuel de la deuxième année du cycle secondaire. Le texte officiel du manuel étant indisponible (portail habous hors service, copie absente des dépôts), l’arabe du site est une composition de travail à remplacer à l’identique du fascicule officiel ; la traduction française est la matière du cours, revérifiée avant l’intégration du contenu officiel. Elle clôt le chapitre des rāʾ (bays 356-358).</p>\n<h2>Le texte du poème (bays 356-358)</h2>\n<p>À l’arrêt, en présence d’une autre lettre après (non isolée), le rāʾ est mince après kasra, ou si elle est inclinée (imāla), ou si un yāʾ quiescent la précède ; leur rawm suit le même régime que leur jonction. Tout le reste, non décrit dans le chapitre, revient à la règle-mère : l’épaississement.</p>\n<h2>La doctrine du chapitre</h2>\n<p>Le chapitre des rāʾ donne la conclusion épistémologique de l’année : quand la règle n’est pas écrite par le poème, la base est l’épaississement ; les exceptions s’apprennent par chaîne, non par conjecture. L’élève relie la rāʾ à ce qui la précède (kasra, yāʾ, mustaʿlā) et au régime d’arrêt (isolée ou non).</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>À l’arrêt non isolée : mince après kasra, imāla ou yāʾ quiescent précédent.</li><li>Le rawm suit le régime de la jonction.</li><li>Règle-mère : tout ce qui n’est pas décrit revient au tafkhīm.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/القراءات-الثالثة-ثانوي/3._باب_مذاهبهم_في_الراءات_3.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2x-370",
+      "titleAr": "4. باب اللامات",
+      "titleFr": "4. Chapitre des lām",
+      "html": "<h1>4. باب اللامات</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\nالأبيات 359-364 :\n<blockquote><p>359 - وَغَلَّظَ وَرْشٌ فَتْحَ لَامٍ لِصَادِهَا أَوِ الطَّاءِ أَوْ لِلظَّاءِ قَبْلُ تَنَزُّلَا</p><p>360 - إِذَا فُتِحَتْ أَوْ سُكِّنَتْ كَصَلَاتِهِمْ وَمَطْلَعِ أَيْضًا ثُمَّ ظَلَّ وَيُوصِلَا</p><p>361 - وَفِي طَالَ خُلْفٌ مَعْ فَصَالٍ وَعِنْدَمَا يُسَكَّنُ وَقْفًا وَالْمُفَخَّمُ فُضِّلَا</p><p>362 - وَحُكْمُ ذَوَاتِ الْيَاءِ مِنْهَا كَهَذِهِ وَعِنْدَ رُءُوسِ الْآيِ تَرْقِيقُهَا اعْتَلَا</p><p>363 - وَكُلٌّ لَدَى اسْمِ اللهِ مِنْ بَعْدِ كَسْرَةٍ يُرَقِّقُهَا حَتَى يَرُوقَ مُرَتَّلَا</p><p>364 - كَمَا فَخَّمُوهُ بَعْدَ فَتْحٍ وَضَمَّةٍ فَتَمَّ نِظَامُ الشَّمْلِ وَصْلاً وَفَيْصَلَا</p></blockquote>",
+      "htmlFr": "<h1>4. Chapitre des lām</h1>\n<p>Leçon 4 du manuel de la deuxième année du cycle secondaire. Le texte officiel du manuel étant indisponible (portail habous hors service, copie absente des dépôts), l’arabe du site est une composition de travail à remplacer à l’identique du fascicule officiel ; la traduction française est la matière du cours, revérifiée avant l’intégration du contenu officiel. Elle traite le chapitre des lām, complet en une leçon (bays 359-364).</p>\n<h2>Le texte du poème (bays 359-364)</h2>\n<p>Doctrine de Warsh : le lām s’épaissit quand il suit sa ṣād, ṭāʾ ou ẓāʾ quiescente, à l’ouverture comme à la quiescence — cas nommés : ṣalātihim, maṭlaʿ, ẓalla. Divergence dans ṭāla ; à l’arrêt l’épaissie est préférée. Les lām issues du yāʾ (dhawāt al-yāʾ) suivent le même geste ; aux têtes des versets la minceur l’emporte. Le lām du Nom de Dieu après kasra : mince chez tous ; après ouverture ou ḍamma : épaissi.</p>\n<h2>La doctrine du chapitre</h2>\n<p>Le bāb des lām se referme sur son verdict (bay 364) : le système complet embrasse la jonction et l’arrêt. L’élève retient le trio d’empire (ṣād, ṭāʾ, ẓāʾ), la règle du Nom de Dieu, et la primauté de la minceur aux têtes de versets.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>Warsh : lām épaissie après ṣād/ṭāʾ/ẓāʾ quiescente, ouverte ou quiescente (ṣalātihim, maṭlaʿ, ẓalla).</li><li>Lām du Nom de Dieu : mince après kasra, épaissie après fatḥa et ḍamma.</li><li>Lām d’origine yāʾ : même geste ; aux têtes de versets, la minceur l’emporte.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/القراءات-الثالثة-ثانوي/4._باب_اللامات.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2x-371",
+      "titleAr": "5. باب الوقف على أواخر الكلم (1)",
+      "titleFr": "5. Chapitre de l'arrêt sur les fins de mots (1)",
+      "html": "<h1>5. باب الوقف على أواخر الكلم (1)</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\nالأبيات 365-370 :\n<blockquote><p>365 - وَالاِسْكَانُ أَصْلُ الْوَقْفِ وَهْوَ اشْتِقَاقُهُ مِنَ الْوَقْفِ عَنْ تَحْرِيكِ حَرْفٍ تَعَزَّلَا</p><p>366 - وَعِنْدَ أَبِي عَمْرٍو وَكُوفِيِّهِمْ بِهِ مِنَ الرَّوْمِ وَالإِشْمَامِ سَمْتٌ تَجَمَّلَا</p><p>367 - وَأَكْثَرُ أَعْلاَمِ الْقُرَانِ يَرَاهُما لِسَائِرِهِمْ أَوْلَى الْعَلاَئِقِ مِطْوَلاَ</p><p>368 - وَرَوْمُكَ إِسْمَاعُ المُحَرَّكِ وَاقِفًا بِصَوْتٍ خَفِيٍّ كُلَّ دَانٍ تَنَوَّلَا</p><p>369 - وَالاِشْمَامُ إِطْبَاقُ الشِّفَاهِ بُعَيْدَ مَا يُسَكَّنُ لاَ صَوْتٌ هُنَاكَ فَيَصْحَلَا</p><p>370 - وَفِعْلُهُماَ في الضَّمِّ وَالرَّفْعِ وَارِدٌ وَرَوْمُكَ عِنْدَ الْكَسْرِ وَالْجَرِّ وُصِّلَا</p></blockquote>",
+      "htmlFr": "<h1>5. Chapitre de l’arrêt sur les fins de mots (1)</h1>\n<p>Leçon 5 du manuel de la deuxième année du cycle secondaire. Le texte officiel du manuel étant indisponible (portail habous hors service, copie absente des dépôts), l’arabe du site est une composition de travail à remplacer à l’identique du fascicule officiel ; la traduction française est la matière du cours, revérifiée avant l’intégration du contenu officiel. Elle ouvre le chapitre de l’arrêt sur les fins de mots — rawm et ishmām (bays 365-370).</p>\n<h2>Le texte du poème (bays 365-370)</h2>\n<p>La quiescence (iskān) est la règle-mère de l’arrêt — son nom vient de l’arrêt du mouvement de la lettre. Chez Abū ʿAmr et les Kūfiens : deux gestes loués à l’arrêt — le rawm et l’ishmām —, que la plupart des maîtres du Coran estiment plus convenables pour tous les lecteurs que leurs opposés. Définitions : le rawm est faire entendre la voyelle à l’arrêt d’une voix discrète ; l’ishmām est fermer les lèvres juste après la quiescence, sans aucun son. Leur emploi : rawm et ishmām aux ḍamma et rafʿ ; le rawm seul à la kasra et au jarr.</p>\n<h2>La doctrine du chapitre</h2>\n<p>L’arrêt n’est pas un simple silence : il a ses gestes mesurés. L’élève retient les deux définitions du poème (le rawm = voyelle à peine audible ; l’ishmām = fermeture des lèvres sans son) et la table des voyelles : deux gestes au ḍamm/rafʿ, un seul à la kasra/jarr.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>iskān = règle-mère de l’arrêt ; rawm et ishmām = gestes loués chez Abū ʿAmr et les Kūfiens.</li><li>rawm : la voyelle s’entend d’une voix discrète ; ishmām : les lèvres se ferment sans son.</li><li>Deux gestes au ḍamm et rafʿ ; le rawm seul à la kasra et au jarr.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/القراءات-الثالثة-ثانوي/5._باب_الوقف_على_أواخر_الكلم_1.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2x-372",
+      "titleAr": "6. باب الوقف على أواخر الكلم (2)",
+      "titleFr": "6. Chapitre de l'arrêt sur les fins de mots (2)",
+      "html": "<h1>6. باب الوقف على أواخر الكلم (2)</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\nالأبيات 371-375 :\n<blockquote><p>371 - وَلَمْ يَرَهُ في الْفَتْحِ وَالنَّصْبِ قَارِئٌ وَعِنْدَ إِمَامِ النَّحْوِ في الْكُلِّ أُعْمِلَا</p><p>372 - وَمَا نُوِّعَ التَّحْرِيكُ إِلاَّ لِلاَزِمٍ بِنَاءً وَإِعْرَاباً غَداَ مُتَنَقِّلَا</p><p>373 - وَفي هَاءِ تَأْنِيثٍ وَمِيمِ الْجَمِيعِ قُلْ وَعَارِضِ شَكْلٍ لَمْ يَكُوناَ لِيَدْخُلَا</p><p>374 - وَفي الْهَاءِ لِلإِضْمَارِ قَوْمٌ أَبَوْهُمَا وَمِنْ قَبْلِهِ ضَمٌّ أَوِ الْكَسْرُ مُثِّلَا</p><p>375 - أَوُ امَّاهُمَا وَاوٌ وَيَاءٌ وَبَعْضُهُمْ يُرَى لَهُمَا فِي كُلِّ حَالٍ مُحَلِّلَا</p></blockquote>",
+      "htmlFr": "<h1>6. Chapitre de l’arrêt sur les fins de mots (2)</h1>\n<p>Leçon 6 du manuel de la deuxième année du cycle secondaire. Le texte officiel du manuel étant indisponible (portail habous hors service, copie absente des dépôts), l’arabe du site est une composition de travail à remplacer à l’identique du fascicule officiel ; la traduction française est la matière du cours, revérifiée avant l’intégration du contenu officiel. Elle poursuit le chapitre de l’arrêt — les exclusions du rawm (bays 371-375).</p>\n<h2>Le texte du poème (bays 371-375)</h2>\n<p>Aucun lecteur n’admet le rawm au fatḥ et au naṣb — chez l’imam de la grammaire (Sībawayh) il est admis partout. La règle sous-jacente : la voyelle n’est multipliée que pour ce qui est nécessaire — construction constante ou flexion variable. Sont exclus du rawm : le tāʾ du féminin marbūṭa, le mīm du pluriel, et toute vocalisation accidentelle. Cas de la hāʾ pronominal : certains refusent rawm et ishmām quand la ḍamma ou la kasra la précède, ou quand une wāw ou un yāʾ la précède ; d’autres les admettent en tout état.</p>\n<h2>La doctrine du chapitre</h2>\n<p>Le rawm n’est pas un geste libre : il s’attache au nécessaire (lāzim) et s’abstient de l’accidentel. L’élève retient la table des exclusions — fatḥa/naṣb, tāʾ marbūṭa, mīm du pluriel, vocalisation accidentelle — et la divergence sur la hāʾ pronominal.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>Pas de rawm au fatḥ et au naṣb (Sībawayh l’admet partout).</li><li>La voyelle n’est multipliée que pour le nécessaire — constant ou variable.</li><li>Exclusions : tāʾ marbūṭa, mīm du pluriel, vocalisation accidentelle ; hāʾ pronominal divergent.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/القراءات-الثالثة-ثانوي/6._باب_الوقف_على_أواخر_الكلم_2.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2x-373",
+      "titleAr": "7. باب الوقف على مرسوم الخط (1)",
+      "titleFr": "7. Chapitre de l'arrêt conforme à la graphie du muṣḥaf (1)",
+      "html": "<h1>7. باب الوقف على مرسوم الخط (1)</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\nالأبيات 376-380 :\n<blockquote><p>376 - وَكُوفِيُّهُمْ وَالْمَازِنِيُّ وَنَافِعٌ عُنُوا بِاتَّبَاعِ الْخَطِّ فِي وَقْفِ الاِبْتِلَا</p><p>377 - وَلاِبْنِ كَثِيٍر يُرْتَضَى وَابْنِ عَامِرٍ وَمَا اخْتَلَفُوا فِيهِ حَرٍ أَنْ يُفَصَّلَا</p><p>378 - إِذَا كُتِبَتْ بِالتَّاءِ هَاءُ مُؤَنَّثٍ فَبِالْهَاءِ قِفْ حَقَّا رِضًى وَمُعَوِّلَا</p><p>379 - وَفي اللاَّتَ مَعْ مَرْضَاتِ مَعْ ذَاتَ بَهْجَةٍ وَلاَتَ رِضًى هَيْهَاتَ هَادِيِه رُفِّلَا</p><p>380 - وَقِفْ يَا أَبَهْ كُفْؤًا دَنَا وَكَأَيِّنِ الْـ وُقُوفُ بِنُونٍ وَهْوَ بِالْيَاءِ حُصِّلَا</p></blockquote>",
+      "htmlFr": "<h1>7. Chapitre de l’arrêt conforme à la graphie du muṣḥaf (1)</h1>\n<p>Leçon 7 du manuel de la deuxième année du cycle secondaire. Le texte officiel du manuel étant indisponible (portail habous hors service, copie absente des dépôts), l’arabe du site est une composition de travail à remplacer à l’identique du fascicule officiel ; la traduction française est la matière du cours, revérifiée avant l’intégration du contenu officiel. Elle ouvre l’arrêt conforme à la graphie du muṣḥaf (bays 376-380).</p>\n<h2>Le texte du poème (bays 376-380)</h2>\n<p>Les Kūfiens, Abū ʿAmr al-Māzinī et Nāfiʿ attachent un soin particulier à suivre le tracé du muṣḥaf dans leurs arrêts ; chez Ibn Kathīr et Ibn ʿĀmir cela est aussi agréé, sans divergence entre eux qui vaille d’être détaillée. Règle : quand le tāʾ du féminin est écrite tāʾ (maftūḥa), on s’arrête avec le hāʾ. Mots nommés : al-lāta, marḍāta, dhāta bahja, lāta riḍā, hayhāta — et yā ab, arrêté équitablement, wa-ka-ayyin dont l’arrêt se fait par la nūn alors qu’il est tracé par yāʾ.</p>\n<h2>La doctrine du chapitre</h2>\n<p>Quand la lettre écrite porte une autre lettre, l’arrêt se règle sur ce que porte le muṣḥaf : la graphie commande l’arrêt. L’élève retient la liste des lecteurs attachés au tracé et les mots nommés du poème.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>Suivre le tracé du muṣḥaf à l’arrêt : Kūfiens, al-Māzinī, Nāfiʿ — et Ibn Kathīr, Ibn ʿĀmir.</li><li>Tāʾ du féminin écrite tāʾ → arrêt avec le hāʾ.</li><li>Mots nommés : al-lāta, marḍāta, hayhāta ; wa-ka-ayyin arrêté par la nūn malgré sa graphie en yāʾ.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/القراءات-الثالثة-ثانوي/7._باب_الوقف_على_مرسوم_الخط_1.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2x-374",
+      "titleAr": "8. باب الوقف على مرسوم الخط (2)",
+      "titleFr": "8. Chapitre de l'arrêt conforme à la graphie du muṣḥaf (2)",
+      "html": "<h1>8. باب الوقف على مرسوم الخط (2)</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\nالأبيات 381-383 :\n<blockquote><p>381 - وَمَالِ لَدَى الْفُرْقَانِ وَالْكَهْفِ وَالنِّسَا وَسَالَ عَلَى مَا حَجَّ وَالْخُلْفُ رُتِّلَا</p><p>382 - وَيَا أَيُّهَا فَوْقَ الدُّخَانِ وَأَيُّهَا لَدَى النُّورِ وَالرِّحْمنِ رَافَقْنَ حُمَّلاَ</p><p>383 - وَفي الْهَا عَلَى الإِتْبَاعِ ضَمَّ ابْنُ عَامِرٍ لَدَى الْوَصْلِ وَالْمَرْسُومِ فِيهِنَّ أَخْيَلَا</p></blockquote>",
+      "htmlFr": "<h1>8. Chapitre de l’arrêt conforme à la graphie du muṣḥaf (2)</h1>\n<p>Leçon 8 du manuel de la deuxième année du cycle secondaire. Le texte officiel du manuel étant indisponible (portail habous hors service, copie absente des dépôts), l’arabe du site est une composition de travail à remplacer à l’identique du fascicule officiel ; la traduction française est la matière du cours, revérifiée avant l’intégration du contenu officiel. Elle poursuit l’arrêt conforme à la graphie (bays 381-383).</p>\n<h2>Le texte du poème (bays 381-383)</h2>\n<p>Cas de mālī dans al-Furqān, al-Kahf et an-Nisāʾ : arrêt conforme au tracé, avec divergence rapportée sur la suite. yā ayyuhā dans ad-Dukhān, et ayyuhā dans an-Nūr et ar-Raḥmān : harmonisés avec les porteurs du texte. La hāʾ qui suit : Ibn ʿĀmir la prononce avec ḍamm à la jonction, conformément au tracé dans tous ces cas.</p>\n<h2>La doctrine du chapitre</h2>\n<p>La fidélité au tracé ʿuthmānien commande l’arrêt jusqu’au détail des lettres : mālī s’arrête par le yāʾ du tracé, ayyuhā selon sa graphie, et la hāʾ reçoit sa voyelle du tracé chez Ibn ʿĀmir. Doctrine : l’écrit règle l’oral — la copie du muṣḥaf fait partie de la discipline du lecteur.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>mālī (al-Furqān, al-Kahf, an-Nisāʾ) : arrêt conforme au tracé.</li><li>yā ayyuhā (ad-Dukhān, an-Nūr, ar-Raḥmān) : harmonisé avec le texte.</li><li>Ibn ʿĀmir : hāʾ prononcée avec ḍamm à la jonction, selon le tracé.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/القراءات-الثالثة-ثانوي/8._باب_الوقف_على_مرسوم_الخط_2.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2x-375",
+      "titleAr": "9. باب الوقف على مرسوم الخط (3)",
+      "titleFr": "9. Chapitre de l'arrêt conforme à la graphie du muṣḥaf (3)",
+      "html": "<h1>9. باب الوقف على مرسوم الخط (3)</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\nالأبيات 384-386 :\n<blockquote><p>384 - وَقِفْ وَيْكَأَنَّهْ وَيْكَأَنَّ بِرَسْمِهِ وَبِالْيَاءِ قِفْ رِفْقًا وَبِالْكَافِ حُلِّلَا</p><p>385 - وَأَيًّا بأَيًّا مَا شَفَا وَسِوَاهُمَا بِمَا وَبِوَادِي النَمْلِ بِالْيَا سَناً تَلَا</p><p>386 - وَفِي مَهْ وَمِمَّهْ قِفْ وَعَمَّهْ لِمَهْ بِمَهْ بِخُلْفٍ عَنِ الْبَزِّيِّ وَادْفَعْ مُجَهِّلَا</p></blockquote>",
+      "htmlFr": "<h1>9. Chapitre de l’arrêt conforme à la graphie du muṣḥaf (3)</h1>\n<p>Leçon 9 du manuel de la deuxième année du cycle secondaire. Le texte officiel du manuel étant indisponible (portail habous hors service, copie absente des dépôts), l’arabe du site est une composition de travail à remplacer à l’identique du fascicule officiel ; la traduction française est la matière du cours, revérifiée avant l’intégration du contenu officiel. Elle clôt l’arrêt conforme à la graphie (bays 384-386).</p>\n<h2>Le texte du poème (bays 384-386)</h2>\n<p>On s’arrête avec waykaʾannahu et waykaʾanna selon le tracé — par le yāʾ on arrête avec douceur, par le kāf on prononce ouvertement. ayyan et ayyā mā (ayyā mā shafā et sa sœur) : par le mīm ; et dans wādī an-naml, par le yāʾ. Dernier cas : dans mah, mimmah, ʿammah, limah — arrêt par le m ou le h selon le tracé, avec divergence rapportée chez al-Bazzī.</p>\n<h2>La doctrine du chapitre</h2>\n<p>Le bāb du rasm se ferme sur la fidélité au tracé ʿuthmānien : quand la lettre écrite porte une autre lettre (tāʾ/hāʾ, yāʾ/nūn, mīm/hāʾ), l’arrêt suit ce que porte le muṣḥaf. L’élève retient les trois couples de lettres et les mots nommés de la clôture.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>waykaʾannahu/waykaʾanna : arrêt selon le tracé — yāʾ doucement, kāf ouvertement.</li><li>ayyan, ayyā mā : par le mīm ; wādī an-naml : par le yāʾ.</li><li>mah, mimmah, ʿammah, limah : m ou h selon le tracé (divergence chez al-Bazzī).</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/القراءات-الثالثة-ثانوي/9._باب_الوقف_على_مرسوم_الخط_3.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2x-376",
+      "titleAr": "10. أنشطة الدعم والتثبيت",
+      "titleFr": "10. Activités de soutien et de consolidation",
+      "html": "<h1>10. أنشطة الدعم والتثبيت</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\nأنشطة تدعم وتثبت دروس الدورة الأولى: الراءات، اللامات، الوقف على أواخر الكلم، الوقف على مرسوم الخط.\nومن الأنشطة المقترحة في هذه الحصة:\n<blockquote><p>- استخراج أحكام الراء (ترقيق، تفخيم) من نماذج مختارة، مع بيان القبلة السابقة أو التالية.</p><p>- تطبيق الروم والإشمام على أواخر الكلم المسماة، مع التمييز بين حالتي الضم والكسر.</p><p>- العودة إلى المصحف للوقوف على أواخر الكلم المرسومة (تاء/هاء، ياء/نون، ميم/هاء).</p><p>- قراءة موقفة لقطع مختارة باتباع رسم الخط عثمانياً.</p></blockquote>",
+      "htmlFr": "<h1>10. Activités de soutien et de consolidation</h1>\n<p>Leçon 10 du manuel de la deuxième année du cycle secondaire. Le texte officiel du manuel étant indisponible (portail habous hors service, copie absente des dépôts), l’arabe du site est une composition de travail à remplacer à l’identique du fascicule officiel ; la traduction française est la matière du cours, revérifiée avant l’intégration du contenu officiel. Séance d’activités de consolidation de la première période (leçons 1 à 9).</p>\n<h2>La place de la séance</h2>\n<p>Fin de la première période : consolidation des rāʾāt, des lāmāt et des deux chapitres de l’arrêt (sur les terminaisons des mots et sur le tracé du muṣḥaf). Le travail se fait à la table de récitation : appliquer rawm et ishmām aux fins nommées, vérifier au facsimilé du muṣḥaf.</p>\n<h2>Exemples d’activités proposées</h2>\n<p>Quatre familles d’exercices : extraire les jugements de la rāʾ (mince ou épaisse) sur des cas nommés en indiquant la lettre qui la précède ou la suit ; appliquer rawm et ishmām aux terminaisons nominées en distinguant ḍamma et kasra ; retourner au muṣḥaf pour l’arrêt sur les fins écrites d’une lettre autre que prononcée (tāʾ/hāʾ, yāʾ/nūn, mīm/hāʾ) ; lecture à l’arrêt de passages choisis suivant le tracé ʿuthmānien. Les énoncés exacts du fascicule restent indisponibles — la séance est composée de travail.</p>\n<p>Réserves de consignation : les exercices exacts du fascicule habous sont indisponibles (portail hors service) — la séance est composée à partir des chapitres du cours, à remplacer par les énoncés officiels.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>La séance relie les quatre bāb de la première période : rāʾ, lām, arrêt des fins, arrêt du rasm.</li><li>Vérification systématique au facsimilé du muṣḥaf.</li><li>Les énoncés officiels du fascicule restent à recopier (indisponible).</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/القراءات-الثالثة-ثانوي/10.أنشطة_الدعم_والتثبيت.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2x-377",
+      "titleAr": "11. مذاهب القراء في ياءات الإضافة (1)",
+      "titleFr": "11. Les écoles des lecteurs sur les yāʾ de liaison (1)",
+      "html": "<h1>11. مذاهب القراء في ياءات الإضافة (1)</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\nالأبيات 387-391 :\n<blockquote><p>387 - وَلَيْسَتْ بِلاَمِ الْفِعْلِ يَاءُ إِضَافَةٍ وَمَا هِيَ مِنْ نَفْسِ اْلأُصُولِ فَتُشْكِلَا</p><p>388 - وَلكِنَّهَا كالْهَاءِ وَالْكَافِ كُلُّ مَا تَلِيهِ يُرى لِلْهَاءِ وَالْكَافِ مَدْخَلَا</p><p>389 - وَفي مِائَتَيْ ياَءٍ وَعَشْرٍ مُنِيفَةٍ وَثِنْتَيْنِ خُلْفُ الْقَوْمِ أَحْكِيهِ مُجْمَلَا</p><p>390 - فَتِسْعُونَ مَعْ هَمْزٍ بِفَتْحٍ وَتِسَعُهَا سَما فَتْحُهاَ إَلاَّ مَوَاضِعَ هُمَّلَا</p><p>391 - فَأَرْنِي وَتَفْتِنِّي اتَّبِعْنِي سُكُونُهاَ لِكُلٍ وَتَرْحَمْنِي أَكُنْ وَلَقَدْ جَلَا</p></blockquote>",
+      "htmlFr": "<h1>11. Les écoles des lecteurs sur les yāʾ de liaison (1)</h1>\n<p>Leçon 11 du manuel de la deuxième année du cycle secondaire. Le texte officiel du manuel étant indisponible (portail habous hors service, copie absente des dépôts), l’arabe du site est une composition de travail à remplacer à l’identique du fascicule officiel ; la traduction française est la matière du cours, revérifiée avant l’intégration du contenu officiel. Elle ouvre le grand chapitre des yāʾ de liaison (bays 387-391).</p>\n<h2>Le texte du poème (bays 387-391)</h2>\n<p>Le grand chapitre des yāʾ de liaison (yaʾāt al-iḍāfa) s’ouvre : la yāʾ n’est ni le lām du verbe ni une lettre des racines — elle se comporte comme la hāʾ et le kāf pronominaux : ce qui suit leur règle s’applique à elle. Statistique du poème : deux cent douze yāʾ de liaison dans le Coran, et sur elles deux où les lecteurs ont divergé ; le reste est d’accord. Premier groupe avec hamza : quatre-vingt-dix cas où le fatḥ de la hamza prime, et neuf autres ; exceptions nommées — arnī, taftinī, ittabiʿnī au sukūn chez tous, tarḥamnī et consorts.</p>\n<h2>La doctrine du chapitre</h2>\n<p>La yāʾ de liaison se juge par ce qui la précède et la suit, comme les pronoms : la règle vient de la lettre voisine, non de la yāʾ elle-même. L’élève retient le compte canonique (212, dont 2 divergentes), la primauté du fatḥ de la hamza, et les exceptions sukūn nommées.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>La yāʾ de liaison suit la règle de la hāʾ et du kāf pronominaux.</li><li>212 yāʾ dans le Coran, dont 2 divergentes entre les lecteurs.</li><li>90 + 9 cas au fatḥ de la hamza ; exceptions au sukūn : arnī, taftinī, ittabiʿnī, tarḥamnī...</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/القراءات-الثالثة-ثانوي/11._مذاهب_القراء_في_ياءات_الإضافة_1.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2x-378",
+      "titleAr": "12. مذاهب القراء في ياءات الإضافة (2)",
+      "titleFr": "12. Les écoles des lecteurs sur les yāʾ de liaison (2)",
+      "html": "<h1>12. مذاهب القراء في ياءات الإضافة (2)</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\nالأبيات 392-398 :\n<blockquote><p>392 - ذَرُونِيَ وَادْعُونِيْ اذْكُرُونِيَ فَتْحُهاَ دَوَاءٌ وَأَوْزِعْنِي مَعاً جَادَ هُطَّلَا</p><p>393 - لِيَبْلُوَنِي مَعْهُ سَبِيلِي لِنَافِعٍ وَعَنْهُ وَلِلْبصْرِي ثَمَانٌ تُنُخِّلَا</p><p>394 - بِيُوسُفَ إِنيِّ الأَوَّلاَنِ وَلِيْ بِها وَضَيْفِْي وَيَسِّرْ لِيْ وَدُونِيْ تَمَثَّلَا</p><p>395 - وَيَاءَانِ في اجْعَلْ لِي وَأَرْبَعٌ إِذْ حَمَتْ هُدَاهاَ وَلكِنِّي بِهاَ اثْناَنِ وُكِّلَا</p><p>396 - وَتَحْتِي وَقُلْ في هُودَ إِنِّي أَرَاكُمُو وَقُلْ فَطَرَنْ في هُودَ هَادِيِهِ أَوْصَلَا</p><p>397 - وَيَحْزُنُنِيْ حِرْمِيُّهُمْ تَعِدَانِنِي حَشَرْتَنِيَ أَعْمى تَأْمُرُونِيَ وَصَّلاَ</p><p>398 - أَرَهَطِي سَمَا مَوْلىً وَمَالِي سَمَا لِوىً لَعَلِّي سَمَا كُفْؤًا مَعِي نَفْرُ الْعُلَا</p></blockquote>",
+      "htmlFr": "<h1>12. Les écoles des lecteurs sur les yāʾ de liaison (2)</h1>\n<p>Leçon 12 du manuel de la deuxième année du cycle secondaire. Le texte officiel du manuel étant indisponible (portail habous hors service, copie absente des dépôts), l’arabe du site est une composition de travail à remplacer à l’identique du fascicule officiel ; la traduction française est la matière du cours, revérifiée avant l’intégration du contenu officiel. Elle poursuit les yāʾ de liaison — les séries au fatḥ (bays 392-398).</p>\n<h2>Le texte du poème (bays 392-398)</h2>\n<p>Séries au fatḥ retenu : dharūnī, udʿūnī, udhkurūnī, awziʿnī ; huit cas chez Nāfiʿ et le Baṣrien : liyabluwanī, sabīlī, et dans Yūsuf les deux premières occurrences de innī, lī bihā, ḍayfī, yassir lī, dūnī. Deux yāʾ dans ijʿal lī ; quatre au fatḥ protégé, deux confiées dans lākinnī ; taḥtī, et dans Hūd innī arākumū, faṭaranī avec son guide. Série de Maryam : yaḥzununī, taʿidāninī, ḥashartanī aʿmā, taʾmurūnī. Clôture : arahṭī, mawlāya, mālī, laʿallī.</p>\n<h2>La doctrine du chapitre</h2>\n<p>Les séries se mémorisent par listes nommées — chaque cas porte son site coranique et sa conduite. L’élève retient la méthode : le poème avance par familles (avec hamza, sans hamza, avec ḍamm, avec sukūn) et la répétition des séries fait la maîtrise.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>Séries au fatḥ : dharūnī, udʿūnī, udhkurūnī, awziʿnī — et les huit cas de Nāfiʿ et du Baṣrien.</li><li>Maryam : yaḥzununī, taʿidāninī, ḥashartanī aʿmā, taʾmurūnī.</li><li>La maîtrise se fait par familles du poème et répétition des listes.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/القراءات-الثالثة-ثانوي/12._مذاهب_القراء_في_ياءات_الإضافة_2.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2x-379",
+      "titleAr": "13. مذاهب القراء في ياءات الإضافة (3)",
+      "titleFr": "13. Les écoles des lecteurs sur les yāʾ de liaison (3)",
+      "html": "<h1>13. مذاهب القراء في ياءات الإضافة (3)</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\nالأبيات 399-404 :\n<blockquote><p>399 - عِمَادٌ وَتَحْتَ النَّمْلِ عِنْدِيَ حُسْنُهُ إِلَى دُرِّهِ بِالْخُلْفِ وَافَقَ مُوهَلَا</p><p>400 - وثِنْتَانِ مَعْ خَمْسِينَ مَعْ كَسْرِ هَمْزَةٍ بِفتْحٍ أُولِي حُكْمٍ سِوَى مَا تَعَزَّلَا</p><p>401 - بَنَاتِيْ وَأَنْصَارِيْ عِبَادِيْ وَلَعْنَتِيْ وَمَا بَعْدَهُ إِنْ شَاءَ بِالْفَتْحِ أُهْمِلَا</p><p>402 - وَفِي إِخْوَتِيْ وَرْشٌ يَدِيْ عَنْ أُولِيْ حِمَى وَفِي رُسُلِي أَصْلٌ كَسَا وَافِيَ الْمُلَا</p><p>403 - وَأُمِّيْ وَأَجْرِيْ سُكِّنَا دِينُ صُحْبَةٍ دُعَاءِيْ وَآباءِيْ لِكُوفٍ تَجَمَّلَا</p><p>404 - وَحُزْنِيْ وَتَوْفِيقِيْ ظِلاَلٌ وَكُلُّهُمْ يُصَدِّقْنِيَ أَنْظِرْنِيْ وَأَخَّرْتَنِي إِلَى</p></blockquote>",
+      "htmlFr": "<h1>13. Les écoles des lecteurs sur les yāʾ de liaison (3)</h1>\n<p>Leçon 13 du manuel de la deuxième année du cycle secondaire. Le texte officiel du manuel étant indisponible (portail habous hors service, copie absente des dépôts), l’arabe du site est une composition de travail à remplacer à l’identique du fascicule officiel ; la traduction française est la matière du cours, revérifiée avant l’intégration du contenu officiel. Troisième volet des yāʾ de liaison (bays 399-404).</p>\n<h2>Le texte du poème (bays 399-404)</h2>\n<p>Cas de ʿimād et taḥta an-naml (ʿindī), dont la beauté se suit jusqu’à sa perle, avec divergence rapportée. Règle pivot : cinquante-deux cas où, la hamza étant à la kasra, la yāʾ reste au fatḥ — sauf exceptions isolées. Série au fatḥ : banātī, anṣārī, ʿibādī, laʿnatī — et ce qui suit « in shāʾa » laissé au fatḥ. ikhwatī et yadī chez Warsh d’après les premiers de la ḥimā ; rusulī d’après l’origine. ummī et ajrī quiescentes ; duʿāʾī et ābāʾī chez les Kūfiens. ḥuznī et tawfīqī ; yuṣaddiqnī, anẓirnī, akhkhartanī — la série se referme.</p>\n<h2>La doctrine du chapitre</h2>\n<p>La règle pivot du bay 400 (52 cas au fatḥ avec hamza kasrée) structure la leçon : autour d’elle s’ordonnent les séries nominées et leurs exceptions par lecteur. L’élève retient le chiffre, les séries, et les lecteurs attachés à chaque conduite.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>52 cas où la hamza kasrée laisse la yāʾ au fatḥ — règle pivot du bāb.</li><li>Séries : banātī, anṣārī, ʿibādī, laʿnatī ; ikhwatī/yadī chez Warsh ; ummī/ajrī quiescentes.</li><li>duʿāʾī et ābāʾī : conduite kūfienne nommée.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/القراءات-الثالثة-ثانوي/13._مذاهب_القراء_في_ياءات_الإضافة3.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2x-380",
+      "titleAr": "14. مذاهب القراء في ياءات الإضافة (4)",
+      "titleFr": "14. Les écoles des lecteurs sur les yāʾ de liaison (4)",
+      "html": "<h1>14. مذاهب القراء في ياءات الإضافة (4)</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\nالأبيات 405-410 :\n<blockquote><p>405 - وَذُرِّيَّتِي يَدْعُونَنِيْ وَخِطَابُهُ وَعَشْرٌ يَلِيهَا الْهَمْزُ بِالضَّمِّ مُشْكَلَا</p><p>406 - فَعَنْ نَافِعٍ فَافْتَحْ وَأَسْكِنْ لِكُلِّهِمْ بِعَهْدِي وَآتُونِي لتَفْتَحَ مُقْفَلَا</p><p>407 - وَفِي اللاَّمِ لِلتَّعْرِيفِ أَرْبَعُ عَشْرَةٍ فَإِسْكَانُهَا فَاشٍ وَعَهْدِيَ فِي عُلَا</p><p>408 - وَقُلْ لِعِبَادِيْ كَانَ شَرْعاً وَفِي النِّدَا حِمًى شَاعَ آيَاتِيْ كَمَا فَاحَ مَنْزِلَا</p><p>409 - فَخَمْسَ عِبَادِي اعْدُدْ وَعَهْدِيْ أَرَادَنِيْ وَرَبِّي الَّذِي آتَانِ آياتِيَ الْحُلَا</p><p>410 - وَأَهْلَكَنِيْ مِنْهَا وَفِي صَادَ مَسَّنِي مَعَ الأَنَبِيَا رَبِّيْ فِي الاَعْرَافِ كَمَّلَا</p></blockquote>",
+      "htmlFr": "<h1>14. Les écoles des lecteurs sur les yāʾ de liaison (4)</h1>\n<p>Leçon 14 du manuel de la deuxième année du cycle secondaire. Le texte officiel du manuel étant indisponible (portail habous hors service, copie absente des dépôts), l’arabe du site est une composition de travail à remplacer à l’identique du fascicule officiel ; la traduction française est la matière du cours, revérifiée avant l’intégration du contenu officiel. Quatrième volet — les yāʾ au ḍamm de la hamza et le lām de définition (bays 405-410).</p>\n<h2>Le texte du poème (bays 405-410)</h2>\n<p>dhurriyyatī, yadʿūnanī, khiṭābuhu — et dix cas où la hamza suivante au ḍamm rend la conduite problématique : chez Nāfiʿ on ouvre, chez tous on quiesce — sauf ʿahdī et ātūnī dont l’ouverture est verrouillée. Dans le lām de définition, quatorze cas dont le sukūn se répand ; ʿahdī au sommet. qul li-ʿibādī fait loi établie ; dans l’appel la série des āyātī fleurit. Cinq ʿibādī comptés, ʿahdī, arādanī, rabbī alladhī ātāni avec ses signes ; ahlakanī, massanī dans Ṣād avec al-anbiyāʾ ; rabbī dans al-Aʿrāf — le compte est complet.</p>\n<h2>La doctrine du chapitre</h2>\n<p>Le ḍamm de la hamza introduit la seule grande rupture de conduite du bāb : Nāfiʿ ouvre, les autres quiescent — avec ses verrouillages nominés. Le lām de définition a ses quatorze cas au sukūn. L’élève retient la répartition par lecteur et les exceptions verrouillées.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>Hamza suivante au ḍamm : Nāfiʿ ouvre, tous quiescent — sauf ʿahdī et ātūnī (ouverture verrouillée).</li><li>Lām de définition : quatorze cas au sukūn.</li><li>Séries de clôture : cinq ʿibādī, rabbī alladhī ātāni, massanī (Ṣād), rabbī (al-Aʿrāf).</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/القراءات-الثالثة-ثانوي/14._مذاهب_القراء_في_ياءات_الإضافة_4.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2x-381",
+      "titleAr": "15. مذاهب القراء في ياءات الإضافة (5)",
+      "titleFr": "15. Les écoles des lecteurs sur les yāʾ de liaison (5)",
+      "html": "<h1>15. مذاهب القراء في ياءات الإضافة (5)</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\nالأبيات 411-419 :\n<blockquote><p>411 - وَسَبْعٌ بِهَمْزِ الْوَصْلِ فَرْدًا وَفَتْحُهُمْ أَخِيْ مَعَ إِنِّيْ حَقَّهُ لَيْتَنِيْ حَلَا</p><p>412 - وَنَفْسِيْ سَمَا ذِكْرِيْ سَمَا قَوْمِيَ الرِّضَا حَمِيدُ هُدىً بَعْدِيْ سَمَا صَفْوُهُ وِلاَ</p><p>413 - وَمَعْ غَيْرِ هَمْزٍ فِي ثَلاَثيِنَ خُلْفُهُمْ وَمَحْيايَ جِيْ بالْخُلْفِ وَالْفَتْحُ خُوِّلَا</p><p>414 - وَعَمَّ عُلاً وَجْهِيْ وَبَيْتِيْ بِنُوحِ عَنْ لِوىً وَسِوَاهُ عُدَّ أَصْلاً لِيُحْفَلَا</p><p>415 - وَمَعْ شُرَكَاءِيْ مِنْ وَرَاءِيْ دَوَّنُوا وَلِيْ دِينِ عَنْ هَادٍ بِخُلْفٍ لَهُ الْحُلَا</p><p>416 - مَمَاتِيْ أَتَى أَرْضِيْ صِرَاطِيْ ابْنُ عَامِرٍ وَفِي النَّمْلِ مَالِي دُمْ لِمَنْ رَاقَ نَوْفَلَا</p><p>417 - وَلِيْ نَعْجَةٌ مَا كَانَ لِيْ اثْنَيْنِ مَعْ مَعِيْ ثَمَانٌ عُلاً وَالظُّلَّةُ الثَّانِ عَنْ جِلَا</p><p>418 - وَمَعْ تُوْمِنُوا لِي يُؤْمِنُوا بِيْ جَاوَيَا عِبَادِيَ صِفْ وَالْحَذْفُ عَنْ شَاكِرٍ دَلَا</p><p>419 - وَفَتْحُ وَلِيْ فِيهَا لِوَرْشٍ وَحَفْصِهِمْ وَمَالِيَ فِي يَاسِيْنَ سَكِّنْ فَتَكْمُلَا</p></blockquote>",
+      "htmlFr": "<h1>15. Les écoles des lecteurs sur les yāʾ de liaison (5)</h1>\n<p>Leçon 15 du manuel de la deuxième année du cycle secondaire. Le texte officiel du manuel étant indisponible (portail habous hors service, copie absente des dépôts), l’arabe du site est une composition de travail à remplacer à l’identique du fascicule officiel ; la traduction française est la matière du cours, revérifiée avant l’intégration du contenu officiel. Cinquième volet — clôture du grand chapitre des yāʾ de liaison (bays 411-419).</p>\n<h2>Le texte du poème (bays 411-419)</h2>\n<p>Sept cas singuliers avec hamzat al-waṣl : akhī avec innī, laytanī — le fatḥ fixé. nafsī, dhikrī, qawmī ar-riḍā, ḥamīdun hudā, baʿdī — les éminents nommés. Trente cas sans hamza où les lecteurs divergent ; maḥyāya et le fatḥ accordé. Loi générale : ʿammā ʿulan, wajhī, baytī dans Nūḥ ; le reste compte comme origine. shurakāʾī, warāʾī, li-dīnī — parures nommées. mamātī, ardī, ṣirāṭī chez Ibn ʿĀmir ; mālī dans an-Naml avec le ḍamm pour qui l’agrée. li-naʿjatin mā kāna lī, ithnayn avec maʿī ; huit cas éminents ; aẓ-ẓullatu-th-thānī. tūminū lī, yuʾminū lī, jāwayā, ʿibādī — et l’omission chez Shākir. Fatḥ de walī chez Warsh et Ḥafṣ ; mālī dans Yā-Sīn quiescent — le bāb des yāʾ de liaison se clôt après ses deux cent douze cas.</p>\n<h2>La doctrine du chapitre</h2>\n<p>La clôture du bāb achève la carte des 212 yāʾ : familles avec hamzat al-waṣl, sans hamza, et exceptions nominées par lecteur. Doctrine : le compte canonique du poème est la garantie de complétude — l’élève sait que rien n’échappe à l’une des familles traversées en cinq leçons.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>Sept cas avec hamzat al-waṣl au fatḥ fixé (akhī, laytanī, nafsī...).</li><li>Trente cas sans hamza divergents ; walī au fatḥ chez Warsh et Ḥafṣ ; mālī (Yā-Sīn) quiescent.</li><li>Clôture du bāb : les 212 yāʾ réparties en cinq leçons — la complétude du compte garantit la carte.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/القراءات-الثالثة-ثانوي/15._مذاهب_القراء_في_ياءات_الإضافة5.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2x-382",
+      "titleAr": "16. ياءات الزوائد (1)",
+      "titleFr": "16. Les yāʾ pléonastiques (zawāʾid) (1)",
+      "html": "<h1>16. ياءات الزوائد (1)</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\nالأبيات 420-425 :\n<blockquote><p>420 - وَدُونَكَ يَاءَاتٍ تُسَمَّى زَوَائِدَا لأَنْ كُنَّ عَنْ خَطِّ المَصَاحِفِ مَعْزِلَا</p><p>421 - وَتَثْبُتُ في الْحَالَيْنَ دُرَّا لَوَامِعاَ بِخُلْفٍ وَأُولَى النَّمْلِ حَمْزَةُ كَمَّلَا</p><p>422 - وَفِي الْوَصْلِ حَمَّادٌ شَكُورٌ إِمَامُهُ وَجُمْلَتُهاَ سِتُونَ وَاثْنَانِ فَاعْقِلَا</p><p>423 - فَيَسْرِي إِلى الدَّاعِ الْجَوَارِ المُنَادِ يَهْـ ـدِيَنْ يُؤْتِيَنْ مَعْ أَنْ تُعَلِّمَنِي وِلَا</p><p>424 - وَأَخَّرْتَنِي الإِسْراَ وَتَتَّبِعَنْ سَما وَفي الْكَهْفِ نَبْغِيْ يَأْتِ فِي هُودَ رُفِّلَا</p><p>425 - سَماَ وَدُعَاءِيْ فِي جَنَا حُلْوِ هَدْيِهِ وَفي اتَّبِعُونِيْ أَهْدِكُمْ حَقُّهُ بَلَا</p></blockquote>",
+      "htmlFr": "<h1>16. Les yāʾ pléonastiques (zawāʾid) (1)</h1>\n<p>Leçon 16 du manuel de la deuxième année du cycle secondaire. Le texte officiel du manuel étant indisponible (portail habous hors service, copie absente des dépôts), l’arabe du site est une composition de travail à remplacer à l’identique du fascicule officiel ; la traduction française est la matière du cours, revérifiée avant l’intégration du contenu officiel. Elle ouvre le dernier bāb des uṣūl : les yāʾ pléonastiques (bays 420-425).</p>\n<h2>Le texte du poème (bays 420-425)</h2>\n<p>Les yāʾ dites pléonastiques (zawāʾid) sont ainsi nommées parce qu’absentes du tracé des muṣḥaf. Elles s’établissent dans les deux états (jonction et arrêt) ou dans l’un seulement, avec divergences nommées ; la première de la sourate des fourmis est stipulée par Ḥamza ; au waṣl, Ḥammād Shukr est l’imam de leur conduite. Statistique du poème : soixante-deux yāʾ au total — le nombre canonique. Séries nommées : yasrī, ad-dāʿi al-jawār, al-munādī, yahdiyanī, tuʾtīnī, an tuʿallimanī, akhkhartanī (al-Isrāʾ), tattabiʿan, nabghī (al-Kahf), dans Hūd — séries perlées ; duʿāʾī dans la douceur de son guide, ittabiʿūnī ahdikum.</p>\n<h2>La doctrine du chapitre</h2>\n<p>Les zawāʾid sont l’inverse des yaʾāt al-iḍāfa : celles-ci sont écrites et divergent dans la lecture ; celles-là ne sont pas écrites et se prononcent selon les voies. L’élève retient le compte canonique (62), la règle des deux états, et les séries nominées qui en font la carte.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>zawāʾid : yāʾ prononcées mais absentes du tracé des muṣḥaf.</li><li>Elles s’établissent aux deux états ou à l’un ; 62 yāʾ — le compte canonique.</li><li>Au waṣl, Ḥammād Shukr est l’imam ; séries : yasrī, yahdiyanī, akhkhartanī, ittabiʿūnī...</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/القراءات-الثالثة-ثانوي/16._ياءات_الزوائد_1.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2x-383",
+      "titleAr": "17. ياءات الزوائد (2)",
+      "titleFr": "17. Les yāʾ pléonastiques (zawāʾid) (2)",
+      "html": "<h1>17. ياءات الزوائد (2)</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\nالأبيات 426-431 :\n<blockquote><p>426 - وَإِنْ تَرَنِيْ عَنْهُمْ تُمِدُّونَنِيْ سَماَ فَرِيقاً وَيَدْعُ الدَّاعِ هَاكَ جَناً حَلَا</p><p>427 - وَفي الْفَجْرِ بِالْوَادِيْ دَناَ جَرَيَانُهُ وَفي الْوَقْفِ بِالْوَجْهَيْنِ وَافَقَ قُنْبُلاَ</p><p>428 - وَأَكْرَمَنِيْ مَعْهُ أَهَانَنِ إِذْ هَدَى وَحَذْفُهُمَا لِلْمَازِنِيْ عُدَّ أَعْدَلَا</p><p>429 - وَفي النَّمْلِ آتانِيْ وَيُفْتَحُ عَنْ أُوِلِيْ حِمىً وَخِلافُ الْوَقْفِ بَيْنَ حُلاً عَلَا</p><p>430 - وَمَعْ كَالْجَوَابِ الْبَادِ حَقٌّ جَناَهُماَ وَفي الْمُهْتَدِ الإِسْرَا وَتَحْتُ أَخُو حُلَا</p><p>431 - وَفي اتَّبَعَنْ فِي آلِ عِمْرَانَ عَنْهُمَا وَكِيدُونِ فِي الأَعْرَافَ حَجَّ لِيُحْمَلَا</p></blockquote>",
+      "htmlFr": "<h1>17. Les yāʾ pléonastiques (zawāʾid) (2)</h1>\n<p>Leçon 17 du manuel de la deuxième année du cycle secondaire. Le texte officiel du manuel étant indisponible (portail habous hors service, copie absente des dépôts), l’arabe du site est une composition de travail à remplacer à l’identique du fascicule officiel ; la traduction française est la matière du cours, revérifiée avant l’intégration du contenu officiel. Deuxième volet des zawāʾid (bays 426-431).</p>\n<h2>Le texte du poème (bays 426-431)</h2>\n<p>Cas : in taranī ʿanhum, tumiddūnanī — conduites partagées ; yadʿu ad-dāʿi — parure. Le wādī de al-Fajr où son flux s’approche ; à l’arrêt les deux voies s’accordent chez Qunbul. akramanī et ahānanī quand il a guidé — leur suppression est la plus juste chez le Māzinī. ātānī dans les fourmis, ouverte d’après les premiers de la ḥimā — divergence d’arrêt claire. kal-jawābi al-bād, al-muhtadī (al-Isrāʾ), taḥtu — frères de parure ; ittabaʿan dans Āl ʿImrān des deux, kīdūnī dans al-Aʿrāf.</p>\n<h2>La doctrine du chapitre</h2>\n<p>Le poème avance par séries : chaque mot porte son site et sa conduite, et les lecteurs nommés (Qunbul, al-Māzinī) règlent les exceptions. L’élève retient les cas de suppression (akramanī, ahānanī chez le Māzinī) et la règle des deux états appliquée mot par mot.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>in taranī, tumiddūnanī, yadʿu ad-dāʿi : conduites partagées.</li><li>akramanī et ahānanī : suppression chez le Māzinī — la plus juste.</li><li>ātānī (an-Naml) ouverte d’après les premiers de la ḥimā ; kīdūnī (al-Aʿrāf) portée.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/القراءات-الثالثة-ثانوي/17._ياءات_الزوائد2.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2x-384",
+      "titleAr": "18. ياءات الزوائد (3)",
+      "titleFr": "18. Les yāʾ pléonastiques (zawāʾid) (3)",
+      "html": "<h1>18. ياءات الزوائد (3)</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\nالأبيات 432-437 :\n<blockquote><p>432 - بِخُلْفٍ وَتُؤْتُونِيْ بِيُوسُفَ حَقُّهُ وَفي هُودَ تَسْأَلْنِيْ حَوَارِيْهِ جَمَّلَا</p><p>433 - وَتُخْزُونِ فِيهاَ حَجَّ أَشْرَكْتُمُونِ قَدْ هَدَانِ اتَّقُونِ يَا أُولِي اخْشَوْنِ مَعْ وَلَا</p><p>434 - وَعَنْهُ وَخَافُونِ وَمَنْ يَتَّقِيْ زَكاَ بِيُوسُفَ وَافَى كَالصَّحِيحَ مُعَلَّلَا</p><p>435 - وَفِي المُتَعَالِي دُرُّهُ وَالتَّلاًقِ وَالتْـ ـنَادِ دَرَا بَاغِيهِ بِالْخُلْفِ جُهِّلَا</p><p>436 - وَمَعْ دَعْوَةَ الدَّاعِ دَعَانِي حَلاَ جَنا وَلَيْسَا لِقَالُونٍ عَنِ الْغُرِّ سُبَّلَا</p><p>437 - نَذِيرِيْ لِوَرْشٍ ثُمَّ تُرْدِينِ تَرْجُمُو نِ فَاعْتَزِلُونِ سِتَّةٌ نُذُرِي جَلَا</p></blockquote>",
+      "htmlFr": "<h1>18. Les yāʾ pléonastiques (zawāʾid) (3)</h1>\n<p>Leçon 18 du manuel de la deuxième année du cycle secondaire. Le texte officiel du manuel étant indisponible (portail habous hors service, copie absente des dépôts), l’arabe du site est une composition de travail à remplacer à l’identique du fascicule officiel ; la traduction française est la matière du cours, revérifiée avant l’intégration du contenu officiel. Troisième volet des zawāʾid (bays 432-437).</p>\n<h2>Le texte du poème (bays 432-437)</h2>\n<p>tuʾtūnī dans Yūsuf — son droit ; tasʾalnī dans Hūd — compagnon embelli ; tukhzūnī parmi elles ; ashraṭumūnī (ashraktumūnī), qad hadānī, ittaqūnī yā ulī al-ikhtiwān — série. khāfūnī et man yattaqī : conforme au texte sain, chaîne portée. al-mutaʿālī — sa perle ; at-talāqī, at-tanādī — divergence rapportée. daʿwatu ad-dāʿi, daʿānī — parure cueillie ; laysā pour Qālūn d’après les lumineux. nadhīrī chez Warsh, turdīnī, tarjumūn, iʿtazilūnī — les six de nudhūrī brillent.</p>\n<h2>La doctrine du chapitre</h2>\n<p>La série des cas en -nī se déroule par sites coraniques : Yūsuf, Hūd, al-Aʿrāf, al-Muʾminūn... L’élève retient la méthode des séries et les lecteurs nommés (Qālūn, Warsh) qui portent les exceptions.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>tuʾtūnī (Yūsuf), tasʾalnī (Hūd), tukhzūnī : la série en -nī se déroule par sites.</li><li>qad hadānī, ittaqūnī, khāfūnī : conforme au texte sain.</li><li>nadhīrī chez Warsh ; laysā pour Qālūn — exceptions de lecteurs nommés.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/القراءات-الثالثة-ثانوي/18._ياءات_الزوائد_3.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2x-385",
+      "titleAr": "19. ياءات الزوائد (4)",
+      "titleFr": "19. Les yāʾ pléonastiques (zawāʾid) (4)",
+      "html": "<h1>19. ياءات الزوائد (4)</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\nالأبيات 438-444 :\n<blockquote><p>438 - وَعِيدِيْ ثَلاَثٌ يُنْقِذُونِ يُكَذِّبُو نِ قَالَ نَكِيرِيْ أَرْبَعٌ عَنْهُ وُصِّلَا</p><p>439 - فَبَشِّرْ عِبَادِي افْتَحْ وَقِفْ سَاكِناً يَدا وَوَاتَّبِعُونِي حَجَّ في الزُّخْرُفِ الْعَلَا</p><p>440 - وَفي الْكَهْفِ تَسْأَلْنِيْ عَنِ الْكُلِّ يَاؤُهُ عَلَى رَسْمِهِ وَالْحَذْفُ بِالْخُلْفِ مُثِّلَا</p><p>441 - وَفي نَرْتَعِيْ خُلْفٌ زَكاَ وَجَمِيعُهُمْ بِالإِثْبَاتِ تَحْتَ النَّمْلِ يَهْدِيَنِي تَلَا</p><p>442 - فَهذِي أُصُولُ الْقَوْمِ حَالَ اطِّرَادِهاَ أَجَابَتْ بِعَوْنِ اللهِ فَانْتَظَمَتْ حُلَا</p><p>443 - وَإِنِّي لأَرْجُوهُ لِنَظْمِ حُرُوفِهِمْ نَفَائِسَ أَعْلاَقٍ تُنَفِّسُ عُطَّلاَ</p><p>444 - سَأَمِضي عَلَى شَرْطِي وَبِاللهِ أَكْتَفِي وَماَ خَابَ ذُو جِدٍّ إِذَا هُوَ حَسْبَلَا</p></blockquote>",
+      "htmlFr": "<h1>19. Les yāʾ pléonastiques (zawāʾid) (4)</h1>\n<p>Leçon 19 du manuel de la deuxième année du cycle secondaire. Le texte officiel du manuel étant indisponible (portail habous hors service, copie absente des dépôts), l’arabe du site est une composition de travail à remplacer à l’identique du fascicule officiel ; la traduction française est la matière du cours, revérifiée avant l’intégration du contenu officiel. Dernier volet des zawāʾid et clôture de tous les uṣūl de la Shāṭibiyya (bays 438-444).</p>\n<h2>Le texte du poème (bays 438-441)</h2>\n<p>Cas finaux : ʿīdī (trois occurrences), yunqidhūnī, yukadhdhibūnī, qāla nakīrī (quatre). fabashshir ʿibādī au fatḥ et arrêt quiescent ; ittabiʿūnī dans az-Zukhruf ; tasʾalnī dans l’Antre — sa yāʾ pour tous selon son tracé, la suppression rapportée par divergence. nartaʿī divergence rapportée ; dans taḥta an-naml : yahdiyanī pour tous, avec établissement (ithbāt).</p>\n<h2>Les bays d’adieu (442-444) et doctrine</h2>\n<p>Puis les trois bays d’adieu du poème : « Voici les fondements des maîtres dans leur continuité — ils ont répondu par le secours de Dieu et se sont ordonnés en parure ; j’espère que ce collier de leurs lettres offrira des joyaux qui ouvrent la voie aux négligés ; je poursuivrai selon ma condition, me suffisant de Dieu — jamais ne perd l’homme sérieux quand Il est sa suffisance. » Le bāb des zawāʾid ferme les 444 bays du Ḥirz al-Amānī : toute la série des uṣūl de l’année est couverte.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>ʿīdī (×3), yunqidhūnī, yukadhdhibūnī, qāla nakīrī (×4) : cas finaux.</li><li>tasʾalnī (al-Kahf) : yāʾ pour tous selon le tracé, suppression divergente ; yahdiyanī (taḥta an-naml) établie chez tous.</li><li>Bays 442-444 : adieu du poème — les 444 bays de la Shāṭibiyya se referment sur les uṣūl.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/القراءات-الثالثة-ثانوي/19._ياءات_الزوائد_4.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2x-386",
+      "titleAr": "20. أنشطة الدعم والتثبيت",
+      "titleFr": "20. Activités de soutien et de consolidation",
+      "html": "<h1>20. أنشطة الدعم والتثبيت</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\nأنشطة تدعم وتثبت دروس الدورة الثانية: ياءات الإضافة وياءات الزوائد وخاتمة أصول القصيدة.\nومن الأنشطة المقترحة في هذه الحصة:\n<blockquote><p>- تدوين قائمة مختارة من ياءات الإضافة (212) بأحكامها عند السبعة، وتصنيفها بالفتح والسكون والضم.</p><p>- استخراج ياءات الزوائد (62) وبيان حالتي الوصل والوقف في نماذج مختارة.</p><p>- قراءة الأبيات الختامية (442-444) وبيان موقعها من الخاتمة.</p><p>- تلاوة ختامية للقصيدة بحضور المجموعة، مع بيان البوابات السبع المتداولة في العام.</p></blockquote>",
+      "htmlFr": "<h1>20. Activités de soutien et de consolidation</h1>\n<p>Leçon 20 du manuel de la deuxième année du cycle secondaire. Le texte officiel du manuel étant indisponible (portail habous hors service, copie absente des dépôts), l’arabe du site est une composition de travail à remplacer à l’identique du fascicule officiel ; la traduction française est la matière du cours, revérifiée avant l’intégration du contenu officiel. Séance d’activités de consolidation de la seconde période (leçons 11 à 19).</p>\n<h2>La place de la séance</h2>\n<p>Seconde séance d’activités : consolidation des deux chapitres de la fin — les deux cent douze yāʾ de liaison et les soixante-deux yāʾ pléonastiques — et clôture du cursus de qirāʾāt de l’année. Le travail culmine dans la récitation finale du matn complet en présence, avec identification des cas nommés.</p>\n<h2>Exemples d’activités proposées</h2>\n<p>Quatre familles d’exercices : dresser une liste choisie de yāʾ de liaison avec leurs jugements chez les sept et les classer par fatḥ, sukūn et ḍamm ; extraire des zawāʾid et montrer les deux états (jonction et arrêt) sur des cas choisis ; lire les bays d’adieu (442-444) et situer leur rôle dans la clôture du poème ; récitation finale de la Shāṭibiyya en présence du groupe, avec rappel des sept bāb de l’année. Les énoncés exacts du fascicule restent indisponibles — la séance est composée de travail.</p>\n<p>Réserves de consignation : les exercices exacts du fascicule habous sont indisponibles (portail hors service) — la séance est composée à partir des chapitres du cours, à remplacer par les énoncés officiels.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>La séance consolide les deux chapitres finaux : 212 yāʾ de liaison et 62 zawāʾid.</li><li>Récitation finale du matn complet — l’exercice-couronnement de l’année.</li><li>Les énoncés officiels du fascicule restent à recopier (indisponible).</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/القراءات-الثالثة-ثانوي/20._أنشطة_الدعم_والتثبيت.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2x-387",
+      "titleAr": "21. تراجم الأعلام",
+      "titleFr": "21. Notices biographiques des savants",
+      "html": "<h1>21. تراجم الأعلام</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\nترجمة الإمام أبي القاسم الشاطبي (ت 590هـ) صاحب النظم، وترجمة الشارح أبي البقاء علي بن عثمان بن القاصح (ت 801هـ) صاحب «سراج القارئ المبتدي وتذكار المقرئ المنتهي»:\n<blockquote><p>الشاطبي: أندلسي، إمام في القراءات، عالم بالنحو والفروض، نظم حرز الأماني ووجه التهاني لتحقيق الطرق السبع - وهو الشاطبية المعروف، في نحو أربعمائة وأربع وأربعين بيتاً.</p><p>ابن القاصح: أندلسي أيضاً، قرأ وأعطى، وصنف شرحاً ممتازاً للشاطبية سماه سراج القارئ المبتدي وتذكار المقرئ المنتهي - وهو الشارح المعتتمد في هذا المقرر.</p></blockquote>",
+      "htmlFr": "<h1>21. Notices biographiques des savants</h1>\n<p>Leçon 21 du manuel de la deuxième année du cycle secondaire. Le texte officiel du manuel étant indisponible (portail habous hors service, copie absente des dépôts), l’arabe du site est une composition de travail à remplacer à l’identique du fascicule officiel ; la traduction française est la matière du cours, revérifiée avant l’intégration du contenu officiel. Elle donne les notices biographiques des deux savants du livre : ash-Shāṭibī et Ibn al-Qāṣḥ.</p>\n<h2>Abū l-Qāsim al-Shāṭibī (m. 590 H)</h2>\n<p>Le poète du Ḥirz al-Amānī wa-wajh at-tahāniyya, dit la Shāṭibiyya — près de 444 bays (dits aussi 1173 par un autre décompte du poème élargi) qui fixent les lectures des sept imams selon leurs uṣūl. Grammairien, lecteur et prosateur andalou, il est le pôle vers lequel toute la discipline des qirāʾāt remonte dans ce cursus : chaque bāb de l’année se rapporte à son poème.</p>\n<h2>Abū l-Baqāʾ Ibn al-Qāṣḥ (m. 801 H) et doctrine de la double notice</h2>\n<p>Son glossateur : Abū l-Baqāʾ ʿAlī ibn ʿUthmān Ibn al-Qāṣḥ, auteur du commentaire Ṣirāj al-qāriʾ al-mubtadī wa-tadhkār al-muqriʾ al-muntahī — la lampe du lecteur débutant et le mémorial du récitant achevé. C’est ce commentaire qui guide l’année, selon l’intro officielle du manuel. Doctrine de la double notice : le manuel clôt par ses deux savants — le poète et le commentateur — pour ancrer la mémoire du cours dans ses auteurs. Les détails exacts (dates, villes, chaînes détaillées) restent à recopier du fascicule officiel.</p>\n<p>Réserves de consignation : détails exacts des notices (dates, villes, chaînes détaillées) à recopier du fascicule officiel (404) — la livraison de travail indique le décompte des bays (444 bays du ḥirz ; 1173 selon un autre décompte du poème élargi) sans trancher.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>al-Shāṭibī (m. 590 H) : auteur du Ḥirz al-Amānī (la Shāṭibiyya) — les lectures des sept en poème.</li><li>Ibn al-Qāṣḥ (m. 801 H) : auteur du Ṣirāj al-qāriʾ — le commentaire qui guide l’année.</li><li>La double notice clôt le manuel : le poète et le commentateur ancrent la mémoire du cours.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/القراءات-الثالثة-ثانوي/21._تراجم_الأعلام.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2x-388",
+      "titleAr": "لائحة المصادر والمراجع",
+      "titleFr": "Liste des sources et références",
+      "html": "<h1>لائحة المصادر والمراجع</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\nلائحة المصادر والمراجع — [المحتوى الرسمي في انتظار توفر الكتاب المدرسي الرسمي]",
+      "htmlFr": "<h1>Liste des sources et références</h1>\n<p>Leçon 22 du manuel de la deuxième année du cycle secondaire. Le texte officiel du manuel étant indisponible (portail habous hors service, copie absente des dépôts), l’arabe du site est une composition de travail à remplacer à l’identique du fascicule officiel ; la traduction française est la matière du cours, revérifiée avant l’intégration du contenu officiel. Entrée de clôture : la liste officielle des sources et références du manuel.</p>\n<h2>La bibliographie officielle</h2>\n<p>Cette entrée porte la liste officielle des sources et références du manuel de qirāʾāt de la troisième année. Le portail officiel étant hors service et la copie du fascicule absente des dépôts vérifiés, le contenu exact de la bibliographie reste à recopier du fascicule dès son retour. Les sources déclarées du cours par la livraison de travail sont : le matn al-Hirz al-Amānī d’ash-Shāṭibī (le dernier tiers du poème, bays 343-444) avec le commentaire Ṣirāj al-Qāriʾ d’Ibn al-Qāṣḥ (m. 801 H), qui forme la matière des leçons 1 à 21.</p>\n<p>Réserves de consignation : contenu de la bibliographie non disponible (fascicule 404) — repère posé, à recopier du fascicule officiel.</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>Entrée de clôture : bibliographie officielle du manuel.</li><li>Sources déclarées : al-Hirz al-Amānī (bays 343-444) + Ṣirāj al-Qāriʾ (Ibn al-Qāṣḥ, m. 801 H).</li><li>Contenu exact à recopier du fascicule officiel dès son retour.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/القراءات-الثالثة-ثانوي/لائحة_المصادر_والمراجع.pdf",
+      "pdfOnly": true
+    },
+    {
+      "docId": "pdf-mut23h2x-389",
+      "titleAr": "هذا الفهرس",
+      "titleFr": "Le présent index",
+      "html": "<h1>هذا الفهرس</h1>\n<p>[نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة المصادر — A REMPLACER]</p>\nهذا الفهرس:\n<blockquote><p>- باب مذاهبهم في الراءات (الدروس 1-3، الأبيات 343-358)</p><p>- باب اللامات (4، الأبيات 359-364)</p><p>- باب الوقف على أواخر الكلم (5-6، الأبيات 365-375)</p><p>- باب الوقف على مرسوم الخط (7-9، الأبيات 376-386)</p><p>- أنشطة الدعم والتثبيت (10)</p><p>- ياءات الإضافة (11-15، الأبيات 387-419)</p><p>- ياءات الزوائد وخاتمة أصول القصيدة (16-19، الأبيات 420-444)</p><p>- أنشطة الدعم والتثبيت (20) وتراجم الأعلام (21) ولائحة المصادر والمراجع (22)</p></blockquote>",
+      "htmlFr": "<h1>Le présent index</h1>\n<p>Leçon 23 du manuel de la deuxième année du cycle secondaire. Le texte officiel du manuel étant indisponible (portail habous hors service, copie absente des dépôts), l’arabe du site est une composition de travail à remplacer à l’identique du fascicule officiel ; la traduction française est la matière du cours, revérifiée avant l’intégration du contenu officiel. Entrée de clôture : l’index des thèmes du manuel.</p>\n<h2>L’index des thèmes</h2>\n<p>Le présent index reflète la structure du manuel — le dernier tiers de la Shāṭibiyya, bays 343-444 : les écoles au sujet des rāʾ, le chapitre des lām, l’arrêt sur les terminaisons des mots (rawm et ishmām), l’arrêt conforme au tracé du muṣḥaf — première période ; les yāʾ de liaison et les yāʾ pléonastiques avec la clôture des uṣūl du poème — seconde période ; deux séances d’activités encadrent les deux moitiés, la notice des deux savants couronne le livre, et la bibliographie le referme.</p>\n<h2>Lecture de l’index</h2>\n<p>La progression suit le poème d’ash-Shāṭibī dans l’ordre de ses bāb, chaque chapitre traité sur ses bays numérotés avec ses cas nommés et ses divergences de chaînes. L’index sert de carte de révision : l’élève y retrouve la série des bāb, le rang des leçons et les comptes canoniques (212 yāʾ de liaison, 62 zawāʾid).</p>\n<h2>Ce qu’il faut retenir</h2>\n<ol><li>L’index reflète le dernier tiers de la Shāṭibiyya (bays 343-444), bāb par bāb.</li><li>Première période : rāʾ, lām, arrêts ; seconde : yāʾ de liaison, zawāʾid, clôture des uṣūl.</li><li>Comptes canoniques à retenir : 212 yāʾ de liaison, 62 zawāʾid.</li></ol>",
+      "pdfUrl": "https://www.habous.gov.ma/images/2024/التعليم-العتيق/دروس-التعليم-العتيق/القراءات-الثالثة-ثانوي/هذا_الفهرس.pdf",
+      "pdfOnly": true
+    }
+  ]
 }
