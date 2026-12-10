@@ -106,4 +106,12 @@ Déclaration (carte §11) : 15 notes typées, tests P et O appliqués — ancrag
 - 12990 (aṣ-ṣadāq wa-l-ḥibāʾ) : À ANCRER → v2 intégrée
 Déclaration (carte §11) : 15 notes typées, tests P et O appliqués — ancrages durs vérifiés (serment d’ʿUmar au pied de la Kaʿba pour la formule allusive, cas Thaqīf devant Marwān n°1738, « ce n’est point divorce » d’Ibn ʿUmar et Abū Hurayra, dire d’ʿAlī sur l’īlāʾ, cascade expiatoire coranique du ẓihār, n°1752 réitéré après remariage, arbitrage de Zayd ibn Thābit sur la dot au décès, rideaux relâchés n°1653) ; schéma « notes » + avertissement standard ; correction consignée : 13 cibles recalées sur des chaînes littérales vérifiées du htmlFr (n2/n3 12966 ; n2/n3 12967 ; n1/n2/n3 12971 ; n1/n2/n3 12981 ; n1/n2/n3 12990).
 
-## hadith-tanawi-1 — 11 clés restantes (lots 3-5) : audits en attente
+## hadith-tanawi-1 — lot 3 (tour C3, 10/12/2026) — v2 intégrée
+- 12991 (aṣ-ṣadāq : ḥukmuhū wa-maqāṣiduhū) : À ANCRER → v2 intégrée
+- 12992 (ash-shurūṭ wa-n-nikāḥ al-muḥallil) : À ANCRER → v2 intégrée
+- 13074 (aḥkām al-khulʿ) : À ANCRER → v2 intégrée
+- 13079 (aḥkām al-liʿān) : À ANCRER → v2 intégrée
+- 13101 (al-mafqūd) : À ANCRER → v2 intégrée
+Déclaration (carte §11) : audit documenté absent pour ce lot ; verdicts posés à l’intégration sur lecture directe des v2 — notes ancrées (bague de fer et rukn du mariage, « je me dédie à toi » décrypté par az-Zurqānī, dot des avantages selon Mālik, triparti des conditions, goût de la ʿusayla n°1660, khulʿ de Ḥabība bint Sahl n°1776, liʿān d’Uwaymir al-ʿAjlānī, disparu civil quatre ans / disparu au combat) ; schéma « notes » + avertissement standard ; correction consignée : 11 cibles recalées sur des chaînes littérales vérifiées du htmlFr (n1/n2/n3 12992 ; n1/n2/n3 13074 ; n2/n3 13079 ; n1/n2/n3 13101).
+
+## hadith-tanawi-1 — 6 clés restantes (lots 4-5) : audits en attente

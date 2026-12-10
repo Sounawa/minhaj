@@ -18477,3 +18477,5 @@ Stage Summary:
 - trace 9d3e7a41c58b2f60e4d19c7a3b8f5620
 - COMM. v2 hadith-tanawi-1 : lot 2 (tour C2, 12966/12967/12971/12981/12990) intégré — 5 clés remplacées, tests P et O appliqués (15 notes typées), schéma « notes » + avertissement standard, 13 cibles recalées sur chaînes htmlFr vérifiées, 0 arabe hors champs ar, 0 apostrophe droite, guillemets appariés.
 - trace 1a26035850baaa79
+- COMM. v2 hadith-tanawi-1 : lot 3 (tour C3, 12991/12992/13074/13079/13101) intégré — 5 clés remplacées (audit documenté absent, verdicts posés à l’intégration), 11 cibles recalées sur chaînes htmlFr vérifiées, 0 arabe hors champs ar, 0 apostrophe droite, guillemets appariés.
+- trace 1a26035850baaa79
