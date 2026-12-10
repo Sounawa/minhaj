@@ -1,0 +1,27 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""R819 — leçon 15 « Les catégories de l’obligation » (aqsām al-farḍ)."""
+import json
+
+HTML = """<h1>Les catégories de l’obligation</h1>
+<p><em>Quinzième leçon du manuel d’uṣūl al-fiqh de la première année, d’après la manẓūma Marṭaqī al-Wuṣūl d’Ibn ʿĀṣim, sur les commentaires d’al-Šuhšuwārī et d’al-Tilimsānī — l’individuel et le collectif, l’obligation au choix et au terme fixé, l’obligation au délai large ou serré, et l’attachement du devoir au temps selon les écoles.</em></p>
+<h2>Individuel et collectif</h2>
+<p>Le poème ouvre : l’obligation se divise en deux espèces, obligation collective et obligation individuelle. L’individuel est ce dont la charge est écrite sur chaque assujetti sans que la charge de l’un supplée celle de l’autre : chacun en répond pour lui-même, sans réversion ni substitution — la prière, le jeûne, la piété filiale. Le collectif est ce dont l’accomplissement par une partie du groupe suffit pour tous, comme le combat ou l’assistance au nécessiteux : si une partie s’en acquitte, la charge tombe sur tous ; et si tous l’ont délaissé, tous ont fauté ensemble. Le verset du poème fixe la règle : elle tombe sur chacun quand une partie l’a accomplie, et la communauté tout entière péche si l’entreprise a sombré.</p>
+<h2>L’obligation au choix</h2>
+<p>Deuxième division : l’obligation selon la discrétion du débiteur. L’obligation au choix (al-muḫayyar) est celle où le débité est un seul bien parmi plusieurs — l’affranchissement d’un esclave, l’habillement d’un indigent, la nourriture de dix pauvres ou le jeûne de deux mois consécutifs : l’assujetti choisit la charge qui lui agrée et s’acquitte par elle, sans que l’ordre compte. Le poème tranche l’objection des contestataires : l’obligation au choix est une, et le choix appartient au débiteur ; le commentaire d’al-Qarāfī (tanqīḥ al-fuṣūl) note que les contestataires faisaient porter l’obligation sur la somme des charges réunies, mais que la majorité des traditionnistes la fait porter sur une charge seule, choisie par le débiteur — et les deux parties tombent d’accord qu’on ne peut délaisser toutes les charges, ni les mêler, ni les accomplir toutes ensemble : sur ce fond, le désaccord est de mot, non de substance. L’obligation au terme fixé (al-muʿayyan) est celle dont le débité est déterminé sans substitution — les cinq prières, l’aumône d’un mudd dans une espèce donnée : le débité ne s’acquiert que par ce qui fut fixé.</p>
+<h2>Obligation au délai large ou serré</h2>
+<p>Troisième division : l’obligation selon l’étendue de son temps. L’obligation au délai large (al-mūssaʿ) est celle dont le temps excède l’acte ou l’égale : le poème la donne au pèlerinage, qui se fait en tout temps de la vie sans saison imposée. Elle se divise en deux : une dont le temps est borné, à l’exemple des cinq prières qui ne sortent pas de leurs temps sinon par excuse légitime ; et une dont le temps ne l’est pas, qui se fait en tout temps de la vie, comme le pèlerinage du devoir et l’acquittement du serment différé. L’obligation au délai serré (al-maḍīq) est celle dont le temps ne passe pas la mesure de l’acte et ne s’y ajoute pas : le jeûne de Ramadan, dont le mois entier est rempli par le jeûne même, sans marge pour un autre ; son temps est dit « coupé » parce qu’il ne déborde pas la charge. Le poème en témoigne : et parmi elle celle dont le temps excède, comme le pèlerinage, ou une mesure coupée.</p>
+<h2>L’attachement du devoir au temps</h2>
+<p>La quatrième question : le devoir serré est-il attaché au temps entier ou à une partie ? Trois écoles. La majorité des savants l’attachent au temps entier : l’assujetti choisit le moment de son acte dans le temps, et l’acte accompli en toute partie du temps décharge la dette — le verset du poème le dit : la majorité des savants a attaché le devoir au temps entier dans la mesure ; l’accomplissement en fin de temps décharge, mais avec négligence blâmable. Une partie des šāfiʿītes l’attachent au commencement du temps : l’acte doit précéder son milieu, sinon par excuse, et ce qui dépasse compte comme rattrapage. Une partie des ḥanafītes l’attachent à la fin du temps : l’instant où la dette vient à échéance, l’acte hors de cet instant ne décharge pas. Le commentaire d’al-Tilimsānī rappelle que le poème lui-même donne la balance : chez la majorité, le devoir porte sur tout le temps sans restriction — mais le retard sans excuse reste une faute de conduite, non une nullité de l’acte.</p>
+<h2>Investigation et préparation</h2>
+<ol>
+<li>Distinguer l’obligation individuelle de l’obligation collective, avec un exemple pour chacune.</li>
+<li>Quelle est la différence entre obligation au choix et obligation au terme fixé, et comment le poème tranche-t-il l’objection des contestataires ?</li>
+<li>Comparer les trois écoles sur l’attachement du devoir serré au temps, et donner la position du poème.</li>
+<li>Classer les exemples suivants (pèlerinage, jeûne de Ramadan, prière du midi, entretien de la répudiée) selon les divisions de la leçon.</li>
+</ol>
+<p>Préparation pour la leçon suivante : retenir les versets de cette leçon et chercher ce qui suit — le recommandé (al-mandūb), l’interdit (al-maḥẓūr), le blâmé (al-makrūh) et le permis, et leurs subdivisions chez les écoles.</p>
+"""
+
+open('/home/z/my-project/minhaj/tr-tmp/pdf-mut23h3d-15.html', 'w', encoding='utf-8').write(HTML)
+print(len(HTML), 'car — ecrit tr-tmp/pdf-mut23h3d-15.html')
