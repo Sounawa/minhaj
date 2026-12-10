@@ -18437,3 +18437,4 @@ Stage Summary:
 - SUIVANT : leçons 12→27 du livre (fournées de 3-4, متن en lecture visuelle) ; passe éditoriale guillemets (30 docs) ; refonte translittération hadith-6ep/hadith-5ep/rasm-wa-dabt-4ep aux scans ; ré-acquisition du scan taqtit-2 (ISBN 978-9920-770-96-5) ; fetch avant reprise.
 - trace 2e8f4a17c9d34b65a0c7e38915d6b842
 - COMM. v2 hadith-5ep : lot 1 (tour C1, pdf-1..pdf-5) intégré — 5 clés remplacées, notes+cibles vérifiées (0 arabe hors champs ar, 0 apostrophe droite, guillemets appariés), corrections de typos et citations non attestées consignées au rapport.
+- COMM. v2 hadith-5ep : lot 2 (tour C2, pdf-6..pdf-10) intégré — 5 clés remplacées, notes+cibles vérifiées (0 arabe hors champs ar, 0 apostrophe droite, guillemets appariés), corrections de typos et citations non attestées consignées au rapport.
