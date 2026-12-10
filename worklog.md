@@ -18452,3 +18452,5 @@ Stage Summary:
 - trace 1a25ff76b402cc69
 - COMM. v2 hadith-3es : lot 5 (tour C5, pdf-mut23h2x-410..414) intégré — 5 clés remplacées, tests P et O appliqués (15 notes typées, ancrages durs vérifiés dans le htmlFr), 0 arabe hors champs ar, 0 apostrophe droite, guillemets appariés.
 - trace 1a25ff76b402cc69
+- COMM. v2 hadith-3es : lot 6 (tour C6, pdf-mut23h2x-415..418) intégré — 4 clés remplacées, tests P et O appliqués (12 notes typées, ancrages durs vérifiés dans le htmlFr), 0 arabe hors champs ar, 0 apostrophe droite, guillemets appariés ; hadith-3es 29/29 au standard P+O.
+- trace 1a25ff76b402cc69

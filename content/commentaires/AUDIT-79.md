@@ -83,4 +83,11 @@ Déclaration (carte §11) : 15 notes typées, tests P et O appliqués — ancrag
 - pdf-mut23h2x-414 (churūṭ al-aḍḥiyya wa-ch-chirkah) : À ANCRER → v2 intégrée
 Déclaration (carte §11) : 15 notes typées, tests P et O appliqués — ancrages durs vérifiés (table de ʿUmar par ressemblance n°1240/1242, pou→poignée n°1255, « peut-être tes bêtes rampantes » n°1252, sunna non devoir Mālik n°1367, main fermée « manifeste » n°1352, abrogation des trois jours n°1358) ; couverture 25/29 du livre.
 
-## hadith-3es lot 6 (leçons 26-29) et hadith-tanawi-1 (21) : audits en attente
+## hadith-3es — lot 6 (tour C6, 10/12/2026) — v2 intégrée
+- pdf-mut23h2x-415 (ḏakāh wa-l-ʿaqīqa) : À ANCRER → v2 intégrée
+- pdf-mut23h2x-416 (ṣayd : licite et interdit) : À ANCRER → v2 intégrée
+- pdf-mut23h2x-417 (manger de l’animal) : À ANCRER → v2 intégrée
+- pdf-mut23h2x-418 (sources du livre) : À ANCRER → v2 intégrée
+Déclaration (carte §11) : audit documenté absent pour ce lot ; verdicts posés à l’intégration sur lecture directe des v2 — notes ancrées (nommez Allah puis mangez, Uḥud au bâton affûté, fœtus couvert par la ḏakāh, double rejet d’Ibn ʿUmar, destination coranique du cheval/mulet/âne, Muṣḥaf Warš et Muwaṭṭaʾ à la récitation de Yaḥyā 1434/2013) ; couverture 29/29 du livre — refonte hadith-3es terminée.
+
+## hadith-tanawi-1 — 16 clés restantes : audits en attente

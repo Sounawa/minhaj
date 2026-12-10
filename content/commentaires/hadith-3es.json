@@ -111,221 +111,218 @@
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "pdf-mut23h2x-415": {
-      "auteur": "IA-1, tour R718",
-      "resume": "Guide de lecture de la leçon 26 (أحكام الذبيحة والعقيقة) : du nom prononcé sur la bête à l’instrument de l’urgence, puis aux cinq exigences de la ʿaqīqa — comment chaque rubrique du manuel répond aux trois objectifs posés en ouverture.",
-      "explication": [
-        "La page d’ouverture (p.170) fixe trois objectifs : connaître les règles de la ḏabīḥa et de la ʿaqīqa, distinguer ce qui se mange d’elle de ce qui ne se mange pas, et représenter les adāb de la loi dans l’une et l’autre. Le tamhīd en donne la racine : Allah précise à l’homme le jugement de tous ses actes et dispositions, même occasionnels — rien de ce qui touche la bête égorgée n’est laissé au hasard. Les trois questions d’ouverture (فَمَا مَفْهُومُ الذَّبِيحَةِ ؟ وَمَا آدَابُ الشَّرْعِ فِيهَا ؟ وَمَا أَحْكَامُ الْعَقِيقَةِ ؟) dessinent les trois blocs du fiqh final : c’est la carte de révision de la leçon.",
-        "Les trois textes font chacun un travail précis. Le premier tranche le doute de la nomination : la viande arrive de la bādiya, hors de toute audition — le Prophète ﷺ n’exige ni annulation ni enquête, il ordonne de prononcer le nom au moment de manger. Le deuxième pose l’instrument de l’urgence : la luqaḥa d’Uḥud, sans couteau à portée, létégie au šiẓāẓ — le bâton de berger à bout affûté — et le verdict : (لَيْسَ بِهَا بَأْسٌ فَكُلُوهَا). Le troisième est la sentence de Mālik (n° 1375) : une brebis pour le garçon comme pour la fille chez Mālik, et le canon (فَإِنَّمَا هِيَ بِمَنْزِلَةِ النُّسُكِ وَالضَّحَايَا) — la ʿaqīqa obéit aux mêmes interdits de vices que l’offrande. La notice du transmetteur éclaire le deuxième texte : ʿaṭāʾ b. yasār, juge médinois qui fait autorité dans la cité du Muwaṭṭaʾ, transmetteur des grands Compagnons.",
-        "Le cœur du fiqh : la nomination et l’instrument. La tasmīya est obligatoire sur le ḏākir capable — non sur l’oubliieux, le contraint ou le muet (preuve de la sourate al-anʿām citée en leçon) ; l’oubliieux n’est pas fisq. La ḏabīḥa du musulman dont la nomination est inconnue se mange — mais la tasmīya au moment du manger ne remplace pas celle manquée au ḏabḥ, et la parole prêtée à Mālik (le cas des premiers temps de l’islam) est jugée faible par le manuel : le hadith lui-même ordonne la tasmīya. Qui laisse le nom à dessein : sa bête ne se mange pas. L’instrument, ensuite : toute muḥaddid qui fait couler le sang par rupture des awdāj — le fer affûté est le recommandé, le šiẓāẓ admis par nécessité ; deux signes de vie après le geste (mouvement des membres, mouvement du regard) suivent l’école de zayd b. thābit — sur elle la majorité ; le fœtus suit la ḏakāh de sa mère chez Mālik, sauf s’il sort vivant.",
-        "La ʿaqīqa clôt la leçon. Sens : le poil de la tête du nouveau-né, ou la rupture des awdāj de la bête. Statut : recommandée, non obligatoire — le texte dit (فَأَحَبَّ أَنْ يَنْسُكَ) : le manuel argue que l’obligatoire ne dépend pas de l’amour du père ; et le Prophète ﷺ a immolé pour al-ḥasan et al-ḥusayn un bélier chacun. Les cinq exigences du rite (chacune appuyée sur la parole de Mālik du n° 1375) : la salubrité des vices, comme pour l’aḍḥiyya ; manger de sa viande et donner en aumône sans rien vendre, ni la peau ; que les os soient brisés ; que le bébé ne soit pas touché de son sang ; raser le poil de sa tête et donner son poids en or ou en argent. Les deux dernières marquent l’opposition explicite à la ǧāhiliyya — elle qui épargnait les os par crainte pour l’enfant et enduisait sa tête du sang pour l’auspice du courage — et la dernière s’appuie sur fāṭima pesant les cheveux de ses enfants pour en donner l’équivalent en argent."
+      "auteur": "IA-2, tour C6 (10/12/2026) — refonte organique",
+      "resume": "La bête égorgée et la ʿaqīqa : le nom prononcé sur la bête, l’instrument du geste, l’urgence au bâton, le fœtus — puis le rite de naissance, recommandé sans obligation, avec ses convenances précises. L’intention est la clé d’ouverture : l’immolation ne vaut que par le rapprochement d’Allah.",
+      "notes": [
+        {
+          "cible": "analyse",
+          "note": "La réponse prophétique sur la viande du désert — « nommez Allah sur elle, puis mangez-la » — règle le doute sans enquête : la bête du musulman dont on n’a pas vu le nom se mange, car l’islam du porteur suffit jusqu’à preuve contraire. Mālik date la mesure (« cela fut au début de l’islam ») : la confiance réglait une communauté encore jeune où la viande circulait de la bédouinerie incertaine. Et l’oublieux n’est pas pécheur : le verset punit le délaissement, et le délaissement suppose la capacité de se souvenir — l’argument est de logique morale avant d’être de fiqh."
+        },
+        {
+          "cible": "textes",
+          "note": "La scène d’Uḥud — la luqaḥa blessée égorgée au bâton affûté, « il n’y a pas de mal en elle, mangez-la » — fixe le régime de l’urgence : l’instrument quelconque tue quand il le faut, le fer n’est condition que du geste ordonné et possible. Le cas du fœtus prolonge la même logique : la ḏakāh de la mère couvre ce qu’elle porte — la règle tient à une seule idée, la voie légale de la mort, déclinée en trois situations (doute, urgence, inclusion)."
+        },
+        {
+          "cible": "analyse",
+          "note": "La ʿaqīqa hérite de tout ce que le cours a construit : même bête, mêmes quatre vices, même intention — et pourtant statut différent (recommandée, non obligatoire). Ses convenances dessinent l’esprit du rite : pas de vente ni de peau vendue (l’offrande n’est pas un commerce), os brisés pour la vie de l’enfant (geste symbolique transmis), famille mangeante avec aumône (le repas partagé), enfant sans contact du sang (la pureté gardée). Le rite de naissance est ainsi l’exact pendant social du rite du pèlerinage : on nourrit autour du nouveau venu."
+        }
       ],
       "points": [
-        "Trois objectifs en ouverture → trois questions du tamhīd → trois blocs du fiqh : nomination et instrument, fœtus, ʿaqīqa — suivre ce fil pour réviser.",
-        "Doute sur le nom (viande de la bādiya) : manger licite, nom au moment de manger ; le nom au manger ne remplace pas celui manqué au ḏabḥ.",
-        "Tasmīya : obligatoire sur le capable ; l’oubliieux n’est pas fisq ; qui laisse le nom à dessein rend sa bête immangeable.",
-        "Instrument : toute muḥaddid par rupture des awdāj ; fer affûté recommandé ; šiẓāẓ par nécessité (la luqaḥa) ; signes de vie : membres et regard (école de zayd b. thābit, la majorité).",
-        "Fœtus : la ḏakāh de la mère suffit chez Mālik si le fœtus est mort-né ; s’il sort vivant, sa propre ḏakāh est requise.",
-        "ʿaqīqa : recommandée, non obligatoire ; une brebis pour le garçon et la fille chez Mālik ; cinq exigences dont deux contre la ǧāhiliyya (os brisés, pas de sang sur le bébé) ; poids du cheveu donné en or ou en argent."
+        "Tout rite d’offrande se tient par l’intention du rapprochement d’Allah et l’engagement à la conduite légale.",
+        "Le nom sur la bête est obligatoire pour le capable ; l’oublieux, le contraint et le muet n’encourent rien.",
+        "La bête du musulman non vue nommée se mange : on nomme et l’on mange, sans enquête sur le porteur.",
+        "L’urgence ouvre l’instrument quelconque : le bâton affûté d’Uḥud est licite, l’urgence passée, le fer revient.",
+        "Le fœtus trouvé dans la mère est couvert par sa ḏakāh : la voie légale de la mort est une et suffit.",
+        "La ʿaqīqa est recommandée sans obligation : une bête pour le garçon comme pour la fille, ses vices pareils à l’offrande.",
+        "Ses convenances : ni vente ni peau, os brisés, famille et aumône, enfant à l’écart du sang — la pureté comme le partage."
       ],
       "vocabulaire": [
         {
-          "ar": "الذَّبِيحَة",
-          "translit": "ḏabīḥa",
-          "fr": "la bête égorgée — objet de la première moitié de la leçon"
+          "ar": "ذكاة",
+          "tr": "ḏakāh",
+          "fr": "l’achèvement de la bête par la voie légale, condition de la licéité de sa chair"
         },
         {
-          "ar": "الذَّكَاة",
-          "translit": "ḏakāh",
-          "fr": "en langue : l’achèvement ; en loi : le moyen qui rend licite l’animal sauvage"
+          "ar": "تسمية",
+          "tr": "tasmīya",
+          "fr": "le nom d’Allah prononcé sur la bête à l’immolation"
         },
         {
-          "ar": "التَّسْمِيَة",
-          "translit": "tasmīya",
-          "fr": "prononcer le nom d’Allah sur la bête au moment de l’égorgement"
+          "ar": "عقيقة",
+          "tr": "ʿaqīqa",
+          "fr": "la bête immolée au septième jour du nouveau-né, recommandée"
         },
         {
-          "ar": "لُقَحَة",
-          "translit": "luqaḥa",
-          "fr": "chamelle en lait — la bête du deuxième texte, paissant vers Uḥud"
+          "ar": "لقة",
+          "tr": "luqaḥa",
+          "fr": "la chamelle laitière : la bête d’Uḥud égorgée au bâton"
         },
         {
-          "ar": "شِظَاظ",
-          "translit": "šiẓāẓ",
-          "fr": "bâton de berger à bout affûté — l’instrument admis par nécessité"
-        },
-        {
-          "ar": "الأَوْدَاج",
-          "translit": "awdāj",
-          "fr": "veines jugulaires — leur rupture fait couler le sang et valide l’égorgement"
-        },
-        {
-          "ar": "عَقِيقَة",
-          "translit": "ʿaqīqa",
-          "fr": "sacrifice de naissance — du poil de la tête du nouveau-né, ou de la rupture des awdāj"
+          "ar": "شظاظ",
+          "tr": "šiẓāẓ",
+          "fr": "le bâton à bout effilé : l’instrument d’urgence de la leçon"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "pdf-mut23h2x-416": {
-      "auteur": "IA-1, tour R718",
-      "resume": "Guide de lecture de la leçon 27 (أحكام الصيد) : cinq textes du Muwaṭṭaʾ qui tracent la frontière entre tir légitime et outil écrasant, entre chasseur seul et chasse aidée — jusqu’à la licence la plus large du cours, celle de la mer.",
-      "explication": [
-        "Les objectifs (p.177) reprennent le couple habituel du manuel : connaître les règles de la chasse, distinguer ce qui se mange du gibier de ce qui ne se mange pas, et représenter les valeurs qu’elles portent. Le tamhīd ouvre par la licitation divine : la sourate al-māʾida pour le gibier terrestre (أُحِلَّ لَكُمُ الطَّيِّبَاتُ), la sourate an-naḥl pour la mer (لِتَأْكُلُوا مِنْهُ لَحْمًا طَرِيًّا) ; puis le partage naturel — du ṣayd, ce qui est salubre et ce qui est nocif. D’où les deux questions qui commandent toute la leçon : quand le gibier terrestre se mange-t-il, et quel statut pour le gibier de la mer ?",
-        "Les cinq textes dessinent la frontière du licite. Le double récit de Nāfiʿ rejette d’abord le gibier qui meurt entre les mains du chasseur : l’oiseau atteint du tir depuis l’éperon (al-ǧuruf) n’est pas tombé par l’effet du trait — Ibn ʿUmar le jette. La sentence de Mālik écarte ensuite le muʿaẓẓāḍ — le bâton à tête durcie, avec ou sans fer — même quand le trait s’est planté (ḫasaq) jusqu’à la profondeur de l’affût (al-maġāthil). Le troisième texte règle le gibier aidé : l’eau ou un chien non dressé entrelacent deux causes de mort — le gibier ne se mange que si la flèche du tireur a donné la mort certaine ou atteint la profondeur qui n’admet plus le répit. La parole d’Ibn ʿUmar étend la licence à la bête dressée : (كُلُّ مَا أَمْسَكَ عَيْنُكَ) — tout ce que l’œil du maître a suivi jusqu’à la prise. Le cinquième texte, porté par Abū Salama, donne la mer : Abū Hurayra et Ibn ʿabbās ne voient pas de nuisance dans le poisson que la mer rejette mort — elle n’a pas les voies de corruption de la terre.",
-        "La notice du transmetteur ancre ce dernier texte : Abū Salama b. ʿabd ar-Raḥmān, fils du Compagnon ʿabd ar-Raḥmān b. ʿawf, faqīh tābiʿī mort à Médine en 94 H — l’un des maîtres de la cité du Muwaṭṭaʾ, auprès duquel Nāfiʿ et les grands rapportent. Et la glose tient le vocabulaire de la leçon : al-ǧuruf (lieu près de Médine), al-muʿaẓẓāḍ (l’outil), ḫasaq (le trait fixé) — trois mots à savoir rendre.",
-        "Le fiqh répartit la matière en deux moitiés. Ce qui ne se mange pas : l’outil frappant — l’argumentation relie le geste d’Ibn ʿUmar, le Livre (أَوْفُوا بِالْعُقُودِ) et le hadith d’ʿadī, la limite passant au bord de l’outil : la part atteinte par la tranche dure est licite, celle frappée par le plat qui écrase non ; le gibier à double cause de mort, tant que la cause demeure incertaine ; le gibier perdu retrouvé après une nuit — le critère joint la durée et la trace, et la nuit passée renverse la licence en réprobation pesante (karāhat taḥrīm, sur le hadith d’Abū Thaʿlaba). Ce qui se mange : la chasse par bêtes dressées — le taʿlīm est condition de toute chasse par ǧawāriḥ (وَمَا عَلَّمْتُمْ مِنَ الْجَوَارِحِ) ; ce que la bête saisit vivant est licite, l’animal repris vivant dans sa main et non délivré ne l’est pas ; ce dont elle a mangé ne change rien chez Mālik — le manuel concilie avec le hadith d’ʿadī (فَإِنَّهُ أَذْكَى عَلَى نَفْسِهِ) en portant l’interdit sur la réprobation. Et le ṣayd al-baḥr clôt le cours par la licence universelle : ni dressage, ni nomination, ni immolation, ni chasseur croyant ne s’y lie — portée par zayd b. thābit et Abū Hurayra, étendue par Ibn ʿabbās au gibier chassé en mer par les infidèles."
+      "auteur": "IA-2, tour C6 (10/12/2026) — refonte organique",
+      "resume": "La chasse : ce qui se mange du gibier et ce qui ne se mange pas. Le double rejet d’Ibn ʿUmar fonde l’interdit du gibier à la voie illégale ; l’instrument émoussé ne donne pas la ḏakāh ; l’aide d’un non-dressé corrompt la prise sauf certitude de la flèche ; la nuit passée renverse la licence en réprouvation ; et la mer est licite sans condition.",
+      "notes": [
+        {
+          "cible": "textes",
+          "note": "Le double geste d’Ibn ʿUmar — il jette l’oiseau mort entre les mains, il jette l’animal mort avant l’immolation de la troupe — est la leçon en actes : la licéité ne se prononce pas sur le résultat (la bête est là, morte) mais sur la voie qui a donné la mort. La répétition du verbe « il le jeta » dans le texte fait de la renonciation un geste à apprendre, pas seulement une règle à savoir : se débarrasser du douteux est aussi obéissance."
+        },
+        {
+          "cible": "analyse",
+          "note": "Le critère unique du cours est la certitude de la voie légale, décliné en trois cas d’obscurité : l’instrument à tête arrondie (frappe, pas coupe) ; l’aide de l’eau ou du chien non dressé (deux causes de mort mêlées, sauf si la flèche a seule donné la mort sans doute possible) ; le gibier perdu une nuit (l’histoire du cadavre est perdue de vue). La durée et la trace rétablissent ou renversent la licence — la nuit passée change le statut, preuve du hadith d’Abū Ṯaʿlaba chez Muslim."
+        },
+        {
+          "cible": "analyse",
+          "note": "La condition du dressage (taʿlīm) des bêtes de chasse est le point où la leçon rejoint son verset — « ce que vous avez dressé parmi les preneurs » : la bête non dressée tue pour elle, la dressée tue pour l’homme. Et la contrepartie saute aux yeux : la mer, elle, est licite sans condition — la chair tendre du verset de l’Abeille. Terre réglée, mer ouverte : la loi attire les intérêts et repousse les nuisances, exactement comme le tamhīd le posait."
+        }
       ],
       "points": [
-        "Cinq textes, cinq frontières : la mort entre les mains du chasseur, l’outil écrasant, l’aide de l’eau ou du chien non dressé, la bête dressée, la mer.",
-        "Muʿaẓẓāḍ : pas de ḏakāh — même trait planté jusqu’au maġāthil ; la frontière passe entre la tranche dure (licite) et le plat qui écrase (non).",
-        "Gibier aidé (eau, chien non dressé) : immangeable tant que la cause de mort est incertaine ; licite si la flèche a donné la mort certaine.",
-        "Gibier perdu : intervalle court sans soupçon de mélange + trace (flèche ou chien) → licite ; une nuit passée → karāhat taḥrīm (hadith d’Abū Thaʿlaba).",
-        "Bête dressée : le taʿlīm condition de toute chasse par ǧawāriḥ ; ce dont elle a mangé reste licite chez Mālik (conciliation portée sur la réprobation).",
-        "Gibier de mer : licence universelle — aucun des critères du gibier terrestre ne s’y lie."
+        "La licéité se juge sur la voie qui a donné la mort, non sur le résultat : Ibn ʿUmar rejette deux fois.",
+        "L’instrument émoussé ne donne pas la ḏakāh, même le trait planté au point d’affût.",
+        "L’aide d’un autre (eau, chien non dressé) corrompt la prise, sauf si la flèche a donné la mort certaine.",
+        "Le gibier pris suit la flèche de près : retrouvé après une nuit, il devient réprouvé d’interdit.",
+        "La bête de chasse doit être dressée : sans dressage, elle tue pour elle, la prise n’est pas à l’homme.",
+        "La chasse de mer et ce qui en flotte sont licites sans condition : la chair tendre est faveur divine."
       ],
       "vocabulaire": [
         {
-          "ar": "الصَّيْد",
-          "translit": "ṣayd",
-          "fr": "le gibier, la chasse — terrestre ou maritime"
+          "ar": "جرف",
+          "tr": "ǧurf",
+          "fr": "l’éperon ou le rivage escarpé, point du tir de Nāfiʿ"
         },
         {
-          "ar": "الْمُعَزَّاض",
-          "translit": "al-muʿaẓẓāḍ",
-          "fr": "bâton à tête durcie, avec ou sans fer — l’outil frappant qui ne donne pas la ḏakāh"
+          "ar": "معضاض",
+          "tr": "muʿaẓẓāḍ",
+          "fr": "l’instrument à tête durcie, sans lame : sa prise ne se mange pas"
         },
         {
-          "ar": "خَسَق",
-          "translit": "ḫasaq",
-          "fr": "le trait qui s’est planté et reste fixé dans la cible"
+          "ar": "خسق",
+          "tr": "ḫasaq",
+          "fr": "le trait qui s’est fixé dans la prise"
         },
         {
-          "ar": "الْجُرْف",
-          "translit": "al-ǧuruf",
-          "fr": "lieu près de Médine — la scène de chasse de Nāfiʿ"
+          "ar": "جوارح مكلبين",
+          "tr": "ǧawāriḥ mukallabīn",
+          "fr": "les preneurs dressés : la condition coranique de la chasse par bêtes"
         },
         {
-          "ar": "الْمُعَلَّم",
-          "translit": "al-muʿallam",
-          "fr": "la bête dressée — entraînée à prendre le gibier"
-        },
-        {
-          "ar": "كَرَاهَة تَحْرِيم",
-          "translit": "karāhat taḥrīm",
-          "fr": "réprobation pesante proche de l’interdit — le statut du gibier perdu une nuit"
+          "ar": "طرح",
+          "tr": "ṭaraḥa",
+          "fr": "« il le jeta » : le geste de renonciation d’Ibn ʿUmar, deux fois répété"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "pdf-mut23h2x-417": {
-      "auteur": "IA-1, tour R719",
-      "resume": "Guide de lecture de la leçon 28 (ما يجوز من أكل الحيوان وما لا يجوز) : de la canine qui interdit à la destination qui destine — cinq textes p.184-185, quatre appels au Livre pour les bêtes de somme, et le double statut de la bête morte : peau exploitée dès le tannage, manger réservé au contraint.",
-      "explication": [
-        "La page d’ouverture (p.184) fixe deux objectifs : reconnaître ce qui se mange de l’animal et ce qui ne se mange pas, et saisir la sagesse de l’interdit. Le tamhīd en donne la racine : Allah a honoré l’homme (كَرَّمَ اللهُ الْإِنْسَانَ) et l’a préféré aux autres créatures — l’alimentation ne lui est pas laissée au hasard. Trois questions d’ouverture tracent la carte du fiqh : que manger ; quand se mange la bête morte ; quel est le statut de l’exploitation de sa peau.",
-        "Les cinq textes font chacun un travail précis. Le hadith d’Abū Ṯaʿlaba (n° 1407) fixe l’interdit par la qualité animale — « tout pourvu de canines parmi les bêtes féroces » — la transmission portant les deux teneurs, déclarative chez Yaḥyā (isolée) et interdite chez les rapporteurs. La sentence de Mālik sur le cheval, le mulet et l’âne (n° 1409) s’appuie sur quatre appels au Livre : l’Abeille destine ces animaux au chevauchement et à la parure ; le Pardonneur destine les bestiaux au chevauchement et au manger ; le Pèlerinage lie l’immolation au nom d’Allah et au manger ; la coordination (لِتَرْكَبُوهَا وَزِينَةً) écarte le manger de la destination du cheval — où le manger n’est pas nommé, il n’est pas destiné. Le récit du mouton mort (n° 1410) sépare l’interdit du manger de l’exploitation de la peau ; le hadith du tannage (n° 1411) purifie l’ihāb ; la sentence du contraint (n° 1413) mesure sa licence : satiété, provision, jeter dès l’autre nourriture.",
-        "Première section du fiqh : la canine et les bêtes de somme. Le « pourvu de canines » est nommé par son organe d’attaque — l’animal dressé qui porte la canine sans déchirer par nature (le dāb) sort du sens : l’interdit lie à la pente du déchirement, non au seul organe. L’apparent du madhab est l’interdit, refermé sur le hadith d’Abū Hurayra (forme déclarative) et attesté par « c’est l’état des choses chez nous ». La majorité et Mālik interdisent l’âne domestique et le mulet ; le cheval reste sous le refus par l’apparent, avec quatre voies : la lām d’explication destine exclusivement au chevauchement et à la parure ; la coordination des mulets et des ânes au cheval — récits de licence ponctuels, licence de Khaibar qui prouve l’interdit par son exception ; la voie de la gratitude — le manger des bestiaux est déjà nommé au même chapitre ; enfin la perte de l’avantage du chevauchement et de la parure si le manger était licite.",
-        "Deuxième section : la peau et le contraint. La majorité permet l’exploitation de la peau de la bête morte par le particularisateur : le verset interdit la mayta entière, le hadith réduit l’interdit au manger. L’objection de ceux qui interdisent toute exploitation est triée par le vocabulaire : l’écrit interdit l’ihāb brut, et la peau tannée porte d’autres noms (adīm, suḫyān). Mālik étend la purification par le tannage à toute peau : généralité de la lettre contre la restriction par la cause — et chez lui la purification est de langue, non de loi : propreté pratique, sans lever l’impureté légale.",
-        "Le contraint : le seuil n’exige ni certitude absolue ni agonie ; Ibn Abī Ǧamra inverse la mesure — la faim doit porter un venin plus violent que celui de la mayta, et à ce degré le manger ne nuit plus. Mālik ouvre jusqu’à satiété et provisionnement, les deux disciples restreignent au seuil de survie. L’istithmār (n° 1414) donne la pente préférable : être cru sur sa nécessité — sans passer pour voleur — et manger sur place sans emporter ; la bête morte reste l’issue quand le crédit est refusé ou redouté."
+      "auteur": "IA-2, tour C6 (10/12/2026) — refonte organique",
+      "resume": "Dernière leçon de règles du livre : ce qui se mange de l’animal. Les canines des bêtes féroces sont interdites ; cheval, mulet et âne ne se mangent pas, par preuve de destination ; la peau se purifie par le tannage ; et le contraint mange la bête morte à la mesure exacte de sa contrainte, sans provision.",
+      "notes": [
+        {
+          "cible": "analyse",
+          "note": "L’argument de Mālik sur le cheval est un modèle d’istidlāl par destination : deux listes coraniques comparées — cheval, mulet et âne « pour que vous les chevauchiez et comme parure » ; bestiaux « pour que vous les chevauchiez et que vous en mangiez ». Là où le manger n’est pas nommé, il n’est pas destiné. Le silence d’une liste éclaire l’autre : c’est une méthode de lecture, pas un hasard de formulations, et le manuel la fait exécuter sous les yeux de l’élève."
+        },
+        {
+          "cible": "textes",
+          "note": "La forme du hadith des canines porte une discussion savante en germe : le tirage donne la forme déclarative (« le manger de tout pourvu de canines est interdit »), les autres voies la forme active (« il a interdit »). Le Charḥ note qu’aucun rapporteur n’a suivi Yaḥyā dans cette forme — et conclut que la différence de forme ne fait pas diverger le fond. Le lecteur voit la science du texte travailler : peser la lettre, trancher par l’accord du sens, ne pas ériger chaque variante en doctrine."
+        },
+        {
+          "cible": "istithmar",
+          "note": "Le dernier cas du livre dessine l’éthique exacte de la nécessité : la peau tannée se purifie et s’exploite, la chair morte s’ouvre au contraint — à la mesure de la contrainte, pas au-delà, sans provision pour la route. Et l’exploitation repousse la limite : le contraint trouve les fruits, les cultures, le bétail des gens — la faim qui sauve la vie atteint même, à titre discuté, le bien d’autrui. Le livre des intérêts et des nuisances finit où il avait commencé : la loi sert la vie qu’elle protège."
+        }
       ],
       "points": [
-        "Fil de révision : deux objectifs → trois questions du tamhīd → deux sections du fiqh (ce qui se mange ; la peau et le contraint) → trois questions de l’évaluation qui reviennent au même fil.",
-        "« Pourvu de canines » : organe d’attaque nommé pour sa fonction ; l’animal dressé (dāb) sort du sens — l’interdit vise la pente du déchirement, non le seul organe.",
-        "Statut : l’apparent du madhab est l’interdit, refermé sur le hadith d’Abū Hurayra (forme déclarative) et attesté par « c’est l’état des choses chez nous ».",
-        "Cheval, mulet, âne : interdits chez la majorité et Mālik (âne domestique et mulet) ; le cheval sous le refus par l’apparent — quatre voies d’argument dont la comparaison des listes coraniques : là où le manger n’est pas nommé, il n’est pas destiné.",
-        "Peau de la mayta : exploitée dès le tannage chez la majorité (particularisateur) ; l’écrit n’interdit que l’ihāb brut — adīm et suḫyān sortent de la lettre ; chez Mālik toute peau se tanne et s’exploite, et la purification est de langue, non de loi.",
-        "Contraint : ni certitude absolue ni agonie ; le venin de la faim doit dépasser le venin de la mayta (Ibn Abī Ǧamra) ; Mālik ouvre jusqu’à satiété et provision, les disciples restreignent au seuil de survie ; devant les biens d’autrui : le crédit sur place d’abord, manger sans emporter."
+        "Tout pourvu de canines parmi les bêtes féroces est interdit à manger : la qualité de prédateur fixe l’interdit.",
+        "Cheval, mulet et âne ne se mangent pas chez Mālik : destinés à la monture et à la parure, non au manger.",
+        "La preuve court par comparaison des destinations coraniques : là où le manger n’est pas nommé, il n’est pas destiné.",
+        "La peau de la bête morte se purifie par le tannage et s’exploite : « quand la peau est tannée, elle est purifiée ».",
+        "Le contraint mange la bête morte à la mesure de sa contrainte : sans provision, sans excès — la nécessité n’est pas un blanc-seing.",
+        "La fin du livre rejoint son début : attirer les intérêts, repousser les nuisances — la règle sert la vie."
       ],
       "vocabulaire": [
         {
-          "ar": "النَّاب",
-          "translit": "an-nāb",
-          "fr": "la canine — la dent qui suit la quatrième ; c’est elle qui nomme l’interdit du hadith"
+          "ar": "ناب",
+          "tr": "nāb",
+          "fr": "la canine : la possession des canines, parmi les bêtes féroces, établit l’interdit"
         },
         {
-          "ar": "السِّبَاع",
-          "translit": "as-sibāʿ",
-          "fr": "les bêtes féroces, qui déchirent leur proie par nature"
+          "ar": "سباع",
+          "tr": "sibāʿ",
+          "fr": "les bêtes féroces, prédatrices à canines"
         },
         {
-          "ar": "الإِهَاب",
-          "translit": "al-ihāb",
-          "fr": "la peau — c’est l’ihāb brut que l’écrit prophétique interdit d’exploiter"
+          "ar": "دباغ",
+          "tr": "tannage",
+          "fr": "le tannage : il purifie la peau de la bête morte pour l’exploitation"
         },
         {
-          "ar": "الدِّبَاغ",
-          "translit": "ad-dibāġ",
-          "fr": "le tannage — tout ce qui préserve la peau de la corruption"
+          "ar": "مضطر",
+          "tr": "muḍṭarr",
+          "fr": "le contraint : il mange la morte, sans provision, à la mesure de l’urgence"
         },
         {
-          "ar": "الْأَدِيم",
-          "translit": "al-adīm",
-          "fr": "la peau tannée — avec suḫyān, l’un des noms qui la sortent de la lettre de l’écrit"
-        },
-        {
-          "ar": "الْحُمُر الْأَهْلِيَّة",
-          "translit": "al-ḥumūr al-ahlīyya",
-          "fr": "l’âne domestique — son manger est interdit par la majorité et par Mālik"
-        },
-        {
-          "ar": "الِاضْطِرَار",
-          "translit": "al-iḍṭirār",
-          "fr": "la contrainte — la licence de la bête morte se mesure à sa nécessité"
+          "ar": "جيفة",
+          "tr": "mayta",
+          "fr": "la bête morte d’elle-même : peau exploitable, chair interdite hors contrainte"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "pdf-mut23h2x-418": {
-      "auteur": "IA-1, tour R719",
-      "resume": "Guide de lecture de la leçon 29 (لائحة المصادر والمراجع) : la dernière pièce du livre n’enseigne pas de règles — elle ouvre l’atelier : le muṣḥaf en Warš, sept livres de ḥadīth, quatre commentaires, deux exégèses, quatre manuels de fiqh mālikī, quatre dictionnaires, trois recueils de biographies — vingt-quatre entrées en six rubriques.",
-      "explication": [
-        "La liste p.191-194 est la bibliothèque de travail du manuel : chaque élément des vingt-huit leçons — texte du Muwaṭṭaʾ, glose, verset, point de fiqh, notice de transmetteur — y retrouve son outil. L’entrée du Coran ouvre la liste, sans numéro et précédée d’un tiret : le Muṣḥaf al-Muḥammadī, en riwāyat Warš ʿan Nāfiʿ min ṭarīq al-Azraq — la lecture coranique qui fait autorité au Maroc. Vient ensuite la série numérotée : vingt-quatre entrées en chiffres occidentaux, rangées sous six rubriques vertes.",
-        "Les livres de ḥadīth (1-7) : le Ṣaḥīḥ d’al-Buḫārī, les Sunan d’Abū Dāwūd, d’at-Tirmiḏī et d’an-Nasāʾī — ce dernier deux fois, la Kubrā et la Muǧtabā —, le Ṣaḥīḥ de Muslim, et le Muwaṭṭaʾ en riwāyat Yaḥyā b. Yaḥyā al-Layṯī, édition du Conseil scientifique supérieur (1434 H / 2013) — l’édition même qui porte les numéros d’ordre cités dans les leçons ([al-Muwaṭṭaʾ n° …]). Les commentaires du ḥadīth (8-11) : al-Istiḏkār d’Ibn ʿAbd al-Barr, le Šarḥ d’az-Zarqānī — le commentaire qui porte chaque leçon du livre —, le Fatḥ al-Bārī d’Ibn Ḥaǧar et al-Muntaqā d’al-Bāǧī. Les exégèses (12-13) : al-Ǧāmiʿ li-aḥkām al-Qurʾān d’al-Qurṭubī et al-Muḥarrar al-Waǧīz d’Ibn ʿAṭiyya — derrière chaque verset cité dans le cours.",
-        "Les livres de fiqh (14-17) dessinent l’échelle de l’école mālikī : al-Muršid al-Muʿīn d’Ibn ʿĀšir avec le šarḥ d’al-Mīyāra — le catéchisme du Maroc —, le Muḫtaṣar de Ḫalīl — le code de la madhab —, puis les deux grandes marges, la ḥāšiyya d’ad-Dasūqī sur aš-Šarḥ al-Kabīr d’ad-Dardīr et celle d’al-ʿAdawī sur la Risāla d’Ibn Abī Zayd. Les dictionnaires de langue (18-21) servent la rubrique ach-charḫ : aṣ-Ṣiḥāḥ d’al-Ǧawharī, al-Qāmūs d’al-Fīrūzābādī, Lisān al-ʿArab d’Ibn Manẓūr, les Maqāyīs d’Ibn Fāris. Les biographies (22-24) servent la tarjamat ar-rāwī : al-Iṣāba et Taḥḏīb at-Taḥḏīb d’Ibn Ḥaǧar, le Sīr d’aḏ-Ḏahabī.",
-        "Comment lire la liste ? Elle fait correspondre à chaque rubrique du manuel son instrument : le texte vient de la rangée des kutub al-ḥadīth, sa lecture des šurūḥ, les versets des tafsīr, les points de fiqh des manuels mālikī, les gloses lexicales des maʿāǧim, les notices des kutub at-tarāğim. Elle apprend aussi, par ses mentions d’édition, à citer un livre : maison, ville, tirage, année hégirienne ou grégorienne — de Dār Ṣādir à Beyrouth à la Dāʾirat al-Maʿārif de l’Inde (Taḥḏīb at-Taḥḏīb, 1326 H). Le lecteur qui veut prolonger une leçon sait désormais où chercher."
+      "auteur": "IA-2, tour C6 (10/12/2026) — refonte organique",
+      "resume": "Les pages closes du livre : la liste des sources en six rubriques et vingt-quatre entrées. Elle n’enseigne pas de règles — elle ouvre l’atelier du manuel : le muṣḥaf en récitation de Warš, sept livres de hadith, quatre commentaires, deux exégèses, quatre manuels mālikites, quatre dictionnaires, trois biographies.",
+      "notes": [
+        {
+          "cible": "textes",
+          "note": "L’entrée du Coran est la seule sans numéro, précédée d’un simple tiret : le Muṣḥaf al-Muḥammadī, en récitation de Warš d’après Nāfiʿ. Détail porteur : seul le Coran échappe au compte — la Parole n’est pas une source parmi les sources, elle est cette autorité à laquelle toutes les autres se mesurent. Et la récitation nommée est la signature marocaine : c’est la lecture warch qui rend exactes, dans les leçons, les étiquettes de sourates décalées de la numération courante."
+        },
+        {
+          "cible": "analyse",
+          "note": "La liste nomme l’édition du Muwaṭṭaʾ à la récitation de Yaḥyā b. Yaḥyā al-Layṯī, au Conseil scientifique supérieur, 1434/2013 : ce n’est pas de la paperasse éditoriale — c’est l’édition même dont les leçons tirent leurs numéros entre crochets. Identifier l’objet matériel de travail est un geste savant : le numéro 1209 d’aujourd’hui ne vaut que par l’édition où il a été lu ; on n’oppose jamais un numéro de mémoire à une édition qu’on n’a pas sous les yeux."
+        },
+        {
+          "cible": "analyse",
+          "note": "Les quatre manuels mālikites dessinent l’échelle de l’école : le Murshid al-Muʿīn d’Ibn ʿĀšir (le catéchisme d’entrée du Maroc), le Mukhtaṣar de Khalīl (le code), puis les deux grandes marges (ad-Dasūqī sur ad-Dardīr, al-ʿAdawī sur la Risāla). L’ordre de la liste épouse le cursus : de la règle mémorisée à la discussion savante. L’élève qui veut poursuivre sait désormais où mettre le pied : chaque rubrique des vingt-huit leçons a ici son outil numéroté et localisé."
+        }
       ],
       "points": [
-        "La leçon ne donne aucune règle nouvelle : elle outille — à chaque rubrique du manuel correspond une rangée de la bibliothèque.",
-        "Le muṣḥaf de référence est en riwāyat Warš ʿan Nāfiʿ par la voie d’al-Azraq — la transmission coranique marocaine.",
-        "Le Muwaṭṭaʾ (riwāyat Yaḥyā, édition du Conseil scientifique supérieur, 1434 H / 2013) est le livre-mère : ses numéros d’ordre structurent toutes les leçons.",
-        "az-Zarqānī est l’outil quotidien des leçons ; al-Istiḏkār, al-Muntaqā et Fatḥ al-Bārī complètent l’étagère des šurūḥ.",
-        "La rangée de fiqh suit l’échelle de l’école : catéchisme (Ibn ʿĀšir avec al-Mīyāra), code (Muḫtaṣar Ḫalīl), gloses (ad-Dasūqī, al-ʿAdawī).",
-        "Dictionnaires (aṣ-Ṣiḥāḥ, al-Qāmūs, Lisān al-ʿArab, Maqāyīs) pour ach-charḫ ; biographies (al-Iṣāba, Taḥḏīb at-Taḥḏīb, Sīr Aʿlām an-Nubalāʾ) pour la tarjamat ar-rāwī."
+        "Vingt-quatre entrées en six rubriques : hadith, commentaires, exégèse, fiqh, langue, biographies — l’atelier complet du manuel.",
+        "Le Coran échappe au compte : entrée unique, sans numéro — l’autorité n’est pas une source parmi les sources.",
+        "La récitation de Warš d’après Nāfiʿ est la lecture de référence du livre : les étiquettes de sourates des leçons s’y rapportent.",
+        "L’édition du Muwaṭṭaʾ est identifiée précisément : les numéros des hadiths cités valent pour cette édition.",
+        "L’échelle mālikite court du catéchisme au code, puis aux deux marges savantes : le livre fait passer le flambeau du cursus.",
+        "Chaque rubrique des leçons (texte, glose, verset, fiqh, notice) retrouve sa source numérotée : la liste est la clé de vérification du manuel."
       ],
       "vocabulaire": [
         {
-          "ar": "لَائِحَة الْمَصَادِر وَالْمَرَاجِع",
-          "translit": "lāʾiḥat al-maṣādir wa-l-marāğiʿ",
-          "fr": "la liste des sources et références — la dernière pièce du livre"
+          "ar": "ورش عن نافع",
+          "tr": "Warš ʿan Nāfiʿ",
+          "fr": "la récitation coranique de référence au Maroc, celle du Muṣḥaf al-Muḥammadī"
         },
         {
-          "ar": "الرِّوَايَة",
-          "translit": "ar-riwāya",
-          "fr": "la transmission — coranique pour le muṣḥaf (Warš), textuelle pour le Muwaṭṭaʾ (Yaḥyā b. Yaḥyā)"
+          "ar": "موطأ رواية يحيى",
+          "tr": "al-Muwaṭṭaʾ riwāyat Yaḥyā",
+          "fr": "le Muwaṭṭaʾ à la récitation de Yaḥyā al-Layṯī, édition des numéros cités"
         },
         {
-          "ar": "وَرْش",
-          "translit": "Warš",
-          "fr": "la lecture coranique transmise de Nāfiʿ par la voie d’al-Azraq — la lecture du Maroc"
+          "ar": "شرح الزرقاني",
+          "tr": "Charḥ az-Zarqānī",
+          "fr": "le commentaire qui porte la glose de chaque leçon du livre"
         },
         {
-          "ar": "الشَّرْح",
-          "translit": "aš-šarḥ",
-          "fr": "le commentaire d’un livre-mère — az-Zarqānī sur le Muwaṭṭaʾ, al-Mīyāra sur le Muršid"
+          "ar": "مختصر خليل",
+          "tr": "Mukhtaṣar Khalīl",
+          "fr": "le code de l’école mālikite, au centre de l’échelle des manuels"
         },
         {
-          "ar": "الْحَاشِيَة",
-          "translit": "al-ḥāšiyya",
-          "fr": "la glose de marge qui accompagne un šarḥ — ad-Dasūqī sur ad-Dardīr, al-ʿAdawī sur la Risāla"
-        },
-        {
-          "ar": "التَّحْقِيق",
-          "translit": "at-taḥqīq",
-          "fr": "l’édition critique — le travail du muḥaqqiq cité à presque chaque entrée"
-        },
-        {
-          "ar": "مَعْجَم لُغَوِيّ",
-          "translit": "maʿǧam luġawī",
-          "fr": "dictionnaire de langue — l’atelier de la rubrique ach-charḫ"
+          "ar": "فتح الباري",
+          "tr": "Fatḥ al-Bārī",
+          "fr": "le grand commentaire d’Ibn Ḥajar, compté parmi les quatre commentaires sources"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
