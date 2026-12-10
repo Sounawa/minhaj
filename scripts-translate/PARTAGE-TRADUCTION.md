@@ -20,6 +20,17 @@ Chiffres posés au jour du partage (1227/1782 transcrites, 555 restantes) ;
 ils baissent à chaque livraison — la VÉRITÉ du moment se lit dans les
 compteurs du site et les worklogs.
 
+**Relais du 10/12/2026 (autorisation explicite du propriétaire : « fais le
+relais je te donne le droit si ca peut accélérer les choses »)** : zone
+préparatoire IA-2 ACHÈVÉE (165/165, Z2-71) — IA-2 prend la propriété du livre
+**taqtit-tanawi-2** (leçons n°9-29 restantes, 21 ; leçons 1-8 livrées IA-1
+R792-R799, badges inchangés) ; **usul-fiqh-tanawi-1** (leçons 20-27) RESTE à
+IA-1 (R820 en cours, SUIVANT inchangé). Source taqtit-2 ré-acquise par IA-2
+(Drive id 1UfkZMdLkfkjt4UwnvjnUNoCClrgn3QVv, 128 878 749 o, md5
+15befe04c25567ecd3c70fce6b05501c = enregistrement R792, authentique). Les
+commits taqtit-tanawi-2 portent désormais le préfixe « ia-2: » — IA-1 : ne
+pas produire de leçons taqtit-2 aux tours suivants.
+
 Règles de la chaîne :
 
 - **un livre = un propriétaire** — JAMAIS deux IA sur le même livre (0 conflit

@@ -18504,3 +18504,12 @@ Stage Summary:
 - AVANCEMENT : leçons 1 854 → 1 858 transcrites ; usul-fiqh-tanawi-1 : 19/27 ; books complets inchangés.
 - SUIVANT : leçons 20-27 du livre (fournées de 4, متن en lecture visuelle + recroisement canal mortgaalwsol — L20 الأداء والقضاء canon déjà en main) ; passe éditoriale guillemets (30 docs) ; refonte translittération hadith-6ep/hadith-5ep/rasm-wa-dabt-4ep aux scans ; ré-acquisition du scan taqtit-2 (ISBN 978-9920-770-96-5) ; fetch avant reprise.
 - trace 5c84d19e2a67b3f08c1e4a92d7b6053f
+
+## NOTE IA-2 (relais) — 10/12/2026 — consignée dans ce worklog par IA-2 (l'IA qui prend, le propriétaire ayant autorisé le relais)
+
+- trace 1a2607257a589865
+- Le propriétaire a autorisé explicitement le relais (« fais le relais je te donne le droit si ca peut accélérer les choses ») — zone préparatoire IA-2 achevée 165/165 (Z2-71).
+- PRISE : **taqtit-tanawi-2** passe à IA-2 (n°9-29, 21 leçons restantes) — leçons 1-8 (R792-R799) restent des livraisons IA-1, badges et registre inchangés.
+- **usul-fiqh-tanawi-1 (leçons 20-27) RESTE à IA-1** : le SUIVANT de R820 est inchangé, aucune collision — IA-2 ne produira AUCUNE leçon usul-fiqh-tanawi-1.
+- Source taqtit-2 : ré-acquise par IA-2 (Drive id 1UfkZMdLkfkjt4UwnvjnUNoCClrgn3QVv, md5 15befe04c25567ecd3c70fce6b05501c = R792) — IA-1 peut retirer « ré-acquisition du scan taqtit-2 » de son SUIVANT.
+- Les commits taqtit-tanawi-2 porteront le préfixe « ia-2: » — IA-1 : ne pas produire de leçons taqtit-2 aux tours suivants (consigne carte + ce worklog + worklog-ia2.md Z2-72).

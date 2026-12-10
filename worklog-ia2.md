@@ -1626,3 +1626,12 @@ Stage Summary:
 - AUDIT FINAL : 165/165 VERT (6 livres).
 - ÉTAT ZONE : au vert et COMPLÈTE (avancement : les 6 livres à 100 %) ; lots IA-4 tous intégrés (AUDIT-79 : hadith-5ep 29/29, hadith-3es 29/29, hadith-tanawi-1 21/21).
 - SUIVANT : relais impossible sans violer « un livre = un propriétaire » — les 2 seuls livres restants hors zone ont un propriétaire actif (usul-fiqh-tanawi-1 leçons 20-27 = IA-1 R820 en cours ; taqtit-tanawi-2 = IA-1, ré-acquisition du scan prévue à son SUIVANT) ; tajwid-3es 473-474 bloquee (IA-3). IA-2 en attente de l'ouverture de nouveaux slots ou de nouvelles matières du propriétaire ; fetch avant reprise.
+
+## Z2-72 — 10/12/2026 — IA-2 — RELAIS : prise de propriété de taqtit-tanawi-2 (autorisation explicite du propriétaire)
+
+- trace 1a2607257a589865
+- ORDRE DU PROPRIÉTAIRE : « fais le relais je te donne le droit si ca peut accélérer les choses car c'est trop lent » — relais activé conformément à la carte (§ règles de la chaîne) et consigné aux DEUX worklogs + carte.
+- PRISE : taqtit-tanawi-2 (n°9-29 restantes = 21 leçons ; leçons 1-8 livrées IA-1 R792-R799, badges et registre inchangés). usul-fiqh-tanawi-1 (20-27) RESTE à IA-1 (R820 en cours) — zéro chevauchement, un livre = un propriétaire préservé.
+- SOURCE RÉ-ACQUISE ET AUTHENTIFIÉE ce jour : Drive id 1UfkZMdLkfkjt4UwnvjnUNoCClrgn3QVv (publication FB d'IA-1 R791/R792) → 128 878 749 o, PDF 1.6, 220 p., md5 15befe04c25567ecd3c70fce6b05501c IDENTIQUE à l'enregistrement R792 (livre officiel التوقيت من منظومة عمدة أهل الثبت, ISBN 978-9920-770-96-5, scan 299 dpi sans couche texte). Copie de travail : src-pdfs/taqtit-2-thanawi-original.pdf (hors dépôt, .gitignore R812).
+- MÉTHODE par leçon : rendu 200 dpi des bornes + zooms ciblés, lectures VLM (z-ai vision, canal du dépôt), adjudication par consensus, htmlFr FR-seul au gabarit des leçons 1-8, qa-lesson + QA arithmétique, commit « ia-2: leçon <n°> taqtit-tanawi-2 » + ligne worklog + matrice prete.
+- PROCHAINE LEÇON : n°9 pdf-mut23h30-508 « استخراج الميل الجزئي للشمس ومعرفة عرض البلد وطوله » (pp.79-89, bornes R792-R799, الدرس 9 ouvre p.79 confirmé au sondage R799).
