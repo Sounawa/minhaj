@@ -18475,3 +18475,5 @@ Stage Summary:
 - AVANCEMENT : leçons 1 850 → 1 854 transcrites ; usul-fiqh-tanawi-1 : 15/27 ; books complets inchangés.
 - SUIVANT : leçons 16-27 du livre (fournées de 3-4, متن en lecture visuelle + recroisement canal mortgaalwsol) ; passe éditoriale guillemets (30 docs) ; refonte translittération hadith-6ep/hadith-5ep/rasm-wa-dabt-4ep aux scans ; ré-acquisition du scan taqtit-2 (ISBN 978-9920-770-96-5) ; fetch avant reprise.
 - trace 9d3e7a41c58b2f60e4d19c7a3b8f5620
+- COMM. v2 hadith-tanawi-1 : lot 2 (tour C2, 12966/12967/12971/12981/12990) intégré — 5 clés remplacées, tests P et O appliqués (15 notes typées), schéma « notes » + avertissement standard, 13 cibles recalées sur chaînes htmlFr vérifiées, 0 arabe hors champs ar, 0 apostrophe droite, guillemets appariés.
+- trace 1a26035850baaa79

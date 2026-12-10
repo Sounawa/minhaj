@@ -98,4 +98,12 @@ Déclaration (carte §11) : audit documenté absent pour ce lot ; verdicts posé
 - 12959 (aṭ-ṭalāq wa-l-batta) : À ANCRER → v2 intégrée
 Déclaration (carte §11) : 15 notes typées, tests P et O appliqués — ancrages durs vérifiés (hadith 1635/1636, Fāṭima bint Qays et l’addition d’Ibn Jurayj, n°1700/1702 Khaybar et ʿUmar traînant sa cape, n°1712 banquet sans pain ni viande, batta de ʿUmar b. ʿAbd al-ʿAzīz, article 78 du Code de la famille) ; 5 clés refondues (ex-IA-1 R732-R734), schéma « notes » + avertissement standard ; correction consignée : 13 cibles recalées sur des chaînes littérales vérifiées du htmlFr (n2/n3 12925 ; n1/n2/n3 12934 ; n1/n2/n3 12936 ; n1/n3 12957 ; n1/n2/n3 12959).
 
-## hadith-tanawi-1 — 16 clés restantes : audits en attente
+## hadith-tanawi-1 — lot 2 (tour C2, 10/12/2026) — v2 intégrée
+- 12966 (dispositions de certaines formes de divorce) : À ANCRER → v2 intégrée
+- 12967 (ṭalāq al-mumallaka) : À ANCRER → v2 intégrée
+- 12971 (aḥkām al-īlāʾ) : À ANCRER → v2 intégrée
+- 12981 (aḥkām aẓ-ẓihār) : À ANCRER → v2 intégrée
+- 12990 (aṣ-ṣadāq wa-l-ḥibāʾ) : À ANCRER → v2 intégrée
+Déclaration (carte §11) : 15 notes typées, tests P et O appliqués — ancrages durs vérifiés (serment d’ʿUmar au pied de la Kaʿba pour la formule allusive, cas Thaqīf devant Marwān n°1738, « ce n’est point divorce » d’Ibn ʿUmar et Abū Hurayra, dire d’ʿAlī sur l’īlāʾ, cascade expiatoire coranique du ẓihār, n°1752 réitéré après remariage, arbitrage de Zayd ibn Thābit sur la dot au décès, rideaux relâchés n°1653) ; schéma « notes » + avertissement standard ; correction consignée : 13 cibles recalées sur des chaînes littérales vérifiées du htmlFr (n2/n3 12966 ; n2/n3 12967 ; n1/n2/n3 12971 ; n1/n2/n3 12981 ; n1/n2/n3 12990).
+
+## hadith-tanawi-1 — 11 clés restantes (lots 3-5) : audits en attente
