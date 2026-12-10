@@ -18442,3 +18442,5 @@ Stage Summary:
 - COMM. v2 hadith-5ep : lot 4 (tour C4, pdf-16..pdf-20) intégré — 5 clés remplacées, notes+cibles vérifiées (0 arabe hors champs ar, 0 apostrophe droite, guillemets appariés), corrections de typos et citations non attestées consignées au rapport.
 - trace 1a25f56979fe81ad
 - COMM. v2 hadith-5ep : lot 5 (tour C5, pdf-21..pdf-29) intégré — 9 clés remplacées, notes+cibles vérifiées (0 arabe hors champs ar, 0 apostrophe droite, guillemets appariés), normalisation typographique corpus appliquée (’ + U+202F) ; hadith-5ep 29/29 au standard P+O.
+- COMM. v2 hadith-3es : lot 1 (tour C1, pdf-mut23h2x-390..394) intégré — 5 clés remplacées, notes+cibles vérifiées (0 arabe hors champs ar, 0 apostrophe droite, guillemets appariés), normalisation typographique corpus appliquée (’ + U+202F), vocabulaire tr→translit et avertissement standard ajoutés pour parité de schéma.
+- trace 1a25fc91c055c8dd
