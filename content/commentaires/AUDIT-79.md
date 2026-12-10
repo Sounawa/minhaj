@@ -59,4 +59,12 @@ commits d’intégration de ce jour. Badge ✧ et compteur : suivre ce fichier.
 - pdf-mut23h2x-399 (aḥkām aṭ-ṭawāf 1) : À REMANIER → v2 intégrée
 Déclaration (carte §11) : tests P et O sur 20 notes typées (structure ×7, enchaînement ×5, mise en garde ×4, contexte/définition/pourquoi ×4) ; couverture 5/5 du lot, 10/29 du livre. Correction consignée : les 3 cibles « fiqh du hadith » du lot 1 (pdf-391, pdf-393, pdf-394) remplacées par des chaînes littérales vérifiées du htmlFr — les 35 cibles du livre résolvent.
 
-## hadith-3es lots 3-5 (leçons 11-29) et hadith-tanawi-1 (21) : audits en attente
+## hadith-3es — lot 3 (tour C3, 10/12/2026) — v2 intégrée
+- pdf-mut23h2x-400 (ṭawāf 2) : À ANCRER → v2 intégrée
+- pdf-mut23h2x-401 (saʿy) : À ANCRER → v2 intégrée
+- pdf-mut23h2x-402 (aʿmāl yawm ʿArafa) : À ANCRER → v2 intégrée
+- pdf-mut23h2x-403 (mabīt Muzdalifa) : À ANCRER → v2 intégrée
+- pdf-mut23h2x-404 (aʿmāl ayyām Minā 1) : À ANCRER → v2 intégrée
+Déclaration (carte §11) : 15 notes typées, tests P et O appliqués — ancrages durs vérifiés (Mālik « je n’aime pas cela pour lui », Ṣafiyya « nous retient-elle donc ? », récusation d’an-Nawawī sur ʿUrna, coupe de lait d’Umm al-Faḍl, « la prière est devant toi », bouviers et accouchée) ; couverture 15/29 du livre.
+
+## hadith-3es lots 4-6 (leçons 16-29) et hadith-tanawi-1 (21) : audits en attente

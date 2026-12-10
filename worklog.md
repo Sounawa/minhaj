@@ -18446,3 +18446,5 @@ Stage Summary:
 - trace 1a25fc91c055c8dd
 - COMM. v2 hadith-3es : lot 2 (tour C2, pdf-mut23h2x-395..399) intégré — 5 clés remplacées, tests P et O appliqués (20 notes typées, ancrages durs vérifiés dans le htmlFr), 0 arabe hors champs ar, 0 apostrophe droite, guillemets appariés ; correction des 3 cibles « fiqh du hadith » du lot 1 (pdf-391/393/394) en chaînes littérales vérifiées.
 - trace 1a25fc91c055c8dd
+- COMM. v2 hadith-3es : lot 3 (tour C3, pdf-mut23h2x-400..404) intégré — 5 clés remplacées, tests P et O appliqués (15 notes typées, ancrages durs vérifiés dans le htmlFr), 0 arabe hors champs ar, 0 apostrophe droite, guillemets appariés ; typographie corpus (’ + U+202F) appliquée.
+- trace 1a25ff76b402cc69
