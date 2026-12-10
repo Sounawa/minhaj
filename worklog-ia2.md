@@ -1616,3 +1616,13 @@ Stage Summary:
 - COMM. v2 hadith-tanawi-1 : lot 4 (C4, 13114/13115/13117/13121/13122) intégré et poussé — 5 clés remplacées, 10 cibles recalées sur chaînes htmlFr vérifiées, QA 0 arabe hors champs ar, 0 apostrophe droite, guillemets appariés ; AUDIT-79 : ligne d’attente remplacée par la clôture « refonte v2 complète (21/21 clés, lots 1-5) ».
 - Contrôle du rendu CI (audits : 12934, 13074, 13115 + pages du lot 4) : greps des cibles v2 dans les pages rendues — résultat consigné au commit de contrôle suivant.
 - Contrôle du rendu CI effectué : 10 pages testées (12934, 13074, 13115 demandées par les audits, + 13114/13117/13121/13122 du lot 4, échantillon 12966/12991/13124) — résumés et cibles v2 présents dans le rendu (strip balises + canon), contrôle VERT ; CI 28bd069.
+
+## Z2-71 — 10/12/2026 — IA-2 — réparation QA leçon 12 hadith-6ep (691) — audit zone complet 165/165 VERT
+
+- trace 1a26065ac9bc3add
+- REPRISE : R109 (clone frais, fetch origin main) ; état réel vérifié SUR LE DISQUE (worklog tail Z2-68→70, matrice zone, avancement.html) avant toute production ; token GitHub fourni par le propriétaire, tous les commits locaux antérieurs déjà poussés (tête CI 3802ea4).
+- AUDIT COMPLET 6 livres (165 slots, contrôles durs de qa-lesson repris in-memory) : hadith-6ep 29/29, rasm-5ep 31/31, rasm-6ep 29/29, usul-qiyam-4ep 25/25, 5ep 26/26, 6ep 25/25 — 1 slot FAIL découvert : pdf-mut23h3b-691 (leçon 12 « Les fruits du détachement (zuhd) ») — 2 spans RTL contenant <u> (mot souligné du tirage) → 190 car d'arabe hors spans stricts au contrôle officiel ; échappait à l'audit Z2-68 (136 slots, hadith-6ep non inclus car achevé avant).
+- RÉPARATION 691 : scission en runs par-span (patron Z2-68), le <u> sort du span et enveloppe le run arabe souligné depuis l'extérieur, ordre conservé, texte intégral hors balises identique ; auto-fix qa-lesson appliqué (NNBSP, apostrophes) ; injection JSON minimale (diff = 1 ligne : htmlFr du slot 691) ; QA officielle PASS (23 551 car, 31 guillemets appariés, 15 types de balises appariés, 0 apostrophe droite).
+- AUDIT FINAL : 165/165 VERT (6 livres).
+- ÉTAT ZONE : au vert et COMPLÈTE (avancement : les 6 livres à 100 %) ; lots IA-4 tous intégrés (AUDIT-79 : hadith-5ep 29/29, hadith-3es 29/29, hadith-tanawi-1 21/21).
+- SUIVANT : relais impossible sans violer « un livre = un propriétaire » — les 2 seuls livres restants hors zone ont un propriétaire actif (usul-fiqh-tanawi-1 leçons 20-27 = IA-1 R820 en cours ; taqtit-tanawi-2 = IA-1, ré-acquisition du scan prévue à son SUIVANT) ; tajwid-3es 473-474 bloquee (IA-3). IA-2 en attente de l'ouverture de nouveaux slots ou de nouvelles matières du propriétaire ; fetch avant reprise.
