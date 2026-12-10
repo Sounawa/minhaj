@@ -44,4 +44,19 @@ commits d’intégration de ce jour. Badge ✧ et compteur : suivre ce fichier.
 - pdf-28 : À ANCRER → v2 intégrée
 - pdf-29 : À ANCRER → v2 intégrée
 
-## hadith-3es (29) et hadith-tanawi-1 (21) : audits en attente
+## hadith-3es — lot 1 (tour C1, 10/12/2026) — v2 intégrée
+- pdf-mut23h2x-390 (ghusl al-muḥrim) : À ANCRER → v2 intégrée
+- pdf-mut23h2x-391 (libās al-muḥrim) : À REMANIER → v2 intégrée
+- pdf-mut23h2x-392 (taṭayyub al-muḥrim) : À REMANIER → v2 intégrée
+- pdf-mut23h2x-393 (anwāʿ al-iḥrām) : À ANCRER → v2 intégrée
+- pdf-mut23h2x-394 (aḥkām al-ihlāl bi-t-talbiya) : À ANCRER → v2 intégrée
+
+## hadith-3es — lot 2 (tour C2, 10/12/2026) — v2 intégrée
+- pdf-mut23h2x-395 (mawāqīt) : À REMANIER → v2 intégrée
+- pdf-mut23h2x-396 (nikāḥ al-muḥrim) : À REMANIER → v2 intégrée
+- pdf-mut23h2x-397 (ṣayd al-muḥrim) : À REMANIER → v2 intégrée
+- pdf-mut23h2x-398 (al-iḥṣār) : À REMANIER → v2 intégrée
+- pdf-mut23h2x-399 (aḥkām aṭ-ṭawāf 1) : À REMANIER → v2 intégrée
+Déclaration (carte §11) : tests P et O sur 20 notes typées (structure ×7, enchaînement ×5, mise en garde ×4, contexte/définition/pourquoi ×4) ; couverture 5/5 du lot, 10/29 du livre. Correction consignée : les 3 cibles « fiqh du hadith » du lot 1 (pdf-391, pdf-393, pdf-394) remplacées par des chaînes littérales vérifiées du htmlFr — les 35 cibles du livre résolvent.
+
+## hadith-3es lots 3-5 (leçons 11-29) et hadith-tanawi-1 (21) : audits en attente
