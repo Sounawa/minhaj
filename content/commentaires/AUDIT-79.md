@@ -114,4 +114,8 @@ Déclaration (carte §11) : 15 notes typées, tests P et O appliqués — ancrag
 - 13101 (al-mafqūd) : À ANCRER → v2 intégrée
 Déclaration (carte §11) : audit documenté absent pour ce lot ; verdicts posés à l’intégration sur lecture directe des v2 — notes ancrées (bague de fer et rukn du mariage, « je me dédie à toi » décrypté par az-Zurqānī, dot des avantages selon Mālik, triparti des conditions, goût de la ʿusayla n°1660, khulʿ de Ḥabība bint Sahl n°1776, liʿān d’Uwaymir al-ʿAjlānī, disparu civil quatre ans / disparu au combat) ; schéma « notes » + avertissement standard ; correction consignée : 11 cibles recalées sur des chaînes littérales vérifiées du htmlFr (n1/n2/n3 12992 ; n1/n2/n3 13074 ; n2/n3 13079 ; n1/n2/n3 13101).
 
-## hadith-tanawi-1 — 6 clés restantes (lots 4-5) : audits en attente
+## hadith-tanawi-1 — lot 5 (tour C5, 10/12/2026) — v2 intégrée
+- 13124 (ʿiddat al-mutawaffā ʿanhā zawjuhā) : À ANCRER → v2 intégrée
+Déclaration (carte §11) : audit documenté absent pour ce lot ; verdict posé à l’intégration sur lecture directe de la v2 — notes ancrées (mise au monde avant l’enterrement selon ʿUmar, hadith de Subayʿa postérieur au pèlerinage de l’adieu porté par les n°1865/1868, demeure de la veuve et assimilation à la mubtūta n°1873) ; schéma « notes » + avertissement standard ; correction consignée : 3 cibles recalées sur des chaînes littérales vérifiées du htmlFr (n1/n2/n3 13124).
+
+## hadith-tanawi-1 — 5 clés restantes (lot 4) : audits en attente

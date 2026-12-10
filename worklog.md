@@ -18479,3 +18479,5 @@ Stage Summary:
 - trace 1a26035850baaa79
 - COMM. v2 hadith-tanawi-1 : lot 3 (tour C3, 12991/12992/13074/13079/13101) intégré — 5 clés remplacées (audit documenté absent, verdicts posés à l’intégration), 11 cibles recalées sur chaînes htmlFr vérifiées, 0 arabe hors champs ar, 0 apostrophe droite, guillemets appariés.
 - trace 1a26035850baaa79
+- COMM. v2 hadith-tanawi-1 : lot 5 (tour C5, 13124) intégré — 1 clé remplacée (audit documenté absent), 3 cibles recalées sur chaînes htmlFr vérifiées ; état de la refonte hadith-tanawi-1 : lots 1-2-3-5 posés (16/21 clés), lot 4 en attente.
+- trace 1a26035850baaa79

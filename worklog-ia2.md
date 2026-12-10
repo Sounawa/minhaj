@@ -1604,3 +1604,9 @@ Stage Summary:
 - MATRICE : rasm-5ep — lignes n°5-31 -> prete avec note de réparation ; en-tête -> « 0 restante actionnable » ; les 4 autres livres déjà à jour (livrées R807-R812 consignées).
 - REGISTRES : rasm-5ep pdf-mut23h39-625..651 ABSENTS du registre maître (623-624 inscrites R814) — les htmlFr y sont pourtant en dépôt depuis une intégration antérieure hors worklog-ia2 ; attribution d'origine à confirmer par IA-1 avant inscription (mes propres livraisons 623-624 déjà faites) ; rien inscrit ce jour par prudence d'attribution.
 - SUIVANT : zone au vert — relance dès que le propriétaire rouvre des slots ou livre de nouvelles matières ; veille sources officielles usul-qiyam (superviseur) ; passe guillemets 30 docs et refonte translittération (SUIVANT R814) côté orchestration IA-1 ; fetch avant reprise.
+## Z2-69 — 10/12/2026 — IA-2 — lots CN hadith-tanawi-1 2/3/5 intégrés (refonte organique)
+
+- trace 1a26035850baaa79
+- COMM. v2 hadith-tanawi-1 : lot 2 (C2, 12966-12990), lot 3 (C3, 12991-13101) et lot 5 (C5, 13124) intégrés et poussés (3 commits, messages au format des audits « ia-2 : commentaires organiques … ») — 11 clés remplacées, schéma « notes » + avertissement standard, typographie corpus (’ + U+202F), 27 cibles recalées sur chaînes htmlFr vérifiées (13+11+3), QA 0 arabe hors champs ar, 0 apostrophe droite, guillemets appariés.
+- AUDIT-79.md : sections lots 2/3/5 ajoutées ; ligne d’attente = lot 4 (5 clés, leçons 16-20) restant.
+- Zone de traduction : au vert (136/136), inchangée — pas d’action requise.
