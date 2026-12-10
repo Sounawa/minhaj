@@ -67,4 +67,12 @@ Déclaration (carte §11) : tests P et O sur 20 notes typées (structure ×7, en
 - pdf-mut23h2x-404 (aʿmāl ayyām Minā 1) : À ANCRER → v2 intégrée
 Déclaration (carte §11) : 15 notes typées, tests P et O appliqués — ancrages durs vérifiés (Mālik « je n’aime pas cela pour lui », Ṣafiyya « nous retient-elle donc ? », récusation d’an-Nawawī sur ʿUrna, coupe de lait d’Umm al-Faḍl, « la prière est devant toi », bouviers et accouchée) ; couverture 15/29 du livre.
 
-## hadith-3es lots 4-6 (leçons 16-29) et hadith-tanawi-1 (21) : audits en attente
+## hadith-3es — lot 4 (tour C4, 10/12/2026) — v2 intégrée
+- pdf-mut23h2x-405 (aʿmāl ayyām Minā 2) : À ANCRER → v2 intégrée
+- pdf-mut23h2x-406 (aḥkām al-hady 1) : À ANCRER → v2 intégrée
+- pdf-mut23h2x-407 (aḥkām al-hady 2) : À ANCRER → v2 intégrée
+- pdf-mut23h2x-408 (yawm an-naḥr) : À ANCRER → v2 intégrée
+- pdf-mut23h2x-409 (ḥalq wa-taqṣīr) : À ANCRER → v2 intégrée
+Déclaration (carte §11) : 15 notes typées, tests P et O appliqués — ancrages durs vérifiés (n°1212/1221/1224, garlanding et taʿẓīm, collier trempé dans le sang n°1121, « agis, nulle gêne » n°1267, Ḥafṣa qārina n°1169, invocation des tondus n°1174) ; correctif consigné : une entrée de vocabulaire mal appariée (pdf-409) remplacée ; couverture 20/29 du livre.
+
+## hadith-3es lots 5-6 (leçons 21-29) et hadith-tanawi-1 (21) : audits en attente
