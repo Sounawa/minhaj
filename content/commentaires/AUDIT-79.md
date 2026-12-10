@@ -75,4 +75,12 @@ Déclaration (carte §11) : 15 notes typées, tests P et O appliqués — ancrag
 - pdf-mut23h2x-409 (ḥalq wa-taqṣīr) : À ANCRER → v2 intégrée
 Déclaration (carte §11) : 15 notes typées, tests P et O appliqués — ancrages durs vérifiés (n°1212/1221/1224, garlanding et taʿẓīm, collier trempé dans le sang n°1121, « agis, nulle gêne » n°1267, Ḥafṣa qārina n°1169, invocation des tondus n°1174) ; correctif consigné : une entrée de vocabulaire mal appariée (pdf-409) remplacée ; couverture 20/29 du livre.
 
-## hadith-3es lots 5-6 (leçons 21-29) et hadith-tanawi-1 (21) : audits en attente
+## hadith-3es — lot 5 (tour C5, 10/12/2026) — v2 intégrée
+- pdf-mut23h2x-410 (fidya 1) : À ANCRER → v2 intégrée
+- pdf-mut23h2x-411 (fidya 2) : À ANCRER → v2 intégrée
+- pdf-mut23h2x-412 (aḥkām al-ʿumra) : À ANCRER → v2 intégrée
+- pdf-mut23h2x-413 (aḥkām al-aḍḥiyya) : À ANCRER → v2 intégrée
+- pdf-mut23h2x-414 (churūṭ al-aḍḥiyya wa-ch-chirkah) : À ANCRER → v2 intégrée
+Déclaration (carte §11) : 15 notes typées, tests P et O appliqués — ancrages durs vérifiés (table de ʿUmar par ressemblance n°1240/1242, pou→poignée n°1255, « peut-être tes bêtes rampantes » n°1252, sunna non devoir Mālik n°1367, main fermée « manifeste » n°1352, abrogation des trois jours n°1358) ; couverture 25/29 du livre.
+
+## hadith-3es lot 6 (leçons 26-29) et hadith-tanawi-1 (21) : audits en attente

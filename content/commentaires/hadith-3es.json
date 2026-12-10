@@ -3,111 +3,112 @@
   "noteLivre": "Le livre d’al-Ḥadīth — 3ᵉ année de l’enseignement collégial traditionnel (Muwaṭṭaʾ de l’imām Mālik, avec le commentaire d’az-Zurqānī)",
   "commentaires": {
     "pdf-mut23h2x-413": {
-      "auteur": "IA-1, tour R716",
-      "resume": "Guide de lecture de la leçon 24 (أحكام الأضحية) : ce que dit le manuel, où il le dit, et comment les preuves s’enchaînent — pour suivre le cours sur la victime sacrificielle sans se perdre dans sa matière.",
-      "explication": [
-        "La leçon répond à trois objectifs posés d’entrée (ahdāf ad-dars) : reconnaître le sens de l’aḍḥiyya et son statut, connaître le temps recommandé de son immolation, et se conformer aux directives prophétiques qui les portent. Toute la matière se laisse lire comme la réponse ordonnée à ces trois questions — c’est la meilleure carte de révision : à chaque rubrique du manuel (tamhīd, textes du Muwaṭṭaʾ, tarjamat ar-rāwī, ach-charḥ, istiḫlāṣ, fiqh al-ḥadīth), se demander quel objectif elle sert.",
-        "Le cours porte trois textes du Muwaṭṭaʾ, et chacun fait un travail précis. Le premier fixe la mesure de la bête : la brebis d’offrande doit être قَوِيٍّ عَلَى ثَمَنِهَا — forte de prix, c’est-à-dire parvenue à la deuxième année ; le jaḏaʿ, arrêté à la première année accomplie, reste en deçà du canon. Le deuxième texte repère le temps de l’immolation. Le troisième porte la scène entière d’abū burda : une immolation anticipée, l’ordre du Prophète ﷺ d’en recommencer une autre, la plaidoirie du transmetteur — لَا أَجِدُ إِلَّا جَذَعًا — puis la dispense finale : وَإِنْ لَمْ تَجِدْ إِلَّا جَذَعًا فَاذْبَحْ. La glose du manuel (ach-charḥ) éclaire précisément les deux termes clés : jaḏaʿ et qawī ʿalā thamanihā.",
-        "La notice du transmetteur (tarjamat ar-rāwī) n’est pas une digression : hanīʾ b. niyār al-balawī al-anṣārī (abū burda) assista à Badr et à tous les champs — l’homme qui immola trop tôt est un grand compagnon, non un novice ; la règle tirée de son cas n’en est que plus sûre. C’est la méthode constante du manuel : la force du texte passe par la qualité de sa chaîne de transmission.",
-        "Dans le fiqh al-ḥadīth, retenir l’articulation finale : l’aḍḥiyya est une sunna confirmée (sunna mu’akkada) pour tout homme capable, résident ou voyageur — hors les pèlerins de minā, dont le rite propre est le ḥadī, et qui se retiennent des cheveux et des ongles jusqu’à l’immolation (فَلْيَمْسِكْ عَنْ شَعْرِهِ وَأَظْفَارِهِ) ; et l’immolation avant la prière de la fête ne vaut pas offrande du rite — c’est le sens de la scène d’al-barāʾ. La définition du manuel pose trois éléments à ne jamais séparer : la bête (ce qui est immolé des naʿam), le dessein (taqarrub — un culte, non un abattage), le temps (le jour de la fête et après lui)."
+      "auteur": "IA-2, tour C5 (10/12/2026) — refonte organique",
+      "resume": "La victime sacrificielle : une part des œuvres rituelles pour se rapprocher d’Allah. Sunna chez Mālik — mais nul capable d’en payer le prix ne la délaisse ; trois jours pour l’immoler chez la majorité ; avant la prière, elle n’est que viande ; entre la prière et l’imām, elle est illicite ; et même au jaḏaʿ mal choisi, on reprend le geste.",
+      "notes": [
+        {
+          "cible": "analyse",
+          "note": "La formulation de Mālik tient une tension précieuse : « l’aḍḥiyya est une sunna, non un devoir — et aucun homme capable d’en payer le prix ne saurait la délaisser ». Le statut légal est sunna, l’attente morale est quasi-obligation : la recommandation confirmée du Prophète, renforcée par l’argument d’Umm Salama, plie la conduite sans changer la catégorie. Le lecteur apprend à ne pas transformer chaque insistance en obligation — et à ne pas traiter la sunna forte comme optionnelle."
+        },
+        {
+          "cible": "analyse",
+          "note": "Deux bornes de temps encadrent le geste, et chacune porte un motif distinct. Avant la prière : aucun dissentiment, la bête est tenue pour viande — le rite n’a pas commencé tant que la communauté n’a pas prié, l’antériorité annule l’intention cultuelle. Entre la prière et l’imām : illicite chez Mālik, ash-Chāfiʿī et al-Awzāʿī — l’imitation de l’imam prévaut sur l’empressement, et al-Ḥasan lit l’āya de l’antériorité à l’appui. Le rite demande d’attendre deux fois différemment."
+        },
+        {
+          "cible": "istithmar",
+          "note": "L’athar du bélier entier gras immolé au lieu de prière, avec la sentence « la rasade n’est pas un devoir sur celui qui immole », donne l’étage du recommandé : le partage de la première coupe est un bien, non une charge. L’exploitation enseigne la même sagesse que le cours sur l’offrande : le rite règle par étages — licite, recommandé, devoir — et confondre les étages gâte à la fois ce qu’on durcit trop et ce qu’on relâche trop."
+        }
       ],
       "points": [
-        "À chaque rubrique du manuel, rattacher l’objectif du cours qu’elle sert — les trois objectifs de la page d’ouverture cadrent toute la leçon.",
-        "Définition à retenir : la bête (des naʿam) + le dessein (taqarrub) + le temps (le jour de la fête et après lui) — les trois éléments ensemble.",
-        "Statut : sunna mu’akkada pour l’homme capable, résident ou voyageur ; le pèlerin de minā, lui, immole le ḥadī et se retient des cheveux et des ongles.",
-        "Temps : l’immolation se place après la prière de la ʿīd ; immoler avant la prière ne compte pas comme aḍḥiyya (hadith du troisième texte).",
-        "Degrés de l’animal : la brebis doit avoir franchi la deuxième année (qawī ʿalā thamanihā) ; le jaḏaʿ n’entre que par la dispense explicite وَإِنْ لَمْ تَجِدْ إِلَّا جَذَعًا فَاذْبَحْ.",
-        "Méthode du cours : l’ordre divin (sourate al-kawthar) d’abord, puis la sunna confirmée, puis la pratique juridique de Mālik — les preuves s’étagent."
+        "L’aḍḥiyya est une part des œuvres rituelles, ordonnée par le verset d’al-Kawthar : « immole pour ton Seigneur et sacrifie ».",
+        "Chez Mālik : sunna, non devoir — mais le capable ne la délaisse pas ; l’attente plie la conduite sans changer le statut.",
+        "Trois jours pour l’immolation chez la majorité, par l’athar et l’argument des jours déterminés.",
+        "L’immolation avant la prière n’est que viande : aucun dissentiment sur l’antériorité annulante.",
+        "L’immolation entre la prière et l’imām est illicite : l’empressement ne devance pas l’exemple communautaire.",
+        "Même le jaḏaʿ mal choisi, immolé trop tôt, se reprend : « immole-le » — le geste refait ne se transforme pas en scrupule."
       ],
       "vocabulaire": [
         {
-          "ar": "الأَضْحِيَّة",
-          "translit": "aḍḥiyya",
-          "fr": "victime sacrificielle offerte le jour de la fête et après lui"
+          "ar": "أضحية",
+          "tr": "aḍḥiyya",
+          "fr": "la victime sacrificielle du jour de l’aḍḥā, rapprochement d’Allah"
         },
         {
-          "ar": "جَذَع",
-          "translit": "jaḏaʿ",
-          "fr": "brebis qui a accompli sa première année (en deçà du canon de l’aḍḥiyya)"
+          "ar": "ضحى",
+          "tr": "ḍuḥā",
+          "fr": "le matin : l’étymologie du nom de l’aḍḥiyya selon ʿIyāḍ"
         },
         {
-          "ar": "تَقَرُّب",
-          "translit": "taqarrub",
-          "fr": "rapprochement d’Allah : le dessein qui fait de l’immolation un culte"
+          "ar": "جذع",
+          "tr": "jaḏaʿ",
+          "fr": "l’animal d’une année accomplie n’entrant pas dans la seconde"
         },
         {
-          "ar": "شَعِيرَة",
-          "translit": "chaʾīra",
-          "fr": "rite religieux — l’aḍḥiyya est « une part des rites de la religion »"
+          "ar": "لحم",
+          "tr": "laḥm",
+          "fr": "« viande » : ce que vaut la bête immolée avant la prière"
         },
         {
-          "ar": "سُنَّة مُؤَكَّدَة",
-          "translit": "sunna mu’akkada",
-          "fr": "sunna confirmée : le statut de l’aḍḥiyya pour qui en a la capacité"
-        },
-        {
-          "ar": "قَوِيٍّ عَلَى ثَمَنِهَا",
-          "translit": "qawī ʿalā thamanihā",
-          "fr": "« forte de prix » : la brebis parvenue à la deuxième année"
+          "ar": "رش",
+          "tr": "rashsh",
+          "fr": "la rasade : la première coupe répandue, recommandée sans être un devoir"
         }
       ],
-      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "pdf-mut23h2x-414": {
-      "auteur": "IA-1, tour R716",
-      "resume": "Ce que la leçon 25 (شروط الأضحية وحكم الشركة فيها) exige de retenir : quatre vices disqualifiants, un âge requis par espèce, une formation parfaite — et une règle d’association strictement délimitée. Le commentaire montre comment chaque rubrique du manuel y conduit.",
-      "explication": [
-        "Le premier texte (n° 1352) est le socle : interrogé sur ce dont on se garde dans les bêtes d’offrande, le Prophète ﷺ répondit en désignant de sa main le nombre — quatre — puis les énuméra : la boiteuse à claudication manifeste (الْعَرْجَاءُ الْبَيِّنُ ظَلْعُهَا), l’aveugle à l’aveuglement manifeste (الْعَوْرَاءُ الْبَيِّنُ عَوْرُهَا), la malade au mal manifeste (الْمَرِيضَةُ الْبَيِّنُ مَرَضُهَا), la maigre qui ne peut dégraisser (الْعَجْفَاءُ الَّتِي لَا تُنْقَى). La scène du geste compte : le nombre est fixé par une indication visible, transmise par al-barāʾ b. ʿāzib.",
-        "Deux autres textes complètent le socle. Le n° 1353 (ʿabd Allāh b. ʿumar, par Nāfiʿ) sépare deux attendus : l’âge — لَمْ تُسَنَّ, qui n’a pas atteint l’âge requis — et la formation — نُقِصَ مِنْ خَلْفِهَا, atteinte d’un vice dans sa formation. Le n° 1354 (jābir b. ʿabd Allāh, l’année d’al-ḥudaybiyya) pose le compte partagé : نَحَرْنَا مَعَ رَسُولِ اللهِ ﷺ عَامَ الْحُدَيْبِيَّةِ الْبُدْنَةَ عَنْ سَبْعَة, et la vache à sept — c’est lui qui nourrit la seconde section sur l’association.",
-        "Le fiqh al-ḥadīth organise trois conditions : la salubrité des vices (les quatre défauts font l’unanimité — maǧmūʿ ʿalayhā — et tout ce qui va dans leur sens y entre, surtout si la cause est manifeste ; sur l’extension, le manuel oppose deux voies de savants : celle du sens contraposé — tout ce qui n’est pas des quatre vices est licite — et celle de l’extension à l’oreille, à l’œil et à leur semblable) ; l’âge requis (san al-iǧzāʾ — la règle compte l’année pleine puis l’entrée dans l’année suivante : le mouton entre dans sa deuxième année même d’un jour, la chèvre de manière manifeste) ; la perfection de la formation (kamāl ḫalqihā — le défaut défini par la double atteinte du prix et de la graisse).",
-        "L’association (ach-chirkah) est la nuance la plus fine de la leçon : Mālik n’admet pas que plusieurs partagent le prix d’une aḍḥiyya, ni des dons obligatoires — et dans le ḥadī de nafl, la citation du manuel porte « يُشْتَرِكُونَ فِيهَا فِي النُّسُكِ والضَّحايا » avec un jugement de réprobation (يُكْرَه). Le hadith de jābir est porté par Mālik sur le partage de la récompense, non sur la bête partagée — l’association dans le mérite est dite expressément. Et la licéité inverse : une seule aḍḥiyya pour un homme qui l’immole pour lui, les gens de sa maison et ce qui est à sa charge, fussent-ils nombreux. Ne pas confondre les deux plans : partager la bête (non, selon Mālik) et partager le mérite (oui)."
+      "auteur": "IA-2, tour C5 (10/12/2026) — refonte organique",
+      "resume": "Les conditions de la victime et l’association dans l’offrande. Quatre vices manifestes comptés sur la main fermée du Prophète ; l’âge et la formation s’exigent selon l’espèce ; sept partagent un chameau à la Ḥudaybiya — et la viande, bloquée trois jours pour les pauvres bédouins, se conserve librement quand la cause tombe.",
+      "notes": [
+        {
+          "cible": "textes",
+          "note": "La scène du hadith des quatre vices est la méthode elle-même : à la question « que se garde-t-on ? », le Prophète répond par la main — quatre —, et al-Barāʾ note « ma main est plus courte que la main du Messager d’Allah ». Le geste de compter sur les doigts grave la liste ; la précision du narrateur grave la scène. Chaque vice est qualifié de « manifeste » : le défaut léger ne disqualifie pas — la règle protège l’offrande sans transformer le berger en expert vétérinaire."
+        },
+        {
+          "cible": "analyse",
+          "note": "L’association à l’offrande reçoit la même logique que celle du gibier, mais à l’endroit : sept pour un chameau, sept pour une vache à la Ḥudaybiya — la bête se partage parce que la récompense se partage, tout l’inverse de la kaffāra qui ne se divise pas. La doctrine de Mālik distingue alors finement : l’offrande obligatoire se règle autrement que l’offrande de surérogation. Même geste, deux régimes : c’est la nature du devoir qui décide, jamais l’habitude."
+        },
+        {
+          "cible": "istithmar",
+          "note": "L’abrogation du seuil des trois jours est un cas d’école de naskh par cause : l’interdit initial de conserver la viande était lié à l’afflux des pauvres bédouins au rassemblement — cause passée, la règle tombe : « mangez, donnez en aumône, mettez en réserve ». La question du manuel (« quel type d’abrogation ? ») apprend à chercher d’abord la cause de la règle avant de pleurer sa disparition : certaines règles sont attachées à leurs circonstances par nature, d’autres courent jusqu’à la fin."
+        }
       ],
       "points": [
-        "Les quatre vices (n° 1352) font l’unanimité : claudication, aveuglement, maladie, maigreur — chacun « manifeste » (bayyin) ; la maigre est celle qui n’a ni graisse dans sa chair ni moelle dans ses os.",
-        "Trois conditions dans le fiqh : salubrité des vices, âge requis (san al-iǧzāʾ), perfection de la formation (kamāl ḫalqihā) — le n° 1353 porte les deux dernières.",
-        "Sur l’extension des vices, deux voies de savants : tout ce qui n’est pas des quatre est licite, ou extension à l’oreille, à l’œil et à ce qui est dans leur sens.",
-        "Association selon Mālik : pas de partage du prix pour l’aḍḥiyya ni pour les dons obligatoires ; le hadith de jābir (sept par chameau et par vache) se comprend du partage de la récompense.",
-        "Une seule aḍḥiyya suffit pour un homme et les gens de sa maison — même nombreux.",
-        "Préparation préalable (p.163) : savoir expliquer ẓalʿuhā, al-ʿawrāʾ, al-ʿaǧafāʾ et lā tanqī — ce sont précisément les mots glosés du n° 1352."
+        "Quatre vices disqualifient la bête, tous qualifiés de manifestes : la boiteuse, l’aveugle, la malade, la maigre indégraissable.",
+        "Le défaut léger ne disqualifie pas : le « manifeste » protège la validité des offrandes ordinaires.",
+        "L’âge requis et la formation s’exigent selon l’espèce ; le vice de formation suffit à écarter.",
+        "La liste des quatre s’étend au-delà chez les savants, sur le hadith d’ʿAlī : l’excellence pousse plus loin que le seuil.",
+        "Sept partagent le chameau ou la vache : la récompense se partage, contrairement à l’expiation qui ne se divise pas.",
+        "La viande se conserve librement : l’interdit des trois jours était lié à l’afflux des pauvres, cause tombée, règle levée."
       ],
       "vocabulaire": [
         {
-          "ar": "ظَلْع",
-          "translit": "ẓalʿ",
-          "fr": "claudication — الْعَرْجَاءُ الْبَيِّنُ : la boiteuse à claudication manifeste"
+          "ar": "ظلع",
+          "tr": "ẓalʿ",
+          "fr": "la claudication : boiterie manifeste, premier des quatre vices"
         },
         {
-          "ar": "عَوَر",
-          "translit": "ʿawar",
-          "fr": "aveuglement — الْعَوْرَاءُ الْبَيِّنُ : l’aveugle à l’aveuglement manifeste"
+          "ar": "عوراء",
+          "tr": "ʿawrāʾ",
+          "fr": "l’aveugle d’un œil manifeste, deuxième vice"
         },
         {
-          "ar": "عَجَفَاء",
-          "translit": "ʿaǧafāʾ",
-          "fr": "maigreur extrême : ni graisse dans la chair, ni moelle dans les os"
+          "ar": "عجفاء",
+          "tr": "ʿajafāʾ",
+          "fr": "la maigre que l’on ne peut dégraisser, quatrième vice"
         },
         {
-          "ar": "لَا تُنْقَى",
-          "translit": "lā tanqī",
-          "fr": "« qu’on ne peut dégraisser » : la maigre qui ne se répare pas"
+          "ar": "شركة",
+          "tr": "chirkah",
+          "fr": "l’association dans l’offrande : sept au chameau, sept à la vache"
         },
         {
-          "ar": "سِنّ الإِجْزَاء",
-          "translit": "san al-iǧzāʾ",
-          "fr": "l’âge requis pour que l’offrande soit valable"
-        },
-        {
-          "ar": "شِرْكَة",
-          "translit": "chirkah",
-          "fr": "association de plusieurs sur une bête d’offrande (partage du prix ou de la bête)"
-        },
-        {
-          "ar": "بُدْن",
-          "translit": "budn",
-          "fr": "chameaux d’offrande — selon le n° 1354, immolés à sept"
+          "ar": "ادخار",
+          "tr": "iddikhār",
+          "fr": "la mise en réserve de la viande, levée de son interdit des trois jours"
         }
       ],
-      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "pdf-mut23h2x-415": {
       "auteur": "IA-1, tour R718",
@@ -330,165 +331,164 @@
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "pdf-mut23h2x-412": {
-      "auteur": "IA-1, tour R720",
-      "resume": "Guide de lecture de la leçon 23 (أحكام العمرة) : le statut posé sunna confirmée, la précellence tenue dans l’expiation de l’intervalle et dans ramaḍān, le miqāt réglé par la résidence, et le compte serré des trois ʿumra du Prophète ﷺ — quatre textes et deux sections pour la carte complète du petit pèlerinage.",
-      "explication": [
-        "La page d’ouverture (p.153) fixe trois objectifs : reconnaître les règles de la ʿumra, reconnaître la ʿumra du Prophète ﷺ, saisir sa précellence et son rang dans l’islam. Le tamhīd les ouvre par la définition : la ʿumra est la visite de la Maison d’Allah le Sacrée selon une manière particulière — adoration pour Allah et magnification de la Maison antique — et une mise en valeur de lui ; le rattachement à l’āya (quiconque magnifie les symboles d’Allah, elles proviennent de la piété des cœurs) fait du voyage un acte de vénération ordonné par la parole d’Allah, non un usage pieux privatif. Les deux questions d’ouverture — les règles, la précellence — donnent les deux moitiés du cours.",
-        "Les quatre textes font chacun un travail précis. La sentence d’ʿumar b. al-khaṭṭāb (n° 991) — séparez entre vos ḥaǧǧ et vos ʿumra, la ʿumra hors des mois du ḥaǧǧ plus parfaite pour l’un et pour l’autre — fonde la séparation des sacralisations : point d’iḥrām unique pour les deux rites. La femme préparée pour le ḥaǧǧ (n° 990) reçoit le remède converti : fais ta ʿumra en ramaḍān, car une ʿumra en lui vaut un ḥaǧǧ — la précellence posée sur un cas concret, non sur une abstraction. Mālik interrogé (n° 979) fixe le terme de la talbiya : à l’arrivée au ḥaram, la voie d’ʿabd Allāh b. ʿumar. Le compte (n° 974) clôt la série : trois ʿumra — une en chawwāl, deux en dhū l-qaʿda. La notice d’abū bakr b. ʿabd ar-raḥmān (l’un des sept juristes de Médine, le moine de Quraych pour l’abondance de sa prière, aveugle d’un œil, mort l’an 93 ou 94) scelle la voie du second texte.",
-        "La première grande section pose le statut à trois étages : la réponse au bédouin (non, et que tu fasses la ʿumra, cela est meilleur pour toi — ḥasan ṣaḥīḥ chez at-tirmidhī), le hadith des cinq piliers qui mentionne le ḥaǧǧ sans la ʿumra, et la parole de Mālik (n° 993) — aucun musulman ne la voit un gâchis dans son abandon. La précellence est double : l’expiation de l’intervalle (n° 989) — bornée aux péchés mineurs et au temps, le hadith sorti comme encouragement à multiplier ; et la ʿumra de ramaḍān — la multiplication des bonnes actions y élève la récompense jusqu’au niveau du ḥaǧǧ. La répétition dans l’année oppose deux voies sans trancher : détestée chez Mālik (n° 994 — le Prophète ﷺ n’en faisait qu’une par an alors qu’il pouvait la répéter), permise chez le général des juristes et beaucoup de Mālikites — l’argument étant l’expiation même. Le miqāt règle la sacralisation par la résidence : celui du ḥaǧǧ pour l’étranger ; le résident de la Mecque sort vers un lieu du ḥill — l’iḥrām combine ḥill et ḥurm —, la sunna étant at-tanʿīm et la précellence aux sites plus lointains, al-jiʿrāna et al-ḥudaybiya (n° 997 : cela suffit, le préféré reste le miqāt fixé par le Prophète ﷺ).",
-        "La seconde section compte et date : trois ʿumra sur le saḥīḥ chez Mālik — al-ḥudaybiya (l’an de l’arrêt), al-qaḍiyya (l’an de l’exécution du ḥaǧǧ ajourné), al-jiʿrāna (l’an du butin de ḥunayn) — et quatre chez anas pour qui la conjonction du ḥaǧǧ compte ; les temps suivent : dhū l-qaʿda pour les deux premières, la qaḍiyya divergente (chawwāl soutenu par le n° 974). La ʿumra avant le ḥaǧǧ est permise par consensus (n° 975 — la réponse de Saʿīd b. al-musayyib : oui, il a fait la ʿumra avant de faire le ḥaǧǧ). L’évaluation teste le statut avec l’argument, les péchés que la ʿumra expie, et le nom d’ʿumrat al-qaḍiyya — elle a exécuté le rite retenu par le traité. L’exploitation (n° 976) porte le contre-éclairage : ʿumar b. abī salama autorisé pour une ʿumra de chawwāl, puis retour à sa famille sans ḥaǧǧ — la ʿumra seule dans les mois du ḥaǧǧ est permise ; l’invite renvoie au Charḥ az-Zarqānī. La préparation ouvre le chapitre suivant : l’aḍḥiyya."
+      "auteur": "IA-2, tour C5 (10/12/2026) — refonte organique",
+      "resume": "La ʿumra : visite de la Maison selon une manière particulière, adoration et mise en valeur du lieu. Sunna confirmée chez Mālik ; son expiation court entre deux ʿumra ; sa valeur en ramaḍān égale le pèlerinage ; et le Prophète n’en fit que trois, chacune en mois de ḥajj — ce qui n’empêche pas ʿUmar de recommander la séparation.",
+      "notes": [
+        {
+          "cible": "tamhid",
+          "note": "La définition d’ouverture joint trois faces qu’on sépare d’habitude : la visite réglée (iḥrām, tawāf, saʿy, coupe), l’adoration, et la mise en valeur (ʿimāra) de la Maison — peupler et faire vivre le lieu. L’āya des symboles rattache le voyage à la vénération ordonnée : la ʿumra n’est pas un usage pieux facultatif pour âmes dévotes, c’est un acte de magnification, ce qui prépare le débat du statut (sunna ou devoir)."
+        },
+        {
+          "cible": "textes",
+          "note": "Deux données apparemment rivales : le Prophète n’a fait que trois ʿumra, toutes en mois de pèlerinage — et ʿUmar enseigne « séparez vos ḥajj et vos ʿumra, la ʿumra hors des mois est plus parfaite ». Le manuel ne choisit pas : la conduite prophétique valide l’ʿumra dans les mois, la sentence d’ʿUmar préfère la séparation. L’encadré d’exploitation confirme la permission par le fait : ʿUmar lui-même autorise une ʿumra de chawwāl à ʿUmar b. Abī Salama, qui repart sans ḥajj."
+        },
+        {
+          "cible": "analyse",
+          "note": "Le statut est tranché par un argument de compte : chez Mālik, l’ʿumra est sunna confirmée, non devoir — car l’islam compte cinq piliers, et l’ʿumra n’y figure pas ; le hadith de Jābir fait le reste. La précellence, elle, est intacte : l’intervalle entre deux ʿumra est expiation (discuté chez Ibn ʿAbd al-Barr), et l’ʿumra de ramaḍān vaut la ḥajj — réponse au détour de la femme qui craignait de manquer le pèlerinage."
+        }
       ],
       "points": [
-        "Fil de révision : trois objectifs → deux questions du tamhīd → deux grandes sections (les règles : statut, précellence, répétition, miqāt ; les ʿumra du Prophète ﷺ : nombre, temps, avant le ḥaǧǧ) → trois questions d’évaluation sur le même fil.",
-        "Statut : sunna confirmée, fondée à trois étages — la réponse au bédouin (non, et meilleur pour toi), les cinq piliers qui mentionnent le ḥaǧǧ sans la ʿumra, la parole de Mālik (aucun gâchis dans son abandon).",
-        "Précellence : l’expiation de l’intervalle — péchés mineurs sans les majeurs, bornée au temps, le hadith d’encouragement ; et ramaḍān — la multiplication des bonnes actions y égalise ʿumra et ḥaǧǧ.",
-        "Répétition : détestée chez Mālik (une seule par an malgré le pouvoir de répéter) ; permise chez le général des juristes et beaucoup de Mālikites — l’argument est le hadith de l’expiation ; le cours pose les deux voies sans trancher.",
-        "Miqāt : celui du ḥaǧǧ pour l’étranger ; le résident sort vers un lieu du ḥill (l’iḥrām combine ḥill et ḥurm) — at-tanʿīm la sunna, al-jiʿrāna et al-ḥudaybiya le préféré.",
-        "Les trois ʿumra (al-ḥudaybiya, al-qaḍiyya, al-jiʿrāna) — quatre chez anas ; le nom d’ʿumrat al-qaḍiyya porte l’exécution du devoir ajourné par le traité d’al-ḥudaybiya ; la ʿumra avant le ḥaǧǧ : consensus, attesté par le fait du Prophète ﷺ."
+        "La ʿumra est visite réglée de la Maison : iḥrām, tawāf, saʿy, coupe — adoration et mise en valeur du lieu.",
+        "Chez Mālik, elle est sunna confirmée : les piliers de l’islam sont cinq et n’y figure pas.",
+        "L’intervalle entre deux ʿumra est expiation ; l’ʿumra de ramaḍān vaut la ḥajj pour qui craint le manque.",
+        "Quand couper la talbiya : à l’arrivée au territoire sacré, voie d’Ibn ʿUmar.",
+        "Le Prophète n’a fait que trois ʿumra, en chawwāl et dhū l-qaʿda — la voie d’Anas en compte quatre.",
+        "L’ʿumra seule dans les mois du ḥajj est permise : ʿUmar l’autorisa, tandis que sa sentence conseille la séparation.",
+        "La répétition fréquente est détestée chez Mālik, permise chez le général : la mesure protège le rite de l’habitude."
       ],
       "vocabulaire": [
         {
-          "ar": "الْعُمْرَة",
-          "translit": "al-ʿumra",
-          "fr": "le petit pèlerinage — la visite de la Maison selon une manière particulière : iḥrām, tawāf, saʿy, coupe"
+          "ar": "عمرة",
+          "tr": "ʿumra",
+          "fr": "la visite de la Maison selon une manière particulière, adoration et magnification"
         },
         {
-          "ar": "سُنَّة مُؤَكَّدَة",
-          "translit": "sunna muʾakkada",
-          "fr": "la sunna confirmée — le statut posé pour la ʿumra par les trois arguments du cours"
+          "ar": "الإعمار",
+          "tr": "ʿimāra",
+          "fr": "la mise en valeur de la Maison antique : peupler et faire vivre le lieu"
         },
         {
-          "ar": "التَّلْبِيَة",
-          "translit": "at-talbiya",
-          "fr": "la formule de consécration répétée — coupée à l’arrivée au ḥaram (n° 979)"
+          "ar": "أفضلوا بين",
+          "tr": "afṣilū bayna",
+          "fr": "« séparez entre » : la sentence d’ʿUmar préférant l’ʿumra hors des mois"
         },
         {
-          "ar": "التَّنْعِيم",
-          "translit": "at-tanʿīm",
-          "fr": "la mosquée hors du ḥaram — le miqāt de la ʿumra du résident, sanctifié par la consécration du Prophète ﷺ"
+          "ar": "حِلّ",
+          "tr": "ḥill",
+          "fr": "le territoire permis où le résident sort pour se sacraliser à la ʿumra"
         },
         {
-          "ar": "الْجِعْرَانَة",
-          "translit": "al-jiʿrāna",
-          "fr": "le site de la troisième ʿumra du Prophète ﷺ — plus loin que at-tanʿīm, avec al-ḥudaybiya"
-        },
-        {
-          "ar": "عُمْرَة الْقَضِيَّة",
-          "translit": "ʿumrat al-qaḍiyya",
-          "fr": "la ʿumra de l’exécution — elle a exécuté le ḥaǧǧ et la ʿumra suspendus l’an 6 par le traité"
-        },
-        {
-          "ar": "الْمُهِلّ",
-          "translit": "al-muhill",
-          "fr": "celui qui est revêtu de l’état de sacralisation — sa talbiya cesse au ḥaram"
+          "ar": "عمرة القضية",
+          "tr": "ʿumrat al-qaḍiyya",
+          "fr": "l’ʿumra de la conquête : nom que l’évaluation fait retrouver à l’élève"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "pdf-mut23h2x-411": {
-      "auteur": "IA-1, tour R720",
-      "resume": "Guide de lecture de la leçon 22 (من أحكام الفدية) : deux régimes de la fidya du rasage de la tête — pour excuse et sans excuse — et la règle de l’association au gibier : chacun porte sa compensation entière, car la kaffāra ne se partage pas.",
-      "explication": [
-        "La page d’ouverture (p.147) fixe trois objectifs : reconnaître ce qui s’impose au sacralisé qui a tué un locuste ou rasé sa tête, distinguer ce qui s’impose dans le rasage et dans le tuage du locuste, et s’imprégner des sens tirés de l’interdiction de tuer les animaux dans le ḥaram. Le tamhīd partage les interdits du sacralisé en deux masses — ce qui se rattache à sa personne (raser la tête, couper les ongles) et ce qui se rattache à son entourage (tuer les animaux) —, et les deux questions d’ouverture prennent les deux lames restées : la tête et l’association des mains. La leçon complète ainsi le chapitre de la fidya ouvert à la précédente.",
-        "Les deux textes portent chacune des deux questions. Le premier (n° 1252) donne la scène de Kaʿb b. ʿUǧra : le Prophète ﷺ devine le mal — peut-être tes bêtes rampantes t’ont-elles nui ? — et fixe la table de la compensation : rase ta tête, et jeûne trois jours, ou nourris six pauvres, ou immole une brebis. Le second (n° 1263) pose la règle du groupe qui atteint le gibier ensemble : chacun porte sa pleine compensation — à l’image du tuage fautif de l’homme, chaque participant portant l’affranchissement d’un esclave ou le jeûne de deux mois consécutifs. La notice de Kaʿb b. ʿUǧra (l’Auxiliaire de Médine, mort l’an 51) scelle la voie du premier texte ; les gloses résoluent an-suk bi-chaʾa (immole une brebis par laquelle tu te rapproches d’Allah) et qabḍa (la poignée — la vocalisation fixée : fatha sur le qāf).",
-        "La première grande section déplie la fidya du rasage. Le rasage recouvre trois manières — le rasoir, les ciseaux, l’arrachement — et le n° 1255 interdit toute atteinte au cheveu avant la libération, sauf l’atteinte de la tête. Pour excuse, le choix triple est fondé sur l’āya d’al-Baqara et précisé par la mesure de l’assiette (n° 1251 — deux mud par pauvre) ; l’herméneutique vient des deux authentiques : l’āya descendue pour un cas particulier vaut pour vous en général — la voie de Mālik : la considération vaut à la généralité du terme, non à la spécificité de la cause. Sans excuse, tous posent la fidya et divergent sur le choix : Mālik le laisse entier (vil est ce qu’il a fait, et la fidya s’impose, et il est donné au choix dans elle), abū ḥanīfa et ach-chāfiʾī le resserrent à la nécessité — l’argument de Mālik (Ibn Baṭṭāl) : la Sunna venue pour la nécessité aurait distingué le contraire, et l’a fortiori achève. Le n° 1256 généralise : le cheveu du nez et de l’aisselle, la pâte dépilatoire, la plaie rasée par nécessité, la nuque rasée au lieu d’un jeûneur — et l’oubli n’excuse pas la compensation, il n’excuse que le péché.",
-        "La seconde section tient la règle de l’association : la kaffāra ne se partage pas — chaque main porte la compensation entière, comme si elle avait tué seule, et le choix reste ouvert à chaque participant. Le jugement exige deux équitables, savants du statut, doués de la perspicacité qui distingue les choses les plus ressemblantes — l’assemblée commune recommandée pour la vérification ; le modèle est documenté dans le cours même : ʿumar s’aidant de ʿabd ar-raḥmān b. ʿawf pour l’antilope (n° 1241), l’étonnement du questionneur et la leçon d’ʿumar — lis-tu la sourate al-Māʾida ? — l’āya exige des équitables au pluriel. L’évaluation reprend les deux sections ; l’exploitation (n° 1253) ouvre la question du recueillement : Kaʿb à sa marmite, la tête pleine de poux, et le Prophète ﷺ savait qu’il n’avait pas de quoi immoler — le sacrifice est offert à qui en a la mesure, retiré au pauvre. La préparation ouvre le chapitre de la ʿumra (la leçon 23)."
+      "auteur": "IA-2, tour C5 (10/12/2026) — refonte organique",
+      "resume": "Deuxième cours sur la fidya : le rasage de la tête et l’association au tuage. La question prophétique à Kaʿb — « peut-être tes bêtes rampantes t’ont-elles nui » — ouvre la compensation triple offerte ; le rasage sans excuse fait diverger les juristes ; et la kaffāra, comme celle du sang humain, ne se partage pas entre les mains réunies.",
+      "notes": [
+        {
+          "cible": "textes",
+          "note": "Le dialogue prophétique tient en une question : « peut-être tes bêtes rampantes t’ont-elles nui ? » Le Prophète devance la plainte, nomme la nuisance (les poux), et compose le remède sous la forme d’un choix triple : raser, jeûner trois jours, nourrir six pauvres ou immoler une brebis. La scène est le modèle du cours : l’interdit reconnu sans reproche, la compensation ajustée à l’homme, la sollicitude avant la sanction."
+        },
+        {
+          "cible": "istithmar",
+          "note": "Les deux rapports du cas de Kaʿb semblent se contredire : l’un offre trois choix avec le sacrifice, l’autre deux sans lui. L’encadré donne la solution par la scène vécue — Kaʿb à sa marmite, pauvre entre les pauvres : le Prophète savait qu’il n’avait pas de quoi immoler, et le rapport bref retire la branche du sacrifice. La table de compensation s’adapte à la fortune de l’homme ; la règle ne sert pas à accabler celui qu’elle soulage."
+        },
+        {
+          "cible": "analyse",
+          "note": "L’association au tuage du gibier reçoit une règle qui choque l’intuition du partage : chacun porte sa pleine compensation, la kaffāra ne se divise pas. Le manuel l’éclaire par l’analogie du tuage fautif de l’homme — le sang humain ne se paie pas à portions. Et le jugement exige deux équitables savants : ʿUmar s’aide de ʿAbd ar-Raḥmān b. ʿAwf, montrant que même le Commandeur des croyants ne statue pas seul sur la mesure."
+        }
       ],
       "points": [
-        "Fil de révision : trois objectifs → deux questions du tamhīd → deux sections (la fidya du rasage ; l’association au gibier) → deux questions d’évaluation sur le même fil.",
-        "Le rasage recouvre le rasoir, les ciseaux et l’arrachement — nulle atteinte au cheveu avant la libération, sauf l’atteinte de la tête (n° 1255).",
-        "Pour excuse : le choix triple (jeûner trois jours, nourrir six pauvres, immoler une brebis) ; l’assiette fixée à deux mud par pauvre (n° 1251) ; l’āya du cas vaut en général — la généralité du terme, non la spécificité de la cause.",
-        "Sans excuse : la fidya s’impose chez tous ; le choix entier chez Mālik, resserré à la nécessité chez abū ḥanīfa et ach-chāfiʾī — le silence de la Sunna étend, l’a fortiori achève (Ibn Baṭṭāl).",
-        "Généralisation (n° 1256) : nez, aisselle, nūra, plaie, nuque du jeûneur — l’oubli n’excuse que le péché, jamais la compensation.",
-        "Association : la kaffāra ne se partage pas — chacun entier comme s’il avait tué seul ; deux juges équitables et savants (ʿumar et ʿabd ar-raḥmān b. ʿawf, n° 1241) ; la table de compensation s’adapte à la fortune — le sacrifice retiré au pauvre (n° 1253)."
+        "Le rasage pour excuse (la nuisance) se rachète au choix : trois jours de jeûne, six pauvres nourris, ou une brebis.",
+        "Le rasage sans excuse fait diverger les juristes ; l’argument de Mālik statue, la divergence reste avec preuves.",
+        "La règle couvre le cheveu du nez et de l’aisselle, la pâte dépilatoire, la plaie de la tête : tout ce qui touche la tête de la tête.",
+        "L’association au tuage du gibier donne à chacun sa pleine compensation : la kaffāra ne se partage pas.",
+        "Le jugement de la mesure exige deux équitables savants : ʿUmar s’aide d’ʿAbd ar-Raḥmān b. ʿAwf.",
+        "La table suit la fortune : la branche du sacrifice se retire pour celui qui n’a pas de quoi immoler."
       ],
       "vocabulaire": [
         {
-          "ar": "الْفِدْيَة",
-          "translit": "al-fidya",
-          "fr": "la compensation — ce qui remplace le rite atteint, par jeûne, aumône ou sacrifice"
+          "ar": "هوام",
+          "tr": "hawām",
+          "fr": "les bêtes rampantes : la nuisance nommée par le Prophète à Kaʿb"
         },
         {
-          "ar": "الْحَوَام",
-          "translit": "al-ḥawām",
-          "fr": "les bêtes rampantes — les poux qui nient la tête de Kaʿb b. ʿUǧra"
+          "ar": "انثق بشاة",
+          "tr": "an-suk bi-chaʾa",
+          "fr": "« immole une brebis » : la branche animale du choix triple"
         },
         {
-          "ar": "أَنْسُك",
-          "translit": "ansuk",
-          "fr": "immole — par laquelle tu te rapproches d’Allah, la glose du manuel"
+          "ar": "كفارة",
+          "tr": "kaffāra",
+          "fr": "l’expiation pleine, qui ne se divise pas entre les mains associées"
         },
         {
-          "ar": "قَبْضَة",
-          "translit": "qabḍa",
-          "fr": "la poignée — la mesure la plus basse de l’échelle de la fidya (fatha sur le qāf)"
+          "ar": "عدل",
+          "tr": "ʿadl",
+          "fr": "l’équitable savant : deux en tout jugement de la mesure du gibier"
         },
         {
-          "ar": "النُّورَة",
-          "translit": "an-nūra",
-          "fr": "la pâte dépilatoire — les mélanges d’arsenic employés pour enlever le cheveu"
-        },
-        {
-          "ar": "الْكَفَّارَة",
-          "translit": "al-kaffāra",
-          "fr": "l’expiation — elle ne se partage pas entre les mains associées"
-        },
-        {
-          "ar": "مُدّ",
-          "translit": "mudd",
-          "fr": "la mesure de grain — deux mud par pauvre, la répétition portant la généralité"
+          "ar": "جرادة",
+          "tr": "jarāda",
+          "fr": "le locuste : l’interdit du cours, associé au rasage dans la question des deux"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "pdf-mut23h2x-410": {
-      "auteur": "IA-1, tour R721",
-      "resume": "Guide de lecture de la leçon 21 (أحكام الفدية في الحج) : la table des compensations du tuage dans le ḥaram — du bélier de la hyène à la poignée de nourriture du pou — et le cadre légal de la fidya : le concept, le statut, les trois types et la règle du choix.",
-      "explication": [
-        "La page d’ouverture (p.141) fixe trois objectifs : reconnaître le concept de la fidya et son statut, distinguer ses types et ce sur quoi elle s’impose, s’imprégner des orientations de la Loi dans ses règles et ses finalités. Le tamhīd nomme les deux racines de l’interdit du sacralisé — l’ornement (at-tazayyun) et le luxe (at-taraff) — et range le tuage des animaux dans le même bloc : quiconque fait un de ces actes doit la fidya. Les deux questions d’ouverture prennent le quand du rachat et le tuage du gibier — les deux moitiés de la recherche légale.",
-        "Les six textes construisent la table des compensations. Le premier (n° 1240) pose la quadripartition dʿUmar : le bélier pour la hyène, la chèvre pour la gazelle, la chevrette pour le lièvre, le souriceau pour le gerboise. Le second (n° 1242) ajoute le critère d’espèce : la bête sauvage se couvre de la compensation de la bête domestique qui lui ressemble. Le troisième (n° 1243) change de registre — la colombe de La Mecque, apprivoisée et protégée par la sacralité du lieu, se couvre de la brebis pleine ; le quatrième (n° 1244) étend aux poussins cagés dans la maison du Mecquois — le tuage passe par son fait, une brebis par poussin. Le cinquième (n° 1245) grimpe l’échelle des mesures : l’autruche se couvre du chameau entier. Le sixième (n° 1248) clôt par la règle générale : la fidya ne connaît ni l’âge ni la valeur de la victime — le petit couvre comme le grand — et l’étalonnage est la diya (n° 1262 : comme l’homme libre qui tire dans le ḥaram — le dépérissement est garanti, au délibéré comme au fautif). Les trois gloses — baʾanāq, al-yarbūʿ, bijafra — nomment la basse de la table : les plus petites bêtes d’offrande sur les plus petites bêtes atteintes.",
-        "La première section cadre le concept et le statut. En langue, la fidya est le substitut par lequel on libère une chose — l’āya du rachat d’Ismaël par l’immolation généreuse (aṣ-Ṣāffāt 107) en est la première occurrence du Livre ; en terminologie, c’est le substitut qui délivre le responsable de l’interdit franchi. Le statut est posé par consensus : quiconque fait une chose des interdits de la sacralisation — raser la tête, couper les ongles, l’enduit, le parfum, porter la couture — doit une fidya ; et elle ne lave pas le délibéré, qui porte le péché en plus de la compensation. Trois types : l’animal immolé (an-nusk — la brebis, exigée aux conditions de l’aḍḥiyya), l’assiette (nourrir six pauvres, deux mud chacun, de la nourriture dominante du lieu), le jeûne de trois jours (permis en tout temps où le jeûne est permis). Et la règle du choix : au choix, non en ordre (ʿalā at-takhīyr lā ʿalā at-tartīb) — le « ou » de l’āya d’al-Baqara, l’attestation d’Ibn ʿAbbās dans les authentiques, la sentence de Mālik.",
-        "La seconde section pose la fidya du gibier et de l’oiseau. Les statuts dʿUmar se règlent sur la proximité de la mesure (li-taqārubihimā fī al-qadr) — la bête de compensation est celle qui s’approche de la bête atteinte par le volume. La colombe porte la brebis pleine pour trois raisons : la sacralité du lieu, l’apprivoisement des colombes, la fréquence du tuage si la compensation descendait plus bas ; l’autruche porte le chameau pour la proximité de la mesure et de la forme. Le cas vécu (n° 1241) donne le modèle du jugement : deux sacralisés en course de chevaux atteignent une antilope — ʿUmar ne tranche pas seul, il s’aide de ʿAbd ar-Raḥmān b. ʿAwf, et une chèvre est immolée sur la bête. La notice d’abū az-Zubayr — le client madois établi à La Mecque, véridique, mort l’an 128 — scelle la voie des statuts.",
-        "L’évaluation teste la table et le statut : reconnaître la fidya et ses types ; trancher deux situations avec l’argument — l’autruche tuée après la sacralisation (le chameau, n° 1245) et la colombe (la brebis, n° 1243). L’exploitation descend au plancher : l’encadré du n° 1255 couvre le pou par la poignée de nourriture — la fidya descend jusque sous la brebis, elle ne s’annule jamais ; l’invite fait extraire le statut de la coupe des ongles et des saletés — l’extension de la même règle (n° 1260). La préparation annonce la leçon 22 : la glose contextuelle des trois termes (an-suka bi-chaʾa — jarādāt — qabḍa) et la fidya du tuage du locuste et du rasage de la tête."
+      "auteur": "IA-2, tour C5 (10/12/2026) — refonte organique",
+      "resume": "Premier cours sur la fidya : le concept, le statut, la table des compensations. Licence posée pour la nécessité, jamais pour le délibéré ; trois types au choix et non en gradation ; et une table d’équivalences qui descend de l’autruche au pou sans jamais toucher le néant.",
+      "notes": [
+        {
+          "cible": "analyse",
+          "note": "La table de ʿUmar paraît un simple tarif : bélier pour la hyène, chèvre pour la gazelle, chevrette pour le lièvre, souriceau pour le gerboise. Sa logique est ailleurs : chaque compensation mesure la ressemblance d’espèce et de gabarit — la vache pour la vache du gibier, la brebis pour la bête des antilopes. Comprendre le critère dispense d’apprendre la liste par cœur : la compensation épouse la silhouette de la victime, c’est le principe générateur de toute la table."
+        },
+        {
+          "cible": "analyse",
+          "note": "La règle du petit et du grand (tout ce qui a une fidya a dans son petit ce qu’il a dans son grand) étend la table à l’infini sans nouvel ajout : poussin comme colombe, chacun sa brebis. Le manuel l’étalonne sur la diya de l’homme libre — la compensation du sang humain aide à penser celle du gibier. Le lecteur voit à l’œuvre un outil de mesure universel du livre : un cas d’école sert d’unité à tous les autres."
+        },
+        {
+          "cible": "istithmar",
+          "note": "L’encadré du pou et de la poignée de nourriture est la pierre de touche du cours : la fidya descend jusque sous la brebis, mais elle ne descend pas au néant. La plus petite victime paie son substitut le plus léger, et la phrase de Mālik (« il ne convient à personne de faire cela ») rappelle le registre exact : la compensation n’achète pas le droit de nuire, elle mesure la gravité de l’atteinte à son échelle."
+        }
       ],
       "points": [
-        "Fil de révision : trois objectifs → deux questions du tamhīd → six textes (la table des compensations) → deux sections (concept, statut, types ; gibier et oiseau) → deux questions d’évaluation sur le même fil.",
-        "La table : hyène→bélier, gazelle→chèvre, lièvre→chevrette, gerboise→souriceau (n° 1240) ; la ressemblance d’espèce (n° 1242) ; la colombe de La Mecque→brebis pleine (n° 1243) ; les poussins cagés→une brebis chacun (n° 1244) ; l’autruche→chameau entier (n° 1245) ; le petit comme le grand, étalonnage sur la diya (n° 1248, n° 1262).",
-        "Critères : la proximité de la mesure (li-taqārubihimā fī al-qadr), l’espèce qui ressemble, la forme pour l’autruche — la sacralité du lieu et l’apprivoisement relèvent la colombe au-dessus de son équivalent.",
-        "Concept : le substitut qui libère — le rachat d’Ismaël (aṣ-Ṣāffāt 107) est la première fidya du Livre ; statut : consensus sur tout interdit de la sacralisation — et la fidya ne lave pas le délibéré, qui porte le péché en plus.",
-        "Types et choix : an-nusk, al-iṭʾām (six pauvres, deux mud chacun), aṣ-ṣiyām (trois jours) — au choix, non en ordre ; l’argument triple : l’āya, Ibn ʿAbbās dans les authentiques, la sentence de Mālik.",
-        "Le plancher de la fidya : le pou se couvre de la poignée de nourriture (n° 1255) — la compensation descend au plus petit vivant du ḥaram sans jamais disparaître ; la coupe des ongles et les saletés relèvent de la même règle (n° 1260)."
+        "La fidya est une licence posée pour la nécessité ; l’interdit délibéré ne s’achète pas.",
+        "Trois types au choix et non en gradation : la bête immolée, la nourriture de six pauvres, le jeûne de trois jours — attestation d’Ibn ʿAbbās.",
+        "La compensation épouse la ressemblance : espèce et gabarit de la victime fixent la bête de substitution.",
+        "Le petit vaut le grand : poussin comme colombe, chacun sa brebis — la règle s’étend sans rien ajouter.",
+        "La colombe de La Mecque tuée paie une brebis ; l’autruche, un chameau : la table couvre l’inattendu.",
+        "Même le pou paie la poignée de nourriture : la fidya descend sans atteindre le néant."
       ],
       "vocabulaire": [
         {
-          "ar": "الفدية",
-          "translit": "al-fidya",
-          "fr": "la compensation — le substitut par lequel on libère une chose ; le rachat d’Ismaël par l’immolation généreuse en est la première occurrence du Livre"
+          "ar": "فدية",
+          "tr": "fidya",
+          "fr": "la compensation rachetant un interdit de la sacralisation atteint par nécessité"
         },
         {
-          "ar": "النسك",
-          "translit": "an-nusk",
-          "fr": "l’animal immolé — premier type de la fidya ; la brebis exigée aux conditions de l’aḍḥiyya"
+          "ar": "كبش",
+          "tr": "kabch",
+          "fr": "le bélier : la compensation de la hyène dans la table de ʿUmar"
         },
         {
-          "ar": "الإطعام",
-          "translit": "al-iṭʾām",
-          "fr": "l’assiette de nourriture — six pauvres, deux mud chacun, de la nourriture dominante du lieu"
+          "ar": "عناق",
+          "tr": "ʿanāq",
+          "fr": "la chevrette : la compensation du lièvre"
         },
         {
-          "ar": "الصيام",
-          "translit": "aṣ-ṣiyām",
-          "fr": "le jeûne — troisième type, trois jours permis en tout temps où le jeûne est permis"
+          "ar": "يربوع",
+          "tr": "yarbūʿ",
+          "fr": "le gerboise : la plus petite victime de la table de ʿUmar, payée du souriceau"
         },
         {
-          "ar": "البدنة",
-          "translit": "al-badana",
-          "fr": "le chameau entier — la compensation de l’autruche, la plus haute de la table"
-        },
-        {
-          "ar": "اليربوع",
-          "translit": "al-yarbūʿ",
-          "fr": "le gerboise — la petite bête creuseuse du schème yufʿūl ; sa compensation est le souriceau"
+          "ar": "حفنة",
+          "tr": "ḥafna",
+          "fr": "la poignée de nourriture : la compensation minimale, celle du pou"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
