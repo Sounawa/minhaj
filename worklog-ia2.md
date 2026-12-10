@@ -1615,3 +1615,4 @@ Stage Summary:
 - trace 1a26048e276a6681
 - COMM. v2 hadith-tanawi-1 : lot 4 (C4, 13114/13115/13117/13121/13122) intégré et poussé — 5 clés remplacées, 10 cibles recalées sur chaînes htmlFr vérifiées, QA 0 arabe hors champs ar, 0 apostrophe droite, guillemets appariés ; AUDIT-79 : ligne d’attente remplacée par la clôture « refonte v2 complète (21/21 clés, lots 1-5) ».
 - Contrôle du rendu CI (audits : 12934, 13074, 13115 + pages du lot 4) : greps des cibles v2 dans les pages rendues — résultat consigné au commit de contrôle suivant.
+- Contrôle du rendu CI effectué : 10 pages testées (12934, 13074, 13115 demandées par les audits, + 13114/13117/13121/13122 du lot 4, échantillon 12966/12991/13124) — résumés et cibles v2 présents dans le rendu (strip balises + canon), contrôle VERT ; CI 28bd069.

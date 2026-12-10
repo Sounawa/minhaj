@@ -18483,3 +18483,5 @@ Stage Summary:
 - trace 1a26035850baaa79
 - COMM. v2 hadith-tanawi-1 : lot 4 (tour C4, 13114/13115/13117/13121/13122) intégré — 5 clés remplacées, tests P et O appliqués (15 notes typées), 10 cibles recalées sur chaînes htmlFr vérifiées, 0 arabe hors champs ar, 0 apostrophe droite, guillemets appariés ; refonte hadith-tanawi-1 complète : 21/21 clés (lots 1-5).
 - trace 1a26048e276a6681
+- Contrôle rendu CI hadith-tanawi-1 (audits C5 : 12934, 13074, 13115 + pages du lot 4 13114/13117/13121/13122, échantillon 12966/12991/13124) : résumés et cibles v2 présents dans les 10 pages rendues après strip des balises — contrôle VERT ; refonte hadith-tanawi-1 close (21/21 clés, lots 1-5).
+- trace 1a26048e276a6681
