@@ -1610,3 +1610,8 @@ Stage Summary:
 - COMM. v2 hadith-tanawi-1 : lot 2 (C2, 12966-12990), lot 3 (C3, 12991-13101) et lot 5 (C5, 13124) intégrés et poussés (3 commits, messages au format des audits « ia-2 : commentaires organiques … ») — 11 clés remplacées, schéma « notes » + avertissement standard, typographie corpus (’ + U+202F), 27 cibles recalées sur chaînes htmlFr vérifiées (13+11+3), QA 0 arabe hors champs ar, 0 apostrophe droite, guillemets appariés.
 - AUDIT-79.md : sections lots 2/3/5 ajoutées ; ligne d’attente = lot 4 (5 clés, leçons 16-20) restant.
 - Zone de traduction : au vert (136/136), inchangée — pas d’action requise.
+## Z2-70 — 10/12/2026 — IA-2 — lot 4 hadith-tanawi-1 intégré — refonte v2 complète 21/21
+
+- trace 1a26048e276a6681
+- COMM. v2 hadith-tanawi-1 : lot 4 (C4, 13114/13115/13117/13121/13122) intégré et poussé — 5 clés remplacées, 10 cibles recalées sur chaînes htmlFr vérifiées, QA 0 arabe hors champs ar, 0 apostrophe droite, guillemets appariés ; AUDIT-79 : ligne d’attente remplacée par la clôture « refonte v2 complète (21/21 clés, lots 1-5) ».
+- Contrôle du rendu CI (audits : 12934, 13074, 13115 + pages du lot 4) : greps des cibles v2 dans les pages rendues — résultat consigné au commit de contrôle suivant.

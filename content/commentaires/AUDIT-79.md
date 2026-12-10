@@ -118,4 +118,12 @@ Déclaration (carte §11) : audit documenté absent pour ce lot ; verdicts posé
 - 13124 (ʿiddat al-mutawaffā ʿanhā zawjuhā) : À ANCRER → v2 intégrée
 Déclaration (carte §11) : audit documenté absent pour ce lot ; verdict posé à l’intégration sur lecture directe de la v2 — notes ancrées (mise au monde avant l’enterrement selon ʿUmar, hadith de Subayʿa postérieur au pèlerinage de l’adieu porté par les n°1865/1868, demeure de la veuve et assimilation à la mubtūta n°1873) ; schéma « notes » + avertissement standard ; correction consignée : 3 cibles recalées sur des chaînes littérales vérifiées du htmlFr (n1/n2/n3 13124).
 
-## hadith-tanawi-1 — 5 clés restantes (lot 4) : audits en attente
+## hadith-tanawi-1 — lot 4 (tour C4, 10/12/2026) — v2 intégrée
+- 13114 (ṭalāq al-ḥāʾiḍ wa-l-aqrāʾ) : À ANCRER → v2 intégrée
+- 13115 (suknā wa-nafaqat al-muṭallaqa) : À ANCRER → v2 intégrée
+- 13117 (jāmiʿ ʿiddat aṭ-ṭalāq) : À ANCRER → v2 intégrée
+- 13121 (at-tafrīq li-ḍ-ḍarar wa-l-ʿayb) : À ANCRER → v2 intégrée
+- 13122 (jāmiʿ aṭ-ṭalāq) : À ANCRER → v2 intégrée
+Déclaration (carte §11) : 15 notes typées, tests P et O appliqués — ancrages durs vérifiés (reprise ordonnée d’Ibn ʿUmar, qurūʾ = puretés d’ʿĀʾicha et dire de Zayd ibn Thābit à Muʿāwiya n°1826, ʿĀʾicha contre Marwān et cas Fāṭima bint Qays, qiyās maʿa l-fāriq tamkīn/ḥabs, neuf mois puis trois, mustaḍāḍa une année n°1843, dissolution par l’islam n°1848, arbitres d’ʿAlī, impuissance un an depuis la saisie de l’autorité n°1852/1854, jāhiliyya et verset des limites 2:227, ighlāq et Mudawwana art. 90, ivre ṭāfiḥ, iʿsār) ; schéma « notes » + avertissement standard ; correction consignée : 10 cibles recalées sur des chaînes littérales vérifiées du htmlFr (n2 13114 ; n1/n2/n3 13115 ; n2/n3 13117 ; n3 13121 ; n1/n2/n3 13122).
+
+## hadith-tanawi-1 — refonte v2 complète : 21/21 clés intégrées (lots 1-5)
