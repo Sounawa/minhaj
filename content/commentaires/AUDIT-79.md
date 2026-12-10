@@ -18,3 +18,10 @@ commits d’intégration de ce jour. Badge ✧ et compteur : suivre ce fichier.
 - pdf-8 : À ANCRER → v2 intégrée
 - pdf-9 : À ANCRER → v2 intégrée
 - pdf-10 : À ANCRER → v2 intégrée
+
+## hadith-5ep — lot 3 (tour C3, 10/12/2026) — v2 intégrée
+- pdf-11 : À ANCRER → v2 intégrée
+- pdf-12 : À ANCRER → v2 intégrée
+- pdf-13 : À REMANIER → v2 intégrée
+- pdf-14 : À REMANIER → v2 intégrée
+- pdf-15 : À ANCRER → v2 intégrée
