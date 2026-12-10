@@ -90,4 +90,12 @@ Déclaration (carte §11) : 15 notes typées, tests P et O appliqués — ancrag
 - pdf-mut23h2x-418 (sources du livre) : À ANCRER → v2 intégrée
 Déclaration (carte §11) : audit documenté absent pour ce lot ; verdicts posés à l’intégration sur lecture directe des v2 — notes ancrées (nommez Allah puis mangez, Uḥud au bâton affûté, fœtus couvert par la ḏakāh, double rejet d’Ibn ʿUmar, destination coranique du cheval/mulet/âne, Muṣḥaf Warš et Muwaṭṭaʾ à la récitation de Yaḥyā 1434/2013) ; couverture 29/29 du livre — refonte hadith-3es terminée.
 
+## hadith-tanawi-1 — lot 1 (tour C1, 10/12/2026) — v2 intégrée
+- 12925 (al-khiṭba ʿalā l-khiṭba) : À ANCRER → v2 intégrée
+- 12934 (quatre interdits matrimoniaux) : À ANCRER → v2 intégrée
+- 12936 (nikāḥ al-mutʿa) : À ANCRER → v2 intégrée
+- 12957 (al-walīma) : À ANCRER → v2 intégrée
+- 12959 (aṭ-ṭalāq wa-l-batta) : À ANCRER → v2 intégrée
+Déclaration (carte §11) : 15 notes typées, tests P et O appliqués — ancrages durs vérifiés (hadith 1635/1636, Fāṭima bint Qays et l’addition d’Ibn Jurayj, n°1700/1702 Khaybar et ʿUmar traînant sa cape, n°1712 banquet sans pain ni viande, batta de ʿUmar b. ʿAbd al-ʿAzīz, article 78 du Code de la famille) ; 5 clés refondues (ex-IA-1 R732-R734), schéma « notes » + avertissement standard ; correction consignée : 13 cibles recalées sur des chaînes littérales vérifiées du htmlFr (n2/n3 12925 ; n1/n2/n3 12934 ; n1/n2/n3 12936 ; n1/n3 12957 ; n1/n2/n3 12959).
+
 ## hadith-tanawi-1 — 16 clés restantes : audits en attente
