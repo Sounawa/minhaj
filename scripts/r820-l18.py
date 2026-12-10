@@ -1,0 +1,26 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""R820 — leçon 18 « La multiplicité du statut rituel » (تعدد الحكم الوضعي)."""
+import json
+
+HTML = """<h1>La multiplicité du statut rituel</h1>
+<p><em>Dix-huitième leçon du manuel d'uṣūl al-fiqh de la première année, d'après la manẓūma Marṭaqī al-Wuṣūl d'Ibn ʿĀṣim, sur les commentaires d'al-Šuhšuwārī et d'al-Tilimsānī — ce qui fait venir plusieurs effets, ce qui est fait venir par plusieurs causes, la multiplication des conditions et des empêchements, puis la suffisance d'une seule cause et la ruine par une seule absence.</em></p>
+<h2>Une cause, plusieurs effets</h2>
+<p>Le poème ouvre : on voit pour la cause bien établie plusieurs effets — le mariage et le voyage en sont l'exemple. Le mariage est cause d'effets nombreux : il rend permise la vie conjugale, il ouvre l'héritage après la mort, il affermit la filiation de l'enfant, et d'autres effets encore. Le voyage est cause de deux effets : il rend permise la prière raccourcie et la rupture du jeûne du Ramadan. De même, la condition peut multiplier ses effets, et l'empêchement aussi : les ablutions sont une condition de plusieurs statuts — la validité de la prière, la validité de la circumambulation, la permission de toucher l'exemplaire du Coran ; la femme en grande période est un empêchement de plusieurs statuts — son état disperse la validité du jeûne, de la prière et de la circumambulation.</p>
+<h2>Un effet, plusieurs causes</h2>
+<p>Inversement, un même effet peut être fait venir par plusieurs causes — le poème le donne à la grande ablution, dont les causes se comptent : elle devient devoir pour l'émission de semence, pour l'introduction du membre, pour la pureté après les règles et pour la pureté après les lochies, entre autres. Et de même les conditions d'un effet se comptent : le poème le donne aux conditions de la plupart des actes d'adoration — les conditions de la prière sont nombreuses, les conditions du jeûne aussi, chaque adoration a ses conditions propres, et c'est la plupart des actes d'adoration qui se construisent ainsi sur des conditions multiples. Les empêchements suivent la même route : l'empêchement de la vente compte plusieurs chefs — l'incertitude sur l'objet, l'injustice du change, l'absence de propriété — ; les empêchements de la validité du jeûne sont les règles, les lochies et la perte de la raison.</p>
+<h2>La suffisance de l'un et la ruine par l'un</h2>
+<p>Le poème conclut par trois questions que cette multiplicité ouvre. La première : une seule cause parmi les causes suffit-elle à faire venir l'effet ? Oui, si elle est indépendante : la grande ablution devient devoir par la seule émission de semence, quand bien même l'introduction du membre n'aurait pas eu lieu — chaque cause vaut par soi, et le poème dit de la cause unique qu'elle suffit et qu'elle est prise en compte. La seconde : le manque d'une seule condition suffit-il à faire perdre le statut ? Oui : l'absence de propriété suffit, à elle seule, à ruiner la vente ; le statut tient à toutes ses conditions, et l'une qui manque l'emporte. La troisième : la présence d'un seul empêchement suffit-elle à disperser le statut ? Oui : les règles dispersent à elles seules la validité du jeûne. La cause est donc généreuse, la condition exigeante, l'empêchement bref : une cause venue fait tout venir, une condition manquée fait tout perdre, un empêchement présent fait tout fuir.</p>
+<h2>La fructification de la leçon</h2>
+<p>Cette théorie de la multiplicité n'est pas un jeu de classement : elle apprend à lire chaque statut en demandant combien d'effets il porte, par combien de causes il vient, sur quelles conditions il repose, devant quels empêchements il s'arrête. Le juriste qui connaît les causes du mariage sait ce que la dissolution du mariage laisse tomber ; celui qui connaît les conditions de la vente sait où porter son regard quand la vente est contestée ; celui qui connaît les empêchements du jeûne sait pourquoi le voyageur et la femme en grande période ne sont pas jugés de la même façon. Les commentateurs du poème rappellent que ces rangs ne se mélangent pas : ce qui est cause ici reste cause ici, ce qui est condition ici reste condition ici — la multiplicité ne disperse pas les rangs, elle les compte.</p>
+<h2>Investigation et préparation</h2>
+<ol>
+<li>Exposer les trois multiplicités du premier groupe : la cause qui porte plusieurs effets, la condition qui sert plusieurs statuts, l'empêchement qui disperse plusieurs statuts, avec les exemples du poème.</li>
+<li>Exposer les trois multiplicités du second groupe : plusieurs causes pour un effet, plusieurs conditions pour un effet, plusieurs empêchements pour un effet.</li>
+<li>Reformuler les trois questions finales et leurs réponses : suffisance de la cause unique, ruine par le manque d'une condition, dispersion par la présence d'un empêchement.</li>
+</ol>
+<p>Préparation pour la leçon suivante : retenir les versets de cette leçon et chercher ce qui suit — les attributs de l'acte du redevable : la validité et la nullité, l'obligation stricte et la dispensation, l'accomplissement et le rattrapage.</p>
+"""
+
+open('/home/z/my-project/minhaj/tr-tmp/pdf-mut23h3d-18.html', 'w', encoding='utf-8').write(HTML)
+print(len(HTML), 'car — ecrit tr-tmp/pdf-mut23h3d-18.html')

@@ -1,0 +1,27 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""R820 — leçon 17 « Le statut rituel et ses catégories » (الحكم الوضعي وأقسامه)."""
+import json
+
+HTML = """<h1>Le statut rituel et ses catégories</h1>
+<p><em>Dix-septième leçon du manuel d'uṣūl al-fiqh de la première année, d'après la manẓūma Marṭaqī al-Wuṣūl d'Ibn ʿĀṣim, sur les commentaires d'al-Šuhšuwārī et d'al-Tilimsānī — ce sur quoi les statuts s'attachent : la cause qui fait paraître le statut, la condition qui l'accompagne, l'empêchement qui le disperse, et le mot de l'assemblage selon ce qui s'y rapporte.</em></p>
+<h2>Les trois attachements</h2>
+<p>Le poème ouvre : tout cela — cause, condition et empêchement — est un assemblage qui tient par ce qui s'y rapporte. Les statuts, après les statuts du discours de la leçon précédente, s'attachent à des choses que la Loi a posées devant eux : l'empêchement, la condition et la cause. La cause est ce qui fait paraître le statut par son arrivée et qui, quand on la lève, fait lever le statut avec elle : la volonté de tuer est la cause du châtiment du tueur — si cette volonté existe, la Loi exige la rétribution du tueur, et si elle n'existe pas, la rétribution tombe ; de même la puberté avec la raison, cause du devoir légal : quand elles existent, le devoir existe, et quand l'une d'elles tombe, le devoir tombe. Le poème dit de la cause qu'elle fait paraître le statut : le mot a été choisi pour distinguer la cause des juristes de la cause de la raison — cette dernière porte le statut par son propre effet, comme l'ordre du Législateur qui est le motif réel, tandis que la cause des juristes n'est pas elle-même ce qui engendre le statut, elle est ce devant lequel la Loi a posé le statut.</p>
+<h2>La condition et l'empêchement</h2>
+<p>La condition est ce dont la nature est que, si elle manque, le statut tombe nécessairement avec elle : elle ne produit pas le statut, mais son absence l'anéantit — la pureté pour la prière, l'arrivée à terme pour le devoir de la dot. L'empêchement est ce qui, quand il existe, fait que le statut ne peut pas exister : il le chasse par sa présence même — l'état de grande période pour la validité du jeûne et de la prière, l'absence de propriété pour la vente. La cause fait donc venir le statut, la condition le garde en place, l'empêchement le repousse ; et la Loi seule décide qu'une chose est cause, condition ou empêchement d'un statut, car rien de cela ne se lit dans la nature des choses.</p>
+<h2>Une même chose, plusieurs rangs</h2>
+<p>Le poème ajoute que la même chose peut prendre tous ces rangs à la fois, mais avec des statuts différents selon ce qu'on y rapporte : la pureté est condition de la prière, et elle est empêchement d'autres statuts ; une même chose ne s'échange pas d'un rang à l'autre dans un seul et même statut, sans quoi les rangs se confondraient. Et une partie de ces causes est dans la puissance du redevable, comme l'audition du vœu prononcé et le serment prêté — des actes que l'homme accomplit par sa volonté ; une partie est hors de sa puissance, comme la descente dans la tombe, l'eau courante et le vase : des choses qui adviennent sans que la volonté du redevable les fasse. Le poème remarque encore que des conditions et des suites se trouvent ensemble dans une seule et même chose, où les deux faces sont présentes : telle chose est à la fois condition d'un statut et effet d'un autre.</p>
+<h2>Le mot de l'assemblage</h2>
+<p>L'assemblage du statut rituel est un mot composé de deux termes : le statut et ce qui est posé devant lui. Le statut, à la lettre, est le rejet — l'empêchement d'une chose ; comme terme, il est ce sur quoi la Loi fait porter son décret, et il en découle que ce décret touche ce qui est au-dessus de lui. Le statut rituel est donc ce qui est posé par la Loi pour servir de cause, de condition ou d'empêchement au statut du discours : il n'est ni ordre ni refus, il est ce sur quoi l'ordre et le refus s'appuient. C'est pourquoi les juristes l'ont distingué du statut du discours : celui-ci commande et interdit au redevable, celui-là annonce que telle chose fait venir un statut, le garde ou le chasse ; le premier se prouve par l'ordre et le refus, le second se prouve par l'annonce que la Loi fait d'un lien entre deux choses. Le poème le dit de la cause : elle fait paraître le statut si elle arrive, et si on la lève le statut se lève — l'annonce de ce lien, et non un commandement, est le secret de ce genre de statuts.</p>
+<h2>Investigation et préparation</h2>
+<ol>
+<li>Reformuler la définition de la cause, de la condition et de l'empêchement, avec un exemple pour chacun.</li>
+<li>Pourquoi le poème dit-il de la cause qu'elle fait paraître le statut, et quelle différence cela établit-il entre la cause des juristes et la cause de la raison ?</li>
+<li>Montrer par des exemples qu'une même chose peut être cause pour un statut et condition ou empêchement pour un autre, et pourquoi cela n'a lieu que dans des statuts différents.</li>
+<li>Distinguer le statut rituel du statut du discours : définition, preuve et effet de chacun.</li>
+</ol>
+<p>Préparation pour la leçon suivante : retenir les versets de cette leçon et chercher ce qui suit — la multiplicité du statut rituel : une même chose qui fait venir plusieurs effets, plusieurs choses qui font venir un même effet, et les conditions qui se comptent.</p>
+"""
+
+open('/home/z/my-project/minhaj/tr-tmp/pdf-mut23h3d-17.html', 'w', encoding='utf-8').write(HTML)
+print(len(HTML), 'car — ecrit tr-tmp/pdf-mut23h3d-17.html')
