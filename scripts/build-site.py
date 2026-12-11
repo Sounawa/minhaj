@@ -1103,7 +1103,7 @@ def charger_commentaires(depot, avertissements):
         carte = cartes.setdefault(slug, {})
         for did, comm in entrees.items():
             if isinstance(comm, dict) and any(
-                    comm.get(k) for k in ('resume', 'explication', 'points', 'vocabulaire')):
+                    comm.get(k) for k in ('resume', 'explication', 'points', 'vocabulaire', 'notes')):
                 carte[str(did)] = comm
             else:
                 avertissements.append(f'commentaires {chemin.name} : entrée « {did} » vide — ignorée')
@@ -1139,6 +1139,9 @@ def texte_commentaire_index(comm):
     elif exp:
         morceaux.extend(x for x in exp if x)
     morceaux.extend(x for x in (comm.get('points') or []) if x)
+    for n in (comm.get('notes') or []):
+        if isinstance(n, dict) and n.get('note'):
+            morceaux.append(n['note'])
     for v in (comm.get('vocabulaire') or []):
         for cle in ('ar', 'translit', 'fr'):
             if v.get(cle):
@@ -1146,17 +1149,234 @@ def texte_commentaire_index(comm):
     return texte_plain(' '.join(morceaux))
 
 
-def section_commentaire_html(comm):
-    """Section « Commentaire pédagogique » d'une leçon ou d'une introduction.
-    S'ajoute SOUS la leçon — rien de l'existant n'est modifié. Champs lus :
-    resume, explication (str ou liste), points, vocabulaire
-    [{ar, translit, fr}], avertissement, auteur."""
+# Types de notes pédagogiques : libellé + classe CSS de la pastille.
+TYPES_NOTE = {
+    'def': ('📖 Contenu', 't-def'),
+    'regle': ('⚖️ Règle / position', 't-regle'),
+    'debat': ('⚖️ Débat d’école', 't-debat'),
+    'attention': ('⚠️ Piège / attention', 't-attention'),
+    'methode': ('🧭 Méthode de travail', 't-methode'),
+    'langue': ('💡 Langue / approfondissement', 't-langue'),
+}
+_MOTS_TYPE = (
+    ('debat', ('débat', 'selon les avis', 'les écoles', 'diverg', 'contrariété',
+               'dissension', 'se discute', 'on discute', 'polémique')),
+    ('attention', ('attention', 'piège', 'ne pas confondre', 'gare', 'éviter',
+                   'risque', 'erreur fréquente', 'prudence')),
+    ('methode', ('méthode', 's’exercer', 'exercice', 'en classe', 'protocole',
+                 'démarche', 'entraînement', 'façon de', 'habitude')),
+    ('langue', ('étymologie', 'vocable', 'onomastique', 'glose', 'lexique',
+                'dérivé', 'traduction littérale', 'le terme')),
+    ('regle', ('règle', 'condition', 'principe', 'la doctrine', 'position de',
+               'on retiendra')),
+    ('def', ('définition', 'signifie', 'désigne', 'c’est-à-dire', 'c’est le',
+             'c’est la')),
+)
+
+
+def type_de_note(texte, type=None):
+    """Type d’une note : champ « type » explicite s’il est valide, sinon
+    déduction par mots-clés — repli « def » (contenu)."""
+    t = str(type or '').strip().lower()
+    if t in TYPES_NOTE:
+        return t
+    bas = texte.lower()
+    for cle, mots in _MOTS_TYPE:
+        if any(m in bas for m in mots):
+            return cle
+    return 'def'
+
+
+def _notes_utiles(comm):
+    """Notes exploitables d’un commentaire ({cible, note, type})."""
+    return [n for n in (comm.get('notes') or [])
+            if isinstance(n, dict) and str(n.get('note') or '').strip()]
+
+
+def carte_note_html(note, num=None):
+    """Carte de note typée — bulle au padding uniforme des quatre côtés."""
+    texte = str(note.get('note') or '').strip()
+    if not texte:
+        return ''
+    cle = type_de_note(texte, note.get('type'))
+    libelle, classe = TYPES_NOTE[cle]
+    num_html = (f'<span class="num-note">{num}</span>' if num else '')
+    return (f'{num_html}<span class="type {classe}">{libelle}</span>'
+            f'<span class="note-txt">{balise_ar(esc(texte))}</span>')
+
+
+def marqueur_note_html(note):
+    """Marqueur ✦ ancré dans le texte + carte pliable (motif Tufte-CSS :
+    label + case à cocher + note en marge ; pliable sur tous les écrans)."""
+    carte = carte_note_html(note)
+    if not carte:
+        return ''
+    return ('<label class="ancre-comm"><input type="checkbox" '
+            'aria-label="Ouvrir le commentaire au passage ciblé">'
+            '<span class="num" aria-hidden="true">✦</span>'
+            f'<span class="note"><span class="carte-note">{carte}</span></span></label>')
+
+
+_RE_BLOC = re.compile(r'<(p|h[1-6]|li|blockquote)([^>]*)>(.*?)</\1\s*>', re.S | re.I)
+
+
+def _txt_norm(texte):
+    """Texte de comparaison : balises retirées, entités décodées, ﷺ retiré
+    (présent ou non de part et d’autre), apostrophes unifiées, espaces
+    compactés — la cible doit matcher malgré ces variations de surface."""
+    t = texte_plain(texte)
+    t = t.replace('\ufdfa', '').replace('\u00a0', ' ').replace("'", '’')
+    return re.sub(r'\s+', ' ', t).strip()
+
+
+# Étiquettes thématiques d’écriture (cibles courtes) → tokens de rubrique :
+# les noms de rubriques varient selon les livres (al-istithmār, al-istikhlāṣ
+# al-athar, glose arabe au milieu du titre…) ; on score les titres sur les
+# tokens de l’alias et on garde le titre le mieux doté (le plus tôt en cas
+# d’égalité). Clés normalisées par _norm_translit.
+_ALIAS_ETIQUETTES = {
+    'analyse': ('fiqh', 'hadith', 'tahlil', 'analyse', 'explication'),
+    'textes': ('textes', 'texte'),
+    'le texte': ('texte', 'textes'),
+    'istithmar': ('istithmar', 'exploitation', 'athar'),
+    'investissement': ('istithmar', 'exploitation', 'athar'),
+    'tamhid': ('tamhid', 'ouverture'),
+    'glossaire': ('glossaire', 'glose', 'charh'),
+    'objectifs': ('objectifs', 'ahdaf'),
+    'evaluation': ('evaluation', 'taqwim'),
+    'resume': ('resume', 'istikhlam', 'mudamin'),
+}
+# termes trop courants pour ancrer une note par recouvrement (passe 4)
+_TOKENS_CREUX = {'dieu', 'allah', 'prophete', 'cours', 'lecon', 'texte',
+                 'textes', 'hadith', 'verset', 'versets', 'manuel', 'livre'}
+
+
+def _norm_translit(t):
+    """Normalisation « translittération » : minuscules, voyelles longues et
+    diacritiques latins retirés (istithmār → istithmar), séparateurs ʿ ʾ
+    neutralisés — pour retrouver une étiquette de rubrique dans les titres."""
+    import unicodedata
+    t = unicodedata.normalize('NFD', t.lower())
+    t = ''.join(c for c in t if not unicodedata.category(c).startswith('M'))
+    for c in ('ʿ', 'ʾ', '\u02bc', '\u02bd', '\'', '-', '_', '—', '–', '’'):
+        t = t.replace(c, ' ')
+    return re.sub(r'\s+', ' ', t).strip()
+
+
+def ancrer_notes(html_fr, comm):
+    """Insère les marqueurs ✦ des notes dans le texte, à la FIN du premier
+    bloc (p, h1-h6, li, blockquote) contenant la cible — sans rien changer
+    d’autre du htmlFr. Trois passes : cible entière ; plus longue fenêtre
+    d’au moins 6 mots consécutifs ; étiquette courte (≤ 3 mots, p. ex.
+    « istithmar ») retrouvée dans un TITRE de rubrique malgré les voyelles
+    longues de la translittération. Renvoie (html marqué, notes sans ancre)."""
+    notes = _notes_utiles(comm)
+    corres, restantes = [], []
+    blocs = list(_RE_BLOC.finditer(html_fr))
+    normes = [_txt_norm(m.group(0)) for m in blocs]
+    titres = [i for i, m in enumerate(blocs) if m.group(1).lower().startswith('h')]
+    normes_translit = [_norm_translit(t) for t in normes]
+
+    def trouver(cible_norm):
+        if not cible_norm:
+            return None
+        for i, t in enumerate(normes):
+            if cible_norm in t:
+                return i
+        mots = cible_norm.split()
+        for taille in range(len(mots), 5, -1):        # ≥ 6 mots
+            for debut in range(0, len(mots) - taille + 1):
+                fenetre = ' '.join(mots[debut:debut + taille])
+                for i, t in enumerate(normes):
+                    if fenetre in t:
+                        return i
+        if len(mots) <= 3:                            # étiquette de rubrique
+            cle = _norm_translit(cible_norm)
+            alias = _ALIAS_ETIQUETTES.get(cle)
+            if alias:
+                alias = tuple(_norm_translit(a) for a in alias)
+                meilleur, record = None, 0
+                for i in titres:                      # titre le mieux doté
+                    compte = sum(1 for a in alias if a in normes_translit[i])
+                    if compte > record:
+                        meilleur, record = i, compte
+                if meilleur is not None:
+                    return meilleur
+            if cle:
+                for i in titres:                      # recherche directe
+                    if cle in normes_translit[i]:
+                        return i
+                for i, t in enumerate(normes_translit):
+                    if cle in t:
+                        return i
+        # passe 4 : cible paraphrasée — recouvrement de tokens distinctifs
+        # (≥ 2 mots significatifs, ou la moitié si peu de mots) sur le texte
+        # des blocs ; les termes trop courants ne comptent pas.
+        tokens = [m for m in re.split(r'[\s()«»,;:’]+', cible_norm)
+                  if len(m) >= 4 and _norm_translit(m) not in _TOKENS_CREUX
+                  and len(_norm_translit(m)) >= 4]
+        if tokens:
+            seuil = max(2, (len(tokens) + 1) // 2)
+            meilleur, record = None, 0
+            for i, t in enumerate(normes):
+                compte = sum(1 for m in tokens if m in t)
+                if compte > record:
+                    meilleur, record = i, compte
+            if meilleur is not None and record >= seuil:
+                return meilleur
+        return None
+
+    for note in notes:
+        idx = trouver(_txt_norm(str(note.get('cible') or '')))
+        if idx is None:
+            restantes.append(note)
+        else:
+            m = blocs[idx]
+            corres.append((m.start() + m.group(0).rfind('<'), note))
+    corres.sort(key=lambda paire: paire[0])  # ordre de lecture du texte
+    morceaux, dernier = [], 0
+    for pos, note in corres:
+        morceaux.append(html_fr[dernier:pos])
+        morceaux.append(marqueur_note_html(note))
+        dernier = pos
+    morceaux.append(html_fr[dernier:])
+    return ''.join(morceaux), restantes
+
+
+def bandeau_essentiel_html(comm, n_notes, n_ancrees):
+    """Bandeau « L’essentiel » posé au-dessus du texte de la leçon."""
+    resume = str(comm.get('resume') or '').strip()
+    if not resume:
+        return ''
+    if n_ancrees:
+        badge = f'<span class="compte">{n_ancrees} notes ancrées</span>'
+    elif n_notes:
+        badge = f'<span class="compte">{n_notes} notes</span>'
+    else:
+        badge = ''
+    return ('<aside class="essentiel-comm"><span class="puce" aria-hidden="true">✦</span>'
+            '<div class="texte"><strong>L’essentiel</strong>'
+            f'<p>{balise_ar(esc(resume))}</p></div>{badge}</aside>')
+
+
+def section_commentaire_html(comm, notes_libres=()):
+    """Bloc de fin du commentaire pédagogique : à retenir (checklist),
+    notes restées sans ancre (cartes libres), explication, vocabulaire et
+    avertissement — le bandeau « L’essentiel » vit au-dessus du texte."""
     if not comm:
         return ''
     parties = []
-    resume = str(comm.get('resume') or '').strip()
-    if resume:
-        parties.append(f'<p class="comm-resume">{balise_ar(esc(resume))}</p>')
+    points = [str(p).strip() for p in (comm.get('points') or []) if str(p).strip()]
+    if points:
+        items = ''.join(f'<li><span>{balise_ar(esc(p))}</span></li>' for p in points)
+        parties.append(f'<div class="comm-retenir"><h3>À retenir — {len(points)} '
+                       f'{"point" if len(points) == 1 else "points"}</h3>\n'
+                       f'<ul class="comm-points">{items}</ul></div>')
+    notes_libres = [(num, n) for num, n in notes_libres if n]
+    if notes_libres:
+        cartes = ''.join(f'<span class="carte-note">{carte_note_html(n, num)}</span>'
+                         for num, n in notes_libres)
+        parties.append(f'<div class="comm-notes-libres">{cartes}</div>')
     explication = comm.get('explication') or []
     if isinstance(explication, str):
         explication = [explication]
@@ -1164,10 +1384,6 @@ def section_commentaire_html(comm):
     if paragraphes:
         corps = ''.join(f'<p>{p}</p>' for p in paragraphes)
         parties.append(f'<div class="comm-explication">{corps}</div>')
-    points = [str(p).strip() for p in (comm.get('points') or []) if str(p).strip()]
-    if points:
-        items = ''.join(f'<li>{balise_ar(esc(p))}</li>' for p in points)
-        parties.append(f'<h3>À retenir</h3>\n<ul class="comm-points">{items}</ul>')
     vocab = [v for v in (comm.get('vocabulaire') or [])
              if isinstance(v, dict) and (str(v.get('ar') or '').strip() or str(v.get('fr') or '').strip())]
     if vocab:
@@ -1184,14 +1400,77 @@ def section_commentaire_html(comm):
     if not parties:
         return ''
     auteur = str(comm.get('auteur') or '').strip()
-    suite_meta = f' (rédaction : {esc(auteur)})' if auteur else ''
-    pied = (f'<p class="comm-meta">Commentaire pédagogique du site{suite_meta} — '
-            f'il accompagne la leçon et sa traduction savante sans les remplacer.</p>')
-    return (f'<section class="commentaire" id="commentaire" aria-labelledby="comm-titre">\n'
-            f'<h2 id="comm-titre"><span class="comm-med" aria-hidden="true">✧</span> '
-            f'Commentaire pédagogique '
-            f'<span class="comm-ar" dir="rtl" lang="ar">شرح الدرس</span></h2>\n'
-            + '\n'.join(parties) + '\n' + pied + '\n</section>')
+    suite = f' — rédaction {esc(auteur)}' if auteur else ''
+    parties.append(f'<p class="comm-sig">Commentaire pédagogique du site{suite} '
+                   f'<span class="comm-ar" dir="rtl" lang="ar">شرح الدرس</span></p>')
+    return ('<section class="commentaire" id="commentaire" '
+            'aria-label="Commentaire pédagogique">\n' + '\n'.join(parties) + '\n</section>')
+
+
+SCRIPT_NOTES_MARGE = """<script>
+/* Notes pédagogiques en marge : ouvertes par défaut sur grand écran (le ✦
+   les replie), empilées sans collision — pliables sur tous les écrans. */
+(function(){
+  var notes = Array.prototype.slice.call(document.querySelectorAll('.ancre-comm .note'));
+  var large = matchMedia('(min-width:1060px)');
+  function ouvertes(){
+    return notes.filter(function(n){
+      var inp = n.parentElement.querySelector('input');
+      return inp && inp.checked && n.offsetParent && n.getBoundingClientRect().height > 0;
+    });
+  }
+  function disposer(){
+    var pile = ouvertes();
+    pile.forEach(function(n){ n.style.top = ''; });
+    var precBas = -Infinity;
+    pile.forEach(function(n){
+      var hautParent = n.offsetParent.getBoundingClientRect().top;
+      var r = n.getBoundingClientRect();
+      var vaut = Math.max(r.top, precBas + 12);
+      n.style.top = Math.round(vaut - hautParent) + 'px';
+      precBas = vaut + n.getBoundingClientRect().height;
+    });
+  }
+  function init(){
+    if (large.matches)
+      document.querySelectorAll('.ancre-comm > input').forEach(function(i){ i.checked = true; });
+    disposer();
+  }
+  init();
+  addEventListener('load', disposer);
+  addEventListener('resize', function(){ if (large.matches) disposer(); });
+  document.addEventListener('toggle', function(ev){
+    if (ev.target && ev.target.tagName === 'DETAILS' && ev.target.open && large.matches)
+      requestAnimationFrame(disposer);
+  }, true);
+})();
+</script>"""
+
+
+def contenu_avec_commentaire(html_fr, comm):
+    """Prépare (contenu, bloc de fin, ancrage) d’un document commenté :
+    bandeau « L’essentiel » au-dessus du texte, notes ancrées dans le texte
+    au passage cible — aucune autre modification du contenu ; le htmlFr des
+    fichiers sources n’est JAMAIS altéré, le marquage est ajouté au rendu.
+    En mode « commentaire » (la leçon remplacée) ou sans texte à ancrer,
+    toutes les notes deviennent des cartes libres du bloc de fin."""
+    if not comm:
+        return html_fr, '', False
+    notes = _notes_utiles(comm)
+    if MODE_COMM == 'commentaire' or not notes:
+        libres = [(i + 1, n) for i, n in enumerate(notes)]
+        html_marque = html_fr
+        n_ancrees = 0
+    else:
+        html_marque, restantes = ancrer_notes(html_fr, comm)
+        n_ancrees = len(notes) - len(restantes)
+        libres = [(n_ancrees + i + 1, n) for i, n in enumerate(restantes)]
+    bandeau = bandeau_essentiel_html(comm, len(notes), n_ancrees)
+    html_final = (bandeau + '\n' + html_marque) if bandeau else html_marque
+    bloc = section_commentaire_html(comm, libres)
+    if bloc and n_ancrees:
+        bloc += '\n' + SCRIPT_NOTES_MARGE
+    return html_final, bloc, bool(n_ancrees)
 
 
 def _ld(objets):
@@ -2042,7 +2321,6 @@ def page_lecon(livre, lecon, prec, suiv, programme_ar, date_fr):
     # Mission « leçon + commentaire » : le commentaire s'ajoute SOUS la leçon
     # (mode les-deux, défaut), est masqué (mode lecon) ou remplace la leçon
     # quand il existe (mode commentaire — repli sur la leçon sinon).
-    bloc_comm = section_commentaire_html(lecon.get('comm')) if MODE_COMM != 'lecon' else ''
     # Accessibilité (audit R713, suite P0) : toute page de leçon porte UN h1.
     # Si le contenu traduit n'en contient aucun, le titre de la leçon est
     # injecté en tête d'article — comme les introductions depuis R713.
@@ -2050,6 +2328,13 @@ def page_lecon(livre, lecon, prec, suiv, programme_ar, date_fr):
     if '<h1' not in html_fr.lower():
         titre_h1 = (lecon['titleFr'] or lecon['titleAr'] or f"Leçon {lecon['num']}").strip()
         html_fr = f'<h1>{esc(titre_h1)}</h1>\n{html_fr}'
+    # Bandeau « L'essentiel » au-dessus du texte + notes ✦ ancrées au passage
+    # cible — le marquage s'ajoute au rendu, sans toucher au htmlFr source.
+    ancrees = False
+    if MODE_COMM != 'lecon' and lecon.get('comm'):
+        html_fr, bloc_comm, ancrees = contenu_avec_commentaire(html_fr, lecon['comm'])
+    else:
+        bloc_comm = ''
     html_ar = (lecon.get('htmlAr') or '').strip()
     if html_ar:
         if '<h1' not in html_ar.lower():
@@ -2073,11 +2358,12 @@ def page_lecon(livre, lecon, prec, suiv, programme_ar, date_fr):
             'x.setAttribute("aria-pressed",x===b?"true":"false")});'
             'var a=b.dataset.lang==="ar";fr.hidden=a;ar.hidden=!a;});});})();</script>'
         )
-        article = (f'{bascule}\n<article class="contenu lang-fr">\n{html_fr}\n</article>\n'
+        article = (f'{bascule}\n<article class="contenu lang-fr'
+                   f'{" avec-notes" if ancrees else ""}">\n{html_fr}\n</article>\n'
                    f'<article class="contenu contenu-ar lang-ar" dir="rtl" lang="ar" hidden>'
                    f'\n{html_ar}\n</article>')
     else:
-        article = f'<article class="contenu">\n{html_fr}\n</article>'
+        article = f'<article class="contenu{" avec-notes" if ancrees else ""}">\n{html_fr}\n</article>'
     if MODE_COMM == 'commentaire' and bloc_comm:
         corps_centre = bloc_comm
     elif bloc_comm:
@@ -2129,11 +2415,15 @@ def page_introduction(livre, suiv, programme_ar, date_fr):
            f'{fil_niveau}'
            f'<a href="index.html">{esc(livre["titleFr"])}</a><span class="sep">›</span>'
            f'<span>{esc(it["titreFr"])}</span></nav>')
-    bloc_comm = section_commentaire_html(it.get('comm')) if MODE_COMM != 'lecon' else ''
+    ancrees = False
+    if MODE_COMM != 'lecon' and it.get('comm'):
+        contenu, bloc_comm, ancrees = contenu_avec_commentaire(contenu, it['comm'])
+    else:
+        bloc_comm = ''
     if MODE_COMM == 'commentaire' and bloc_comm:
         corps_centre = bloc_comm
     else:
-        corps_centre = (f'<article class="contenu">\n{contenu}\n</article>'
+        corps_centre = (f'<article class="contenu{" avec-notes" if ancrees else ""}">\n{contenu}\n</article>'
                         + (('\n' + bloc_comm) if bloc_comm else ''))
     corps = f"""<main class="lecture">
 {fil}
@@ -2356,10 +2646,12 @@ def section_livre_hl(b):
     if b['intro']:
         it = b['intro']
         contenu = it['htmlFr'] or f'<div class="intro-arabe" dir="rtl" lang="ar">\n{it["htmlAr"]}\n</div>'
-        comm_i = section_commentaire_html(it.get('comm')) if MODE_COMM != 'lecon' else ''
+        comm_i, ancrees_i = '', False
+        if MODE_COMM != 'lecon' and it.get('comm'):
+            contenu, comm_i, ancrees_i = contenu_avec_commentaire(contenu, it['comm'])
         blocs.append(f"""<details class="lecon intro-l" id="lec-{b['slug']}-introduction">
 <summary><span class="badge">✦</span><span class="t-ar" dir="rtl" lang="ar">{esc(it['titreAr'])}</span><span class="t-fr">{esc(it['titreFr'])}</span></summary>
-<div class="contenu">
+<div class="contenu{" avec-notes" if ancrees_i else ""}">
 {contenu}
 {comm_i}
 </div>
@@ -2367,11 +2659,13 @@ def section_livre_hl(b):
     for l in b['lecons']:
         if not l['ok']:
             continue
-        comm_l = section_commentaire_html(l.get('comm')) if MODE_COMM != 'lecon' else ''
+        cont_l, comm_l, ancrees_l = l['htmlFr'], '', False
+        if MODE_COMM != 'lecon' and l.get('comm'):
+            cont_l, comm_l, ancrees_l = contenu_avec_commentaire(l['htmlFr'], l['comm'])
         blocs.append(f"""<details class="lecon" id="lec-{b['slug']}-{l['docId']}" data-docid="{esc(l['docId'])}" data-titre="{esc(l['titleFr'] or l['titleAr'])}">
 <summary><span class="badge">{l['num']}</span><span class="t-ar" dir="rtl" lang="ar">{esc(l['titleAr'])}</span><span class="t-fr">{esc(l['titleFr'])}</span></summary>
-<div class="contenu">
-{l['htmlFr']}
+<div class="contenu{" avec-notes" if ancrees_l else ""}">
+{cont_l}
 {comm_l}
 </div>
 </details>""")
@@ -2749,6 +3043,28 @@ def main():
                      if l['ok'] and len(re.findall(r'<h1[\s>]', l['htmlFr'], re.I)) != 1)
     print(f'structure des titres : {n_sans_h2} leçons sans intertitre h2 (chantier éditorial '
           f'P1 — zones IA-2/IA-3) · {n_multi_h1} leçons avec 0 ou 2 h1 (garde-h1 au rendu)')
+    # ---- gardes-fou qualité (audit automatique) : artefacts de transcription
+    #      qui ne doivent jamais paraître dans une page publiée.
+    _motif_incertitude = re.compile(r'\[[\u202f\u00a0 \t]*\?[\u202f\u00a0 \t]*\]')
+    _motif_cellule_vide = re.compile(r'<td>\s*</td>')
+    _incertitude, _cellules = {}, {}
+    for b in livres:
+        for l in b['lecons']:
+            if not l['ok']:
+                continue
+            t = (l['htmlFr'] or '') + (l.get('htmlAr') or '')
+            n = len(_motif_incertitude.findall(t))
+            if n:
+                _incertitude[f'{b["slug"]}/{l["docId"]}'] = n
+            if l['htmlFr'] and re.search(r'<table[^>]*class="matn-table"', l['htmlFr']) \
+                    and _motif_cellule_vide.search(l['htmlFr']):
+                _cellules[f'{b["slug"]}/{l["docId"]}'] = len(_motif_cellule_vide.findall(l['htmlFr']))
+    if _incertitude:
+        print(f'⚠ artefacts d’incertitude [?] restants : {sum(_incertitude.values())} dans '
+              f'{len(_incertitude)} document(s) — {", ".join(sorted(_incertitude))}')
+    if _cellules:
+        print(f'⚠ cellules vides dans des tables de matn : {sum(_cellules.values())} dans '
+              f'{len(_cellules)} document(s) — {", ".join(sorted(_cellules)[:8])}')
     if (APPARAT_STATS['blocs'] or APPARAT_STATS['paragraphes'] or APPARAT_STATS['rubriques']
             or APPARAT_STATS['references'] or APPARAT_STATS['paires']):
         print(f'apparat de livraison retiré au rendu : {APPARAT_STATS["blocs"]} blocs autonomes, '

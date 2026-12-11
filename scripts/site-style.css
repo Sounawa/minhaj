@@ -537,3 +537,81 @@ details.lecon .contenu::before,details.lecon .contenu::after{display:none}
 .av-bloc{padding:0 10px;margin:18px auto}
 .av-note{font-size:.88rem}
 }
+
+/* ============================================================
+   Commentaire pédagogique v2 — bandeau « L’essentiel », notes
+   ancrées ✦ pliables (motif Tufte-CSS : label + case à cocher +
+   note en marge), cartes typées, à retenir en checklist.
+   Le marquage s’ajoute au rendu : le htmlFr source n’est jamais
+   modifié. Bulles au padding uniforme des quatre côtés.
+   ============================================================ */
+.essentiel-comm{display:flex;flex-wrap:wrap;gap:.8rem;align-items:flex-start;
+  background:linear-gradient(135deg,#eef1e4,#fbfaf4);border:1px solid #cdd8b6;
+  border-inline-start:5px solid var(--olive);border-radius:10px;
+  padding:.9rem 1rem;margin:1.2rem 0}
+.essentiel-comm .puce{font-size:1.3rem;line-height:1;color:var(--olive-f)}
+.essentiel-comm .texte{flex:1 1 24ch}
+.essentiel-comm .texte strong{color:var(--olive-f);display:block;margin-bottom:.1rem}
+.essentiel-comm .texte p{margin:.2rem 0;font-size:.98rem}
+.essentiel-comm .compte{font-size:.75rem;font-weight:700;color:var(--olive-f);
+  background:var(--carte);border:1px solid #cdd8b6;border-radius:999px;
+  padding:.15rem .7rem;white-space:nowrap;align-self:center}
+
+/* — ancre ✦ dans le texte + note pliable — */
+.contenu :is(h1,h2,h3,h4,p,blockquote,ul,ol,li){position:relative}
+.ancre-comm{white-space:nowrap;cursor:pointer}
+.ancre-comm > input{position:absolute;opacity:0;pointer-events:none}
+.ancre-comm .num{display:inline-flex;align-items:center;justify-content:center;
+  min-width:1.15em;height:1.15em;margin:0 .15em;border-radius:50%;
+  background:var(--or-p);color:var(--or-f);border:1px solid var(--or);
+  font-size:.72em;font-weight:800;vertical-align:super}
+.ancre-comm > input:checked ~ .num{background:var(--or);color:#fffdf6}
+.ancre-comm > input:focus-visible ~ .num{outline:2px solid var(--or);outline-offset:2px}
+.ancre-comm .note{display:none;white-space:normal}
+@media (max-width:1059px){
+  .ancre-comm > input:checked ~ .note{display:block;margin:.5rem 0}
+  .ancre-comm > input:checked ~ .note .carte-note{border-inline-start:4px solid var(--or)}
+}
+@media (min-width:1060px){
+  .contenu.avec-notes{--marge-comm:20rem;padding-inline-end:var(--marge-comm)}
+  .ancre-comm > input:checked ~ .note{display:block;position:absolute;z-index:2;
+    inset-inline-start:calc(100% + 1.4rem);width:calc(var(--marge-comm) - 2.6rem);
+    font-size:.84rem;line-height:1.55}
+}
+
+/* — carte de note typée : padding uniforme, rythme constant — */
+.carte-note{display:block;background:var(--carte);border:1px solid var(--ligne);
+  border-radius:10px;padding:.8rem .95rem;box-shadow:0 1px 3px rgba(60,50,30,.08)}
+.carte-note .type{font-size:.7rem;font-weight:800;letter-spacing:.03em;
+  display:inline-flex;align-items:center;gap:.3rem;padding:.18rem .6rem;
+  border-radius:999px;margin:0 0 .5rem}
+.t-def{background:#e7ebf3;color:#3f4d6b}
+.t-regle{background:#eef1e4;color:#3c4818}
+.t-debat{background:#f7e6dd;color:#8c4212}
+.t-attention{background:#fbeaea;color:#a33a3a}
+.t-methode{background:#eef4ee;color:#3f7a46}
+.t-langue{background:var(--or-p);color:#8f6a1e}
+.carte-note .note-txt{display:block;margin:0;line-height:1.55}
+.carte-note .num-note{display:inline-block;font-size:.75rem;font-weight:800;
+  color:var(--or-f);margin-inline-end:.4rem}
+
+/* — bloc de fin : à retenir, notes libres, explication, vocabulaire — */
+.commentaire{margin:1.6rem 0 0}
+.comm-retenir{background:var(--carte);border:1px solid var(--ligne);border-radius:10px;
+  padding:.8rem 1rem;margin:.9rem 0}
+.comm-retenir h3{margin:0 0 .4rem;font-size:.8rem;text-transform:uppercase;
+  letter-spacing:.05em;color:var(--gris)}
+.comm-retenir ul{list-style:none;margin:0;padding:0}
+.comm-retenir li{display:flex;gap:.5rem;align-items:baseline;margin:.35rem 0;font-size:.95rem}
+.comm-retenir li::before{content:"✓";color:var(--olive);font-weight:800;flex:none}
+.comm-retenir li > span{min-width:0}
+.comm-notes-libres{display:flex;flex-direction:column;gap:12px;margin:.9rem 0}
+.comm-explication{margin:.9rem 0}
+.comm-explication p{margin:.5em 0;line-height:1.8}
+.comm-vocab{width:100%;border-collapse:collapse;margin:.6rem 0}
+.comm-vocab td{border-top:1px solid var(--ligne);padding:.4rem .5rem;vertical-align:top}
+.comm-v-ar{font-family:var(--naskh);font-size:1.08rem;white-space:nowrap}
+.comm-avert{color:var(--terracotta-f);font-size:.92rem;margin:.8rem 0}
+.comm-sig{font-size:.75rem;color:var(--gris);border-top:1px dashed var(--ligne);
+  padding-top:.5rem;margin:1rem 0 0}
+.comm-sig .comm-ar{margin-inline-start:.4rem}
