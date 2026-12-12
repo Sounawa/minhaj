@@ -1127,6 +1127,7 @@ def enrober_fdqa(html):
     RTL — au rendu seulement : dans le flux français, la ligature tombe
     sinon dans la police latine (taille et baseline faussées). Le htmlFr
     des sources n'est jamais altéré."""
+    html = uniformiser_lettres(html)
     if '\ufdfa' not in html:
         return html
     morceaux, dernier, n = [], 0, 0
@@ -1142,6 +1143,37 @@ def enrober_fdqa(html):
         return html
     morceaux.append(html[dernier:])
     return ''.join(morceaux)
+
+
+# Conventions de transcription du site (tableau des 28 lettres) : le jīm
+# s'écrit j, le khā' kh, le shīn sh, le ghayn gh, le dhāl dh — jamais les
+# lettres germaniques ǧ ḫ š ġ ḏ.
+_LETTRES_VERS_TABLE = (
+    ('ǧ', 'j'), ('Ǧ', 'J'),
+    ('ḫ', 'kh'), ('Ḫ', 'Kh'),
+    ('š', 'sh'), ('Š', 'Sh'),
+    ('ġ', 'gh'), ('Ġ', 'Gh'),
+    ('ḏ', 'dh'), ('Ḏ', 'Dh'),
+)
+# Mots arabes rares transcrits avec « ch » français → « sh » (mots explicites,
+# sans collision avec le français : char-, chaʿ-, chuʿ-, achwāṭ).
+_MOTS_CH = (
+    ('charrah', 'sharrah'), ('chaʿthā', 'shaʿthā'),
+    ('chuʿanān', 'shuʿanān'), ('achwāṭ', 'ashwāṭ'),
+)
+
+
+def uniformiser_lettres(t):
+    """Uniformise la transcription sur le tableau du site, au rendu :
+    ǧ→j, ḫ→kh, š→sh, ġ→gh, ḏ→dh (et capitales) plus les mots à « ch ».
+    Sûr sur du texte français : ces lettres n'existent pas en français."""
+    for a, b in _LETTRES_VERS_TABLE:
+        if a in t:
+            t = t.replace(a, b)
+    for a, b in _MOTS_CH:
+        t = re.sub(r'\b' + a + r'\b', b, t)
+        t = re.sub(r'\b' + a.capitalize() + r'\b', b.capitalize(), t)
+    return t
 
 
 def texte_commentaire_index(comm):
@@ -1169,7 +1201,7 @@ def texte_commentaire_index(comm):
         for cle in ('ar', 'translit', 'fr'):
             if v.get(cle):
                 morceaux.append(v[cle])
-    return texte_plain(' '.join(morceaux))
+    return texte_plain(uniformiser_lettres(' '.join(morceaux)))
 
 
 # Types de notes pédagogiques : libellé + classe CSS de la pastille.
@@ -1225,7 +1257,7 @@ def carte_note_html(note, num=None):
     libelle, classe = TYPES_NOTE[cle]
     num_html = (f'<span class="num-note">{num}</span>' if num else '')
     return (f'{num_html}<span class="type {classe}">{libelle}</span>'
-            f'<span class="note-txt">{balise_ar(esc(texte))}</span>')
+            f'<span class="note-txt">{enrober_fdqa(balise_ar(esc(texte)))}</span>')
 
 
 def marqueur_note_html(note):
@@ -1460,19 +1492,20 @@ def bandeau_essentiel_html(comm, n_notes, n_ancrees):
         badge = ''
     return ('<aside class="essentiel-comm"><span class="puce" aria-hidden="true">✦</span>'
             '<div class="texte"><strong>L’essentiel</strong>'
-            f'<p>{balise_ar(esc(resume))}</p></div>{badge}</aside>')
+            f'<p>{enrober_fdqa(balise_ar(esc(resume)))}</p></div>{badge}</aside>')
 
 
-def section_commentaire_html(comm, notes_libres=()):
+def section_commentaire_html(comm, notes_libres=(), bandeau_html=''):
     """Bloc de fin du commentaire pédagogique : à retenir (checklist),
     notes restées sans ancre (cartes libres), explication, vocabulaire et
-    avertissement — le bandeau « L’essentiel » vit au-dessus du texte."""
+    avertissement — le bandeau « L’essentiel » vit DANS le bloc pliable,
+    replié par défaut sur toutes les pages."""
     if not comm:
         return ''
     parties = []
     points = [str(p).strip() for p in (comm.get('points') or []) if str(p).strip()]
     if points:
-        items = ''.join(f'<li><span>{balise_ar(esc(p))}</span></li>' for p in points)
+        items = ''.join(f'<li><span>{enrober_fdqa(balise_ar(esc(p)))}</span></li>' for p in points)
         parties.append(f'<div class="comm-retenir"><h3>À retenir — {len(points)} '
                        f'{"point" if len(points) == 1 else "points"}</h3>\n'
                        f'<ul class="comm-points">{items}</ul></div>')
@@ -1484,7 +1517,7 @@ def section_commentaire_html(comm, notes_libres=()):
     explication = comm.get('explication') or []
     if isinstance(explication, str):
         explication = [explication]
-    paragraphes = [balise_ar(esc(str(p))).strip() for p in explication if str(p).strip()]
+    paragraphes = [enrober_fdqa(balise_ar(esc(str(p)))).strip() for p in explication if str(p).strip()]
     if paragraphes:
         corps = ''.join(f'<p>{p}</p>' for p in paragraphes)
         parties.append(f'<div class="comm-explication">{corps}</div>')
@@ -1493,25 +1526,25 @@ def section_commentaire_html(comm, notes_libres=()):
     if vocab:
         lignes = ''.join(
             f'<tr><td class="comm-v-ar" dir="rtl" lang="ar">{esc(str(v.get("ar") or ""))}</td>'
-            f'<td class="comm-v-tr">{esc(str(v.get("translit") or ""))}</td>'
-            f'<td class="comm-v-fr">{balise_ar(esc(str(v.get("fr") or "")))}</td></tr>'
+            f'<td class="comm-v-tr">{enrober_fdqa(esc(str(v.get("translit") or "")))}</td>'
+            f'<td class="comm-v-fr">{enrober_fdqa(balise_ar(esc(str(v.get("fr") or ""))))}</td></tr>'
             for v in vocab)
         parties.append('<h3>Vocabulaire du commentaire</h3>\n'
                        f'<table class="comm-vocab"><tbody>{lignes}</tbody></table>')
     avert = str(comm.get('avertissement') or '').strip()
     if avert:
-        parties.append(f'<p class="comm-avert">{balise_ar(esc(avert))}</p>')
+        parties.append(f'<p class="comm-avert">{enrober_fdqa(balise_ar(esc(avert)))}</p>')
     if not parties:
         return ''
     auteur = str(comm.get('auteur') or '').strip()
     suite = f' — rédaction {esc(auteur)}' if auteur else ''
     parties.append(f'<p class="comm-sig">Commentaire pédagogique du site{suite} '
                    f'<span class="comm-ar" dir="rtl" lang="ar">شرح الدرس</span></p>')
-    # Pliable sans réécriture : <details> autour du contenu existant ; ouvert
-    # d'office quand le commentaire REMPLACE la leçon (mode « commentaire »)
-    # ou quand il n'y a pas de bandeau « L'essentiel » (pas de résumé).
-    ouvert = ' open' if (MODE_COMM == 'commentaire'
-                         or not str(comm.get('resume') or '').strip()) else ''
+    # Pliable sans réécriture : <details> autour du contenu existant.
+    # R836 : REPLIER PARTOUT — aucune section de commentaire déployée
+    # d'office dans le cours, quel que soit le mode ou la présence d'un
+    # résumé ; le sommaire du bloc annonce ce qu'il contient.
+    ouvert = ''
     return (CSS_COMM + '\n'
             '<section class="commentaire" id="commentaire" '
             'aria-label="Commentaire pédagogique">\n'
@@ -1519,7 +1552,8 @@ def section_commentaire_html(comm, notes_libres=()):
             '<summary><span class="signe" aria-hidden="true">✧</span> '
             'Commentaire pédagogique '
             '<span class="comm-ar" dir="rtl" lang="ar">شرح الدرس</span>'
-            '<span class="indice">à retenir, notes libres, vocabulaire</span></summary>\n'
+            '<span class="indice">essentiel · à retenir · notes · vocabulaire</span></summary>\n'
+            + (bandeau_html + '\n' if bandeau_html else '')
             + '\n'.join(parties) + '\n</details>\n</section>')
 
 
@@ -1582,18 +1616,28 @@ def contenu_avec_commentaire(html_fr, comm):
         n_ancrees = len(notes) - len(restantes)
         libres = [(n_ancrees + i + 1, n) for i, n in enumerate(restantes)]
     bandeau = bandeau_essentiel_html(comm, len(notes), n_ancrees)
-    html_final = (bandeau + '\n' + html_marque) if bandeau else html_marque
-    bloc = section_commentaire_html(comm, libres)
+    html_final = html_marque
+    bloc = section_commentaire_html(comm, libres, bandeau_html=bandeau)
     if bloc and n_ancrees:
         bloc += '\n' + SCRIPT_NOTES_MARGE
     return html_final, bloc, bool(n_ancrees)
 
 
 def _ld(objets):
-    """Bloc <script type="application/ld+json"> (liste de dicts) ou ''."""
+    """Bloc <script type="application/ld+json"> (liste de dicts) ou ''.
+    Les chaînes passent par uniformiser_lettres : la transcription des
+    métadonnées suit le tableau du site comme le reste du rendu."""
     if not objets:
         return ''
-    texte = json.dumps(objets, ensure_ascii=False, separators=(',', ': '),
+    def uni(o):
+        if isinstance(o, str):
+            return uniformiser_lettres(o)
+        if isinstance(o, list):
+            return [uni(x) for x in o]
+        if isinstance(o, dict):
+            return {k: uni(v) for k, v in o.items()}
+        return o
+    texte = json.dumps(uni(objets), ensure_ascii=False, separators=(',', ': '),
                        ).replace('<', '\\u003c')
     return '<script type="application/ld+json">' + texte + '</script>'
 
@@ -1602,8 +1646,8 @@ def _og(titre, description, url, typ='website'):
     balises = ['<meta property="og:site_name" content="Minhaj — المنهاج النموذجي للتعليم العتيق">',
                f'<meta property="og:type" content="{typ}">',
                '<meta property="og:locale" content="fr_FR">',
-               f'<meta property="og:title" content="{esc(titre)}">',
-               f'<meta property="og:description" content="{esc(description)}">',
+               f'<meta property="og:title" content="{esc(uniformiser_lettres(titre))}">',
+               f'<meta property="og:description" content="{esc(uniformiser_lettres(description))}">',
                # image de partage (audit R713 P2) — fichier og-image.png à la
                # racine publiée, rendu par scripts/generer-og-image.py
                f'<meta property="og:image" content="{BASE_URL}og-image.png">',
@@ -1713,8 +1757,8 @@ def coquille(titre, description, rel, programme_ar, date_fr, corps, scripts_html
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{titre}</title>
-<meta name="description" content="{description}">{extras}
+<title>{uniformiser_lettres(titre)}</title>
+<meta name="description" content="{uniformiser_lettres(description)}">{extras}
 <meta name="theme-color" content="#2a340c">
 <meta name="generator" content="minhaj-build {date_fr}">
 <link rel="icon" href="{FAVICON}">
@@ -2224,7 +2268,7 @@ def page_avancement(livres, programme, date_fr):
         lignes_act.append(
             f'<tr><td class="n av-date">{esc(d)}</td>'
             f'<td><span class="chip chip-sujet" style="color:{coul_ia.get(zone, "#614f38")}">{zone}</span></td>'
-            f'<td class="av-livr">{esc(sujet)}</td></tr>')
+            f'<td class="av-livr">{esc(uniformiser_lettres(sujet))}</td></tr>')
     if activite:
         corps_act = f"""<section class="av-bloc" id="activite">
 <h2>Dernières livraisons des trois IA</h2>
@@ -2451,7 +2495,7 @@ def page_lecon(livre, lecon, prec, suiv, programme_ar, date_fr):
         html_fr, bloc_comm, ancrees = contenu_avec_commentaire(html_fr, lecon['comm'])
     else:
         bloc_comm = ''
-    html_ar = (lecon.get('htmlAr') or '').strip()
+    html_ar = uniformiser_lettres((lecon.get('htmlAr') or '').strip())
     if html_ar:
         if '<h1' not in html_ar.lower():
             html_ar = f'<h1>{esc(lecon["titleAr"])}</h1>\n{html_ar}'
@@ -2519,7 +2563,7 @@ def page_introduction(livre, suiv, programme_ar, date_fr):
     if it['htmlFr']:
         contenu = enrober_fdqa(it['htmlFr'])
     else:
-        contenu = f'<div class="intro-arabe" dir="rtl" lang="ar">\n{it["htmlAr"]}\n</div>'
+        contenu = f'<div class="intro-arabe" dir="rtl" lang="ar">\n{uniformiser_lettres(it["htmlAr"])}\n</div>'
     # Titre h1 garanti sur chaque page d'introduction (accessibilité / hiérarchie)
     # — seulement si le contenu n'en apporte pas déjà un.
     if '<h1' not in contenu.lower():
@@ -2761,7 +2805,8 @@ def section_livre_hl(b):
     blocs = []
     if b['intro']:
         it = b['intro']
-        contenu = enrober_fdqa(it['htmlFr']) or f'<div class="intro-arabe" dir="rtl" lang="ar">\n{it["htmlAr"]}\n</div>'
+        contenu = enrober_fdqa(it['htmlFr']) or (f'<div class="intro-arabe" dir="rtl" lang="ar">'
+                                                 f'\n{uniformiser_lettres(it["htmlAr"])}\n</div>')
         comm_i, ancrees_i = '', False
         if MODE_COMM != 'lecon' and it.get('comm'):
             contenu, comm_i, ancrees_i = contenu_avec_commentaire(contenu, it['comm'])
@@ -2778,14 +2823,14 @@ def section_livre_hl(b):
         cont_l, comm_l, ancrees_l = enrober_fdqa(l['htmlFr']), '', False
         if MODE_COMM != 'lecon' and l.get('comm'):
             cont_l, comm_l, ancrees_l = contenu_avec_commentaire(enrober_fdqa(l['htmlFr']), l['comm'])
-        blocs.append(f"""<details class="lecon" id="lec-{b['slug']}-{l['docId']}" data-docid="{esc(l['docId'])}" data-titre="{esc(l['titleFr'] or l['titleAr'])}">
+        blocs.append(f"""<details class="lecon" id="lec-{b['slug']}-{l['docId']}" data-docid="{esc(l['docId'])}" data-titre="{esc(uniformiser_lettres(l['titleFr'] or l['titleAr']))}">
 <summary><span class="badge">{l['num']}</span><span class="t-ar" dir="rtl" lang="ar">{esc(l['titleAr'])}</span><span class="t-fr">{enrober_fdqa(esc(l['titleFr']))}</span></summary>
 <div class="contenu{" avec-notes" if ancrees_l else ""}">
 {cont_l}
 {comm_l}
 </div>
 </details>""")
-    return f"""<section class="section-livre livre-hl" id="livre-{b['slug']}" data-slug="{b['slug']}" data-titre="{esc(b['titleFr'])}">
+    return f"""<section class="section-livre livre-hl" id="livre-{b['slug']}" data-slug="{b['slug']}" data-titre="{esc(uniformiser_lettres(b['titleFr']))}">
 <h2><span class="arabe" dir="rtl" lang="ar">{esc(b['titleAr'])}</span> — {enrober_fdqa(esc(b['titleFr']))}</h2>
 <p class="meta-l">{esc(b['sujetFr'])} · {esc(b['niveauFr'])} · {sum(1 for l in b['lecons'] if l['ok'])} / {len(b['lecons'])} leçons transcrites · les leçons non transcrites n’apparaissent pas ici (voir le site en ligne).</p>
 {''.join(blocs)}
