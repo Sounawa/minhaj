@@ -34,6 +34,7 @@
 <nav class="fil"><a href="../../index.html">Accueil</a><span class="sep">›</span><a href="../../index.html#niveau-5ep">5ᵉ primaire</a><span class="sep">›</span><a href="index.html">Ḥadīth — les Quarante hadiths d&#x27;al-Nawawī, comm. d&#x27;Ibn Daqīq al-ʿĪd (5ᵉ primaire)</a><span class="sep">›</span><span>Leçon 9</span></nav>
 <p class="trad-etat"><span class="puce-trad sav" title="Traduction savante — rédigée à la main ou traduite puis relue et validée">✦ Traduction savante</span> <span class="puce-trad auto" title="Agent de traduction — auteur de la traduction de cette leçon">Par IA-2</span></p>
 <article class="contenu avec-notes">
+<aside class="essentiel-comm"><span class="puce" aria-hidden="true">✦</span><div class="texte"><strong>L’essentiel</strong><p>Cinquième hadith des Quarante, rapporté par ʿĀʾisha : « quiconque introduit dans notre affaire ce qui n’en fait pas partie, cela en est rejeté » — avec la version de Muslim qui l’élargit. Le commentaire cible ce que l’énoncé compte à double portée : une règle pour la novation religieuse, et une règle pour la transaction civile.</p></div><span class="compte">3 notes ancrées</span></aside>
 <h1>Les innovations (bidʿa) dans la religion</h1>
 <p>Leçon de hadith consacrée à l’établissement d’une nouveauté et à l’innovation dans la religion (<em>al-iḥdāṯ wa-l-ibtidāʾ fī d-dīn</em> <span dir="rtl" lang="ar">(الْإِحْدَاثُ وَالِابْتِدَاعُ فِي الدِّينِ)</span>) — le cinquième hadīth des Quarante de l’imam <em>al-Nawawī</em>, rapporté par la mère des croyants ’Ā’isha — qu’Allah l’agrée —&nbsp; : quiconque introduit dans notre affaire ce qui n’en fait pas partie, cela en est rejeté —, fondée sur le manuel « &nbsp;Le hadith tiré du livre des <em>Arbaʾūn</em> nawawiyya de l’imam <em>al-Nawawī</em>, avec le commentaire dʿIbn Daqīq al-ʿĪd&nbsp; », à l’intention des élèves de cinquième année de l’enseignement primaire traditionnel (<em>taʿlīm ʿatīq</em>). Neuvième leçon (9) du manuel.<label class="ancre-comm"><input type="checkbox" aria-label="Ouvrir le commentaire au passage ciblé"><span class="num" aria-hidden="true">✦</span><span class="note"><span class="carte-note"><span class="type t-def">📖 Contenu</span><span class="note-txt">L’évaluation du manuel demande « Qu’entend-on par le mot “notre affaire” ? » — la réponse attendue est la religion, mais le POURQUOI de la question est plus précis : le hadith interdit de greffer sur le corps du culte des actes qui s’en réclameraient sans en procéder. La formulation possessive est décisive : ce n’est pas l’affaire des gens (l’usage communautaire peut innover en matière coutumière), mais « notre affaire » — affaire du Messager <span dir="rtl" lang="ar">ﷺ</span> et de sa Loi, celles du culte codifié. À distinguer d’emblée de la bidʿa d’usage mondain que le manuel ne vise pas.</span></span></span></label></p>
 <h2>Objectifs (<em>ahdāf ad-dars</em> <span dir="rtl" lang="ar">(أَهْدَافُ الدَّرْس)</span>)</h2>
@@ -99,8 +100,8 @@
 
 </article>
 <style>
-/* — Commentaire pédagogique : bandeau, notes ancrées (motif Tufte),
-     cartes typées au padding uniforme, bloc de fin pliable. — */
+/* — Bandeau « L'essentiel », notes ancrées (motif Tufte),
+     cartes typées au padding uniforme, fin coulée sans onglet. — */
 .essentiel-comm{display:flex;flex-wrap:wrap;gap:.7rem;align-items:flex-start;
   background:linear-gradient(135deg,#eef1e4,#fbfaf4);border:1px solid #cdd8b6;
   border-left:5px solid var(--olive-f,#5b6a2c);border-radius:10px;
@@ -146,21 +147,12 @@
     left:calc(100% + 1.2rem);width:calc(21rem - 2.4rem);
     font-size:.84rem;line-height:1.55}
 }
-/* Bloc de fin pliable */
-.comm-details{margin:1.6rem 0 0}
-.comm-details>summary{cursor:pointer;list-style:none;display:flex;flex-wrap:wrap;
-  align-items:baseline;gap:.5rem;background:#f2ede2;border:1px solid #e3dccb;
-  border-radius:10px;padding:.7rem 1rem;font-weight:700;color:#4a4335}
-.comm-details>summary::-webkit-details-marker{display:none}
-.comm-details>summary .signe{color:#8a6300;font-weight:800}
-.comm-details>summary .indice{margin-left:auto;font-size:.75rem;font-weight:600;color:#9a917f}
-.comm-details>summary .indice::before{content:"▸ "}
-.comm-details[open]>summary .indice::before{content:"▾ "}
-.comm-details[open]>summary{border-radius:10px 10px 0 0}
-section.commentaire{background:#f2ede2;border:1px solid #e3dccb;
-  border-radius:0 0 10px 10px;padding:1rem 1.2rem}
-section.commentaire h3{font-size:.85rem;text-transform:uppercase;
+/* Fin du commentaire, coulée dans la page (R839 : sans onglet). */
+.comm-fin{margin:1.6rem 0 0;display:grid;gap:1rem}
+.comm-fin h3{font-size:.85rem;text-transform:uppercase;
   letter-spacing:.05em;color:#7a7261;margin:.2rem 0 .5rem}
+.comm-retenir{background:#f2ede2;border:1px solid #e3dccb;border-radius:10px;
+  padding:1rem 1.2rem}
 .comm-points{list-style:none;margin:0;padding:0}
 .comm-points li{display:flex;gap:.5rem;align-items:baseline;margin:.3rem 0}
 .comm-points li::before{content:"✓";color:var(--olive-f,#5b6a2c);font-weight:800;flex:none}
@@ -171,24 +163,17 @@ section.commentaire h3{font-size:.85rem;text-transform:uppercase;
 .comm-v-ar{white-space:nowrap}
 .comm-avert{background:#fbeaea;border:1px solid #ecc8c8;border-radius:8px;
   padding:.6rem .8rem;font-size:.92rem}
-.comm-sig{color:#9a917f;font-size:.78rem;border-top:1px dashed #e3dccb;
-  padding-top:.5rem;margin:.8rem 0 0}
 @media (max-width:640px){
   .comm-vocab{display:block;overflow-x:auto}
 }
 </style>
-<section class="commentaire" id="commentaire" aria-label="Commentaire pédagogique">
-<details class="comm-details">
-<summary><span class="signe" aria-hidden="true">✧</span> Commentaire pédagogique <span class="comm-ar" dir="rtl" lang="ar">شرح الدرس</span><span class="indice">essentiel · à retenir · notes · vocabulaire</span></summary>
-<aside class="essentiel-comm"><span class="puce" aria-hidden="true">✦</span><div class="texte"><strong>L’essentiel</strong><p>Cinquième hadith des Quarante, rapporté par ʿĀʾisha : « quiconque introduit dans notre affaire ce qui n’en fait pas partie, cela en est rejeté » — avec la version de Muslim qui l’élargit. Le commentaire cible ce que l’énoncé compte à double portée : une règle pour la novation religieuse, et une règle pour la transaction civile.</p></div><span class="compte">3 notes ancrées</span></aside>
+<div class="comm-fin" id="commentaire">
 <div class="comm-retenir"><h3>À retenir — 5 points</h3>
 <ul class="comm-points"><li><span>« Notre affaire » = la religion du Messager <span dir="rtl" lang="ar">ﷺ</span> et sa Loi, non l’usage communautaire — la bidʿa mondaine n’est pas visée.</span></li><li><span>Deux versions, deux conditions de l’œuvre acceptée : conformité au modèle (mutābaʿa/ittibāʾ) et conformité à l’ordre légal — en plus de la sincérité.</span></li><li><span>Jugement : « elle est rejetée à son auteur : rien n’en est accepté en droit, et elle ne comporte aucune récompense ».</span></li><li><span>Portée civile : le hadith est aṣl pour la nullité des contrats prohibés et l’absence de leurs fruits.</span></li><li><span>Bidʿa selon al-Iʿtiṣām : « une voie inventée dans la religion, qui ressemble à la Loi, et par laquelle on entend se rapprocher d’Allah ».</span></li></ul></div>
-<h3>Vocabulaire du commentaire</h3>
+<h3>Vocabulaire</h3>
 <table class="comm-vocab"><tbody><tr><td class="comm-v-ar" dir="rtl" lang="ar">الْبِدْعَة</td><td class="comm-v-tr">al-bidʿa</td><td class="comm-v-fr">l’innovation — rejetée à son auteur, sans acceptation ni récompense en droit</td></tr><tr><td class="comm-v-ar" dir="rtl" lang="ar">الْمُطَابَعَة</td><td class="comm-v-tr">al-mutābaʿa</td><td class="comm-v-fr">la conformité au modèle du Messager <span dir="rtl" lang="ar">ﷺ</span> — seconde condition, nommée aussi ittibāʾ</td></tr><tr><td class="comm-v-ar" dir="rtl" lang="ar">الْعُقُود</td><td class="comm-v-tr">al-ʿuqūd</td><td class="comm-v-fr">les contrats — leur nullité relève du même hadith que la bidʿa cultuelle</td></tr><tr><td class="comm-v-ar" dir="rtl" lang="ar">الثَّمَرَات</td><td class="comm-v-tr">aṯ-ṯamarāt</td><td class="comm-v-fr">les fruits (du contrat) — « absence d’obligation des fruits qui en découlent »</td></tr></tbody></table>
 <p class="comm-avert">Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi.</p>
-<p class="comm-sig">Commentaire pédagogique du site — rédaction IA-2, tour C2 (10/12/2026) — refonte organique <span class="comm-ar" dir="rtl" lang="ar">شرح الدرس</span></p>
-</details>
-</section>
+</div>
 <script>
 /* Notes pédagogiques en marge : ouvertes par défaut sur grand écran (le ✦
    les replie), empilées sans collision — pliables sur tous les écrans. */

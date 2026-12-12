@@ -34,6 +34,7 @@
 <nav class="fil"><a href="../../index.html">Accueil</a><span class="sep">›</span><a href="../../index.html#niveau-tanawi-3">3ᵉ lycée</a><span class="sep">›</span><a href="index.html">Ḥadīth — le Muwaṭṭaʾ de l&#x27;imam Mālik (3ᵉ lycée)</a><span class="sep">›</span><span>Leçon 10</span></nav>
 <p class="trad-etat"><span class="puce-trad sav" title="Traduction savante — rédigée à la main ou traduite puis relue et validée">✦ Traduction savante</span> <span class="puce-trad auto" title="Agent de traduction — auteur de la traduction de cette leçon">Par IA-1</span></p>
 <article class="contenu avec-notes">
+<aside class="essentiel-comm"><span class="puce" aria-hidden="true">✦</span><div class="texte"><strong>L’essentiel</strong><p>Les règles du témoignage (shahāda) : définition, les caractères du témoin, et le taʿlīq sur le dire d’ʿImrān — témoigner avant qu’on ne demande, signe des fins d’époques.</p></div><span class="compte">3 notes ancrées</span></aside>
 <h1>Leçon 10 — les règles du témoignage <span dir="rtl" lang="ar">(أَحْكَامُ الشَّهَادَةِ)</span> : le livre d’al-Ḥadīth de troisième année de l’enseignement secondaire traditionnel (<em>Muwaṭṭaʾ</em> <em>al-imām</em> <em>Mālik</em> <span dir="rtl" lang="ar">(مَالِك)</span> avec le <em>Charḥ</em> <em>az-Zarqānī</em> <span dir="rtl" lang="ar">(الزَّرْقَانِي)</span>) : le médailon du titre avec le badge 10, les trois objectifs, le <em>tamhīd</em> (p.75), le texte de l’encadré (n° 2118, p.75), les deux autres voies du même ḥadīth (n° 2119 et n° 2120, p.76), la <em>tarjamat ar-rāwī</em> de Rabīʿa b. Abī ʿAbd ar-Raḥmān, le <em>faḥm</em> (le <em>charḥ</em> à quatre gloses et l’<em>istikhlāṣ</em> à trois items, p.76), puis le <em>fiqh du ḥadīth</em> (pp.77-80) — première partie : <span dir="rtl" lang="ar">أولًا تعريف الشهادة وحكمها</span> (la définition <em>lugatan</em> et <em>ṣṭilāḥan</em> avec ad-Dardīr, la distinction de la <em>riwāya</em>, le statut du port et du dépôt avec Khalīl ; deuxième partie : <span dir="rtl" lang="ar">ثانيًا الحث على أداء الشهادة</span> ; troisième partie : <span dir="rtl" lang="ar">ثالثًا شهادة الزور وشهادة الخصم على خصمه</span> — la définition du faux témoignage avec Ibn ʿArafa, le témoignage de l’adversaire et des <em>ẓulẓīn</em> avec al-Muntaḥā, pp.78-80), le <em>taqwīm</em> à quatre questions, l’<em>istiṯmār</em> (n° 2137 — la <em>shahādat aṣ-ṣibyān</em>) et l’<em>iʿdād</em> préalable annonçant la leçon 11 sur le blocage du nantissement (p.81)&nbsp;.</h1>
 <h2>Le médailon du titre, les objectifs et le tamhīd (p.75)</h2>
 <p>Le médailon ouvre la leçon : un bandeau de titre <span dir="rtl" lang="ar">(أَحْكَامُ الشَّهَادَةِ)</span> (« les règles du témoignage ») portant à son extrémité le badge du numéro <strong>10</strong> sous l’étiquette <span dir="rtl" lang="ar">(الْدَّرْس)</span> (« le cours ») — c’est la dixième leçon du livre&nbsp;.</p>
@@ -70,8 +71,8 @@
 
 </article>
 <style>
-/* — Commentaire pédagogique : bandeau, notes ancrées (motif Tufte),
-     cartes typées au padding uniforme, bloc de fin pliable. — */
+/* — Bandeau « L'essentiel », notes ancrées (motif Tufte),
+     cartes typées au padding uniforme, fin coulée sans onglet. — */
 .essentiel-comm{display:flex;flex-wrap:wrap;gap:.7rem;align-items:flex-start;
   background:linear-gradient(135deg,#eef1e4,#fbfaf4);border:1px solid #cdd8b6;
   border-left:5px solid var(--olive-f,#5b6a2c);border-radius:10px;
@@ -117,21 +118,12 @@
     left:calc(100% + 1.2rem);width:calc(21rem - 2.4rem);
     font-size:.84rem;line-height:1.55}
 }
-/* Bloc de fin pliable */
-.comm-details{margin:1.6rem 0 0}
-.comm-details>summary{cursor:pointer;list-style:none;display:flex;flex-wrap:wrap;
-  align-items:baseline;gap:.5rem;background:#f2ede2;border:1px solid #e3dccb;
-  border-radius:10px;padding:.7rem 1rem;font-weight:700;color:#4a4335}
-.comm-details>summary::-webkit-details-marker{display:none}
-.comm-details>summary .signe{color:#8a6300;font-weight:800}
-.comm-details>summary .indice{margin-left:auto;font-size:.75rem;font-weight:600;color:#9a917f}
-.comm-details>summary .indice::before{content:"▸ "}
-.comm-details[open]>summary .indice::before{content:"▾ "}
-.comm-details[open]>summary{border-radius:10px 10px 0 0}
-section.commentaire{background:#f2ede2;border:1px solid #e3dccb;
-  border-radius:0 0 10px 10px;padding:1rem 1.2rem}
-section.commentaire h3{font-size:.85rem;text-transform:uppercase;
+/* Fin du commentaire, coulée dans la page (R839 : sans onglet). */
+.comm-fin{margin:1.6rem 0 0;display:grid;gap:1rem}
+.comm-fin h3{font-size:.85rem;text-transform:uppercase;
   letter-spacing:.05em;color:#7a7261;margin:.2rem 0 .5rem}
+.comm-retenir{background:#f2ede2;border:1px solid #e3dccb;border-radius:10px;
+  padding:1rem 1.2rem}
 .comm-points{list-style:none;margin:0;padding:0}
 .comm-points li{display:flex;gap:.5rem;align-items:baseline;margin:.3rem 0}
 .comm-points li::before{content:"✓";color:var(--olive-f,#5b6a2c);font-weight:800;flex:none}
@@ -142,21 +134,14 @@ section.commentaire h3{font-size:.85rem;text-transform:uppercase;
 .comm-v-ar{white-space:nowrap}
 .comm-avert{background:#fbeaea;border:1px solid #ecc8c8;border-radius:8px;
   padding:.6rem .8rem;font-size:.92rem}
-.comm-sig{color:#9a917f;font-size:.78rem;border-top:1px dashed #e3dccb;
-  padding-top:.5rem;margin:.8rem 0 0}
 @media (max-width:640px){
   .comm-vocab{display:block;overflow-x:auto}
 }
 </style>
-<section class="commentaire" id="commentaire" aria-label="Commentaire pédagogique">
-<details class="comm-details">
-<summary><span class="signe" aria-hidden="true">✧</span> Commentaire pédagogique <span class="comm-ar" dir="rtl" lang="ar">شرح الدرس</span><span class="indice">essentiel · à retenir · notes · vocabulaire</span></summary>
-<aside class="essentiel-comm"><span class="puce" aria-hidden="true">✦</span><div class="texte"><strong>L’essentiel</strong><p>Les règles du témoignage (shahāda) : définition, les caractères du témoin, et le taʿlīq sur le dire d’ʿImrān — témoigner avant qu’on ne demande, signe des fins d’époques.</p></div><span class="compte">3 notes ancrées</span></aside>
+<div class="comm-fin" id="commentaire">
 <div class="comm-retenir"><h3>À retenir — 3 points</h3>
 <ul class="comm-points"><li><span>Témoigner sans être interrogé annonce les fins d’époques : l’ordre normal est qu’on demande au témoin.</span></li><li><span>Le ẓilẓīn — le voisin du faux : la lexicographie porte le jugement sur les caractères du témoin.</span></li><li><span>Les trois voies du même hadith (2118, 2119, 2120) se lisent ensemble pour la robustesse du sens.</span></li></ul></div>
-<p class="comm-sig">Commentaire pédagogique du site — rédaction IA-1, tour R824 (11/12/2026) <span class="comm-ar" dir="rtl" lang="ar">شرح الدرس</span></p>
-</details>
-</section>
+</div>
 <script>
 /* Notes pédagogiques en marge : ouvertes par défaut sur grand écran (le ✦
    les replie), empilées sans collision — pliables sur tous les écrans. */

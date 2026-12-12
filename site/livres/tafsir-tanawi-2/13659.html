@@ -37,6 +37,7 @@
 <style>.bascule-lang{display:flex;gap:8px;margin:18px 0 0}.bascule-lang button{font:inherit;padding:7px 18px;border-radius:99px;border:1px solid var(--ligne-2,#d8cfb4);background:transparent;cursor:pointer}.bascule-lang button.actif{background:var(--olive-f,#5b6a2c);color:#f2ecd9;border-color:var(--olive-f,#5b6a2c)}.contenu-ar{direction:rtl;text-align:right;line-height:1.9;font-size:1.06rem}.contenu-ar ul{padding-right:1.6em;padding-left:0}.contenu-ar h1,.contenu-ar h2,.contenu-ar h3,.contenu-ar h4{text-align:right}</style>
 <script>(function(){var bs=document.querySelectorAll(".bascule-lang button");if(!bs.length)return;var fr=document.querySelector(".lang-fr"),ar=document.querySelector(".lang-ar");bs.forEach(function(b){b.addEventListener("click",function(){bs.forEach(function(x){x.classList.toggle("actif",x===b);x.setAttribute("aria-pressed",x===b?"true":"false")});var a=b.dataset.lang==="ar";fr.hidden=a;ar.hidden=!a;});});})();</script>
 <article class="contenu lang-fr avec-notes">
+<aside class="essentiel-comm"><span class="puce" aria-hidden="true">✦</span><div class="texte"><strong>L’essentiel</strong><p>Versets 70-72 : l’honneur des fils d’Adam — transportés sur terre et sur mer, bonnes choses préférées, préférence sur beaucoup de ce que Nous avons créé, transportation par leur guide ; le Jour de la résurrection appelés par leur guide et leur livre ; et « qui fut aveugle en ceci sera aveugle en l’au-delà » — la cécité du cœur a degrés.</p></div><span class="compte">3 notes ancrées</span></aside>
 <h1>La sourate <em>al-Isrā</em>ʾ — <em><em>al-Muḥarrar</em> <em>al-wajīz</em></em> dʿIbn ʿ<em>Aṭiyya</em>, versets 70 à 72</h1>
 <p>Leçon d’exégèse de la sourate <em>al-Isrā</em>ʾ, versets 70 à 72, du livre du <em>Tafsīr</em> <span dir="rtl" lang="ar">(تَفْسِير)</span> à travers <em><em>al-Muḥarrar</em> <em>al-wajīz</em> <em>fī</em> <em>tafsīr</em> <span dir="rtl" lang="ar">(تَفْسِير)</span> <em>al-kitāb</em> al-ʿ<em>azīz</em></em> du cadi <em>Abū</em> <span dir="rtl" lang="ar">(أَبُو)</span> <em>Muḥammad</em> <span dir="rtl" lang="ar">(مُحَمَّدٌ)</span> Ibn ʿ<em>Aṭiyya</em>, à l’intention des élèves de la deuxième année de l’enseignement secondaire traditionnel (<em>taʿ<em>līm</em> ʿ<em>atīq</em></em>), phase 2 (leçon 18).</p>
 <h3>Les objectifs de la leçon<label class="ancre-comm"><input type="checkbox" aria-label="Ouvrir le commentaire au passage ciblé"><span class="num" aria-hidden="true">✦</span><span class="note"><span class="carte-note"><span class="type t-def">📖 Contenu</span><span class="note-txt">Le programme ouvre du savoir à l’au-delà : découvrir les figures de l’honneur divin, conclure les causes de la différence des gens au Jour de la résurrection, se rappeler — la leçon apprend que l’honneur d’ici-bas (transport, guide, biens) est le décor où se joue la différence d’en-haut : qui fut aveugle au guide ici sera aveugle au chemin là.</span></span></span></label></h3>
@@ -251,8 +252,8 @@
  <div>
 </article>
 <style>
-/* — Commentaire pédagogique : bandeau, notes ancrées (motif Tufte),
-     cartes typées au padding uniforme, bloc de fin pliable. — */
+/* — Bandeau « L'essentiel », notes ancrées (motif Tufte),
+     cartes typées au padding uniforme, fin coulée sans onglet. — */
 .essentiel-comm{display:flex;flex-wrap:wrap;gap:.7rem;align-items:flex-start;
   background:linear-gradient(135deg,#eef1e4,#fbfaf4);border:1px solid #cdd8b6;
   border-left:5px solid var(--olive-f,#5b6a2c);border-radius:10px;
@@ -298,21 +299,12 @@
     left:calc(100% + 1.2rem);width:calc(21rem - 2.4rem);
     font-size:.84rem;line-height:1.55}
 }
-/* Bloc de fin pliable */
-.comm-details{margin:1.6rem 0 0}
-.comm-details>summary{cursor:pointer;list-style:none;display:flex;flex-wrap:wrap;
-  align-items:baseline;gap:.5rem;background:#f2ede2;border:1px solid #e3dccb;
-  border-radius:10px;padding:.7rem 1rem;font-weight:700;color:#4a4335}
-.comm-details>summary::-webkit-details-marker{display:none}
-.comm-details>summary .signe{color:#8a6300;font-weight:800}
-.comm-details>summary .indice{margin-left:auto;font-size:.75rem;font-weight:600;color:#9a917f}
-.comm-details>summary .indice::before{content:"▸ "}
-.comm-details[open]>summary .indice::before{content:"▾ "}
-.comm-details[open]>summary{border-radius:10px 10px 0 0}
-section.commentaire{background:#f2ede2;border:1px solid #e3dccb;
-  border-radius:0 0 10px 10px;padding:1rem 1.2rem}
-section.commentaire h3{font-size:.85rem;text-transform:uppercase;
+/* Fin du commentaire, coulée dans la page (R839 : sans onglet). */
+.comm-fin{margin:1.6rem 0 0;display:grid;gap:1rem}
+.comm-fin h3{font-size:.85rem;text-transform:uppercase;
   letter-spacing:.05em;color:#7a7261;margin:.2rem 0 .5rem}
+.comm-retenir{background:#f2ede2;border:1px solid #e3dccb;border-radius:10px;
+  padding:1rem 1.2rem}
 .comm-points{list-style:none;margin:0;padding:0}
 .comm-points li{display:flex;gap:.5rem;align-items:baseline;margin:.3rem 0}
 .comm-points li::before{content:"✓";color:var(--olive-f,#5b6a2c);font-weight:800;flex:none}
@@ -323,23 +315,16 @@ section.commentaire h3{font-size:.85rem;text-transform:uppercase;
 .comm-v-ar{white-space:nowrap}
 .comm-avert{background:#fbeaea;border:1px solid #ecc8c8;border-radius:8px;
   padding:.6rem .8rem;font-size:.92rem}
-.comm-sig{color:#9a917f;font-size:.78rem;border-top:1px dashed #e3dccb;
-  padding-top:.5rem;margin:.8rem 0 0}
 @media (max-width:640px){
   .comm-vocab{display:block;overflow-x:auto}
 }
 </style>
-<section class="commentaire" id="commentaire" aria-label="Commentaire pédagogique">
-<details class="comm-details">
-<summary><span class="signe" aria-hidden="true">✧</span> Commentaire pédagogique <span class="comm-ar" dir="rtl" lang="ar">شرح الدرس</span><span class="indice">essentiel · à retenir · notes · vocabulaire</span></summary>
-<aside class="essentiel-comm"><span class="puce" aria-hidden="true">✦</span><div class="texte"><strong>L’essentiel</strong><p>Versets 70-72 : l’honneur des fils d’Adam — transportés sur terre et sur mer, bonnes choses préférées, préférence sur beaucoup de ce que Nous avons créé, transportation par leur guide ; le Jour de la résurrection appelés par leur guide et leur livre ; et « qui fut aveugle en ceci sera aveugle en l’au-delà » — la cécité du cœur a degrés.</p></div><span class="compte">3 notes ancrées</span></aside>
+<div class="comm-fin" id="commentaire">
 <div class="comm-retenir"><h3>À retenir — 4 points</h3>
 <ul class="comm-points"><li><span>karramnā : honneur, rang et excellence sur l’ensemble des créatures — l’honneur donné à toute la lignée d’Adam, non à une élite.</span></li><li><span>bi-imāmihim — par leur guide : la transportation dans les dangers passe par celui qui tient le devant ; le guide et le livre seront les témoins du Jour.</span></li><li><span>La préférence des anges sur l’homme est établie aux lieux de la Loi — l’honneur d’Adam ne l’abolit pas (réf. an-Nisāʾ restaurée du span imprimé).</span></li><li><span>La cécité des yeux n’a point de degrés ; la cécité du cœur en a — l’aveuglement du Jour se prépare en ce monde.</span></li></ul></div>
-<h3>Vocabulaire du commentaire</h3>
+<h3>Vocabulaire</h3>
 <table class="comm-vocab"><tbody><tr><td class="comm-v-ar" dir="rtl" lang="ar">كَرَّمْنَا</td><td class="comm-v-tr">karramnā</td><td class="comm-v-fr">Nous avons honoré : rang et excellence sur l’ensemble des créatures</td></tr><tr><td class="comm-v-ar" dir="rtl" lang="ar">بإمامهم</td><td class="comm-v-tr">bi-imāmihim</td><td class="comm-v-fr">par leur guide : celui qu’ils prennent devant eux</td></tr></tbody></table>
-<p class="comm-sig">Commentaire pédagogique du site — rédaction IA-1, tour R838 (12/12/2026) <span class="comm-ar" dir="rtl" lang="ar">شرح الدرس</span></p>
-</details>
-</section>
+</div>
 <script>
 /* Notes pédagogiques en marge : ouvertes par défaut sur grand écran (le ✦
    les replie), empilées sans collision — pliables sur tous les écrans. */

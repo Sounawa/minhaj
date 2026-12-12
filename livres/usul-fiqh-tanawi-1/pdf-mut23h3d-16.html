@@ -34,6 +34,7 @@
 <nav class="fil"><a href="../../index.html">Accueil</a><span class="sep">›</span><a href="../../index.html#niveau-tanawi-1">1ᵉʳ lycée</a><span class="sep">›</span><a href="index.html">Uṣūl al-fiqh — la Manẓūma Marṭaqī al-Wuṣūl d&#x27;Ibn ʿĀṣim</a><span class="sep">›</span><span>Leçon 16</span></nav>
 <p class="trad-etat"><span class="puce-trad sav" title="Traduction savante — rédigée à la main ou traduite puis relue et validée">✦ Traduction savante</span> <span class="puce-trad auto" title="Agent de traduction — auteur de la traduction de cette leçon">Par IA-1</span></p>
 <article class="contenu avec-notes">
+<aside class="essentiel-comm"><span class="puce" aria-hidden="true">✦</span><div class="texte"><strong>L’essentiel</strong><p>Le recommandé et ses deux catégories, la vérité de l’ordre à son sujet, le blâmé devant le refus, puis le permis et ses deux sens, la dispensation et les trois questions sur le permis.</p></div><span class="compte">4 notes ancrées</span></aside>
 <h1>Le recommandé, l’interdit, le blâmé et le permis</h1>
 <p><em>Seizième leçon du manuel d’uṣūl al-fiqh de la première année, d’après la manẓūma Marṭaqī al-Wuṣūl d’Ibn ʿĀṣim, sur les commentaires d’al-Shuhshuwārī et d’al-Tilimsānī — les catégories du recommandé, la vérité de l’ordre à son sujet, le blâmé devant le refus, puis le permis et ses deux sens, la dispensation selon l’anéantissement de son principe et les trois questions sur le permis.</em><label class="ancre-comm"><input type="checkbox" aria-label="Ouvrir le commentaire au passage ciblé"><span class="num" aria-hidden="true">✦</span><span class="note"><span class="carte-note"><span class="type t-debat">⚖️ Débat d’école</span><span class="note-txt">L’ordre au recommandé est-il un vrai ordre ? La leçon rend le débat ; puis le blâmé devant le refus : le rang inverse du recommandé — les deux catégories se pensent par symétrie.</span></span></span></label><label class="ancre-comm"><input type="checkbox" aria-label="Ouvrir le commentaire au passage ciblé"><span class="num" aria-hidden="true">✦</span><span class="note"><span class="carte-note"><span class="type t-regle">⚖️ Règle / position</span><span class="note-txt">La dispensation entre dans le permis selon l’anéantissement de son principe : les trois questions sur le permis et les réponses du poème — la leçon clos le quinquetuor des statuts.</span></span></span></label></p>
 <h2>Les deux catégories du recommandé<label class="ancre-comm"><input type="checkbox" aria-label="Ouvrir le commentaire au passage ciblé"><span class="num" aria-hidden="true">✦</span><span class="note"><span class="carte-note"><span class="type t-def">📖 Contenu</span><span class="note-txt">Le recommandé se divise selon la force de son ordre : la leçon rend les deux catégories et le régime de la récompense — la hiérarchie interne du mandūb avant la question de sa vérité.</span></span></span></label></h2>
@@ -53,8 +54,8 @@
 <p>Préparation pour la leçon suivante : retenir les versets de cette leçon et chercher ce qui suit — le statut rituel (al-ḥukm al-waḍʿī), ses catégories : la cause qui fait paraître le statut, la condition sans laquelle il tombe, et l’empêchement dont la présence le disperse.</p>
 </article>
 <style>
-/* — Commentaire pédagogique : bandeau, notes ancrées (motif Tufte),
-     cartes typées au padding uniforme, bloc de fin pliable. — */
+/* — Bandeau « L'essentiel », notes ancrées (motif Tufte),
+     cartes typées au padding uniforme, fin coulée sans onglet. — */
 .essentiel-comm{display:flex;flex-wrap:wrap;gap:.7rem;align-items:flex-start;
   background:linear-gradient(135deg,#eef1e4,#fbfaf4);border:1px solid #cdd8b6;
   border-left:5px solid var(--olive-f,#5b6a2c);border-radius:10px;
@@ -100,21 +101,12 @@
     left:calc(100% + 1.2rem);width:calc(21rem - 2.4rem);
     font-size:.84rem;line-height:1.55}
 }
-/* Bloc de fin pliable */
-.comm-details{margin:1.6rem 0 0}
-.comm-details>summary{cursor:pointer;list-style:none;display:flex;flex-wrap:wrap;
-  align-items:baseline;gap:.5rem;background:#f2ede2;border:1px solid #e3dccb;
-  border-radius:10px;padding:.7rem 1rem;font-weight:700;color:#4a4335}
-.comm-details>summary::-webkit-details-marker{display:none}
-.comm-details>summary .signe{color:#8a6300;font-weight:800}
-.comm-details>summary .indice{margin-left:auto;font-size:.75rem;font-weight:600;color:#9a917f}
-.comm-details>summary .indice::before{content:"▸ "}
-.comm-details[open]>summary .indice::before{content:"▾ "}
-.comm-details[open]>summary{border-radius:10px 10px 0 0}
-section.commentaire{background:#f2ede2;border:1px solid #e3dccb;
-  border-radius:0 0 10px 10px;padding:1rem 1.2rem}
-section.commentaire h3{font-size:.85rem;text-transform:uppercase;
+/* Fin du commentaire, coulée dans la page (R839 : sans onglet). */
+.comm-fin{margin:1.6rem 0 0;display:grid;gap:1rem}
+.comm-fin h3{font-size:.85rem;text-transform:uppercase;
   letter-spacing:.05em;color:#7a7261;margin:.2rem 0 .5rem}
+.comm-retenir{background:#f2ede2;border:1px solid #e3dccb;border-radius:10px;
+  padding:1rem 1.2rem}
 .comm-points{list-style:none;margin:0;padding:0}
 .comm-points li{display:flex;gap:.5rem;align-items:baseline;margin:.3rem 0}
 .comm-points li::before{content:"✓";color:var(--olive-f,#5b6a2c);font-weight:800;flex:none}
@@ -125,21 +117,14 @@ section.commentaire h3{font-size:.85rem;text-transform:uppercase;
 .comm-v-ar{white-space:nowrap}
 .comm-avert{background:#fbeaea;border:1px solid #ecc8c8;border-radius:8px;
   padding:.6rem .8rem;font-size:.92rem}
-.comm-sig{color:#9a917f;font-size:.78rem;border-top:1px dashed #e3dccb;
-  padding-top:.5rem;margin:.8rem 0 0}
 @media (max-width:640px){
   .comm-vocab{display:block;overflow-x:auto}
 }
 </style>
-<section class="commentaire" id="commentaire" aria-label="Commentaire pédagogique">
-<details class="comm-details">
-<summary><span class="signe" aria-hidden="true">✧</span> Commentaire pédagogique <span class="comm-ar" dir="rtl" lang="ar">شرح الدرس</span><span class="indice">essentiel · à retenir · notes · vocabulaire</span></summary>
-<aside class="essentiel-comm"><span class="puce" aria-hidden="true">✦</span><div class="texte"><strong>L’essentiel</strong><p>Le recommandé et ses deux catégories, la vérité de l’ordre à son sujet, le blâmé devant le refus, puis le permis et ses deux sens, la dispensation et les trois questions sur le permis.</p></div><span class="compte">4 notes ancrées</span></aside>
+<div class="comm-fin" id="commentaire">
 <div class="comm-retenir"><h3>À retenir — 4 points</h3>
 <ul class="comm-points"><li><span>Recommandé : deux catégories selon la force de l’ordre — symétrique du blâmé.</span></li><li><span>La vérité de l’ordre au recommandé se débat : le poème tient sa position sans imposer.</span></li><li><span>Permis par soi (choix) et dispensation (levée de la gêne) : deux sens distincts.</span></li><li><span>La dispensation suit l’anéantissement de son principe : les trois questions closent le chapitre.</span></li></ul></div>
-<p class="comm-sig">Commentaire pédagogique du site — rédaction IA-1, tour R825 (11/12/2026) <span class="comm-ar" dir="rtl" lang="ar">شرح الدرس</span></p>
-</details>
-</section>
+</div>
 <script>
 /* Notes pédagogiques en marge : ouvertes par défaut sur grand écran (le ✦
    les replie), empilées sans collision — pliables sur tous les écrans. */

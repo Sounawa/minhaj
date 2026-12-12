@@ -34,6 +34,7 @@
 <nav class="fil"><a href="../../index.html">Accueil</a><span class="sep">›</span><a href="../../index.html#niveau-tanawi-1">1ᵉʳ lycée</a><span class="sep">›</span><a href="index.html">Uṣūl al-fiqh — la Manẓūma Marṭaqī al-Wuṣūl d&#x27;Ibn ʿĀṣim</a><span class="sep">›</span><span>Leçon 27</span></nav>
 <p class="trad-etat"><span class="puce-trad auto" title="Traduction automatique — en attente du cap de la traduction savante">Traduction automatique — relecture savante en cours</span> <span class="puce-trad auto" title="Agent de traduction — auteur de la traduction de cette leçon">Par IA-1</span></p>
 <article class="contenu avec-notes">
+<aside class="essentiel-comm"><span class="puce" aria-hidden="true">✦</span><div class="texte"><strong>L’essentiel</strong><p>Les activités finales du manuel : quatre exercices qui reviennent sur les visées des prescriptions, les conditions du sujet doué d’obligation, les catégories des droits et les actes du redevable — la consolidation avant l’évaluation de fin d’année.</p></div><span class="compte">4 notes ancrées</span></aside>
 <h1>Activités pour la continuité et la consolidation des apprentissages</h1>
 <p>Activités de soutien et de consolidation de la page finale du manuel d’uṣūl al-fiqh de la première année, d’après la manẓūma Marṭaqī al-Wuṣūl d’Ibn ʿĀṣim avec ses commentaires — elles reviennent sur les visées des prescriptions et leur départage, les conditions du sujet doué d’obligation, les catégories des droits et les actes du redevable, et préparent la révision générale du livre.<label class="ancre-comm"><input type="checkbox" aria-label="Ouvrir le commentaire au passage ciblé"><span class="num" aria-hidden="true">✦</span><span class="note"><span class="carte-note"><span class="type t-regle">⚖️ Règle / position</span><span class="note-txt">Les activités reviennent sur les visées des prescriptions et leur départage, puis sur les conditions du sujet doué d’obligation — avec la réfutation du commentaire des deux preuves des théologiens, l’appel au secours contre la charge lourde et le cas d’Abū Lahab : la consolidation reprend les points les plus fins du livre.</span></span></span></label></p>
 <ul>
@@ -54,8 +55,8 @@
 <p>Prépare la révision générale du livre : relis les vingt-sept leçons en rangeant pour chacune son titre et son objet dans une table à deux colonnes — la leçon et ce qu’elle a établi — puis regroupe les leçons par grandes parties, les preuves de la Loi et leurs portes, puis les visées et les conditions du devoir moral, puis les droits et les actes du redevable. Signale à ton professeur les questions qui restent obscures et prépare avec lui les réponses avant l’évaluation de fin d’année ; relis enfin le prologue du poème et montre comment sa promesse — un poème borné aux fondements, dégagé de la langue et de la logique — s’est réalisée à travers l’ordonnance des leçons.<label class="ancre-comm"><input type="checkbox" aria-label="Ouvrir le commentaire au passage ciblé"><span class="num" aria-hidden="true">✦</span><span class="note"><span class="carte-note"><span class="type t-def">📖 Contenu</span><span class="note-txt">La dernière activité porte sur les actes du redevable : signaler au professeur les questions restées obscures et préparer les réponses avant l’évaluation — la leçon enseigne la gestion de son propre incompris.</span></span></span></label><label class="ancre-comm"><input type="checkbox" aria-label="Ouvrir le commentaire au passage ciblé"><span class="num" aria-hidden="true">✦</span><span class="note"><span class="carte-note"><span class="type t-def">📖 Contenu</span><span class="note-txt">Relire le prologue du poème et montrer comment sa promesse — un poème borné aux fondements, dégagé de la langue et de la logique — s’est réalisée à travers l’ordonnance des leçons : la clôture du livre reprend sa déclaration d’intention et la vérifie — l’élève juge le livre à sa promesse.</span></span></span></label></p>
 </article>
 <style>
-/* — Commentaire pédagogique : bandeau, notes ancrées (motif Tufte),
-     cartes typées au padding uniforme, bloc de fin pliable. — */
+/* — Bandeau « L'essentiel », notes ancrées (motif Tufte),
+     cartes typées au padding uniforme, fin coulée sans onglet. — */
 .essentiel-comm{display:flex;flex-wrap:wrap;gap:.7rem;align-items:flex-start;
   background:linear-gradient(135deg,#eef1e4,#fbfaf4);border:1px solid #cdd8b6;
   border-left:5px solid var(--olive-f,#5b6a2c);border-radius:10px;
@@ -101,21 +102,12 @@
     left:calc(100% + 1.2rem);width:calc(21rem - 2.4rem);
     font-size:.84rem;line-height:1.55}
 }
-/* Bloc de fin pliable */
-.comm-details{margin:1.6rem 0 0}
-.comm-details>summary{cursor:pointer;list-style:none;display:flex;flex-wrap:wrap;
-  align-items:baseline;gap:.5rem;background:#f2ede2;border:1px solid #e3dccb;
-  border-radius:10px;padding:.7rem 1rem;font-weight:700;color:#4a4335}
-.comm-details>summary::-webkit-details-marker{display:none}
-.comm-details>summary .signe{color:#8a6300;font-weight:800}
-.comm-details>summary .indice{margin-left:auto;font-size:.75rem;font-weight:600;color:#9a917f}
-.comm-details>summary .indice::before{content:"▸ "}
-.comm-details[open]>summary .indice::before{content:"▾ "}
-.comm-details[open]>summary{border-radius:10px 10px 0 0}
-section.commentaire{background:#f2ede2;border:1px solid #e3dccb;
-  border-radius:0 0 10px 10px;padding:1rem 1.2rem}
-section.commentaire h3{font-size:.85rem;text-transform:uppercase;
+/* Fin du commentaire, coulée dans la page (R839 : sans onglet). */
+.comm-fin{margin:1.6rem 0 0;display:grid;gap:1rem}
+.comm-fin h3{font-size:.85rem;text-transform:uppercase;
   letter-spacing:.05em;color:#7a7261;margin:.2rem 0 .5rem}
+.comm-retenir{background:#f2ede2;border:1px solid #e3dccb;border-radius:10px;
+  padding:1rem 1.2rem}
 .comm-points{list-style:none;margin:0;padding:0}
 .comm-points li{display:flex;gap:.5rem;align-items:baseline;margin:.3rem 0}
 .comm-points li::before{content:"✓";color:var(--olive-f,#5b6a2c);font-weight:800;flex:none}
@@ -126,21 +118,14 @@ section.commentaire h3{font-size:.85rem;text-transform:uppercase;
 .comm-v-ar{white-space:nowrap}
 .comm-avert{background:#fbeaea;border:1px solid #ecc8c8;border-radius:8px;
   padding:.6rem .8rem;font-size:.92rem}
-.comm-sig{color:#9a917f;font-size:.78rem;border-top:1px dashed #e3dccb;
-  padding-top:.5rem;margin:.8rem 0 0}
 @media (max-width:640px){
   .comm-vocab{display:block;overflow-x:auto}
 }
 </style>
-<section class="commentaire" id="commentaire" aria-label="Commentaire pédagogique">
-<details class="comm-details">
-<summary><span class="signe" aria-hidden="true">✧</span> Commentaire pédagogique <span class="comm-ar" dir="rtl" lang="ar">شرح الدرس</span><span class="indice">essentiel · à retenir · notes · vocabulaire</span></summary>
-<aside class="essentiel-comm"><span class="puce" aria-hidden="true">✦</span><div class="texte"><strong>L’essentiel</strong><p>Les activités finales du manuel : quatre exercices qui reviennent sur les visées des prescriptions, les conditions du sujet doué d’obligation, les catégories des droits et les actes du redevable — la consolidation avant l’évaluation de fin d’année.</p></div><span class="compte">4 notes ancrées</span></aside>
+<div class="comm-fin" id="commentaire">
 <div class="comm-retenir"><h3>À retenir — 4 points</h3>
 <ul class="comm-points"><li><span>Quatre activités consolident les chapitres fins : maqāṣid, assujetti, droits, actes.</span></li><li><span>Le classement des droits vérifie les effets : chaque catégorie a sa conséquence dans la dette.</span></li><li><span>Signaler ce qui reste obscur et préparer les réponses : la gestion de l’incompris fait partie de la leçon.</span></li><li><span>La relecture du prologue vérifie la promesse du livre — l’élève juge l’ouvrage à sa déclaration.</span></li></ul></div>
-<p class="comm-sig">Commentaire pédagogique du site — rédaction IA-1, tour R825 (11/12/2026) <span class="comm-ar" dir="rtl" lang="ar">شرح الدرس</span></p>
-</details>
-</section>
+</div>
 <script>
 /* Notes pédagogiques en marge : ouvertes par défaut sur grand écran (le ✦
    les replie), empilées sans collision — pliables sur tous les écrans. */

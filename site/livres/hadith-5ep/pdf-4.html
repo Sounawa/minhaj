@@ -34,6 +34,7 @@
 <nav class="fil"><a href="../../index.html">Accueil</a><span class="sep">›</span><a href="../../index.html#niveau-5ep">5ᵉ primaire</a><span class="sep">›</span><a href="index.html">Ḥadīth — les Quarante hadiths d&#x27;al-Nawawī, comm. d&#x27;Ibn Daqīq al-ʿĪd (5ᵉ primaire)</a><span class="sep">›</span><span>Leçon 4</span></nav>
 <p class="trad-etat"><span class="puce-trad sav" title="Traduction savante — rédigée à la main ou traduite puis relue et validée">✦ Traduction savante</span> <span class="puce-trad auto" title="Agent de traduction — auteur de la traduction de cette leçon">Par IA-2</span></p>
 <article class="contenu avec-notes">
+<aside class="essentiel-comm"><span class="puce" aria-hidden="true">✦</span><div class="texte"><strong>L’essentiel</strong><p>La leçon traite les deux derniers objets du hadith de Jibrīl : l’excellence et l’Heure. Le fil que le commentaire dégage : le manuel transforme une définition en exercice praticable par des enfants (la surveillance du regard divin) et des signes de fin des temps en diagnostic des mœurs plutôt qu’en chronologie.</p></div><span class="compte">3 notes ancrées</span></aside>
 <h1>L’excellence et les signes de l’Heure<label class="ancre-comm"><input type="checkbox" aria-label="Ouvrir le commentaire au passage ciblé"><span class="num" aria-hidden="true">✦</span><span class="note"><span class="carte-note"><span class="type t-def">📖 Contenu</span><span class="note-txt">Le manuel range les deux signes du hadith sous la morale, pas sous la date : d’un côté « certes Allah détient la connaissance de l’Heure » (Luqmān 33, imprimée en entier — l’une des cinq choses de l’invisible), de l’autre des « marques qui attestent sa proximité ». Le manuel fait donc de ses signes un DIAGNOSTIC : la servante qui enfante sa maîtresse — la corruption des mœurs et l’ingratitude filiale fréquente ; les bergers rivalisant d’édifices — l’accumulation vantarde et « les gains vils blâmables en loi religieuse ». Ni carte du ciel ni calendrier : un miroir social.</span></span></span></label></h1>
 <p>Leçon de hadith consacrée à la suite du hadīth de Jibrīl (<em>ḥadīṯ Jibrīl</em> <span dir="rtl" lang="ar">(حَدِيثُ جِبْرِيل)</span>) — le deuxième hadīth des Quarante de l’imam <em>al-Nawawī</em>, rapporté par ʿUmar ibn al-Khaṭṭāb —, traitant ici de l’excellence (<em>iḥsān</em> <span dir="rtl" lang="ar">(الإِحْسَان)</span>) et des signes de l’Heure (<em>amārāt as-sāʾa</em> <span dir="rtl" lang="ar">(أَمَارَاتُ السَّاعَة)</span>), fondée sur le manuel « &nbsp;Le hadith tiré du livre des <em>Arbaʾūn</em> nawawiyya de l’imam <em>al-Nawawī</em>, avec le commentaire dʿIbn Daqīq al-ʿĪd&nbsp; », à l’intention des élèves de cinquième année de l’enseignement primaire traditionnel (<em>taʿlīm ʿatīq</em>). Quatrième leçon (4) du manuel.</p>
 <h2>Objectifs (<em>ahdāf ad-dars</em> <span dir="rtl" lang="ar">(أَهْدَافُ الدَّرْس)</span>)</h2>
@@ -103,8 +104,8 @@
 
 </article>
 <style>
-/* — Commentaire pédagogique : bandeau, notes ancrées (motif Tufte),
-     cartes typées au padding uniforme, bloc de fin pliable. — */
+/* — Bandeau « L'essentiel », notes ancrées (motif Tufte),
+     cartes typées au padding uniforme, fin coulée sans onglet. — */
 .essentiel-comm{display:flex;flex-wrap:wrap;gap:.7rem;align-items:flex-start;
   background:linear-gradient(135deg,#eef1e4,#fbfaf4);border:1px solid #cdd8b6;
   border-left:5px solid var(--olive-f,#5b6a2c);border-radius:10px;
@@ -150,21 +151,12 @@
     left:calc(100% + 1.2rem);width:calc(21rem - 2.4rem);
     font-size:.84rem;line-height:1.55}
 }
-/* Bloc de fin pliable */
-.comm-details{margin:1.6rem 0 0}
-.comm-details>summary{cursor:pointer;list-style:none;display:flex;flex-wrap:wrap;
-  align-items:baseline;gap:.5rem;background:#f2ede2;border:1px solid #e3dccb;
-  border-radius:10px;padding:.7rem 1rem;font-weight:700;color:#4a4335}
-.comm-details>summary::-webkit-details-marker{display:none}
-.comm-details>summary .signe{color:#8a6300;font-weight:800}
-.comm-details>summary .indice{margin-left:auto;font-size:.75rem;font-weight:600;color:#9a917f}
-.comm-details>summary .indice::before{content:"▸ "}
-.comm-details[open]>summary .indice::before{content:"▾ "}
-.comm-details[open]>summary{border-radius:10px 10px 0 0}
-section.commentaire{background:#f2ede2;border:1px solid #e3dccb;
-  border-radius:0 0 10px 10px;padding:1rem 1.2rem}
-section.commentaire h3{font-size:.85rem;text-transform:uppercase;
+/* Fin du commentaire, coulée dans la page (R839 : sans onglet). */
+.comm-fin{margin:1.6rem 0 0;display:grid;gap:1rem}
+.comm-fin h3{font-size:.85rem;text-transform:uppercase;
   letter-spacing:.05em;color:#7a7261;margin:.2rem 0 .5rem}
+.comm-retenir{background:#f2ede2;border:1px solid #e3dccb;border-radius:10px;
+  padding:1rem 1.2rem}
 .comm-points{list-style:none;margin:0;padding:0}
 .comm-points li{display:flex;gap:.5rem;align-items:baseline;margin:.3rem 0}
 .comm-points li::before{content:"✓";color:var(--olive-f,#5b6a2c);font-weight:800;flex:none}
@@ -175,24 +167,17 @@ section.commentaire h3{font-size:.85rem;text-transform:uppercase;
 .comm-v-ar{white-space:nowrap}
 .comm-avert{background:#fbeaea;border:1px solid #ecc8c8;border-radius:8px;
   padding:.6rem .8rem;font-size:.92rem}
-.comm-sig{color:#9a917f;font-size:.78rem;border-top:1px dashed #e3dccb;
-  padding-top:.5rem;margin:.8rem 0 0}
 @media (max-width:640px){
   .comm-vocab{display:block;overflow-x:auto}
 }
 </style>
-<section class="commentaire" id="commentaire" aria-label="Commentaire pédagogique">
-<details class="comm-details">
-<summary><span class="signe" aria-hidden="true">✧</span> Commentaire pédagogique <span class="comm-ar" dir="rtl" lang="ar">شرح الدرس</span><span class="indice">essentiel · à retenir · notes · vocabulaire</span></summary>
-<aside class="essentiel-comm"><span class="puce" aria-hidden="true">✦</span><div class="texte"><strong>L’essentiel</strong><p>La leçon traite les deux derniers objets du hadith de Jibrīl : l’excellence et l’Heure. Le fil que le commentaire dégage : le manuel transforme une définition en exercice praticable par des enfants (la surveillance du regard divin) et des signes de fin des temps en diagnostic des mœurs plutôt qu’en chronologie.</p></div><span class="compte">3 notes ancrées</span></aside>
+<div class="comm-fin" id="commentaire">
 <div class="comm-retenir"><h3>À retenir — 6 points</h3>
 <ul class="comm-points"><li><span>L’excellence : en langue la perfection (itqān) ; dans le hadith, la perfection des adorations et la surveillance de Son regard — étendue totale : paroles, actions, intentions, adorations ou transactions.</span></li><li><span>Les deux degrés : « comme si tu Le voyais » (le degré reçu) et « Il te voit » (la station de la surveillance, praticable par tous — Ikmāl ikmām al-mu’allim).</span></li><li><span>L’Heure : sa connaissance est réservée à Allah (Luqmān 33, une des cinq choses de l’invisible) ; Il y a placé des marques de proximité.</span></li><li><span>Les deux signes comme diagnostic : la corruption des mœurs (la servante qui enfante sa maîtresse) ; l’accumulation vantarde aux « gains vils » (les bergers rivalisant d’édifices).</span></li><li><span>Le renvoi croisé à la leçon 2 : la licéité de l’acquisition se juge à « une intention droite et un dessein noble ».</span></li><li><span>Versets des vertus de l’iḥsān en istithmār : la compagnie (« Allah est avec ceux qui craignent » — an-Naḥl 128) et le surcroît (Yūnus 26).</span></li></ul></div>
-<h3>Vocabulaire du commentaire</h3>
+<h3>Vocabulaire</h3>
 <table class="comm-vocab"><tbody><tr><td class="comm-v-ar" dir="rtl" lang="ar">الإِحْسَان</td><td class="comm-v-tr">al-iḥsān</td><td class="comm-v-fr">l’excellence — la perfection des adorations et la présence du cœur au regard divin</td></tr><tr><td class="comm-v-ar" dir="rtl" lang="ar">المُرَاقَبَة</td><td class="comm-v-tr">al-murāqaba</td><td class="comm-v-fr">la surveillance — « la conscience qu’Allah l’observe », station praticable de l’iḥsān</td></tr><tr><td class="comm-v-ar" dir="rtl" lang="ar">السَّاعَة</td><td class="comm-v-tr">as-sāʾa</td><td class="comm-v-fr">l’Heure — la Résurrection ; son temps fait partie des cinq choses de l’invisible (Luqmān 33)</td></tr><tr><td class="comm-v-ar" dir="rtl" lang="ar">أَمَارَات السَّاعَة</td><td class="comm-v-tr">amārāt as-sāʾa</td><td class="comm-v-fr">les signes de l’Heure — des « marques qui attestent sa proximité », lus comme diagnostic des mœurs</td></tr></tbody></table>
 <p class="comm-avert">Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi.</p>
-<p class="comm-sig">Commentaire pédagogique du site — rédaction IA-2, tour C1 (10/12/2026) — refonte organique <span class="comm-ar" dir="rtl" lang="ar">شرح الدرس</span></p>
-</details>
-</section>
+</div>
 <script>
 /* Notes pédagogiques en marge : ouvertes par défaut sur grand écran (le ✦
    les replie), empilées sans collision — pliables sur tous les écrans. */

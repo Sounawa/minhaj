@@ -34,6 +34,7 @@
 <nav class="fil"><a href="../../index.html">Accueil</a><span class="sep">›</span><a href="../../index.html#niveau-5ep">5ᵉ primaire</a><span class="sep">›</span><a href="index.html">Ḥadīth — les Quarante hadiths d&#x27;al-Nawawī, comm. d&#x27;Ibn Daqīq al-ʿĪd (5ᵉ primaire)</a><span class="sep">›</span><span>Leçon 2</span></nav>
 <p class="trad-etat"><span class="puce-trad sav" title="Traduction savante — rédigée à la main ou traduite puis relue et validée">✦ Traduction savante</span> <span class="puce-trad auto" title="Agent de traduction — auteur de la traduction de cette leçon">Par IA-2</span></p>
 <article class="contenu avec-notes">
+<aside class="essentiel-comm"><span class="puce" aria-hidden="true">✦</span><div class="texte"><strong>L’essentiel</strong><p>Ce hadith inaugural fait deux choses distinctes, que la leçon sépare en deux volets : juger l’acte à l’intention, puis déterminer l’acte par l’intention. Le commentaire suit ce double fil au lieu de dissoudre le hadith dans « l’importance de la sincérité » en général.</p></div><span class="compte">3 notes ancrées</span></aside>
 <h1>Les actes ne valent que par les intentions</h1>
 <p>Leçon de hadith consacrée au hadīth « &nbsp;Les actes ne valent que par les intentions&nbsp; » (<em>innamā al-aʿmāl bi-n-niyyāt</em> <span dir="rtl" lang="ar">(الأَعْمَالُ بِالنِّيَّاتِ)</span>) — le premier hadīth des Quarante, rapporté par ʿUmar ibn al-Khaṭṭāb —, fondée sur le manuel « &nbsp;Le hadith tiré du livre des <em>Arbaʾūn</em> nawawiyya de l’imam <em>al-Nawawī</em>, avec le commentaire dʿIbn Daqīq al-ʿĪd&nbsp; », à l’intention des élèves de cinquième année de l’enseignement primaire traditionnel (<em>taʿlīm ʿatīq</em>). Deuxième leçon (2) du manuel.</p>
 <h2>Objectifs<label class="ancre-comm"><input type="checkbox" aria-label="Ouvrir le commentaire au passage ciblé"><span class="num" aria-hidden="true">✦</span><span class="note"><span class="carte-note"><span class="type t-regle">⚖️ Règle / position</span><span class="note-txt">Le choix d’ouvrir les Quarante par ce hadith n’est pas arbitraire, et la leçon le justifie par deux autorités : l’imam Aḥmad et ash-Shāfiʿī — « un tiers du savoir », parce que l’acquisition se fait par le cœur, la langue et les membres, et l’intention est l’un des trois ; et ʿAbd ar-Raḥmān ibn Mahdī — ouvrir tout livre par ce hadith pour redresser l’intention de l’étudiant. Structure interne du manuel : le compilateur applique la règle qu’il vient d’enseigner — la leçon 1 a posé la grille, la leçon 2 l’applique.</span></span></span></label></h2>
@@ -102,8 +103,8 @@
 
 </article>
 <style>
-/* — Commentaire pédagogique : bandeau, notes ancrées (motif Tufte),
-     cartes typées au padding uniforme, bloc de fin pliable. — */
+/* — Bandeau « L'essentiel », notes ancrées (motif Tufte),
+     cartes typées au padding uniforme, fin coulée sans onglet. — */
 .essentiel-comm{display:flex;flex-wrap:wrap;gap:.7rem;align-items:flex-start;
   background:linear-gradient(135deg,#eef1e4,#fbfaf4);border:1px solid #cdd8b6;
   border-left:5px solid var(--olive-f,#5b6a2c);border-radius:10px;
@@ -149,21 +150,12 @@
     left:calc(100% + 1.2rem);width:calc(21rem - 2.4rem);
     font-size:.84rem;line-height:1.55}
 }
-/* Bloc de fin pliable */
-.comm-details{margin:1.6rem 0 0}
-.comm-details>summary{cursor:pointer;list-style:none;display:flex;flex-wrap:wrap;
-  align-items:baseline;gap:.5rem;background:#f2ede2;border:1px solid #e3dccb;
-  border-radius:10px;padding:.7rem 1rem;font-weight:700;color:#4a4335}
-.comm-details>summary::-webkit-details-marker{display:none}
-.comm-details>summary .signe{color:#8a6300;font-weight:800}
-.comm-details>summary .indice{margin-left:auto;font-size:.75rem;font-weight:600;color:#9a917f}
-.comm-details>summary .indice::before{content:"▸ "}
-.comm-details[open]>summary .indice::before{content:"▾ "}
-.comm-details[open]>summary{border-radius:10px 10px 0 0}
-section.commentaire{background:#f2ede2;border:1px solid #e3dccb;
-  border-radius:0 0 10px 10px;padding:1rem 1.2rem}
-section.commentaire h3{font-size:.85rem;text-transform:uppercase;
+/* Fin du commentaire, coulée dans la page (R839 : sans onglet). */
+.comm-fin{margin:1.6rem 0 0;display:grid;gap:1rem}
+.comm-fin h3{font-size:.85rem;text-transform:uppercase;
   letter-spacing:.05em;color:#7a7261;margin:.2rem 0 .5rem}
+.comm-retenir{background:#f2ede2;border:1px solid #e3dccb;border-radius:10px;
+  padding:1rem 1.2rem}
 .comm-points{list-style:none;margin:0;padding:0}
 .comm-points li{display:flex;gap:.5rem;align-items:baseline;margin:.3rem 0}
 .comm-points li::before{content:"✓";color:var(--olive-f,#5b6a2c);font-weight:800;flex:none}
@@ -174,24 +166,17 @@ section.commentaire h3{font-size:.85rem;text-transform:uppercase;
 .comm-v-ar{white-space:nowrap}
 .comm-avert{background:#fbeaea;border:1px solid #ecc8c8;border-radius:8px;
   padding:.6rem .8rem;font-size:.92rem}
-.comm-sig{color:#9a917f;font-size:.78rem;border-top:1px dashed #e3dccb;
-  padding-top:.5rem;margin:.8rem 0 0}
 @media (max-width:640px){
   .comm-vocab{display:block;overflow-x:auto}
 }
 </style>
-<section class="commentaire" id="commentaire" aria-label="Commentaire pédagogique">
-<details class="comm-details">
-<summary><span class="signe" aria-hidden="true">✧</span> Commentaire pédagogique <span class="comm-ar" dir="rtl" lang="ar">شرح الدرس</span><span class="indice">essentiel · à retenir · notes · vocabulaire</span></summary>
-<aside class="essentiel-comm"><span class="puce" aria-hidden="true">✦</span><div class="texte"><strong>L’essentiel</strong><p>Ce hadith inaugural fait deux choses distinctes, que la leçon sépare en deux volets : juger l’acte à l’intention, puis déterminer l’acte par l’intention. Le commentaire suit ce double fil au lieu de dissoudre le hadith dans « l’importance de la sincérité » en général.</p></div><span class="compte">3 notes ancrées</span></aside>
+<div class="comm-fin" id="commentaire">
 <div class="comm-retenir"><h3>À retenir — 5 points</h3>
 <ul class="comm-points"><li><span>Deux clauses, deux fonctions : « les actes ne valent que par les intentions » juge la valeur ; « et il n’est à chacun que ce qu’il a eu en vue » impose la détermination (la prière rattrapée doit viser le ẓuhr, l-ʿaṣr ou autre).</span></li><li><span>Discriminatoires habitude/adoration : la mosquée pour le repos ou l’iʿtikāf ; le travail pour le ménage ou l’adoration ; la nourriture pour la force ou pour suivre l’exemple prophétique ; et discrimination des degrés (quatre rakaʿas pour le ẓuhr ou comme sunna).</span></li><li><span>Ikhlāṣ : l’acte pur accepté « fût-il peu » ; la parade (riyāʾ) ou la teinte de shirk rejetée « fût-il abondant ».</span></li><li><span>Cause de descente de l’exemple de l’émigration : « l’émigrant d’Umm Qays », al-Muʿjam al-kabīr d’aṭ-Ṭabarānī.</span></li><li><span>Rang du hadith : « un tiers du savoir » (l’imam Aḥmad, ash-Shāfiʿī) et la règle d’ibn Mahdī — d’où l’ouverture des Quarante par lui.</span></li></ul></div>
-<h3>Vocabulaire du commentaire</h3>
+<h3>Vocabulaire</h3>
 <table class="comm-vocab"><tbody><tr><td class="comm-v-ar" dir="rtl" lang="ar">النِّيَّة</td><td class="comm-v-tr">an-niyya</td><td class="comm-v-fr">l’intention — « le dessein (qaṣd) et la résolution (ʿazm) » selon le glossaire de la leçon</td></tr><tr><td class="comm-v-ar" dir="rtl" lang="ar">الإِخْلَاص</td><td class="comm-v-tr">al-ikhlāṣ</td><td class="comm-v-fr">la sincérité — l’acte pur pour Allah et conforme à la direction prophétique</td></tr><tr><td class="comm-v-ar" dir="rtl" lang="ar">الرِّيَاء</td><td class="comm-v-tr">ar-riyāʾ</td><td class="comm-v-fr">la parade aux gens — elle rejette l’acte « fût-il abondant »</td></tr><tr><td class="comm-v-ar" dir="rtl" lang="ar">مُهَاجِرُ أُمِّ قَيْس</td><td class="comm-v-tr">muhājir Umm Qays</td><td class="comm-v-fr">« l’émigrant d’Umm Qays » — la cause de descente de l’exemple de l’émigration</td></tr></tbody></table>
 <p class="comm-avert">Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi.</p>
-<p class="comm-sig">Commentaire pédagogique du site — rédaction IA-2, tour C1 (10/12/2026) — refonte organique <span class="comm-ar" dir="rtl" lang="ar">شرح الدرس</span></p>
-</details>
-</section>
+</div>
 <script>
 /* Notes pédagogiques en marge : ouvertes par défaut sur grand écran (le ✦
    les replie), empilées sans collision — pliables sur tous les écrans. */
