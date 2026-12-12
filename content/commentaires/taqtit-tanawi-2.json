@@ -10,11 +10,11 @@
           "note": "Le livre en fait un double registre puis un arbre récapitulatif : les méthodes se partagent entre ce qui tient du rapprochement et ce qui donne la vérification et la certitude — la leçon enseigne à classer chaque méthode avant de la calculer."
         },
         {
-          "cible": "La source — ʿUmdat ahl ath-thabt fī ʿilm al-awqāt wa-samt al-bayt",
+          "cible": "<p>Le livre ouvre son commentaire par deux gloses de mots de la <em>manẓūma</em>",
           "note": "La manẓūma didactique de l’astronome Muḥammad al-ʿIlmī, glossée par son propre commentaire Ḥall al-ʿuqda : l’auteur commente lui-même son poème — la structure source + charḥ propre guide toute la série."
         },
         {
-          "cible": "La préparation finale — les questions annoncées",
+          "cible": "l’opération d’extraction de racine dans les travaux de calcul liés aux tables logarithmiques",
           "note": "L’iʿdād répète son bandeau : les étapes de l’extraction de racine dans les travaux de calcul liés aux tables logarithmiques, ce à quoi multiplication et division aboutissent dans le calcul du logarithme — les deux questions dessinent la leçon 2."
         }
       ],
@@ -102,7 +102,7 @@
           "note": "La leçon couvre les deux voies : du qaws au sinus, du sinus au qaws — la réciproque de la table double son usage pour les calculs d’horaires."
         },
         {
-          "cible": "La préparation — l’ombre (tangente)",
+          "cible": "règle :</strong> « Si tu veux extraire le <em>qaws</em> inconnu du jayb mabsūṭ",
           "note": "L’iʿdād annonce : la définition de l’ombre directe (ẓill mabsūṭ) et inversée (mankūs), la règle de leur extraction à partir du qaws, la réciproque — la série trigonométrique s’enchîne par ses propres questions."
         }
       ],
@@ -140,11 +140,11 @@
       "resume": "Le bloc d’activités des leçons 1 à 6 : hors de la manẓūma, trois activités — lecture, tables et atelier du cercle aux points هـ et ي — qui consolident l’arithmétique des logarithmes et la trigonométrie posées.",
       "notes": [
         {
-          "cible": "Le slot hors manẓūma — « ce septième slot n’est pas un chapitre »",
+          "cible": "Activités de valorisation et de consolidation des acquis",
           "note": "La leçon l’annonce elle-même : ce slot n’est pas un chapitre de la manẓūma ʿUmdat ahl ath-thabt — c’est le bloc pédagogique du manuel scolaire — la structure du livre scolaire et celle de la source sont distinguées."
         },
         {
-          "cible": "L’atelier du cercle — les points هـ et ي",
+          "cible": "point <span dir=\"rtl\" lang=\"ar\">هـ</span> est posé sur la circonférence dans le quart supérieur",
           "note": "L’atelier pose le cercle au diamètre horizontal ب-د, un point هـ sur la circonférence dans le quart supérieur droit, le rayon طهـ prolongé au-delà du centre jusqu’au point ي dans le quart inférieur gauche : la figure enseigne la lecture géométrique des sinus et des ombres."
         },
         {
@@ -179,6 +179,98 @@
         "Le degré du soleil se lit par mois dans le tableau des mois agricoles.",
         "La variante أسموسها/أسماءها consignée, non corrigée.",
         "Du degré à l’équinoxe vers la déclinaison partielle : le chaînon suivant annoncé."
+      ]
+    },
+    "pdf-mut23h30-508": {
+      "auteur": "IA-1, tour R838 (12/12/2026)",
+      "resume": "La neuvième leçon transforme la donnée préparée en leçon 8 en grandeur céleste : le sinus de la plus grande déclinaison, multiplié par le sinus de la distance du degré à l’équinoxe le plus proche, rend la déclinaison partielle du jour ; puis le manuel dote l’élève du lieu — latitude, longitude, et les trois tableaux de soixante-treize villes du calendrier hégirien marocain.",
+      "points": [
+        "Le mayl se partage en deux étages : déclinaison première et seconde ; la première se repartage en partielle (celle du jour) et totale — classer les divisions du terme avant d’appliquer la formule.",
+        "La règle chantée par deux vers : valeur sinus du mayl aʿẓam × valeur sinus de la distance du degré, retranchement du rayon des tables, retour à l’arc.",
+        "Le modèle de Rabat au 15 fibrayir : 12°51′ sudique — la donnée exacte que les leçons d’horaires réutilisent.",
+        "Latitude (ʿarḍ) et longitude (ṭūl) définies, figurées, puis consignées pour soixante-treize villes : savoir où est le lieu est la seconde condition de tout calcul d’heure."
+      ],
+      "notes": [
+        {
+          "cible": "objectifs",
+          "note": "Les trois objectifs dessinent l’architecture de la leçon : reconnaître le mayl et ses divisions (le vocabulaire), s’entraîner sur la règle d’extraction du mayl partiel (la technique), distinguer cercles de latitude et lignes de longitude (le lieu). L’élève doit apprendre à ne pas confondre les étages du terme — première contre seconde, partielle contre totale — avant de manipuler la formule : la division du concept précède la division du travail."
+        },
+        {
+          "cible": "analyse",
+          "note": "La règle ne calcule pas un angle directement : elle travaille en valeurs sinus, multiplie, puis retranche le rayon des tables et revient à l’arc — c’est le mode logarithmique préparé depuis la leçon 2. Le retour à l’arc exige de choisir le bon quadrant selon la distance à l’équinoxe : c’est là que la leçon 8 (distance du degré à l’équinoxe le plus proche) rend le calcul sûr. L’application à Rabat fixe la donnée du dossier filé : 12°51′ sudique au 15 fibrayir."
+        },
+        {
+          "cible": "istithmar",
+          "note": "L’exploitation ouvre sur la citation d’Ibn Khaldūn sur la place de cette science dans les métiers, puis donne un tableau où deux degrés sont choisis et deux colonnes laissées vides — dont le 19°06′ du Cancer : l’élève rejoue la règle complète (sinus du mayl aʿẓam × sinus de la distance, retranchement du rayon, retour à l’arc) sur un degré qu’on n’a pas travaillé pour lui. La formule n’est possédée que si elle produit une valeur nouvelle."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "ar": "الميل",
+          "translit": "al-mayl",
+          "fr": "l’inclinaison, la déclinaison du soleil d’avec l’équateur"
+        },
+        {
+          "ar": "الميل الجزئي",
+          "translit": "al-mayl al-ǧuzʾī",
+          "fr": "la déclinaison partielle du jour visé"
+        },
+        {
+          "ar": "عرض البلد",
+          "translit": "ʿarḍ al-balad",
+          "fr": "la latitude du lieu"
+        },
+        {
+          "ar": "طول البلد",
+          "translit": "ṭūl al-balad",
+          "fr": "la longitude du lieu"
+        }
+      ]
+    },
+    "pdf-mut23h30-509": {
+      "auteur": "IA-1, tour R838 (12/12/2026)",
+      "resume": "La dixième leçon tire du couple déclinaison-latitude les deux premières grandeurs de hauteur : la ġāya, l’arc culminant de l’astre au « foie du ciel », et l’aṣl muṭlaq, la verticale posée sur elle — par l’addition tabulaire des complétements : valeur sinus du tamām de la déclinaison sommée à la valeur sinus du tamām de la latitude.",
+      "points": [
+        "La ġāya : la hauteur extrême de l’astre au passage du méridien — trois états selon l’accord ou la contrariété de l’inclinaison et de la latitude.",
+        "La branche de contrariété travaillée chez Rabat : complétement de la latitude − déclinaison partielle (55°59′ − 12°51′ = 43°08′).",
+        "L’aṣl muṭlaq : la ligne verticale dressée sur la ġāya — chez Rabat, 48°29′09″ en unités sexagésimales du rayon soixante.",
+        "La règle du vers est une addition de valeurs sinus dans les tables — le pendant additif de la multiplication de la leçon 9."
+      ],
+      "notes": [
+        {
+          "cible": "glossaire",
+          "note": "Les gloses du vers définissent جَيْبِ تَمَامِ المِيْلِ — la valeur sinus du complétement de la déclinaison partielle — avant tout usage : l’ordre du vers (l’aṣl muṭlaq d’abord, la ġāya ensuite dans le titre) inverse l’ordre du concept, où la ġāya se définit et se figure la première. L’élève apprend que le poème donne la règle opératoire, l’analyse remet chaque grandeur à sa définition — les deux lectures ne se remplacent pas."
+        },
+        {
+          "cible": "analyse",
+          "note": "Les trois états de la ġāya dépendent du rapport entre l’inclinaison du soleil et la latitude du lieu : quand elles concordent, la ġāya est la somme ; quand elles contrarient (latitude nordique, déclinaison sudique comme chez Rabat), elle est la différence — le complétement de la latitude diminué de l’inclinaison partielle (55°59′ − 12°51′ = 43°08′). Classer le cas avant de calculer : la même formule ne vaut pas pour les deux branches."
+        },
+        {
+          "cible": "istithmar",
+          "note": "L’exploitation cite al-ʿIlmī lui-même, puis rejoue la branche de contrariété sur un autre modèle (54°24′ − 19°56′ = 34°28′) et refait l’aṣl muṭlaq par la somme des complétements : l’élève répète la chaîne complète — état, ġāya, verticale — sur un second lieu, celle-là même qu’il rendra dans le dossier de la tâche filée depuis la leçon 8."
+        }
+      ],
+      "vocabulaire": [
+        {
+          "ar": "الغاية",
+          "translit": "al-ġāya",
+          "fr": "l’apogée : la hauteur extrême de l’astre au méridien"
+        },
+        {
+          "ar": "الأصل المطلق",
+          "translit": "al-aṣl al-muṭlaq",
+          "fr": "l’origine absolue : la verticale posée sur la ġāya"
+        },
+        {
+          "ar": "كبد السماء",
+          "translit": "kibd as-samāʾ",
+          "fr": "le « foie du ciel » : le point de culmination du méridien"
+        },
+        {
+          "ar": "تمام الميل",
+          "translit": "tamām al-mayl",
+          "fr": "le complétement de la déclinaison (jusqu’à 90°)"
+        }
       ]
     }
   }
