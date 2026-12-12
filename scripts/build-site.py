@@ -1399,8 +1399,8 @@ def ancrer_notes(html_fr, comm):
 
 
 CSS_COMM = """<style>
-/* — Commentaire pédagogique : bandeau, notes ancrées (motif Tufte),
-     cartes typées au padding uniforme, bloc de fin pliable. — */
+/* — Bandeau « L'essentiel », notes ancrées (motif Tufte),
+     cartes typées au padding uniforme, fin coulée sans onglet. — */
 .essentiel-comm{display:flex;flex-wrap:wrap;gap:.7rem;align-items:flex-start;
   background:linear-gradient(135deg,#eef1e4,#fbfaf4);border:1px solid #cdd8b6;
   border-left:5px solid var(--olive-f,#5b6a2c);border-radius:10px;
@@ -1446,21 +1446,12 @@ CSS_COMM = """<style>
     left:calc(100% + 1.2rem);width:calc(21rem - 2.4rem);
     font-size:.84rem;line-height:1.55}
 }
-/* Bloc de fin pliable */
-.comm-details{margin:1.6rem 0 0}
-.comm-details>summary{cursor:pointer;list-style:none;display:flex;flex-wrap:wrap;
-  align-items:baseline;gap:.5rem;background:#f2ede2;border:1px solid #e3dccb;
-  border-radius:10px;padding:.7rem 1rem;font-weight:700;color:#4a4335}
-.comm-details>summary::-webkit-details-marker{display:none}
-.comm-details>summary .signe{color:#8a6300;font-weight:800}
-.comm-details>summary .indice{margin-left:auto;font-size:.75rem;font-weight:600;color:#9a917f}
-.comm-details>summary .indice::before{content:"▸ "}
-.comm-details[open]>summary .indice::before{content:"▾ "}
-.comm-details[open]>summary{border-radius:10px 10px 0 0}
-section.commentaire{background:#f2ede2;border:1px solid #e3dccb;
-  border-radius:0 0 10px 10px;padding:1rem 1.2rem}
-section.commentaire h3{font-size:.85rem;text-transform:uppercase;
+/* Fin du commentaire, coulée dans la page (R839 : sans onglet). */
+.comm-fin{margin:1.6rem 0 0;display:grid;gap:1rem}
+.comm-fin h3{font-size:.85rem;text-transform:uppercase;
   letter-spacing:.05em;color:#7a7261;margin:.2rem 0 .5rem}
+.comm-retenir{background:#f2ede2;border:1px solid #e3dccb;border-radius:10px;
+  padding:1rem 1.2rem}
 .comm-points{list-style:none;margin:0;padding:0}
 .comm-points li{display:flex;gap:.5rem;align-items:baseline;margin:.3rem 0}
 .comm-points li::before{content:"✓";color:var(--olive-f,#5b6a2c);font-weight:800;flex:none}
@@ -1471,8 +1462,6 @@ section.commentaire h3{font-size:.85rem;text-transform:uppercase;
 .comm-v-ar{white-space:nowrap}
 .comm-avert{background:#fbeaea;border:1px solid #ecc8c8;border-radius:8px;
   padding:.6rem .8rem;font-size:.92rem}
-.comm-sig{color:#9a917f;font-size:.78rem;border-top:1px dashed #e3dccb;
-  padding-top:.5rem;margin:.8rem 0 0}
 @media (max-width:640px){
   .comm-vocab{display:block;overflow-x:auto}
 }
@@ -1495,11 +1484,11 @@ def bandeau_essentiel_html(comm, n_notes, n_ancrees):
             f'<p>{enrober_fdqa(balise_ar(esc(resume)))}</p></div>{badge}</aside>')
 
 
-def section_commentaire_html(comm, notes_libres=(), bandeau_html=''):
-    """Bloc de fin du commentaire pédagogique : à retenir (checklist),
-    notes restées sans ancre (cartes libres), explication, vocabulaire et
-    avertissement — le bandeau « L’essentiel » vit DANS le bloc pliable,
-    replié par défaut sur toutes les pages."""
+def section_commentaire_html(comm, notes_libres=()):
+    """Fin du commentaire, coulée avec la page (R839 : plus aucun onglet
+    ni bloc repliable) : à retenir (checklist), notes restées sans ancre
+    (cartes libres), explication, vocabulaire et avertissement — chaque
+    part se présente comme une section ordinaire de la leçon."""
     if not comm:
         return ''
     parties = []
@@ -1529,32 +1518,18 @@ def section_commentaire_html(comm, notes_libres=(), bandeau_html=''):
             f'<td class="comm-v-tr">{enrober_fdqa(esc(str(v.get("translit") or "")))}</td>'
             f'<td class="comm-v-fr">{enrober_fdqa(balise_ar(esc(str(v.get("fr") or ""))))}</td></tr>'
             for v in vocab)
-        parties.append('<h3>Vocabulaire du commentaire</h3>\n'
+        parties.append('<h3>Vocabulaire</h3>\n'
                        f'<table class="comm-vocab"><tbody>{lignes}</tbody></table>')
     avert = str(comm.get('avertissement') or '').strip()
     if avert:
         parties.append(f'<p class="comm-avert">{enrober_fdqa(balise_ar(esc(avert)))}</p>')
     if not parties:
         return ''
-    auteur = str(comm.get('auteur') or '').strip()
-    suite = f' — rédaction {esc(auteur)}' if auteur else ''
-    parties.append(f'<p class="comm-sig">Commentaire pédagogique du site{suite} '
-                   f'<span class="comm-ar" dir="rtl" lang="ar">شرح الدرس</span></p>')
-    # Pliable sans réécriture : <details> autour du contenu existant.
-    # R836 : REPLIER PARTOUT — aucune section de commentaire déployée
-    # d'office dans le cours, quel que soit le mode ou la présence d'un
-    # résumé ; le sommaire du bloc annonce ce qu'il contient.
-    ouvert = ''
-    return (CSS_COMM + '\n'
-            '<section class="commentaire" id="commentaire" '
-            'aria-label="Commentaire pédagogique">\n'
-            '<details class="comm-details"' + ouvert + '>\n'
-            '<summary><span class="signe" aria-hidden="true">✧</span> '
-            'Commentaire pédagogique '
-            '<span class="comm-ar" dir="rtl" lang="ar">شرح الدرس</span>'
-            '<span class="indice">essentiel · à retenir · notes · vocabulaire</span></summary>\n'
-            + (bandeau_html + '\n' if bandeau_html else '')
-            + '\n'.join(parties) + '\n</details>\n</section>')
+    # R839 : fin du commentaire coulée dans la page — aucun onglet, aucun
+    # bloc repliable, aucune étiquette « Commentaire pédagogique » ; les
+    # parts se lisent comme la suite naturelle de la leçon.
+    return (CSS_COMM + '\n<div class="comm-fin" id="commentaire">\n'
+            + '\n'.join(parties) + '\n</div>')
 
 
 SCRIPT_NOTES_MARGE = """<script>
@@ -1616,8 +1591,10 @@ def contenu_avec_commentaire(html_fr, comm):
         n_ancrees = len(notes) - len(restantes)
         libres = [(n_ancrees + i + 1, n) for i, n in enumerate(restantes)]
     bandeau = bandeau_essentiel_html(comm, len(notes), n_ancrees)
-    html_final = html_marque
-    bloc = section_commentaire_html(comm, libres, bandeau_html=bandeau)
+    # R839 : plus aucun onglet — le bandeau « L'essentiel » s'installe au-
+    # dessus du texte ; la fin du commentaire coule avec la page.
+    html_final = (bandeau + '\n' if bandeau else '') + html_marque
+    bloc = section_commentaire_html(comm, libres)
     if bloc and n_ancrees:
         bloc += '\n' + SCRIPT_NOTES_MARGE
     return html_final, bloc, bool(n_ancrees)
