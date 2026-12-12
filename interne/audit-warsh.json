@@ -132,6 +132,94 @@
   "categorie": "hors"
  },
  {
+  "livre": "rasm-wa-dabt-6ep",
+  "docId": "pdf-mut23h3a-660",
+  "champ": "html",
+  "citation": "فَقَدْ سَأَلُوا مُوسَى",
+  "sim_w": 1.0,
+  "sourate_w": 4,
+  "sim_h": 1.0,
+  "sourate_h": 4,
+  "categorie": "conforme"
+ },
+ {
+  "livre": "rasm-wa-dabt-6ep",
+  "docId": "pdf-mut23h3a-664",
+  "champ": "html",
+  "citation": "الْكِتَابُ",
+  "sim_w": 0.27,
+  "sourate_w": 13,
+  "sim_h": 1.0,
+  "sourate_h": 2,
+  "categorie": "a_convertir"
+ },
+ {
+  "livre": "rasm-wa-dabt-6ep",
+  "docId": "pdf-mut23h3a-664",
+  "champ": "html",
+  "citation": "اهْبِطُوا",
+  "sim_w": 1.0,
+  "sourate_w": 2,
+  "sim_h": 1.0,
+  "sourate_h": 2,
+  "categorie": "conforme"
+ },
+ {
+  "livre": "rasm-wa-dabt-6ep",
+  "docId": "pdf-mut23h3a-666",
+  "champ": "html",
+  "citation": "اهْبِطُوا",
+  "sim_w": 1.0,
+  "sourate_w": 2,
+  "sim_h": 1.0,
+  "sourate_h": 2,
+  "categorie": "conforme"
+ },
+ {
+  "livre": "rasm-wa-dabt-6ep",
+  "docId": "pdf-mut23h3a-666",
+  "champ": "html",
+  "citation": "اتَّقُوا اللَّهَ",
+  "sim_w": 1.0,
+  "sourate_w": 2,
+  "sim_h": 1.0,
+  "sourate_h": 2,
+  "categorie": "conforme"
+ },
+ {
+  "livre": "rasm-wa-dabt-6ep",
+  "docId": "pdf-mut23h3a-666",
+  "champ": "html",
+  "citation": "انْتَهُوا",
+  "sim_w": 1.0,
+  "sourate_w": 8,
+  "sim_h": 1.0,
+  "sourate_h": 8,
+  "categorie": "conforme"
+ },
+ {
+  "livre": "rasm-wa-dabt-6ep",
+  "docId": "pdf-mut23h3a-671",
+  "champ": "html",
+  "citation": "وَمَا آتَاكُمُ الرَّسُولُ",
+  "sim_w": 0.471,
+  "sourate_w": 59,
+  "sim_h": 0.471,
+  "sourate_h": 59,
+  "categorie": "hors"
+ },
+ {
+  "livre": "rasm-wa-dabt-6ep",
+  "docId": "pdf-mut23h3a-673",
+  "champ": "html",
+  "citation": "ابن السبيل",
+  "sim_w": 1.0,
+  "sourate_w": 2,
+  "sim_h": 1.0,
+  "sourate_h": 2,
+  "categorie": "conforme"
+ },
+ {
   "livre": "tafsir-3es",
   "docId": "pdf-mut23h36-602",
   "champ": "html",
@@ -1966,6 +2054,17 @@
   "sourate_w": 4,
   "sim_h": 1.0,
   "sourate_h": 4,
+  "categorie": "conforme"
+ },
+ {
+  "livre": "usul-qiyam-4ep",
+  "docId": "pdf-mut23h2o-40",
+  "champ": "html",
+  "citation": "وَقُولُوا لِلنَّاسِ حُسْنًا",
+  "sim_w": 1.0,
+  "sourate_w": 2,
+  "sim_h": 1.0,
+  "sourate_h": 2,
   "categorie": "conforme"
  }
 ]

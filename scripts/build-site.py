@@ -1117,8 +1117,31 @@ def balise_ar(t):
     motif = (r'([\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFDFA\uFE70-\uFEFF]'
              r'[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFDFA\uFE70-\uFEFF'
              r'\u0640\u064B-\u065F\u0670\u06D6-\u06ED\u060C\u061B\u061F\s]*'
-             r'[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFDFA\uFE70-\uFEFF])')
+             r'[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFDFA\uFE70-\uFEFF]'
+             r'|[\uFDFA])')
     return re.sub(motif, lambda m: '<span dir="rtl" lang="ar">' + m.group(0) + '</span>', t)
+
+
+def enrober_fdqa(html):
+    """Enrobe les ﷺ nus (hors de toute balise RTL existante) dans un span
+    RTL — au rendu seulement : dans le flux français, la ligature tombe
+    sinon dans la police latine (taille et baseline faussées). Le htmlFr
+    des sources n'est jamais altéré."""
+    if '\ufdfa' not in html:
+        return html
+    morceaux, dernier, n = [], 0, 0
+    for m in re.finditer('\ufdfa', html):
+        p = html.rfind('<span dir="rtl"', 0, m.start())
+        if p != -1 and html.find('</span>', p, m.start()) == -1:
+            continue                    # déjà sous balise RTL
+        morceaux.append(html[dernier:m.start()])
+        morceaux.append('<span dir="rtl" lang="ar">\ufdfa</span>')
+        dernier = m.end()
+        n += 1
+    if not n:
+        return html
+    morceaux.append(html[dernier:])
+    return ''.join(morceaux)
 
 
 def texte_commentaire_index(comm):
@@ -1343,6 +1366,87 @@ def ancrer_notes(html_fr, comm):
     return ''.join(morceaux), restantes
 
 
+CSS_COMM = """<style>
+/* — Commentaire pédagogique : bandeau, notes ancrées (motif Tufte),
+     cartes typées au padding uniforme, bloc de fin pliable. — */
+.essentiel-comm{display:flex;flex-wrap:wrap;gap:.7rem;align-items:flex-start;
+  background:linear-gradient(135deg,#eef1e4,#fbfaf4);border:1px solid #cdd8b6;
+  border-left:5px solid var(--olive-f,#5b6a2c);border-radius:10px;
+  padding:.85rem 1rem;margin:1rem 0}
+.essentiel-comm .puce{font-size:1.25rem;line-height:1;color:var(--olive-f,#5b6a2c)}
+.essentiel-comm .texte{flex:1 1 24ch;min-width:0}
+.essentiel-comm .texte strong{color:var(--olive-f,#5b6a2c)}
+.essentiel-comm .texte p{margin:.15rem 0;font-size:.97rem}
+.essentiel-comm .compte{font-size:.76rem;font-weight:700;color:var(--olive-f,#5b6a2c);
+  background:#fff;border:1px solid #cdd8b6;border-radius:999px;
+  padding:.15rem .7rem;white-space:nowrap}
+.ancre-comm{white-space:nowrap}
+.ancre-comm>input{position:absolute;opacity:0;pointer-events:none}
+.ancre-comm .num{display:inline-flex;align-items:center;justify-content:center;
+  min-width:1.15em;height:1.15em;margin:0 .15em;border-radius:50%;
+  background:#f7edd4;color:#8a6300;border:1px solid #d8b96a;
+  font-size:.72em;font-weight:800;vertical-align:super;cursor:pointer}
+.ancre-comm>input:checked~.num{background:#8a6300;color:#fff}
+.ancre-comm>input:focus-visible~.num{outline:2px solid #8a6300;outline-offset:2px}
+.ancre-comm .note{display:none;white-space:normal}
+/* Carte de note : même padding sur les quatre côtés, quel que soit le type. */
+.carte-note{display:block;background:#fff;border:1px solid #e3dccb;border-radius:10px;
+  padding:.8rem .95rem;box-shadow:0 1px 3px rgba(60,50,30,.08)}
+.carte-note .type{font-size:.72rem;font-weight:800;letter-spacing:.03em;
+  display:inline-flex;align-items:center;gap:.3rem;padding:.18rem .6rem;
+  border-radius:999px;margin:0 0 .5rem}
+.carte-note .num-note{font-size:.72rem;font-weight:800;color:#9a917f;margin-right:.4rem}
+.t-def{background:#e7ebf3;color:#3f4d6b}
+.t-regle{background:#eef1e4;color:#5b6a2c}
+.t-debat{background:#f7e6dd;color:#9c4523}
+.t-attention{background:#fbeaea;color:#a33333}
+.t-methode{background:#eef4ee;color:#3f7a46}
+.t-langue{background:#f7edd4;color:#8a6300}
+.carte-note .note-txt{display:block}
+@media (max-width:1059px){
+  .ancre-comm>input:checked~.note{display:block;margin:.5rem 0}
+  .ancre-comm>input:checked~.note .carte-note{border-left:4px solid #8a6300}
+}
+@media (min-width:1060px){
+  article.avec-notes{padding-right:21rem}
+  article.avec-notes :is(p,h1,h2,h3,h4,h5,h6,li,blockquote){position:relative}
+  .ancre-comm>input:checked~.note{display:block;position:absolute;z-index:2;
+    left:calc(100% + 1.2rem);width:calc(21rem - 2.4rem);
+    font-size:.84rem;line-height:1.55}
+}
+/* Bloc de fin pliable */
+.comm-details{margin:1.6rem 0 0}
+.comm-details>summary{cursor:pointer;list-style:none;display:flex;flex-wrap:wrap;
+  align-items:baseline;gap:.5rem;background:#f2ede2;border:1px solid #e3dccb;
+  border-radius:10px;padding:.7rem 1rem;font-weight:700;color:#4a4335}
+.comm-details>summary::-webkit-details-marker{display:none}
+.comm-details>summary .signe{color:#8a6300;font-weight:800}
+.comm-details>summary .indice{margin-left:auto;font-size:.75rem;font-weight:600;color:#9a917f}
+.comm-details>summary .indice::before{content:"▸ "}
+.comm-details[open]>summary .indice::before{content:"▾ "}
+.comm-details[open]>summary{border-radius:10px 10px 0 0}
+section.commentaire{background:#f2ede2;border:1px solid #e3dccb;
+  border-radius:0 0 10px 10px;padding:1rem 1.2rem}
+section.commentaire h3{font-size:.85rem;text-transform:uppercase;
+  letter-spacing:.05em;color:#7a7261;margin:.2rem 0 .5rem}
+.comm-points{list-style:none;margin:0;padding:0}
+.comm-points li{display:flex;gap:.5rem;align-items:baseline;margin:.3rem 0}
+.comm-points li::before{content:"✓";color:var(--olive-f,#5b6a2c);font-weight:800;flex:none}
+.comm-notes-libres{display:grid;gap:.6rem;margin:.8rem 0}
+.comm-explication p{margin:.4rem 0}
+.comm-vocab{width:100%;border-collapse:collapse;font-size:.92rem;margin:.4rem 0}
+.comm-vocab td{border-top:1px dashed #e3dccb;padding:.4rem .5rem;vertical-align:top}
+.comm-v-ar{white-space:nowrap}
+.comm-avert{background:#fbeaea;border:1px solid #ecc8c8;border-radius:8px;
+  padding:.6rem .8rem;font-size:.92rem}
+.comm-sig{color:#9a917f;font-size:.78rem;border-top:1px dashed #e3dccb;
+  padding-top:.5rem;margin:.8rem 0 0}
+@media (max-width:640px){
+  .comm-vocab{display:block;overflow-x:auto}
+}
+</style>"""
+
+
 def bandeau_essentiel_html(comm, n_notes, n_ancrees):
     """Bandeau « L’essentiel » posé au-dessus du texte de la leçon."""
     resume = str(comm.get('resume') or '').strip()
@@ -1403,8 +1507,20 @@ def section_commentaire_html(comm, notes_libres=()):
     suite = f' — rédaction {esc(auteur)}' if auteur else ''
     parties.append(f'<p class="comm-sig">Commentaire pédagogique du site{suite} '
                    f'<span class="comm-ar" dir="rtl" lang="ar">شرح الدرس</span></p>')
-    return ('<section class="commentaire" id="commentaire" '
-            'aria-label="Commentaire pédagogique">\n' + '\n'.join(parties) + '\n</section>')
+    # Pliable sans réécriture : <details> autour du contenu existant ; ouvert
+    # d'office quand le commentaire REMPLACE la leçon (mode « commentaire »)
+    # ou quand il n'y a pas de bandeau « L'essentiel » (pas de résumé).
+    ouvert = ' open' if (MODE_COMM == 'commentaire'
+                         or not str(comm.get('resume') or '').strip()) else ''
+    return (CSS_COMM + '\n'
+            '<section class="commentaire" id="commentaire" '
+            'aria-label="Commentaire pédagogique">\n'
+            '<details class="comm-details"' + ouvert + '>\n'
+            '<summary><span class="signe" aria-hidden="true">✧</span> '
+            'Commentaire pédagogique '
+            '<span class="comm-ar" dir="rtl" lang="ar">شرح الدرس</span>'
+            '<span class="indice">à retenir, notes libres, vocabulaire</span></summary>\n'
+            + '\n'.join(parties) + '\n</details>\n</section>')
 
 
 SCRIPT_NOTES_MARGE = """<script>
@@ -1625,7 +1741,7 @@ def carte_livre(b, href):
     return f"""<span class="carte-cadre" data-sujet="{esc(b.get('sujetId') or '')}"><a class="carte {classe}" href="{href}">
 <span class="puces"><span class="chip chip-sujet">{esc(b['sujetFr'])}</span></span>
 <span class="t-ar" dir="rtl" lang="ar">{esc(b['titleAr'])}</span>
-<span class="t-fr">{esc(b['titleFr'])}</span>
+<span class="t-fr">{enrober_fdqa(esc(b['titleFr']))}</span>
 <span class="carte-pied"><span class="compte">{n_ok} / {n_total} leçons transcrites</span>
 <span class="mini-barre" aria-hidden="true"><span style="width:{pct}%"></span></span></span>
 </a></span>"""
@@ -1890,7 +2006,7 @@ def section_savante_html(livres, n_sav_docs, n_docs, n_attente, n_total, n_ok):
                      f'pour l’instant">{rest} leçons à transcrire</span>'
                      if rest else '')
         lignes.append(
-            f'<li class="{classe}"><a class="sav-livre" href="livres/{esc(b["slug"])}/">{esc(b["titleFr"])}</a>'
+            f'<li class="{classe}"><a class="sav-livre" href="livres/{esc(b["slug"])}/">{enrober_fdqa(esc(b["titleFr"]))}</a>'
             f'<span class="sav-ar" dir="rtl" lang="ar">{esc(b["titleAr"])}</span>'
             f'<span class="mini-barre barre-sav" aria-hidden="true"><span style="width:{pct}%"></span></span>'
             f'<span class="sav-chips">{puce}{chip_att}{chip_rest}</span></li>')
@@ -1974,7 +2090,7 @@ def html_liste_lecons(livre):
     if livre['intro']:
         it = livre['intro']
         ar = f'<span class="t-ar" dir="rtl" lang="ar">{esc(it["titreAr"])}</span>' if it['titreAr'] else ''
-        lib = f'<span class="libelles">{ar}<span class="t-fr">{esc(it["titreFr"])}</span></span>'
+        lib = f'<span class="libelles">{ar}<span class="t-fr">{enrober_fdqa(esc(it["titreFr"]))}</span></span>'
         puce_intro = (f'<span class="puce-trad sav" title="Traduction savante — rédigée à la main '
                       f'ou traduite puis relue et validée">✦ savante</span>'
                       if it.get('savante') and it.get('htmlFr') else '')
@@ -1984,7 +2100,7 @@ def html_liste_lecons(livre):
     for l in livre['lecons']:
         badge = f'<span class="badge" aria-hidden="true">{l["num"]}</span>'
         ar = f'<span class="t-ar" dir="rtl" lang="ar">{esc(l["titleAr"])}</span>' if l['titleAr'] else ''
-        fr = f'<span class="t-fr">{esc(l["titleFr"])}</span>' if l['titleFr'] else ''
+        fr = f'<span class="t-fr">{enrober_fdqa(esc(l["titleFr"]))}</span>' if l['titleFr'] else ''
         lib = f'<span class="libelles">{ar}{fr}</span>'
         pdf = f'<a class="pdf" href="{esc(l["pdfUrl"])}" target="_blank" rel="noopener">PDF officiel</a>' if l['pdfUrl'] else ''
         if l['ok']:
@@ -2161,7 +2277,7 @@ leçons&nbsp;; compteur du moment recalculé en direct&nbsp;: <strong>{n_reste} 
             f'{esc(lib_cycle.get(b["cycle"], b["cycle"] or "—"))}</span></td>'
             f'<td class="av-livre"><a href="livres/{b["slug"]}/">'
             f'<span class="t-ar" dir="rtl" lang="ar">{esc(b["titleAr"])}</span>'
-            f'<span class="t-fr">{esc(b["titleFr"])}</span></a></td>'
+            f'<span class="t-fr">{enrober_fdqa(esc(b["titleFr"]))}</span></a></td>'
             f'<td class="n">{tot}</td><td class="n">{ok}</td>'
             f'<td class="n{" av-zero" if reste == tot and tot else " reste"}">{reste}</td>'
             f'<td class="n">{sav}</td><td class="n">{com}</td>'
@@ -2240,15 +2356,15 @@ def page_sommaire_livre(livre, programme_ar, date_fr):
     fil = (f'<nav class="fil"><a href="../../index.html">Accueil</a><span class="sep">›</span>'
            f'<a href="../../index.html#cycle-{esc(livre["cycle"])}">{esc({c[1]: c[1] for c in CYCLES}.get(livre["cycle"], "Bibliothèque"))}</a><span class="sep">›</span>'
            f'<a href="../../index.html#niveau-{esc(livre["niveauId"])}">{esc(livre["niveauFr"])}</a><span class="sep">›</span>'
-           f'<span>{esc(livre["titleFr"])}</span></nav>') if livre['cycle'] in {c[0] for c in CYCLES} else (
+           f'<span>{enrober_fdqa(esc(livre["titleFr"]))}</span></nav>') if livre['cycle'] in {c[0] for c in CYCLES} else (
            f'<nav class="fil"><a href="../../index.html">Accueil</a><span class="sep">›</span>'
-           f'<span>{esc(livre["titleFr"])}</span></nav>')
+           f'<span>{enrober_fdqa(esc(livre["titleFr"]))}</span></nav>')
     corps = f"""<main>
 {fil}
 <header class="livre-tete" data-sujet="{esc(livre['sujetId'] or '')}">
 <p class="puces"><span class="chip chip-sujet">{esc(livre['sujetFr'])}</span><span class="chip">{esc(livre['niveauFr'])}</span>{pdf_chip}</p>
 <h1><span class="arabe" dir="rtl" lang="ar">{esc(livre['titleAr'])}</span></h1>
-<p class="t-fr">{esc(livre['titleFr'])}</p>
+<p class="t-fr">{enrober_fdqa(esc(livre['titleFr']))}</p>
 <div class="ornement" aria-hidden="true"><span></span><i></i><i></i><i></i><span></span></div>
 <div class="prog"><div class="barre"><span style="width:{pct}%"></span></div>
 <p class="compte"><strong>{n_ok} / {n_total}</strong> leçons transcrites</p></div>
@@ -2293,7 +2409,7 @@ def html_pn(prec, suiv, url_sommaire):
             fleche = '←' if cote == 'prec' else '→'
             return (f'<a class="pn-{cote}" href="{el["url"]}"{rel_attr}>'
                     f'<span class="pn-l">{"Précédent" if cote == "prec" else "Suivant"}</span>'
-                    f'<span class="pn-t">{fleche} {esc(el["label"])}</span></a>')
+                    f'<span class="pn-t">{fleche} {enrober_fdqa(esc(el["label"]))}</span></a>')
         texte = 'Début du livre' if cote == 'prec' else 'Fin des pages transcrites'
         return f'<span class="pn-vide"><span class="pn-l">{"Précédent" if cote == "prec" else "Suivant"}</span><span class="pn-t">{texte}</span></span>'
 
@@ -2309,7 +2425,7 @@ def page_lecon(livre, lecon, prec, suiv, programme_ar, date_fr):
                   if livre['niveauId'] else '')
     fil = (f'<nav class="fil"><a href="../../index.html">Accueil</a><span class="sep">›</span>'
            f'{fil_niveau}'
-           f'<a href="index.html">{esc(livre["titleFr"])}</a><span class="sep">›</span>'
+           f'<a href="index.html">{enrober_fdqa(esc(livre["titleFr"]))}</a><span class="sep">›</span>'
            f'<span>Leçon {lecon["num"]}</span></nav>')
     puce_trad = ('<span class="puce-trad sav" title="Traduction savante — rédigée à la main '
                  'ou traduite puis relue et validée">✦ Traduction savante</span>' if lecon['savante']
@@ -2324,7 +2440,7 @@ def page_lecon(livre, lecon, prec, suiv, programme_ar, date_fr):
     # Accessibilité (audit R713, suite P0) : toute page de leçon porte UN h1.
     # Si le contenu traduit n'en contient aucun, le titre de la leçon est
     # injecté en tête d'article — comme les introductions depuis R713.
-    html_fr = lecon['htmlFr']
+    html_fr = enrober_fdqa(lecon['htmlFr'])
     if '<h1' not in html_fr.lower():
         titre_h1 = (lecon['titleFr'] or lecon['titleAr'] or f"Leçon {lecon['num']}").strip()
         html_fr = f'<h1>{esc(titre_h1)}</h1>\n{html_fr}'
@@ -2401,7 +2517,7 @@ def page_lecon(livre, lecon, prec, suiv, programme_ar, date_fr):
 def page_introduction(livre, suiv, programme_ar, date_fr):
     it = livre['intro']
     if it['htmlFr']:
-        contenu = it['htmlFr']
+        contenu = enrober_fdqa(it['htmlFr'])
     else:
         contenu = f'<div class="intro-arabe" dir="rtl" lang="ar">\n{it["htmlAr"]}\n</div>'
     # Titre h1 garanti sur chaque page d'introduction (accessibilité / hiérarchie)
@@ -2413,8 +2529,8 @@ def page_introduction(livre, suiv, programme_ar, date_fr):
                   if livre['niveauId'] else '')
     fil = (f'<nav class="fil"><a href="../../index.html">Accueil</a><span class="sep">›</span>'
            f'{fil_niveau}'
-           f'<a href="index.html">{esc(livre["titleFr"])}</a><span class="sep">›</span>'
-           f'<span>{esc(it["titreFr"])}</span></nav>')
+           f'<a href="index.html">{enrober_fdqa(esc(livre["titleFr"]))}</a><span class="sep">›</span>'
+           f'<span>{enrober_fdqa(esc(it["titreFr"]))}</span></nav>')
     ancrees = False
     if MODE_COMM != 'lecon' and it.get('comm'):
         contenu, bloc_comm, ancrees = contenu_avec_commentaire(contenu, it['comm'])
@@ -2645,12 +2761,12 @@ def section_livre_hl(b):
     blocs = []
     if b['intro']:
         it = b['intro']
-        contenu = it['htmlFr'] or f'<div class="intro-arabe" dir="rtl" lang="ar">\n{it["htmlAr"]}\n</div>'
+        contenu = enrober_fdqa(it['htmlFr']) or f'<div class="intro-arabe" dir="rtl" lang="ar">\n{it["htmlAr"]}\n</div>'
         comm_i, ancrees_i = '', False
         if MODE_COMM != 'lecon' and it.get('comm'):
             contenu, comm_i, ancrees_i = contenu_avec_commentaire(contenu, it['comm'])
         blocs.append(f"""<details class="lecon intro-l" id="lec-{b['slug']}-introduction">
-<summary><span class="badge">✦</span><span class="t-ar" dir="rtl" lang="ar">{esc(it['titreAr'])}</span><span class="t-fr">{esc(it['titreFr'])}</span></summary>
+<summary><span class="badge">✦</span><span class="t-ar" dir="rtl" lang="ar">{esc(it['titreAr'])}</span><span class="t-fr">{enrober_fdqa(esc(it['titreFr']))}</span></summary>
 <div class="contenu{" avec-notes" if ancrees_i else ""}">
 {contenu}
 {comm_i}
@@ -2659,18 +2775,18 @@ def section_livre_hl(b):
     for l in b['lecons']:
         if not l['ok']:
             continue
-        cont_l, comm_l, ancrees_l = l['htmlFr'], '', False
+        cont_l, comm_l, ancrees_l = enrober_fdqa(l['htmlFr']), '', False
         if MODE_COMM != 'lecon' and l.get('comm'):
-            cont_l, comm_l, ancrees_l = contenu_avec_commentaire(l['htmlFr'], l['comm'])
+            cont_l, comm_l, ancrees_l = contenu_avec_commentaire(enrober_fdqa(l['htmlFr']), l['comm'])
         blocs.append(f"""<details class="lecon" id="lec-{b['slug']}-{l['docId']}" data-docid="{esc(l['docId'])}" data-titre="{esc(l['titleFr'] or l['titleAr'])}">
-<summary><span class="badge">{l['num']}</span><span class="t-ar" dir="rtl" lang="ar">{esc(l['titleAr'])}</span><span class="t-fr">{esc(l['titleFr'])}</span></summary>
+<summary><span class="badge">{l['num']}</span><span class="t-ar" dir="rtl" lang="ar">{esc(l['titleAr'])}</span><span class="t-fr">{enrober_fdqa(esc(l['titleFr']))}</span></summary>
 <div class="contenu{" avec-notes" if ancrees_l else ""}">
 {cont_l}
 {comm_l}
 </div>
 </details>""")
     return f"""<section class="section-livre livre-hl" id="livre-{b['slug']}" data-slug="{b['slug']}" data-titre="{esc(b['titleFr'])}">
-<h2><span class="arabe" dir="rtl" lang="ar">{esc(b['titleAr'])}</span> — {esc(b['titleFr'])}</h2>
+<h2><span class="arabe" dir="rtl" lang="ar">{esc(b['titleAr'])}</span> — {enrober_fdqa(esc(b['titleFr']))}</h2>
 <p class="meta-l">{esc(b['sujetFr'])} · {esc(b['niveauFr'])} · {sum(1 for l in b['lecons'] if l['ok'])} / {len(b['lecons'])} leçons transcrites · les leçons non transcrites n’apparaissent pas ici (voir le site en ligne).</p>
 {''.join(blocs)}
 </section>"""
