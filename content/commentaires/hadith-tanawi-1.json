@@ -31,27 +31,32 @@
         {
           "ar": "الخطبة",
           "fr": "la demande en mariage (fiançailles)",
-          "tr": "al-khuṭba"
+          "tr": "al-khuṭba",
+          "translit": "al-khiṭba"
         },
         {
           "ar": "الرضا والتراضي",
           "fr": "le consentement et l’accord mutuel des deux parties",
-          "tr": "ar-riḍā wa-t-tarāḍī"
+          "tr": "ar-riḍā wa-t-tarāḍī",
+          "translit": "ar-riḍā wa-t-tarāḍī"
         },
         {
           "ar": "المهر",
           "fr": "la dot convenue entre les fiancés",
-          "tr": "al-mahr"
+          "tr": "al-mahr",
+          "translit": "al-mahr"
         },
         {
           "ar": "الإذن",
           "fr": "la permission donnée par le premier prétendant",
-          "tr": "al-idhn"
+          "tr": "al-idhn",
+          "translit": "al-idhn"
         },
         {
           "ar": "باب شر يدخل على الناس",
           "fr": "une porte de corruption qui s’abattrait sur les gens",
-          "tr": "bāb sharr"
+          "tr": "bāb sharr",
+          "translit": "bāb sharr yadkhul ʿalā an-nās"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
@@ -85,32 +90,38 @@
         {
           "ar": "الشغار",
           "fr": "mariage d’échange d’une femme contre une autre sans dot",
-          "tr": "ash-shighār"
+          "tr": "ash-shighār",
+          "translit": "ash-shighār"
         },
         {
           "ar": "الثيب",
           "fr": "la femme déjà mariée auparavant (veuve ou répudiée)",
-          "tr": "ath-thayyib"
+          "tr": "ath-thayyib",
+          "translit": "ath-thayyib"
         },
         {
           "ar": "نكاح السر",
           "fr": "le mariage tenu caché, sans publicité suffisante",
-          "tr": "nikāḥ as-sirr"
+          "tr": "nikāḥ as-sirr",
+          "translit": "nikāḥ as-sirr"
         },
         {
           "ar": "المعتدة",
           "fr": "la femme observant sa période de retraite légale",
-          "tr": "al-muʿtadda"
+          "tr": "al-muʿtadda",
+          "translit": "al-muʿtadda"
         },
         {
           "ar": "مهر المثل",
           "fr": "la dot de la semblable, estimée selon les femmes comparables",
-          "tr": "mahr al-mithl"
+          "tr": "mahr al-mithl",
+          "translit": "mahr al-mithl"
         },
         {
           "ar": "العدة",
           "fr": "la retraite légale de la femme après divorce ou veuvage",
-          "tr": "al-ʿidda"
+          "tr": "al-ʿidda",
+          "translit": "al-ʿidda"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
@@ -144,32 +155,38 @@
         {
           "ar": "المتعة",
           "fr": "le mariage temporaire conclu pour une durée déterminée",
-          "tr": "al-mutʿa"
+          "tr": "al-mutʿa",
+          "translit": "al-mutʿa"
         },
         {
           "ar": "يوم خيبر",
           "fr": "le jour de Khaybar, septième année de l’Hégire",
-          "tr": "yawm Khaybar"
+          "tr": "yawm Khaybar",
+          "translit": "yawm Khaybar"
         },
         {
           "ar": "المنسوخ",
           "fr": "le texte abrogé par une révélation postérieure",
-          "tr": "al-mansūkh"
+          "tr": "al-mansūkh",
+          "translit": "al-mansūkh"
         },
         {
           "ar": "المتواتر",
           "fr": "transmis par une chaîne concurrente excluant le doute",
-          "tr": "al-mutawātir"
+          "tr": "al-mutawātir",
+          "translit": "al-mutawātir"
         },
         {
           "ar": "الآحاد",
           "fr": "les récits isolés, insuffisants pour établir le Coran",
-          "tr": "al-āḥād"
+          "tr": "al-āḥād",
+          "translit": "al-āḥād"
         },
         {
           "ar": "الإجماع",
           "fr": "l’accord unanime des savants d’une époque",
-          "tr": "al-ijmāʿ"
+          "tr": "al-ijmāʿ",
+          "translit": "al-ijmāʿ"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
@@ -203,32 +220,38 @@
         {
           "ar": "الوليمة",
           "fr": "le festin de mariage, de walm, le rassemblement",
-          "tr": "al-walīma"
+          "tr": "al-walīma",
+          "translit": "al-walīma"
         },
         {
           "ar": "البناء",
           "fr": "la consommation du mariage, l’entrée auprès de l’épouse",
-          "tr": "al-bināʾ"
+          "tr": "al-bināʾ",
+          "translit": "al-bināʾ"
         },
         {
           "ar": "المندوب",
           "fr": "l’acte recommandé dont l’omission n’est pas fautive",
-          "tr": "al-mandūb"
+          "tr": "al-mandūb",
+          "translit": "al-mandūb"
         },
         {
           "ar": "أثر صفرة",
           "fr": "la trace jaune du parfum, signe de la consommation",
-          "tr": "athar ṣufra"
+          "tr": "athar ṣufra",
+          "translit": "athar ṣufra"
         },
         {
           "ar": "الدعوة",
           "fr": "l’invitation au festin, dont la réponse est prescrite",
-          "tr": "ad-daʿwa"
+          "tr": "ad-daʿwa",
+          "translit": "ad-daʿwa"
         },
         {
           "ar": "الشاة",
           "fr": "la brebis, moindre mesure du festin pour l’aisé",
-          "tr": "ash-shāt"
+          "tr": "ash-shāt",
+          "translit": "ash-shāt"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
@@ -262,32 +285,38 @@
         {
           "ar": "الطلاق",
           "fr": "la levée de l’attache du mariage",
-          "tr": "aṭ-ṭalāq"
+          "tr": "aṭ-ṭalāq",
+          "translit": "aṭ-ṭalāq"
         },
         {
           "ar": "البدعي",
           "fr": "le divorce d’invention, contraire au mode commandé",
-          "tr": "al-bidʿī"
+          "tr": "al-bidʿī",
+          "translit": "al-bidʿī"
         },
         {
           "ar": "البتة",
           "fr": "la rupture coupant toute attache conjugale",
-          "tr": "al-batta"
+          "tr": "al-batta",
+          "translit": "al-batta"
         },
         {
           "ar": "لبس على نفسه",
           "fr": "il s’est embrouillé à lui-même, causé sa propre confusion",
-          "tr": "labisa ʿalā nafsihi"
+          "tr": "labisa ʿalā nafsihi",
+          "translit": "labas ʿalā nafsih"
         },
         {
           "ar": "الرجعة",
           "fr": "le retour en arrière possible dans le divorce révocable",
-          "tr": "ar-rujūʿ"
+          "tr": "ar-rujūʿ",
+          "translit": "ar-rajʿa"
         },
         {
           "ar": "مدونة الأسرة",
           "fr": "le Code marocain de la famille",
-          "tr": "mudawwanat al-usra"
+          "tr": "mudawwanat al-usra",
+          "translit": "mudawwanat al-usra"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
@@ -321,32 +350,38 @@
         {
           "ar": "حَبْلُكِ عَلَى غَارِبِكِ",
           "fr": "ta corde est sur ta pente — formule allusive de séparation",
-          "tr": "ḥabluki ʿalā ghāribiki"
+          "tr": "ḥabluki ʿalā ghāribiki",
+          "translit": "ḥabluki ʿalā ghāribuki"
         },
         {
           "ar": "خَلِيَّة",
           "fr": "délaissée — formule de divorce selon le statut de la femme",
-          "tr": "khalīya"
+          "tr": "khalīya",
+          "translit": "khaliyya"
         },
         {
           "ar": "بَرِيَّة",
           "fr": "libérée — formule synonyme de dissolution",
-          "tr": "bariyya"
+          "tr": "bariyya",
+          "translit": "bariyya"
         },
         {
           "ar": "بَائِنَة",
           "fr": "dissociante — qui coupe le lien conjugal",
-          "tr": "bāʾina"
+          "tr": "bāʾina",
+          "translit": "bāʾina"
         },
         {
           "ar": "يُدَيَّنُ",
           "fr": "on lui fait crédit de son dire, après serment",
-          "tr": "yudayyanu"
+          "tr": "yudayyanu",
+          "translit": "yudayyan"
         },
         {
           "ar": "الكلام هو المعنى القائم بالنفس",
           "fr": "le discours est le sens qui tient debout par soi-même",
-          "tr": "al-kalām huwa l-maʿnā l-qāʾim bi-n-nafs"
+          "tr": "al-kalām huwa l-maʿnā l-qāʾim bi-n-nafs",
+          "translit": "al-kalām huwa al-maʿnā al-qāʾim bi-n-nafs"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
@@ -380,32 +415,38 @@
         {
           "ar": "التمليك",
           "fr": "le transfert du commandement du divorce à la femme",
-          "tr": "at-tamlīk"
+          "tr": "at-tamlīk",
+          "translit": "at-tamlīk"
         },
         {
           "ar": "المُمَلَّكة",
           "fr": "la femme investie du commandement d’elle-même",
-          "tr": "al-mumallaka"
+          "tr": "al-mumallaka",
+          "translit": "al-mumallaka"
         },
         {
           "ar": "عِصْمَتُهَا",
           "fr": "son attache — le lien conjugal dont elle devient maîtresse",
-          "tr": "ʿiṣmatuhā"
+          "tr": "ʿiṣmatuhā",
+          "translit": "ʿiṣmatuhā"
         },
         {
           "ar": "بِفِيكِ الْحَجَر",
           "fr": "ta bouche est pierre — désaveu du mari au-delà de la première formule",
-          "tr": "bi-fīki l-ḥajar"
+          "tr": "bi-fīki l-ḥajar",
+          "translit": "bifīk al-ḥajar"
         },
         {
           "ar": "المجلس",
           "fr": "le conseil, la séance où l’investiture est prononcée",
-          "tr": "al-majlis"
+          "tr": "al-majlis",
+          "translit": "al-majlis"
         },
         {
           "ar": "الرجوع",
           "fr": "le droit de retour du mari dans le divorce révocable",
-          "tr": "ar-rujūʿ"
+          "tr": "ar-rujūʿ",
+          "translit": "ar-rujūʿ"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
@@ -439,32 +480,38 @@
         {
           "ar": "الإيلاء",
           "fr": "le vœu d’abstention de l’épouse par serment",
-          "tr": "al-īlāʾ"
+          "tr": "al-īlāʾ",
+          "translit": "al-īlāʾ"
         },
         {
           "ar": "يُوقَف",
           "fr": "il est suspendu — interpellé à choisir à l’issue du délai",
-          "tr": "yūqaf"
+          "tr": "yūqaf",
+          "translit": "yūqaf"
         },
         {
           "ar": "الفَيْء",
           "fr": "la réintégration, le retour effectif à l’épouse",
-          "tr": "al-fayʾ"
+          "tr": "al-fayʾ",
+          "translit": "al-fayʾ"
         },
         {
           "ar": "أربعة أشهر",
           "fr": "les quatre mois du délai légal posé par le verset",
-          "tr": "arbaʿat ashhur"
+          "tr": "arbaʿat ashhur",
+          "translit": "arbaʿa ashhur"
         },
         {
           "ar": "العذر",
           "fr": "l’excuse reconnue — maladie, prison, empêchement légitime",
-          "tr": "al-ʿudhr"
+          "tr": "al-ʿudhr",
+          "translit": "al-ʿudhr"
         },
         {
           "ar": "آلَى",
           "fr": "il fit vœu, par serment, de s’abstenir",
-          "tr": "ālā"
+          "tr": "ālā",
+          "translit": "al-yy"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
@@ -498,32 +545,38 @@
         {
           "ar": "الظهار",
           "fr": "la comparaison de l’épouse au dos de la mère, interdisant l’approche",
-          "tr": "aẓ-ẓihār"
+          "tr": "aẓ-ẓihār",
+          "translit": "aẓ-ẓihār"
         },
         {
           "ar": "كفارة الظاهر",
           "fr": "l’expiation due par celui qui a prononcé le ẓihār",
-          "tr": "kaffārat aẓ-ẓihār"
+          "tr": "kaffārat aẓ-ẓihār",
+          "translit": "kaffāra aẓ-ẓāhir"
         },
         {
           "ar": "تحرير رقبة",
           "fr": "l’affranchissement d’un esclave, premier niveau de l’expiation",
-          "tr": "taḥrīr raqaba"
+          "tr": "taḥrīr raqaba",
+          "translit": "taḥrīr raqaba"
         },
         {
           "ar": "صيام شهرين متتابعين",
           "fr": "le jeûne de deux mois consécutifs, second niveau",
-          "tr": "ṣiyām shahrayn mutatābiʿayn"
+          "tr": "ṣiyām shahrayn mutatābiʿayn",
+          "translit": "ṣiyām shahrayn mutatābiʿayn"
         },
         {
           "ar": "إطعام ستين مسكينا",
           "fr": "le nourrissage de soixante pauvres, troisième niveau",
-          "tr": "iṭʿām sittīna miskīnan"
+          "tr": "iṭʿām sittīna miskīnan",
+          "translit": "iṭʿām sittīn miskīnan"
         },
         {
           "ar": "يُظاهر",
           "fr": "celui qui prononce la formule du ẓihār",
-          "tr": "yuẓāhir"
+          "tr": "yuẓāhir",
+          "translit": "yuẓāhir"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
@@ -557,32 +610,38 @@
         {
           "ar": "الصداق",
           "fr": "la dot due par le mari à son épouse",
-          "tr": "aṣ-ṣadāq"
+          "tr": "aṣ-ṣadāq",
+          "translit": "aṣ-ṣadāq"
         },
         {
           "ar": "الحباء",
           "fr": "le don sans compensation stipulé au profit du tuteur ou honoré",
-          "tr": "al-ḥibāʾ"
+          "tr": "al-ḥibāʾ",
+          "translit": "al-ḥibāʾ"
         },
         {
           "ar": "أرخيت السطور",
           "fr": "les rideaux furent relâchés — la retraite privée des époux",
-          "tr": "irkhiyat as-suṭūr"
+          "tr": "irkhiyat as-suṭūr",
+          "translit": "arkhat as-suṭūr"
         },
         {
           "ar": "الكرامة",
           "fr": "ce dont on honore — synonyme de ḥibāʾ dans la leçon",
-          "tr": "al-karāma"
+          "tr": "al-karāma",
+          "translit": "al-karāma"
         },
         {
           "ar": "العصمة",
           "fr": "l’infaillibilité du lien — l’accomplissement effectif du mariage",
-          "tr": "al-ʿiṣma"
+          "tr": "al-ʿiṣma",
+          "translit": "al-ʿiṣma"
         },
         {
           "ar": "الميراث",
           "fr": "l’héritage, qui demeure à la veuve même sans dot",
-          "tr": "al-mīrāth"
+          "tr": "al-mīrāth",
+          "translit": "al-mīrāth"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
@@ -616,32 +675,38 @@
         {
           "ar": "الصداق",
           "fr": "la dot du mariage, pilier de l’union, dérivée de la sincérité",
-          "tr": "aṣ-ṣadāq"
+          "tr": "aṣ-ṣadāq",
+          "translit": "aṣ-ṣadāq"
         },
         {
           "ar": "الحباء",
           "fr": "le don pur sans contrepartie, distinct de la dot",
-          "tr": "al-ḥibāʾ"
+          "tr": "al-ḥibāʾ",
+          "translit": "al-ḥibāʾ"
         },
         {
           "ar": "ركن",
           "fr": "pilier — ce sans quoi le mariage ne tient pas",
-          "tr": "rukn"
+          "tr": "rukn",
+          "translit": "rukn"
         },
         {
           "ar": "مهر",
           "fr": "la dot, synononyme courant du ṣadāq",
-          "tr": "mahr"
+          "tr": "mahr",
+          "translit": "mahr"
         },
         {
           "ar": "الوالي",
           "fr": "le tuteur matrimonial, garant des droits de la femme",
-          "tr": "al-walī"
+          "tr": "al-walī",
+          "translit": "al-walī"
         },
         {
           "ar": "العيب",
           "fr": "le vice caché affectant la dot selon la connaissance du tuteur",
-          "tr": "al-ʿayb"
+          "tr": "al-ʿayb",
+          "translit": "al-ʿayb"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
@@ -675,32 +740,38 @@
         {
           "ar": "الشرط",
           "fr": "la condition stipulée dans le contrat de mariage",
-          "tr": "ash-sharṭ"
+          "tr": "ash-sharṭ",
+          "translit": "ash-sharṭ"
         },
         {
           "ar": "المحلل",
           "fr": "celui qui épouse pour rendre licite la triplement répudiée",
-          "tr": "al-muḥallil"
+          "tr": "al-muḥallil",
+          "translit": "al-muḥallil"
         },
         {
           "ar": "العسيلة",
           "fr": "la ʿusayla — métaphore du miel pour le coït",
-          "tr": "al-ʿusayla"
+          "tr": "al-ʿusayla",
+          "translit": "al-ʿusayla"
         },
         {
           "ar": "ميثاق غليظ",
           "fr": "le pacte solennel, terme coranique du mariage",
-          "tr": "mīthāq ghalīẓ"
+          "tr": "mīthāq ghalīẓ",
+          "translit": "mīthāq ghalīẓ"
         },
         {
           "ar": "المعاشرة بالمعروف",
           "fr": "la cohabitation selon la bienséance, effet du contrat",
-          "tr": "al-muʿāshara bi-l-maʿrūf"
+          "tr": "al-muʿāshara bi-l-maʿrūf",
+          "translit": "al-muʿāshara bi-l-maʿrūf"
         },
         {
           "ar": "الطلاق البائن",
           "fr": "le divorce définitif, sans retour possible",
-          "tr": "aṭ-ṭalāq al-bāʾin"
+          "tr": "aṭ-ṭalāq al-bāʾin",
+          "translit": "aṭ-ṭalāq al-bāʾin"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
@@ -734,32 +805,38 @@
         {
           "ar": "الخلع",
           "fr": "la libération de l’épouse moyennant une contrepartie au mari",
-          "tr": "al-khulʿ"
+          "tr": "al-khulʿ",
+          "translit": "al-khulʿ"
         },
         {
           "ar": "المفضية",
           "fr": "la rachetante — celle qui se libère par le versement",
-          "tr": "al-mufḍiyya"
+          "tr": "al-mufḍiyya",
+          "translit": "al-mufḍiya"
         },
         {
           "ar": "الافتداء",
           "fr": "le rachat par lequel la femme se libère du lien",
-          "tr": "al-iftidāʾ"
+          "tr": "al-iftidāʾ",
+          "translit": "al-iftidāʾ"
         },
         {
           "ar": "عصمة",
           "fr": "l’attache conjugale dont chacun retire son vêtement",
-          "tr": "ʿiṣma"
+          "tr": "ʿiṣma",
+          "translit": "ʿiṣma"
         },
         {
           "ar": "العدة",
           "fr": "la retraite légale, ici première même après nouveau mariage",
-          "tr": "al-ʿidda"
+          "tr": "al-ʿidda",
+          "translit": "al-ʿidda"
         },
         {
           "ar": "الجار",
           "fr": "le jardin — ce que le mari avait donné et que la femme rend",
-          "tr": "al-jār"
+          "tr": "al-jār",
+          "translit": "al-jār"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
@@ -793,32 +870,38 @@
         {
           "ar": "اللعان",
           "fr": "la maudiction mutuelle — procédure de serments entre époux",
-          "tr": "al-liʿān"
+          "tr": "al-liʿān",
+          "translit": "al-liʿān"
         },
         {
           "ar": "الملاعنة",
           "fr": "les époux qui se maudissent mutuellement",
-          "tr": "al-mulāʿina"
+          "tr": "al-mulāʿina",
+          "translit": "al-mulāʿana"
         },
         {
           "ar": "القذف",
           "fr": "la calomnie d’adultère, punie de la peine légale",
-          "tr": "al-qadhf"
+          "tr": "al-qadhf",
+          "translit": "al-qadhf"
         },
         {
           "ar": "الشهادة",
           "fr": "le témoignage — ici remplacé par les serments",
-          "tr": "ash-shahāda"
+          "tr": "ash-shahāda",
+          "translit": "ash-shahāda"
         },
         {
           "ar": "النكاح البات",
           "fr": "l’interdiction perpétuelle résultant de la maudiction",
-          "tr": "an-nikāḥ al-batt"
+          "tr": "an-nikāḥ al-batt",
+          "translit": "an-nikāḥ al-bāt"
         },
         {
           "ar": "الستر",
           "fr": "le voile — l’obligation de couverture honorable",
-          "tr": "as-satr"
+          "tr": "as-satr",
+          "translit": "as-sitr"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
@@ -852,32 +935,38 @@
         {
           "ar": "المفقود",
           "fr": "le disparu — celui dont on perd la trace sans nouvelles",
-          "tr": "al-mafqūd"
+          "tr": "al-mafqūd",
+          "translit": "al-mafqūd"
         },
         {
           "ar": "العدة",
           "fr": "la retraite légale — ici celle de la veuve après le délai",
-          "tr": "al-ʿidda"
+          "tr": "al-ʿidda",
+          "translit": "al-ʿidda"
         },
         {
           "ar": "الفتنة",
           "fr": "la fitna — trouble et guerre civile où les absences ne sont pas datées",
-          "tr": "al-fitna"
+          "tr": "al-fitna",
+          "translit": "al-fitna"
         },
         {
           "ar": "الرجوع",
           "fr": "le retour du mari, qui rend prioritaire le premier mariage",
-          "tr": "ar-rujūʿ"
+          "tr": "ar-rujūʿ",
+          "translit": "ar-rujūʿ"
         },
         {
           "ar": "المهر",
           "fr": "la dot — ici alternative au retour de l’épouse selon un dire",
-          "tr": "al-mahr"
+          "tr": "al-mahr",
+          "translit": "al-mahr"
         },
         {
           "ar": "تعبّد",
           "fr": "caractère rituel et non rationnel du délai fixé",
-          "tr": "taʿabbud"
+          "tr": "taʿabbud",
+          "translit": "taʿabbud"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
@@ -911,32 +1000,38 @@
         {
           "ar": "طلاق الحائض",
           "fr": "le divorce prononcé durant les menstrues",
-          "tr": "ṭalāq al-ḥāʾiḍ"
+          "tr": "ṭalāq al-ḥāʾiḍ",
+          "translit": "ṭalāq al-ḥāʾiḍ"
         },
         {
           "ar": "الأقراء",
           "fr": "les qurūʾ — lus ici comme les périodes de pureté",
-          "tr": "al-aqrāʾ"
+          "tr": "al-aqrāʾ",
+          "translit": "al-aqrāʾ"
         },
         {
           "ar": "الطهر",
           "fr": "la période de pureté entre deux menstrues",
-          "tr": "aṭ-ṭuhr"
+          "tr": "aṭ-ṭuhr",
+          "translit": "aṭ-ṭuhr"
         },
         {
           "ar": "الرجعة",
           "fr": "la reprise de l’épouse divorcée dans le délai",
-          "tr": "ar-rajʿa"
+          "tr": "ar-rajʿa",
+          "translit": "ar-rajʿa"
         },
         {
           "ar": "بانَتْ",
           "fr": "elle est séparée — le lien conjugal et héréditaire est rompu",
-          "tr": "bānat"
+          "tr": "bānat",
+          "translit": "bānat"
         },
         {
           "ar": "أبغض الحلال",
           "fr": "le plus détestable des licites auprès de Dieu",
-          "tr": "abghaḍ al-ḥalāl"
+          "tr": "abghaḍ al-ḥalāl",
+          "translit": "abghaḍ al-ḥalāl"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
@@ -970,32 +1065,38 @@
         {
           "ar": "العدة في بيتها",
           "fr": "la retraite de la femme dans sa demeure conjugale",
-          "tr": "al-ʿidda fī baytihā"
+          "tr": "al-ʿidda fī baytihā",
+          "translit": "al-ʿidda fī baytihā"
         },
         {
           "ar": "نفقة المطلقة",
           "fr": "la pension de la répudiée durant la retraite",
-          "tr": "nafaqat al-muṭallaqa"
+          "tr": "nafaqat al-muṭallaqa",
+          "translit": "nafaqa al-muṭallaqa"
         },
         {
           "ar": "الرجعية",
           "fr": "la répudiation révocable, avec droit de reprise",
-          "tr": "ar-rajʿiyya"
+          "tr": "ar-rajʿiyya",
+          "translit": "ar-rajʿiyya"
         },
         {
           "ar": "المبتوتة",
           "fr": "la répudiée définitive, de la troisième répudiation",
-          "tr": "al-mubattata"
+          "tr": "al-mubattata",
+          "translit": "al-mabtūta"
         },
         {
           "ar": "التمكين",
           "fr": "la maîtrise dont dispose le mari, cause de la pension",
-          "tr": "at-tamkīn"
+          "tr": "at-tamkīn",
+          "translit": "at-tamkīn"
         },
         {
           "ar": "الحبس",
           "fr": "la retenue de l’attente, cause de la demeure",
-          "tr": "al-ḥabs"
+          "tr": "al-ḥabs",
+          "translit": "al-ḥabs"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
@@ -1029,32 +1130,38 @@
         {
           "ar": "المستحاضة",
           "fr": "la femme au sang continu, dont les cycles ne sont plus lisibles",
-          "tr": "al-mustaḥāḍa"
+          "tr": "al-mustaḥāḍa",
+          "translit": "al-mustaḥāḍa"
         },
         {
           "ar": "المرتابة",
           "fr": "celle qui doute que le défunt l’ait touchée — ʿidda combinée",
-          "tr": "al-murtāba"
+          "tr": "al-murtāba",
+          "translit": "al-murtāba"
         },
         {
           "ar": "اليائسة",
           "fr": "la femme qui a désespéré des menstrues par l’âge",
-          "tr": "al-yāʾisa"
+          "tr": "al-yāʾisa",
+          "translit": "al-yāʾisa"
         },
         {
           "ar": "الاستبراء",
           "fr": "la purification de la certitude — vérification de la vacuité du sein",
-          "tr": "al-istibrāʾ"
+          "tr": "al-istibrāʾ",
+          "translit": "al-istibrāʾ"
         },
         {
           "ar": "وضع الحمل",
           "fr": "la mise au monde, terme de la ʿidda en cas de grossesse",
-          "tr": "waḍʿ al-ḥaml"
+          "tr": "waḍʿ al-ḥaml",
+          "translit": "waḍʿ al-ḥaml"
         },
         {
           "ar": "رفعت حيضتها",
           "fr": "ses menstrues se sont levées sans cause apparente",
-          "tr": "rufaʿat ḥayḍatuhā"
+          "tr": "rufaʿat ḥayḍatuhā",
+          "translit": "rufiʿat ḥayḍatuhā"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
@@ -1088,32 +1195,38 @@
         {
           "ar": "التحكيم",
           "fr": "l’arbitrage entre les époux en mésentente",
-          "tr": "at-taḥkīm"
+          "tr": "at-taḥkīm",
+          "translit": "at-taḥkīm"
         },
         {
           "ar": "إصلاح ذات البين",
           "fr": "la réconciliation des parties, mission première des arbitres",
-          "tr": "iṣlāḥ dhāt al-bayn"
+          "tr": "iṣlāḥ dhāt al-bayn",
+          "translit": "iṣlāḥ dhāt al-bayn"
         },
         {
           "ar": "الشقاق",
           "fr": "la mésentente aggravée entre les époux",
-          "tr": "ash-shiqāq"
+          "tr": "ash-shiqāq",
+          "translit": "ash-shiqāq"
         },
         {
           "ar": "العيب",
           "fr": "le vice qui fonde la demande de séparation",
-          "tr": "al-ʿayb"
+          "tr": "al-ʿayb",
+          "translit": "al-ʿayb"
         },
         {
           "ar": "الطلاق المعلق",
           "fr": "le divorce suspendu à une condition",
-          "tr": "aṭ-ṭalāq al-muʿallaq"
+          "tr": "aṭ-ṭalāq al-muʿallaq",
+          "translit": "aṭ-ṭalāq al-muʿallaq"
         },
         {
           "ar": "الأجل",
           "fr": "le délai fixé à l’impuissant avant séparation",
-          "tr": "al-ajal"
+          "tr": "al-ajal",
+          "translit": "al-ajal"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
@@ -1147,32 +1260,38 @@
         {
           "ar": "الجاهلية",
           "fr": "l’ère préislamique et ses usages injustes envers les femmes",
-          "tr": "al-jāhiliyya"
+          "tr": "al-jāhiliyya",
+          "translit": "al-jāhiliyya"
         },
         {
           "ar": "حدود الله",
           "fr": "les limites de Dieu, dont la transgression est injustice",
-          "tr": "ḥudūd Allāh"
+          "tr": "ḥudūd Allāh",
+          "translit": "ḥudūd Allāh"
         },
         {
           "ar": "الإغلاق",
           "fr": "la contrainte qui ferme la porte sur la volonté",
-          "tr": "al-ighlāq"
+          "tr": "al-ighlāq",
+          "translit": "al-ighlāq"
         },
         {
           "ar": "الغضب المطبق",
           "fr": "le courroux total qui abolit conscience et intention",
-          "tr": "al-ghaḍab al-muṭbiq"
+          "tr": "al-ghaḍab al-muṭbiq",
+          "translit": "al-ghaḍab al-muṭbaq"
         },
         {
           "ar": "السكران الطافح",
           "fr": "l’ivre plein, dont le discernement est aboli",
-          "tr": "as-sakrān aṭ-ṭāfiḥ"
+          "tr": "as-sakrān aṭ-ṭāfiḥ",
+          "translit": "as-sukrān aṭ-ṭāfiḥ"
         },
         {
           "ar": "الإعسار",
           "fr": "l’incapacité de subvenir aux besoins, fondant la séparation",
-          "tr": "al-iʿsār"
+          "tr": "al-iʿsār",
+          "translit": "al-iʿsār"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
@@ -1206,32 +1325,38 @@
         {
           "ar": "عدة المتوفى عنها زوجها",
           "fr": "la retraite de la femme dont l’époux est décédé",
-          "tr": "ʿiddat al-mutawaffā ʿanhā zawjuhā"
+          "tr": "ʿiddat al-mutawaffā ʿanhā zawjuhā",
+          "translit": "ʿidda al-mutawaffā ʿanhā zawwajahā"
         },
         {
           "ar": "أربعة أشهر وعشرا",
           "fr": "quatre mois et dix jours — le terme coranique de la viduité",
-          "tr": "arbaʿat ashhur wa-ʿashran"
+          "tr": "arbaʿat ashhur wa-ʿashran",
+          "translit": "arbaʿa ashhur waʿashranā"
         },
         {
           "ar": "وضع الحمل",
           "fr": "la mise au monde, terme de la retraite de l’enceinte",
-          "tr": "waḍʿ al-ḥaml"
+          "tr": "waḍʿ al-ḥaml",
+          "translit": "waḍʿ al-ḥaml"
         },
         {
           "ar": "الإحداد",
           "fr": "le deuil — trois nuits pour tout mort, quatre mois et dix pour l’époux",
-          "tr": "al-iḥdād"
+          "tr": "al-iḥdād",
+          "translit": "al-iḥdād"
         },
         {
           "ar": "النفاس",
           "fr": "les lochies — la purification qui suit l’accouchement",
-          "tr": "an-nifās"
+          "tr": "an-nifās",
+          "translit": "an-nufās"
         },
         {
           "ar": "سبيعة الأسلمية",
           "fr": "Subayʿa al-Aslamiyya, la veuve enceinte libérée par la mise au monde",
-          "tr": "Subayʿa al-Aslamiyya"
+          "tr": "Subayʿa al-Aslamiyya",
+          "translit": "subayʿa al-aslamiyya"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."

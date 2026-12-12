@@ -31,27 +31,32 @@
         {
           "ar": "أضحية",
           "tr": "aḍḥiyya",
-          "fr": "la victime sacrificielle du jour de l’aḍḥā, rapprochement d’Allah"
+          "fr": "la victime sacrificielle du jour de l’aḍḥā, rapprochement d’Allah",
+          "translit": "aḍḥiyya"
         },
         {
           "ar": "ضحى",
           "tr": "ḍuḥā",
-          "fr": "le matin : l’étymologie du nom de l’aḍḥiyya selon ʿIyāḍ"
+          "fr": "le matin : l’étymologie du nom de l’aḍḥiyya selon ʿIyāḍ",
+          "translit": "ḍaḥḥā"
         },
         {
           "ar": "جذع",
           "tr": "jaḏaʿ",
-          "fr": "l’animal d’une année accomplie n’entrant pas dans la seconde"
+          "fr": "l’animal d’une année accomplie n’entrant pas dans la seconde",
+          "translit": "jaḏaʿ"
         },
         {
           "ar": "لحم",
           "tr": "laḥm",
-          "fr": "« viande » : ce que vaut la bête immolée avant la prière"
+          "fr": "« viande » : ce que vaut la bête immolée avant la prière",
+          "translit": "laḥm"
         },
         {
           "ar": "رش",
           "tr": "rashsh",
-          "fr": "la rasade : la première coupe répandue, recommandée sans être un devoir"
+          "fr": "la rasade : la première coupe répandue, recommandée sans être un devoir",
+          "translit": "rash"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
@@ -85,27 +90,32 @@
         {
           "ar": "ظلع",
           "tr": "ẓalʿ",
-          "fr": "la claudication : boiterie manifeste, premier des quatre vices"
+          "fr": "la claudication : boiterie manifeste, premier des quatre vices",
+          "translit": "ẓalaʿ"
         },
         {
           "ar": "عوراء",
           "tr": "ʿawrāʾ",
-          "fr": "l’aveugle d’un œil manifeste, deuxième vice"
+          "fr": "l’aveugle d’un œil manifeste, deuxième vice",
+          "translit": "ʿawrāʾ"
         },
         {
           "ar": "عجفاء",
           "tr": "ʿajafāʾ",
-          "fr": "la maigre que l’on ne peut dégraisser, quatrième vice"
+          "fr": "la maigre que l’on ne peut dégraisser, quatrième vice",
+          "translit": "ʿajfāʾ"
         },
         {
           "ar": "شركة",
           "tr": "chirkah",
-          "fr": "l’association dans l’offrande : sept au chameau, sept à la vache"
+          "fr": "l’association dans l’offrande : sept au chameau, sept à la vache",
+          "translit": "sharika"
         },
         {
           "ar": "ادخار",
           "tr": "iddikhār",
-          "fr": "la mise en réserve de la viande, levée de son interdit des trois jours"
+          "fr": "la mise en réserve de la viande, levée de son interdit des trois jours",
+          "translit": "idkhār"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
@@ -140,27 +150,32 @@
         {
           "ar": "ذكاة",
           "tr": "ḏakāh",
-          "fr": "l’achèvement de la bête par la voie légale, condition de la licéité de sa chair"
+          "fr": "l’achèvement de la bête par la voie légale, condition de la licéité de sa chair",
+          "translit": "dhakāt"
         },
         {
           "ar": "تسمية",
           "tr": "tasmīya",
-          "fr": "le nom d’Allah prononcé sur la bête à l’immolation"
+          "fr": "le nom d’Allah prononcé sur la bête à l’immolation",
+          "translit": "tasmiya"
         },
         {
           "ar": "عقيقة",
           "tr": "ʿaqīqa",
-          "fr": "la bête immolée au septième jour du nouveau-né, recommandée"
+          "fr": "la bête immolée au septième jour du nouveau-né, recommandée",
+          "translit": "ʿaqīqa"
         },
         {
           "ar": "لقة",
           "tr": "luqaḥa",
-          "fr": "la chamelle laitière : la bête d’Uḥud égorgée au bâton"
+          "fr": "la chamelle laitière : la bête d’Uḥud égorgée au bâton",
+          "translit": "luqa"
         },
         {
           "ar": "شظاظ",
           "tr": "šiẓāẓ",
-          "fr": "le bâton à bout effilé : l’instrument d’urgence de la leçon"
+          "fr": "le bâton à bout effilé : l’instrument d’urgence de la leçon",
+          "translit": "shaẓāẓ"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
@@ -194,27 +209,32 @@
         {
           "ar": "جرف",
           "tr": "ǧurf",
-          "fr": "l’éperon ou le rivage escarpé, point du tir de Nāfiʿ"
+          "fr": "l’éperon ou le rivage escarpé, point du tir de Nāfiʿ",
+          "translit": "jarf"
         },
         {
           "ar": "معضاض",
           "tr": "muʿaẓẓāḍ",
-          "fr": "l’instrument à tête durcie, sans lame : sa prise ne se mange pas"
+          "fr": "l’instrument à tête durcie, sans lame : sa prise ne se mange pas",
+          "translit": "miʿḍāḍ"
         },
         {
           "ar": "خسق",
           "tr": "ḫasaq",
-          "fr": "le trait qui s’est fixé dans la prise"
+          "fr": "le trait qui s’est fixé dans la prise",
+          "translit": "khasaq"
         },
         {
           "ar": "جوارح مكلبين",
           "tr": "ǧawāriḥ mukallabīn",
-          "fr": "les preneurs dressés : la condition coranique de la chasse par bêtes"
+          "fr": "les preneurs dressés : la condition coranique de la chasse par bêtes",
+          "translit": "jawāriḥ mukallibīn"
         },
         {
           "ar": "طرح",
           "tr": "ṭaraḥa",
-          "fr": "« il le jeta » : le geste de renonciation d’Ibn ʿUmar, deux fois répété"
+          "fr": "« il le jeta » : le geste de renonciation d’Ibn ʿUmar, deux fois répété",
+          "translit": "tarḥ"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
@@ -248,27 +268,32 @@
         {
           "ar": "ناب",
           "tr": "nāb",
-          "fr": "la canine : la possession des canines, parmi les bêtes féroces, établit l’interdit"
+          "fr": "la canine : la possession des canines, parmi les bêtes féroces, établit l’interdit",
+          "translit": "nāb"
         },
         {
           "ar": "سباع",
           "tr": "sibāʿ",
-          "fr": "les bêtes féroces, prédatrices à canines"
+          "fr": "les bêtes féroces, prédatrices à canines",
+          "translit": "sibāʿ"
         },
         {
           "ar": "دباغ",
           "tr": "tannage",
-          "fr": "le tannage : il purifie la peau de la bête morte pour l’exploitation"
+          "fr": "le tannage : il purifie la peau de la bête morte pour l’exploitation",
+          "translit": "dibāgh"
         },
         {
           "ar": "مضطر",
           "tr": "muḍṭarr",
-          "fr": "le contraint : il mange la morte, sans provision, à la mesure de l’urgence"
+          "fr": "le contraint : il mange la morte, sans provision, à la mesure de l’urgence",
+          "translit": "muḍṭarr"
         },
         {
           "ar": "جيفة",
           "tr": "mayta",
-          "fr": "la bête morte d’elle-même : peau exploitable, chair interdite hors contrainte"
+          "fr": "la bête morte d’elle-même : peau exploitable, chair interdite hors contrainte",
+          "translit": "jīfa"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
@@ -302,27 +327,32 @@
         {
           "ar": "ورش عن نافع",
           "tr": "Warš ʿan Nāfiʿ",
-          "fr": "la récitation coranique de référence au Maroc, celle du Muṣḥaf al-Muḥammadī"
+          "fr": "la récitation coranique de référence au Maroc, celle du Muṣḥaf al-Muḥammadī",
+          "translit": "Warsh ʿan Nāfiʿ"
         },
         {
           "ar": "موطأ رواية يحيى",
           "tr": "al-Muwaṭṭaʾ riwāyat Yaḥyā",
-          "fr": "le Muwaṭṭaʾ à la récitation de Yaḥyā al-Layṯī, édition des numéros cités"
+          "fr": "le Muwaṭṭaʾ à la récitation de Yaḥyā al-Layṯī, édition des numéros cités",
+          "translit": "Muwaṭṭaʾ riwāyat Yaḥyā"
         },
         {
           "ar": "شرح الزرقاني",
           "tr": "Charḥ az-Zarqānī",
-          "fr": "le commentaire qui porte la glose de chaque leçon du livre"
+          "fr": "le commentaire qui porte la glose de chaque leçon du livre",
+          "translit": "Sharḥ az-Zarqānī"
         },
         {
           "ar": "مختصر خليل",
           "tr": "Mukhtaṣar Khalīl",
-          "fr": "le code de l’école mālikite, au centre de l’échelle des manuels"
+          "fr": "le code de l’école mālikite, au centre de l’échelle des manuels",
+          "translit": "Mukhtaṣar Khalīl"
         },
         {
           "ar": "فتح الباري",
           "tr": "Fatḥ al-Bārī",
-          "fr": "le grand commentaire d’Ibn Ḥajar, compté parmi les quatre commentaires sources"
+          "fr": "le grand commentaire d’Ibn Ḥajar, compté parmi les quatre commentaires sources",
+          "translit": "Fatḥ al-Bārī"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
@@ -357,27 +387,32 @@
         {
           "ar": "عمرة",
           "tr": "ʿumra",
-          "fr": "la visite de la Maison selon une manière particulière, adoration et magnification"
+          "fr": "la visite de la Maison selon une manière particulière, adoration et magnification",
+          "translit": "ʿumra"
         },
         {
           "ar": "الإعمار",
           "tr": "ʿimāra",
-          "fr": "la mise en valeur de la Maison antique : peupler et faire vivre le lieu"
+          "fr": "la mise en valeur de la Maison antique : peupler et faire vivre le lieu",
+          "translit": "al-iʿmār"
         },
         {
           "ar": "أفضلوا بين",
           "tr": "afṣilū bayna",
-          "fr": "« séparez entre » : la sentence d’ʿUmar préférant l’ʿumra hors des mois"
+          "fr": "« séparez entre » : la sentence d’ʿUmar préférant l’ʿumra hors des mois",
+          "translit": "afḍilū bayna"
         },
         {
           "ar": "حِلّ",
           "tr": "ḥill",
-          "fr": "le territoire permis où le résident sort pour se sacraliser à la ʿumra"
+          "fr": "le territoire permis où le résident sort pour se sacraliser à la ʿumra",
+          "translit": "ḥill"
         },
         {
           "ar": "عمرة القضية",
           "tr": "ʿumrat al-qaḍiyya",
-          "fr": "l’ʿumra de la conquête : nom que l’évaluation fait retrouver à l’élève"
+          "fr": "l’ʿumra de la conquête : nom que l’évaluation fait retrouver à l’élève",
+          "translit": "ʿumrat al-qaḍiyya"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
@@ -411,27 +446,32 @@
         {
           "ar": "هوام",
           "tr": "hawām",
-          "fr": "les bêtes rampantes : la nuisance nommée par le Prophète ﷺ à Kaʿb"
+          "fr": "les bêtes rampantes : la nuisance nommée par le Prophète ﷺ à Kaʿb",
+          "translit": "hawāmm"
         },
         {
           "ar": "انثق بشاة",
           "tr": "an-suk bi-chaʾa",
-          "fr": "« immole une brebis » : la branche animale du choix triple"
+          "fr": "« immole une brebis » : la branche animale du choix triple",
+          "translit": "anthiq bi-shāt"
         },
         {
           "ar": "كفارة",
           "tr": "kaffāra",
-          "fr": "l’expiation pleine, qui ne se divise pas entre les mains associées"
+          "fr": "l’expiation pleine, qui ne se divise pas entre les mains associées",
+          "translit": "kaffāra"
         },
         {
           "ar": "عدل",
           "tr": "ʿadl",
-          "fr": "l’équitable savant : deux en tout jugement de la mesure du gibier"
+          "fr": "l’équitable savant : deux en tout jugement de la mesure du gibier",
+          "translit": "ʿadl"
         },
         {
           "ar": "جرادة",
           "tr": "jarāda",
-          "fr": "le locuste : l’interdit du cours, associé au rasage dans la question des deux"
+          "fr": "le locuste : l’interdit du cours, associé au rasage dans la question des deux",
+          "translit": "jarāda"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
@@ -465,27 +505,32 @@
         {
           "ar": "فدية",
           "tr": "fidya",
-          "fr": "la compensation rachetant un interdit de la sacralisation atteint par nécessité"
+          "fr": "la compensation rachetant un interdit de la sacralisation atteint par nécessité",
+          "translit": "fadya"
         },
         {
           "ar": "كبش",
           "tr": "kabch",
-          "fr": "le bélier : la compensation de la hyène dans la table de ʿUmar"
+          "fr": "le bélier : la compensation de la hyène dans la table de ʿUmar",
+          "translit": "kabsh"
         },
         {
           "ar": "عناق",
           "tr": "ʿanāq",
-          "fr": "la chevrette : la compensation du lièvre"
+          "fr": "la chevrette : la compensation du lièvre",
+          "translit": "ʿanāq"
         },
         {
           "ar": "يربوع",
           "tr": "yarbūʿ",
-          "fr": "le gerboise : la plus petite victime de la table de ʿUmar, payée du souriceau"
+          "fr": "le gerboise : la plus petite victime de la table de ʿUmar, payée du souriceau",
+          "translit": "yarbūʿ"
         },
         {
           "ar": "حفنة",
           "tr": "ḥafna",
-          "fr": "la poignée de nourriture : la compensation minimale, celle du pou"
+          "fr": "la poignée de nourriture : la compensation minimale, celle du pou",
+          "translit": "ḥafna"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
@@ -519,27 +564,32 @@
         {
           "ar": "حلق",
           "tr": "ḥalq",
-          "fr": "la tonsure, obligation de délivrance à la précellence signée par l’invocation"
+          "fr": "la tonsure, obligation de délivrance à la précellence signée par l’invocation",
+          "translit": "ḥalq"
         },
         {
           "ar": "تقصير",
           "tr": "taqṣīr",
-          "fr": "le raccourcissement des cheveux, part de la femme et voie de ceux qui ne tondent pas"
+          "fr": "le raccourcissement des cheveux, part de la femme et voie de ceux qui ne tondent pas",
+          "translit": "taqṣīr"
         },
         {
           "ar": "مقص",
           "tr": "miqaṣṣ",
-          "fr": "les ciseaux de Sālim : le soin d’avant la consécration"
+          "fr": "les ciseaux de Sālim : le soin d’avant la consécration",
+          "translit": "miqaṣṣ"
         },
         {
           "ar": "دم",
           "tr": "dam",
-          "fr": "le sang : l’expiation de la bête due pour la tonsure allongée ou abandonnée"
+          "fr": "le sang : l’expiation de la bête due pour la tonsure allongée ou abandonnée",
+          "translit": "dam"
         },
         {
           "ar": "أحب إلي",
           "tr": "aḥabbu ilayya",
-          "fr": "« plus aimé pour moi » : la préférence de Mālik pour la tonsure à Minā"
+          "fr": "« plus aimé pour moi » : la préférence de Mālik pour la tonsure à Minā",
+          "translit": "aḥabb al-yy"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
@@ -573,27 +623,32 @@
         {
           "ar": "يوم النحر",
           "tr": "yawm an-naḥr",
-          "fr": "le jour de l’Immolation, le dix du mois, jour le plus dense des rites"
+          "fr": "le jour de l’Immolation, le dix du mois, jour le plus dense des rites",
+          "translit": "yawm an-naḥr"
         },
         {
           "ar": "انحر ولا حرج",
           "tr": "anḥur wa-lā ḥaraj",
-          "fr": "« immole, nulle gêne » : l’absolution prophétique des inversions du jour"
+          "fr": "« immole, nulle gêne » : l’absolution prophétique des inversions du jour",
+          "translit": "inḥar wa-lā ḥaraj"
         },
         {
           "ar": "حلق",
           "tr": "ḥalq",
-          "fr": "le rasage, geste de délivrance lié à l’immolation qui le précède"
+          "fr": "le rasage, geste de délivrance lié à l’immolation qui le précède",
+          "translit": "ḥalq"
         },
         {
           "ar": "قران",
           "tr": "qirān",
-          "fr": "la forme réunie : Ḥafṣa y attend la délivrance complète des deux rites"
+          "fr": "la forme réunie : Ḥafṣa y attend la délivrance complète des deux rites",
+          "translit": "qirān"
         },
         {
           "ar": "إفاضة",
           "tr": "ifāḍa",
-          "fr": "le tour de l’ifāḍa : avancé sur le jet, il engage la bête chez Mālik"
+          "fr": "le tour de l’ifāḍa : avancé sur le jet, il engage la bête chez Mālik",
+          "translit": "ifāḍa"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
@@ -627,27 +682,32 @@
         {
           "ar": "عطب",
           "tr": "ʿaṭb",
-          "fr": "le périssement de la bête d’offrande avant son lieu"
+          "fr": "le périssement de la bête d’offrande avant son lieu",
+          "translit": "ʿaṭb"
         },
         {
           "ar": "قلادة",
           "tr": "qilāda",
-          "fr": "le collier de l’offrande, trempé dans le sang pour marquer le rite lancé"
+          "fr": "le collier de l’offrande, trempé dans le sang pour marquer le rite lancé",
+          "translit": "qilāda"
         },
         {
           "ar": "ضياع الهدي",
           "tr": "ḍiyāʿ al-hady",
-          "fr": "l’égarement de l’offrande : remplacement ou option selon sa nature"
+          "fr": "l’égarement de l’offrande : remplacement ou option selon sa nature",
+          "translit": "ḍayāʿ al-hady"
         },
         {
           "ar": "بدل",
           "tr": "badal",
-          "fr": "le remplacement, dû pour l’offrande obligatoire perdue"
+          "fr": "le remplacement, dû pour l’offrande obligatoire perdue",
+          "translit": "badal"
         },
         {
           "ar": "خطأ العدة",
           "tr": "akhaṭaʾnā al-ʿiddah",
-          "fr": "l’erreur de compte des jours, cause du pèlerinage manqué de Ḥibbār"
+          "fr": "l’erreur de compte des jours, cause du pèlerinage manqué de Ḥibbār",
+          "translit": "khaṭaʾ al-ʿidda"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
@@ -681,27 +741,32 @@
         {
           "ar": "هدي",
           "tr": "hady",
-          "fr": "la bête d’offrande menée vers le territoire sacré"
+          "fr": "la bête d’offrande menée vers le territoire sacré",
+          "translit": "hady"
         },
         {
           "ar": "شعائر",
           "tr": "chaʿāʾir",
-          "fr": "les rites d’Allah ; les glorifier vient de la piété des cœurs"
+          "fr": "les rites d’Allah ; les glorifier vient de la piété des cœurs",
+          "translit": "shaʿāʾir"
         },
         {
           "ar": "سوق الهدي",
           "tr": "sūq al-hady",
-          "fr": "la conduite de l’offrande vers son lieu, avec ménagement de la bête"
+          "fr": "la conduite de l’offrande vers son lieu, avec ménagement de la bête",
+          "translit": "sūq al-hady"
         },
         {
           "ar": "شاة",
           "tr": "shāt",
-          "fr": "le mouton, bête qui fait face au sacrificateur à l’immolation"
+          "fr": "le mouton, bête qui fait face au sacrificateur à l’immolation",
+          "translit": "shāt"
         },
         {
           "ar": "تعظيم",
           "tr": "taʿẓīm",
-          "fr": "la glorification : le principe qui règle geste, espèce et profit de l’offrande"
+          "fr": "la glorification : le principe qui règle geste, espèce et profit de l’offrande",
+          "translit": "taʿẓīm"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
@@ -735,27 +800,32 @@
         {
           "ar": "رمي الجمرات",
           "tr": "ramy al-jamarāt",
-          "fr": "le jet des stèles, rite des journées de Minā en mémoire d’Ibrāhīm"
+          "fr": "le jet des stèles, rite des journées de Minā en mémoire d’Ibrāhīm",
+          "translit": "ramy al-jamarāt"
         },
         {
           "ar": "العقبة",
           "tr": "al-ʿAqaba",
-          "fr": "la borne de Minā : au-delà d’elle, nul campement ; sa jamra se jette sans arrêt"
+          "fr": "la borne de Minā : au-delà d’elle, nul campement ; sa jamra se jette sans arrêt",
+          "translit": "al-ʿAqaba"
         },
         {
           "ar": "رعاء الإبل",
           "tr": "ruʿāʾ al-ibil",
-          "fr": "les bouviers, premiers détenteurs de la licence de séjourner hors de Minā"
+          "fr": "les bouviers, premiers détenteurs de la licence de séjourner hors de Minā",
+          "translit": "riʿāʾ al-ibil"
         },
         {
           "ar": "هدي",
           "tr": "hady",
-          "fr": "l’offrande animale, due ici pour chaque nuit de Minā manquée"
+          "fr": "l’offrande animale, due ici pour chaque nuit de Minā manquée",
+          "translit": "hady"
         },
         {
           "ar": "نفاس",
           "tr": "nufāsʾ",
-          "fr": "l’accouchée, dont le jet reporté se rattrape à la levée de l’excuse"
+          "fr": "l’accouchée, dont le jet reporté se rattrape à la levée de l’excuse",
+          "translit": "nufās"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
@@ -789,27 +859,32 @@
         {
           "ar": "منى",
           "tr": "Minā",
-          "fr": "la vallée des journées du lancer, entre Muzdalifa et La Mecque"
+          "fr": "la vallée des journées du lancer, entre Muzdalifa et La Mecque",
+          "translit": "Minā"
         },
         {
           "ar": "التشريق",
           "tr": "tashrīq",
-          "fr": "les jours qui suivent le sacrifice, de manger, de boire et d’invocation"
+          "fr": "les jours qui suivent le sacrifice, de manger, de boire et d’invocation",
+          "translit": "at-tashrīq"
         },
         {
           "ar": "تكبير",
           "tr": "takbīr",
-          "fr": "la proclamation de la grandeur de Dieu, rythmée aux suites des prières ces jours-là"
+          "fr": "la proclamation de la grandeur de Dieu, rythmée aux suites des prières ces jours-là",
+          "translit": "takbīr"
         },
         {
           "ar": "قصر",
           "tr": "qaṣr",
-          "fr": "le raccourcissement de la prière à deux rakʿa, actif à Minā même pour le Mecquois"
+          "fr": "le raccourcissement de la prière à deux rakʿa, actif à Minā même pour le Mecquois",
+          "translit": "qaṣr"
         },
         {
           "ar": "مبيت",
           "tr": "mabīt",
-          "fr": "le séjour nocturne du pèlerin à Minā, deux ou trois nuits selon la hâte"
+          "fr": "le séjour nocturne du pèlerin à Minā, deux ou trois nuits selon la hâte",
+          "translit": "mabīt"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
@@ -843,27 +918,32 @@
         {
           "ar": "مزدلفة",
           "tr": "Muzdalifa",
-          "fr": "le lieu entre ʿArafa et Minā, nommé du rapprochement d’Allah"
+          "fr": "le lieu entre ʿArafa et Minā, nommé du rapprochement d’Allah",
+          "translit": "Muzdalifa"
         },
         {
           "ar": "البطن محصر",
           "tr": "Baṭn Muḥaṣṣir",
-          "fr": "vallon exclu du stationnement, qualifié de vallon du Feu"
+          "fr": "vallon exclu du stationnement, qualifié de vallon du Feu",
+          "translit": "al-baṭn muḥaṣṣar"
         },
         {
           "ar": "المشعر الحرام",
           "tr": "al-Mashʿar al-Ḥarām",
-          "fr": "le repère sacré de Muzdalifa où l’on stationne vers la qibla"
+          "fr": "le repère sacré de Muzdalifa où l’on stationne vers la qibla",
+          "translit": "al-mashʿar al-ḥarām"
         },
         {
           "ar": "العنق",
           "tr": "al-ʿanaq",
-          "fr": "la marche lente et recueillie de la monture, avant l’accélération an-nass"
+          "fr": "la marche lente et recueillie de la monture, avant l’accélération an-nass",
+          "translit": "al-ʿunuq"
         },
         {
           "ar": "إسفار",
           "tr": "isfār",
-          "fr": "l’aurore naissante, limite de la station d’invocation à Muzdalifa"
+          "fr": "l’aurore naissante, limite de la station d’invocation à Muzdalifa",
+          "translit": "isfār"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
@@ -897,27 +977,32 @@
         {
           "ar": "وقوف",
           "tr": "wuqūf",
-          "fr": "le stationnement à ʿArafa, pilier du pèlerinage au temps fixé"
+          "fr": "le stationnement à ʿArafa, pilier du pèlerinage au temps fixé",
+          "translit": "wuqūf"
         },
         {
           "ar": "عرنة",
           "tr": "ʿUrna",
-          "fr": "vallée dont le fond est le seul lieu exclu du stationnement"
+          "fr": "vallée dont le fond est le seul lieu exclu du stationnement",
+          "translit": "ʿarina"
         },
         {
           "ar": "نمرة",
           "tr": "Namira",
-          "fr": "la mosquée où le sermon et la prière réunie ont lieu"
+          "fr": "la mosquée où le sermon et la prière réunie ont lieu",
+          "translit": "Namira"
         },
         {
           "ar": "معصفرة",
           "tr": "muʿaṣfara",
-          "fr": "teinte de carthame : le voile d’Ibn ʿUmar dans le récit du jour"
+          "fr": "teinte de carthame : le voile d’Ibn ʿUmar dans le récit du jour",
+          "translit": "maʿṣufara"
         },
         {
           "ar": "رواح",
           "tr": "rawāḥ",
-          "fr": "le départ au plus tôt, convenance du jour de ʿArafa"
+          "fr": "le départ au plus tôt, convenance du jour de ʿArafa",
+          "translit": "rawāḥ"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
@@ -951,27 +1036,32 @@
         {
           "ar": "سعي",
           "tr": "saʿy",
-          "fr": "le parcours entre Ṣafā et Marwa, en sept longueurs"
+          "fr": "le parcours entre Ṣafā et Marwa, en sept longueurs",
+          "translit": "saʿy"
         },
         {
           "ar": "مناة",
           "tr": "Manāt",
-          "fr": "l’idole qui se dressait entre les deux buttes et causait la réticence des Anṣār"
+          "fr": "l’idole qui se dressait entre les deux buttes et causait la réticence des Anṣār",
+          "translit": "Manāt"
         },
         {
           "ar": "كَلَّا",
           "tr": "kallā",
-          "fr": "« non » : la particule d’ʿĀʾicha dont le sens (absolution ou commande) a été débattu"
+          "fr": "« non » : la particule d’ʿĀʾicha dont le sens (absolution ou commande) a été débattu",
+          "translit": "kallā"
         },
         {
           "ar": "ركن",
           "tr": "rukn",
-          "fr": "pilier : ce sans quoi le pèlerinage n’est pas valide et que le sang ne rachète pas"
+          "fr": "pilier : ce sans quoi le pèlerinage n’est pas valide et que le sang ne rachète pas",
+          "translit": "rukn"
         },
         {
           "ar": "قديد",
           "tr": "Qudayd",
-          "fr": "repère de l’accélération au fond du vallon, au niveau de Qudayd"
+          "fr": "repère de l’accélération au fond du vallon, au niveau de Qudayd",
+          "translit": "Qadīd"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
@@ -1005,27 +1095,32 @@
         {
           "ar": "طواف الوداع",
           "tr": "ṭawāf al-wadāʿ",
-          "fr": "le tour d’adieu, dernier acte avant de quitter La Mecque"
+          "fr": "le tour d’adieu, dernier acte avant de quitter La Mecque",
+          "translit": "ṭawāf al-wadāʿ"
         },
         {
           "ar": "مراهق",
           "tr": "mūrāhiq",
-          "fr": "le pèlerin qui arrive du dehors et se doit le tour d’arrivée"
+          "fr": "le pèlerin qui arrive du dehors et se doit le tour d’arrivée",
+          "translit": "murāhiq"
         },
         {
           "ar": "شعائر",
           "tr": "chaʿāʾir",
-          "fr": "les injonctions sacrées, que la piété des cœurs honore — appui coranique du cours"
+          "fr": "les injonctions sacrées, que la piété des cœurs honore — appui coranique du cours",
+          "translit": "shaʿāʾir"
         },
         {
           "ar": "لَا يَصَدِّرَنَّ",
           "tr": "lā yaṣaddiranna",
-          "fr": "« que nul ne reparte » : la formule d’ʿUmar fondant le tour d’adieu"
+          "fr": "« que nul ne reparte » : la formule d’ʿUmar fondant le tour d’adieu",
+          "translit": "lā yaṣaddiranna"
         },
         {
           "ar": "حيض",
           "tr": "ḥayḍ",
-          "fr": "la menstruation : elle lève le tour d’adieu, pas le tour d’obligation"
+          "fr": "la menstruation : elle lève le tour d’adieu, pas le tour d’obligation",
+          "translit": "ḥayḍ"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
@@ -1087,7 +1182,7 @@
         },
         {
           "ar": "أشواط",
-          "translit": "al-achwāṭ",
+          "translit": "achwāṭ",
           "fr": "les tours de la circumambulation — sept, dont trois pressés pour le ṭawāf d’arrivée"
         }
       ],
@@ -1546,7 +1641,7 @@
         },
         {
           "ar": "فدية",
-          "translit": "fiḍya",
+          "translit": "fadya",
           "fr": "offrande expiatoire due pour un interdit de l’iḥrām commis par nécessité"
         }
       ],
