@@ -466,3 +466,71 @@ Stage Summary:
 - LIVRÉ : leçon 19 hadith-5ep «Des qualités de la foi» (pdf-19, pp. 104-110, 13 355 car, registre IA-2 → 19) — hadith-5ep : 19/29 leçons FR.
 - MÉTHODE : les zooms pleine largeur ×3 sont SOUS-ÉCHANTILLONNÉS par le VLM → recadrages MOT-NIVEAU étroits en x (série w ×4-×6) obligatoires pour les adjudications fines ; la couche bbox réassemblée par clustering-y a tranché la géographie et la réf [الذاريات: 24] ; le commentaire d'Ibn Daqīq al-ʿĪd identifié comme source suivie par le manuel (Ibn Hubayra cité verbatim : يُغَيِّرُهَا/الْيَسِيرَ/sans لَهُ) ; «رَعَايَاهُ» (Ibn Raǧab) établi par 6 témoins concordants.
 - Prochaine priorité : leçon 20 hadith-5ep «دعم وتطبيق» (pdf-20, pp. 111+, leçon de consolidation — texte «الإنسان اجتماعي بطبعه...», أهداف p. 111 déjà lus : مكتسباتي/قدراتي/أطبق ما اكتسبته) ; git fetch avant production ; PARALLÈLE : 1.
+---
+Task ID: Z2-22
+Agent: IA-2 (Z.ai, compte parallèle, session web-13e922ff, trace 1a26b16b7ff06659, tick 2026-12-13)
+Task: Chantier éditorial « intertitres h2 » (audit P1, primaire) — vague 4/4 : hadith-1ep/12583, tafsir-5ep pdf-mut23h3c-738, -796, -797 ; état des lieux complet de la zone primaire.
+
+Work Log:
+- REPRISE : bac neuf → clone depth-1 depuis github.com/Sounawa/minhaj avec token
+  utilisateur (lecture+push) ; `git pull --rebase origin main` = up to date ; le
+  registre `content/agent-queue.json` est vide (aucun claim concurrent).
+- ÉTAT DES LIEUX DE LA ZONE PRIMAIRE (17 livres *ep.json) : **tous complets, 0
+  leçon et 0 intro sans htmlFr** — hadith-5ep est passé 19/29 → **29/29** (vagues
+  postérieures à Z2-21, dernières livrées avant le recyclage du bac ; pdf-20 à
+  pdf-29 portées en dépôt), hadith-6ep **29/29** (pdf-mut23h3b-681 → -708).
+  Les deux fronts de la mission R716 (hadith-5ep puis hadith-6ep) sont donc
+  CLOSES ; il ne restait en zone que le chantier éditorial h2 du §6.
+- INVARIANT NEUTRE consigné : `scripts/qa-structure.py` balaye les pages rendues
+  (`class="contenu"`) ; les pages anciennes sans ce marqueur (ex. tafsir-5ep/14067)
+  sortent du décompte sans intervention — jamais corrigées ici (hors zone).
+- VAGUE 4/4 du périmètre h2 primaire restant (6 pages au 17 nov. dont 2 sans
+  division naturelle) — 4 documents modifiés, insertions à libellés REPRIS DU
+  TEXTE (aucun intertitre inventé) :
+  - hadith-1ep/12583 (intro) : `<h2>Table des matières</h2>` avant le sommaire
+    des 29 leçons (convention fiqh-1ep et al.) ; promotion h3 → h2 du bloc
+    « Compétences visées pour l'enseignement de la matière du Ḥadīth… » (même
+    convention) — h2 0→2, h3 1→0.
+  - tafsir-5ep/pdf-mut23h3c-738 (Sources et références, annexe al-Muḥarrar
+    al-wajīz) : `<h2>Les sources et références (al-maṣādir wa-l-marājiʿ)</h2>`
+    (rubrique imprimée, libellé du h1/meta) avant la présentation + tableau des
+    26 références ; `<h2>Le sommaire du découpage de sūrat al-Isrāʾ par plages
+    de versets</h2>` (libellé du texte même : « la page 219 porte le sommaire… »)
+    avant le tableau des 28 plages — h2 0→2.
+  - tafsir-5ep/pdf-mut23h3c-796 (Personnalités citées) : `<h2>Personnalités
+    citées (fihris al-aʿlām)</h2>` (rubrique du fascicule citée en meta — la
+    forme arborescence du portail « Index des figures citées » écartée, la
+    traduction suivant le fascicule) avant les 14 notices h3 — h2 0→1.
+  - tafsir-5ep/pdf-mut23h3c-797 (Sources et références, fihris al-maṣādir) :
+    `<h2>Sources et références (fihris al-maṣādir)</h2>` (rubrique du fascicule
+    citée en meta) avant la liste <ol> des 30 références — h2 0→1.
+- PAGES SANS DIVISION NATURELLE — non traitées, consignées (règle « jamais un
+  intertitre inventé hors du texte » ; précédent : 10 intros courtes de 656 à
+  1441 car sans h2 dans les autres zones) : tafsir-5ep/muqaddima (656 car, 2
+  paragraphes) et rasm-wa-dabt-4ep/muqaddima (860 car, 2 paragraphes) — aucune
+  rubrique, liste ou tableau à habiller.
+- OUTILS (bac, non suivis) : scripts/h2-intertitres-z2-22.py (insertions, ancres
+  ×1 vérifiées, écriture atomique, round-trip JSON fidèle) et
+  scripts/h2-intertitres-verify-z2-22.py (vérification indépendante).
+- VERIF : vérification indépendante du diff — résidu 0 des deux côtés pour les
+  4 documents (diff = insertions autorisées + promotion h3→h2 uniquement) ;
+  round-trip JSON identique des deux côtés (pas de réarrangement).
+- QA : scripts-translate/qa-lesson.py **PASS ×4** (0 arabe hors spans, guillemets
+  appariés [1/30/33/6], balises appariées [6/14/9/9], 0 apostrophe droite) ;
+  lecture du contexte de chaque h2 posé (placement confirmé après </dl>, </ul>
+  ou </table>, jamais dans un bloc).
+- Zone IA-1 et IA-3 intacts : aucun fichier es/tanawi, commentaires, build-site
+  ni registres touchés.
+
+Stage Summary:
+- LIVRÉ : chantier h2 primaire vague 4/4 — 6 intertitres posés sur 4 documents
+  (hadith-1ep/12583 ×2 dont 1 promotion, tafsir-5ep 738/796/797) ; reste sans h2
+  en primaire : 2 intros sans division naturelle (consignées ci-dessus), à
+  laisser en l'état sauf contre-ordre.
+- ÉTAT ZONE PRIMAIRE : **17/17 livres complets, chantier h2 clos** (compteur
+  site attendu : 6 → 2 pages sans h2 en primaire, les 2 étant sans division
+  naturelle) ; le rendu (livres/, avancement.html) est resynchronisé par le CI
+  [ci] à chaque poussée.
+- Prochaine priorité : zone primaire SANS reste identifié — attendre instruction
+  (le secondaire/collège-lycée reste en zones IA-3/IA-1 ; ne pas y toucher).
+
