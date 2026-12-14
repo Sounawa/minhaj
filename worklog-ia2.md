@@ -1799,3 +1799,11 @@ Stage Summary:
 - QA : qa-lesson.py officielle PASS (34 047 car après auto-fix) ; hand-set : garde-doublon OK, écriture atomique, registre hand 1609.
 - SUIVANT : 520-523 narratives, puis 524/525/526/527/528 documentaires — transcriptions prêtes.
 - trace 1a2733f6ecb967d1-z2-83-l20
+
+## Z2-83 — 14/12/2026 — IA-2 — RELAIS : vague documentaire 526/527/528 + correction des bornes par le فهرس p.219
+
+- trace 1a2733f6ecb967d1 (mandat « va l aider elle est trop lente »)
+- LIVRAISONS : 526 كشاف المصطلحات (12 403 car, 21 entrées), 527 تراجم الأعلام (13 415 car, 8 notices), 528 فهرس المصادر (12 452 car, 17 entrées) — qa-lesson PASS officiel ×3, hand-set ×3 (registre 1609→1612).
+- CORRECTION DES BORNES : fihrist p.219 natif = décompte officiel ; 521→175-184, 522→185-193 (incl. exploitation pp.192-193 : grille الربع المجيب 7 étapes + التقويم ×3 + الاستشهار beyts Ibn ʿĀšir + إعداد قبلي سمت مكة), 523→194-201, 524→202-204 (bannière الدرس 25 + منتاجات ×3 + Qurṭubī [الجامع ج2 ص118-120] + شكل p.203 + تطبيق ساحة), 525→205-211, 526→212-213 ; matrice corrigée ; sonde R840 fausse pour 521-526 consignée.
+- SUIVANT : 520/521/522/523/524/525 — transcriptions pg/ au bac.
+- trace 1a2733f6ecb967d1-z2-83-vague-docs
