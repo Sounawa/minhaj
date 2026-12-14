@@ -1790,3 +1790,12 @@ Stage Summary:
 - REGISTRE : racine hand 1604 → 1608 (RÉPARATION : 513/516/517 des livraisons R840-R844 jamais ajoutés + 518) ; IA-2 hand 63 → 66 (réparation 513/516 + 518) ; miroir resynchronisé.
 - SUIVANT : leçon 20 أنشطة {14-19} (pdf-mut23h30-519, pp.164-168 ; transcriptions VLM pg/p164-168.json déjà au bac) ; fetch avant reprise.
 - trace 1a2730e018606ef1-z2-82-l19
+
+## Z2-83 — 14/12/2026 — IA-2 — RELAIS : LIVRAISON leçon 20 taqtit-tanawi-2 (pdf-mut23h30-519, أنشطة {14-19}, pp.164-168)
+
+- trace 1a2733f6ecb967d1 (mandat « va l aider elle est trop lente »)
+- BAC : pg/p147-191.json + pngs conservés du recyclage ; transcriptions VLM pg/p192-218.json produites EN DÉBUT DE SESSION (27 pages, r844-render-transcribe.py repris tel quel) — toute la matière des 9 leçons restantes est désormais transcrite au bac.
+- MATIÈRE L20 : objectifs ×3 (بم تحققت — أرسخ/أتمكن/أتدرب) ; activité 1 = extrait de la Risāla d'Ibn Abī Zayd al-Qayrawānî (متن الرسالة ص 20) sur les temps légaux des cinq prières, vocalisé et consigné lettre à lettre + traduction française au plus près + consigne ×3 (أشرح ما تحته خط — les 4 mots soulignés confirmés natives consignés) ; activité 2 = travail d'ateliers (grille خطة الإعداد/خطوات التنفيذ/مراحل الإنجاز والاستثمار + tableau عمل كل ورشة 3 ateliers faǧr/ʿišāʾ/faǧr + شبكة استخراج حصة الفجر أو العشاء en 18 étapes) ; activité 3 = tableau à remplir المطالف الفلكية الضرورية (4 parts du jour, 3 valeurs imprimées + case à extraire) ; activité 4 = suivi du dossier d'avril (5 visées) ; الإعداد القبلي (سعة المشرق والمغرب — annonce la leçon 21).
+- QA : qa-lesson.py officielle PASS (34 047 car après auto-fix) ; hand-set : garde-doublon OK, écriture atomique, registre hand 1609.
+- SUIVANT : 520-523 narratives, puis 524/525/526/527/528 documentaires — transcriptions prêtes.
+- trace 1a2733f6ecb967d1-z2-83-l20
