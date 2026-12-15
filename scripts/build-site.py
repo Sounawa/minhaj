@@ -72,14 +72,14 @@ CSS = r"""/* ==============================================================
   --naskh:"Noto Naskh Arabic","Amiri","Scheherazade New","Geeza Pro","Traditional Arabic",serif;
   --amiri:"Amiri","Noto Naskh Arabic","Scheherazade New","Traditional Arabic",serif;
   --serif:"EB Garamond","Iowan Old Style","Palatino Linotype",Georgia,serif;
-  --motif:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='84' height='84' viewBox='0 0 84 84'%3E%3Cg fill='none' stroke='%23e8cf9a' stroke-opacity='.13'%3E%3Cpath d='M42 9 L50 34 L75 42 L50 50 L42 75 L34 50 L9 42 L34 34 Z'/%3E%3Crect x='27' y='27' width='30' height='30' transform='rotate(45 42 42)'/%3E%3Ccircle cx='42' cy='42' r='5'/%3E%3Ccircle cx='0' cy='0' r='15'/%3E%3Ccircle cx='84' cy='0' r='15'/%3E%3Ccircle cx='0' cy='84' r='15'/%3E%3Ccircle cx='84' cy='84' r='15'/%3E%3C/g%3E%3C/svg%3E");
+  --motif:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='84' height='84' viewBox='0 0 84 84'%3E%3Cg fill='none' stroke='%238a9a55' stroke-opacity='.16'%3E%3Cpath d='M42 9 L50 34 L75 42 L50 50 L42 75 L34 50 L9 42 L34 34 Z'/%3E%3Crect x='27' y='27' width='30' height='30' transform='rotate(45 42 42)'/%3E%3Ccircle cx='42' cy='42' r='5'/%3E%3Ccircle cx='0' cy='0' r='15'/%3E%3Ccircle cx='84' cy='0' r='15'/%3E%3Ccircle cx='0' cy='84' r='15'/%3E%3Ccircle cx='84' cy='84' r='15'/%3E%3C/g%3E%3C/svg%3E");
   --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3CfeComponentTransfer%3E%3CfeFuncA type='linear' slope='.05'/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 /* Accent par matière (automne : olives, terres, bronzes) */
 [data-sujet="tawhid"]{--sujet:#4c5d1f}
 [data-sujet="fiqh"]{--sujet:#7a5418}
 [data-sujet="sira"]{--sujet:#9c4a12}
-[data-sujet="tajwid"]{--sujet:#8a6a14}
+[data-sujet="tajwid"]{--sujet:#7d5f12}
 [data-sujet="tafsir"]{--sujet:#57641d}
 [data-sujet="hadith"]{--sujet:#8c4a2a}
 [data-sujet="faraid"]{--sujet:#9c5c14}
@@ -113,17 +113,17 @@ a:hover{text-decoration:underline;color:var(--terracotta)}
 h1,h2,h3,h4{font-family:var(--serif);font-weight:600}
 
 /* ================= en-tête ================= */
-.en-tete{position:relative;background:linear-gradient(180deg,#384310,#2a340c 88%);color:#f2ecd9;border-bottom:1px solid #1f2707;overflow:hidden}
+.en-tete{position:relative;background:linear-gradient(180deg,#f3e9d2,#f5edda);color:var(--encre);border-bottom:1px solid var(--ligne-2);overflow:hidden}
 .en-tete::before{content:"";position:absolute;inset:0;background-image:var(--motif);opacity:.5;pointer-events:none}
 .en-tete::after{content:"";display:block;height:4px;position:relative;
-  background:repeating-linear-gradient(90deg,#b98a2e 0 18px,#6f5615 18px 21px,#55672a 21px 38px,#6f5615 38px 41px)}
+  repeating-linear-gradient(90deg,#d9b45c 0 18px,#a98b3a 18px 21px,#7d8c3e 21px 38px,#a98b3a 38px 41px)}
 .en-tete .interieur{position:relative;max-width:1160px;margin:0 auto;padding:11px 22px;display:flex;flex-wrap:wrap;gap:2px 22px;align-items:center}
 .en-tete .marque a{display:inline-flex;flex-direction:column;gap:1px}
-.en-tete .marque .arabe{font-family:var(--amiri);font-size:1.55rem;line-height:1.5;color:#f3e6c3}
-.en-tete .marque .sous-marque{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:#c4b88e}
+.en-tete .marque .arabe{font-family:var(--amiri);font-size:1.55rem;line-height:1.5;color:#3c4818}
+.en-tete .marque .sous-marque{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:#6b5d43}
 .en-tete .liens{margin-inline-start:auto;display:flex;gap:8px;font-size:.85rem;flex-wrap:wrap}
-.en-tete .liens a{color:#e8dbb2;border:1px solid rgba(232,219,178,.35);border-radius:99px;padding:4px 14px}
-.en-tete .liens a:hover{color:#fff3d0;border-color:rgba(240,223,174,.8);text-decoration:none;background:rgba(240,223,174,.08)}
+.en-tete .liens a{color:#4c5d1f;border:1px solid rgba(140,120,60,.45);border-radius:99px;padding:4px 14px;background:rgba(255,252,243,.5)}
+.en-tete .liens a:hover{color:#3c4818;border-color:#8a651c;text-decoration:none;background:rgba(217,180,92,.18)}
 
 /* ================= corps ================= */
 main{max-width:1160px;margin:0 auto;padding:26px 22px 44px}
@@ -133,25 +133,25 @@ main.lecture{max-width:960px}
 .fil .sep{margin:0 9px;color:var(--or-f)}
 
 /* ================= héro ================= */
-.heros.pleine{position:relative;background:linear-gradient(160deg,#33400f,#242d09 78%);color:#f2ecd9;
-  border-bottom:1px solid #1c2406;overflow:hidden;text-align:center;padding:52px 22px 46px}
+.heros.pleine{position:relative;background:linear-gradient(180deg,#f2e7cf,#f7f0de);color:var(--encre);
+  border-bottom:1px solid var(--ligne-2);overflow:hidden;text-align:center;padding:52px 22px 46px}
 .heros.pleine::before{content:"";position:absolute;inset:0;background-image:var(--motif);
   -webkit-mask-image:radial-gradient(760px 460px at 50% 0%,#000 30%,transparent 78%);
   mask-image:radial-gradient(760px 460px at 50% 0%,#000 30%,transparent 78%);pointer-events:none}
 .heros.pleine::after{content:"";position:absolute;left:0;right:0;bottom:0;height:5px;
-  background:repeating-linear-gradient(90deg,#b98a2e 0 18px,#6f5615 18px 21px,#55672a 21px 38px,#6f5615 38px 41px)}
+  repeating-linear-gradient(90deg,#d9b45c 0 18px,#a98b3a 18px 21px,#7d8c3e 21px 38px,#a98b3a 38px 41px)}
 .heros-interieur{position:relative;max-width:880px;margin:0 auto}
-.heros.pleine .surline{color:#d9b45c;letter-spacing:.17em;text-transform:uppercase;font-size:.78rem;font-weight:600;margin:0}
+.heros.pleine .surline{color:#9c4a12;letter-spacing:.17em;text-transform:uppercase;font-size:.78rem;font-weight:600;margin:0}
 .heros h1{margin:.3em 0 .1em}
-.heros h1 .arabe{font-family:var(--amiri);font-weight:700;font-size:clamp(2.5rem,6.4vw,3.7rem);line-height:1.8;color:#f3e6c3;display:block;text-shadow:0 2px 22px rgba(0,0,0,.35)}
-.heros.pleine .sous{color:#e3d8b4;max-width:700px;margin:.5em auto .2em;font-size:1.08rem;font-style:italic}
+.heros h1 .arabe{font-family:var(--amiri);font-weight:700;font-size:clamp(2.5rem,6.4vw,3.7rem);line-height:1.8;color:#3c4818;display:block}
+.heros.pleine .sous{color:#614f38;max-width:700px;margin:.5em auto .2em;font-size:1.08rem;font-style:italic}
 /* variante en panneau (hors-ligne, 404) */
-main .heros{max-width:880px;margin:6px auto 28px;text-align:center;background:linear-gradient(160deg,#33400f,#242d09 82%);border-radius:18px;padding:34px 26px 30px;color:#f2ecd9;position:relative;overflow:hidden;border:1px solid #1f2707}
+main .heros{max-width:880px;margin:6px auto 28px;text-align:center;background:linear-gradient(180deg,#f2e7cf,#f7f0de);border-radius:18px;padding:34px 26px 30px;color:var(--encre);position:relative;overflow:hidden;border:1px solid var(--ligne-2)}
 main .heros::before{content:"";position:absolute;inset:0;background-image:var(--motif);opacity:.6;pointer-events:none}
-main .heros .surline{color:#d9b45c;letter-spacing:.15em;text-transform:uppercase;font-size:.78rem;font-weight:600;margin:0;position:relative}
+main .heros .surline{color:#9c4a12;letter-spacing:.15em;text-transform:uppercase;font-size:.78rem;font-weight:600;margin:0;position:relative}
 main .heros h1{position:relative}
-main .heros h1 .arabe{font-family:var(--amiri);font-weight:700;font-size:2.25rem;line-height:1.85;color:#f3e6c3;display:block}
-main .heros .sous{color:#e3d8b4;max-width:680px;margin:.45em auto .2em;position:relative}
+main .heros h1 .arabe{font-family:var(--amiri);font-weight:700;font-size:2.25rem;line-height:1.85;color:#3c4818;display:block}
+main .heros .sous{color:#614f38;max-width:680px;margin:.45em auto .2em;position:relative}
 
 /* ornement : filets + trois losanges */
 .ornement{display:flex;align-items:center;gap:9px;max-width:420px;margin:18px auto 6px;position:relative}
@@ -161,32 +161,32 @@ main .heros .sous{color:#e3d8b4;max-width:680px;margin:.45em auto .2em;position:
 .ornement i:first-of-type{width:7px;height:7px}
 
 /* statistiques */
-.stats{display:flex;max-width:660px;margin:26px auto 4px;border:1px solid rgba(232,207,154,.4);border-radius:16px;background:rgba(255,253,246,.06);backdrop-filter:blur(2px);overflow:hidden;position:relative}
-.stat{flex:1;padding:15px 8px 12px;border-inline-end:1px solid rgba(232,207,154,.22)}
+.stats{display:flex;max-width:660px;margin:26px auto 4px;border:1px solid rgba(160,130,60,.45);border-radius:16px;background:rgba(255,253,246,.72);overflow:hidden;position:relative}
+.stat{flex:1;padding:15px 8px 12px;border-inline-end:1px solid rgba(160,130,60,.28)}
 .stat:last-child{border-inline-end:0}
-.stat b{display:block;font-size:1.7rem;line-height:1.15;color:#ecc987;font-variant-numeric:tabular-nums;font-weight:700}
-.stat span{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:#cfc49c}
+.stat b{display:block;font-size:1.7rem;line-height:1.15;color:#7a5418;font-variant-numeric:tabular-nums;font-weight:700}
+.stat span{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:#6b5d43}
 /* variante claire (hors-ligne/404 en panneau sombre -> mêmes tons) */
-main .heros .stats{border-color:rgba(232,207,154,.4);background:rgba(255,253,246,.06)}
+main .heros .stats{border-color:rgba(160,130,60,.45);background:rgba(255,253,246,.72)}
 
 /* progression */
 .prog{max-width:560px;margin:20px auto 0;position:relative}
-.barre{height:9px;background:rgba(0,0,0,.32);border:1px solid rgba(232,207,154,.35);border-radius:99px;overflow:hidden}
+.barre{height:9px;background:rgba(120,90,30,.14);border:1px solid rgba(160,130,60,.4);border-radius:99px;overflow:hidden}
 .barre span{display:block;height:100%;background:linear-gradient(90deg,#8a651c,#d9b45c 60%,#e8cf9a);border-radius:99px}
-.compte{font-size:.94rem;color:#ddd2ac;margin:10px 0 0}
-.compte strong{color:#f3e6c3;font-size:1.1rem}
+.compte{font-size:.94rem;color:#6b5d43;margin:10px 0 0}
+.compte strong{color:#3c4818;font-size:1.1rem}
 main .heros .prog{margin-top:18px}
 
 /* ================= recherche ================= */
 .recherche{position:relative;max-width:680px;margin:28px auto 6px}
-.recherche input{width:100%;font:17px/1.4 var(--serif);padding:14px 20px 14px 48px;border:1px solid rgba(201,185,141,.9);border-radius:14px;background:var(--carte);color:var(--encre);box-shadow:0 6px 18px -8px rgba(0,0,0,.45),0 2px 6px -3px rgba(120,90,30,.3)}
+.recherche input{width:100%;font:17px/1.4 var(--serif);padding:14px 20px 14px 48px;border:1px solid rgba(201,185,141,.9);border-radius:14px;background:var(--carte);color:var(--encre);box-shadow:0 6px 16px -10px rgba(120,90,30,.35),0 2px 6px -3px rgba(120,90,30,.2)}
 .recherche input::placeholder{color:#8b7c5e;font-style:italic}
 .recherche input:focus{border-color:#d9b45c;outline:2px solid rgba(217,180,92,.4)}
 .recherche input{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Ccircle cx='8.5' cy='8.5' r='5.5' fill='none' stroke='%238a651c' stroke-width='2'/%3E%3Cline x1='13' y1='13' x2='18' y2='18' stroke='%238a651c' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:16px 50%;background-size:19px}
-.statut{color:#cfc49c;font-size:.85rem;margin:8px 4px}
+.statut{color:#6e6046;font-size:.85rem;margin:8px 4px}
 .resultats{margin-top:12px;text-align:start}
 .resultats ol{list-style:none;margin:8px 0 0;padding:0}
-.resultats li{background:var(--carte);border:1px solid var(--ligne);border-radius:12px;padding:13px 17px;margin-bottom:9px;box-shadow:0 4px 14px -8px rgba(0,0,0,.5);color:var(--encre)}
+.resultats li{background:var(--carte);border:1px solid var(--ligne);border-radius:12px;padding:13px 17px;margin-bottom:9px;box-shadow:0 4px 14px -8px rgba(70,50,15,.35);color:var(--encre)}
 .resultats li.r-livre{border-inline-start:4px solid var(--olive)}
 .resultats li.r-lecon{border-inline-start:4px solid var(--or)}
 .resultats .r-titre{font-weight:700}
@@ -194,8 +194,8 @@ main .heros .prog{margin-top:18px}
 .resultats .r-livre-n{color:var(--gris);font-size:.8rem;margin-inline-start:9px;letter-spacing:.04em}
 .resultats .r-extrait{margin:7px 0 0;font-size:.94rem;color:var(--encre-2);line-height:2.05}
 .resultats .r-extrait mark{background:var(--or-p);color:var(--encre);padding:0 3px;border-radius:3px}
-.resultats .r-compte{color:#cfc49c;font-size:.88rem;margin:12px 4px}
-main .heros .resultats .r-compte{color:#cfc49c}
+.resultats .r-compte{color:#6e6046;font-size:.88rem;margin:12px 4px}
+main .heros .resultats .r-compte{color:#6e6046}
 
 /* ================= navigation par cycle ================= */
 .cycle-nav{position:sticky;top:0;z-index:50;background:rgba(245,237,218,.94);backdrop-filter:blur(9px);border-bottom:1px solid var(--ligne-2);box-shadow:0 6px 18px -14px rgba(70,50,15,.5)}
@@ -217,19 +217,19 @@ main .heros .resultats .r-compte{color:#cfc49c}
 details.cycle{margin:36px 0 10px;scroll-margin-top:60px}
 .cycle{scroll-margin-top:60px}
 .cycle-tete{position:relative;display:flex;align-items:center;gap:18px;flex-wrap:wrap;
-  border-radius:18px;padding:20px 26px;color:#f6efdb;overflow:hidden;border:1px solid rgba(31,39,7,.55);
-  background:radial-gradient(620px 220px at 88% -46%,rgba(232,207,154,.22),transparent 62%),linear-gradient(122deg,var(--cycle-nuit,#4a3210),var(--cycle,#7a5418) 88%);
-  box-shadow:0 18px 34px -24px rgba(50,32,8,.75)}
+  border-radius:18px;padding:20px 26px;color:var(--encre);overflow:hidden;border:1px solid var(--ligne-2);border-inline-start:6px solid var(--cycle,#7a5418);
+  background:linear-gradient(122deg,var(--cycle-voile,#f3ead8),var(--carte-2) 88%);
+  box-shadow:0 14px 30px -24px rgba(70,50,15,.45)}
 details.cycle>summary.cycle-tete{cursor:pointer;list-style:none;-webkit-user-select:none;user-select:none;transition:filter .15s ease,box-shadow .15s ease}
 details.cycle>summary.cycle-tete::-webkit-details-marker{display:none}
 details.cycle>summary.cycle-tete::marker{content:""}
-details.cycle>summary.cycle-tete:hover{filter:brightness(1.09);box-shadow:0 24px 44px -26px rgba(50,32,8,.95)}
+details.cycle>summary.cycle-tete:hover{filter:none;background:linear-gradient(122deg,var(--cycle-voile,#f3ead8),var(--carte) 88%);box-shadow:0 18px 36px -24px rgba(70,50,15,.55)}
 details.cycle[open]>summary.cycle-tete{border-radius:18px 18px 0 0;box-shadow:none}
 details.cycle[open]>summary.cycle-tete:hover{filter:brightness(1.04)}
 .cycle-chev{position:relative;flex:none;width:38px;height:38px;margin-inline-start:2px;border-radius:50%;
-  border:1.5px solid rgba(232,207,154,.65);background:rgba(0,0,0,.24);display:grid;place-items:center;color:#ecc987;
+  border:1.5px solid var(--ligne-2);background:var(--carte);display:grid;place-items:center;color:var(--encre-2);
   transition:transform .24s ease,background .15s ease}
-details.cycle>summary.cycle-tete:hover .cycle-chev{background:rgba(0,0,0,.42)}
+details.cycle>summary.cycle-tete:hover .cycle-chev{background:var(--fond-2);border-color:var(--or)}
 details.cycle[open] .cycle-chev{transform:rotate(180deg)}
 .cycle-corps{border:1px solid var(--ligne-2);border-top:0;border-radius:0 0 18px 18px;
   background:rgba(255,252,243,.5);padding:4px 20px 12px}
@@ -239,15 +239,15 @@ details.cycle[open] .cycle-corps{animation:cycle-apparait .28s ease}
   details.cycle[open] .cycle-corps{animation:none}
   html{scroll-behavior:auto}
 }
-.cycle-tete::before{content:"";position:absolute;inset:0;background-image:var(--motif);opacity:.55;pointer-events:none}
-.cycle-medaille{position:relative;flex:none;width:54px;height:54px;border-radius:50%;border:2px solid rgba(232,207,154,.75);
-  background:rgba(0,0,0,.22);display:grid;place-items:center;font:700 1.5rem/1 var(--serif);color:#ecc987;
-  box-shadow:inset 0 0 0 3px rgba(0,0,0,.18)}
+.cycle-tete::before{content:"";position:absolute;inset:0;background-image:var(--motif);opacity:.4;pointer-events:none}
+.cycle-medaille{position:relative;flex:none;width:54px;height:54px;border-radius:50%;border:2px solid var(--cycle-nuit,#4a3210);
+  background:var(--cycle,#7a5418);display:grid;place-items:center;font:700 1.5rem/1 var(--serif);color:#fff;
+  box-shadow:inset 0 0 0 3px rgba(255,255,255,.18)}
 .cycle-titres{position:relative;flex:1;min-width:230px}
-.cycle-titres h2{margin:0;font-size:1.42rem;line-height:1.35;font-weight:600;letter-spacing:.01em;color:#f8f1dd}
-.cycle-titres .cycle-meta{margin:3px 0 0;font-size:.86rem;color:#eee1c3;letter-spacing:.03em}
-.cycle-ar{position:relative;font-family:var(--amiri);font-size:1.85rem;line-height:1.7;color:#f0dfae;white-space:nowrap}
-.cycle-compte{position:relative;flex:none;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:#f0dfae;border:1px solid rgba(232,207,154,.55);border-radius:99px;padding:6px 14px;background:rgba(0,0,0,.18);white-space:nowrap}
+.cycle-titres h2{margin:0;font-size:1.42rem;line-height:1.35;font-weight:600;letter-spacing:.01em;color:#2b2113}
+.cycle-titres .cycle-meta{margin:3px 0 0;font-size:.86rem;color:#6b5d43;letter-spacing:.03em}
+.cycle-ar{position:relative;font-family:var(--amiri);font-size:1.85rem;line-height:1.7;color:var(--cycle-nuit,var(--encre));white-space:nowrap}
+.cycle-compte{position:relative;flex:none;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--cycle-nuit,#4a3210);border:1px solid var(--ligne-2);border-radius:99px;padding:6px 14px;background:rgba(255,252,243,.75);white-space:nowrap}
 
 /* sous-onglet d'un niveau — details.niveau imbriqué dans le cycle.
    Refermé par défaut : un niveau = une ligne compacte (badge, libellés,
@@ -290,8 +290,8 @@ details.niveau[open] .niveau-corps{animation:cycle-apparait .26s ease}
 .carte::after{content:"";position:absolute;top:9px;inset-inline-end:9px;width:20px;height:20px;border-top:1px solid rgba(185,138,46,.4);border-inline-end:1px solid rgba(185,138,46,.4);border-start-end-radius:7px}
 .carte:hover{text-decoration:none;transform:translateY(-3px);box-shadow:0 16px 30px -16px rgba(70,50,15,.5);border-color:var(--ligne-2);border-inline-start-color:var(--sujet);color:inherit}
 .puces{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px;position:relative}
-.chip{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:var(--encre-2);border:1px solid var(--ligne-2);border-radius:99px;padding:2.5px 11px;background:var(--carte-2);white-space:nowrap}
-.chip-sujet{color:var(--sujet,#5c5218);border-color:var(--sujet,#c9b98d);background:transparent}
+.chip{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:#614f38;border:1px solid rgba(160,130,60,.28);border-radius:99px;padding:2.5px 11px;background:var(--fond-2);white-space:nowrap}
+.chip-sujet{color:var(--sujet,#5c5218);border-color:var(--sujet,#c9b98d);background:rgba(255,252,243,.6)}
 .chip-lien{cursor:pointer;font-size:.75rem;padding:5px 14px}
 a.chip-lien:hover{text-decoration:none;border-color:var(--or);color:var(--or-f)}
 .carte .t-ar{font-family:var(--amiri);font-size:1.5rem;line-height:2.1;text-align:center;display:block;margin:1px 0 7px;color:#35420f;position:relative}
@@ -398,22 +398,22 @@ details.lecon .contenu::before,details.lecon .contenu::after{display:none}
 .hors-ligne-partie::before{content:"";width:10px;height:10px;background:var(--or);transform:rotate(45deg);flex:none}
 
 /* ================= bandeau (404, ancien lecteur) ================= */
-.bandeau{background:linear-gradient(180deg,#384310,#2a340c);border-bottom:3px solid var(--or);color:#f2ecd9;text-align:center;font-size:.88rem;padding:10px 16px}
-.bandeau a{color:#f3e0b0;font-weight:700;text-decoration:underline}
+.bandeau{background:#f2e7cf;border-bottom:3px solid var(--or);color:#5c5218;text-align:center;font-size:.88rem;padding:10px 16px}
+.bandeau a{color:#9c4a12;font-weight:700;text-decoration:underline}
 
 /* ================= pied de page ================= */
-.pied{position:relative;background:linear-gradient(180deg,#333f0e,#242d09);color:#cfc6a6;margin-top:48px;overflow:hidden}
+.pied{position:relative;background:linear-gradient(180deg,#f3e9d2,#efe4c9);color:#6b5d43;border-top:1px solid var(--ligne-2);margin-top:48px;overflow:hidden}
 .pied::before{content:"";position:absolute;inset:0;background-image:var(--motif);opacity:.35;pointer-events:none}
 .pied::after{content:"";position:relative;display:block;height:4px;
-  background:repeating-linear-gradient(90deg,#8a651c 0 18px,#5b6a2c 18px 36px,#8a651c 36px 39px)}
+  repeating-linear-gradient(90deg,#d9b45c 0 18px,#a98b3a 18px 21px,#7d8c3e 21px 38px,#a98b3a 36px 39px)}
 .pied .interieur{position:relative;max-width:1160px;margin:0 auto;padding:28px 22px 32px;text-align:center;font-size:.86rem;line-height:2}
 .pied-orn{display:flex;align-items:center;justify-content:center;gap:8px;margin:0 0 12px}
 .pied-orn i{width:5px;height:5px;background:var(--or);transform:rotate(45deg)}
 .pied-orn i:first-child{width:7px;height:7px}
-.pied-orn span{width:60px;height:1px;background:linear-gradient(90deg,transparent,#8a651c)}
-.pied-orn span:last-child{background:linear-gradient(90deg,#8a651c,transparent)}
-.pied a{color:#e8c98c}
-.pied .pied-liens span{margin:0 8px;color:#7a7355}
+.pied-orn span{width:60px;height:1px;background:linear-gradient(90deg,transparent,#a98b3a)}
+.pied-orn span:last-child{background:linear-gradient(90deg,#a98b3a,transparent)}
+.pied a{color:#9c4a12}
+.pied .pied-liens span{margin:0 8px;color:#8b7c5e}
 
 /* ================= statut de traduction (savante / auto) — R715 ================= */
 .puce-trad{flex:none;align-self:center;font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;font-weight:700;border-radius:99px;padding:3px 12px;border:1px solid var(--ligne-2);white-space:nowrap}
@@ -426,7 +426,6 @@ details.lecon .contenu::before,details.lecon .contenu::after{display:none}
 
 /* section « traduction savante » de l'accueil */
 .zone-savante{max-width:1160px;margin:30px auto 0;padding:0 22px}
-.cycle-savante>summary.cycle-tete{background:radial-gradient(620px 220px at 88% -46%,rgba(232,207,154,.22),transparent 62%),linear-gradient(122deg,var(--cycle-nuit,#543f0e),var(--cycle,#8a651c) 88%)}
 .savante-note{font-size:.94rem;line-height:1.8;color:var(--encre-2);background:var(--carte-2);border:1px dashed var(--ligne-2);border-radius:10px;padding:12px 16px;margin:14px 2px}
 .savante-note strong{color:var(--encre)}
 .savante-liste{list-style:none;margin:0 0 8px;padding:0}
@@ -467,7 +466,7 @@ details.lecon .contenu::before,details.lecon .contenu::after{display:none}
   .pn{grid-template-columns:1fr}
   .pn .pn-sommaire{order:-1}
   .stats{flex-direction:column}
-  .stat{border-inline-end:0;border-bottom:1px solid rgba(232,207,154,.22);padding:11px 8px 9px}
+  .stat{border-inline-end:0;border-bottom:1px solid rgba(160,130,60,.28);padding:11px 8px 9px}
   .stat:last-child{border-bottom:0}
   .cycle-nav{top:0}
   .cycle-nav .interieur{padding:8px 12px;gap:7px}
@@ -533,7 +532,6 @@ details.lecon .contenu::before,details.lecon .contenu::after{display:none}
 .comm-compte-livre{color:var(--olive-f)}
 /* zone d'avancement sur l'accueil */
 .zone-commentaires{max-width:1160px;margin:30px auto 0;padding:0 22px}
-.cycle-comm>summary.cycle-tete{background:radial-gradient(620px 220px at 88% -46%,rgba(178,196,120,.28),transparent 62%),linear-gradient(122deg,var(--olive-nuit),var(--olive) 88%)}
 .comm-liste{list-style:none;margin:14px 0 0;padding:0}
 .comm-liste li{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;padding:10px 4px;border-top:1px solid var(--ligne-2)}
 .comm-livre{font-weight:600;color:var(--encre);text-decoration:none}
@@ -550,8 +548,8 @@ details.lecon .contenu::before,details.lecon .contenu::after{display:none}
    Page « Avancement » — documents faits / restants (R721)
    ============================================================ */
 .lien-av-line{margin-top:16px;position:relative}
-.heros a.lien-av{color:#e8cf9a;font-size:.95rem;text-decoration:none;border-bottom:1px dotted rgba(232,207,154,.55);padding-bottom:1px}
-.heros a.lien-av:hover,.heros a.lien-av:focus-visible{color:#f3e6c3;border-bottom-color:#f3e6c3}
+.heros a.lien-av{color:#9c4a12;font-size:.95rem;text-decoration:none;border-bottom:1px dotted rgba(156,74,18,.55);padding-bottom:1px}
+.heros a.lien-av:hover,.heros a.lien-av:focus-visible{color:#7a3a0d;border-bottom-color:#7a3a0d}
 .av-bloc{max-width:1120px;margin:30px auto;padding:0 18px}
 .av-bloc h2{font-size:1.35rem;color:var(--encre);margin:0 0 12px}
 .av-note{font-size:.92rem;color:var(--encre-2);margin:0 0 14px;max-width:920px;line-height:1.65}
@@ -660,201 +658,92 @@ details.lecon .contenu::before,details.lecon .contenu::after{display:none}
 .comm-sig{font-size:.75rem;color:var(--gris);border-top:1px dashed var(--ligne);
   padding-top:.5rem;margin:1rem 0 0}
 .comm-sig .comm-ar{margin-inline-start:.4rem}
+/* ==============================================================
+   Z2-96 — refonte graphique du milieu (audit direction artistique)
+   Un seul thème : jour permanent. Hiérarchie cycle → niveau → carte.
+   ============================================================== */
 
-/* ============================================================
-   Mode nuit — le même automne maghrébin, lu à la lune.
-   [data-theme="nuit"] : choix explicite via le bouton d'en-tête ;
-   prefers-color-scheme: dark : défaut du système,
-   sauf si l'utilisateur a explicitement choisi « jour ».
-   Le motif zellige et le grain (traits clairs, faible opacité)
-   sont conservés tels quels : ils gagnent en éclat sur fond nuit.
-   ============================================================ */
-:root[data-theme="nuit"]{
-  --fond:#2a3220;
-  --fond-2:#313a26;
-  --carte:#353e2b;
-  --carte-2:#2f3824;
-  --encre:#f2ecd9;
-  --encre-2:#d9cea9;
-  --gris:#b6ac84;
-  --terracotta:#efab6a;
-  --terracotta-f:#f3b377;
-  --or:#e0b858;
-  --or-f:#e4bd62;
-  --or-p:#4a411e;
-  --or-haut:#e8cf9a;
-  --olive:#a6ba5e;
-  --olive-f:#b4c770;
-  --olive-nuit:#39451f;
-  --ligne:#556340;
-  --ligne-2:#72805a;
-}
-@media (prefers-color-scheme: dark){
-  :root:not([data-theme="jour"]){
-    --fond:#2a3220;
-    --fond-2:#313a26;
-    --carte:#353e2b;
-    --carte-2:#2f3824;
-    --encre:#f2ecd9;
-    --encre-2:#d9cea9;
-    --gris:#b6ac84;
-    --terracotta:#efab6a;
-    --terracotta-f:#f3b377;
-    --or:#e0b858;
-    --or-f:#e4bd62;
-    --or-p:#4a411e;
-    --or-haut:#e8cf9a;
-    --olive:#a6ba5e;
-    --olive-f:#b4c770;
-    --olive-nuit:#39451f;
-    --ligne:#556340;
-    --ligne-2:#72805a;
-  }
-}
-/* accents matière éclaircis pour rester lisibles sur fond nuit */
-:root[data-theme="nuit"] [data-sujet="tawhid"]{--sujet:#a4bc5e}
-:root[data-theme="nuit"] [data-sujet="fiqh"]{--sujet:#d3a052}
-:root[data-theme="nuit"] [data-sujet="sira"]{--sujet:#e08a4e}
-:root[data-theme="nuit"] [data-sujet="tajwid"]{--sujet:#d9b45a}
-:root[data-theme="nuit"] [data-sujet="tafsir"]{--sujet:#a9bd62}
-:root[data-theme="nuit"] [data-sujet="hadith"]{--sujet:#d69a6e}
-:root[data-theme="nuit"] [data-sujet="faraid"]{--sujet:#dda04f}
-:root[data-theme="nuit"] [data-sujet="usul-fiqh"]{--sujet:#c2b25f}
-:root[data-theme="nuit"] [data-sujet="mantiq"]{--sujet:#8fb0a2}
-:root[data-theme="nuit"] [data-sujet="ulum-hadith"]{--sujet:#d08a4c}
-:root[data-theme="nuit"] [data-sujet="ulum-quran"]{--sujet:#a0b85c}
-:root[data-theme="nuit"] [data-sujet="qiraat"]{--sujet:#d3a356}
-:root[data-theme="nuit"] [data-sujet="rasm-wa-dabt"]{--sujet:#7fb096}
-:root[data-theme="nuit"] [data-sujet="taqtit"]{--sujet:#c9ab5e}
-:root[data-theme="nuit"] [data-sujet="fikr-islami"]{--sujet:#db8a52}
-:root[data-theme="nuit"] [data-sujet="usul-qiyam"]{--sujet:#a7bd60}
-:root[data-theme="nuit"] [data-sujet="nahu"]{--sujet:#cc8a5e}
-:root[data-theme="nuit"] [data-sujet="balagha"]{--sujet:#d0a04e}
-:root[data-theme="nuit"] [data-sujet="adab"]{--sujet:#b0a054}
-:root[data-theme="nuit"] [data-sujet=""]{--sujet:#c2b25f}
-@media (prefers-color-scheme: dark){
-  :root:not([data-theme="jour"]) [data-sujet="tawhid"]{--sujet:#a4bc5e}
-  :root:not([data-theme="jour"]) [data-sujet="fiqh"]{--sujet:#d3a052}
-  :root:not([data-theme="jour"]) [data-sujet="sira"]{--sujet:#e08a4e}
-  :root:not([data-theme="jour"]) [data-sujet="tajwid"]{--sujet:#d9b45a}
-  :root:not([data-theme="jour"]) [data-sujet="tafsir"]{--sujet:#a9bd62}
-  :root:not([data-theme="jour"]) [data-sujet="hadith"]{--sujet:#d69a6e}
-  :root:not([data-theme="jour"]) [data-sujet="faraid"]{--sujet:#dda04f}
-  :root:not([data-theme="jour"]) [data-sujet="usul-fiqh"]{--sujet:#c2b25f}
-  :root:not([data-theme="jour"]) [data-sujet="mantiq"]{--sujet:#8fb0a2}
-  :root:not([data-theme="jour"]) [data-sujet="ulum-hadith"]{--sujet:#d08a4c}
-  :root:not([data-theme="jour"]) [data-sujet="ulum-quran"]{--sujet:#a0b85c}
-  :root:not([data-theme="jour"]) [data-sujet="qiraat"]{--sujet:#d3a356}
-  :root:not([data-theme="jour"]) [data-sujet="rasm-wa-dabt"]{--sujet:#7fb096}
-  :root:not([data-theme="jour"]) [data-sujet="taqtit"]{--sujet:#c9ab5e}
-  :root:not([data-theme="jour"]) [data-sujet="fikr-islami"]{--sujet:#db8a52}
-  :root:not([data-theme="jour"]) [data-sujet="usul-qiyam"]{--sujet:#a7bd60}
-  :root:not([data-theme="jour"]) [data-sujet="nahu"]{--sujet:#cc8a5e}
-  :root:not([data-theme="jour"]) [data-sujet="balagha"]{--sujet:#d0a04e}
-  :root:not([data-theme="jour"]) [data-sujet="adab"]{--sujet:#b0a054}
-  :root:not([data-theme="jour"]) [data-sujet=""]{--sujet:#c2b25f}
-}
-/* bouton bascule nuit/jour — même pilule que les liens d'en-tête */
-.en-tete .bascule-nuit{margin-inline-start:16px;color:#e8dbb2;background:rgba(232,219,178,.08);border:1px solid rgba(232,219,178,.35);border-radius:99px;padding:4px 14px;font:inherit;letter-spacing:.02em;cursor:pointer}
-.en-tete .bascule-nuit:hover{color:#fff3d0;border-color:rgba(240,223,174,.8);background:rgba(240,223,174,.12);text-decoration:none}
-.en-tete .bascule-nuit:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+/* plateau des cycles teinté : 3 valeurs nettes page / plateau / carte */
+.cycle-corps{background:rgba(237,223,194,.45);padding:14px 18px 16px}
 
-/* éléments à couleurs codées en dur — équivalents nuit */
-:root[data-theme="nuit"] .contenu [lang="ar"]{color:#e9dfc2}
-:root[data-theme="nuit"] .puce-trad.sav{color:#b9cd7a;border-color:#6d7d3e;background:#343f24}
-:root[data-theme="nuit"] .chip-sav{color:#b9cd7a;border-color:#6d7d3e;background:#343f24}
-:root[data-theme="nuit"] .t-regle{background:#35411f;color:#b9cd7a}
-:root[data-theme="nuit"] .t-attention{background:#402822;color:#e09080}
-:root[data-theme="nuit"] .t-methode{background:#263828;color:#85c095}
-:root[data-theme="nuit"] .t-langue{color:#e0b858}
-:root[data-theme="nuit"] .essentiel-comm{background:linear-gradient(135deg,#333d28,#2e3723);border-color:#4e5b3c}
-:root[data-theme="nuit"] .cycle-nav{background:rgba(42,50,32,.94)}
-:root[data-theme="nuit"] .cycle-nav a:hover{color:#b4c770}
-:root[data-theme="nuit"] .cycle-nav a b.nav-n{color:#b4c770}
-@media (prefers-color-scheme: dark){
-  :root:not([data-theme="jour"]) .contenu [lang="ar"]{color:#e9dfc2}
-  :root:not([data-theme="jour"]) .puce-trad.sav{color:#b9cd7a;border-color:#6d7d3e;background:#343f24}
-  :root:not([data-theme="jour"]) .chip-sav{color:#b9cd7a;border-color:#6d7d3e;background:#343f24}
-  :root:not([data-theme="jour"]) .t-regle{background:#35411f;color:#b9cd7a}
-  :root:not([data-theme="jour"]) .t-attention{background:#402822;color:#e09080}
-  :root:not([data-theme="jour"]) .t-methode{background:#263828;color:#85c095}
-  :root:not([data-theme="jour"]) .t-langue{color:#e0b858}
-  :root:not([data-theme="jour"]) .essentiel-comm{background:linear-gradient(135deg,#333d28,#2e3723);border-color:#4e5b3c}
-  :root:not([data-theme="jour"]) .cycle-nav{background:rgba(42,50,32,.94)}
-  :root:not([data-theme="jour"]) .cycle-nav a:hover{color:#b4c770}
-  :root:not([data-theme="jour"]) .cycle-nav a b.nav-n{color:#b4c770}
-}
+/* rythme unique : 44 entre rayonnages, 14 entre tablettes */
+details.cycle{margin:44px 0 16px}
+details.niveau{margin:14px 0;scroll-margin-top:86px}
+details.niveau>summary.niveau-tete{gap:14px;padding:13px 18px}
+.niveau-corps{padding:6px 16px 16px}
+.niveau-filet{margin-inline:6px}
+details.cycle,.cycle{scroll-margin-top:78px}
 
-/* feuille de leçon et dernières bulles claires — équivalents nuit */
-:root[data-theme="nuit"] .contenu{background:#333d29;border-color:#556340}
-:root[data-theme="nuit"] .chip-comm{background:#343f24;color:#b4c770}
-:root[data-theme="nuit"] .t-def{background:#2a3547;color:#a3b6d9}
-:root[data-theme="nuit"] .t-debat{background:#3d2a1c;color:#eba870}
-:root[data-theme="nuit"] .cycle-corps{background:rgba(47,56,36,.55)}
-:root[data-theme="nuit"] details.niveau[open]{background:rgba(47,56,36,.55)}
-@media (prefers-color-scheme: dark){
-  :root:not([data-theme="jour"]) .contenu{background:#333d29;border-color:#556340}
-  :root:not([data-theme="jour"]) .chip-comm{background:#343f24;color:#b4c770}
-  :root:not([data-theme="jour"]) .t-def{background:#2a3547;color:#a3b6d9}
-  :root:not([data-theme="jour"]) .t-debat{background:#3d2a1c;color:#eba870}
-  :root:not([data-theme="jour"]) .cycle-corps{background:rgba(47,56,36,.55)}
-  :root:not([data-theme="jour"]) details.niveau[open]{background:rgba(47,56,36,.55)}
-}
+/* cartes : titres arabes bornés, pieds alignés sur la même ligne de sol */
+.carte .t-ar{font-size:1.32rem;line-height:1.85;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+.carte .t-fr{flex:0 0 auto}
+.carte-pied{margin-top:auto}
+.carte .puces{justify-content:center}
 
-/* titres, emphases et compteurs à encre foncée codée — équivalents nuit */
-:root[data-theme="nuit"] .contenu h1,
-:root[data-theme="nuit"] .contenu h2,
-:root[data-theme="nuit"] .contenu dt,
-:root[data-theme="nuit"] .carte .t-ar,
-:root[data-theme="nuit"] .livre-tete h1 .arabe,
-:root[data-theme="nuit"] .section-livre>h2,
-:root[data-theme="nuit"] .hors-ligne-partie{color:#e2d8b3}
-:root[data-theme="nuit"] .contenu [lang="ar"],
-:root[data-theme="nuit"] .sav-ar{color:#e9dfc2}
-:root[data-theme="nuit"] .contenu em{color:#dfb271}
-:root[data-theme="nuit"] .av-table td.n.reste{color:#e6a069}
-:root[data-theme="nuit"] .av-table td.n.av-zero{color:#e58f75}
-:root[data-theme="nuit"] .pied .pied-liens span{color:#b3a983}
-@media (prefers-color-scheme: dark){
-  :root:not([data-theme="jour"]) .contenu h1,
-  :root:not([data-theme="jour"]) .contenu h2,
-  :root:not([data-theme="jour"]) .contenu dt,
-  :root:not([data-theme="jour"]) .carte .t-ar,
-  :root:not([data-theme="jour"]) .livre-tete h1 .arabe,
-  :root:not([data-theme="jour"]) .section-livre>h2,
-  :root:not([data-theme="jour"]) .hors-ligne-partie{color:#e2d8b3}
-  :root:not([data-theme="jour"]) .contenu [lang="ar"],
-  :root:not([data-theme="jour"]) .sav-ar{color:#e9dfc2}
-  :root:not([data-theme="jour"]) .contenu em{color:#dfb271}
-  :root:not([data-theme="jour"]) .av-table td.n.reste{color:#e6a069}
-  :root:not([data-theme="jour"]) .av-table td.n.av-zero{color:#e58f75}
-  :root:not([data-theme="jour"]) .pied .pied-liens span{color:#b3a983}
-}
+/* la carte orpheline d'une rangée impaire occupe toute la largeur */
+.grille>.carte-cadre:last-child:nth-child(odd){grid-column:1/-1}
+.grille>.carte-cadre:last-child:nth-child(odd) .carte{text-align:center}
+.grille>.carte-cadre:last-child:nth-child(odd) .carte .puces{justify-content:center}
+.grille>.carte-cadre:last-child:nth-child(odd) .carte .t-fr{margin-inline:auto}
 
-/* ============================================================
-   Z2-94 — correctifs de contraste nuit : puces, badges et
-   dégradés olive dont le texte clair tombait sous 4,5:1.
-   ============================================================ */
-:root[data-theme="nuit"] .puce-comm{background:#333d29;color:#b4c770;border-color:#556340}
-:root[data-theme="nuit"] .lecons .fait .badge{background:linear-gradient(150deg,#5c6d27,#62702a);border-color:#62702a;color:#f6f2df}
-:root[data-theme="nuit"] .pn .pn-sommaire{background:linear-gradient(150deg,#5c6d27,#62702a);border-color:#62702a;color:#f2ecd9}
-:root[data-theme="nuit"] .bascule-lang button.actif{background:#5c6d27;border-color:#62702a}
-:root[data-theme="nuit"] .ancre-comm .num{color:#e0b858}
-:root[data-theme="nuit"] .ancre-comm > input:checked ~ .num{background:#4a411e;color:#e8cf9a}
-:root[data-theme="nuit"] .mini-barre span{background:linear-gradient(90deg,#a6ba5e,#7d8c3e)}
-:root[data-theme="nuit"] .livre-tete .barre span{background:linear-gradient(90deg,#a6ba5e,#7d8c3e)}
-:root[data-theme="nuit"] .cycle-comm>summary.cycle-tete{background:radial-gradient(620px 220px at 88% -46%,rgba(178,196,120,.28),transparent 62%),linear-gradient(122deg,#262f13,#39431b 88%)}
-@media (prefers-color-scheme: dark){
-  :root:not([data-theme="jour"]) .puce-comm{background:#333d29;color:#b4c770;border-color:#556340}
-  :root:not([data-theme="jour"]) .lecons .fait .badge{background:linear-gradient(150deg,#5c6d27,#62702a);border-color:#62702a;color:#f6f2df}
-  :root:not([data-theme="jour"]) .pn .pn-sommaire{background:linear-gradient(150deg,#5c6d27,#62702a);border-color:#62702a;color:#f2ecd9}
-  :root:not([data-theme="jour"]) .bascule-lang button.actif{background:#5c6d27;border-color:#62702a}
-  :root:not([data-theme="jour"]) .ancre-comm .num{color:#e0b858}
-  :root:not([data-theme="jour"]) .ancre-comm > input:checked ~ .num{background:#4a411e;color:#e8cf9a}
-  :root:not([data-theme="jour"]) .mini-barre span{background:linear-gradient(90deg,#a6ba5e,#7d8c3e)}
-  :root:not([data-theme="jour"]) .livre-tete .barre span{background:linear-gradient(90deg,#a6ba5e,#7d8c3e)}
-  :root:not([data-theme="jour"]) .cycle-comm>summary.cycle-tete{background:radial-gradient(620px 220px at 88% -46%,rgba(178,196,120,.28),transparent 62%),linear-gradient(122deg,#262f13,#39431b 88%)}
-}"""
+/* la mini-barre ne parle que s'il reste du travail à montrer */
+.carte.fait .mini-barre{display:none}
+.mini-barre{height:4px}
+
+/* hiérarchie arabe remise dans l'ordre : cycle > niveau > carte */
+.cycle-titres h2{font-size:1.5rem}
+.niveau-lib .niveau-ar{font-size:1.28rem;color:var(--encre-2)}
+
+/* une seule voix forte par étage : chiffre or au cycle, pilule muette au niveau */
+.cycle-compte{background:rgba(255,252,243,.85);border-color:var(--cycle,#8a651c);color:var(--cycle-nuit,#4a3210);font-weight:700}
+.niveau-n{background:transparent;border-color:var(--ligne);color:var(--gris);letter-spacing:.07em}
+
+/* chips calmes ; seule la matière (chip-sujet) a le droit de parler */
+.chip{font-size:.72rem;letter-spacing:.07em;padding:2px 10px;background:transparent;border-color:var(--ligne)}
+.chip-sujet{color:var(--sujet);border-color:var(--sujet);font-weight:700}
+
+/* barre de série flottante discrète */
+.cycle-nav{box-shadow:0 4px 12px -10px rgba(70,50,15,.35)}
+
+/* leçon : mesure de lecture ~66 caractères + respirations */
+.contenu{max-width:760px}
+.pn{max-width:760px}
+@media (min-width:900px){.contenu{padding:46px 52px 42px}}
+
+/* leçon : arabe incrusté à l'échelle du texte qui le porte */
+.contenu h1 [lang="ar"],.contenu h2 [lang="ar"],.contenu h3 [lang="ar"],.contenu h4 [lang="ar"],
+.contenu p [lang="ar"],.contenu li [lang="ar"],.contenu td [lang="ar"]{font-size:1.12em;line-height:1.9}
+.contenu blockquote [lang="ar"]{font-size:1.28em;line-height:2.05}
+
+/* leçon : échelle typographique à paliers visibles */
+.contenu h1{font-size:1.9rem}
+.contenu h2{font-size:1.45rem;margin:2.2em 0 .8em}
+.contenu h3{font-size:1.18rem}
+.contenu h4{font-size:1rem;font-weight:700}
+
+/* leçon : bulles repassées à la palette parchemin / olive / or / terracotta */
+.t-def{background:#f3e9cf;color:#7a5a17;border-color:#d9c58f}
+.t-regle{background:#eef1e0;color:#3c4818}
+.t-debat{background:#f7e6d9;color:#8c4212}
+.t-attention{background:#f6e0d2;color:#8c3210}
+.t-methode{background:#f0f2e2;color:#4c5d1f}
+
+/* leçon : pager unifié + citation posée comme exception calme */
+.pn a,.pn .pn-vide,.pn .pn-sommaire{min-height:58px;border-radius:10px;display:flex;flex-direction:column;justify-content:center}
+.contenu blockquote{background:var(--carte-2);border-radius:0 8px 8px 0;padding:.75em 1.1em;margin:1.2em 0}
+
+/* avancement : points d'ancrage visuels dans la page de données */
+.av-bloc h2{font-size:1.05rem;text-transform:uppercase;letter-spacing:.1em;color:var(--olive-f);border-bottom:1px solid var(--ligne-2);padding-bottom:8px;margin:0 0 14px}
+.av-table td{padding:12px 14px}
+.av-act .av-livr{max-width:64ch;color:var(--encre-2);font-size:.88rem}
+.av-table .pct{color:var(--olive-f);font-weight:700}
+
+/* bandeau de chiffres du héros : étiquettes alignées sur une même ligne */
+.stat span{display:block;min-height:2.4em;font-size:.72rem;letter-spacing:.08em}
+
+/* pied de page : bande ornementale slim (le texte a été supprimé) */
+.pied .interieur{padding:16px 22px 18px}
+"""
 
 # Feuille de style externe (scripts/site-style.css) si présente :
 # permet de faire évoluer le design sans toucher à la constante embarquée.
@@ -1368,9 +1257,10 @@ def charger_livres(rep_books, manifest, avertissements):
 # Cycles scolaires (ordre de lecture de la bibliothèque) :
 # id, libellé court FR, libellé complet FR, libellé AR, couleur, nuance profonde
 CYCLES = [
-    ('ep', 'Primaire', 'Enseignement primaire', 'السلك الابتدائي العتيق', '#4f611d', '#37430f'),
-    ('es', 'Collège', 'Enseignement secondaire collégial', 'السلك الإعدادي العتيق', '#9c4a12', '#5e2c0a'),
-    ('tanawi', 'Lycée', 'Enseignement secondaire qualifiant', 'السلك التأهيلي العتيق', '#7a5418', '#4a3210'),
+    # (id, court, long, arabe, couleur pleine, couleur profonde, voile clair de l'en-tête)
+    ('ep', 'Primaire', 'Enseignement primaire', 'السلك الابتدائي العتيق', '#4f611d', '#37430f', '#eef0d6'),
+    ('es', 'Collège', 'Enseignement secondaire collégial', 'السلك الإعدادي العتيق', '#9c4a12', '#5e2c0a', '#f6e3d4'),
+    ('tanawi', 'Lycée', 'Enseignement secondaire qualifiant', 'السلك التأهيلي العتيق', '#7a5418', '#4a3210', '#f3ead8'),
 ]
 
 # Carte de partage de la traduction (R777, 21 novembre 2026) : manuels
@@ -1413,7 +1303,7 @@ def groupes_niveaux(livres):
         par_cycle.setdefault(b['cycle'], {}).setdefault(b['niveauId'] or 'autre', []).append(b)
 
     sections = []
-    for cid, court, long_fr, ar, coul, nuit in CYCLES:
+    for cid, court, long_fr, ar, coul, nuit, voile in CYCLES:
         nivs = par_cycle.pop(cid, {})
         if not nivs:
             continue
@@ -1424,7 +1314,8 @@ def groupes_niveaux(livres):
             paires.append((nid, bs[0]['niveauFr'], bs[0]['niveauAr'], badge, bs))
         sections.append({
             'id': cid, 'court': court, 'long': long_fr, 'ar': ar,
-            'couleur': coul, 'nuit': nuit, 'total': sum(len(p[4]) for p in paires),
+            'couleur': coul, 'nuit': nuit, 'voile': voile,
+            'total': sum(len(p[4]) for p in paires),
             'niveaux': paires,
         })
     if par_cycle:  # niveaux ou cycles inattendus — filet de sécurité
@@ -1457,13 +1348,15 @@ def html_niveau_tete(nfr, nar, badge, compte):
             f'</summary>')
 
 
-def html_niveau_accordeon(nid, nfr, nar, badge, bs, rel):
+def html_niveau_accordeon(nid, nfr, nar, badge, bs, rel, ouvert=False):
     """Sous-onglet rétractable d'un niveau scolaire : <details class="niveau">
-    imbriqué dans le <details class="cycle"> de sa série. Refermé par défaut,
-    il reste très compact ; les cartes restent dans le DOM (accessibilité,
+    imbriqué dans le <details class="cycle"> de sa série. Refermé par défaut
+    (sauf le premier niveau du premier cycle, ouvert pour montrer la
+    marchandise — audit Z2-96) ; les cartes restent dans le DOM (accessibilité,
     recherche navigateur, impression via JS)."""
     compte = f'{len(bs)} manuel{"s" if len(bs) > 1 else ""}'
-    return (f'<details class="niveau" id="niveau-{esc(nid)}" data-niveau="{esc(nid)}">\n'
+    return (f'<details class="niveau" id="niveau-{esc(nid)}" data-niveau="{esc(nid)}"'
+            + (' open' if ouvert else '') + '>\n'
             + html_niveau_tete(nfr, nar, badge, compte) + '\n'
             + '<div class="niveau-corps">\n' + html_cartes(bs, rel) + '\n</div>\n'
             + '</details>')
@@ -1471,8 +1364,10 @@ def html_niveau_accordeon(nid, nfr, nar, badge, bs, rel):
 
 def style_cycle(sec):
     """Variables CSS de la palette du cycle — posées sur <details class="cycle">
-    pour que les sous-onglets niveaux (badges) héritent de la couleur."""
-    return f'--cycle:{sec["couleur"]};--cycle-nuit:{sec["nuit"]}'
+    pour que les sous-onglets niveaux (badges) héritent de la couleur.
+    --cycle-voile : lavis clair de la tête de cycle (chrome parchemin, Z2-97)."""
+    return (f'--cycle:{sec["couleur"]};--cycle-nuit:{sec["nuit"]};'
+            f'--cycle-voile:{sec["voile"]}')
 
 
 def html_cycle_bande(sec, indice=None):
@@ -2172,17 +2067,7 @@ def _fil_jsonld(segments):
             'itemListElement': items}
 
 
-SCRIPT_THEME_INIT = ("<script>(function(){try{var v=localStorage.getItem(\"minhaj-theme\");"
-                    "if(v===\"nuit\"||v===\"jour\"){document.documentElement.setAttribute(\"data-theme\",v);}}"
-                    "catch(e){}})();</script>")
 
-SCRIPT_BASCULE = """<script>(function(){
-var b=document.querySelector('.bascule-nuit');
-if(!b)return;
-function maj(){var nuit=document.documentElement.getAttribute('data-theme')==='nuit';b.textContent=nuit?'Jour':'Nuit';b.setAttribute('aria-pressed',nuit?'true':'false');b.setAttribute('aria-label',nuit?'Revenir au mode jour':'Passer en mode nuit');}
-maj();
-b.addEventListener('click',function(){var d=document.documentElement;var v=d.getAttribute('data-theme')==='nuit'?'jour':'nuit';d.setAttribute('data-theme',v);try{localStorage.setItem('minhaj-theme',v);}catch(e){}maj();});
-})();</script>"""
 
 def script_sw(rel):
     """Enregistrement du service worker (PWA) — https uniquement (GitHub Pages) ;
@@ -2196,16 +2081,16 @@ SCRIPT_SW_RACINE = script_sw('')
 def entete(rel, programme_ar):
     return f"""<header class="en-tete"><div class="interieur">
 <span class="marque"><a href="{rel}index.html"><span class="arabe" dir="rtl" lang="ar">{programme_ar}</span><span class="sous-marque">Manuels de l’enseignement traditionnel — Maroc</span></a></span>
-<span class="liens"><a href="{rel}avancement.html">Avancement</a><a href="{rel}hors-ligne.html">Hors connexion</a><a href="https://github.com/Sounawa/minhaj" target="_blank" rel="noopener">Dépôt GitHub</a><button type="button" class="bascule-nuit" aria-pressed="false">Nuit</button></span>
+<span class="liens"><a href="{rel}avancement.html">Avancement</a><a href="{rel}hors-ligne.html">Hors connexion</a><a href="https://github.com/Sounawa/minhaj" target="_blank" rel="noopener">Dépôt GitHub</a></span>
 </div></header>"""
 
 
 def pied(rel, date_fr):
-    return f"""<footer class="pied"><div class="interieur">
+    """Bande ornementale seule — le texte du pied a été retiré (demande
+    utilisateur Z2-96 : « le texte en bas de page ne sert à rien »)."""
+    return """<footer class="pied"><div class="interieur">
 <p class="pied-orn" aria-hidden="true"><span></span><i></i><i></i><i></i><span></span></p>
-<p>Transcription mot à mot en arabe et traduction savante en français du curriculum de l’enseignement traditionnel marocain<br>Ministère des Habous et des Affaires islamiques — Royaume du Maroc</p>
-<p class="pied-liens"><a href="{rel}ancien-lecteur.html">Ancien lecteur</a><span aria-hidden="true">·</span><a href="https://github.com/Sounawa/minhaj" target="_blank" rel="noopener">Dépôt GitHub</a><span aria-hidden="true">·</span>site statique généré le {date_fr}</p>
-</div></footer>""" + SCRIPT_BASCULE
+</div></footer>"""
 
 
 def bootstrap_recherche_racine(fragments):
@@ -2277,10 +2162,9 @@ def coquille(titre, description, rel, programme_ar, date_fr, corps, scripts_html
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-{SCRIPT_THEME_INIT}
 <title>{uniformiser_lettres(titre)}</title>
 <meta name="description" content="{uniformiser_lettres(description)}">{extras}
-<meta name="theme-color" content="#2a340c">
+<meta name="theme-color" content="#f5edda">
 <meta name="generator" content="minhaj-build {date_fr}">
 <link rel="icon" href="{FAVICON}">
 <link rel="manifest" href="{rel}manifest.webmanifest">
@@ -2471,15 +2355,14 @@ def page_accueil(livres, programme, date_fr, fragments_recherche):
     sections_html = []
     for i, sec in enumerate(sections, start=1):
         niveaux_html = []
-        for nid, nfr, nar, badge, bs in sec['niveaux']:
-            niveaux_html.append(html_niveau_accordeon(nid, nfr, nar, badge, bs, ''))
+        for j, (nid, nfr, nar, badge, bs) in enumerate(sec['niveaux']):
+            niveaux_html.append(html_niveau_accordeon(
+                nid, nfr, nar, badge, bs, '', ouvert=(i == 1 and j == 0)))
         sections_html.append(
-            f'<details class="cycle" id="cycle-{esc(sec["id"])}" data-cycle="{esc(sec["id"])}" style="{style_cycle(sec)}">\n'
+            f'<details class="cycle" id="cycle-{esc(sec["id"])}" data-cycle="{esc(sec["id"])}" style="{style_cycle(sec)}"{" open" if i == 1 else ""}>\n'
             + html_cycle_bande(sec, indice=i) + '\n'
             + '<div class="cycle-corps">\n' + '\n'.join(niveaux_html) + '\n</div>\n</details>')
 
-    section_savante = section_savante_html(livres, n_sav_docs, n_docs, n_attente, n_total, n_ok)
-    section_comm = section_commentaires_html(livres, n_comm, n_total)
 
     corps = f"""<section class="heros pleine" id="accueil">
 <div class="heros-interieur">
@@ -2504,8 +2387,7 @@ def page_accueil(livres, programme, date_fr, fragments_recherche):
 <main>
 {''.join(sections_html)}
 </main>
-{section_savante}
-{section_comm}"""
+"""
     meta_desc = (f'Sommaire des {len(livres)} manuels du المنهج النموذجي للتعليم العتيق, '
                  'rangés par niveau scolaire (primaire, collège, lycée) : leçons transcrites '
                  'mot à mot en arabe, traduction savante en français leçon par leçon. '
@@ -2534,122 +2416,6 @@ def page_accueil(livres, programme, date_fr, fragments_recherche):
         og_html=og, jsonld_html=jsonld), n_ok, n_total
 
 
-def section_savante_html(livres, n_sav_docs, n_docs, n_attente, n_total, n_ok):
-    """Section repliable « Traduction savante » : état du cap savant par manuel.
-    Les manuels ayant des documents en attente du cap arrivent en tête, puis
-    ceux les moins couverts par la transcription (travail restant visible)."""
-    chev = ('<span class="cycle-chev" aria-hidden="true">'
-            '<svg viewBox="0 0 24 24" width="19" height="19" fill="none" '
-            'stroke="currentColor" stroke-width="2.6" stroke-linecap="round" '
-            'stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>'
-            '</span>')
-    # dénominateur corpus entier (leçons + introductions) — cohérent avec la
-    # barre de l'accueil : ne pas présenter le sous-ensemble fait comme terminé
-    n_corpus = n_total + sum(1 for b in livres if b['intro'])
-    lignes = []
-    entrees = []
-    for b in livres:
-        trad = sum(1 for l in b['lecons'] if l['ok'])
-        sav = sum(1 for l in b['lecons'] if l['ok'] and l['savante'])
-        att = trad - sav
-        rest = len(b['lecons']) - trad
-        entrees.append((att, rest, sav, trad, b))
-    entrees.sort(key=lambda e: (-e[0], e[1], e[4]['titleFr']))
-    for att, rest, sav, trad, b in entrees:
-        pct = round(100 * sav / trad) if trad else 0
-        if trad and not att:
-            classe = 'ok-total'
-        elif trad:
-            classe = 'partiel'
-        else:
-            classe = 'vide'
-        puce = (f'<span class="chip-sav" title="Leçons en traduction savante '
-                f'(rédigée à la main ou validée)">✦ {sav} / {trad} savantes</span>'
-                if trad else '<span class="chip-sav puce-vide">0 / 0 savante</span>')
-        chip_att = (f'<span class="chip-att" title="Traduction automatique non '
-                    f'encore relue : en attente du cap savant">{att} en attente du cap</span>'
-                    if att else '')
-        chip_rest = (f'<span class="chip-tr" title="Leçons sans traduction française '
-                     f'pour l’instant">{rest} leçons à transcrire</span>'
-                     if rest else '')
-        lignes.append(
-            f'<li class="{classe}"><a class="sav-livre" href="livres/{esc(b["slug"])}/">{enrober_fdqa(esc(b["titleFr"]))}</a>'
-            f'<span class="sav-ar" dir="rtl" lang="ar">{esc(b["titleAr"])}</span>'
-            f'<span class="mini-barre barre-sav" aria-hidden="true"><span style="width:{pct}%"></span></span>'
-            f'<span class="sav-chips">{puce}{chip_att}{chip_rest}</span></li>')
-    meta = (f'{n_sav_docs} / {n_corpus} documents du corpus en traduction savante'
-            + (f' · {n_attente} en attente du cap' if n_attente else ' · cap franchi sur tous les documents transcrits')
-            + f' · {n_ok} / {n_total} leçons transcrites')
-    liste = '\n'.join(lignes)
-    return f"""<section class="zone-savante" id="traduction-savante">
-<details class="cycle cycle-savante" id="cycle-savante" style="--cycle:#8a651c;--cycle-nuit:#543f0e">
-<summary class="cycle-tete" title="Déplier / replier l’état de la traduction savante">
-<span class="cycle-medaille" aria-hidden="true">✦</span>
-<span class="cycle-titres"><h2>Traduction savante</h2>
-<p class="cycle-meta">{meta}</p></span>
-<span class="cycle-ar" dir="rtl" lang="ar">الترجمة العلمية</span>
-<span class="cycle-compte">{n_sav_docs} / {n_corpus} documents</span>
-{chev}
-<span class="hors-ecran">— appuyer pour déplier ou replier l’état de la traduction savante</span>
-</summary>
-<div class="cycle-corps">
-<p class="savante-note">La <strong>traduction savante</strong> est rédigée à la main — ou traduite puis relue et validée leçon par leçon — en regard de la transcription mot à mot de l’arabe ; elle se distingue d’une traduction automatique restée sans relecture. Chaque document traduit du corpus a passé ce cap ; les leçons « à transcrire » n’ont encore aucune traduction française.</p>
-<ul class="savante-liste">
-{liste}
-</ul>
-</div>
-</details>
-</section>"""
-
-
-def section_commentaires_html(livres, n_comm, n_total):
-    """Zone repliable « Commentaires pédagogiques » (accueil) : avancement
-    de la mission « leçon + commentaire ». Les commentaires vivent dans
-    content/commentaires/ et s'ajoutent SOUS chaque leçon — aucun travail
-    existant n'est modifié ; à la fin du projet, l'affichage pourra être
-    choisi : leçon seule, commentaire seul, ou les deux."""
-    if not n_comm:
-        return ''
-    chev = ('<span class="cycle-chev" aria-hidden="true">'
-            '<svg viewBox="0 0 24 24" width="19" height="19" fill="none" '
-            'stroke="currentColor" stroke-width="2.6" stroke-linecap="round" '
-            'stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>'
-            '</span>')
-    entrees = []
-    for b in livres:
-        n = sum(1 for l in b['lecons'] if l.get('comm'))
-        if b['intro'] and b['intro'].get('comm'):
-            n += 1
-        if n:
-            entrees.append((n, b))
-    entrees.sort(key=lambda e: (-e[0], e[1]['titleFr']))
-    lignes = ''.join(
-        f'<li><a class="comm-livre" href="livres/{esc(b["slug"])}/">{esc(b["titleFr"])}</a>'
-        f'<span class="comm-livre-ar" dir="rtl" lang="ar">{esc(b["titleAr"])}</span>'
-        f'<span class="chip-comm">✧ {n} commentaire{"s" if n > 1 else ""}</span></li>'
-        for n, b in entrees)
-    pct = round(100 * n_comm / n_total) if n_total else 0
-    meta = (f'{n_comm} / {n_total} documents ont déjà un commentaire pédagogique ({pct} %) '
-            f'— la leçon et sa traduction savante restent inchangées.')
-    return f"""<section class="zone-commentaires" id="commentaires">
-<details class="cycle cycle-comm" id="cycle-commentaires" style="--cycle:var(--olive);--cycle-nuit:var(--olive-nuit)">
-<summary class="cycle-tete" title="Déplier / replier l’avancement des commentaires pédagogiques">
-<span class="cycle-medaille" aria-hidden="true">✧</span>
-<span class="cycle-titres"><h2>Commentaires pédagogiques</h2>
-<p class="cycle-meta">{meta}</p></span>
-<span class="cycle-ar" dir="rtl" lang="ar">الشرح والتعليق</span>
-<span class="cycle-compte">{n_comm} / {n_total}</span>
-{chev}
-<span class="hors-ecran">— appuyer pour déplier ou replier l’avancement des commentaires pédagogiques</span>
-</summary>
-<div class="cycle-corps">
-<p class="savante-note">En plus de la leçon transcrite et de sa traduction savante, chaque leçon reçoit peu à peu un <strong>commentaire pédagogique</strong> rédigé par l’équipe du site : il explique la leçon, la situe dans le manuel et en tire les points à retenir. Il s’ajoute sous la leçon — rien du travail existant n’est modifié — et à la fin du projet l’affichage pourra être réglé à volonté : la leçon seule, le commentaire seul, ou les deux.</p>
-<ul class="comm-liste">
-{lignes}
-</ul>
-</div>
-</details>
-</section>"""
 
 
 def html_liste_lecons(livre):
@@ -2811,7 +2577,7 @@ leçons&nbsp;; compteur du moment recalculé en direct&nbsp;: <strong>{n_reste} 
 
     # ---- synthèse par cycle (ordre de lecture)
     lignes_cycle = []
-    for cid, clib, ccomplet, car, coul, _prof in CYCLES:
+    for cid, clib, ccomplet, car, coul, _prof, _voile in CYCLES:
         bs = [b for b in livres if (b['cycle'] or 'autre') == cid]
         if not bs:
             continue
@@ -3215,7 +2981,7 @@ def page_hors_ligne(livres, programme, css_texte, recherche_js, date_fr, polices
                 + '</details>')
 
         bibli_html.append(
-            f'<details class="cycle" id="cycle-{esc(sec["id"])}" data-cycle="{esc(sec["id"])}" style="{style_cycle(sec)}">\n'
+            f'<details class="cycle" id="cycle-{esc(sec["id"])}" data-cycle="{esc(sec["id"])}" style="{style_cycle(sec)}"{" open" if i == 1 else ""}>\n'
             + html_cycle_bande(sec, indice=i) + '\n'
             + '<div class="cycle-corps">\n' + '\n'.join(niveaux_cartes) + '\n</div>\n</details>')
 
@@ -3297,11 +3063,10 @@ ouvrirAncre();
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-{SCRIPT_THEME_INIT}
 <title>Minhaj — consultation hors connexion | {esc(nom_ar)}</title>
 <meta name="description" content="Variante mono-fichier du site Minhaj : tous les livres et leçons transcrites embarqués, consultable hors connexion (file://).">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#2a340c">
+<meta name="theme-color" content="#f5edda">
 <meta name="generator" content="minhaj-build {date_fr}">
 <link rel="icon" href="{FAVICON}">
 {liens_polices}
@@ -3397,10 +3162,9 @@ if(c)c.href=pref+'index.html';
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-{SCRIPT_THEME_INIT}
 <title>Page introuvable — Minhaj</title>
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#2a340c">
+<meta name="theme-color" content="#f5edda">
 <link rel="icon" href="{FAVICON}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
