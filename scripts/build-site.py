@@ -1950,7 +1950,7 @@ def page_accueil(livres, programme, date_fr, fragments_recherche):
 <div class="prog"><div class="barre"><span style="width:{pct}%"></span></div>
 <p class="compte"><strong>{n_ok} / {n_total}</strong> leçons transcrites · mise à jour : {date_fr}</p></div>
 <div class="prog prog-savante"><div class="barre barre-savante"><span style="width:{round(100 * n_sav_docs / n_corpus_docs) if n_corpus_docs else 0}%"></span></div>
-<p class="compte"><strong>{n_sav_docs} / {n_corpus_docs}</strong> documents en traduction savante (leçons + introductions) · {n_attente} en attente du cap · {n_corpus_docs - n_sav_docs} documents restants (leçons non encore transcrites)</p></div>
+<p class="compte"><strong>{n_sav_docs} / {n_corpus_docs}</strong> documents en traduction savante (leçons + introductions) · {n_attente} en attente du cap · {n_total - n_ok} leçons encore à transcrire</p></div>
 {html_recherche()}
 </div>
 </section>
