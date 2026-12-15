@@ -1,0 +1,654 @@
+# Nettoyage des notes de travail internes — 2026-12-15
+
+Suppression des éléments-notes publics (logs de production, provenance « scan local », ISBN invérifiables, placeholders « A REMPLACER », réserves de consignation). Contenu pédagogique inchangé.
+
+## fikr-islami-tanawi-1 — 28 élément(s) supprimé(s)
+
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت — يُستبدل بقائمة المصادر من الكتاب الرسمي عند عودة المصادر — A REMPLACER]
+- [نص مؤقت — يُستبدل بفهرس الكتاب الرسمي عند عودة المصادر — A REMPLACER]
+
+## fikr-islami-tanawi-2 — 31 élément(s) supprimé(s)
+
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- Réserves de consignation : la répartition officielle exacte (nombre de séances par unité) se recopie
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- Réserves de consignation : les exercices exacts du fascicule habous sont indisponibles (portail hors
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- Réserves de consignation : contenu de la bibliographie non disponible (fascicule 404) — repère posé,
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+
+## fikr-islami-tanawi-3 — 31 élément(s) supprimé(s)
+
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- Réserves de consignation : liste officielle des ouvrages non disponible (fascicule 404) — liste comp
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- Réserves de consignation : énoncés officiels des activités indisponibles (fascicule 404) — déroulé c
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- Réserves de consignation : contenu de la bibliographie non disponible (fascicule 404) — repère posé,
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- Réserves de consignation : index officiel non disponible (fascicule 404) — repère composé d’après la
+
+## hadith-2es — 16 élément(s) supprimé(s)
+
+- Chaîne de production de la passe R559 (trace 1a1a59caa1484b71) : la présente leçon fut produite au t
+- Chaîne de production de la passe R560 (trace 1a19c7c0ffb4f845-cron-agent-loop-202611041808, ouvrier 
+- Chaîne de production de la passe R562 (trace 1a19c7c0ffb4f845-cron-agent-loop-202611041844, ouvrier 
+- Chaîne de production de la passe R563 (trace 1a1a63223f3dc5c9-cron-agent-loop-202611041900, tour d’a
+- Chaîne de production de la passe R568 (trace 1a1a172f41684dc9-cron-agent-loop-202611042041, ouvrier 
+- Chaîne de production de la passe R565 (trace 1a19c7c0ffb4f845-cron-agent-loop-202611041916, ouvrier 
+- Chaîne de production de la passe R566 (trace subagent-r566b-pdf22-minhaj, reprise réglementaire du W
+- Chaîne de production de la passe R567 (trace 1a1a63223f3dc5c9-cron-agent-loop-202611041232, suite im
+- Chaîne de production de la passe R569 (trace 1a19c7c0ffb4f845-cron-agent-loop-202611042105) : revend
+- Chaîne de production de la passe R570 (trace 1a1a172f41684dc9-cron-agent-loop-202611042241) : la pré
+- Chaîne de production de la passe R571 (trace 1a1a172f41684dc9-cron-agent-loop-202611050041) : revend
+- Chaîne de production de la passe R571 (trace 1a1a172f41684dc9-cron-agent-loop-202611042241) : revend
+- Chaîne de production de la passe R572 (trace 1a1a172f41684dc9-cron-agent-loop-202611050141) : revend
+- Chaîne de production de la passe R573 (trace 1a1a172f41684dc9-cron-agent-loop-202611050249, ouvrier 
+- Chaîne de production de la passe R574 (trace 1a1a172f41684dc9-cron-agent-loop-202611050405, ouvrier 
+- Chaîne de production de la passe R575 (trace 1a1a172f41684dc9-cron-agent-loop-202611050405, ouvrier 
+
+## hadith-3es — 2 élément(s) supprimé(s)
+
+- Chaîne de production de la passe R624 (trace 1a19c7c0ffb4f845-cron-agent-loop-202611062237, tick 22h
+- Chaîne de production de la passe R625 (trace 1a1a172f41684dc9-cron-agent-loop-202611070015, tick 00h
+
+## hadith-tanawi-2 — 75 élément(s) supprimé(s)
+
+- [النصّ منقول من الكتاب الرسمي الممسوح محليًّا: hadith-2-thanawi_text.pdf (200 صفحة، الطبعة 2018، ردم
+- Texte officiel transcrit depuis le scan local (pp. imprimées 11-16, éd. 2018, ISBN 978-9954-726-20-4
+- [النصّ منقول من الكتاب الرسمي الممسوح محليًّا: hadith-2-thanawi_text.pdf (200 صفحة، الطبعة 2018، ردم
+- Texte officiel transcrit depuis le scan local (pp. imprimées 17-22, éd. 2018, ISBN 978-9954-726-20-4
+- [النصّ منقول من الكتاب الرسمي الممسوح محليًّا: hadith-2-thanawi_text.pdf (200 صفحة، الطبعة 2018، ردم
+- Texte transcrit du manuel officiel scanné localement (hadith-2-thanawi_text.pdf, 200 p., éd. 2018, I
+- [النصّ منقول من الكتاب الرسمي الممسوح محليًّا: hadith-2-thanawi_text.pdf (200 صفحة، الطبعة 2018، ردم
+- Texte transcrit du manuel officiel scanné localement (hadith-2-thanawi_text.pdf, 200 p., éd. 2018, I
+- [يُقابَل بأصل الدرس الرسمي قبل الإدماج — يُستبدل نصًّا من المصدر عند توافره — A REMPLACER]
+- Le cours officiel étant publié sur la plateforme ministérielle (drousseï) et le livre imprimé acquis
+- Réserves de confrontation : la sélection exacte des ḥadīths de départ et les libellés du manuel mini
+- [يُقابَل بأصل الدرس الرسمي قبل الإدماج — يُستبدل نصًّا من المصدر عند توافره — A REMPLACER]
+- Le cours officiel étant publié sur la plateforme ministérielle (drousseï) et le livre imprimé acquis
+- Réserves de confrontation : la sélection exacte des ḥadīths de départ et les libellés du manuel mini
+- [يُقابَل بأصل الدرس الرسمي قبل الإدماج — يُستبدل نصًّا من المصدر عند توافره — A REMPLACER]
+- Le cours officiel étant publié sur la plateforme ministérielle (drousseï) et le livre imprimé acquis
+- Réserves de confrontation : la sélection exacte des ḥadīths de départ et les libellés du manuel mini
+- [النصّ منقول من الكتاب الرسمي الممسوح محليًّا: hadith-2-thanawi_text.pdf (200 صفحة، الطبعة 2018، ردم
+- Texte officiel transcrit depuis le scan local (pp. imprimées 53-58, éd. 2018, ISBN 978-9954-726-20-4
+- [النصّ منقول من الكتاب الرسمي الممسوح محليًّا: hadith-2-thanawi_text.pdf (200 صفحة، الطبعة 2018، ردم
+- Texte officiel transcrit depuis le scan local (pp. imprimées 59-64, éd. 2018, ISBN 978-9954-726-20-4
+- [يُقابَل بأصل الدرس الرسمي قبل الإدماج — يُستبدل نصًّا من المصدر عند توافره — A REMPLACER]
+- Le cours officiel étant publié sur la plateforme ministérielle (drousseï) et le livre imprimé acquis
+- Réserves de confrontation : la sélection exacte des ḥadīths de départ et les libellés du manuel mini
+- [يُقابَل بأصل الدرس الرسمي قبل الإدماج — يُستبدل نصًّا من المصدر عند توافره — A REMPLACER]
+- Le cours officiel étant publié sur la plateforme ministérielle (drousseï) et le livre imprimé acquis
+- Réserves de confrontation : la sélection exacte des ḥadīths de départ et les libellés du manuel mini
+- [يُقابَل بأصل الدرس الرسمي قبل الإدماج — يُستبدل نصًّا من المصدر عند توافره — A REMPLACER]
+- Le cours officiel étant publié sur la plateforme ministérielle (drousseï) et le livre imprimé acquis
+- Réserves de confrontation : la sélection exacte des ḥadīths de départ et les libellés du manuel mini
+- [يُقابَل بأصل الدرس الرسمي قبل الإدماج — يُستبدل نصًّا من المصدر عند توافره — A REMPLACER]
+- Le cours officiel étant publié sur la plateforme ministérielle (drousseï) et le livre imprimé acquis
+- Réserves de confrontation : la sélection exacte des ḥadīths de départ et les libellés du manuel mini
+- [يُقابَل بأصل الدرس الرسمي قبل الإدماج — يُستبدل نصًّا من المصدر عند توافره — A REMPLACER]
+- Le cours officiel étant publié sur la plateforme ministérielle (drousseï) et le livre imprimé acquis
+- Réserves de confrontation : la sélection exacte des ḥadīths de départ et les libellés du manuel mini
+- [يُقابَل بأصل الدرس الرسمي قبل الإدماج — يُستبدل نصًّا من المصدر عند توافره — A REMPLACER]
+- Le cours officiel étant publié sur la plateforme ministérielle (drousseï) et le livre imprimé acquis
+- Réserves de confrontation : la sélection exacte des ḥadīths de départ et les libellés du manuel mini
+- [يُقابَل بأصل الدرس الرسمي قبل الإدماج — يُستبدل نصًّا من المصدر عند توافره — A REMPLACER]
+- Le cours officiel étant publié sur la plateforme ministérielle (drousseï) et le livre imprimé acquis
+- Réserves de confrontation : la sélection exacte des ḥadīths de départ et les libellés du manuel mini
+- [يُقابَل بأصل الدرس الرسمي قبل الإدماج — يُستبدل نصًّا من المصدر عند توافره — A REMPLACER]
+- Le cours officiel étant publié sur la plateforme ministérielle (drousseï) et le livre imprimé acquis
+- Réserves de confrontation : la sélection exacte des ḥadīths de départ et les libellés du manuel mini
+- [يُقابَل بأصل الدرس الرسمي قبل الإدماج — يُستبدل نصًّا من المصدر عند توافره — A REMPLACER]
+- Le cours officiel étant publié sur la plateforme ministérielle (drousseï) et le livre imprimé acquis
+- Réserves de confrontation : la sélection exacte des ḥadīths de départ et les libellés du manuel mini
+- [يُقابَل بأصل الدرس الرسمي قبل الإدماج — يُستبدل نصًّا من المصدر عند توافره — A REMPLACER]
+- Le cours officiel étant publié sur la plateforme ministérielle (drousseï) et le livre imprimé acquis
+- Réserves de confrontation : la sélection exacte des ḥadīths de départ et les libellés du manuel mini
+- [يُقابَل بأصل الدرس الرسمي قبل الإدماج — يُستبدل نصًّا من المصدر عند توافره — A REMPLACER]
+- Le cours officiel étant publié sur la plateforme ministérielle (drousseï) et le livre imprimé acquis
+- Réserves de confrontation : la sélection exacte des ḥadīths de départ et les libellés du manuel mini
+- [يُقابَل بأصل الدرس الرسمي قبل الإدماج — يُستبدل نصًّا من المصدر عند توافره — A REMPLACER]
+- Le cours officiel étant publié sur la plateforme ministérielle (drousseï) et le livre imprimé acquis
+- Réserves de confrontation : la sélection exacte des ḥadīths de départ et les libellés du manuel mini
+- [النصّ منقول من الكتاب الرسمي الممسوح محليًّا: hadith-2-thanawi_text.pdf (200 صفحة، الطبعة 2018، ردم
+- Texte officiel transcrit depuis le scan local (pp. imprimées 142-149, éd. 2018, ISBN 978-9954-726-20
+- [يُقابَل بأصل الدرس الرسمي قبل الإدماج — يُستبدل نصًّا من المصدر عند توافره — A REMPLACER]
+- Le cours officiel étant publié sur la plateforme ministérielle (drousseï) et le livre imprimé acquis
+- Réserves de confrontation : la sélection exacte des ḥadīths de départ et les libellés du manuel mini
+- [يُقابَل بأصل الدرس الرسمي قبل الإدماج — يُستبدل نصًّا من المصدر عند توافره — A REMPLACER]
+- Le cours officiel étant publié sur la plateforme ministérielle (drousseï) et le livre imprimé acquis
+- Réserves de confrontation : la sélection exacte des ḥadīths de départ et les libellés du manuel mini
+- [يُقابَل بأصل الدرس الرسمي قبل الإدماج — يُستبدل نصًّا من المصدر عند توافره — A REMPLACER]
+- Le cours officiel étant publié sur la plateforme ministérielle (drousseï) et le livre imprimé acquis
+- Réserves de confrontation : la sélection exacte des ḥadīths de départ et les libellés du manuel mini
+- [يُقابَل بأصل الدرس الرسمي قبل الإدماج — يُستبدل نصًّا من المصدر عند توافره — A REMPLACER]
+- Le cours officiel étant publié sur la plateforme ministérielle (drousseï) et le livre imprimé acquis
+- Réserves de confrontation : la sélection exacte des ḥadīths de départ et les libellés du manuel mini
+- [النصّ منقول من الكتاب الرسمي الممسوح محليًّا: hadith-2-thanawi_text.pdf (200 صفحة، الطبعة 2018، ردم
+- Texte officiel transcrit depuis le scan local (pp. imprimées 179-185, éd. 2018, ISBN 978-9954-726-20
+- [النصّ منقول من الكتاب الرسمي الممسوح محليًّا: hadith-2-thanawi_text.pdf (200 صفحة، الطبعة 2018، ردم
+- Texte officiel transcrit depuis le scan local (pp. imprimées 186-195, éd. 2018, ISBN 978-9954-726-20
+
+## qiraat-tanawi-2 — 31 élément(s) supprimé(s)
+
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- Réserves de consignation : les exercices exacts du fascicule habous sont indisponibles (portail hors
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- Réserves de consignation : les exercices exacts du fascicule habous sont indisponibles (portail hors
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- Réserves de consignation : contenu de la bibliographie non disponible (fascicule 404) — repère posé,
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+
+## qiraat-tanawi-3 — 27 élément(s) supprimé(s)
+
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- Réserves de consignation : les exercices exacts du fascicule habous sont indisponibles (portail hors
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- Réserves de consignation : les exercices exacts du fascicule habous sont indisponibles (portail hors
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- Réserves de consignation : détails exacts des notices (dates, villes, chaînes détaillées) à recopier
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- Réserves de consignation : contenu de la bibliographie non disponible (fascicule 404) — repère posé,
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+
+## rasm-wa-dabt-6ep — 76 élément(s) supprimé(s)
+
+- [عرض مؤقت مُعاد صياغته من شرح «بهجة النظر والعيان» (طبعة معكول 2022) ومن تقليد الرسم المغربي المقروء
+- Réserves de consignation : les bays du matn et les recensements officiels signalés au fil de la leço
+- [عرض مؤقت مُعاد صياغته من شرح «بهجة النظر والعيان» (طبعة معكول 2022) ومن تقليد الرسم المغربي المقروء
+- Réserves de consignation : les bays du matn et les recensements officiels signalés au fil de la leço
+- [عرض مؤقت مُعاد صياغته من شرح «بهجة النظر والعيان» (طبعة معكول 2022) ومن تقليد الرسم المغربي المقروء
+- Réserves de consignation : les bays du matn et les recensements officiels signalés au fil de la leço
+- [عرض مؤقت مُعاد صياغته من شرح «بهجة النظر والعيان» (طبعة معكول 2022) ومن تقليد الرسم المغربي المقروء
+- Réserves de consignation : les bays du matn et les recensements officiels signalés au fil de la leço
+- [عرض مؤقت مُعاد صياغته من شرح «بهجة النظر والعيان» (طبعة معكول 2022) ومن تقليد الرسم المغربي المقروء
+- أبيات المتن: [نص الأبيات من طبعة معكول 2022 — وهي من صدر فصل تصوير الهمز، نحو الأبيات 273-284 تقريبا
+- Réserves de consignation : les bays du matn et les recensements officiels signalés au fil de la leço
+- [عرض مؤقت مُعاد صياغته من شرح «بهجة النظر والعيان» (طبعة معكول 2022) ومن تقليد الرسم المغربي المقروء
+- أبيات المتن: [نص الأبيات من فصل تصوير الهمز — طبعة معكول 2022 — يُستبدل نصًّا من المصدر عند توافره —
+- Réserves de consignation : les bays du matn et les recensements officiels signalés au fil de la leço
+- [عرض مؤقت مُعاد صياغته من شرح «بهجة النظر والعيان» (طبعة معكول 2022) ومن تقليد الرسم المغربي المقروء
+- أبيات المتن: [نص الأبيات — طبعة معكول 2022 — يُستبدل نصًّا من المصدر عند توافره — A REMPLACER].
+- Réserves de consignation : les bays du matn et les recensements officiels signalés au fil de la leço
+- [عرض مؤقت مُعاد صياغته من شرح «بهجة النظر والعيان» (طبعة معكول 2022) ومن تقليد الرسم المغربي المقروء
+- أبيات المتن: [نص الأبيات — طبعة معكول 2022 — يُستبدل نصًّا من المصدر عند توافره — A REMPLACER].
+- Réserves de consignation : les bays du matn et les recensements officiels signalés au fil de la leço
+- [عرض مؤقت مُعاد صياغته من شرح «بهجة النظر والعيان» (طبعة معكول 2022) ومن تقليد الرسم المغربي المقروء
+- أبيات المتن: [نص الأبيات — طبعة معكول 2022 — يُستبدل نصًّا من المصدر عند توافره — A REMPLACER].
+- Réserves de consignation : les bays du matn et les recensements officiels signalés au fil de la leço
+- [عرض مؤقت مُعاد صياغته من شرح «بهجة النظر والعيان» (طبعة معكول 2022) ومن تقليد الرسم المغربي المقروء
+- أبيات المتن: [نص الأبيات — طبعة معكول 2022 — يُستبدل نصًّا من المصدر عند توافره — A REMPLACER].
+- Réserves de consignation : les bays du matn et les recensements officiels signalés au fil de la leço
+- [عرض مؤقت مُعاد صياغته من شرح «بهجة النظر والعيان» (طبعة معكول 2022) ومن تقليد الرسم المغربي المقروء
+- أبيات المتن: [نص الأبيات — طبعة معكول 2022 — يُستبدل نصًّا من المصدر عند توافره — A REMPLACER].
+- Réserves de consignation : les bays du matn et les recensements officiels signalés au fil de la leço
+- [عرض مؤقت مُعاد صياغته من شرح «بهجة النظر والعيان» (طبعة معكول 2022) ومن تقليد الرسم المغربي المقروء
+- أبيات المتن: [نص الأبيات — طبعة معكول 2022 — يُستبدل نصًّا من المصدر عند توافره — A REMPLACER].
+- Réserves de consignation : les bays du matn et les recensements officiels signalés au fil de la leço
+- [عرض مؤقت مُعاد صياغته من شرح «بهجة النظر والعيان» (طبعة معكول 2022) ومن تقليد الرسم المغربي المقروء
+- أبيات المتن: [نص الأبيات — طبعة معكول 2022 — هذا الفصل من أوسع فصول المقرر، وموضعه بين تصوير الهمز و
+- Réserves de consignation : les bays du matn et les recensements officiels signalés au fil de la leço
+- [عرض مؤقت مُعاد صياغته من شرح «بهجة النظر والعيان» (طبعة معكول 2022) ومن تقليد الرسم المغربي المقروء
+- أبيات المتن: [نص الأبيات — طبعة معكول 2022 — يُستبدل نصًّا من المصدر عند توافره — A REMPLACER].
+- Réserves de consignation : les bays du matn et les recensements officiels signalés au fil de la leço
+- [عرض مؤقت مُعاد صياغته من شرح «بهجة النظر والعيان» (طبعة معكول 2022) ومن تقليد الرسم المغربي المقروء
+- أبيات المتن: [نص الأبيات — طبعة معكول 2022 — مطلع فصل الزوائد، نحو الأبيات 285 وما بعدها تقريبا — يُ
+- Réserves de consignation : les bays du matn et les recensements officiels signalés au fil de la leço
+- [عرض مؤقت مُعاد صياغته من شرح «بهجة النظر والعيان» (طبعة معكول 2022) ومن تقليد الرسم المغربي المقروء
+- أبيات المتن: [نص الأبيات — طبعة معكول 2022 — يُستبدل نصًّا من المصدر عند توافره — A REMPLACER].
+- Réserves de consignation : les bays du matn et les recensements officiels signalés au fil de la leço
+- [عرض مؤقت مُعاد صياغته من شرح «بهجة النظر والعيان» (طبعة معكول 2022) ومن تقليد الرسم المغربي المقروء
+- Réserves de consignation : les bays du matn et les recensements officiels signalés au fil de la leço
+- [عرض مؤقت مُعاد صياغته من شرح «بهجة النظر والعيان» (طبعة معكول 2022) ومن تقليد الرسم المغربي المقروء
+- Réserves de consignation : les bays du matn et les recensements officiels signalés au fil de la leço
+- [عرض مؤقت مُعاد صياغته من شرح «بهجة النظر والعيان» (طبعة معكول 2022) ومن تقليد الرسم المغربي المقروء
+- أبيات المتن: [نص الأبيات — طبعة معكول 2022 — مطلع باب الكلمات المقطوعة والموصولة من المنظومة — يُستب
+- Réserves de consignation : les bays du matn et les recensements officiels signalés au fil de la leço
+- [عرض مؤقت مُعاد صياغته من شرح «بهجة النظر والعيان» (طبعة معكول 2022) ومن تقليد الرسم المغربي المقروء
+- أبيات المتن: [نص الأبيات — طبعة معكول 2022 — يُستبدل نصًّا من المصدر عند توافره — A REMPLACER].
+- Réserves de consignation : les bays du matn et les recensements officiels signalés au fil de la leço
+- [عرض مؤقت مُعاد صياغته من شرح «بهجة النظر والعيان» (طبعة معكول 2022) ومن تقليد الرسم المغربي المقروء
+- أبيات المتن: [نص الأبيات — طبعة معكول 2022 — يُستبدل نصًّا من المصدر عند توافره — A REMPLACER].
+- Réserves de consignation : les bays du matn et les recensements officiels signalés au fil de la leço
+- [عرض مؤقت مُعاد صياغته من شرح «بهجة النظر والعيان» (طبعة معكول 2022) ومن تقليد الرسم المغربي المقروء
+- أبيات المتن: [نص الأبيات — طبعة معكول 2022 — يُستبدل نصًّا من المصدر عند توافره — A REMPLACER].
+- Réserves de consignation : les bays du matn et les recensements officiels signalés au fil de la leço
+- [عرض مؤقت مُعاد صياغته من شرح «بهجة النظر والعيان» (طبعة معكول 2022) ومن تقليد الرسم المغربي المقروء
+- أبيات المتن: [نص الأبيات — طبعة معكول 2022 — يُستبدل نصًّا من المصدر عند توافره — A REMPLACER].
+- Réserves de consignation : les bays du matn et les recensements officiels signalés au fil de la leço
+- [عرض مؤقت مُعاد صياغته من شرح «بهجة النظر والعيان» (طبعة معكول 2022) ومن تقليد الرسم المغربي المقروء
+- أبيات المتن: [نص الأبيات — طبعة معكول 2022 — يُستبدل نصًّا من المصدر عند توافره — A REMPLACER].
+- Réserves de consignation : les bays du matn et les recensements officiels signalés au fil de la leço
+- [عرض مؤقت مُعاد صياغته من شرح «بهجة النظر والعيان» (طبعة معكول 2022) ومن تقليد الرسم المغربي المقروء
+- Réserves de consignation : les bays du matn et les recensements officiels signalés au fil de la leço
+- [عرض مؤقت مُعاد صياغته من شرح «بهجة النظر والعيان» (طبعة معكول 2022) ومن تقليد الرسم المغربي المقروء
+- Réserves de consignation : les bays du matn et les recensements officiels signalés au fil de la leço
+- [عرض مؤقت مُعاد صياغته من شرح «بهجة النظر والعيان» (طبعة معكول 2022) ومن تقليد الرسم المغربي المقروء
+- Réserves de consignation : les bays du matn et les recensements officiels signalés au fil de la leço
+- [عرض مؤقت مُعاد صياغته من شرح «بهجة النظر والعيان» (طبعة معكول 2022) ومن تقليد الرسم المغربي المقروء
+- Réserves de consignation : les bays du matn et les recensements officiels signalés au fil de la leço
+- [عرض مؤقت مُعاد صياغته من شرح «بهجة النظر والعيان» (طبعة معكول 2022) ومن تقليد الرسم المغربي المقروء
+- Réserves de consignation : les bays du matn et les recensements officiels signalés au fil de la leço
+
+## sira-3es — 30 élément(s) supprimé(s)
+
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- Réserves de consignation : énoncés officiels indisponibles (fascicule 404) — déroulé composé d’après
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- Réserves de consignation : contenu officiel des ateliers indisponible (fascicule 404) — repère compo
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- Réserves de consignation : énoncés officiels indisponibles (fascicule 404) — déroulé composé d’après
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- Réserves de consignation : le contenu du libellé exact du manuel est indisponible (fascicule 404) — 
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- Réserves de consignation : le libellé exact du manuel est indisponible (fascicule 404) et la livrais
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- Réserves de consignation : énoncés officiels indisponibles (fascicule 404) — déroulé composé d’après
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- Réserves de consignation : énoncés officiels indisponibles (fascicule 404) — déroulé composé d’après
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- Réserves de consignation : contenu officiel des ateliers indisponible (fascicule 404) — repère compo
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- Réserves de consignation : notices officielles du manuel indisponibles (fascicule 404) — notices com
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- Réserves de consignation : liste officielle indisponible (fascicule 404) — liste des ouvrages réelle
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- Réserves de consignation : éléments officiels de la couverture indisponibles (fascicule 404) — repèr
+
+## tajwid-3es — 38 élément(s) supprimé(s)
+
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- Réserves de consignation : annexe sur la notation (ḍabṭ) de l’imāla : le segment du md IA-4 (point s
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- Réserves de consignation : R1 liste des sites du hors-rāʾ sourate par sourate (p. 92 du commentaire)
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- Réserves de consignation : commentaire des bays 158-160 (pp. 101-102 : l’imāla pleine transmise par 
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- Réserves de consignation : volet dhawāt al-wāw du titre (bay du jazar, texte cité au bloc arabe) non
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- Réserves de consignation : les seconds hémistiches des bays des cas nominés (khābīr, baṣīr, al-baṣīr
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- Réserves de consignation : deux bays du md IA-4 restent non restitués à l’OCR (segments visibles au 
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- Réserves de consignation : hémistiche du md IA-4 sur la légèreté de la finale non restitué à l’OCR (
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- Réserves de consignation : fin du bay de l’arrêt (texte visible au bloc arabe) non restituée à l’OCR
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- Réserves de consignation : bibliographie officielle du fascicule indisponible (habous.gov.ma 404) — 
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- Réserves de consignation : index officiel non disponible (fascicule 404) — reconstruit à la lettre d
+
+## taqtit-tanawi-2 — 2 élément(s) supprimé(s)
+
+- Réserves de consignation : plusieurs mots du matn sont graphiquement fragiles ou lexicalement opaque
+- Réserves de consignation : plusieurs mots du matn sont graphiquement fragiles ou lexicalement opaque
+
+## taqtit-tanawi-3 — 38 élément(s) supprimé(s)
+
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- Réserves de consignation : grille ministérielle exacte indisponible (fascicule 404) — repère composé
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- Réserves de consignation : schéma exact du manuel indisponible (fascicule 404) — repère composé d’ap
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- Réserves de consignation : les exercices exacts du fascicule habous sont indisponibles (portail hors
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- Réserves de consignation : les exercices exacts du fascicule habous sont indisponibles (portail hors
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- Réserves de consignation : matn poétique introuvable en ligne (recherche IA-4 ciblée du 09/12/2026, 
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- Réserves de consignation : lexique exact du fascicule indisponible (404) — repère composé des défini
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- Réserves de consignation : contenu de la bibliographie non disponible (fascicule 404) — repère posé,
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- Réserves de consignation : table officielle non disponible (fascicule 404) — repère composé d’après 
+
+## ulum-hadith-tanawi-3 — 34 élément(s) supprimé(s)
+
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- Réserves de consignation : contenu ministériel introuvable en ligne (pdfUrl dévié, portail 404) — re
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- Réserves de consignation : les exercices exacts du fascicule habous sont indisponibles (portail hors
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- Réserves de consignation : les exercices exacts du fascicule habous sont indisponibles (portail hors
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- Réserves de consignation : les exercices exacts du fascicule habous sont indisponibles (portail hors
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- Réserves de consignation : les exercices exacts du fascicule habous sont indisponibles (portail hors
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- Réserves de consignation : texte consigné de la livraison IA-5 (damas.nur.nu version vocalisée, croi
+- [نص مؤقت مُعاد صياغته من المصادر الكلاسيكية المذكورة في الدرس — يُستبدل بنص الكتاب الرسمي عند عودة ا
+- Réserves de consignation : contenu de la bibliographie non disponible (fascicule 404) — repère posé,
+
+## usul-qiyam-4ep — 47 élément(s) supprimé(s)
+
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [سوق أنشطة الدعم والتقويم على هيكل المادة؛ نصوص التمارين الدقيقة ومواقفها من النسخة الورقية للفصل ال
+- Réserves de consignation : les énoncés exacts des exercices et des situations vivent dans le fascicu
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [سوق أنشطة الدعم والتقويم على هيكل المادة؛ نصوص التمارين الدقيقة ومواقفها من النسخة الورقية للفصل ال
+- Réserves de consignation : les énoncés exacts des exercices et des situations vivent dans le fascicu
+- [قائمة مصادر مضمونة، معتمدة في المنهج؛ القائمة الوزارية الدقيقة بالإصدارات والصفحات — تُستبدل عند تو
+- ملحوظة: قائمة وزارة الأوقاف المرجعية الدقيقة بالإصدارات والصفحات غير قابلة للتحقق بعد تعطل خادم الوز
+- [فهرس مُعاد ضبطه على دروس الكتاب؛ الفهرس المطبوع الرسمي — يُقابَل بفهرس الفصل الوزاري عند توفّر الأص
+
+## usul-qiyam-5ep — 46 élément(s) supprimé(s)
+
+- Réserves de consignation : la transcription est faite sur la reproduction scannée du livre ; les int
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [سوق أنشطة الدعم والتقويم على هيكل المادة؛ نصوص التمارين الدقيقة ومواقفها من النسخة الورقية للفصل ال
+- Réserves de consignation : les énoncés exacts des exercices et des situations vivent dans le fascicu
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف؛ تُقا
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [سوق أنشطة الدعم والتقويم على هيكل المادة؛ نصوص التمارين الدقيقة ومواقفها من النسخة الورقية للفصل ال
+- Réserves de consignation : les énoncés exacts des exercices et des situations vivent dans le fascicu
+- [قائمة مصادر مضمونة، معتمدة في المنهج؛ القائمة الوزارية الدقيقة بالإصدارات والصفحات — تُستبدل عند تو
+- ملحوظة: قائمة وزارة الأوقاف المرجعية الدقيقة بالإصدارات والصفحات غير قابلة للتحقق بعد تعطل خادم الوز
+- [فهرس مُعاد ضبطه على دروس الكتاب؛ الفهرس المطبوع الرسمي — يُقابَل بفهرس الفصل الوزاري عند توفّر الأص
+
+## usul-qiyam-6ep — 47 élément(s) supprimé(s)
+
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [سوق أنشطة الدعم والتقويم على هيكل المادة؛ نصوص التمارين الدقيقة ومواقفها من النسخة الورقية للفصل ال
+- Réserves de consignation : les énoncés exacts des exercices et des situations vivent dans le fascicu
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [درس مُعاد صياغته على الهيكل الرسمي للمادة كما تصفه مقدمة الكتاب، بنصوص مؤكدة من المصحف الشريف والجو
+- Réserves de consignation : la formulation exacte du fascicule ministériel (textes fondateurs retenus
+- [سوق أنشطة الدعم والتقويم على هيكل المادة؛ نصوص التمارين الدقيقة ومواقفها من النسخة الورقية للفصل ال
+- Réserves de consignation : les énoncés exacts des exercices et des situations vivent dans le fascicu
+- [قائمة مصادر مضمونة، معتمدة في المنهج؛ القائمة الوزارية الدقيقة بالإصدارات والصفحات — تُستبدل عند تو
+- ملحوظة: قائمة وزارة الأوقاف المرجعية الدقيقة بالإصدارات والصفحات غير قابلة للتحقق بعد تعطل خادم الوز
+- [فهرس مُعاد ضبطه على دروس الكتاب؛ الفهرس المطبوع الرسمي — يُقابَل بفهرس الفصل الوزاري عند توفّر الأص
+

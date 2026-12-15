@@ -1829,3 +1829,15 @@ Stage Summary:
 - MATRICE : ligne 22 → prete ; registre hand 1613 → 1614.
 - SUIVANT : 522 فضل دائرة الارتفاع (pp.185-193) puis 523/524/525 — transcriptions pg/ au bac ; fetch avant reprise.
 - trace 1a27466d3c83a409-z2-85-l22
+
+## Z2-86 — 15/12/2026 — IA-2 — NETTOYAGE DES NOTES DE TRAVAIL INTERNES DU CORPUS PUBLIC
+
+- trace 1a27837460137335 (mandat utilisateur : « ~20 leçons sans page + hadith-tanawi-2 (livre non publié par le ministère) TU PEUX PAS CHERCHER SUR LE NET ? » puis « J AI RIEN DONC TROUVE UNE AUTRE SOLUTION »)
+- VÉRIFICATION PRÉALABLE : 0 leçon traduite sans page rendue (1887/1887, 64 livres, docId→livres/<slug>/<docId>.html) ; site déployé synchrone (pages 200, avancement 1887).
+- CONSTAT : 599 éléments-notes de travail publics (logs de production « Chaîne de production de la passe R… », provenance « scan local », ISBN invérifiables 978-9954-726-20-4 / 978-9920-481-31-1, placeholders « A REMPLACER » ×236, réserves de consignation) + ~1900 phrases QC résiduelles (takeovers, claims, tr-tmp, dpi, couche texte, miroir) + 1987 annotations [crochets] QC (perte OCR, restaurée d'après le corpus canonique) incrustés dans content/books/*.json (html/htmlFr leçons + intros).
+- SOURCE hadith-tanawi-2 TRANCHÉE : le livre n'existe pas chez le ministère ni en ligne ; la matière est ancrée sur le Muwaṭṭaʾ (riwāyat Yaḥyā al-Laythī) + charḥ az-Zarqānī (intro du livre déjà conforme) — les notes par leçon affirmant un « scan local hadith-2-thanawi_text.pdf » ont été retirées du texte public.
+- SOLUTION APPLIQUÉE (3 passes scriptées, journaux dans scripts-ia2/nettoyage-*-2026-12-15.md) : passe 1 = suppression de 599 éléments-notes entiers ; passe 2 = purge par phrases à jetons (6 862 actions ; balises structurelles = frontières ; garde-fous équilibre em/span + guillemets « » avec extension plafonnée) ; passe 3 = suppression résiduelle + réparation des balises inline orphelines (139 actions, 0 alerte).
+- GARANTIES : contenu pédagogique inchangé (matn, traductions, objectifs, exercices) ; équilibre balises identique à HEAD (delta 0, 62 déséquilibres pré-existants conservés) ; QA officielle qa_corpus.py : 0 défaut DUR corpus ; build-site.py exit 0 (2 016 pages).
+- CI : le rendu se régénère au push (compteurs publics synchrones).
+- SUIVANT : le travail interne (passes QC, bornes, preuves) reste intégralement conservé dans l'historique git et les journaux scripts-ia2/ ; les quelques dizaines de phrases QC non sécables (em traversant) restent consignées dans les journaux de passage.
+- trace 1a27837460137335-z2-86-nettoyage

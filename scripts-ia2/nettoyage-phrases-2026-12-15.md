@@ -1,0 +1,6970 @@
+# Nettoyage des phrases de production — 2026-12-15
+
+## faraid-tanawi-2 — 2 action(s)
+- [annot] réf. du manuel : 235 — décalage warsh/ḥafṣ, corrigé sur le cache coranique
+- [annot] réf. du manuel : 175 — numérotation warsh du muṣḥaf marocain, Nisāʾ y comptant 175 versets ; corrigé sur le cache ḥafṣ
+
+## faraid-tanawi-3 — 271 action(s)
+- [dd] Le volume du miroir — une édition saoudienne du cours de farāʾiḍ (la formule royale d’Arabie saoudite décidant l’enseignement du l
+- [dd] Document enseigné ici: le fiqh (فِقْه) al-ḥajb (الحجب) (1) — la science de l’exclusion —, la première leçon du livre et la deuxièm
+- [dd] Attribution amendée par l’audit de clôture du volume (leçon 336): la ligne d’origine désignait l’imprimé comme « le manuel de la t
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [dd] La première leçon du livre selon l’ordre du tableau — la deuxième pièce après la présentation du manuel —, le badge du tableau dis
+- [dd:Position dans l’imprimé] SUPPRIMÉ (contaminé)
+- [corps] Après le livre des temps refermé sur ses dettes, la garde tourne la page du Minhāj et change de ciel: les farāʾiḍ, la science de c
+- [corps] Le rasm OCR le porte vers par vers, le ṣadr et le ʿajz séparés par les trois astérisques que la numérisation a laissés à la place 
+- [corps] Le rasm arrive taché: l’OCR écrit « al-isqāṭ » en lettres fausses, altère « le diminué », écrase des lettres aux hémistiches — la 
+- [corps] Le ḥajb (حجب) de la fille et de la fille du fils, l’école le verse là où le Livre l’avait mis: an-Nisāʾ 4:11, vérifié verbatim au 
+- [corps] Les cases de réponse qui suivent — l’espace de travail de l’élève, vide dans l’imprimé lui-même pour les exercices à compléter — s
+- [corps] Le rasm porte la citation telle quelle: « L’érudit ar-Rasmūkī (الرسموكي), que Dieu lui fasse miséricorde, a dit » — et les vers de
+- [corps] Et ce rasm-ci porte INATTENDU: la prose entière, les neuf problèmes entiers, les deux citations d’ar-Rasmūkī (الرسموكي) entières —
+- [corps] Le rasm OCR et ses altérations.
+- [corps] La pièce vient de SIX pages scannées (300 dpi, OCR ara du tessdata_best, cache du 15 octobre) — le protocole des leçons OCR, rodé 
+- [corps] « le plus proche » écrit « plus préféré »; des hémistiches écrasés (« qui est avec lui », « selon des états qui parurent » portés 
+- [corps] « en l’essence du bien » écrit avec une lettre fausse; les doublons de lettres aux aléas de la machine.
+- [corps] L’OCR est un état du texte — la règle des treize leçons OCR: la garde rend l’état, note les taches, ne réécrit pas.
+- [corps] Les cases de réponse vides des exercices (les espaces où l’élève devait écrire) sont signalées telles quelles et NON comptées: le 
+- [corps] L’écho coranique vérifié au cache.
+- [corps] Trois versets, tous vérifiés verbatim (squelettes préfixes exacts du cache): an-Nisāʾ 4:11 — le taṣīya des enfants, la part du gar
+- [corps] La priorité écrite au tail du tour précédent (la première leçon de taqtit-tanawi-2) est INEXÉCUTABLE: le livre entier étant pdfOnl
+- [corps] Le rasm de cette pièce vient donc du CACHE du 15 octobre (six pages, 5 560 car) — la règle tenue: le tail du worklog est la priori
+- [corps] La numérisation ne perdant pas partout pareil, la garde réglant son rendu sur ce que chaque rasm porte: rendre le plein comme rend
+- [corps] Et la pièce se ferme sur la commande de mémoriser le matn de la leçon (2): l’élève du ḥajb (حجب) préparant la suite, la garde du M
+- [dd] Le volume du miroir — une édition saoudienne du cours de farāʾiḍ (la formule royale d’Arabie saoudite décidant l’enseignement du l
+- [dd] Document enseigné ici: le fiqh (فِقْه) al-ḥajb (الحجب) (2) — la science de l’exclusion —, la deuxième leçon du livre et la troisiè
+- [dd] Attribution amendée par l’audit de clôture du volume (leçon 336): la ligne d’origine désignait l’imprimé comme « le manuel de la t
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [dd-Position] réécrit : pages 28-30, 129-138, 139-142
+- [dd] La garde rend l’absence telle quelle: la date de séance n’est pas ici un vide de la numérisation, elle est un vide de l’imprimé lu
+- [corps] Le cours ouvre par l’activité qui résume la pièce entière: « qui le transfère du plus grand lot au moindre? » (man yanquluhu min a
+- [corps] Le Livre avait fixé les deux rives du transfert: an-Nisāʾ 4:11, vérifié verbatim au cache du Qorʾān — « wa-li-abawayhi li-kulli wā
+- [corps] La garde rend la troncature telle quelle, la note en N.d.T. avec la restauration standard de l’école — le passage de la résiduatio
+- [corps] Puis la consigne du vrai-faux arrive: « mettre le rond après la phrase juste et la croix après la phrase fausse dans ce qui suit »
+- [corps] La page 143 ne porte que le titre du deuxième leçon de la pièce — « le trente-deuxième » — sans une ligne de plus: la numérisation
+- [corps] La page 144 porte la commande finale de l’unité: « déterminer le type du ḥajb (حجب) et sa cause pour chaque héritier dans la masʾa
+- [corps] Les trois pages qui ferment le scan de l’unité ne portent aucun cours: deux pages intitulées « mémorandum / remarques de l’élève »
+- [corps] Le portail des Habous, en refonte depuis dix heures — le canari de porte re-tourné ce tour même: PORTE|FERMÉE, la bannière de main
+- [corps] Le titre de la leçon porté par le rasm sous le bruit — « le ḥajb (حجب) des personnes (2) [le ḥajb (حجب) de diminution] » — la prem
+- [corps] Première pièce du corpus savant tirée du manuel miroir: l’item « al-Farāʾiḍ — thālith thānawī » (le volume des farāʾiḍ de troisièm
+- [corps] Le miroir prouvé par le test 15/15 (les quinze premiers titres du livre déjà livré retrouvés dans le manuel): le miroir est la sou
+- [corps] Le portail des Habous étant en refonte depuis dix heures (bannière de maintenance à l’accueil, canari PORTE|FERMÉE re-tourné ce to
+- [corps] La restauration savante (de cette note, non du rasm): l’exemple attendu de l’école est le passage de la sœur consanguine de la rés
+- [corps] L’écho coranique vérifié au cache.
+- [corps] Deux versets, quatre segments, tous vérifiés verbatim (squelettes préfixes et segments continus exacts du cache): an-Nisāʾ 4:11, d
+- [corps] La consigne arrive (« mettre le rond après la phrase juste et la croix après la phrase fausse »), la grille des cases arrive (des 
+- [corps] Les deux phrases portées (a/ le transfert de la sœur consanguine de la moitié au sixième; b/ le transfert du père du résidu au six
+- [corps] La commande de la leçon 32 demande de « déterminer le type du ḥajb (حجب) et sa cause pour chaque héritier dans la masʾala suivante
+- [corps] Les deux pages « mémorandum / remarques de l’élève » et la page d’imprimatur ferment le scan de l’unité: le vide des notes est le 
+- [corps] Rendus tels quels: la garde ne déchiffre pas ce que l’imprimé n’écrit pas.
+- [dd] Le volume du miroir — une édition saoudienne du cours de farāʾiḍ (la formule royale d’Arabie saoudite décidant l’enseignement du l
+- [dd] Document enseigné ici: le fiqh (فِقْه) at-taʿṣīb — la dévolution résiduelle —, la pièce portée par treize pages scannées du volume
+- [dd] Attribution amendée par l’audit de clôture du volume (leçon 336): la ligne d’origine désignait l’imprimé comme « le manuel de la t
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [dd-Position] réécrit : pages 24-25, 107-121, 2 et 3
+- [dd] La garde rend l’absence telle quelle: la date de séance n’est pas ici un vide de la numérisation, elle est un vide de l’imprimé lu
+- [corps] Le taʿṣīb est « l’héritage sans détermination » (al-īrāth bilā taqdīr) — le mot de la page 34 arrivant tronqué par une tache OCR (
+- [corps] L’activité du livre demande d’écrire « le reste des héritiers d’entre les hommes »: le livre donnant les deux premiers rangs — « l
+- [corps] « la sœur germaine, et ses sœurs, avec le frère germain, et ses frères »; la quatrième classe ne passant pas à l’OCR — le livre an
+- [corps] Les arguments sont donnés pour chacune des portes: pour les filles et les filles du fils, le verset des enfants — an-Nisāʾ 4:11, v
+- [corps] La troisième classe: la résiduation avec autrui (al-ʿaṣaba maʿa-l-ghayr) — « deux classes » (ṣinfān), l’énumération ne passant pas
+- [corps] Le hadith montrant la co-résiduation en marche: la fille du fils entrant dans le résidu avec autrui — la fille — quand les deux ti
+- [corps] Entre les deux questions, les activités: le classement des héritiers par section (page 117 — la mère, la fille du fils, l’oncle ge
+- [corps] Le livre annonce « quatre classes » (arbaʾa aṣnāf) pour l’ʿaṣaba bi-l-ghayr et la page 108 n’en porte que trois numérotées — l’ite
+- [corps] La restauration savante porte: « la sœur consanguine, et ses sœurs, avec le frère consanguin, et ses frères » — attestée par la st
+- [corps] La garde rend la perte telle quelle et la restauration au protocole savant, comme pour les fentes du livre signalées aux pièces pr
+- [corps] Le livre annonce « deux classes » (ṣinfān) pour l’ʿaṣaba maʿa-l-ghayr et l’énumération ne passe pas à l’OCR — la page passant dire
+- [corps] Les deux classes sont restaurées d’après le hadith que le livre cite en guise de démonstration: la fille, et ses sœurs, avec la fi
+- [corps] Les deux citations coraniques de la page 108 arrivent déformées par l’OCR — les rasm pliés par le scan, les mots coupés aux liaiso
+- [corps] Elles sont restaurées et vérifiées verbatim au cache du Qorʾān du projet: an-Nisāʾ 4:11 — « yūṣīkumu llāhu fī awlādikum li-dh-dhak
+- [corps] La définition y est tronquée par l’OCR — « l’héritage sans déterm… » (al-īrāth bilā taqd…), le mot coupé au milieu; la ligne paral
+- [corps] La garde rend la troncature telle quelle dans le corps et la restauration ici, suivant le même protocole que les trois fentes sign
+- [corps] La liste des mâles de la page 107 — le livre donnant les deux premiers rangs et coupant à son troisième par l’OCR —, la classifica
+- [corps] Le protocole rodé tourne entier sur la source locale: extraction des treize pages, lecture entière, rédaction savante, QA typograp
+- [dd] Le volume du miroir — une édition saoudienne du cours de farāʾiḍ (la formule royale d’Arabie saoudite décidant l’enseignement du l
+- [dd] Document enseigné ici: le fiqh (فِقْه) taṣḥīḥ al-masāʾil wa-mā yaʿūlu minhā — la révision des problèmes et ce qui y excède —, la p
+- [dd] Attribution amendée par l’audit de clôture du volume (leçon 336): la ligne d’origine désignait l’imprimé comme « le manuel de la t
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [dd-Position] réécrit : pages 150-155, 156-157, 159-163
+- [dd] La garde rend l’absence telle quelle: la date de séance n’est pas ici un vide de la numérisation, elle est un vide de l’imprimé lu
+- [corps] Puis la liste fermée: « les bases des problèmes sont sept: 2, 3, 4, 6, 8, 12, 24 » — la liste de l’OCR portant le douzième perdu a
+- [corps] La première: « des bases qui n’excèdent jamais — elles sont quatre »: 2, 3, 4 et 8 — la liste de l’OCR portant « 2, 3 » lisibles e
+- [corps] La deuxième: « des bases qui peuvent excéder — elles sont trois »: 6, 12 et 24 — l’OCR portant 6 et 12 lisibles et un fragment « 4
+- [corps] Et la note du livre sous la table: « la base (24) s’appelle la base avare (al-aṣl al-bakhīl), parce qu’elle n’excède qu’une seule 
+- [corps] La pièce suivante du tableau passera à la correction du partage brisé (taṣḥīḥ al-in kisār) — un mot que le rasm de ce volume ne po
+- [corps] La page 153 porte « les bases des problèmes sont sept » et l’OCR lit « 2, 3, 4, 6, 8, 2, 24 » — le douzième perdu au scan, un seco
+- [corps] La restauration (2, 3, 4, 6, 8, 12, 24) ne porte rien que le cours n’ait déjà démontré: le 12 est le produit que l’exemple de la p
+- [corps] La garde rend la liste OCR telle quelle dans le corps et la restauration ici.
+- [corps] La page 160 porte deux listes: « des bases qui n’excèdent jamais — elles sont quatre » (l’OCR lisant « 2, 3 » et un « 4 » isolé au
+- [corps] Les deux listes sont restaurées d’après les tables complètes de la page suivante — 6 excédant vers 7-10, 12 vers 13-17, 24 vers 27
+- [corps] La même tache de bas de page ayant mangé les deux listes, les deux restaurations sont documentées ensemble.
+- [corps] La note de bas de page de la page 162 porte le récit de l’interrogation sur la chaire de Kufa: l’OCR lit le prénom ʿAlī et déchire
+- [corps] Contrôle coranique du tour: le rasm de cette pièce ne cite aucun verset ni hadith — l’ʿawl étant donné par le compte et la définit
+- [corps] La suite est écrite: la pièce suivante du tableau portant la correction du partage brisé (taṣḥīḥ al-in kisār) — mot absent du rasm
+- [dd] Le volume du miroir — une édition saoudienne du cours de farāʾiḍ (la formule royale d’Arabie saoudite décidant l’enseignement du l
+- [dd] Document enseigné ici: le fiqh (فِقْه) taṣḥīḥ al-inkisār — la correction des partages en cas de majoration —, la pièce portée par 
+- [dd] Attribution amendée par l’audit de clôture du volume (leçon 336): la ligne d’origine désignait l’imprimé comme « le manuel de la t
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [dd] Le rasm du portail nommant la pièce par le terme classique du partage brisé (taṣḥīḥ al-inkisār) — mot que l’OCR du volume ne porte
+- [dd] La garde rend l’absence telle quelle: la date de séance n’est pas ici un vide de la numérisation, elle est un vide de l’imprimé lu
+- [corps] La garde rend l’état tel quel: les en-têtes portés entiers, les corps déclarés perdus — la restauration savante ne forgera aucune 
+- [corps] La première: « une personne meurt laissant une grand-mère, deux frères utérins et deux sœurs germaines » — l’énoncé du scan portan
+- [corps] Reste le nom que la carte du portail donne à la pièce: la correction du partage brisé — le taṣḥīḥ al-inkisār des lexiques, mot que
+- [corps] Le rasm du portail la nomme « la correction des partages en cas de majoration » — son titre français portant l’ʿawl entre parenthè
+- [corps] Le manuel du troisième livre portant la matière sous ses objets seuls (les sept problèmes d’application), la garde rend le titre d
+- [corps] La leçon 36 (pages 164-166) porte les sept en-têtes entiers; les tables des exemples — les héritiers, leurs flèches, la somme — so
+- [corps] La garde rend l’état tel quel et ne restaure aucune liste d’héritiers: la convention du corpus (la restauration savante n’ajoute r
+- [corps] La liste est lue des fragments eux-mêmes (la grand-mère, les deux frères utérins, les deux sœurs germaines — chaque terme porté pa
+- [corps] L’énoncé de la page 167 s’achève sur une marque du scan (un signe après « une sœur consanguine »): la liste pouvant avoir porté da
+- [corps] Contrôle coranique du tour: le rasm de cette pièce (pages 164-167) ne cite aucun verset ni hadith — les applications étant données
+- [dd] Le volume du miroir — une édition saoudienne du cours de farāʾiḍ (la formule royale d’Arabie saoudite décidant l’enseignement du l
+- [dd] Document enseigné ici: les activités de soutien et de consolidation — la pièce portée par trois pages scannées du volume — les pag
+- [dd] Attribution amendée par l’audit de clôture du volume (leçon 336): la ligne d’origine désignait l’imprimé comme « le manuel de la t
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [dd-Position] réécrit : pages 167-171, 39 et 40, 174-181
+- [dd] La garde rend l’absence telle quelle: la date de séance n’est pas ici un vide de la numérisation, elle est un vide de l’imprimé lu
+- [corps] La leçon 38 ouvre (page 172) par le numéro (le trente-huitième des leçons du livre), un fragment d’énoncé en haut de page (« un pr
+- [corps] Ces deux leçons restent sans pièce mappée au tableau; après la présente pièce, celui-ci passe à la succession du disparu (la pièce
+- [corps] Le titre du portail (« activités de soutien et de consolidation ») est absent du volume: la recherche négative sur les 181 pages d
+- [corps] Ils sont marqués savants, non rasm — la convention du corpus depuis la première pièce du miroir.
+- [corps] La note de bas de page de la même page porte la preuve textuelle de cette règle — preuve qui appartient au cours du radd, non aux 
+- [corps] La garde rend chaque fragment tel quel et ne restaure aucun énoncé perdu — la convention du corpus depuis la première pièce.
+- [corps] Les énoncés lisibles le sont mot à mot: chaque phrase rendue ici est portée par l’OCR.
+- [corps] Contrôle coranique du tour: 0/0 — la pièce (pages 171-173) ne cite aucun verset ni hadith; les preuves textuelles du cours du radd
+- [corps] La suite est écrite: le tableau passant à la succession du disparu (la pièce 316, al-mafqūd) — le mot ne se trouvant dans l’OCR du
+- [dd] La sixième pièce du corpus savant dont le rasm ne vient ni du portail des Habous ni de son cache — et la première portée par le se
+- [dd] Le PDF de leçon du portail étant mort avec toute la refonte, la source de vérité est le manuel lui-même, versionné dans le dépôt.
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [dd:Niveau] SUPPRIMÉ (contaminé)
+- [dd] La matière étant portée par le second manuel du miroir (le troisième ne la citant qu’à sa page 17, aux arcs de l’héritage), la piè
+- [dd] La garde rend l’absence telle quelle: la date de séance n’est pas ici un vide de la numérisation, elle est un vide de l’imprimé lu
+- [corps] La pièce quitte le livre des parts du troisième manuel pour une matière que son volume ne porte qu’en promesse (la page 17 du troi
+- [corps] La seconde application (l’époux, le père, la mère, la fille et la petite-fille disparue) et les trois problèmes de la série d’exer
+- [corps] La pièce suivante du tableau passera à la transaction (aṣ-ṣulḥ, les pièces 317 et 318) — matière à mapper au tour prochain dans la
+- [corps] Le mapping de la pièce — la première traversée entre les deux manuels du miroir.
+- [corps] La pièce 316 porte le titre de la succession du disparu; le troisième manuel (farāʾiḍ-3, 181 pages OCR) ne nomme le disparu qu’à s
+- [corps] La matière a été trouvée dans le second manuel du miroir (farāʾiḍ-2): un chapitre entier aux pages finales de son imprimé (191-201
+- [corps] Le réflexe du tour (la source absente d’un volume → chercher dans les autres volumes du miroir) a produit le premier passage du co
+- [corps] La couche texte du second manuel.
+- [corps] Le volume du second manuel arrive par sa couche texte (extraction pdftotext), entrelacée par l’écriture droite-gauche: les lignes 
+- [corps] La convention du corpus s’applique: rien n’est restauré que le texte n’annonce.
+- [corps] Le chapitre ne cite aucun verset; la garde n’en introduit pas — la clause est rendue par le texte du livre seul.
+- [corps] Le protocole rodé tourne entier sur la source locale: extraction du chapitre (pages 191-201 du second manuel, la couche texte du v
+- [corps] Contrôle coranique du tour: 0/0 — le chapitre cite le mukhtaṣar de Khalīl (خَلِيل) et les deux articles du Code, et aucun verset n
+- [corps] La suite est écrite: le tableau passant à la transaction (aṣ-ṣulḥ, les pièces 317 et 318) — le mot ne se trouvant qu’une fois dans
+- [dd] La septième pièce du corpus savant et la première traversée entre les séries du miroir: le tableau des farāʾiḍ nommant la transact
+- [dd] Le réflexe de la pièce: les autres volumes du même item miroir (archive.org, les 77 PDF de l’enseignement traditionnel marocain) —
+- [dd] Le PDF de leçon du portail étant mort avec toute la refonte, la source de vérité est le manuel lui-même, versionné dans le dépôt.
+- [dd] Troisième année du cycle secondaire traditionnel (at-taʿlīm ath-thānawī al-ʿatīq) — la neuvième pièce de la matière des farāʾiḍ, t
+- [dd] La matière étant portée par le volume de fiqh (فِقْه) du même miroir (ni le troisième ni le second manuel de farāʾiḍ ne citant le 
+- [dd] La garde rend l’absence telle quelle: la date de séance n’est pas ici un vide de la numérisation, elle est un vide de l’imprimé lu
+- [corps] Le tableau des farāʾiḍ, après la succession du disparu, nomme la transaction — et la matière n’était portée par aucun des deux man
+- [corps] Le geste est double: le corpus gagne une doctrine, et le miroir révèle sa géographie — les deux matières du secondaire traditionne
+- [corps] Le statut, toujours par Ibn ʿArafa: « en sa nature même, il est recommandé » (mandūb) — l’obligation « pouvant survenir » lorsque 
+- [corps] Le manuel enchaîne: la réconciliation entre les gens est parmi les actes qui rapprochent et la plus grande des obéissances quand l
+- [corps] Le mapping de la pièce — la première traversée entre les séries du miroir.
+- [corps] La recherche négative du tour: aṣ-ṣulḥ absent des 181 pages d’OCR du troisième manuel de farāʾiḍ; les six occurrences de la couche
+- [corps] Le réflexe de la pièce: les autres volumes du même item miroir — les couches texte des trois manuels de fiqh (فِقْه) (kitāb al-fiq
+- [corps] La source extraite: content/textbooks/fiqh-3-sulh.txt (6 pages, 7 558 car de couche texte), la couche étant entrelacée par l’écrit
+- [corps] Le manuel cite le verset de la conciliation en le marquant [an-Nisāʾ: 113]; le rasm vérifié au cache coranique du corpus donne ce 
+- [corps] L’investissement cite le Charḥ az-Zarqānī (الزَّرْقَانِيّ) ʿalā Mukhtaṣar Khalīl (خَلِيل) (avec la ḥāchiya d’al-Bannānī, VI/8-9) e
+- [corps] Le protocole rodé tourne entier sur la source locale: téléchargement des couches texte des trois volumes de fiqh (فِقْه) du miroir
+- [corps] Contrôle coranique du tour: le rasm des deux citations vérifié (le hadith d’Abū (أَبُو) Hurayra, rendu avec sa citation [Sunan Abī
+- [corps] La suite est écrite: la seconde pièce du ṣulḥ (318) ayant une candidate naturelle dans le même bāb — « aḥkām (أحكام) ṣulḥ aẓ-ẓālim
+- [dd] La huitième pièce du corpus savant et la seconde tirée du volume de fiqh (فِقْه) du miroir: la transaction revenant au tableau des
+- [dd] Le PDF de leçon du portail étant mort avec toute la refonte, la source de vérité est le manuel lui-même, versionné dans le dépôt.
+- [dd-Position] réécrit : pages p. 114
+- [dd] La garde rend l’absence telle quelle: la date de séance n’est pas ici un vide de la numérisation, elle est un vide de l’imprimé lu
+- [corps] « non: s’il connaissait sa preuve et n’a pas fait attesté, ou quʾil ait prétendu la perte du titre, et qu’on lui ait dit: ton droi
+- [corps] La deuxième: qu’elle prenne moins que son héritage en or — l’on transige avec elle sur cinq alors que quatre-vingts sont présents,
+- [corps] L’exemple du livre se perd en partie dans le print: sa part de dīnārs étant — par exemple — de dix, et sa part de dirhams et de bi
+- [corps] La troisième leçon du bāb (« aḥkām (أحكام) aṣ-ṣulḥ fī d-dimāʾ wa-l-jirāḥ », p. 114 sq.) reste sans pièce au tableau — la situation
+- [corps] Source extraite: content/textbooks/fiqh-3-sulh2.txt (10 pages, couche texte de l’item miroir), la couche étant entrelacée par l’éc
+- [corps] Deux endroits de la couche texte demandent la relecture: le verbe de la rescision (la couche portant une graphie dégradée là où le
+- [corps] Les quatre configurations de l’or sont rendues avec leurs exemples (dix de quatre-vingts, cinq de quarante, quatre de quarante, on
+- [corps] Deux clauses de la couche texte se lisent en partie seulement: la fin du raisonnement de la deuxième configuration (la veuve n’aya
+- [corps] Le protocole rodé tourne entier sur la source locale: extraction de la couche texte du volume de fiqh (فِقْه) du miroir (le même i
+- [corps] La suite est écrite: l’aveu (al-iqrār, pièces 319-321), dont la matière est portée en abondance par la couche texte du second manu
+- [dd] La neuvième pièce du corpus savant et la première revenant au manuel de farāʾiḍ du miroir après deux pièces de fiqh (فِقْه): l’ave
+- [dd] Le PDF de leçon du portail étant mort avec toute la refonte, la source de vérité est le manuel lui-même, versionné dans le dépôt.
+- [dd] Troisième année du cycle secondaire traditionnel (at-taʿlīm ath-thānawī al-ʿatīq) — la onzième pièce de la matière des farāʾiḍ, re
+- [dd] Les objectifs que la leçon annonce à son ouverture (p. 167) portant la carte de la pièce: « reconnaître le concept de l’aveu, ses 
+- [dd:Niveau] SUPPRIMÉ (contaminé)
+- [dd-Position] réécrit : pages p. 177
+- [dd] La garde rend l’absence telle quelle: la date de séance n’est pas ici un vide de la numérisation, elle est un vide de l’imprimé lu
+- [corps] L’édition porte « fī-hi mā naqaṣa-hu l-iqrār » — ce que l’aveu a déduit; le manuel imprime « mā nafasa-hu » — ce que l’aveu a souf
+- [corps] Là où l’édition lit « wa-in aqarra l-ibnu bi-bintin wa-l-bintu bi-ibnin fa-l-inkāru min thalāthatin » — si le fils reconnaît une f
+- [corps] L’œuvre ainsi nommée n’étant pas au corpus et n’ayant pu être confrontée, la garde rend la référence telle que l’imprimé la porte 
+- [corps] Le manuel imprime pour chaque cas un tableau (dubl) de répartition dans la tradition marocaine; la couche texte du volume étant en
+- [dd] La dixième pièce du corpus savant et la seconde sous l’étiquette de l’aveu: la troisième section du chapitre (al-iqrār al-mutaʿadd
+- [dd] Le tout certifié par double passe (couche texte localisant, images 150 et 300 dpi certifiant) et vérifié par calcul de fractions e
+- [dd] Le PDF de leçon du portail étant mort avec toute la refonte, la source de vérité est le manuel lui-même, versionné dans le dépôt.
+- [dd-Position] réécrit : pages p. 173, p. 175, p. 177
+- [dd] La garde rend l’absence telle quelle: la date de séance n’est pas ici un vide de la numérisation, elle est un vide de l’imprimé lu
+- [corps] GARDÉ (non sécable) : Dār al-kutub al-ʿilmīya, p. 272, même page que le passage de la pièce précédente): le passage y est identique 
+- [corps] L’exemple type nomme les deux désignés « al-mustalaḥqayn » et le print fixe lui-même la lecture — « bi-fatḥ al-ḥāʾ », à ouvrir le 
+- [corps] Contrairement à la pièce précédente — dont les tables n’avaient pas été reconstruites colonne par colonne, la garde citant alors l
+- [corps] Les tables reconstruites sont versionnées dans l’extraction de la source (content/textbooks/faraid-2-iqrar2.txt), avec leurs notes
+- [corps] Cette allotie — le grand-père reconnaissant gardant un sème à côté du fils quʾil reconnaît — est portée par la table du print sans
+- [dd] La onzième pièce du corpus savant et la troisième sous l’étiquette de l’aveu: la clôture du chapitre — la section des exercices (t
+- [dd] Le PDF de leçon du portail étant mort avec toute la refonte, la source de vérité est le manuel lui-même, versionné dans le dépôt.
+- [dd-Position] réécrit : pages p. 167, p. 173, p. 177
+- [dd] La garde rend l’absence telle quelle: la date de séance n’est pas ici un vide de la numérisation, elle est un vide de l’imprimé lu
+- [corps] La présente pièce accomplit la consigne: les deux problèmes y sont menés au complet, la garde rendant l’énoncé du print tel quel e
+- [corps] Les énoncés, eux, sont rendus du rasm tel que la page les porte — la couche texte de la p. 176 étant la plus nette du chapitre.
+- [corps] La citation est vérifiée au cache coranique du dépôt, rasm ʿuthmānien rendu: « fa-in kāna la-hu ikhwatun fa-li-ummi-hi as-sudus ».
+- [corps] Le produit intégral des trois (douze par vingt-huit par seize: cinq mille trois cent soixante-seize) est une unificatrice licite e
+- [corps] La ligne de consigne « mémorise le matn du cours prochain » est rendue jusqu’au mot net du rasm; sa suite, entortillée à la couche
+- [annot] an-Nisāʾ 4 :11 — vérifié verbatim au cache du Qorʾān : “ wa-li-abawayhi li-kulli wāḥidin min-humā s-sudusu mimmā taraka in kāna la
+- [dd] La douzième pièce du corpus savant du miroir: le chapitre « activités de soutien et de consolidation » (anchāṭ ad-daʿm wa-t-tathbī
+- [dd-Position] réécrit : pages p. 201, p. 202
+- [corps] L’imprimé les porte en texte, non en image; mais la couche de lecture du scan les rend défigurés — les fragments des deux parents 
+- [corps] Ils sont restitués verbatim contre le cache du Qorʾān du dépôt: an-Nisāʾ 4:11 (« wa-li-abawayhi li-kulli wāḥidin min-humā s-sudusu
+- [corps] Trois lectures indépendantes ont convergé: la couche texte native du fichier (environ quatre-vingt-cinq pour cent lisible), la vér
+- [corps] L’imprimé porte la référence finale du passage d’al-Shāṭibī sous une forme partiellement défigurée par la couche de lecture (les c
+- [corps] La couche texte native lit trois fois la forme duelle (« deux fils de fils, deux fils de frère, deux fils d’oncle »); la vérificat
+- [corps] « Soixante mille dirhams » — la lecture visuelle est nette (« wa-tarakat sittīna alfa dirham ») et la couche native en porte le no
+- [corps] La fin de l’énoncé contient en outre un segment défiguré que la couche native lit comme une interrogation (« et combien… »): le pr
+- [corps] La couche native distingue nettement les deux combinaisons: au troisième problème, la mère de la mère et la mère de la mère du pèr
+- [corps] La consigne d’ouverture (la constitution d’équipes de travail) et le verbe de sa première ligne (« accomplir ») sont partiellement
+- [corps] Les consignes des deuxième et troisième activités sont portées deux fois par l’imprimé, à l’identique: c’est la règle du manuel — 
+- [dd] La treizième pièce du corpus savant du miroir: le dars 25 du second volume des successions (kitāb al-farāʾiḍ 2 thānawī, série de l
+- [dd] Le PDF de leçon du portail étant mort avec toute la refonte, la source de vérité est le manuel lui-même, versionné dans le dépôt.
+- [dd-Position] réécrit : pages p. 176, p. 177, p. 184
+- [dd] La garde rend l’absence telle quelle: la date de séance n’est pas ici un vide de la numérisation, elle est un vide de l’imprimé lu
+- [corps] Les exercices de clôture, eux, sont remis à l’élève sans solution — « accomplis les deux problèmes suivants » — et la garde les co
+- [corps] Le second exercice est le miroir du premier: un homme meurt laissant trois frères pour père et une femme enceinte; la femme accouc
+- [corps] La confusion est née de la couche de traduction automatique du portail; l’étiquette arabe (at-tanāzuʿ fī l-istihlāl) est l’ancre, 
+- [dd] La quatorzième pièce du corpus savant du miroir: le dars 26 du second volume des successions (kitāb al-farāʾiḍ 2 thānawī, série de
+- [dd] Le PDF de leçon du portail étant mort avec toute la refonte, la source de vérité est le manuel lui-même, versionné dans le dépôt.
+- [dd:Niveau] SUPPRIMÉ (contaminé)
+- [dd-Position] réécrit : pages p. 183, p. 192, p. 184
+- [dd] La garde rend l’absence telle quelle: la date de séance n’est pas ici un vide de la numérisation, elle est un vide de l’imprimé lu
+- [corps] Le Livre: « Vous est prescrit, quand la mort se présente à l’un de vous, s’il laisse du bien, le legs pour les parents et les proc
+- [corps] Les trois exercices de clôture sont remis à l’élève sans solution — « accomplis les problèmes suivants » — et la garde les corrige
+- [corps] Le print la porte telle quelle, et la garde la rend telle quelle: le sens opérationnel — les trois clauses de méthode qui suivent 
+- [corps] La définition technique du legs est celle dʿIbn ʿArafa (mort 803/1401), telle que le print la cite d’après les Définitions (al-Ḥud
+- [corps] Le verset de légalité — « kutiba ʿalaykum idhā ḥaḍara aḥadakumu l-mawtu in taraka khayran al-waṣiyyatu li-l-wālidayni wa-l-aqrabīn
+- [corps] La seconde citation coranique du print a son rasm perdu dans le scan: la garde rend l’absence — nulle restitution d’un texte non l
+- [corps] La méthode du chapitre présuppose la garde du tiers: les legs des exemples et des exercices sont tous en deçà (le tiers seul; le s
+- [corps] Les piliers la portent en leur condition — l’objet légué: le tiers au plus — et la leçon la rend comme la garde que la sunna a pos
+- [dd] La quinzième pièce du corpus savant du miroir: le dars 27 du second volume des successions (kitāb al-farāʾiḍ 2 thānawī, série de l
+- [dd] Le PDF de leçon du portail étant mort avec toute la refonte, la source de vérité est le manuel lui-même, versionné dans le dépôt.
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [dd:Niveau] SUPPRIMÉ (contaminé)
+- [dd:La méthode] SUPPRIMÉ (contaminé)
+- [corps] Le tableau du print, dont la couche texte est graphique, est restitué par cette arithmétique, dont chaque cellule concorde avec la
+- [corps] La couche texte du print livre ces nombres en ordre visuel inversé, avec des colonnes parfois corrompues en leur composition; chaq
+- [corps] Le reste de la carte — dont un terme technique que la couche texte porte sous une graphie défigurée — est perdu pour la lecture: l
+- [dd] La dix-septième pièce du corpus savant du miroir: le lexique des termes techniques (muʿjam al-muṣṭalaḥāt, p. 205-206 — vingt-huit 
+- [dd] Chaque entrée du lexique est rendue en français avec le commentaire qui la rattache au chapitre du volume où elle a vécu; chaque k
+- [dd-Position] réécrit : pages p. 201, p. 208, p. 205
+- [dd] Non portée par le rasm — l’appareil ne porte ni date ni consigne: le lexique et les règles se lisent au moment où l’élève en a bes
+- [dd:Date de la séance] SUPPRIMÉ (contaminé)
+- [corps] La seconde ligne de la règle (« et les frères paternels bloquent le grand-père avec les germains et la mère, sans hériter ») est r
+- [corps] La définition porte « celles qui ne portent aucun gage » — la lecture de la couche texte, confirmée par la reconstruction par coor
+- [corps] L’imprimé définit l’akdariyya, la mālikiyya et sa pareille par leur composition seule — il n’en donne ni compte ni distribution: l
+- [annot] étant écartée
+- [corps] La couche texte de l’imprimé restitue les dates en ordre renversé de chiffres (la convention d’impression déjà rencontrée aux leço
+- [corps] Les leçons du différend, du legs et de l’enfant à naître ont pris chez al-Kharchī leurs lectures du texte — le triple doute, le lā
+- [corps] La couche texte de l’imprimé porte, pour la mort d’at-Tāwīl, une date que le renversement des chiffres lit « 2015 » — lecture impo
+- [corps] La couche texte la rend mal — la page est dense, les entrées y sont nombreuses et l’impression y serre les colonnes — mais l’ossat
+- [corps] Le fihrist de l’imprimé n’est que partiellement lisible dans la couche texte: les numéros de page y sont fréquemment corrompus et 
+- [corps] Le volume de fiqh (فِقْه) du miroir
+- [corps] Le volume de 181 pages du miroir
+- [corps] La vingt-sixième leçon du corpus: la lecture du titre des successions du Code de la famille marocain — la couche du droit vivant d
+- [corps] La présentation du manuel qui ouvre le livre — l’introduction du corpus — vient du portail officiel du ministère; les leçons qui s
+- [corps] Le corpus l’a reçu du miroir comme volume de farāʾiḍ et ses leçons d’exclusion, de dévolution et de majoration en ont été tirées.
+- [corps] Les titres pré-câblés du programme de la manẓūma (مَنْظُومَة) de troisième année — le legs excédant le tiers, la révélation progre
+- [corps] Ces titres ont donc été retranchés de la table du livre, la matière étant reportée au volume authentique de la manẓūma (مَنْظُومَة
+
+## fikr-islami-tanawi-3 — 1 action(s)
+- [corps] Il se définit par le couplage: extérieurement les convenances de la sharīʿa, intérieurement le témoignage (mushāhada) du Vrai — l’
+
+## fiqh-1es — 28 action(s)
+- [annot] Les entrées 3 et 4 de la liste imprimée répètent mot pour mot les entrées 1 et 2 — artefact d’extraction ; seules les deux premièr
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte d’extraction ; la référence imprimée porte
+- [corps] GARDÉ (non sécable) : « Quant à la suite: que Dieu nous assiste, toi et moi, dans la garde de Ses dépôts et la préservation des Lois
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée Nisāʾ 43 CONFO
+- [annot] Mawāhib al-Jalīl d’al-Khaṭṭāb 1/360 — trois vers sur celui qui ne trouve ni eau ni support d’ablution sèche, imprimés en deux hémi
+- [corps] « Et si vous êtes malades, ou en voyage, ou si l’un de vous revient du lieu d’aisance, ou si vous avez touché les femmes sans trou
+- [corps] « …sans trouver d’eau — recourez alors à une terre pure et passez-en sur vos visages et vos mains: Dieu, certes, est Plein d’indul
+- [annot] Emplacement vide à l’imprimé — la référence marginale « al-Jumuʿa : 9 » désigne univoquement le verset de l’appel (nidāʾ) du vendr
+- [annot] La formule coranique à l’emplacement vide de l’imprimé — après « tu as dit » — est une restauration univoque : la Mère du Coran, a
+- [annot] bāb « il découvre ses aisselles et les écarte dans la prosternation », chapitre 27 du kitāb al-Ṣalāt — même thème que le bāb bayha
+- [corps] Les deux formules coraniques aux emplacements vides de l’imprimé sont des restaurations univoques — contenues dans le hadith canon
+- [corps] Le minimum du shafʿ est de deux rakʿa; il est recommandé d’y réciter, dans la première, la Mère du Coran et {Sabbiḥ le nom de ton 
+- [corps] Kaʿb; c’est de ce hadith que sont restaurées les trois sourates des emplacements vides du matn ci-dessus.) Et en cela, la parole d
+- [corps] Kaysān ← Abū (أَبُو) Ḥāzim ← Abū (أَبُو) Hurayra; les deux sourates, restées vides à l’imprimé, sont restaurées du texte même du h
+- [corps] Le fondement en est la parole de Dieu — exalté soit-Il: {Et quand le Coran est récité, écoutez-le et gardez le silence — peut-être
+- [corps] Peut-être est-il des visées (maqāṣid) de la couverture du corps dans la prière d’éduquer le musulman en la complétude de la nobles
+- [corps] S’y rattache la leçon du savoir qui lui est obligatoire, la garde du malade (tamrīḍ), et la surveillance (ishrāf) du proche sur ce
+- [annot] verset reproduit en image dans le manuel : “ Que ne se prosternent-ils devant Dieu, qui fait sortir ce qui est caché dans les cieu
+- [corps] GARDÉ (non sécable) : Note de restauration des quatorze blocs coraniques: toutes les citations du Coran de ce matn sont reproduites 
+- [annot] verset reproduit en image dans le manuel : « Et quand vous parcourez la terre, ce n’est pas un péché pour vous de raccourcir la Ṣa
+- [annot] verset reproduit en image dans le manuel : « Et quand vous parcourez la terre, ce n’est pas un péché pour vous de raccourcir la Ṣa
+- [annot] verset reproduit en image dans le manuel : « … Et fais la bonne annonce aux endurants » — al-Baqara (الْبَقَرَة) (2) : 155, extrai
+- [annot] verset reproduit en image dans le manuel : “ Ô vous qui avez cru ! Que ceux que vous possédez vous demandent permission avant d’en
+- [annot] verset reproduit en image dans le manuel : « … quiconque d’entre vous est malade ou en voyage : un nombre [équivalent] d’autres jo
+- [annot] verset reproduit en image dans le manuel : « et sur ceux qui peuvent le [supporter], une rançon : la nourriture d’un pauvre » — al
+- [annot] verset reproduit en image dans le manuel : « le mois de Ramaḍān au cours duquel le Coran a été descendu… » — al-Baqara (الْبَقَرَة
+- [annot] verset reproduit en image dans le manuel : “ et ne les approchez pas [par le commerce charnel] alors que vous êtes en retraite dan
+- [annot] verset reproduit en image dans le manuel : « Et Nous fîmes traverser aux enfants d’Israël la mer » — al-Aʿrāf (7) : 138, ouverture
+
+## fiqh-2es — 165 action(s)
+- [corps] l’obligation de la zakāt sur le bien du mineur et du fou est un appel à toutes les couches de la société à participer à l’intérêt 
+- [corps] le tirage imprime « wa-qīlu ibn tamīma ušhur » (600 dpi) là où la lecture basse résolution avait donné « wa-qabla » — la concessio
+- [corps] le tirage imprime « ināthihā » (600 dpi) là où la lecture basse résolution avait donné « inānihā » — l’oscillation du tirage entre
+- [corps] le tirage imprime « li-yatalaqqā adh-dhābiḥ » (600 dpi) là où la lecture basse résolution avait donné « wa-li-talqi an-nāriḥ » — l
+- [corps] le tirage imprime « rabbā » (600 dpi) là où la lecture basse résolution avait donné « zibbā » — le sens (s’il ajoute au sacrifice 
+- [corps] la lecture basse résolution suggérait une répétition du passage « wa-afḍal an-naḥr awwaluhā… » dans le texte; le relevé à 600 dpi 
+- [corps] b – la recommandation de la coucher (iḍjāʿ [lecture du tirage: iḍḥāʿ — voir note]) sur son flanc gauche (jānibihā al-aysar): pour 
+- [corps] le tirage imprime « bi-dhakāʾih » (600 dpi) là où le texte classique des résumés (al-mukhtaṣarāt) imprime « bi-dhakāʾa » — rendu s
+- [corps] le tirage imprime « wa-yutazawwad » (600 dpi confirmé) là où la lecture basse résolution avait donné « wa-ybtaz » — le sens (prend
+- [corps] le tirage imprime « wa-lā bayʿ » (600 dpi) là où la lecture basse résolution avait donné « wa-lā yubāʿ » — le sens (ni prière sur 
+- [corps] la lecture à 600 dpi confirme sans duplication: « wa-in tamādā ḥattā qaṭʿ ar-raʾs asāʾ wa-lā yuʾkal, wa-man dhbaḥ min al-faqar lam
+- [corps] le tirage imprime « al-mawqudha bi-ʿaṣā wa-šububhā » — la glose du manuel à 600 dpi précise: « al-mawqudha: la frappée par un bâto
+- [corps] garbles du texte rendus selon le sens: « mā ynzʿ minhā fī ḥāl al-ḥayāt » (ce qui est enlevé d’elle de son vivant), « brīšihā » (se
+- [corps] le titre 600 dpi confirmé: « les jugements de la nourriture des gens du Livre, de la chasse, de l’aqīqa (al-ʿaqīqa) et de la circo
+- [corps] le tirage imprime « aw bāziks al-muʿallam fajtrkum » (600 dpi littéral) là où le texte classique de la Risāla imprime « al-muʿalla
+- [corps] le tirage imprime « mā uftadt al-jawāriḥ maqāthih qub qudratk » (600 dpi littéral) là où le texte classique attendu imprime « mā a
+- [corps] le tirage imprime « lā yjwsb fī sbʿ al-āyām al-bawm » (600 dpi littéral) là où le texte classique attendu imprime « lā yujzʾ » (ne
+- [corps] garbles non résolus, rendus littéralement: « wa-tbajḥu ḍaḥwa » (littéral 600 dpi — le sens probable concerne l’immolation sans vis
+- [corps] « bkhlwq » — le 600 dpi confirme « ḥlq... bkhlwq » = raser avec du parfum (khulūq) à la place du sang de la Jāhilīya — conforme au
+- [corps] la lecture à 600 dpi confirme sans duplication: « aṣ-ṣayd lil-haw makrūh... aṣ-ṣayd lighayr al-lahw mubāḥ » — la lecture basse rés
+- [corps] « thumma šarada wa-qarr » (il s’est enfui puis est revenu — confirmé 600 dpi);
+- [corps] « bāb adh-dhibāḥ » (confirmé 600 dpi — la lecture basse résolution avait donné « adh-dhibāʾij »);
+- [corps] « ʿadam at-taqrbīṭ » (littéral 600 dpi — garble non résolu; le sens probable: l’absence de reprise ou de liaison du chien dressé p
+- [corps] « fa-jāʾiz aklih » (littéral 600 dpi — le texte classique attendu imprime « fa-yajūz aklih »);
+- [corps] « wa-yʿayyinuh » (quʾil l’assiste — confirmé 600 dpi);
+- [corps] « mḍrʿmā » (littéral — garble; le sens probable: quʾil ne soit pas nuisible, et cela concerne la chasse terrestre) et « ṣayd al-ba
+- [corps] garbles des glosses du commentaire, rendus littéralement ou par le sens: « thūm » — le tirage imprime « min al-thūm » (600 dpi non
+- [corps] le mot d’ouverture de l’introduction imprime « bššāhil » (600 dpi littéral, crop c1) — garble non résolu, rendu littéral + note (s
+- [corps] 600 dpi confirmé (crop c2): « ḥāfiẓān fl-yukhlif bi-llāh aw l-yṣmt » conforme au texte classique;
+- [annot] lecture du tirage : bn ābī zīd, variante consignée
+- [corps] les trois sortes (p.131): an-nādhir al-mʿīn (600 dpi confirmé: al-maʿīn — le 150 dpi avait lu al-maqīn; résolu), al-maqīd (le 150 
+- [corps] le hadith de la mise en pratique (p.133): 600 dpi confirmé littéral: « rjlān qāyidān fy lšms qāl mā bāl hdhā fqālwū n-dhr an lā yt
+- [annot] lecture du tirage : bn ābī zīd, variante consignée
+- [annot] le classique attendu : al-nikāḥ b-maʿnā al-waṭʾ — consigné
+- [annot] le classique attendu : mahrān wa-niḥlatān wa-ḥibāʾān wa-farīḍatān wa-ṣaduqān wa-ajrān wa-ṭūlān — « tlwlān » pour ṭūlān, consigné
+- [annot] 600 dpi k1 CONFIRMÉ
+- [annot] le classique attendu : bi-mā lā tarḍā zawjan — consigné
+- [annot] 600 dpi k1 confirmé ; le classique attendu : fa-ḥarrama Allāhu subḥānahu mina n-nisāʾi sabʿān bil-qarāba... wa-sabʿān bir-raḍāʿ...
+- [annot] 600 dpi k1 confirmé littéral
+- [annot] 600 dpi k2 confirmé littéral
+- [annot] le head littéral ; le classique attendu : rabāʾibukum — consigné
+- [corps] La citation du verset 23 de la sourate des Femmes dans le tirage est garblée; sa transcription littérale (confirmée par le tirage 
+- [annot] 600 dpi
+- [annot] le classique probable : shakkan — consigné
+- [corps] l’ouverture du texte du cours (p.153, 600 dpi k1) est conforme au bab de l’allaitement de la Risāla: « wkl mā wṣl īlā jwf r-rḍīʿ f
+- [annot] le tirage ajoute un troisième terme de glose non confirmé lettre à lettre — réserve consignée
+- [annot] glose rendue d’après le tirage ; lecture oculaire incertaine — réserve consignée
+- [annot] le tirage imprime al-tamrīḍ — lecture confirmée par le contexte des rubriques de la prise en charge ; réserve légère consignée
+- [annot] la référence du tirage : « sourate la Vache, v. 235 » — N.d.T. : le fragment cité appartient en réalité à la sourate la Vache, v. 
+- [annot] le tirage imprime « annulé par répudiation avant comme après la consommation » — N.d.T. : la doctrine mālikite prépondérante rend 
+- [annot] lecture du tirage : le sens exact de la formule n’est pas confirmé lettre à lettre — réserve consignée
+- [annot] fragment rendu selon le tirage ; la doctrine détaillée de la répudiation du mourant — définitive et révocable — n’est pas confirmé
+- [annot] al-Taqnīn, 1/384 — citation rendue selon le tirage ; plusieurs mots non confirmés lettre à lettre, réserve consignée
+- [annot] Objectifs rendus d’après la structure de la leçon ; le sommaire du tirage n’a pas été confirmé lettre à lettre — réserve consignée
+- [annot] loi de la famille, art. 78 — la lecture du tirage « bi-yārisa-hu » dans la formule n’est pas confirmée lettre à lettre contre le t
+- [annot] N.d.T. : le verset cité est en réalité celui de la sourate la Vache, v. 229 ; coquille du tirage consignée
+- [annot] Sunan al-Tirmidhī, chapitres du mariage, chapitre de ce qui est rapporté sur le jeu sérieux et le jeu dans le divorce — N.d.T. : l
+- [annot] N.d.T. : le verset cité est en réalité celui de la sourate la Vache, v. 230 ; coquille du tirage consignée
+- [annot] N.d.T. : le verset cité est en réalité celui de la sourate la Vache, v. 228 ; coquille du tirage consignée
+- [annot] N.d.T. : même correction, v. 228 ; coquille consignée
+- [annot] N.d.T. : le verset cité est en réalité celui de la sourate la Vache, v. 229 ; coquille consignée
+- [annot] N.d.T. : v. 230 ; coquille consignée
+- [annot] N.d.T. : les versets cités sont en réalité ceux de la sourate la Vache, v. 229-230 ; coquille du tirage consignée — le tirage impr
+- [corps] La Sunna en atteste de même ce qu’a rapporté ʿAbd Allāh ibn ʿUmar — que Dieu l’agrée, lui et son père —: le Prophète — que la priè
+- [corps] La reprise ne dépend pas du consentement de la femme ni d’autrui; elle se fait par la parole: « je la reprends », « je la garde »,
+- [annot] lever l’ambiguïté — fin de la phrase du tirage non confirmée lettre à lettre ; réserve consignée
+- [annot] troisième glose rendue d’après le tirage ; lecture partielle — réserve consignée
+- [annot] N.d.T. : le tirage imprime l’attestation en lignes calligraphiques ; la référence du verset n’est pas confirmée lettre à lettre ; 
+- [annot] N.d.T. : la référence du verset n’est pas confirmée lettre à lettre ; réserve consignée
+- [annot] N.d.T. : le verset cité est en réalité celui de la sourate la Vache, v. 241 ; coquille du tirage consignée
+- [annot] N.d.T. : le verset cité est en réalité celui de la sourate la Vache, v. 236 ; la référence du tirage n’est pas confirmée lettre à 
+- [annot] N.d.T. : le verset cité est en réalité celui de la sourate la Vache, v. 236 ; coquille du tirage consignée
+- [annot] loi de la famille, art. 120 — N.d.T. : le texte cité correspond à la disposition du Code de la famille sur le khalʿ ; la référence
+- [corps] (5) « dont elle s’est ainsi divorcée de lui » (fa-khallaʿat-hā bi-hī min nafsi-hī): rendu selon la lecture oculaire; l’OCR lit une
+- [corps] (6) La parole de la femme de Thābit ibn Qays « mais je le déteste »: le tirage imprime une formule non confirmée lettre à lettre (
+- [corps] (4) « à partir du jour où cela est signalé » (min yawmi tarfaʿa dhālika): selon le témoin; l’OCR du tirage lisait « taraka ».
+- [annot] réserve OCR
+- [annot] réserve OCR
+- [annot] réserve OCR
+- [corps] N.d.T. — (1) « quatre mois pour l’homme libre et deux mois pour l’esclave »: selon le témoin de la Risāla (éd. shamela 11373); l’O
+- [corps] (4) « ils ne peuvent plus se remarier jamais » (lam yatanākaḥā abadan): selon le témoin; l’OCR du tirage lisait « mitanākiḥā » — r
+- [corps] (5) « le mari commence et jure quatre attestations »: le témoin imprime « wa-yabdaʾu z-zawǧu fa-yaltaʿinu ʾarbaʿa šahādātin bi-llā
+- [corps] (6) « il jure la cinquième [en ajoutant] la malédiction »: le témoin « ṯumma yuḫmisu bi-l-laʿna »; le tirage imprime une graphie v
+- [annot] réserve : fin de ligne incertaine dans l'OCR
+- [annot] réserve : آية مخصِّصة، نص OCR مشوَّش
+- [annot] réserve OCR
+- [annot] réserve : سطر vocalisé incertain dans l'OCR
+- [annot] réserve OCR
+- [annot] réserve : آية، نص OCR مشوَّش — إحالة « [البقرة الآية 276] » incertaine
+- [annot] réserve OCR
+- [annot] réserve OCR
+- [annot] réserve OCR
+- [annot] deuxième objectif — bandeau calligraphique non lisible par l’OCR — réserve consignée
+- [annot] réserve : fin de ligne incertaine dans l’OCR
+- [annot] réserve : le texte coranique est altéré dans l’OCR
+- [annot] réserve OCR
+- [annot] réserve : ligne vocalisée incertaine dans l’OCR
+- [annot] verset — texte coranique altéré dans l’OCR, l’attribution « sourate la Vache, verset 276 » est incertaine — réserve consignée
+- [annot] troisième finalité — le passage est tronqué dans l’OCR : la libération de la femme de toute contrainte et la mise en évidence de s
+- [annot] réserves OCR
+- [corps] (2) « qu’elle fût musulmane ou chrétienne »: rendu d’après l’OCR du tirage; le témoin de la Risāla ajoute « ou servile (ṣafiyya) »
+- [corps] (d) la répudiée enceinte: son jugement est qu’elle observe la viduité par l’expulsion de sa grossesse, selon la parole du Très-Hau
+- [annot] réserve OCR
+- [annot] réserve : suite et sanad du hadith altérés dans l'OCR — non référencé au tirage
+- [annot] réserve : la ligne est tronquée dans l'OCR — trois périodes de pureté selon le madhhab
+- [annot] premier objectif — bandeau calligraphique non lisible par l’OCR — réserve consignée
+- [annot] verset — texte altéré dans l’OCR — attribution imprimée « sourate la Vache, verset 238 » incertaine — réserve consignée
+- [annot] réserve : fin de ligne altérée dans l’OCR
+- [annot] réserve : la suite et la source du hadith sont altérées dans l’OCR — non référencé au tirage
+- [annot] réserve : la ligne est tronquée dans l’OCR — trois périodes de pureté selon le madhhab
+- [annot] réserve : شاهد الاشتقاق garblé في OCR — مَا?? أَعْطَى?? القَوَادَ??
+- [annot] réserve : نص OCR مشوَّش
+- [annot] réserve : ligne vocalisée altérée dans l'OCR — que le logement soit la propriété du mari
+- [annot] réserve OCR
+- [annot] réserve OCR
+- [annot] premier objectif — bandeau calligraphique non lisible par l’OCR — réserve consignée
+- [annot] réserve : le témoin d’origine du terme est altéré dans l’OCR — ce quʾil donne en contrepartie
+- [annot] réserve : texte coranique altéré dans l’OCR
+- [annot] réserve : ligne vocalisée altérée dans l’OCR — soit la propriété du mari
+- [annot] réserve OCR
+- [annot] réserve : texte coranique altéré dans l’OCR
+- [corps] N.d.T. — les points du tirage masquent quelques conjonctions; les termes restitués — notamment « wa-hiya ḥāmil » (elle est enceint
+- [corps] Lire le texte de la leçon à venir et répondre à ce qui suit: quand l’allaitement de la mère incombe-t-il? — la leçon 28 porte sur 
+- [annot] réserve OCR
+- [annot] الْمُصْلَحَةِ?? — réserve OCR
+- [annot] réserve OCR
+- [annot] ويجب?? عليها?? الرضاع?? إذا?? كان?? والد?? الطفل?? [réserve OCR] أو?? كان?? والد?? الطفل?? فقيرا?? غير?? قادر?? على?? استئجار?? مر
+- [annot] réserve OCR
+- [annot] réserve OCR
+- [annot] réserve OCR
+- [annot] réserve OCR
+- [annot] réserve OCR
+- [annot] réserve OCR
+- [annot] réserve OCR — اللفظ = «وَيَجِبُ?? النَّفَقَةُ?? لِلرَّجُلِ?? عَلَى?? رَوْحَتِهِ??» في الرسالة
+- [annot] réserve OCR
+- [annot] réserve OCR
+- [annot] réserve OCR sur certains segments
+- [annot] seul objectif lisible dans la couche texte — réserve consignée
+- [annot] réserve OCR
+- [annot] la discrétion — réserve OCR
+- [annot] réserve : texte coranique altéré dans l’OCR
+- [annot] elle doit alors allaiter si le père de l’enfant est pauvre et incapable d’engager une autre nourrice — réserve OCR
+- [annot] réserve : texte coranique altéré dans l’OCR
+- [annot] réserve : texte coranique altéré dans l’OCR
+- [annot] réserve OCR
+- [annot] verset — texte altéré dans l’OCR
+- [annot] réserve OCR
+- [annot] réserve OCR
+- [annot] réserve OCR
+- [annot] clause — texte altéré dans l’OCR : la pension du mari incombe sur son repas, qu’elle soit aisée ou pauvre — réserve consignée
+- [annot] réserve OCR
+- [annot] réserve OCR
+- [annot] réserve OCR
+- [annot] réserve OCR
+- [annot] réserve OCR
+- [annot] réserves OCR sur certains segments
+- [corps] Leçon 28 — L’allaitement, la garde et la pension alimentaire
+- [corps] Leçon 28 du manuel de fiqh de la deuxième année de l’enseignement collégial traditionnel, tirée des mutun du livre du divorce et d
+- [corps] reconnaître certaines règles de l’allaitement, de la garde et de la pension alimentaire.
+- [corps] L’islam a accordé aux droits des enfants une attention extrême: il en a fait une responsabilité légale qui se manifeste dans l’all
+- [corps] « La femme allaite son enfant dans la période d’attente conjugale, sauf si elle est anormale (šāḏḏa); elle n’allaite pas son enfan
+- [corps] La garde est une obligation, car l’abandonner entraîne la perte et la ruine de l’enfant; et en examinant les versets coraniques, o
+- [corps] La garde incombe d’abord au père de l’enfant, par ordre de priorité, selon la parole du Très-Haut: « que les deux parents l’allait
+- [corps] Les juristes s’accordent sur le fait que la garde est un droit partagé entre les deux parents tant que la vie conjugale subsiste; 
+- [corps] À ce sujet, l’auteur a dit: « la garde revient à la mère après la répudiation jusqu’à la puberté du garçon, au mariage de la fille
+
+## fiqh-3es — 103 action(s)
+- [annot] N.d.T. — Le passage imprimé est le chapitre du ribā de la Risāla. Le manuel vocalise l’ouverture wa-aḥalla (« &nbsp;a autorisé&nbs
+- [annot] N.d.T. — le vers imprimé est défiguré dans la couche OCR&nbsp; ; les deux passes de lecture s’accordent sur la mention du poète al
+- [annot] N.d.T. — Le nom d’espèce imprimé pour le ribā de l’ajournement se lit ribā an-nisāʾ (« &nbsp;ribā des femmes&nbsp; ») dans les qua
+- [annot] N.d.T. — La liste des aliments imprimée est défigurée en plusieurs de ses maillons par la couche OCR&nbsp; ; les passes de lecture
+- [annot] N.d.T. — Le texte imprimé est le double chapitre de la Risāla « &nbsp;des ventes et de ce qui leur ressemble&nbsp; ». Les mots voc
+- [annot] renvoi imprimé défiguré dans la couche, recopié avec réserve, N.d.T.
+- [annot] la Vache, 274 selon la numérotation imprimée — la numérotation canonique de la recension de Ḥafṣ porte 275&nbsp; : écart déjà cons
+- [annot] N.d.T. — Le passage imprimé est le chapitre de la Risāla sur le prêt à terme et le prêt gratuit. « &nbsp;La poussière d’argent&nbs
+- [annot] al-Muwaṭṭaʾ, Livre des ventes — le nom du chapitre cité par l’imprimé est défiguré dans la couche, recopié avec réserve, N.d.T.
+- [corps] De la Sunna&nbsp;: la parole du Très-Haut « &nbsp;Qui est-ce qui prête à Dieu un prêt gracieux&nbsp; » (Sourate al-Ḥadīd, verset 1
+- [annot] N.d.T. — Le passage imprimé est le chapitre de la Risāla sur la vente de terme contre terme. Les mots vocalisés al-musakkūk (« &nb
+- [annot] formule défigurée dans la couche, reconstruite d’après le cours, N.d.T.
+- [annot] le commentaire dʿIbn ʿArafa de la Risāla, p. 259 — formule défigurée dans la couche, recopiée avec réserve, N.d.T.
+- [corps] b) L’ouvrier — un ouvrier attaché en personne pour une durée connue, au service d’une maison, à la garde d’un troupeau ou ce qui s
+- [annot] N.d.T. — L’imprimé porte « le semis (al-badhr) » dans les deux occurrences où le canon shamela 11373/134-135 porte « le semis de c
+- [annot] N.d.T. — Le canon Ṣaḥīḥ Muslim (k. al-musāqāt) porte ici « et lui prend l’argent de ton frère sans droit » contre la lecture impri
+- [annot] N.d.T. — L’imprimé porte « pas de shufʿa au présent après le sāʾil (le demandeur) » (deux lectures 400&nbsp;dpi concordantes) ; le
+- [annot] N.d.T. — L’imprimé porte « une part de cela est parfaitement licite (sāʿiʿ) » — lecture letter ×2 concordante ; le canon shamela 1
+- [annot] N.d.T. — Le renvoi imprimé est « Bidāyat al-mujtahid 4/711 » — lecture letter du tirage maintenue ; les deux lectures VLM corrompu
+- [annot] N.d.T. — Après « de même le revenu des maisons », l’imprimé suspend le texte par des points de suspension : il omet la clause que 
+- [annot] N.d.T. — Le premier mot du second item de cette préparation est partiellement illisible dans le tirage à travers toutes les passes
+- [corps] Elle traite de trois contrats de sûreté et de confiance: le nantissement d’un bien en garantie de la dette, le prêt à usage de la 
+- [corps] GARDÉ (non sécable) : Dans l’usage: Ibn al-Ḥājib — que Dieu lui fasse miséricorde — l’a défini en disant: « une confiance conférée p
+- [corps] Le dépôt est comme le mandat: quiconque est apte à mandater autrui est apte à remettre un dépôt à autrui, et quiconque est apte à 
+- [corps] Dans l’obligation de déclarer la trouvaille, il y a une éducation du musulman au désintéressement, au scrupule, à l’honnêteté et à
+- [annot] N.d.T. — le texte est transcrit tel qu’imprimé ; deux segments du tirage portent des variantes de lecture consignées : « ijzāʾan »
+- [annot] N.d.T. — le terme imprimé en rouge est lu « nazfā » à 1200 dpi ×2 ; il commente le verbe du matn « thumma nazafa » : l’hémorragie 
+- [annot] N.d.T. — le matn est traduit d’après la lettre du tirage (lecture directe 1200 dpi ×2 pp.121-122 + couche + passes VLM) ; quatre s
+- [annot] N.d.T. — un fragment de la première ligne de la citation reste bruité dans les deux lectures (VLM et couche ICU) : après « mawḍiḥa
+- [annot] N.d.T. — le matn est traduit d’après la lettre du tirage (lecture directe 1200 dpi ×2 pp.129-130 + couches) ; le matn de cette leç
+- [annot] N.d.T. — un fragment de la première ligne de la citation reste tronqué dans la couche texte (entre « fi-yuḥīlu ṭ-ṭālibu la-hu ʿalā
+- [annot] N.d.T. — le matn est traduit d’après la lettre du tirage (lecture directe 1200 dpi ×4 pp.137-138 + couches) ; le matn de cette leç
+- [annot] N.d.T. — la glose imprimée est dégradée dans le tirage, consignée telle quelle ; elle signale une dette à terme qui court vers son
+- [annot] N.d.T. — le matn est traduit d’après la lettre du tirage (lecture directe 1200 dpi ×4 pp.147-148 + couches) ; il est la suite de l
+- [annot] N.d.T. — la glose imprimée est dégradée dans le tirage, consignée telle quelle.
+- [annot] et un passage dégradé dans le tirage : « …partiel — il revient aux deux situations : si le débiteur meurt et n’a pas laissé d’éché
+- [annot] le passage du détail est dégradé dans le tirage, consigné
+- [annot] N.d.T. — la référence est dégradée dans le tirage, consignée ; la lettre de la citation est rendue d’après la couche.
+- [annot] N.d.T. — le matn est traduit d’après la lettre du tirage (lecture directe 1200-2400 dpi ×6 pp.153-154 + couches) ; il est la suite
+- [annot] N.d.T. — une glose imprimée supplémentaire est dégradée dans le tirage (fragment « …tout ce qui [a?] opéré sur un prêt… »), consig
+- [annot] passage dégradé consigné : « …portage de ce qui est garanti, il agit alors par son conditionnement »
+- [annot] glose dégradée consignée
+- [annot] passage dégradé consigné
+- [annot] fragment dégradé consigné
+- [annot] passage dégradé consigné
+- [annot] item dégradé dans le tirage — consigné ; il porte, par comparaison avec l’introduction et la mise en valeur, sur les invalidants d
+- [annot] passage dégradé consigné
+- [annot] passage dégradé consigné
+- [annot] passage dégradé consigné
+- [annot] fragment dégradé consigné
+- [annot] N.d.T. — la référence imprimée dans le tirage est « la glose d’ad-Dasūqī 3/933 » ; la lettre de la citation est dégradée par endro
+- [annot] N.d.T. — le matn est traduit d’après la lettre du tirage (lecture directe 1200 dpi pp.161-162 + couches) ; les fragments entre cro
+- [annot] passage dégradé consigné : le tirage porte ici une citation du compilateur
+- [annot] passage dégradé consigné : « …et sinon les autres sont suivis par la totalité… ne sont connus que la mort ou l’absence »
+- [annot] passage dégradé consigné
+- [annot] passage dégradé consigné : « …il l’égalise dans ce quʾil a payé pour un autre »
+- [annot] fragment dégradé consigné
+- [annot] passage dégradé consigné — le tirage reprend ici la lettre du texte du cours
+- [annot] passage dégradé consigné
+- [annot] fragment dégradé consigné : le tirage porte « j’extrais du texte… la pluralité des porteurs, et je compare cela à la parole du com
+- [annot] fragment dégradé consigné
+- [annot] item dégradé dans le tirage — consigné
+- [annot] N.d.T. — le matn est traduit d’après la lettre du tirage (lecture directe 1200 dpi pp.167-168 + couches) ; les fragments entre cro
+- [annot] fragment dégradé consigné : le tirage porte la définition en lettres très dégradées ; le sens canonique est la réclamation de l’ad
+- [annot] fragment dégradé consigné
+- [annot] fragment dégradé consigné : « …et il dit : je ne garantis que sa personne… »
+- [annot] fragment dégradé consigné
+- [annot] fragment dégradé consigné : « …de négligence qui diffère de sa parole “il subit un dommage s’il a été négligent ou l’a fait fuir”,
+- [annot] fragment dégradé consigné : le tirage porte ici une glose très dégradée
+- [annot] fragment dégradé consigné : le tirage porte ici la règle en lettres très dégradées
+- [annot] suite dégradée consignée — la règle imprimée du tirage est illisible en ce point
+- [annot] le tirage porte ici, après la règle, un passage imprimé sur le même espace ; il est consigné :
+- [annot] fragment dégradé consigné
+- [annot] fragment dégradé consigné
+- [annot] fragment dégradé consigné
+- [annot] fragment dégradé consigné
+- [annot] N.d.T. — le matn est traduit d’après la lettre du tirage (lecture directe 130 dpi pp.174-175 + couches pp.175-180) — les fragments
+- [annot] fragment dégradé consigné
+- [annot] fragment dégradé consigné : la seconde citation du Livre et sa référence sont dégradées au tirage
+- [annot] fragment dégradé consigné
+- [annot] fragment dégradé consigné
+- [annot] fragment dégradé consigné
+- [annot] fragment dégradé consigné
+- [annot] fragment dégradé consigné
+- [annot] fragment dégradé consigné
+- [annot] fragment dégradé consigné
+- [annot] fragment dégradé consigné
+- [annot] fragment dégradé consigné
+- [annot] suite dégradée consignée
+- [annot] fragment dégradé consigné
+- [annot] fragment dégradé consigné
+- [annot] fragment dégradé consigné
+- [annot] suite dégradée consignée
+- [annot] N.d.T. — le matn est traduit d’après la lettre du tirage (lecture directe 130 dpi pp.182-183 + couches pdftotext pp.182-183 + zoom
+- [annot] N.d.T. — le matn est traduit d’après la lettre du tirage (lecture directe 130 dpi pp.189-190 + couches pdftotext pp.189-194 + zoom
+- [annot] N.d.T. — l’extrait est rendu d’après la lettre du tirage (zoom 200 dpi p.196) ; il condense les clauses du متن données dans la leç
+- [annot] N.d.T. — le matn est traduit d’après la lettre du tirage (zoom 300 dpi p.197). Le canon web est l’édition du Mukhtaṣar d’al-Mawāq 
+- [annot] N.d.T. — le matn est traduit d’après la lettre du tirage (zoom 200-300 dpi pp.202-203). Le canon web est l’édition du Mukhtaṣar d’
+- [annot] N.d.T. — le matn est traduit d’après la lettre du tirage (zoom 300 dpi p.209). Le canon web est l’édition du Mukhtaṣar d’al-Mawāq 
+- [annot] N.d.T. — les onze notices sont transcrites d’après les zooms pp.216-218 à 200 dpi du tirage (habous.gov.ma) et traduites d’après c
+- [annot] GARDÉE (balises traversantes) : », rendu par un point ; (4) réf. 30 — un fragment « 5/32 » hésitant précède « ط1/ 1408هـ »
+- [corps] [N.d.T. — les trente-trois références sont transcrites d’après les zooms pp.219-223 à 200 dpi du tirage et traduites d’après cette
+- [corps] (5) réf. 33 — le tirage zoomé lit la nnisba dʿIbn ʿArafah « الوَرغمي/الروغمي » de façon hésitante (و/ر à 200 dpi); la forme connue
+
+## fiqh-6ep — 1 action(s)
+- [annot] l’a écarté
+
+## fiqh-tanawi-1 — 28 action(s)
+- [annot] de la voir après extraction
+- [corps] Le préambule pose d’abord la balance: piliers présents, conditions accomplies, buts réalisés — à ces trois sources de validité rép
+- [corps] Le régime des citations&nbsp;: aucun verset coranique, aucun hadith prophétique textuellement cité dans cette leçon — la proscript
+- [corps] Le régime des citations&nbsp;: aucun verset coranique, aucun hadith prophétique textuellement cité — l’imam Mālik (مَالِك) est inv
+- [corps] Aucun verset ni hadith dans cette leçon&nbsp;: l’arsenal est purement jurisprudentiel — le matn de Khalīl (خَلِيل) et la Mudawwana
+- [corps] Aucun verset ni hadith textuel dans cette leçon&nbsp;: le préambule et l’exploitation paraphrasent la tradition prophétique, le ma
+- [corps] GARDÉ (non sécable) : Et [elle se corrompt] par la stipulation du versement [du prix] — comme [pour] l’absent, et la promesse de tro
+- [corps] La location pour la garde (ḥirz)&nbsp;: celui qui engage une personne pour moissonner son champ, pour une durée connue et à un loy
+- [corps] C’est là ce que dit l’auteur du matn&nbsp;: « &nbsp;et la promesse de trois… et une terre dont l’arrosage n’est pas assuré, et un 
+- [corps] Les quatre branches du versement corrompu (l’absent, la terre non arrosable, la garde du champ, le locataire différé d’un mois) et
+- [corps] Les versets et hadiths&nbsp;: aucun verset dans cette leçon — le cache coranique n’était pas requis&nbsp;; trois hadiths textuels,
+- [corps] Les versets et hadiths&nbsp;: aucun verset, aucun hadith textuel dans cette leçon — le matn, la Mudawwana invoquée sans texte et l
+- [corps] La garantie du vendeur et celle de l’acheteur se répondent miroir pour miroir — celle-là pèse d’accord, celle-ci pèse par faute pr
+- [corps] La maxime de la valeur et du prix: « la valeur suit les biens eux-mêmes (raqabāt), le prix suit les appétits (raghbāt) » — rendue 
+- [corps] Les versets et hadiths: aucun verset, aucun hadith textuel dans cette leçon — le matn et l’exploitation dʿIbn al-Ḥājib portent tou
+- [corps] Les versets et hadiths: aucun verset, aucun hadith textuel dans cette leçon — le matn, le commentaire du manuel et l’exploitation 
+- [corps] Les versets et hadiths: aucun verset, aucun hadith textuel dans cette leçon — le matn, le commentaire du manuel et l’exploitation 
+- [corps] Les versets et hadiths: un hadith textuel (les deux contractants, al-Bukhārī) — la vigilance de R265 s’est confirmée exactement; a
+- [corps] La pluralité des vendeurs suit la même logique en miroir — retour contre l’un pour sa part seule.
+- [corps] Le cache coranique n’était pas requis, constat consigné.
+- [corps] Aucun hadith textuel dans cette leçon; le cache coranique était requis et consulté.
+- [corps] Les versets et hadiths: un verset coranique par référence (Yūsuf (يُوسُفُ): 88, vérifié au quran-cache, texte restitué); aucun had
+- [corps] Viennent ensuite les commentateurs du Mukhtaṣar — al-Kharashī, al-Mawwāq, al-Ḥaṭṭāb, Ibn Rushd le grand-père, al-Dardīr, al-Dasūqī
+- [corps] 0 verset / 0 hadith citationnel: les citations rapportées — al-Dhahabī sur Ibn al-Mundhir, al-Shāfiʿī sur Ashhab, Ibn al-Mājishūn 
+- [corps] Le second des deux Ṣaḥīḥ — le recueil où la chaîne n’admet que des hommes droits, la garde technique du hadith qui soutient, page 
+- [corps] La géographie de l’impression raconte le circuit vivant du livre: Médine et Kairouan sont dans les dates de mort, Beyrouth et Riya
+- [corps] La bibliographie retient les couches hautes de la lecture — les commentaires qu’on consulte au-delà du texte — et tient les couche
+- [corps] 0 verset / 0 hadith citationnel: la liste cite des titres d’ouvrages, non des textes — Ṣaḥīḥ, Musnad, Muwaṭṭaʾ, Mudawwana sont des
+
+## fiqh-tanawi-2 — 3 action(s)
+- [corps] Le fiduciaire n’est pas révoqué, et il n’a pas à en recommander la garde à un autre.
+- [corps] L’auteur a dit: « Et il n’a pas à en recommander la garde à un autre » — il n’est pas des pouvoirs du fiduciaire de recommander le
+- [corps] S’il en recommande la garde à un autre et que le gage périsse, il en répond.
+
+## fiqh-tanawi-3 — 37 action(s)
+- [corps] N.d.T. — État de la source numérisée de ce premier document: la fente liminaire de listes est vide — VINGT-QUATRIÈME fente vide du
+- [corps] Ni verset coranique ni hadith ne figurent à la présentation — aucune vérification au cache coranique n’étant requise pour ce docum
+- [corps] Les compétences annoncées à la deuxième entrée seront livrées dans leurs deux documents; le glossaire des termes du shaykh Khalīl,
+- [corps] Position de la leçon: c’est la première leçon du manuel après la présentation; le site l’affiche « Leçon 2 / 33 » — le livre compt
+- [corps] Sur les références coraniques — VÉRIFIÉES au cache coranique: la leçon imprime « a ordonné d’accorder un sursis à l’insolvable, lu
+- [corps] Sur l’état de la source: la fente liminaire de listes est vide — VINGT-CINQUIÈME fente vide du fil; le tatwīl court à travers DEUX
+- [corps] N.d.T. — État de la source numérisée de ce document: la fente liminaire de listes présente son terme vide — VINGT-SIXIÈME fente au
+- [corps] Un paragraphe imprimé vide suit la fente liminaire; des éléments de fermeture vides subsistent en queue du document, résidus de la
+- [corps] Ni verset coranique ni hadith ne figurent au cadre des compétences — aucune vérification au cache coranique n’étant requise pour c
+- [corps] Annonce du registre: le document jumeau — le cadre des compétences propre au Mukhtaṣar du shaykh Khalīl (خَلِيل) — suit immédiatem
+- [corps] Que la notice demeure blanche peut être l’écart de la numérisation; cela peut aussi être la marque de cette pédagogie: ce qui impo
+- [corps] Zéro verset coranique, zéro hadith dans le document — QUATRIÈME application du protocole adapté du fil (après les deux index du li
+- [corps] Que l’inventaire demeure blanc peut être l’écart de la numérisation; cela peut aussi être la marque de la méthode: le lexique du M
+- [corps] Zéro verset coranique, zéro hadith dans le document — CINQUIÈME application du protocole adapté du fil (après les deux index du li
+- [corps] Sur les références coraniques TOMBÉES — VÉRIFIÉES au cache coranique (verify-19354.py): la jumelle imprimait trois références entr
+- [corps] La citation d’al-Jawharī tient ici en un paragraphe unique — la jumelle la voyait rompue en deux par la numérisation: état différe
+- [corps] Ils sont complétés ici par la teneur française des versets, dont le texte arabe a été vérifié sur le cache coranique du projet: (1
+- [corps] Le cheikh Khalīl (خَلِيل) — que Dieu lui fasse miséricorde — a dit: « Il appartient au créancier de prendre l’identique (ʿayn) de 
+- [corps] c. le loué pour la garde des bêtes (raʾy) et semblable n’est pas le plus digne de ce quʾil tient en ses mains de ce sur quoi il a 
+- [corps] Et cela est la parole de l’auteur: « pareil au loué pour la garde des bêtes et semblable ».
+- [corps] Et la sagesse de l’interdit apparaît à son terme: il n’est point perpétuel — le réveil du fou, la puberté du mineur, la garde du b
+- [corps] Sur les cinq fentes de versets: le cours porte CINQ slots vides où le livre imprimé porte l’image du verset — protocole triple de 
+- [corps] Sur an-Nisāʾ 4:5: « Et ne donnez pas aux faibles d’esprit vos biens, que Dieu a établis pour vous comme subsistance » — les ṣufahā
+- [corps] Sur l’interdit de garde (ḥağr ḥiḍāna): l’interdit sur la PERSONNE du mineur — à distinguer de l’interdit sur son bien, qui demande
+- [corps] La crainte de la ruine (al-kharāb) du bien-fonds, et que l’orphelin n’ait point de bien pour le rebâtir — ou quʾil ait un bien, ma
+- [corps] Sur l’aliment issu d’une vente (ṭaʿām min bayʿ): la garde vise la vente de l’aliment avant la prise — « que les capitaux s’accorde
+- [corps] Et a dit aṣ-Ṣāwī: « Quant à la langue: c’est la garde (al-ḥifẓ).Son dire: on l’appelle ḥimāla et kafāla — c’est-à-dire et zaʿāma —
+- [corps] Sur aṣ-Ṣāwī (Bulghat as-Sālik li-aqrab al-masālik 3/429): le ḍamān, dans la langue, « la garde »; l’ādhāna du kafīl — « le kafīl s
+- [corps] Sur la fente de verset C (l’instrement de l’insolvable): Baqara 2:280 — rendu établi du corpus REPRIS À L’IDENTIQUE (« À celui qui
+- [corps] Il se laisse voir par ce cours que la Sharīʾa généreuse vise la garde des droits d’autrui et leur préservation de la perte et de l
+- [corps] Sur les trois questions du wakīl et du kafīl: la première (rien n’est dû de wakīl de la contestation — le qāḍī entendant la preuve
+- [corps] Sur les trois fentes de verset VIDES: (1) dans la section linguistique, le cadre « Dieu a dit dans l’histoire de Mūsā (مُوسَى) » e
+- [corps] (2)-(3) dans les preuves tirées du Livre, deux fentes vides successives — la glose imprimée « et les khulaṭāʾ: ce sont les associé
+- [corps] Sur les trois fentes de verset VIDES de l’exploitation: (1) « Dieu a dit au sujet de l’indivisaire » — Ṣād 38:24, l’unique occurre
+- [corps] (2) « et le Transcendant a dit au sujet de l’association dans la substance du bien en propriété commune » — An-Nisāʾ 4:12, où les 
+- [corps] (3) « puis le Transcendant a dit » — la parabole annoncée par le commentaire (le mécréant aux divinités multiples contre le croyan
+- [corps] Sur « l’assez-sûr » (al-aṣaḥḥ): la formule malikite par laquelle le commentaire signale, entre deux transmissions du Mukhtaṣar, la
+
+## hadith-1es — 34 action(s)
+- [annot] Verset restauré d’après le corpus canonique : l’emplacement imprimé correspondant est vide dans la source numérisée — perte OCR.
+- [annot] Verset restauré d’après le corpus canonique : l’emplacement imprimé correspondant est vide dans la source numérisée — perte OCR.
+- [corps] الوضوء غسل ومسح، فالممسوحات: الأذنان، و الرأس، والخفّان، فمسح الرأس من فرائض الوضوء، لا يصح بدونه، يدل على ذلك قوله تعالى:
+- [annot] Verset restauré d’après le corpus canonique : l’emplacement imprimé correspondant est vide dans la source numérisée — perte OCR.
+- [annot] Verset restauré d’après le corpus canonique : l’emplacement imprimé correspondant est vide dans la source numérisée — perte OCR.
+- [annot] Verset restauré d’après le corpus canonique : l’emplacement imprimé correspondant est vide dans la source numérisée — perte OCR. N
+- [annot] Verset restauré d’après le corpus canonique : l’emplacement imprimé correspondant est vide dans la source numérisée — perte OCR.
+- [annot] Verset restauré d’après le corpus canonique : l’emplacement imprimé correspondant est vide dans la source numérisée — perte OCR.
+- [annot] Verset restauré d’après le corpus canonique : l’emplacement imprimé correspondant est vide dans la source numérisée — perte OCR.
+- [annot] Verset restauré d’après le corpus canonique : l’emplacement imprimé correspondant est vide dans la source numérisée — perte OCR.
+- [annot] Verset restauré d’après le corpus canonique : l’emplacement imprimé correspondant est vide dans la source numérisée — perte OCR. N
+- [annot] Verset restauré d’après le corpus canonique : l’emplacement imprimé correspondant est vide dans la source numérisée — perte OCR.
+- [annot] Verset restauré d’après le corpus canonique : l’emplacement imprimé correspondant est vide dans la source numérisée — perte OCR. L
+- [annot] Verset restauré d’après le corpus canonique : l’emplacement imprimé correspondant est vide dans la source numérisée — perte OCR. L
+- [annot] Verset restauré d’après le corpus canonique : l’emplacement imprimé correspondant est vide dans la source numérisée — perte OCR.
+- [annot] Verset restauré d’après le corpus canonique : l’emplacement imprimé correspondant est vide dans la source numérisée — perte OCR. L
+- [annot] Versets restaurés d’après le corpus canonique : l’emplacement imprimé correspondant est vide dans la source numérisée — perte OCR.
+- [annot] Verset restauré d’après le corpus canonique : l’emplacement imprimé correspondant est vide dans la source numérisée — perte OCR.
+- [annot] Verset restauré d’après le corpus canonique : l’emplacement imprimé correspondant est vide dans la source numérisée — perte OCR.
+- [annot] La basmala du hadith d’Anas a été restaurée d’après le corps même de la leçon : son emplacement imprimé ﴿﴾ est vide dans la source
+- [annot] Verset restauré d’après le corpus canonique : l’emplacement imprimé correspondant est vide dans la source numérisée — perte OCR.
+- [annot] Verset restauré d’après le corpus canonique : l’emplacement imprimé correspondant est vide dans la source numérisée — perte OCR.
+- [annot] Verset restauré d’après le corpus canonique : l’emplacement imprimé correspondant est vide dans la source numérisée — perte OCR.
+- [annot] Verset restauré d’après le corpus canonique : l’emplacement imprimé correspondant est vide dans la source numérisée — perte OCR.
+- [annot] Verset restauré d’après le corpus canonique : l’emplacement imprimé correspondant est vide dans la source numérisée — perte OCR.
+- [annot] Milieu du hadith restauré d’après le texte attesté du Muwaṭṭaʾ — « ghayri l-maghḍūbi ʾalayhim wa-lā l-ḍāllīn » (fin de la Fātiḥa) 
+- [annot] Citation coranique enchâssée dans la parole dʿIbn ʿAbd al-Barr, référencée d’après le corpus canonique.
+- [annot] Verset restauré d’après le corpus canonique : l’emplacement imprimé correspondant est vide dans la source numérisée — perte OCR. N
+- [annot] Verset restauré d’après le corpus canonique : l’emplacement imprimé correspondant est vide dans la source numérisée — perte OCR.
+- [annot] Les deux sūras de la récitation des fêtes et du vendredi restaurées d’après le texte attesté chez Muslim (même rapporteur : al-Nuʿ
+- [annot] Verset restauré d’après le corpus canonique : l’emplacement imprimé correspondant est vide dans la source numérisée — perte OCR.
+- [corps] Troisièmement: la restauration de la prière du tarāwīḥ (تَرَاوِيح) par ʿUmar ibn al-Khaṭṭāb — que Dieu soit satisfait de lui
+- [annot] Verset restauré d’après le corpus canonique : l’emplacement imprimé correspondant est vide dans la source numérisée — perte OCR.
+- [annot] Verset restauré d’après le corpus canonique : l’emplacement imprimé correspondant est vide dans la source numérisée — perte OCR.
+
+## hadith-2es — 809 action(s)
+- [annot] Muwaṭṭaʾ n° 384 — la couche du miroir portant « 483 », inversion des paires de chiffres tranchée par preuve image
+- [annot] les verbes de l’échange imprimés partiellement altérés, déclarés
+- [annot] Muwaṭṭaʾ n° 396 — le numéro de la couche de la présente page étant altéré et non restitué, l’imprimé porte « 396 », tranché par pr
+- [annot] Muwaṭṭaʾ n° 401 — la couche du miroir portant « 104 », inversion des paires de chiffres tranchée par preuve image
+- [annot] la mention du père non restituée par la couche de la présente page, déclarée — elle est imprimée en la leçon suivante du même manu
+- [annot] lecture appuyée sur la glose imprimée du présent cours, fragments de la couche altérés, déclarés
+- [annot] fragment de couche, déclaré
+- [annot] Muwaṭṭaʾ n° 402 — la couche du miroir portant « 204 », inversion des paires de chiffres tranchée par preuve image ; la livraison R
+- [annot] la couche du miroir portant « 711 », inversion des paires tranchée par preuve image — l’imprimé porte « 117 »
+- [annot] fragment imprimé altéré, déclaré
+- [annot] les couches du miroir portant « 47 ou 37 », inversions des paires tranchées par preuve image — l’imprimé porte « 73 ou 74 »
+- [annot] le toponyme de la couche étant altéré et non restitué, il est rétabli par convergence avec le texte d’ouverture du présent cours e
+- [annot] fragment imprimé partiellement altéré, déclaré
+- [annot] la fin du ḥadīth (حَدِيث) n’est pas fournie par le fascicule du portail, qui saute ici une à deux pages imprimées — le même ḥadīth
+- [annot] Muwaṭṭaʾ — numéro imprimé dans la partie non fournie du fascicule, convergence déclarée
+- [annot] fragment imprimé altéré, déclaré
+- [annot] y étaient — fragment imprimé altéré, déclaré
+- [annot] Muwaṭṭaʾ n° 783 d’après la couche du miroir, portée par la livraison R535
+- [annot] en faisait autant — fragment imprimé altéré, déclaré
+- [annot] Muwaṭṭaʾ n° 883 d’après la couche du miroir, portée par la livraison R535
+- [annot] fragments imprimés altérés, déclarés
+- [annot] entre ce lieu — fragment imprimé altéré, déclaré —
+- [annot] al-Juḥfa — fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] Muwaṭṭaʾ n° 004 d’après la couche du miroir, portée par la livraison R535 — soit 400 selon la mécanique des paires inversées, non 
+- [annot] fragment imprimé altéré, déclaré
+- [annot] Muwaṭṭaʾ n° 404 d’après la couche du miroir, portée par la livraison R535 — palindrome, identique dans les deux sens
+- [annot] propos imprimé partiellement altéré, déclaré — lecture appuyée sur preuve image
+- [annot] Muwaṭṭaʾ n° 406 — la couche du miroir portant « 604 », inversion des paires de chiffres tranchée par preuve image ; la livraison R
+- [annot] rāḥilatan muṭaḥḥifan — fragment imprimé altéré, déclaré
+- [annot] fragments de la couche altérés, déclarés — lecture appuyée sur preuve image
+- [annot] page 11 du miroir — paratexte du livre, la couche étant fragmentaire, porté d’après l’image et la couche
+- [annot] suite de l’en-tête imprimé partiellement déchiffrable, déclarée
+- [annot] pages 12 et 13 du miroir — paratexte du livre, porté d’après l’image, la couche n’en portant que des fragments
+- [annot] titre que le portail donne au slot pdf-3 — le fascicule correspondant imprimant la matière développée de la présente leçon, décala
+- [annot] l’imprimé portant « al-maʿādīn wa-d-dahab wa-amwāl al-yatāmā », la couche du miroir livrant une variante, variantes déclarées
+- [dd] Première leçon du livre hadith-2es du portail des Habous — premier fascicule de la série « al-Ḥadīth min Muwaṭṭaʾ al-imām Mālik (م
+- [dd] Le portail des Habous restant fermé (bannière de maintenance), la matière est portée par le miroir complet du manuel.
+- [dd] Les bornes de la leçon sont sondées, jamais devinées: la page 8 ouvre la leçon 1 par l’en-tête des objectifs du cours, vérifié par
+- [dd] Les pages 11 à 13 portent le paratexte liminaire du livre — attentes de fin d’année (page 11) et programme hebdomadaire réparti de
+- [dd] DÉCOUVERTE MAJEURE, TRANCHÉE PAR PREUVE IMAGE — numéros du Muwaṭṭaʾ en paires de chiffres inversées dans les couches texte du miro
+- [dd] Les dates biographiques suivent la même mécanique — l’imprimé porte « 117 » et « 73 ou 74 » en clair à l’image, les couches portan
+- [dd] Jabal (page 9, interrompue en pleine phrase, page pleine) et la fin de la quatrième règle de l’abrègement (page 10, ouverte en cou
+- [dd] Le programme imprimé (page 12) porte en sa semaine 3 le titre de la prière volontaire et du passage que le portail donne au slot p
+- [dd] Aucune āya n’est rendue en la présente leçon — la citation coranique d’an-Nisāʾ, āya 101, attachée par l’imprimé à la deuxième règ
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] Saʿīd, quʾil dit à Sālim b. ʿAbd Allāh (اللَّه): « Quelle est la plus lourde chose que tu aies vue: ton père retardant al-Maghrib 
+- [corps] [glose imprimée attachée au propos du cinquième texte, vérifiée par preuve image]
+- [corps] Et le voyageur peut réunir, résidant ou cheminant [clause imprimée aux pages 16 du miroir, non fournie au présent fascicule, rendu
+- [corps] Et l’objet de la permission, en la réunion: lever la gêne et la peine de la communauté — comme si son accomplissement [par le Prop
+- [corps] 2 — La réunion pour cause de pluie [rubrique non fournie au présent fascicule — rendue par convergence avec les pages 17 et 18 du 
+- [corps] 3 — La réunion pour cause de maladie [rubrique non fournie au présent fascicule — rendue par convergence avec la page 18 du miroir
+- [corps] Deuxièmement: les règles de l’abrègement de la prière [rubrique ouvrante non fournie au présent fascicule — les premières règles s
+- [corps] La masse des savants tient que l’abrègement en voyage est une permission, non une règle ferme (ʿazīma); et ils invoquent la parole
+- [corps] La présente leçon s’inscrit en la semaine 2 du premier cycle du programme imprimé (page 12 du miroir).
+- [corps] La leçon s’achève en la page imprimée 10 du miroir par la préparation préalable, la moitié inférieure de cette page étant vierge; 
+- [corps] La borne de la leçon — pages 8 à 13 — fut tranchée par le sondage textuel et par preuve image des en-têtes d’objectifs du manuel m
+- [annot] question au sujet du voyage — fragment imprimé altéré, déclaré
+- [annot] Muwaṭṭaʾ n° 393 — fragments imprimés altérés, déclarés
+- [annot] entre ce lieu — fragment imprimé altéré, déclaré —
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] en-tête imprimé altéré, déclaré
+- [annot] poursuivre la réunion durant le voyage — fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] il répondit : pour lever la gêne de sa communauté — fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [annot] y étaient — fragment imprimé altéré, déclaré
+- [annot] en faisait autant — fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] an-Nisāʾ, āya 101 — rendue du cache de référence ; renvoi imprimé altéré, déclaré
+- [annot] entre ce lieu — fragment imprimé altéré, déclaré —
+- [annot] al-Juḥfa — fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] Et en appui, la parole dʿIbn ʿUmar — que Dieu soit satisfait d’eux deux — fragment imprimé altéré, déclaré.
+- [annot] Ṣaḥīḥ al-Bukhārī, chapitre : il abrège dès quʾil sort de son lieu — fragment imprimé altéré, déclaré
+- [annot] Ibn al-Mundhir, al-Awsaṭ — fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] en-tête imprimé non lisible, déclaré
+- [annot] rāḥilatan muṭaḥḥifan — fragment imprimé altéré, déclaré
+- [dd] Deuxième leçon du livre hadith-2es du portail des Habous — deuxième fascicule de la série « al-Ḥadīth min Muwaṭṭaʾ al-imām Mālik (
+- [dd] Le portail des Habous restant fermé (bannière de maintenance), la matière est portée par le miroir complet du manuel.
+- [dd] Les numéros du Muwaṭṭaʾ sont consignés tels qu’imprimés; la citation coranique interne est rendue sur le cache de référence; l’en-
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [annot] constat consigné, jamais transché
+- [annot] lecture tranchée par convergence avec l’extraction des contenus du présent cours — fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] mot imprimé altéré, non restitué, déclaré
+- [annot] nom imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] mot imprimé altéré, déclaré — la glose du cours explicite al-atān, l’ânesse
+- [annot] fragment imprimé altéré, déclaré
+- [annot] mot imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] lecture imprimée “ yunakkir ”, tranchée en “ yunkir ” par convergence, déclarée
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] suite imprimée altérée, déclarée
+- [annot] fragment imprimé altéré, déclaré
+- [annot] al-Aḥzāb (الْأَحْزَابُ), āya 21 — rendue du cache de référence ; renvoi imprimé altéré — lecture imprimée « al-aḥzān », tranchée e
+- [annot] Ṣaḥīḥ Muslim — rang imprimé « le rang de la prière des voyageurs et de son abrègement », fragment altéré, déclaré
+- [annot] as-Sunan al-Kubrā d’al-Bayhaqī — rang imprimé : le volontaire du voyageur — « sāfartu » imprimé « sāqartu », restitution tranchée 
+- [annot] fragment imprimé « abāʾ », lecture tranchée par convergence avec le texte reçu du Muwaṭṭaʾ, déclarée
+- [annot] fragment imprimé « qadr al-qāma », consigné tel qu’imprimé
+- [annot] fragment imprimé altéré, déclaré — glose imprimée intercalée : « c’est-à-dire les huit rakʿa », altérée, déclarée
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] Muwaṭṭaʾ n° 324 — résidu imprimé « ṭā 50 » non résolu, déclaré
+- [annot] Muwaṭṭaʾ n° 924 — ouverture imprimée altérée, déclarée
+- [annot] fragments imprimés largement altérés, déclarés
+- [annot] résidu imprimé lisible, le reste de la phrase imprimée altéré, déclaré
+- [annot] lecture tranchée par convergence avec l’extraction des contenus du présent cours — fragment imprimé altéré, déclaré
+- [annot] ses bienséances — fragment imprimé altéré, déclaré
+- [annot] mot imprimé “ aḍ-ḍaʿm ”, tranché en an-naʿam par convergence avec la glose du cours, déclaré
+- [annot] fragments imprimés largement altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [annot] mot imprimé altéré, déclaré
+- [annot] Muwaṭṭaʾ n° 144 — texte imprimé largement altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] lecture imprimée « al-ʿadn », tranchée en al-ʿadl par convergence, déclarée
+- [annot] glose imprimée « al-ḥumr min al-ibil », consignée telle qu’imprimée
+- [annot] glose imprimée largement altérée à la couche OCR, restituée par convergence avec le propos du cours, déclarée
+- [annot] texte imprimé largement altéré, déclaré — résidus lisibles consignés : « en al-bakhrāʾ », « et ce que fit ʿUrwa — que Dieu soit sa
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé largement altéré à la couche OCR, non restitué, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] lecture imprimée “ lā tadūrū ”, tranchée en “ lā tadharū ” par convergence, déclarée
+- [annot] fragment imprimé altéré, déclaré
+- [annot] Ṣaḥīḥ al-Bukhārī — lecture imprimée restituée par convergence, déclarée
+- [annot] fragment imprimé “ lam yaral yaqīt ”, restitué par convergence avec le propos du cours, déclarée
+- [annot] rapporté — fragment imprimé « urwīya », altéré, déclaré — par ʿAbd ar-Razzāq et ad-Dāraquṭnī, et authentifié par al-Ḥākim
+- [annot] fragment imprimé altéré, déclaré
+- [annot] Item imprimé non restitué par la couche OCR, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [annot] le mérite — fragment imprimé altéré, déclaré
+- [annot] lecture tranchée par convergence avec le titre de la leçon suivante, déclarée
+- [dd] Troisième leçon du livre hadith-2es du portail des Habous — troisième fascicule de la série « al-Ḥadīth min Muwaṭṭaʾ al-imām Mālik
+- [dd] Le portail des Habous restant fermé (bannière de maintenance), la matière est portée par le miroir complet du manuel.
+- [dd] Les numéros du Muwaṭṭaʾ sont consignés tels qu’imprimés; la citation coranique interne est rendue sur le cache de référence; les f
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] L’ouverture imprimée du cours est largement altérée à la couche OCR; la phrase lisible reprend ainsi: les prières volontaires comp
+- [annot] verbe de la couche « ārāqiba », forme relue déclarée
+- [annot] Muwaṭṭaʾ n° 453 — la couche du miroir portant « 354 », inversion des paires de chiffres tranchée par preuve image
+- [annot] l’imprimé portant « 88 » — palindrome — et « 91 », la couche du miroir portant « 88 » et « 19 », inversion des paires tranchée par
+- [annot] terme tranché par preuve image — la couche portant « tābahu », forme déclarée
+- [annot] Muwaṭṭaʾ n° 454 — les couches du miroir portant « 055 » et « .45 », formes altérées non réversibles, déclarées ; l’imprimé porte «
+- [annot] propos final imprimé “ fa-ʿamara-nī ”, forme littérale portée telle qu’imprimée, son sens demeurant non élucidé à la lecture de la
+- [annot] Muwaṭṭaʾ n° 455 — la couche du miroir portant « 554 », inversion des paires tranchée par preuve image
+- [annot] l’échange imprimé intermédiaire portant des fragments altérés, déclarés
+- [annot] a dit la vérité — fragment imprimé altéré, déclaré
+- [annot] les lignes imprimées suivantes de l’échange n’étant pas restituables depuis les couches — fragments altérés, déclarés — le propos 
+- [annot] formule ouvrante imprimée non élucidée — « fa-qawlu aṣ-ṣinf », forme de couche et d’image, déclarée
+- [annot] sūrat al-Muʾminūn, āya 2 — l’āya imprimée portant une forme d’impression non conforme à la forme canonique de cet āya, écart d’imp
+- [dd] Quatrième leçon du livre hadith-2es du portail des Habous — cinquième fascicule de la série « al-Ḥadīth min Muwaṭṭaʾ al-imām Mālik
+- [dd] Le portail des Habous restant fermé (bannière de maintenance), la matière est portée par le miroir complet du manuel.
+- [dd] Les bornes de la leçon sont sondées, jamais devinées: la page 34 ouvre la leçon par l’en-tête des objectifs du cours, vérifié par 
+- [dd] TAKEOVER RÉGLEMENTAIRE CONSIGNÉ — le claim du slot, posé par la passe R538 à 01h18 UTC, se trouvait périmé de plus de cinquante mi
+- [dd] DÉCOUVERTE, TRANCHÉE PAR PREUVE IMAGE — numéros du Muwaṭṭaʾ en paires de chiffres inversées dans les couches texte du miroir (méca
+- [dd] Les dates biographiques suivent la même mécanique — l’imprimé porte « 88 » (palindrome, identique dans les deux sens) et « 91 », l
+- [dd] ÉCART D’IMPRESSION, CONSIGNÉ — l’āya de l’exploration: l’imprimé renvoie [sūrat al-Muʾminūn, āya 2], l’āya imprimée portant à l’im
+- [dd] LECTURE DU MOT « nābahu », TRANCHÉE PAR PREUVE IMAGE: l’imprimé porte un point unique au-dessus de la lettre — nūn (نُون) — donnan
+- [dd] Aucune āya du cache coranique n’est rendue en la présente leçon — la citation coranique référencée par l’exploration demeure au re
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] La présente leçon s’inscrit en la semaine 5 du premier cycle du programme hebdomadaire réparti de la matière Ḥadīth (page 12 du mi
+- [corps] La leçon s’achève en la page imprimée 39 du miroir par la préparation préalable; la page 40 ouvre la leçon suivante par ses propre
+- [corps] La borne de la leçon — pages 34 à 39 — fut tranchée par le sondage textuel et par preuve image des en-têtes d’objectifs du manuel 
+- [annot] graphie relue à neuf cents dpi et portée telle qu’imprimée, sans identification canonique, déclarée
+- [annot] al-Muwaṭṭaʾ n° 461 — la couche du miroir portant « 164 », inversion totale des chiffres tranchée par preuve image
+- [annot] al-Muwaṭṭaʾ n° 466 — la couche du miroir portant « 664 », inversion totale tranchée par preuve image ; le verbe imprimé « yantaṣib
+- [annot] al-Muwaṭṭaʾ n° 469 — la couche du miroir portant « 964 », inversion totale tranchée par preuve image
+- [annot] la couche portant « lam adhkur bi-hī asman », l’image « baʾsan », écart d’impression déclaré
+- [annot] al-Muwaṭṭaʾ n° 471 — la couche du miroir portant « 174 », inversion totale tranchée par preuve image
+- [annot] l’imprimé portant « maʿāṭin al-ubil », graphie du manuel portée telle qu’imprimée, tranchée par preuve image à neuf cents dpi
+- [annot] la couche du miroir portant « murāḥ al-ʿamm », forme altérée déclarée, la forme imprimée « murāḥ al-ghanam » tranchée par preuve i
+- [annot] graphie portée telle qu’imprimée, déclarée
+- [annot] fragment introductif imprimé non élucidé, écart d’impression déclaré, jamais reconstitué
+- [annot] al-Muwaṭṭaʾ n° 470 — la couche du miroir portant « 074 », inversion totale tranchée par preuve image
+- [annot] lexie comparative portée telle qu’imprimée : l’image portant « akhḍas », la couche « akhfaḍ », formes divergentes déclarées
+- [annot] al-Muwaṭṭaʾ n° 478 — la couche du miroir portant « 874 », inversion totale tranchée par preuve image
+- [annot] citation ouvrante imprimée du cours suivant, portée telle qu’imprimée, relu par preuve image à neuf cents dpi
+- [dd] Cinquième leçon du livre hadith-2es du portail des Habous — sixième fascicule de la série « al-Ḥadīth min Muwaṭṭaʾ al-imām Mālik (
+- [dd] Le portail des Habous restant fermé (bannière de maintenance), la matière est portée par le miroir complet du manuel.
+- [dd] Les bornes de la leçon sont sondées, jamais devinées: la page 40 ouvre la leçon par l’en-tête des objectifs du cours, vérifié par 
+- [dd] DÉCOUVERTE, TRANCHÉE PAR PREUVE IMAGE — numéros du Muwaṭṭaʾ en inversion TOTALE des chiffres dans les couches texte du miroir (méc
+- [dd] La même mécanique vaut pour la lexie « yantaṣibu » (il peut se dresser), la couche portant « yantaṭiʿu », forme déclarée; pour « m
+- [dd] ÉCART D’IMPRESSION, CONSIGNÉ — la citation du commentaire ouvrant le détournement: l’imprimé porte, après le nom « Luwāsiʾ b. Ḥabb
+- [dd] LEXIE COMPARATIVE DIVERGENTE, DÉCLARÉE — l’inclinaison de la prosternation: l’image porte « akhḍas », la couche « akhfaḍ », formes
+- [dd] Le ḥadīth (حَدِيث) qudsī d’ouverture est rendu d’après l’imprimé relu sur image, l’imprimé renvoyant [Ṣaḥīḥ al-Bukhārī, livre d’ar
+- [dd] Aucune āya du cache coranique n’est rendue en la présente leçon — le cours ne portant point d’āya imprimée.
+- [dd] La préparation préalable de la leçon suivante est relue par preuve image à neuf cents dpi et consignée en fin de leçon, matière dé
+- [corps] Il dit: « Il n’en accomplit point complètement l’inclinaison ni la prosternation. » [al-Muwaṭṭaʾ n° 464 — palindrome, identique da
+- [corps] La présente leçon s’inscrit en la semaine 6 du premier cycle du programme hebdomadaire réparti de la matière Ḥadīth (page 12 du mi
+- [corps] La leçon s’achève en la page imprimée 45 du miroir par la préparation préalable; la page 46 ouvre la leçon suivante par ses propre
+- [corps] La borne de la leçon — pages 40 à 45 — fut tranchée par le sondage textuel et par preuve image des en-têtes d’objectifs du manuel 
+- [annot] al-Muwaṭṭaʾ n° 490 — la couche du miroir portant « 094 », inversion totale, mécanique R535-R539 déclarée
+- [annot] al-Muwaṭṭaʾ n° 495 — la couche du miroir portant « 594 », inversion totale, mécanique R535-R539 déclarée
+- [annot] al-Muwaṭṭaʾ n° 496 — la couche du miroir portant « 694 », inversion totale, mécanique R535-R539 déclarée ; les āyāt rendues du cac
+- [annot] al-Muwaṭṭaʾ n° 497 — la couche du miroir portant « 794 », inversion totale, mécanique R535-R539 déclarée
+- [annot] suite de la citation altérée dans la couche, lexie portée telle qu’imprimée, jamais reconstituée
+- [annot] fragment ouvrant porté tel qu’imprimé, non élucidé, écart d’impression déclaré
+- [annot] al-Muwaṭṭaʾ n° 493 — la couche du miroir portant « 394 », inversion totale, mécanique R535-R539 déclarée ; l’ouverture du rapport 
+- [dd] Sixième leçon du livre hadith-2es du portail des Habous — septième fascicule de la série « al-Ḥadīth min Muwaṭṭaʾ al-imām Mālik (م
+- [dd] Le portail des Habous restant fermé (bannière de maintenance), la matière est portée par le miroir complet du manuel.
+- [dd] La matière de la présente leçon fut déclarée par la livraison R539 (préparation préalable relue et consignée en fin de la leçon pr
+- [dd] Les bornes de la leçon sont sondées, jamais devinées: la page 46 ouvre la leçon par l’en-tête des objectifs du cours portant les t
+- [dd] NUMÉROS DU MUWAṬṬAʾ TRANCHÉS PAR LA MÉCANIQUE ÉTABLIE (inversion TOTALE des chiffres dans les couches texte du miroir, tranchée pa
+- [dd] LES ĀYĀT DU COURS RENDUES DU CACHE CORANIQUE CANONIQUE: le cours cite les ouvertures des sūras Qāf (قَاف) et al-Qamar (الْقَمَرُ) 
+- [dd] FRAGMENT OUVRANT NON ÉLUCIDÉ, DÉCLARÉ — la citation des mœurs de la femme sortant à la prière: l’imprimé porte, en ouverture de la
+- [dd] LEXIES DE LA TRANSMISSION, DÉCLARÉES — la lettre du sermon d’al-ʿUthmān en l’exploration: la couche porte l’ouverture « puis j’ass
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] La présente leçon s’inscrit en la semaine 7 du premier cycle du programme hebdomadaire réparti de la matière Ḥadīth (page 12 du mi
+- [corps] La leçon s’achève en la page imprimée 52 du miroir par la préparation préalable; la page 53 ouvre la leçon suivante par ses propre
+- [annot] lexie portée telle qu’imprimée à l’image 600 dpi, non élucidée, jamais reconstituée
+- [annot] al-Muwaṭṭaʾ n° 506 — la couche du miroir portant « 605 », inversion totale, mécanique R535-R540 déclarée, numéros tranchés par pre
+- [annot] al-Muwaṭṭaʾ n° 509 — la couche du miroir portant « 905 », inversion totale, mécanique R535-R540 déclarée, numéros tranchés par pre
+- [annot] dates tranchées par l’image 400 dpi : l’imprimé porte « sana 57 aw 58 h. » là où les couches portent « 75 » et « 85 », paires inve
+- [annot] sūrat an-Nisāʾ, āyāt 101-102 — citation imprimée portée telle qu’imprimée d’après l’image 400 dpi : la forme imprimée porte « aṣ-ṣ
+- [annot] fragments de transition portés tels qu’imprimés 400 dpi, non élucidés, jamais reconstitués
+- [dd] Septième leçon du livre hadith-2es du portail des Habous — huitième fascicule de la série « al-Ḥadīth min Muwaṭṭaʾ al-imām Mālik (
+- [dd] Le portail des Habous restant fermé (bannière de maintenance), la matière est portée par le miroir complet du manuel.
+- [dd] La matière de la présente leçon fut déclarée par la livraison R540 (préparation préalable relue et consignée en fin de la leçon pr
+- [dd] Les bornes de la leçon sont sondées, jamais devinées: la page 53 ouvre la leçon par l’en-tête des objectifs du cours portant les t
+- [dd] NUMÉROS DU MUWAṬṬAʾ TRANCHÉS PAR PREUVE IMAGE (mécanique d’inversion TOTALE des chiffres dans les couches texte du miroir, établie
+- [dd] DATES DE LA TRANSMETTEUSE TRANCHÉES PAR PREUVE IMAGE: l’imprimé porte, pour ʿĀʾicha — que Dieu soit satisfait d’elle —, la mort « 
+- [dd] LES ĀYĀT DU COURS, AUCUN RENDU DU CACHE CORANIQUE: le tamhīd (تَمْهِيد) renvoie à une āya de sūrat al-Isrāʾ (āya 59, la couche por
+- [dd] Le commentaire cite deux fois la citation coranique du cours, rendue d’après la forme imprimée 400 dpi [sūrat an-Nisāʾ, āyāt 101-1
+- [dd] LEXIES TRANCHÉES PAR PREUVE IMAGE 400-600 DPI: « fa-amāda » (il demeura long) du récit des élévations portée à l’image 600 dpi con
+- [dd] « wa-ibṭāli » (la mise à néant) portée à l’image 400 dpi contre la couche « wa-iṭāli »;
+- [dd] « al-awwalu sunna wa-t-thānī farḍ » (la première sunna et la seconde obligation) porté tel qu’imprimé à l’image 400 dpi;
+- [dd] « tamāḍā n-nāsu fī ṣ-ṣalāti wa-lā yaqṭaʿūnahā » (les gens la poursuivent et ne l’interrompent point) porté tel qu’imprimé; la clôt
+- [dd] « wajāt al-ʿadūw » (le vis-à-vis de l’ennemi) en les définitions, l’image 400 dpi portant la glose « muqābil al-ʿadūw ».
+- [dd] FRAGMENTS NON ÉLUCIDÉS, DÉCLARÉS (jamais reconstitués): la lexie médiane « bi-t-thalāthīna » du premier texte, portée telle qu’imp
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] Parmi les qualités du croyant, qu’à chaque fois qu’une affaire qui l’effraie se présente à lui, il s’élance vers la prière; que ce
+- [corps] La leçon s’achève en la page imprimée 59 du miroir par la préparation préalable; la page 60 ouvre la leçon suivante (la prière de 
+- [annot] forme imprimée portée telle qu’imprimée à l’image, là où la forme canonique porte wa-bahāʾimaka — écart d’impression déclaré, jama
+- [annot] al-Muwaṭṭaʾ n° 515 — la couche du miroir portant « 515ar », palindrome demeuré intact, numéro tranché par preuve image 160 dpi
+- [annot] al-Muwaṭṭaʾ n° 513 — la couche du miroir portant « 315 », inversion totale, mécanique R535-R541 déclarée, numéro tranché par preuv
+- [annot] al-Muwaṭṭaʾ n° 514 — les couches du miroir portant en cette zone des lettres dénuées de chiffres, numéro tranché par preuve image 
+- [annot] al-Muwaṭṭaʾ n° 518 — la couche du miroir portant « 815 », inversion totale, numéro tranché par preuve image ; la distribution impr
+- [annot] lexie portée d’après la couche, convergente avec le texte n° 518 qui porte « bi-nawʿi ka-dhā wa-ka-dhā »
+- [annot] fragment médian porté d’après la lecture VLM 400 dpi déclarée, jamais reconstitué
+- [annot] fragment porté d’après la lecture VLM seule déclarée, la couche n’en portant que “ et les nuages se dressèrent comme des montagnes
+- [annot] lexie tranchée par preuve image, les couches portant « aqhād/aḥzaz », inversions déclarées
+- [annot] Ṣaḥīḥ Muslim — renvoi porté en rouge à l’image, les couches portant des lexies altérées, tranché par preuve image
+- [annot] première question portée aux causes (asbāb (أسباب)) par la couche et l’image convergentes, la lecture VLM « churūṭ (شروط) » (condi
+- [annot] lexie rare portée telle qu’imprimée à l’image 600 dpi, jamais tranchée
+- [annot] al-Muwaṭṭaʾ n° 516 — la couche du miroir portant « 615 », inversion totale, numéro tranché par preuve image
+- [dd] Huitième leçon du livre hadith-2es du portail des Habous — neuvième fascicule de la série « al-Ḥadīth min Muwaṭṭaʾ al-imām Mālik (
+- [dd] Le portail des Habous restant fermé (bannière de maintenance), la matière est portée par le miroir complet du manuel.
+- [dd] La matière de la présente leçon fut déclarée par la livraison R541 (préparation préalable relue et consignée en fin de la leçon pr
+- [dd] Les deux Task ID intermédiaires R542 et R543, portés comme étiquettes de claims non livrés (pdf-9 par la passe 1508, pdf-10 par la
+- [dd] GARDE-DOUBLON vérifié (dernier Task ID R541, slot pdf-9 à zéro caractère au registre avant l’injection, registre 1111 → 1112 savan
+- [dd] Les bornes de la leçon sont sondées, jamais devinées: la page 60 ouvre la leçon par l’en-tête des objectifs du cours portant les t
+- [dd] NUMÉROS DU MUWAṬṬAʾ TRANCHÉS PAR PREUVE IMAGE (mécanique d’inversion TOTALE des chiffres dans les couches texte du miroir, établie
+- [dd] Shuʿayb (sans intercalation « d’après son père, d’après son grand-père », la couche concordante); le premier texte porte Mālik (مَ
+- [dd] Khālid al-Juhanī (la couche portant « ʿUtba b.Masʿūd » confirmée); le hadith d’exploitation porte Mālik (مَالِك) d’après Churayk b
+- [dd] Abī (أَبِي) Farwa » RÉFUTÉE PAR L’IMAGE 600 dpi (« Churayk b. ʿAbdallāh b.
+- [dd] Abī (أَبِي) Namir » lisible en graphie vocalisée, en quatrième position d’isnād (إِسْنَاد)), quatrième lecture VLM récusée sur cet
+- [dd] GARDÉ (non sécable) : Mālik (مَالِك), anna ʿUmar b. al-Khaṭṭāb raḍiya llāhu ʿanhu, kāna idhā faḥaṭū istasqā bi-l-ʿAbbās b. ʿAbd al-M
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] — Mālik (مَالِك) a dit au sujet de l’homme à qui a manqué la prière de la demande de pluie et qui a atteint la khutba, et qui veut
+- [corps] La leçon s’achève en la page imprimée 66 du miroir par la préparation préalable; la page 67 ouvre la leçon suivante (la qibla et l
+- [annot] Coran, al-Baqara (الْبَقَرَة) 2 :144 — rendu français du cache ḥafṣ ; l’édition warch imprimée numérote 143, décalage d’une unité 
+- [annot] al-Muwaṭṭaʾ n° 125 — numéro convergent couche et image, sans inversion
+- [annot] al-Muwaṭṭaʾ n° 425 — numéro convergent couche et image, en ordre direct
+- [annot] al-Muwaṭṭaʾ n° 725 — numéro convergent couche et image ; l’isnād (إِسْنَاد) de la re-citation du commentaire p.70, divergent en se
+- [annot] al-Muwaṭṭaʾ n° 530 — la couche portant « 5 :0 » au trois dégradé, la lecture VLM 450 « 419 » récusée, le numéro tranché par double
+- [annot] dates portées d’après la lecture d’image de la biographie, la couche portant en outre des fragments « 7 / 8 / 9 » non résolus, ren
+- [annot] al-Muwaṭṭaʾ n° 523 — la couche portant « 325 », inversion totale, numéro tranché par image ; le matn tranché par convergence couch
+- [annot] al-Muwaṭṭaʾ n° 525 — couche et image convergentes
+- [annot] lexie tranchée par convergence couche-image, la lecture VLM « l’épreuve de celui qui suit le Messager » récusée
+- [annot] al-Muwaṭṭaʾ n° 529 — la couche portant « 925 », inversion totale, numéro tranché par image
+- [annot] Musnad Aḥmad (أَحْمَد), musnad des Médinois, hadith d’ʿAbdallāh b. az-Zubayr b. al-ʿAwwām — la portée « de cent prières » (bi-miʾa
+- [annot] al-Muwaṭṭaʾ n° 532 — la couche portant « 235 », inversion totale, numéro tranché par image
+- [annot] al-Muwaṭṭaʾ n° 533 — la couche portant « 335 », inversion totale, numéro tranché par image ; la graphie « Busr » tranchée par imag
+- [annot] dernière lexie portée telle qu’imprimée, non élucidée, déclarée
+- [dd] Neuvième leçon du livre hadith-2es du portail des Habous — dixième fascicule de la série « al-Ḥadīth min Muwaṭṭaʾ al-imām Mālik (م
+- [dd] Le portail des Habous restant fermé, la matière est portée par le miroir complet du manuel.
+- [dd] La matière de la présente leçon fut déclarée par la livraison R544 (préparation préalable relue et consignée en fin de la leçon pr
+- [dd] CE DERNIER CLAIM, jamais rafraîchi, était PÉRIMÉ de dix-huit minutes à 09:53:17Z — la présente passe (trace …1730B) a posé un TAKE
+- [dd] Les étiquettes de claims intermédiaires R542, R543 et R545, portées par des passes non livrées, n’ont donné lieu à aucune entrée a
+- [dd] GARDE-DOUBLON vérifié (dernier Task ID R544, slot pdf-10 à zéro caractère au registre avant l’injection, registre 1112 → 1113 sava
+- [dd] NUMÉROS DU MUWAṬṬAʾ TRANCHÉS PAR PREUVE IMAGE: l’imprimé porte les numéros 125 (premier texte — couche « ]125 » et lecture VLM « 1
+- [dd] Abī (أَبِي) Waqqāṣ » en 450 dpi (septième récusation) puis « Nāfiʿ » en 900 dpi (divergente déclarée) — récusées, l’isnād (إِسْنَا
+- [dd] Saʿīd — graphie « Busr » tranchée par image 900 dpi, aucun point de chīn (la lecture VLM 450 « Bishr » RÉFUTÉE — troisième récusat
+- [dd] RENDU CORANIQUE DU CACHE ḤAFṢ: l’āya intégrale citée p.71 (« qad narā taqalluba wajhika fī s-samāʾ fa-l-nuwalliyannaka qiblatan ta
+- [dd] LEXIES TRANCHÉES PAR PREUVE IMAGE 600-900 dpi: le matn du premier texte porte « ces latrines » (hādhihi l-karāyīs) — lexie tranché
+- [dd] MÉCANIQUE: neuf lectures d’image directes complémentaires (p67-h1-isnad 600, p67-h1-matn 600, p67-h1-matn-tail 900, p68-h4-full 60
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] GARDÉ (non sécable) : Tourne donc ton visage vers la Mosquée sacrée » [al-Baqara (الْبَقَرَة) 2:144 ḥafṣ — imprimé warch 143, renvoi
+- [corps] La leçon s’achève en la page imprimée 72 du miroir par la préparation préalable; la page 73 ouvre la leçon suivante (la pureté req
+- [annot] sūrat al-Ḥijr, l’āya 9 — rendu du cache coranique, imprimé et cache d’accord sur le numéro
+- [annot] al-Muwaṭṭaʾ n° 536 — la couche du miroir portant « 635 », inversion totale, mécanique R535-R544 déclarée, numéro tranché par doubl
+- [annot] al-Muwaṭṭaʾ n° 540 — la couche du miroir portant « 045 », inversion totale, numéro tranché par preuve image directe, chiffre par c
+- [annot] al-Muwaṭṭaʾ n° 555 — couche conforme, numéro confirmé à l’image directe, chiffre par chiffre
+- [annot] sūrat al-Wāqiʿa — renvoi imprimé rouge « l’āya 82 » tranché deux fois à l’image directe, la couche portant « 28 » corrompue ; rend
+- [annot] rapporté par al-Bukhārī — lexie « fa-lā ithm ʿalayhi » tranchée à l’image directe 600 dpi contre la couche « fa-lā inna ʿalayhi » 
+- [annot] al-Muwaṭṭaʾ n° 556 — la couche portant « 65 », inversion tranchée à l’image directe 600 dpi, en rouge
+- [annot] lexie « fuḍiʿat » tranchée à l’image 600 dpi contre la couche « muniʿat » récusée
+- [annot] sūrat al-Wāqiʿa — renvoi imprimé rouge « l’āya 82 » tranché à l’image directe ; rendu du cache coranique de l’āya n° 79, correspon
+- [annot] lexie “ wa-ʿithtu ? ? ” tranchée par convergence couche-lecture VLM-image, les points de la lettre médiane fondus à l’impression, 
+- [annot] al-Muwaṭṭaʾ n° 544 — la couche du miroir portant « 445 », inversion totale, numéro tranché par preuve image directe 900 dpi, en ro
+- [annot] sūrat al-Baqara (الْبَقَرَة), « l’āya 151 » selon la couche du miroir
+- [annot] sūrat Ghāfir (غَافِرٌ), « l’āya 06 » selon la couche — chiffres imprimés non tranchés à l’image, matière de la leçon suivante, jam
+- [dd] Dixième leçon du livre hadith-2es du portail des Habous — dixième fascicule de la série « al-Ḥadīth min Muwaṭṭaʾ al-imām Mālik (مَ
+- [dd] Le portail des Habous restant fermé (bannière de maintenance), la matière est portée par le miroir complet du manuel.
+- [dd] La matière de la présente leçon fut déclarée par la livraison R544 (préparation préalable relue et consignée en fin de la leçon pr
+- [dd] Pendant la présente passe, l’ouvrier concurrent a livré le slot voisin pdf-10 (leçon 9, la qibla) en R546 (takeover réglementaire 
+- [dd] GARDE-DOUBLON vérifié: dernier Task ID consigné au tail R546, le présent Task ID R547 lui est strictement supérieur; slot pdf-11 à
+- [dd] BORNES DE LA LEÇON — jamais devinées: la page 73 ouvre la leçon par l’en-tête des objectifs portant les trois objectifs du présent
+- [dd] NUMÉROS DU MUWAṬṬAʾ TRANCHÉS PAR PREUVE IMAGE (mécanique d’inversion TOTALE des chiffres dans les couches texte du miroir, établie
+- [dd] LEXIES TRANCHÉES PAR PREUVE IMAGE 400-1000 dpi: la contrainte de l’exception d’enseignement portée « pour la contrainte qui s’atta
+- [dd] FRAGMENTS NON ÉLUCIDÉS DÉCLARÉS (jamais reconstitués): les derniers noms de la liste des sièges des prosternations s’impriment en 
+- [dd] La preuve image fut produite par douze lectures directes en chat (p74-full, p75-aya-waqia, p76-liste-debut, p77-liste-fin, p77-ful
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] Et l’on en excepte: premièrement, l’enseignant du Coran et celui qui l’apprend, petit ou grand, en raison de la contrainte qui s’a
+- [corps] La leçon s’achève en la page 78 du miroir par la préparation préalable; la page 79 ouvre la leçon suivante (le mérite de l’évocati
+- [annot] sūrat al-Baqara (الْبَقَرَة), āya 151 selon la couche
+- [annot] sūrat Ghāfir (غَافِرٌ), āya 06 selon la couche — chiffres imprimés non tranchés à l’image, matière de la leçon suivante, jamais pr
+- [dd] Onzième leçon du livre hadith-2es du portail des Habous — onzième fascicule de la série « al-Ḥadīth min Muwaṭṭaʾ al-imām Mālik (مَ
+- [dd] Le portail des Habous restant fermé (bannière de maintenance), la matière est portée par le miroir complet du manuel.
+- [dd] La matière de la présente leçon fut déclarée par la préparation préalable consignée en fin de la leçon précédente (livraison pdf-1
+- [dd] EXTRACTION: la couche texte brute (tr-tmp/hadith2-l11-readable.txt, pages 79 à 86, 15 171 caractères, lignes inversées mot à mot) 
+- [dd] L’API vision z-ai se trouvant sous quota (HTTP 429 constaté entre 08:29 et 09:15Z sur quatre passes serialisées et une passe paral
+- [dd] TAKEOVER RÉGLEMENTAIRE: le claim hadith2-pdf-12 déposé le 2026-11-03T19:21:07Z par la trace externe 1a1a2d5973bc6765 était périmé 
+- [dd] BORNES DE LA LEÇON — jamais devinées: la page 79 ouvre la leçon par la bannière du cours portant le numéro imprimé « al-dars 11 » 
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] GARDÉ (non sécable) : Remerciez-Moi et ne soyez pas ingrats envers Moi! » — LE RENVOI CORANIQUE TRANCHÉ: le texte imprimé (relu à la
+- [corps] LE RENVOI ROUGE TRANCHÉ à l’image (bande 450 dpi, chiffre par chiffre: 5 — 6 — 2).
+- [corps] Les quatre occurrences de « cent » (miʾa) sont portées telles qu’imprimées, la couche du miroir les dégradant en « 2 » (écart décl
+- [corps] La fin du matn fut relue à l’image 450 dpi (bande p80-hadith1-fin): « … et il eut un rempart contre le démon le jour de ce fait ju
+- [corps] LE RENVOI ROUGE TRANCHÉ à l’image (composite A 1 900 px, chiffre par chiffre: 5 — 7 — 2).
+- [corps] LE NOM DE L’ISNĀD (إِسْنَاد): l’imprimé porte « Abī (أَبِي) ʿAbdillāh al-Agharr » (relu 450 dpi et 1 900 px, lettre à lettre: al-A
+- [corps] Le matn fut relu intégralement à l’image (bande 450 dpi + composite A): la fin « qui Me demande pardon, Je lui pardonnerai » et le
+- [corps] Le bloc tarjamat ar-rāwī (la traduction du transmetteur) porté en page 80 porte: il est Abū (أَبُو) Salama b. ʿAbd ar-Raḥmān (الرَ
+- [corps] Ibn Saʿd et d’autres le déclarèrent digne de confiance, et il fut faqīh (فَقِيه) et imām (إِمَام); il mourut à Médine l’an 94 de l
+- [corps] Le bloc al-Fahm (la compréhension) clôt la page 80; il ouvre par le sous-titre ach-Charḥ (l’explication), trois lexies glosées, re
+- [corps] « ʿachru riqāb » (dix affranchissements d’esclaves): « tawātī ʿacharata min al-ʿabīd » — rendu: l’équivalent de dix esclaves; la g
+- [corps] « yubtadirūnahā » (ils se la disputent): « yusāriʿūna ilā l-kalimāti l-madhkūrati ayyuhum yaktubuhā; li-yuṣaddiqa bihā » — rendu: 
+- [corps] Suit le bloc istikhrāj al-maḍāmīn (l’extraction des contenus), deux items, lus au composite 900 dpi: 1. expliquer le mérite du dhi
+- [corps] Et al-Bukhārī rapporta que l’Envoyé de Dieu ﷺ a dit: « celui qui dit: gloire à Dieu et louange à Lui, en une journée cent fois, se
+- [corps] Le dhikr de Dieu est plus grand que la prière; d’après la parole de Dieu le Très-Haut: « la prière interdit la turpitude et le blâ
+- [corps] Il dit: « le dhikr de Dieu le Très-Haut » [Muwaṭṭaʾ, numéro: 566] — le matn porte « wa-anẓāhā » (la plus pure) et « ʿinda malīkum 
+- [corps] GARDÉ (non sécable) : Rāfiʿ — LE NOM DE L’ISNĀD (إِسْنَاد) PORTÉ TEL QU’IMPRIMÉ: relu au micro-crop 1 200 dpi lettre à lettre « Rāfi
+- [corps] SUR CE, le dhikr est une forteresse solide dont l’homme se fortifie contre le démon; de même que l’oubli du dhikr de Dieu est la s
+- [corps] GARDÉ (non sécable) : Yazīd al-Laythī, d’après Abū (أَبُو) Hurayra — que Dieu soit satisfait de lui —, quʾil dit: « celui qui glorif
+- [corps] GARDÉ (non sécable) : Rāfiʿ, l’homme lorsqu’il dit « notre Seigneur, à Toi la louange, une louange abondante, pure et bénie en elle 
+- [corps] Saʿīd quʾil lui parvint que l’Envoyé de Dieu ﷺ invoquait ainsi: « ô Dieu, accorde-moi la jouissance de la prospérité qui vient, et
+- [corps] Karīz, que l’Envoyé de Dieu ﷺ dit: « la meilleure invocation est celle du jour de ʿArafa, et la meilleure parole que j’ai dite, mo
+- [corps] — c) L’invocation du refuge contre l’épreuve et le châtiment de l’au-delà: Mālik (مَالِك) rapporte d’Abū (أَبُو) az-Zubayr al-Makk
+- [corps] — b) Pendant la prière: d’après ʿĀʾicha, la mère des croyants — que Dieu soit satisfait d’elle —, qu’elle dit: j’étais endormie co
+- [corps] GARDÉ (non sécable) : Tu es ma divinité, il n’y a de dieu que Toi » [Muwaṭṭaʾ, numéro: 576] — le grand duʿāʾ relu intégralement à l’
+- [corps] Le bloc at-Taqwīm (l’évaluation) clôt la page 84 avec deux items, lus au composite F: 1. mentionner quelques-uns des mérites du dh
+- [corps] Le bloc al-istidlāl (l’argumentation) ouvre la page 85, un encadré porte deux āyas et un ḥadīth (حَدِيث), lus à l’image (composite
+- [corps] La leçon s’achève en la page 85 du miroir par l’évaluation et l’exploitation; la page 86 ouvre la leçon suivante (le statut de la 
+- [corps] La borne de la leçon — pages 79 à 85, la page 86 appartenant déjà à l’ouverture du cours suivant — fut tranchée par la convergence
+- [annot] sūrat an-Nisāʾ — renvoi imprimé rouge « l’āya 102 » tranché à l’image directe 300 dpi, la couche portant « 201 » corrompue ; rendu
+- [annot] al-Muwaṭṭaʾ n° 587 — la couche du miroir portant « 785 », inversion totale, mécanique R535-R547 déclarée, numéro tranché par preuv
+- [annot] al-Muwaṭṭaʾ n° 591 — la couche du miroir portant « 195 », inversion totale, numéro tranché par preuve image directe 600 dpi
+- [annot] al-Muwaṭṭaʾ n° 588 — la couche du miroir portant « 885 », inversion totale, numéro tranché par preuve image directe 300 dpi, en ro
+- [annot] al-Muwaṭṭaʾ n° 589 — couche conforme, confirmé à l’image directe 600 dpi
+- [annot] al-Muwaṭṭaʾ n° 593 — la couche du miroir portant « 395 », inversion totale, numéro tranché par preuve image directe 300 dpi, en ro
+- [annot] Sunan at-Tirmidhī — renvoi imprimé rouge « kitāb aṣ-Ṣawm, bāb la prière après l’ʿaṣr et après le ṣubḥ pour celui qui fait le ṭawāf
+- [annot] sūrat al-Isrāʾ — chiffres de la couche corrompus, matière de la leçon suivante, non tranché ici, jamais produit au présent slot
+- [dd] Douzième leçon du livre hadith-2es du portail des Habous — douzième fascicule de la série « al-Ḥadīth min Muwaṭṭaʾ al-imām Mālik (
+- [dd] Le portail des Habous restant fermé (bannière de maintenance), la matière est portée par le miroir complet du manuel.
+- [dd] La matière de la présente leçon fut déclarée par la préparation préalable consignée en fin de la leçon précédente (livraison R547,
+- [dd] EXTRACTION: la couche texte brute (tr-tmp/hadith2-l12-readable.txt, pages 85 à 91, 6 706 caractères) fut produite par la passe R55
+- [dd] BORNES DE LA LEÇON — jamais devinées: la page 86 ouvre la leçon par l’en-tête des objectifs portant les trois objectifs du présent
+- [dd] NUMÉROS DU MUWAṬṬAʾ TRANCHÉS PAR PREUVE IMAGE (mécanique d’inversion TOTALE des chiffres dans les couches texte du miroir, établie
+- [dd] RENVOI CORANIQUE DE L’INTRODUCTION rendu du cache coranique (scripts-translate/quran-cache.json): la parole « En vérité, la prière
+- [dd] Yasār, d’après ʿAbdallāh aṣ-Ṣanābiḥī (couche et image convergentes, 300 dpi); le deuxième texte porte Mālik (مَالِك) d’après Muḥam
+- [dd] Yaḥyā (يَحْيَى) b. Ḥibbān — la couche portant « ibn Baḥyā », restitution « Yaḥyā (يَحْيَى) » tranchée par convergence de l’image 3
+- [dd] Mālik (مَالِك) (couche corrompue « li-ṣalātin aw dhikrihi » récusée, image 600 dpi tranchant « fa-daʿānā li-ṣalāti l-ʿaṣr » puis «
+- [dd] Mutʿim (couche et image convergentes, 900 dpi).
+- [dd] LEXIES ET FRAGMENTS TRANCHÉS PAR PREUVE IMAGE 300-1 200 dpi: la clôture du premier texte porte « fa-idhā gharrabat fārriqhā » avec
+- [dd] FRAGMENT NON ÉLUCIDÉ DÉCLARÉ (jamais reconstitué au-delà): le matn du récit d’exploitation s’imprime avec les points médians fondu
+- [dd] GARDE-DOUBLON vérifié: dernier Task ID consigné au tail du worklog R550, le présent Task ID R551 lui est strictement supérieur; sl
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] GARDÉ (non sécable) : Yaḥyā (يَحْيَى) b. Ḥibbān, d’après al-Agharr — graphie imprimée « al-Aghraj » à l’image 900 dpi, portée telle 
+- [corps] qarn ach-chayṭān — le pair du démon: sa force, selon le gloss du cours porté par la couche et l’image (« qarn ach-chayṭān: quwwatu
+- [corps] La leçon s’achève en la page 90 du miroir par la préparation préalable; la page 91 ouvre la leçon suivante (les rites funéraires I
+- [annot] al-Muwaṭṭaʾ n° 595 — chiffre conforme couche-image, relu 300 et 900 dpi
+- [annot] al-Muwaṭṭaʾ n° 599 — relu 300, 900 et 1 200 dpi, trois lectures concordantes
+- [annot] al-Muwaṭṭaʾ n° 614 — relu 300 et 900 dpi, conforme
+- [annot] al-Muwaṭṭaʾ n° 620 — relu 300 et 900 dpi « jusqu’à ce que se détourne celui qui le suit », conforme
+- [annot] fragment dégradé de la couche, porté sous réserve : « on le fait sortir de cet état », fin de fragment non élucidée déclarée
+- [annot] Ṣaḥīḥ al-Bukhārī — renvoi imprimé en clair, relu 900 dpi ×2
+- [annot] chaîne imprimée partiellement dégradée : « d’après ʿAbdallāh b. Abī (أَبِي) Bakr… d’après Abū (أَبُو) Bakr », fragment de couche p
+- [annot] al-Muwaṭṭaʾ n° 596 — chiffre relu à l’image chiffre par chiffre « 5-9-6 » à 900 dpi, conforme couche
+- [annot] Kitāb Maʿrifat as-sunna wa-l-āthār d’al-Bayhaqī — renvoi imprimé en clair, relu 900 dpi ×2
+- [annot] al-Muwaṭṭaʾ n° 597 — le renvoi relu chiffre par chiffre « 5-9-7 » à 1 600 dpi, conforme couche ; la fin du texte tranchée lettre p
+- [annot] graphie dégradée : « et de couvrir le corps », lecture déclarée
+- [annot] al-Muwaṭṭaʾ n° 602 — relu 300, 1 000 et 1 200 dpi
+- [annot] al-Muwaṭṭaʾ n° 60 — le renvoi imprimé rouge porte deux chiffres « 6-0 », lus trois fois à 900, 1 400 et 1 800 dpi (renvoi isolé), 
+- [annot] fragment « on lui présenta… jusqu’à ce quʾil la vît » porté d’après la lecture 900 dpi, fin dégradée déclarée
+- [annot] Sunan Abī (أَبِي) Dāwūd (دَاوُدُ) — renvoi imprimé en clair sans numéro, relu 900 et 1 000 dpi, absence de numéro portée telle qu’
+- [annot] al-Muwaṭṭaʾ n° 612 — chiffre relu à l’image chiffre par chiffre « 6-1-2 » à 900 dpi, conforme
+- [annot] fin de phrase portée d’après la lecture 900 dpi, « au féminin » rétabli d’après « taʾnīth » couche dégradée, sous réserve déclarée
+- [annot] al-Muwaṭṭaʾ n° 616 — chiffre relu 300, 1 000 et 1 200 dpi + couche « 616 » conforme ; la fin du texte, tranchée sur trois lectures
+- [annot] al-Muwaṭṭaʾ n° 618 — chiffre relu 300, 1 000 et 1 200 dpi + couche « 618 » conforme ; le texte porte la forme « on pria sur lui (ṣ
+- [annot] liste imprimée de lexies pour le cours suivant ; « al-ʿAqīq » tranché sur la couche et la lecture 1 200 dpi contre « al-qīʾān » (3
+- [dd] Treizième leçon du livre hadith-2es du portail des Habous — treizième fascicule de la série « al-Ḥadīth min Muwaṭṭaʾ al-imām Mālik
+- [dd] Le portail des Habous restant fermé (bannière de maintenance), la matière est portée par le miroir complet du manuel.
+- [dd] La matière de la présente leçon fut déclarée par la préparation préalable consignée en fin de la leçon précédente (livraison R551,
+- [dd] EXTRACTION: la couche texte brute (tr-tmp/hadith2-l13-readable.txt, pages 90 à 98, 15 734 caractères, lignes inversées mot à mot) 
+- [dd] BORNES DE LA LEÇON — jamais devinées: la page 91 ouvre la leçon par l’en-tête du cours portant les trois objectifs sous le titre «
+- [dd] CLAIM: takeover réglementaire du claim hadith2-pdf-14 posé le 03-11 16:59:45Z par l’ouvrier cron (trace …0058) et périmé depuis pl
+- [dd] GARDE-DOUBLON: le slot pdf-12 (claim vivante 19:21:07Z, ouvrier externe) n’a pas été touché; les slots pdf-16 (claim périmée 18:34
+- [dd] ÉTAPES 0/1/2 de la passe: ls-remote 08fb7b91 aligné sur le local (deux commits cron après R557), push dry-run « Everything up-to-d
+- [dd] CHIFFRES DU MUWAṬṬAʾ — tous tranchés par preuve image directe en rouge, jamais lus dans la couche seule: 595, 599, 614, 620, 596, 
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] L’en-tête de la page 91, relu à l’image 900 dpi, porte les trois objectifs du cours:
+- [corps] La page 91 ouvre le cours par l’appel suivant, relu à l’image 900 dpi: Dieu a créé l’homme et l’a honoré, à l’exemple de Sa parole
+- [corps] LE RENVOI CORANIQUE TRANCHÉ: le texte imprimé (relu 300 et 900 dpi) porte « nous avons honoré les fils d’Adam… nous les avons port
+- [corps] Rendu français du cache 17:70: « Certes, Nous avons honoré les fils d’Adam.Nous les avons transportés sur terre et sur mer, leur a
+- [corps] La question du cours clôt l’appel, portée à l’image 900 et 1 200 dpi: « Quelles sont donc les règles du lavage du mort et de son l
+- [corps] TRANCHE D’ISNĀD (إِسْنَاد): le deuxième transmetteur est imprimé, lettre par lettre à 1 600 dpi (passe 5): « Ayyūb b. Abī (أَبِي) 
+- [corps] TRANCHE D’ISNĀD (إِسْنَاد): la chaîne « Hichām b. ʿUrwa — son père — ʿĀʾicha » est tranchée par trois lectures d’image concordante
+- [corps] La lecture d’image porte « ne se récitait pas » (forme passive) aux deux passes; le sens imprimé est porté tel quel: Ibn ʿUmar ne 
+- [corps] La couche du miroir porte pour la fin du texte une autre lecture dégradée (« jusqu’à ce que s’empresse celui qui le suit »), décla
+- [corps] Il s’agit d’Umm ʿAṭiyya al-Anṣāriyya — que Dieu soit satisfait d’elle —, encadré « traduction de la transmetteuse » relu intégrale
+- [corps] FRAGMENTS DÉCLARÉS (jamais reconstitués): « Umm Charāḥīl » revient « Umm Churayḥīl » à 1 200 dpi et « Umm Charīḥ » dans la couche 
+- [corps] « ʿAlī b. al-Aqmar » porte « ʿAlī b. al-Amarāʾ » dans la couche — l’image (deux lectures) tranche « al-Aqmar »;
+- [corps] « ʿUqda » revient « ʿada » (300 dpi) et « ʿawda » (couche) — porté « ʿUqda » d’après la lecture la plus haute, sous réserve déclar
+- [corps] « elle l’en informa » (achʿarnahā iyyāhū) — dans le premier texte: l’on comprend par « son pagne (ḥuqq) » son izār (pagne qui ento
+- [corps] « la grande cuve » (suḥūliyya) — adjectif des trois vêtements blancs du deuxième texte; la glose du miroir, relue 900 et 300 dpi, 
+- [corps] La rubrique « somme des contenus » de la page 93, relue 300 et 900 dpi:
+- [corps] Le lavage du mort est un acte d’adoration: c’est une obligation de suffisance (farḍ kifāya) sur les musulmans — si quelques-uns l’
+- [corps] Si l’on ne trouve aucune femme des proches prohibés (maḥārim) du défunt, et qu’on ne trouve pas de femme pour le laver, une femme 
+- [corps] TRANCHES: la chaîne porte « ʿAbdallāh b. ʿAmr b. al-ʿĀṣ » à 300 dpi et 1 200 dpi (la lecture 1 000 dpi « ʿAbdallāh b. ʿUmar b. al-
+- [corps] TRANCHE D’OUVERTURE DU RÉCIT: les mots d’ouverture « Je te le dirai, par ta vie: je suis la djanāza parmi les siens » portent « an
+- [corps] La rubrique d’évaluation de la page 97, relue 1 000 et 1 200 dpi:
+- [corps] La rubrique « complément du cours » de la page 97, relue 300 dpi (passe 1), 1 000 dpi (passe 2) et 1 200 dpi (passe 4, zone 6) por
+- [corps] La leçon s’achève en la page 97 du miroir; la page 98 ouvre la leçon suivante (les rites funéraires II — la tombe, l’ensevelisseme
+- [annot] al-Muwaṭṭaʾ n° 627 — triple convergence des lectures, la couche du miroir portant « 27 » amputée de son premier chiffre, numéro tr
+- [annot] al-Muwaṭṭaʾ n° 640 — les deux substantifs imprimés en graphie dégradée : cinq lectures successives, dont micro-recadrage 1200 dpi 
+- [annot] une passe a lu aussi “ l’année cent six ” sur la même zone, portée sous réserve déclarée
+- [annot] terme glosé imprimé en rouge, établi par la convergence de la couche texte avec la matière du hadith ; les lectures VLM dégradées 
+- [annot] lu « près de la tête de la tombe » par convergence couche-lecture contre « auprès de la tombe » d’une passe, porté sous réserve dé
+- [annot] sūrat al-Baqara (الْبَقَرَة) — renvoi imprimé « l’āya 155 » tranché chiffre par chiffre (1-5-5) par double lecture ; rendu du cach
+- [annot] al-Muwaṭṭaʾ n° 638 — la couche du miroir portant « 658 », refusée : double lecture lettre par lettre 6-3-8, confirmée par l’ordre 
+- [annot] trois lexies tranchées lettre par lettre à 1200 dpi contre les lectures dégradées d’une première passe
+- [dd] Quatorzième leçon du livre hadith-2es du portail des Habous — quatorzième fascicule de la série « al-Ḥadīth min Muwaṭṭaʾ al-imām M
+- [dd] Le portail des Habous restant fermé (bannière de maintenance), la matière est portée par le miroir complet du manuel.
+- [dd] La présente leçon fut produite par la passe R552: claim hadith2-pdf-15 posé à 14:11:42Z (trace 202611032209-R552), rafraîchi à 15:
+- [dd] GARDE-DOUBLON vérifié: dernier Task ID consigné au tail du worklog R550, le présent Task ID R552 lui est strictement supérieur (l’
+- [dd] NUMÉROS DU MUWAṬṬAʾ TRANCHÉS PAR PREUVE IMAGE: le texte de Saʿd et Saʿīd porte [al-Muwaṭṭaʾ n° 627] — triple convergence des lectu
+- [dd] GARDÉ (non sécable) : Abī (أَبِي) Ṭālib (isnād (إِسْنَاد) complet tranché par double convergence lettre par lettre). ĀYA DU COURS RE
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] La leçon s’achève en la page 104 du miroir par la préparation préalable; la page 105 ouvre la leçon suivante (le concept de la zak
+- [corps] La borne de la leçon — pages 98 à 104 — fut tranchée par la convergence de l’image et de la couche: les objectifs du présent cours
+- [annot] libellé imprimé partiellement dégradé à la couche, sens porté
+- [annot] questions de la couche, membres dégradés portés de sens
+- [annot] membre dégradé à la couche, sens porté
+- [annot] al-Muwaṭṭaʾ n° 655 — isnād (إِسْنَاد) et matn tranchés par lecture de couche 300 dpi contre l’extraction inversée, numéro lu à la 
+- [annot] al-Muwaṭṭaʾ n° 668 — matn établi par lecture d’image de la page 106 ; le membre « vingt dīnārs en espèces (ʿaynan) ou deux cents d
+- [annot] verbe imprimé dégradé — sens du passif porté, forme exacte sous réserve déclarée
+- [annot] liste des autorités portée à la double convergence : couche inversée et lecture d’image
+- [annot] l’ordre des trois années est porté par la seule lecture d’image ; la couche inversée est inexploitable sur l’ordre — écart déclaré
+- [annot] membre porté par la couche inversée ; « sans unité de singulier » est la glose lexicographique standard du collectif
+- [annot] nombre lu « 130,6 » à la couche inversée, « 6,130 » à la première lecture d’image — sens de lecture des chiffres non tranché, les 
+- [annot] « quarante » porté par la couche inversée lettre par lettre
+- [annot] nombre de grains non tranché — couche : « khamsūn » (cinquante), première lecture d’image : « khams miʾa » (cinq cents) ; conflit 
+- [annot] cent dix-neuf : « māʾa » à la couche, « tisʿa ʿachara » à l’image, additionnées en cent dix-neuf ; le chiffre 2,975 est à la doubl
+- [annot] renvoi imprimé non tranché entre sūrat al-Baqara (الْبَقَرَة), āya 43 (lecture d’image de première passe) et sūrat an-Nūr (النُّور
+- [annot] membre « wamulku li-qulūb an-nās (النَّاسُ) » porté par la couche inversée lettre par lettre, contre « wamtināʾ » en première lect
+- [annot] membres dégradés à la couche, sens porté — non restitués mot à mot
+- [annot] verbe de la couche dégradé, sens porté
+- [annot] sūrat at-Tawba — le texte imprimé correspond mot pour mot au rendu du cache de l’āya 103 ; le numéro imprimé n’a pu être tranché e
+- [annot] « khamsa wa-thamānūna ghrāman » et « 4,25 » à la double convergence couche-image ; cohérence arithmétique : vingt fois 4,25 font 8
+- [annot] al-Muwaṭṭaʾ n° 662 — « et vers cet avis allèrent les quatre imāms et d’autres », membre porté par la couche inversée lettre par le
+- [annot] taux à la double convergence couche-image ; la préposition du membre d’échange est dégradée à la couche, sens porté
+- [annot] al-Muwaṭṭaʾ n° 660 — l’honorifique « que Dieu soit satisfait de lui et de son père » (ʿanhumā) est à la double convergence couche-
+- [annot] récit établi à la convergence couche-image ; le numéro du renvoi, lu « 658 » en zone dégradée de première lecture d’image, n’est p
+- [annot] al-Muwaṭṭaʾ n° 666 — numéro à la double convergence couche-image
+- [annot] terme imprimé lu « al-waqṣ » à la double convergence couche-image ; glose non restituée — rasm à trancher par micro-crop en passe 
+- [annot] al-Muwaṭṭaʾ n° 666 — numéro à la double convergence couche-image.
+- [dd] Seizième leçon du livre hadith-2es du portail des Habous — quinzième fascicule de la série « al-Ḥadīth min Muwaṭṭaʾ al-imām Mālik 
+- [dd] Le portail des Habous restant fermé (bannière de maintenance), la matière est portée par le miroir complet du manuel.
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [annot] libellé imprimé « lā-waṣf » porté tel qu’imprimé à la lecture 900 dpi — formulation attendue « bi-waṣf » écartée sans correction, 
+- [annot] sūrat at-Tawba — le numéro imprimé « 104 » fut tranché à 600 dpi sur les deux occurrences (pages 112 et 116) ; le texte imprimé co
+- [annot] al-Muwaṭṭaʾ n° 674 — isnād (إِسْنَاد) établi à la lecture d’image 300 dpi de la page 112 (ibn shihāb / saʿīd b. al-musayyab / abī 
+- [annot] al-Muwaṭṭaʾ n° 675 — matn établi par lectures d’image 300 dpi des pages 112-113 ; les membres imprimés « fa-qallamā mā ṭuliba bi-m
+- [annot] sic — imprimé “ baynatahu ” à la double convergence 300 dpi ; canonique “ banātahu ” (ses filles-esclaves) — écart déclaré sans co
+- [annot] al-Muwaṭṭaʾ n° 677 — numéro et matn à la convergence couche-image ; le nom « ad-dahab » porté au nominatif tel qu’imprimé (canoniq
+- [annot] al-Muwaṭṭaʾ n° 681 — numéro et matn à la convergence couche-image ; le verbe imprimé « talbanī » (deux passes concordantes) contre
+- [annot] glose lexicale imprimée : « le dāl (دَال) avec kasra, comme adh-dhub au sens de l’immolé, et avec fatha, selon leur expression ad-
+- [annot] imprimé « iqrāṣ » tranché à 600 dpi, contre une première lecture erronée « iqzāz »
+- [annot] le membre imprimé « mā dāma fī l-maʿdani thabattan » fut lu « thābitan » en lecture convergente — les deux formes partagent le mêm
+- [annot] al-Muwaṭṭaʾ n° 672 — numéro à la convergence couche-image ; clausule finale imprimée « fa-lahu mithl al-awwal badā fīhi z-zakātu k
+- [annot] sic, imprimé à la triple convergence 300/600/1 200 dpi, squelette ʿ-m-ch-r certain ; canonique al-ʿamchar — écart déclaré
+- [annot] al-Muwaṭṭaʾ n° 673 — numéro à la double convergence couche-image ; le membre d’ouverture « ḥawl » porté en continuation de la page
+- [annot] libellé imprimé porté de sens d’après la double lecture d’image, formulation s’approchant du canonique n° 675 — écart déclaré
+- [annot] imprimé “ kānat lī banāt akhīhā ” à la double convergence ; canonique “ bint akhī ” (le narrateur parle de sa propre nièce) — écar
+- [annot] al-Muwaṭṭaʾ n° 676 — numéro et matn à la convergence couche-image.
+- [annot] imprimé “ lā yantaqiʿu bihi l-lubs ” tranché à 1 200 dpi ; canonique “ lā yunqaʿu bihi l-lubs ” — écart verbal déclaré, jamais cor
+- [annot] al-Muwaṭṭaʾ n° 678 — matn tranché chiffre par chiffre à 1 200 dpi (« thibr » / « ḥaliyy min dhahab aw fiḍḍa »).
+- [annot] al-Muwaṭṭaʾ n° 679 — numéro à la convergence couche-image ; matn imprimé « laysa fī l-luʾluʾi wa-lā fī l-miski wa-lā l-ʿanbari zak
+- [annot] portion de l’āya imprimée rendue du cache 9 :103 — le membre de continuation “ et prie pour eux… ” n’est pas imprimé et ne fut jam
+- [annot] sūrat at-Tawba, numéro imprimé 104 — tranché à 600 dpi, texte vérifié égal au cache ḥafṣ 103 : décalage inversé déclaré.
+- [annot] al-Muwaṭṭaʾ n° 680 — numéro tranché à 600 dpi chiffre par chiffre (6-8-0), la couche étant absente sur la zone ; matn « ajirū fī a
+- [annot] verbe imprimé « yanfīhā » porté tel qu’imprimé à la lecture d’image ; canonique « yunfiquhā » — écart déclaré
+- [annot] al-Muwaṭṭaʾ n° 684 — numéro à la double convergence couche-image ; matn « lā baʾsa bi-t-tijārati fī amwāl al-yatāmā lahum, idā kān
+- [annot] sūrat aṣ-Ṣaḥīḥ d’al-Bukhārī, livre de la zakāt (زَكَاة), chapitre : ce qui est extrait de la mer — citation dʿIbn ʿAbbās et d’al-Ḥ
+- [dd] Dix-septième leçon du livre hadith-2es du portail des Habous — seizième fascicule de la série « al-Ḥadīth min Muwaṭṭaʾ al-imām Māl
+- [dd] Le portail des Habous restant fermé (bannière de maintenance), la matière est portée par le miroir complet du manuel.
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [annot] le membre imprimé “ wa-lā yujāwizu bihā ath-thulutha ” tranché à la lecture calibrée 900 dpi des deux occurrences (pages 118 et 12
+- [annot] al-Muwaṭṭaʾ n° 685 — numéro et matn à la convergence couche-image des pages 118-119 et 120.
+- [annot] al-Muwaṭṭaʾ n° 687 — numéro et matn à la double convergence couche-image des pages 119 et 121.
+- [annot] al-Muwaṭṭaʾ n° 688 — numéro et matn à la convergence couche-image de la page 119.
+- [annot] imprimé “ an naẓura man mirra bika ” à la lecture calibrée 900 dpi — canonique attendu “ an tanẓura man marra bika ”, deux écarts 
+- [annot] imprimé “ thulutha dīnārin ” — canonique attendu “ thalāthata danānīra ”, écart déclaré
+- [annot] membre final porté à la lecture calibrée 900 dpi ; le verbe imprimé à squelette ʿ-k-t-b non tranché mot à mot (“ uktab/akthib ”), 
+- [annot] al-Muwaṭṭaʾ n° 693 — numéro à la convergence couche-image de la page 119.
+- [annot] le membre de glose qui suit dans le manuel, après « ʿurifa bi-dhī an-nūrayn », n’est pas restituable mot à mot à la lecture calibr
+- [annot] squelette imprimé « ḍ-m-r » certain, vocalisation « ḍimār/ḍamār » non tranchée mot à mot, écart déclaré
+- [annot] nom imprimé « al-mudīr » à la double convergence couche-image, pages 123 et 124
+- [annot] le verbe imprimé à squelette « ḥ-ṣ-y/ḥ-ṣ-l » non tranché mot à mot — écart déclaré
+- [annot] vocalisation imprimée « mā qābala ad-dayn » portée sous réserve, écart déclaré
+- [annot] al-Muwaṭṭaʾ n° 690 — numéro et matn à la convergence couche-image de la page 121
+- [annot] point du dāl (دَال)/dhāl (ذَال) non tranché à la lecture calibrée — écart déclaré
+- [annot] qualificatif imprimé porté sous réserve — “ mutanawwiʿa ” pressenti, squelette non tranché mot à mot, écart déclaré
+- [annot] le verbe imprimé à squelette “ y-z-d ” porté sous réserve, écart déclaré
+- [annot] mot imprimé porté sous réserve, écart déclaré
+- [annot] imprimé « ʿanhumā » porté tel qu’imprimé, écart déclaré
+- [annot] al-Muwaṭṭaʾ n° 691 — numéro et matn à la convergence couche-image de la page 122.
+- [annot] al-Muwaṭṭaʾ n° 689 — numéro et matn à la convergence couche-image de la page 122
+- [annot] forme imprimée du commentaire “ an-unẓur ” à la lecture calibrée 900 dpi, contre la forme du texte “ an naẓura ” — doublet porté t
+- [annot] al-Muwaṭṭaʾ n° 695 — numéro et matn à la convergence couche-image de la page 123 ; la syntaxe imprimée « an ʿalayhā fīhā z-zakāt »
+- [annot] les trois rubriques imprimées « al-ḥawānīt, al-ḥarth, al-mann » portées à la lecture calibrée 900 dpi ; la shadda du mot « mann » 
+- [annot] le verbe imprimé à squelette « n-ṣ-b » porté sous réserve, écart déclaré
+- [annot] membre imprimé “ wa-lā yaḍaʿu li-ṣāḥibihi minhu chayʾan ” porté tel qu’imprimé à la lecture calibrée 900 dpi, écart déclaré
+- [annot] forme imprimée “ ar-rikāka ”, portée telle quelle dans le manuel à ses trois occurrences, jamais corrigée, écart déclaré
+- [annot] al-Muwaṭṭaʾ n° 696 — numéro à la convergence couche-image.
+- [annot] mot imprimé à squelette « w-f-r » non tranché mot à mot (« wufratihā/wufūrihā »), écart déclaré
+- [annot] mot final imprimé porté sous réserve, squelette non tranché, écart déclaré
+- [annot] al-Muwaṭṭaʾ n° 694 — numéro et matn à la convergence couche-image de la page 123.
+- [annot] le verbe imprimé “ baʿathahā/bāʾahā ” non tranché mot à mot, écart déclaré
+- [annot] adjectif imprimé porté sous réserve, écart déclaré
+- [annot] charḥ Ibn Nājī sur ar-Risāla (الرِّسَالَة) dʿIbn Abī (أَبِي) Zayd al-Qayrawānī, livre de la zakāt (زَكَاة), chapitre : la zakāt (ز
+- [dd] Dix-huitième leçon du livre hadith-2es du portail des Habous — dix-septième fascicule de la série « al-Ḥadīth min Muwaṭṭaʾ al-imām
+- [dd] Le portail des Habous restant fermé (bannière de maintenance), la matière est portée par le miroir complet du manuel.
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] L’homme est porté par nature (squelette imprimé « j-b-l » tranché à la lecture calibrée 900 dpi — vocalisation « jubila » pressent
+- [corps] Mālik (مَالِك) a dit: « Le cas de l’homme qui meurt sans avoir acquitté la zakāt (زَكَاة) de son bien: j’estime qu’elle est prélev
+- [annot] le membre imprimé porte “ lam yūdi zakātahu ” — squelette consonantique identique, vocalisation portée de sens, écart de micro-voc
+- [annot] imprimé sans le membre “ son bien ” du récit canonique — porté tel qu’imprimé, écart déclaré
+- [annot] al-Muwaṭṭaʾ n° 699 — isnād (إِسْنَاد) établi à la double convergence couche texte décodée + OCR arabe 300 dpi (ʿAbd Allāh (اللَّه)
+- [annot] voix passive convergente 300 dpi sur les deux occurrences, pages 125 et 129
+- [annot] al-Muwaṭṭaʾ n° 701 — numéro tranché à la couche brute puis vérifié à l’OCR, isnād (إِسْنَاد) (Ḥumayd b. Qays al-Makkī / Ṭāwūs al-Y
+- [annot] mot d’ouverture « al-farīḍa » tranché à 1 200 dpi contre la première lecture « al-qarīḍa » — une différence de point diacritique
+- [annot] le verbe de substitution de ce membre (akhīdha/aʿṭā) demeure partiellement illisible aux deux passes d’OCR — écart déclaré sans re
+- [annot] al-Muwaṭṭaʾ n° 710 — numéro à la convergence couche-image (710, la couche inversant à 017 au décodage), matn établi aux micro-reca
+- [annot] al-Muwaṭṭaʾ n° 711 — numéro à la convergence couche-image (711, la couche inversant à 117 au décodage) ; l’ouverture « innī arā an
+- [annot] glose imprimée portée de sens, micro-vocalisation déclarée non tranchée
+- [annot] membre “ fa-dūnahā ” porté à la double passe 900/1 200 dpi, lecture la plus vraisemblable du bruité “ fa-dūtahā ” de la couche — é
+- [annot] le livre porte ici “ ibn makhāḍ ” au masculin, contre l’ibnat du barème b de l’analyse : écart interne de l’imprimé, porté tel que
+- [annot] al-Muwaṭṭaʾ n° 700 — numéro tranché à la couche brute sur les trois occurrences de la leçon, la couche inversant à 007 au décodage
+- [annot] al-Muwaṭṭaʾ n° 705 — numéro tranché à la couche brute, matn à la double convergence OCR 300 dpi + couche décodée.
+- [annot] complément “ mina d-ḍāʾ ” établi à la convergence OCR 300 dpi, la couche décodée le portant tronqué — écart de couche déclaré
+- [annot] al-Muwaṭṭaʾ n° 704 — numéro tranché à la couche brute, matn à la convergence.
+- [annot] imprimé “ wa-lā ” — parallélisme avec le n° 705 qui porte “ wa-lam ” : écart interne déclaré, porté tel qu’imprimé
+- [annot] complément “ ṣadaqatahumā/ṣadaqatahā ” porté de sens à la convergence, désinence déclarée non tranchée
+- [annot] al-Muwaṭṭaʾ n° 706 — numéro tranché à la couche brute, matn à la convergence.
+- [annot] al-Muwaṭṭaʾ n° 655 — numéro tranché à la couche brute, zone cohérente du livre de la zakāt (زَكَاة) ; hadith mālikien fameux du se
+- [annot] clausule convergente 300 dpi, portée telle quelle
+- [annot] isnād (إِسْنَاد) d’ouverture tranché à 900 dpi
+- [annot] lecture “ aʿṭā ” tranchée à 900 dpi contre le bruit “ aghṭā ” de la couche
+- [annot] membre de transition établi au micro-recadrage 900 dpi
+- [dd] Dix-neuvième leçon du livre hadith-2es du portail des Habous — dix-huitième fascicule de la série « al-Ḥadīth min Muwaṭṭaʾ al-imām
+- [dd] Le bandeau d’ouverture de la page 125 est un encadré graphique non restitué par la couche texte du dépôt (comme aux leçons 16 et 1
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [annot] al-Muwaṭṭaʾ n° 720 — numéro à la couche brute vérifié à l’OCR 300 dpi ; le mot « rakāt » de la couche décodée, lu « zakāt (زَكَاة)
+- [annot] l’imprimé ouvrant par un double « qāla : wa-qāla Mālik (مَالِك) », redondance portée telle quelle et lissée ici en une seule formu
+- [annot] al-Muwaṭṭaʾ n° 713 — numéro à la couche brute vérifié à l’OCR.
+- [annot] l’imprimé porte ici “ bi-ghanam ”, la reprise de l’analyse en page 137 portant “ bi-ʿatam ” — chaque occurrence rendue comme impri
+- [annot] maturūʾūn — le verbe “ mā aʿṭā ” tranché à 2 400 dpi sur trois passes concordantes, contre la couche décodée “ mā aghaṭṭā ” — écar
+- [annot] al-Muwaṭṭaʾ n° 718 — numéro à la couche brute vérifié à l’OCR.
+- [annot] chaîne lue en entier au micro-recadrage 2 400 dpi
+- [annot] “ nāʾukhudhuhā ” tranché à la couche 1 200 dpi contre “ tāʾukhudhuhā ” — désinence déclarée
+- [annot] “ fahla l-ʿatam ” porté ici de la couche, la passe OCR lisant aussi “ ghanam ” — écart déclaré, le terme “ al-ʿatam ” étant celui 
+- [annot] “ ghidāʾ al-ghanam ” tranché au micro-recadrage 2 400 dpi de la page 136 et à la glose, contre la lecture dégradée “ ghutm ” de la
+- [annot] “ ḥīna tanju ” tranché à la passe 300 dpi de qualité supérieure contre les lectures dégradées “ tantakh/tankh ” — écart déclaré
+- [annot] al-Muwaṭṭaʾ n° 715 — numéro à la couche brute vérifié à l’OCR.
+- [annot] la suite de la glose imprimée « iʾdilū ʿan dhawāt adh-dhurr fa-ʾinna nufūsahum lā taṭību bihā » portée à trois passes OCR concorda
+- [annot] al-Muwaṭṭaʾ n° 712 — numéro à la couche brute vérifié à l’OCR.
+- [annot] formule imprimée telle quelle — écart déclaré
+- [annot] al-Muwaṭṭaʾ n° 712 — vérifié à l’OCR.
+- [annot] al-Muwaṭṭaʾ n° 712 — vérifié à l’OCR.
+- [annot] al-Muwaṭṭaʾ n° 713 — référence de rappel imprimée sous numéro, vérifiée à l’OCR
+- [annot] al-Muwaṭṭaʾ n° 712 — vérifié à l’OCR.
+- [annot] verbe “ yatarādāni ” porté à la double convergence OCR, décliné aussi “ yatarāḍāni ” — micro-écart déclaré
+- [annot] al-Muwaṭṭaʾ n° 712 — vérifié à l’OCR.
+- [annot] al-Muwaṭṭaʾ n° 714 — numéro à la couche brute vérifié à l’OCR.
+- [annot] al-Muwaṭṭaʾ n° 714 — vérifié à l’OCR.
+- [annot] “ ʿaẓallahumā/aṣābahumā al-muṣaddiq ” porté de la couche décodée contre la lecture dégradée de l’OCR — micro-écart déclaré ; “ miʾ
+- [annot] al-Muwaṭṭaʾ n° 714 — vérifié à l’OCR.
+- [annot] clause d’ouverture portée de sens, l’imprimé étant contracté — écart déclaré
+- [annot] formule « wa-li-rabbihā ʿan yaʾtiya bi-l-wasaṭ » portée de sens à la triple convergence OCR — micro-écart déclaré
+- [annot] l’imprimé porte “ li-rabbi l-māl ”, lu aussi “ li-ṣāḥibi l-māl ” — micro-écart déclaré
+- [annot] verbe “ yuʾaddī/yuqūdu ” resté à la double lecture OCR — micro-écart déclaré
+- [annot] al-Muwaṭṭaʾ n° 719 — numéro à la couche brute vérifié à l’OCR.
+- [dd] Vingtième leçon du livre hadith-2es du portail des Habous — dix-neuvième fascicule de la série « al-Ḥadīth min Muwaṭṭaʾ al-imām Mā
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [annot] le verbe d’ouverture imprimé à squelette « t-r-t-t-b/t-r-b-b » non tranché mot à mot à la lecture 300 dpi, écart déclaré
+- [annot] al-Muwaṭṭaʾ n° 728 — numéro et matn à la convergence couche-image des pages 139 et 142
+- [annot] liaison imprimée dense à la lecture composite 600 dpi : “ wa-kullu dhālika al-ḥanṭatu kulluhā ” portée telle qu’imprimée, écart dé
+- [annot] mot imprimé translittéré tel quel, cohérent avec la blanche qui suit ; jamais identifié au-delà, écart déclaré
+- [annot] al-Muwaṭṭaʾ n° 745 — numéro et matn à la convergence couche-image des pages 139-140.
+- [annot] mot imprimé “ an-niṭʿ ” porté tel qu’imprimé à la lecture composite 600 dpi, écart déclaré
+- [annot] al-Muwaṭṭaʾ n° 747 — numéro et matn à la convergence couche-image de la page 140.
+- [annot] séquence d’isnād (إِسْنَاد) intermédiaire imprimée « an-nuqqati ʿaddatan » partiellement illisible et portée telle quelle à la lec
+- [annot] mot imprimé porté tel quel, écart déclaré
+- [annot] al-Muwaṭṭaʾ n° 727 — numéro et matn à la convergence couche-image de la page 140.
+- [annot] mot interrogé imprimé non tranché mot à mot : la couche image donne « az-Zuhrī », le contexte du cours porte « az-zabīb » — les de
+- [annot] al-Muwaṭṭaʾ n° 733 — numéro lu à l’image composite 600 dpi de la page 140.
+- [annot] al-Muwaṭṭaʾ n° 734 — numéro et matn à la convergence couche-image des pages 140 et 144, deux occurrences de même numéro.
+- [annot] membre imprimé “ bimanzilati n-nakhli ” tranché à la lecture composite 600 dpi — une première lecture basse résolution “ at-taḥlīl
+- [annot] al-Muwaṭṭaʾ n° 735 — numéro et matn à la convergence couche-image de la page 140.
+- [annot] al-Muwaṭṭaʾ n° 746 — numéro et matn à la convergence couche-image de la page 140.
+- [annot] les deux dates imprimées lues à l’image 300 dpi de la page 140
+- [annot] date imprimée lue à l’image 300 dpi de la page 141
+- [annot] les deux dates imprimées lues à l’image 300 dpi de la page 141
+- [annot] le membre intermédiaire imprimé « bi-ʿawqa(t) » non restituable mot à mot à la lecture 300 dpi, écart déclaré ; le sens d’ensemble
+- [annot] graphies imprimées possibles « al-ḥajr/al-ḥarz/al-ḥazr » non tranchées mot à mot à la lecture composite 600 dpi, les trois lecture
+- [annot] graphie initiale imprimée “ yu-takharruhā/yunkharruhā ” non tranchée mot à mot à la lecture composite 600 dpi, écart déclaré
+- [annot] “ wa-l-ʿuyūn ” tranché à la lecture composite 600 dpi — une première lecture basse résolution “ al-qayyūn ” écartée
+- [annot] al-Muwaṭṭaʾ n° 736 — numéro et matn à la convergence couche-image de la page 142.
+- [annot] membre imprimé “ min an-nāh( ?) ” illisible précisément à la lecture composite 600 dpi, écart déclaré
+- [annot] tournure imprimée obscure « fa-yuʾadu l-jayyidu wa-r-radīʾ » portée avec réserve, écart déclaré
+- [annot] membres d’ouverture imprimés « b-y-b-s/b-y-w-ch » non tranchés mot à mot à la lecture 300 dpi, écart déclaré
+- [annot] al-Muwaṭṭaʾ n° 739 — numéro et matn à la convergence couche-image de la page 142.
+- [annot] imprimé “ ad-dukhu ” — le nān final du mot probable non restituable à l’image composite, écart déclaré
+- [annot] forme imprimée non identifiée, portée telle quelle dans le manuel, jamais corrigée, écart déclaré
+- [annot] al-Muwaṭṭaʾ n° 737 — numéro et matn à la convergence couche-image de la page 142.
+- [annot] passage dense porté avec réserves : les membres imprimés “ ḥīna yadhbū ṣalāḥahu wa-yjallu bayʿahu ” et “ yuʾkalu ruṭaban wa-ʿanaba
+- [annot] al-Muwaṭṭaʾ n° 729 — numéro et matn à la convergence couche-image de la page 143.
+- [annot] expression d’ouverture imprimée « y-s-w-q/y-s-w-gh daʾfuhu fī l-ḥadīth » partiellement illisible à la lecture composite 600 dpi, é
+- [annot] sūrat al-Anʿām, āya imprimée n° 142 = āya canonique et du cache n° 141, tranchée par le texte — la clôture « wa-ātū ḥaqqahū yauma 
+- [annot] passage dense porté tel qu’imprimé : les membres “ arwāchan( ?) ” et “ bi-ḍaʾa naḍji l-machmari ” ne sont pas restituables mot à m
+- [annot] mot imprimé « al-qaṛẓ/al-qaraʾ » non tranché mot à mot à la lecture composite 600 dpi, écart déclaré
+- [annot] al-Muwaṭṭaʾ n° 743 — numéro et matn à la convergence couche-image de la page 144.
+- [annot] passage d’ouverture imprimé « fī ghayri riwāya (رِوَايَة)... y-j-n-y fī-hā halāk » non restituable mot à mot à la lecture composit
+- [annot] membre de transition imprimé « fawrahu wa-rattathu » dont la fin n’est pas restituable sûrement, écart déclaré
+- [annot] charḥ az-Zarqānī (الزَّرْقَانِيّ) sur al-Muwaṭṭaʾ, livre de la zakāt (زَكَاة), chapitre : la zakāt (زَكَاة) des grains et de l’oli
+- [annot] mot imprimé porté tel quel à la lecture 300 dpi, jamais deviné, écart déclaré
+- [dd] Vingt-et-unième leçon du livre hadith-2es du portail des Habous — vingtième fascicule de la série « al-Ḥadīth min Muwaṭṭaʾ al-imām
+- [dd] Le portail des Habous restant fermé (bannière de maintenance), la matière est portée par le miroir complet du manuel.
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [annot] bandeau non restituable mot à mot : l’entête n’est pas portée par la couche texte du manuel et l’API de vision est restée saturée 
+- [annot] objectif imprimé porté tel qu’imprimé à la triple convergence couche-texte et couches OCR — l’achat visé est celui que fait le ric
+- [annot] membre imprimé remonté par fragments des couches d’extraction (“ … est prise de leurs riches, et elle est rendue à… ”), l’ordre re
+- [annot] membre final du tamhīd (تَمْهِيد) restitué par fragments des couches (« aw ṣāra… » + « postes de ceux qui ont droit à elle ») — éc
+- [annot] al-Muwaṭṭaʾ n° 752 — numéro et matn à la triple convergence couche-texte et couches OCR de la page 147.
+- [annot] ouverture imprimée “ lā taḥillu aṣ-ṣadaqa illā ; inna la-khamsa ”, portée telle qu’imprimée à la double couche OCR — écart déclaré
+- [annot] l’ordre des espèces porté par la couche texte ; la seconde espèce restituée “ tamr ” par convergence des couches, la couche tesser
+- [annot] vocalisation imprimée “ fāʾida/fāʾa ” non tranchée mot à mot — écart déclaré
+- [annot] forme imprimée “ an lā yāʾukhadh/yāʾukhudh… ṣadaqa ”, portée telle qu’imprimée — écart déclaré
+- [annot] forme imprimée “ qism aṣ-ṣadaqāt / qisma ” portée telle qu’imprimée — écart déclaré
+- [annot] une glose marginale éventuelle de ce mot, repérée par les cadrages du prédécesseur, n’est pas restituable mot à mot — écart déclar
+- [annot] Coran, sourate 9 (at-Tawba), āya 60 — citation imprimée tronquée, le membre « farīḍatan mina llāhi » n’étant pas porté par le manu
+- [annot] membre imprimé “ wa-lā li-dhī mirratin sawāʾ ”, porté tel qu’imprimé à la convergence couche-texte et couches OCR — le canonique a
+- [annot] Sunan Abī (أَبِي) Dāwūd (دَاوُدُ) — le numéro du hadith n’est pas imprimé dans le fascicule, écart déclaré.
+- [dd] Vingt-deuxième leçon du livre hadith-2es du portail des Habous — vingt-et-unième fascicule de la série « al-Ḥadīth min Muwaṭṭaʾ al
+- [dd] Le portail des Habous restant fermé (bannière de maintenance), la matière est portée par le miroir complet du manuel.
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] al-qunya — membre imprimé du commentaire (page 148), « destinés à la qunya », porté tel qu’imprimé à la convergence couche-texte e
+- [annot] imprimé « mā samiʿa », désinence portée de sens — écart de micro-vocalisation déclaré
+- [annot] verbe “ yaḍmanu ” tranché à la double convergence OCR 300 dpi sur ses deux occurrences, pages 152 et 155, contre une lecture dégra
+- [annot] al-Muwaṭṭaʾ n° 773 — numéro tranché à la couche brute calibrée, zone cohérente du livre de la Zakāt (زَكَاة) (773-784), vérifié à 
+- [annot] al-Muwaṭṭaʾ n° 775 — numéro à la couche brute vérifié à l’OCR.
+- [annot] al-Muwaṭṭaʾ n° 776 — numéro à la couche brute vérifié à l’OCR ; c’est le récit déjà porté par le tamhīd (تَمْهِيد), ici avec chaîn
+- [annot] désinence du passif portée de sens à la convergence, écart déclaré
+- [annot] lecture “ bi-yawmayni ʾaw thalātin ” à la convergence OCR, le pluriel de thalātha étant porté de sens — micro-écart déclaré
+- [annot] al-Muwaṭṭaʾ n° 780 — numéro à la couche brute vérifié à l’OCR.
+- [annot] citation imprimée interrompue à cet endroit — le membre de continuation ne figure ni dans la couche texte ni à l’image aux trois p
+- [annot] membre “ wa-ṭuʾmatan li-l-masākīn ” tranché au micro-recadrage 1 200 dpi, resté bruité aux passes 300 et 900 dpi
+- [annot] al-Muwaṭṭaʾ n° 783 — numéro à la couche brute vérifié à l’OCR.
+- [annot] mot imprimé “ bi-ṣāʾ/bi-ḍāʾ ” — le ṣād étant porté par cohérence avec les cinq occurrences du ṣāʾ dans le même récit, la passe 300
+- [annot] al-Muwaṭṭaʾ n° 777 — numéro à la couche brute vérifié à l’OCR.
+- [annot] lecture “ yaghdū ” tranchée au micro-recadrage 900 dpi contre le “ yaʾdū ” de la couche décodée — une différence de point diacriti
+- [annot] al-Muwaṭṭaʾ n° 781 — numéro à la couche brute vérifié à l’OCR.
+- [dd] Vingt-troisième leçon du livre hadith-2es du portail des Habous — vingt-deuxième fascicule de la série « al-Ḥadīth min Muwaṭṭaʾ al
+- [dd] Le bandeau d’ouverture de la page 152 est un encadré graphique non restitué par la couche texte du dépôt (comme aux leçons antérie
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [annot] az-Zumar — le marqueur imprimé porte « 11 » ; rendu du cache canonique 39 :10 dont la citation est le fragment final, le décalage 
+- [annot] al-Muwaṭṭaʾ n° 784 — numéro à la couche brute vérifié à l’OCR et au recadrage ; le récit fut déjà porté en bornage R567.
+- [annot] al-Muwaṭṭaʾ n° 793 — numéro à la couche brute vérifié à l’OCR.
+- [annot] al-Muwaṭṭaʾ n° 796 — numéro à la couche brute vérifié à l’OCR et au recadrage 600 dpi ; le membre de la réplique « tu n’es pas com
+- [annot] al-Muwaṭṭaʾ n° 791 — numéro à la couche brute vérifié à l’OCR et au recadrage ; le maillon « d’après ʿUmar » porté tel qu’imprimé.
+- [annot] Maryam — le marqueur imprimé porte « 25 » ; rendu du cache canonique 19 :26 dont la citation est un fragment, décalage warch tranc
+- [annot] Sunan ad-Dāraquṭnī — source imprimée telle quelle, hors Muwaṭṭaʾ ; la tournure imprimée de la réponse portée telle quelle, micro-é
+- [annot] al-Muwaṭṭaʾ n° 785 — numéro à la couche brute vérifié à l’OCR.
+- [annot] al-Muwaṭṭaʾ n° 786 — numéro à la couche brute vérifié à l’OCR et au recadrage 600 dpi contre la lecture « 756 » de la passe OCR br
+- [annot] al-Muwaṭṭaʾ n° 787 — numéro à la couche brute vérifié à l’OCR ; le membre intermédiaire imprimé « ḥattā ʿachtā » partiellement déc
+- [annot] verbe imprimé tranché « kaffāra » par la matière de la suite, la lecture OCR portant « kaff/kar » — écart déclaré
+- [annot] al-Muwaṭṭaʾ n° 789 — numéro à la couche brute vérifié à l’OCR.
+- [annot] al-Muwaṭṭaʾ n° 794 — numéro à la couche brute vérifié à l’OCR ; reprise du récit du deuxième texte, n° 793, dans la section d’anal
+- [annot] al-Muwaṭṭaʾ n° 799 — numéro à la couche brute vérifié à l’OCR et au recadrage 600 dpi.
+- [annot] al-Muwaṭṭaʾ n° 790 — numéro à la couche brute vérifié à l’OCR ; les membres du récit « thubūt hilāl Ramaḍān qad rūiya qabla ʿan ya
+- [annot] item porté à la couche brute seule, l’OCR 300 dpi n’ayant pas rendu la ligne — écart de lecture déclaré
+- [dd] Vingt-quatrième leçon du livre hadith-2es du portail des Habous — vingt-quatrième fascicule de la série « al-Ḥadīth min Muwaṭṭaʾ a
+- [dd] Le bandeau d’ouverture de la page 158 est un encadré graphique non restitué par la couche texte du dépôt ni par l’OCR local (comme
+- [corps] Celui qui se réveille en état d’impureté majeure tandis quʾil désire jeûner: il se lave et jeûne — selon Sa parole ﷺ à l’homme qui
+- [annot] al-Muwaṭṭaʾ n° 805 — numéro tranché à l’image contre la lecture OCR « 305 » ; un mot de couche appendu après « Rasūli llāhi ﷺ », l
+- [annot] al-Muwaṭṭaʾ n° 800 — chaîne « Zayd b. Aslam, de ʿAṭāʾ b. Yasār » lue à l’image à deux reprises ; la fin du récit est portée par la
+- [annot] al-Muwaṭṭaʾ n° 812 — hadith déchiffré en intégralité à la passe d’image 432 dpi, chaîne comprise, porté tel qu’imprimé, jamais cor
+- [annot] al-Muwaṭṭaʾ n° 815 — numéro lu à la bande 600 dpi et à la couche.
+- [annot] Année lue au recadrage de la zone de biographie, page 166.
+- [annot] membre final de la question porté à la couche dégradée, sens retenu.
+- [annot] al-Muwaṭṭaʾ n° 801 — numéro tranché contre la couche inversée « 108 ».
+- [annot] al-Muwaṭṭaʾ n° 809 — numéro tranché contre la couche inversée « 908 ».
+- [annot] al-Muwaṭṭaʾ n° 811 — numéro lu à la couche, à l’OCR et à l’image.
+- [annot] al-Baqara (الْبَقَرَة) — le marqueur imprimé porte « 183 » ; rendu du cache canonique 2 :184 dont la citation est le fragment fina
+- [annot] Ṣaḥīḥ Muslim — source imprimée telle quelle, hors Muwaṭṭaʾ ; le second membre « et ils estimaient… la faiblesse… » est porté par l
+- [annot] al-Muwaṭṭaʾ n° 816 — première des deux sentences du même rapport Mālik (مَالِك), crochet lu à la bande 600 dpi et au recadrage, la
+- [annot] al-Baqara (الْبَقَرَة) — le marqueur imprimé porte « 184 » ; rendu du cache canonique 2 :184 dont la citation est le fragment médi
+- [annot] al-Muwaṭṭaʾ n° 816 — seconde sentence du même rapport, crochet lu à la bande 600 dpi, à l’OCR et à l’image convergents ; le membre
+- [annot] al-Muwaṭṭaʾ n° 817 — numéro lu à l’image et à l’OCR, la couche portant une forme tronquée « 7 ».
+- [annot] al-Muwaṭṭaʾ n° 829 — numéro tranché contre la couche inversée « 928 », confirmé à l’image 864 dpi et au recadrage 1 440 dpi.
+- [dd] Vingt-cinquième leçon du livre hadith-2es du portail des Habous — vingt-cinquième fascicule de la série « al-Ḥadīth min Muwaṭṭaʾ a
+- [dd] Les bornes de la leçon sont établies par quadruple preuve de contenu: page 164 = évaluation et préparation de la leçon 23, page 16
+- [dd] Le bandeau graphique d’ouverture de la page 165 demeure non restitué par la couche texte du dépôt, comme aux leçons antérieures.
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [annot] al-Muwaṭṭaʾ n° 818 — numéro à la couche brute vérifié à l’OCR et aux recadrages 900 et 1 200 dpi ; le récit s’ouvre en pied de pag
+- [annot] al-Muwaṭṭaʾ n° 821 — numéro vérifié à l’image 1 200 dpi ; le membre « thumma taraka dhālika baʿd » porté d’après la relecture d’im
+- [annot] al-Muwaṭṭaʾ n° 826 — numéro à l’image 1 000 dpi ; le membre « wa-lam yuktab » tranché à l’image 1 000 dpi contre « wa-l-yuktab » d
+- [annot] notice imprimée p.172 ; le nom de la sœur « Umm Ḥabība » partiellement déchiffré à l’OCR et porté par convergence des passes, écar
+- [annot] al-Muwaṭṭaʾ n° 819 — numéro à la couche brute lu « 819 », vérifié à l’image 1 200 dpi ; voir l’apparat sur le double crochet « 819
+- [annot] al-Muwaṭṭaʾ n° 819 — le second crochet rouge imprimé p.174 porte pareillement « 819 », lu à l’image 1 200 dpi et porté tel qu’impr
+- [annot] al-Muwaṭṭaʾ n° 822 — numéro lu « 822 » à la couche brute, tranché à l’image 900 dpi contre « 322 » de la première passe OCR
+- [annot] al-Muwaṭṭaʾ n° 825 — numéro vérifié à l’image 1 200 dpi ; « Quraych » tranché à 2 400 dpi contre « qarīn » de l’OCR brute
+- [annot] al-Muwaṭṭaʾ n° 824 — numéro vérifié à l’image 900 dpi
+- [dd] Vingt-sixième leçon du livre hadith-2es du portail des Habous — vingt-sixième fascicule de la série « al-Ḥadīth min Muwaṭṭaʾ al-im
+- [dd] Le bandeau d’ouverture de la page 171 est un encadré graphique non restitué par la couche texte du dépôt ni par l’OCR local (comme
+- [corps] Mālik (مَالِك) dit: « la saignée n’est pas réprochée au jeûneur, sinon par crainte quʾil ne faiblisse; sans cela je ne la réprouve
+- [annot] Ṣaḥīḥ Muslim, livre du Jeûne, chapitre de l’interdiction de jeûner le jour de la Rupture et le jour du Sacrifice — citation hors M
+- [annot] al-Muwaṭṭaʾ n° 828 — numéro lu à la couche, au recadrage 1 200 dpi et à l’OCR convergents.
+- [annot] al-Muwaṭṭaʾ n° 830 — numéro tranché contre la couche inversée « 038 », confirmé à l’image et à l’OCR ; la réplique des compagnons 
+- [annot] al-Baqara (الْبَقَرَة) — le marqueur imprimé porte “ 183 ” ; rendu du cache canonique 2 :184 dont la citation est le fragment médi
+- [annot] al-Muwaṭṭaʾ n° 835 — numéro tranché contre la couche inversée « 538 », confirmé à l’image et à l’OCR.
+- [annot] vers porté tel qu’imprimé ; la graphie « tuchghiluhā/tuchʾalhā » n’est pas convergente entre couche et image, portée par la lectur
+- [annot] al-Muwaṭṭaʾ n° 832 — numéro tranché contre la couche inversée « 238 » et contre la lecture OCR dégradée « 8 :2 », confirmé au reca
+- [annot] an-Nisāʾ — le marqueur imprimé porte « 91 » ; rendu du cache canonique 4 :92 dont la citation est le fragment d’ouverture, décalag
+- [annot] al-Mujādala (الْمُجَادَلَةُ) — le marqueur imprimé porte « 4 » ; rendu du cache canonique 58 :4 dont la citation est le fragment c
+- [annot] al-Muwaṭṭaʾ n° 834 — numéro tranché contre la couche inversée « 438 », confirmé à l’image et à l’OCR.
+- [annot] al-Muwaṭṭaʾ n° 836 — numéro tranché contre la couche inversée « 638 », confirmé à l’image et à l’OCR.
+- [annot] al-Māʾida — le marqueur imprimé porte « 1 » ; rendu du cache canonique 5 :1 dont la citation est le fragment d’ouverture, tranché 
+- [annot] reprise de la fatwa du troisième texte (n° 835) ; la phrase finale imprimée, contenant « la maladie qui rend la rupture permise » 
+- [annot] al-Muwaṭṭaʾ n° 839 — numéro tranché contre la couche inversée « 938 », confirmé à l’image et à l’OCR.
+- [dd] Vingt-septième leçon du livre hadith-2es du portail des Habous — vingt-septième fascicule de la série « al-Ḥadīth min Muwaṭṭaʾ al-
+- [corps] Saʿīd b. al-Musayyib: le fascicule porte ici une notice très courte dont la graphie, dégradée au bas de la page 178, n’a pu être a
+- [annot] al-Muwaṭṭaʾ n° 856 — numéro tranché au recadrage 2 400 dpi et à l’OCR convergents.
+- [annot] al-Baqara (الْبَقَرَة) — le marqueur imprimé porte « 183 » ; rendu du cache canonique 2 :184, décalage warch documenté depuis R511
+- [annot] rapport sans crochet dans le fascicule — porté tel qu’imprimé ; la graphie « wa-ghābati ch-chamsu » portée par la lecture d’image 
+- [annot] al-Muwaṭṭaʾ n° 840 — crochet imprimé tranché au recadrage 2 400 dpi sur le sharḥ (شَرْح) de Zayd b. Aslam qui clôt le rapport d’ʿU
+- [annot] al-Muwaṭṭaʾ n° 851 — numéro tranché à l’image et à l’OCR convergents.
+- [annot] al-Muwaṭṭaʾ n° 854 — numéro tranché au recadrage 2 400 dpi et à l’OCR convergents.
+- [annot] al-Muwaṭṭaʾ n° 855 — numéro tranché à l’image et à l’OCR convergents ; la graphie « muddan yamuddu Rasūli llāhi ﷺ » portée telle q
+- [annot] al-Muwaṭṭaʾ n° 846 — le membre imprimé « an ʿalayhi qaḍāʾu yawmin makānah » porté tel qu’imprimé, écart déclaré
+- [annot] al-Baqara (الْبَقَرَة) — le marqueur imprimé porte « 184 » ; le fragment imprimé splicé relève, au texte, du même verset du cache 
+- [annot] al-Muwaṭṭaʾ n° 844 — numéro tranché à l’image et à l’OCR convergents.
+- [annot] al-Muwaṭṭaʾ n° 843 — numéro tranché à l’image et à l’OCR convergents.
+- [annot] al-Ḥajj — le marqueur imprimé porte « 28 » (tranché au recadrage 2 400 dpi) ; le libellé imprimé de la citation ne correspond à au
+- [annot] al-Muwaṭṭaʾ n° 861 — citation tranchée aux recadrages 1 200 dpi de l’ouverture et de la clôture.
+- [annot] al-Muwaṭṭaʾ n° 855 — la variante imprimée p.189 « in dhā kāna qawiyyan ʿalayhi » consignée telle quelle, écart déclaré
+- [annot] al-Muwaṭṭaʾ n° 856 — la graphie « yamuddu n-Nabiyya ﷺ » portée telle qu’imprimée, écart déclaré
+- [annot] al-Baqara (الْبَقَرَة) — marqueur imprimé « 183 », rendu du cache 2 :184, même écart de libellé warch consigné au tamhīd (تَمْهِيد
+- [annot] qu’imprime le fascicule au membre d’ouverture — la graphie “ qadam/falam ” du membre non convergente entre la couche et l’image, p
+- [annot] al-Muwaṭṭaʾ n° 858 — numéro tranché à l’image 900 dpi et à l’OCR convergents.
+- [annot] al-Baqara (الْبَقَرَة) — le marqueur imprimé porte “ 186 ” ; rendu du cache canonique 2 :187 dont la citation est le fragment exac
+- [annot] al-Baqara (الْبَقَرَة) — le marqueur imprimé porte “ 195 ” (tranché au recadrage 2 400 dpi) ; le fragment relève, au texte, du cac
+- [annot] al-Muwaṭṭaʾ n° 853 — numéro tranché au recadrage 2 400 dpi et à l’OCR convergents.
+- [dd] Vingt-huitième leçon du livre hadith-2es du portail des Habous — vingt-huitième fascicule de la série « al-Ḥadīth min Muwaṭṭaʾ al-
+- [corps] Il servit le Prophète ﷺ dix années, et celui-ci pria pour lui en disant: « Ô Dieu, multiplie ses biens et ses enfants, et fais-le 
+- [annot] al-Muwaṭṭaʾ n° 862 — numéro tranché à l’image 300 dpi et à la couche texte convergents.
+- [annot] al-Muwaṭṭaʾ n° 864 — numéro tranché au recadrage 900 dpi et à la couche texte convergents.
+- [annot] al-Muwaṭṭaʾ n° 887 — numéro tranché au recadrage 900 dpi et à la couche texte convergents.
+- [annot] al-Muwaṭṭaʾ n° 887 — numéro tranché au recadrage 900 dpi et à la couche texte convergents ; le crochet « 887 » se répète ici pour 
+- [annot] al-Muwaṭṭaʾ n° 865 — numéro tranché à l’image 300 dpi et à la couche texte convergents, la couche portant un « 65 » tronqué.
+- [annot] al-Muwaṭṭaʾ n° 863 — numéro tranché au recadrage 900 dpi et à la couche texte convergents.
+- [annot] al-Muwaṭṭaʾ n° 866 — numéro tranché au composite 900 dpi et à la couche texte convergents.
+- [dd] Vingt-neuvième leçon du livre hadith-2es du portail des Habous — vingt-neuvième fascicule de la série « al-Ḥadīth min Muwaṭṭaʾ al-
+- [dd] Les bornes de la leçon sont établies par quadruple preuve de contenu: page 191 = clôture de la leçon 27 (taʿlīq 853, exploitation 
+- [dd] Bornes conformes à la carte hadith2-map.py (« leçon 28 — slot pdf-29 — p.192-198 ») et au tail R572 du worklog (priorité pdf-29, p
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [dd] Première annexe du livre hadith-2es du portail des Habous — fascicule de clôture de la série « al-Ḥadīth min Muwaṭṭaʾ al-imām Māli
+- [dd] L’annexe imprimée porte la bannière « fihrist al-aʾlām (لَام) al-mutarajjim lahum » — l’index des figures pour lesquelles une trad
+- [dd] Les bornes de la livraison sont établies par quadruple preuve de contenu: page 198 = page de clôture BLANCHE de la leçon 28 (couch
+- [dd] ÉCART DE BORNES DÉCLARÉ ET CORRIGÉ PAR SONDAGE D’EN-TÊTE: la carte hadith2-map.py et le tail R573 portaient l’annexe 29 sur « p.19
+- [dd] Seconde annexe du livre hadith-2es du portail des Habous — fascicule de clôture de la série « al-Ḥadīth min Muwaṭṭaʾ al-imām Mālik
+- [dd] Les bornes de la livraison sont établies par quadruple preuve de contenu: page 200 = clôture de la table des figures de l’annexe 2
+- [dd] ÉCART DE BORNES DÉCLARÉ ET CORRIGÉ PAR SONDAGE D’EN-TÊTE (suite de R574): la carte hadith2-map.py et le tail R573 portaient l’anne
+- [corps] La liste s’ouvre, avant toute entrée numérotée, sur l’édition coranique dont le manuel tire ses citations: le Coran généreux (al-Q
+- [corps] Cette ligne d’ouverture confirme, au sein même du fascicule, la doctrine de traduction du corpus (R511): les versets imprimés du m
+- [corps] Naṣb ar-Rāya li-ʿaḥādīth (أَحَادِيث) al-Hidāya avec sa ḥāchiya « Baqiyyat al-ʿalmaʿī fī takhrīj az-Zaylaʿī » (mot «al-ʿalmaʿī» non
+- [corps] Les rangées 1 à 5 relèvent du paratexte pédagogique (introduction, éclairages méthodologiques, mode d’emploi du livre, capacités d
+
+## hadith-3es — 546 action(s)
+- [annot] sourate Āl ʿImrān, verset 97 — rendu du cache coranique du corpus, sourate 3, verset 97
+- [dd] Première leçon du livre d’al-Ḥadīth de troisième année de l’enseignement collégial traditionnel (enseignement d’origine, série « &
+- [dd] La bannière calligraphique « &nbsp;ad-dars 1&nbsp;: ghusl al-muḥrim li-l-ḥajj&nbsp; » avec badge circulaire bleu « &nbsp;ad-dars /
+- [dd] Couches de production&nbsp;: couche texte PyMuPDF (tr-tmp/hadith3-l1-raw.txt, 9200 caractères, lignes miroir inversées mot à mot —
+- [dd] Les NUMÉROS de hadiths imprimés, que la couche texte porte INVERSÉS EN MIROIR (« &nbsp;109&nbsp; » pour 901, « &nbsp;309&nbsp; » p
+- [dd] Le renvoi coranique « &nbsp;sūrat Āl ʿImrān āya&nbsp;: 97&nbsp; » (couche texte « &nbsp;79&nbsp; » inversé) tranché par lecture di
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] Leçon 1&nbsp;: La grande ablution (ghusl) du pèlerin avant l’iḥrām — le livre d’al-Ḥadīth de troisième année de l’enseignement col
+- [corps] Le texte, tel qu’imprimé dans le manuel, porte le verbe « &nbsp;dunā&nbsp; » (il s’approcha) — tranché par recoupement du muṭūn ca
+- [corps] Subtilités tranchées sur l’image, jamais devinées&nbsp;: (1) les numéros de hadiths imprimés en crochets bleus, portés INVERSÉS EN
+- [corps] (2) le verbe du quatrième texte « &nbsp;dunā&nbsp; » (il s’approcha de La Mecque) tranché par le recoupement canonique contre la l
+- [corps] (3) le mot de la liste du texte de Mālik (مَالِك) porté « &nbsp;al-tafath&nbsp; » (les immondices) — tranché par la couche texte e
+- [corps] GARDÉ (non sécable) : Charḥ ḥudūd Ibn ʿArafa par al-Rammāʾ, p. 97&nbsp; » porté tel qu’imprimé (couche texte « &nbsp;79&nbsp; » inve
+- [corps] La leçon se clôt par deux consignes de préparation, qui annoncent la leçon 2 « &nbsp;libās al-muḥrim&nbsp; » (le vêtement du pèler
+- [corps] Les bornes de la présente livraison sont les pages 10 à 16 du manuel — jamais devinées, établies par double sondage (bannière « &n
+- [corps] « &nbsp;al-iʾdād al-qablī&nbsp; » clôturant la page 16&nbsp;; bannière « &nbsp;ad-dars 2&nbsp;: libās al-muḥrim&nbsp; » ouvrant la
+- [dd] Deuxième leçon du livre d’al-Ḥadīth de troisième année de l’enseignement collégial traditionnel (enseignement d’origine, série « &
+- [dd] La couche texte du PDF source est stockée en ordre visuel inversé mot à mot; les treize numéros imprimés en crochets bleus (909, 9
+- [dd] La livraison reprend le WIP des passes r631 et r633 (claim du sous-agent r633 devenu périmé, takeover documenté à l’apparat).
+- [dd] La leçon ne contient aucun verset coranique imprimé: le cache coranique du corpus n’a pas été sollicité, zéro rasm nu, zéro double
+- [dd] Traduction française faite main, seule (zéro caractère arabe résiduel), tick 04h34, Job 499558, trace 1a1a172f41684dc9-cron-agent-
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] Leçon 2&nbsp;: Le vêtement du pèlerin en état d’iḥrām — le livre d’al-Ḥadīth de troisième année de l’enseignement collégial tradit
+- [corps] Cette livraison a été faite sur le socle du WIP laissé par les passes précédentes&nbsp;: les recadrages et lectures de la passe r6
+- [corps] Les treize numéros de hadiths imprimés entre crochets sont tranchés chiffre par chiffre par preuve d’image ou par couche brute&nbs
+- [corps] Zones dégradées, tranchées ou déclarées&nbsp;: l’adjectif du vêtement de Ṭalḥa (mudarraʿ — lettre finale non restituable, lectures
+- [corps] Le plafond de concurrence du service de lecture d’images a été atteint pendant la passe (réponses 429 répétées, lectures fraîches 
+- [corps] Aucun renvoi coranique n’est imprimé dans les pages de la leçon&nbsp;: le cache coranique du corpus n’a pas été sollicité.
+- [dd] GARDÉ (non sécable) : L’usage du parfum avant la consécration&nbsp; » (slot pdf-mut23h2x-392 du pré-mappage des 29 leçons, bornes tr
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] Leçon 3&nbsp;: L’usage du parfum avant et pendant la consécration (taṭyīb al-muḥrim) — le livre d’al-Ḥadīth de troisième année de 
+- [corps] Le manuel glosse les mots des textes&nbsp;: athar ṣufr (une trace de jaune)&nbsp;: elle vient du safran (zaʿfarān)&nbsp;; charrah 
+- [corps] Subtilités tranchées sur l’image et par recoupement, jamais devinées&nbsp;: (1) les huit numéros de hadiths imprimés en crochets b
+- [corps] (2) le mot de la gloss de « &nbsp; labītu raʾsī&nbsp; » que la couche texte orthographie « &nbsp; aṣ-ṣamgh&nbsp; » (la gomme) a ét
+- [corps] (3) le dialogue du texte 925 a été tranché par RECOUPEMENT CANONIQUE contre des lectures défaillantes de la couche et des crops&nb
+- [corps] (5) le mot final de la gloss de la charrah — le livre imprime une qualification de la marmite (cuvette grande comme un qidār…) — p
+- [corps] (7) la leçon ne contient AUCUN renvoi coranique — le cache coranique quran-cache.json n’a pas été sollicité, zéro rasm nu, zéro do
+- [corps] (10) le REGISTRE ne contenait pas la leçon avant le hand-set (garde-doublon)&nbsp;; les voisins pdf-mut23h2x-391 (leçon 2, sous-ag
+- [corps] La leçon se clôt par deux consignes de préparation, qui annoncent la leçon 4 « &nbsp; anwāʾ al-iḥrām&nbsp; » (les formes de la con
+- [dd] Quatrième leçon du livre d’al-Ḥadīth de troisième année de l’enseignement collégial traditionnel (enseignement d’origine, série « 
+- [dd] La couche texte du PDF source est stockée en ordre visuel inversé mot à mot&nbsp;; les douze numéros de référence imprimés en croc
+- [dd] La leçon ne contient aucun verset coranique imprimé&nbsp;: elle RENVOIE à l’āya de l’accomplissement du ḥajj (حَجٌّ) et de la ʿumr
+- [dd] Traduction française faite main, seule (zéro caractère arabe résiduel), tick 04h34, Job 499558, trace 1a1a172f41684dc9-cron-agent-
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] Leçon 4&nbsp;: Les formes de l’iḥrām (consécration) — le livre d’al-Ḥadīth de troisième année de l’enseignement collégial traditio
+- [corps] Le manuel signe la notice du transmetteur des premier et quatrième textes&nbsp;: « &nbsp;&nbsp;ʿĀʾicha, mère des croyants (que Die
+- [corps] yaḥullūna (ils se désacralisent)&nbsp;: à l’ouverture du ḥāʾ et avec sa ḍamma — on dit&nbsp;: ḥalla al-muḥrim wa-aḥalla, en un seu
+- [corps] L’intitulé imprimé du chapitre comporte un qualificatif dégradé, dont les lectures image divergentes sont consignées à l’apparat (
+- [corps] Cette livraison a été faite sur le socle du WIP laissé par la voie précédente (les recadrages de la session r626b, commités dans l
+- [corps] Toutes les vérifications suivantes ont été faites sur l’image du manuel imprimé, jamais sur la seule couche texte (qui est en ordr
+- [corps] bornes tranchées par double sondage d’image&nbsp;: p.31 porte la bannière verte « &nbsp;&nbsp;ad-dars 4&nbsp;: anwāʾ al-iḥrām&nbsp
+- [corps] les douze numéros de référence imprimés en crochets bleus ont été tranchés chiffre à chiffre sur recadrages 900 dpi&nbsp;: 945, 94
+- [corps] correction de miroir documentée&nbsp;: la couche logique du PDF (et, d’après elle, l’annonce de l’iʾdād consignée par la livraison
+- [corps] l’intitulé imprimé du deuxième chapitre du fiqh (فِقْه) porte un qualificatif dégradé après « &nbsp;&nbsp;al-qirān&nbsp; »&nbsp;: 
+- [corps] « &nbsp;&nbsp;ḥujja muqaddama&nbsp; » (instance première)&nbsp;: trois lectures haute définition convergent sur la racine q-d-m (u
+- [corps] « &nbsp;&nbsp;ach-chaykhān&nbsp; » (les deux cheikhs)&nbsp;: deux lectures haute définition convergent (une lecture à 200 dpi port
+- [corps] « &nbsp;&nbsp;plus savante en fiqh (فِقْه) et en poésie&nbsp; » est ancré par les deux couches (la couche logique porte « &nbsp;&n
+- [corps] zéro verset coranique imprimé&nbsp;: la leçon RENVOIE à l’āya de l’accomplissement (« &nbsp;&nbsp;l’āya n’a indiqué que l’obligati
+- [corps] voisins intacts&nbsp;: le slot pdf-mut23h2x-391 (leçon 2) reste réservé à sa voie de production séparée, le slot pdf-mut23h2x-392 
+- [corps] Le manuel demande ensuite&nbsp;: « &nbsp;&nbsp;médite le texte et réponds en argumentant&nbsp; » — première question&nbsp;: pourqu
+- [corps] Le manuel clôt par la consigne&nbsp;: « &nbsp;&nbsp;apprends par cœur les ḥadīths de la leçon à venir et réponds&nbsp; », avec deu
+- [dd] Cinquième leçon du livre d’al-Ḥadīth de troisième année de l’enseignement collégial traditionnel (enseignement d’origine, série « 
+- [dd] Les dix numéros de référence imprimés en crochets bleus (935, 936, 941, 939, 940, 943, 944, 955, 956, 958) ont été TRANCHÉS CHIFFR
+- [dd] La leçon ne contient aucun verset coranique imprimé&nbsp;: le cache coranique du corpus n’a pas été sollicité, zéro rasm nu, zéro 
+- [dd] Traduction française faite main, seule (zéro caractère arabe résiduel), tick 06h19, Job 499558, trace 1a1a172f41684dc9-cron-agent-
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] Leçon 5&nbsp;: Les règles de la talbiya à l’entrée en consécration (aḥkām (أحكام) al-ihlāl bi-t-talbiya) — le livre d’al-Ḥadīth de
+- [corps] Le manuel clôt par la consigne&nbsp;: « &nbsp;&nbsp;apprends par cœur les ḥadīths de la leçon à venir et réponds&nbsp; », avec deu
+- [corps] Cette livraison a été faite dans une contrainte technique déclarée&nbsp;: l’API de lecture d’image du tick était en limitation de 
+- [corps] bornes tranchées par double preuve d’image&nbsp;: p.39 porte la bannière verte « &nbsp;&nbsp;ad-dars 5&nbsp;: aḥkām (أحكام) al-ihl
+- [corps] les dix numéros de référence imprimés en crochets bleus ont été tranchés chiffre à chiffre&nbsp;: 935, 936, 941, 939, 940, 943, 94
+- [corps] GARDÉ (non sécable) : Marwān&nbsp; » fragmentaire)&nbsp;; l’image à 864 dpi porte&nbsp;: ʿAbd al-Malik b. Marwān fit l’iḥlāl depuis 
+- [corps] le troisième item de l’évaluation porte « &nbsp;&nbsp;man nasiya at-talbiya&nbsp; » (celui qui a OUBLIÉ la talbiya)&nbsp; — la cou
+- [corps] le texte n° 955 porte « &nbsp;&nbsp;kāna yulabbī fī l-ḥajj&nbsp; » (ʿAlí FAISAIT la talbiya pendant le ḥajj (حَجٌّ))&nbsp; — la co
+- [corps] le texte n° 956 porte « &nbsp;&nbsp;ilā l-mawqif&nbsp; » (le lieu de stationnement)&nbsp; — la couche OCR portait « &nbsp;&nbsp;al
+- [corps] zéro verset coranique imprimé&nbsp;: le cache coranique du corpus n’a pas été sollicité&nbsp;; zéro caractère arabe dans la livrai
+- [corps] voisins intacts&nbsp;: le slot pdf-mut23h2x-393 (leçon 4, livraison R634 poussée sous b4b18938) et son htmlFr ne sont pas touchés,
+- [dd] Sixième leçon du livre d’al-Ḥadīth de troisième année de l’enseignement collégial traditionnel (enseignement d’origine, série « &n
+- [dd] Les onze numéros de référence imprimés en crochets bleus (930, 961, 963, 931, 964, 965, 966, 962, 932, 933, 934) ont été TRANCHÉS 
+- [dd] GARDÉ (non sécable) : Car c’est Toi l’Audient, l’Omniscient&nbsp; »), rendu du cache coranique du corpus (l’imprimé warch = cache ḥa
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] Leçon 6&nbsp;: les mawāqīt, bornes temporelles et spatiales de l’iḥrām pour le ḥajj (حَجٌّ) (al-mawāqīt az-zamāniyya wa-l-makāniyy
+- [corps] GARDÉ (non sécable) : Car c’est Toi l’Audient, l’Omniscient&nbsp; » — la fin du verset d’Abraham et d’Ismaël élevant les assises de 
+- [corps] bornes tranchées&nbsp;: p.45 ouvre la leçon 6 (bannière, objectifs, tamhīd (تَمْهِيد), triple question, texte n° 930)&nbsp;: p.51 
+- [corps] huit numéros de référence tranchés chiffre à chiffre&nbsp;: 930, 961, 962, 963, 964, 965, 966 par inspection directe d’image à 700
+- [corps] zones dégradées tranchées par image et rendues au plus sûr, documentées&nbsp;: le verbe d’ouverture du tamhīd (تَمْهِيد)&nbsp;; la
+- [corps] récusations de la couche texte par preuve d’image&nbsp;: le nom dʿIbn az-Zubayr (n° 962) — la couche OCR portait « &nbsp;&nbsp;ʿAb
+- [corps] un verset coranique imprimé rendu du cache coranique (fin du verset 2:127, imprimé warch = cache ḥafṣ moins un, doctrine R511)&nbs
+- [corps] voisins intacts&nbsp;: le slot pdf-mut23h2x-394 (leçon 5, livraison R636) et son htmlFr ne sont pas touchés, le slot pdf-mut23h2x-
+- [dd] Septième leçon du livre d’al-Ḥadīth de troisième année de l’enseignement collégial traditionnel (enseignement d’origine, série « &
+- [dd] Livraison R640 du tick 08h37 (trace 1a19c7c0ffb4f845-cron-agent-loop-202611070837, job 496554), sous claim atomique hadith3-pdf-mu
+- [corps] Leçon 7&nbsp;: le mariage en état d’iḥrām et la consommation du gibier (al-ikāḥ fī-l-iḥrām wa-akl min aṣ-ṣayd) — le livre d’al-Ḥad
+- [corps] Jaʿda retourné, le verset de la sourate de la Table rendu du cache coranique, le principe du doute dans la parole d’ʿĀʾicha sur le
+- [corps] La leçon s’ouvre, sous bannière verte et médaillon bleu, sur deux buts annoncés sous rubrique « &nbsp;&nbsp;ahdāf ad-dars&nbsp; » 
+- [corps] GARDÉ (non sécable) : Le manuel signe la notice du transmetteur du deuxième texte, lue par image directe à 700&nbsp;dpi&nbsp;: « &nb
+- [corps] Dans cette parole du Prophète réside le soin (tatabbub) d’apaiser le cœur de l’homme qui avait offert le cadeau — le refus n’est p
+- [corps] Le manuel clôt la leçon par l’annonce du travail à préparer&nbsp;: « &nbsp;&nbsp;mémorise les hadiths de la leçon suivante et répo
+- [corps] bornes tranchées&nbsp;: p.52 ouvre la leçon 7 (bannière + 2 objectifs + tamhīd (تَمْهِيد) + question + rubrique des textes + n° 99
+- [corps] sept numéros de référence tranchés chiffre à chiffre, dont six par inspection directe d’image 700-1500&nbsp;dpi (999, 1007, 1017, 
+- [corps] GARDÉ (non sécable) : Salām b. ʿAbd Allāh (اللَّه)&nbsp; » du n° 1002 est rendu tel qu’imprimé dans la couche&nbsp;; les connectifs 
+- [corps] récusations de la couche texte par preuve d’image&nbsp;: « &nbsp;&nbsp;hal maʿakum min laḥmihi chayʾ&nbsp; » (n° 1009) contre l’OC
+- [corps] GARDÉ (non sécable) : Rabāḥ… 54&nbsp; » de la notice contre l’OCR « &nbsp;&nbsp;45&nbsp; »&nbsp;; l’isnād (إِسْنَاد) du n° 1017 (Ibn
+- [corps] un verset coranique imprimé en thuluth rendu du cache coranique&nbsp;: la fin de l’āya 96 de la sourate 5 (« &nbsp;&nbsp;wa-ḥurrim
+- [corps] GARDÉ (non sécable) : Ghaṭafān (couche OCR « &nbsp;&nbsp;lam-Rayyām… nikāḥat al-ḥaṭṭāb&nbsp; » illisible en image, non rendu)&nbsp;;
+- [corps] voisins intacts&nbsp;: le slot pdf-mut23h2x-395 (leçon 6, livraison R639 corrigée, bornes p.45-51) et son htmlFr au registre, le s
+- [annot] al-Muwaṭṭaʾ, n° 1025 — queue calée par zoom 900&nbsp;dpi
+- [annot] al-Muwaṭṭaʾ, n° 1028 — liste calée par zoom 900&nbsp;dpi
+- [annot] al-Muwaṭṭaʾ, n° 1032 — découverte de la livraison, l’OCR « &nbsp;&nbsp;102(…)&nbsp; » tranché « &nbsp;&nbsp;1032&nbsp; » par image
+- [annot] la suite de la phrase imprimée est dégradée aux couches, documentée à l’apparat
+- [dd] Huitième leçon du livre d’al-Ḥadīth de troisième année de l’enseignement collégial traditionnel (enseignement d’origine, série « &
+- [dd] Livraison R643 du tick 11h07 (trace 1a19c7c0ffb4f845-cron-agent-loop-202611071107, job 496554), sous claim atomique hadith3-pdf-mu
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] Leçon 8&nbsp;: les jugements de la chasse du consacré et sa réparation (aḥkām (أحكام) ṣayd al-muḥrim wa-l-jazāʾ fīhi) — le livre d
+- [corps] La leçon s’ouvre, sous bannière verte et médaillon, sur trois buts annoncés sous rubrique « &nbsp;&nbsp;ahdāf ad-dars&nbsp; » (les
+- [corps] Suit, dans le même encadré, la parole de Yaḥyā (يَحْيَى)&nbsp;: « &nbsp;&nbsp;Dieu le Très-Haut a dit&nbsp; » — et le manuel impri
+- [corps] Le manuel glose quatre mots du corpus, sous rubrique du commentaire (les couches, une zone rendue au plus sûr)&nbsp;:
+- [corps] Le manuel ramasse les objectifs en deux items (les couches, un mot de fin rendu au plus sûr)&nbsp;: « &nbsp;&nbsp;je distingue le 
+- [corps] Le statut de celui qui tue un gibier en état de consécration ou dans le ḥarām (حرام)&nbsp;: la communauté (al-jumhūr), des anciens
+- [corps] L’exploitation pédagogique (al-istithmār)&nbsp;: le miroir, l’ongle et les incisions
+- [corps] GARDÉ (non sécable) : Mūsā (مُوسَى)&nbsp;: « &nbsp;&nbsp;ʿAbd Allāh (اللَّه) b. ʿUmar regarda dans le miroir pour se plaindre (li-ya
+- [corps] « &nbsp;&nbsp;deuxièmement, recherche dans le Charḥ az-Zarqānī (الزَّرْقَانِيّ) les jugements de l’empêchement (al-iḥṣār) dans le 
+- [corps] bornes tranchées&nbsp;: p.58 ouvre la leçon 8 (bannière lue par image à 600&nbsp;dpi&nbsp;: « &nbsp;&nbsp;aḥkām (أحكام) ṣayd al-mu
+- [corps] réutilisation intégrale du WIP-R641 (takeover légal)&nbsp;: extraction tr-tmp/hadith3-l397-raw.txt (p.58-70, 44&nbsp;953 car), 22 
+- [corps] treize numéros de référence calés, dont six par inspection directe d’image à 380-900&nbsp;dpi (1024 par trois bandes, marque du ve
+- [corps] récusations de la couche texte par preuve d’image&nbsp;: « &nbsp;&nbsp;chaqq al-muḥrim dummālah&nbsp; » (p.64, item 3 d’évaluation
+- [corps] « &nbsp;&nbsp;wa-qad naha Allāhu ʿanhu&nbsp; » (n° 1025) contre l’hypothèse « &nbsp;&nbsp;ʿan qatlihi&nbsp; » (zoom 900&nbsp;dpi)&
+- [corps] « &nbsp;&nbsp;al-faʾratu&nbsp; » du n° 1030 rétabli par image contre la couche fixe qui l’avait perdu&nbsp;;
+- [corps] « &nbsp;&nbsp;yaẓlimuhu&nbsp; » (n° 1024) tenu de l’image contre l’OCR « &nbsp;&nbsp;yaṭlubuhu&nbsp; » (récusation partielle, le s
+- [corps] GARDÉ (non sécable) : Abī (أَبِي) Maryam&nbsp; », couches et image partiellement divergentes — fond garanti)&nbsp;; l’articulation d
+- [corps] un verset coranique imprimé en thuluth, rendu une seule fois du cache coranique (sourate 5, āya 95 du comptage du cache — le rendu
+- [corps] voisins intacts&nbsp;: le slot pdf-mut23h2x-396 (leçon 7, livraison R640, bornes p.52-57) et son htmlFr au registre, le slot pdf-m
+- [dd] Neuvième leçon du livre d’al-Ḥadīth de troisième année de l’enseignement collégial traditionnel (enseignement d’origine, série « &
+- [dd] Leçon précédente (pdf-mut23h2x-397, p.58-64) et leçon suivante (pdf-mut23h2x-399, p.71-77) déjà livrées au registre&nbsp;: la prés
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] La leçon s’ouvre, sous sa bannière verte au médaillon, sur deux buts annoncés sous la rubrique des objectifs (lus par les couches 
+- [corps] Sous la rubrique d’ouverture, le manuel distribue l’adoration en trois genres (matière lue par les couches p.65, recoupée par lect
+- [corps] Le numéro imprimé du recueil est rendu tel quel&nbsp;; la couche texte du PDF le restitue sous la forme inversée par paires « &nbs
+- [corps] Mālik (مَالِك) relate quʾil lui fut transmis que le Messager de Dieu (que Dieu le bénisse et le salue) « &nbsp;&nbsp;se désacralis
+- [corps] Mālik (مَالِك), d’après Ibn Chihāb, d’après Sālim b. ʿAbd Allāh (اللَّه), d’après ʿAbd Allāh (اللَّه) b. ʿUmar (que Dieu l’agrée)&
+- [corps] GARDÉ (non sécable) : Il mourut à Ṭāʾif l’an 68 de l’hégire, âgé de 71 ou 72 ans.&nbsp; » Les deux chiffres de la notice — l’année 6
+- [corps] Le manuel glose, sous la rubrique du commentaire en bas de la page 66, le terme-charnière de la leçon (glose lue par les couches, 
+- [corps] Le manuel ramasse les objectifs en trois items (lus par les couches p.67, complétés par lecture d’image)&nbsp;: « &nbsp;&nbsp;quel
+- [corps] Ibn ʿAbd al-Barr tient le hadith de la femme de Khuthʿam pour propre à elle, sans extension possible à d’autres, à cause de la par
+- [corps] Le verset de la famille de ʿImrān rendu du cache coranique (āya 97 du comptage du cache, marque imprimée identique)&nbsp;: « &nbsp
+- [corps] Et rien ne lui incombe de rattrapage, parce que Dieu a dit (rendu du cache coranique)&nbsp;: « &nbsp;&nbsp;Et si vous en êtes empê
+- [corps] Et ʿĀʾicha (que Dieu l’agrée) disait&nbsp;: « &nbsp;&nbsp;le consacré — seule la Maison le délie&nbsp; » (al-muḥrim lā yuḥilluhu i
+- [corps] Les figures de l’empêchement sans ennemi (page 69, lues par les couches recoupées).
+- [corps] Le manuel conclut, sous rubrique d’évaluation (lus par les couches p.69 et lecture d’image), par deux items&nbsp;: « &nbsp;&nbsp;e
+- [corps] Le manuel rapporte, sous rubrique d’exploitation (hadith de clôture, chaîne et matn lus par les couches p.69 recoupées par lecture
+- [corps] Le texte exploitation prolonge la première section par son envers&nbsp;: la substitution demandée pour un père vieillard y trouve 
+- [corps] Le manuel clôt la leçon (p.70, lue par les couches recoupées par lecture d’image) par l’annonce du travail à préparer pour le dixi
+- [corps] bornes tranchées&nbsp;: p.65-70 du PDF source (preuve d’image&nbsp;: bannière au médaillon du neuvième cours lue p.65&nbsp;; banni
+- [annot] al-Muwaṭṭaʾ, n° 1059 — la fin de la remarque imprimée « &nbsp;&nbsp;bi-baladin&nbsp; » est dégradée aux couches, le sens rendu au 
+- [dd] Dixième leçon du livre d’al-Ḥadīth de troisième année de l’enseignement collégial traditionnel (enseignement d’origine, série « &n
+- [dd] Livraison R650 du tick 18h22 (trace 1a19c7c0ffb4f845-cron-agent-loop-202611081822, job 496554), sous claim atomique hadith3-pdf-mu
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] Mālik (مَالِك), d’après Ibn Shihāb, d’après Ḥumayd b. ʿAbd ar-Raḥmān (الرَّحْمَٰنُ) b. ʿAwf — la chaîne imprimée de cette page dif
+- [corps] D’après Ibn ʿUmar — que Dieu les agrée tous deux —, le Prophète&nbsp;: « &nbsp;&nbsp;lorsqu’il faisait le ṭawāf de la Maison — le 
+- [corps] quatrième rubrique — l’istilām du coin noir après le ṭawāf&nbsp;: il est recommandé de saluer le coin noir après l’accomplissement
+- [corps] deuxième rubrique — si la prière de l’aube ou de l’asr est convoquée et que le ṭāʾif n’a pas achevé ses sept tours&nbsp;: Mālik (م
+- [corps] bornes tranchées&nbsp;: ouverture p.71 (bannière « &nbsp;&nbsp;aḥkām (أحكام) aṭ-ṭawāf (1)&nbsp; », médaillon « &nbsp;&nbsp;10&nbsp
+- [corps] lectures d’image&nbsp;: les onze lectures VLM de la passe R647 réexploitées intégralement (p.71 pleine et bande de bannière, p.72 
+- [corps] honnêteté d’apparat&nbsp;: fin de la remarque de Mālik (مَالِك) après le n° 1059 (« &nbsp;&nbsp;bi-baladin&nbsp; ») dégradée — sen
+- [corps] zéro āya (leçon de hadith — le cache coranique n’a pas été sollicité)&nbsp;; rasm nu interdit, double rendu interdit (le n° 1067 e
+- [corps] voisins intacts&nbsp;: le slot pdf-mut23h2x-397 (leçon 8, livraison R643, bornes p.58-64) et son htmlFr au registre, le slot pdf-m
+- [corps] récupération R508-bis documentée&nbsp;: recyclage de sandbox en milieu de passe (état R104 restauré, commits locaux R644-R648 jama
+- [corps] machine&nbsp;: superviseur actif, heartbeat tr-tmp/cron-alive.log écrit au tick 18h22, claim hadith3-pdf-mut23h2x-399 posé à 10h26
+- [annot] sūrat al-Ḥajj, āya&nbsp; : 30 — imprimé warch&nbsp; ; rendu du cache coranique ḥafṣ, āya 32
+- [annot] sūrat al-Ḥajj, āya&nbsp; : 31 — imprimé warch&nbsp; ; fragment final de l’āya 33 du cache ḥafṣ, dont l’ouverture porte les avantag
+- [annot] sūrat al-Ḥajj, āya&nbsp; : 30 — imprimé warch&nbsp; ; cache ḥafṣ 22 :32
+- [annot] sūrat al-Ḥajj, āya&nbsp; : 31 — imprimé warch&nbsp; ; le texte cité est celui de l’āya 29 du cache ḥafṣ, l’étiquette imprimée « 31
+- [annot] al-Muwaṭṭaʾ, n° 1231 — référence imprimée identique à celle de la rubrique précédente, deux blocs bleus superposables chiffre à ch
+- [dd] Onzième leçon du livre d’al-Ḥadīth de troisième année de l’enseignement collégial traditionnel (enseignement d’origine, série « al
+- [dd] Livraison R662 de l’ouvrier C au tick 14h34 (trace 1a1a172f41684dc9-cron-agent-loop-202611091434, job 499558), sous claim atomique
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] premier objectif&nbsp;: connaître le jugement du ṭawāf d’arrivée et du ṭawāf d’adieu (an aʿrifa ḥukm (حكم) ṭawāf al-qudūm wa-l-wad
+- [corps] Les citations coraniques sont imprimées en calligraphie ornée (thuluth) avec étiquettes bleues&nbsp;; leur cartographie fragment-é
+- [corps] GARDÉ (non sécable) : Il fut martyrisé en l’an 23 de l’Hégire. » — l’année de mort lue chiffre par chiffre à l’image (deux, trois)&n
+- [corps] Le manuel glose trois mots du corpus, sous rubrique du commentaire (bande lue par zoom 600 dpi, couche texte dégradée)&nbsp;:
+- [corps] lā yaṣaddiranna — « que personne ne reparte »&nbsp;: ne s’en aille pas (lā yanṣarifanna — la couche texte porte la forme complète,
+- [corps] On lui dit&nbsp;: elle a déjà fait l’ifāḍa (inna-hā qad afāḍat — mot tranché lettre à lettre au zoom 600 dpi&nbsp;: alif, fāʾ, ḍād
+- [corps] [al-Muwaṭṭaʾ, n° 1232] — il ne lui a pas imposé d’offrande de sang, ni ne lui a ordonné de rester&nbsp;; et atteste aussi le mérit
+- [corps] première rubrique — le jugement du ṭawāf de la menstruée&nbsp;: selon l’avis de la majorité (al-jumhūr), il n’est pas permis à la 
+- [corps] Et quant à ce qui fut rapporté dʿIbn ʿUmar — que Dieu les agrée tous deux —&nbsp;: « une femme vint le consulter&nbsp;: je veux to
+- [corps] troisième rubrique — si la femme a ses menstrues après les deux rakʿa du ṭawāf&nbsp;: Mālik (مَالِك) a dit&nbsp;: « et la femme [e
+- [corps] GARDÉ (non sécable) : Je tournai — le verbe est net à la couche texte&nbsp;: fa-ṭuftu —, tandis que le Messager de Dieu — paix et bé
+- [corps] Le manuel clôt la leçon par l’annonce du travail à préparer&nbsp;: « mémorise les hadiths de la leçon suivante et réponds à ce qui
+- [corps] bornes tranchées&nbsp;: ouverture p.78 (bannière « aḥkām (أحكام) aṭ-ṭawāf (2) », médaillon « 11 » lu chiffre par chiffre, converge
+- [corps] lectures d’image&nbsp;: les vingt et une lectures VLM de la passe R660 (r660bis) réexploitées intégralement (six pages pleines 300
+- [corps] SDK isolé /tmp/vlm-r660 hors arbre git (patron incident wiper)&nbsp;; chaque récusation tranchée par preuve image et consignée, ja
+- [corps] citations coraniques&nbsp;: deux blocs calligraphiés (thuluth orné) à étiquettes bleues sur p.79 et deux sur p.80 — cartographie f
+- [corps] honnêteté d’apparat&nbsp;: réponse de Mālik (مَالِك) sur la conversation — « je n’aime pas cela pour lui » (lue à l’image 300 dpi,
+- [corps] références du Muwaṭṭaʾ (chiffres bleus lus chiffre par chiffre)&nbsp;: n° 1088 (conversation), 1080 (ʿUmar), 1081 (commentaire de 
+- [corps] voisins intacts&nbsp;: le slot pdf-mut23h2x-399 (leçon 10, livraison R650) et son htmlFr au registre, les slots pdf-mut23h2x-401 à
+- [corps] machine&nbsp;: superviseur actif, heartbeat tr-tmp/cron-alive.log écrit au tick 14h34, claim hadith3-pdf-mut23h2x-400 posé à 07h49
+- [annot] sūrat al-Baqara (الْبَقَرَة), āya&nbsp; : 157 — imprimé warch&nbsp; ; rendu du cache coranique ḥafṣ, āya 158, dont le cours cite l
+- [annot] il n’y aurait pas de péché à ne pas parcourir les deux — couches hésitantes sur la négation&nbsp; ; rendu au plus sûr d’après le c
+- [annot] raccourcissaient les cheveux — verbe imprimé « &nbsp;kānat tamummu ʿindahā&nbsp; » hésitant dans la couche et sur l’image, rendu p
+- [annot] sūrat al-Baqara (الْبَقَرَة), āya&nbsp; : 157 — imprimé warch&nbsp; ; rendu du cache ḥafṣ, āya 158
+- [annot] couche imprimée “bay-sa / lay-sa” hésitante, rendue au plus sûr
+- [annot] sūrat al-Baqara (الْبَقَرَة), āya&nbsp; : 157 — imprimé warch&nbsp; ; rendu du cache ḥafṣ, āya 158
+- [annot] sūrat Ghāfir (غَافِرٌ), āya&nbsp; : 60 — imprimé warsh&nbsp; ; même texte et même numéro à l’āya 60 du cache ḥafṣ, pas de décalage
+- [annot] couche “wa-lam takun tarkab”, rendue telle qu’imprimée
+- [annot] mot imprimé dégradé, couches divergentes « &nbsp;wa-l-tasāyir&nbsp; », « &nbsp;wa-li-tasābir&nbsp; », « &nbsp;wa-n-ḍābir&nbsp; » —
+- [annot] couche imprimée “fa-l-yanha / fa-innahū” hésitante, rendue au plus sûr
+- [dd] Douzième leçon du livre d’al-Ḥadīth de troisième année de l’enseignement collégial traditionnel (enseignement d’origine, série « &
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [dd-QC:Statut de la livraison] SUPPRIMÉ
+- [corps] GARDÉ (non sécable) : Quelles sont donc les règles du saʿy entre aṣ-Ṣafā et al-Marwa&nbsp;?&nbsp; » — la lecture « &nbsp;qui n’est p
+- [corps] Sous la rubrique verte « &nbsp;al-fahm&nbsp; », le manuel glose cinq mots des deux textes — rendus ici mot à mot d’après les couch
+- [corps] La glose de thaqīla tranche un point de lecture&nbsp;: la couche VLM de R663 portait « &nbsp;taqīla&nbsp; », récusé par l’image de
+- [corps] La consigne imprimée en fin de cours (p.89) ouvre le cours 13 (registre&nbsp;: « &nbsp;Les rites du jour de ʿArafa&nbsp; », slot p
+- [corps] bornes tranchées&nbsp;: ouverture p.84 (bannière « &nbsp;aḥkām (أحكام) as-saʿy bayna aṣ-Ṣafā wa-l-Marwa&nbsp; », médaillon « &nbsp
+- [corps] lectures d’image&nbsp;: six lectures VLM pleine page 300 dpi de la passe R663 (caches tr-tmp/qa-crops-r663/_r663-read-r663-p84-ful
+- [corps] SDK VLM en caches json tr-tmp/qa-crops-r663/, composites PIL en tr-tmp/qa-crops-r666/&nbsp;;
+- [corps] adjudications majeures par preuve image, jamais devinées&nbsp;: le tamhīd (تَمْهِيد) rendu « &nbsp;non compensé par le sang&nbsp; 
+- [corps] segments imprimés dégradés non restituables déclarés et rendus au plus sûr (précédents R103/R664/R665)&nbsp;: le mot d’introductio
+- [corps] écarts canoniques consignés, jamais corrigés&nbsp;: l’étiquette de l’āya de Ṣafā imprimée « &nbsp;157&nbsp; » correspond à l’āya 1
+- [corps] PARALLÈLE du tick&nbsp;: sous-agent R669 lancé sur hadith-3es pdf-mut23h2x-402 (artefacts raw+readable en place, patrons R657/R667
+- [corps] machine&nbsp;: superviseur actif, portail:3000 OUVERT (GET / 200 au tick), heartbeat « &nbsp;PRODUCTION 24/7 EXÉCUTÉ&nbsp; » écrit
+- [annot] chaînon introductif de l’isnād (إِسْنَاد) imprimé dégradé — déclaré non restituable&nbsp; : les couches y portent un épisode selon
+- [annot] al-Muwaṭṭaʾ, n° 1188 — nombre tranché chiffre par chiffre sur l’image (1-1-8-8), la couche « &nbsp;11188&nbsp; » étant un artefact
+- [annot] al-Muwaṭṭaʾ, n° 1152 — nombre tranché chiffre par chiffre sur l’image (1-1-5-2), couche « &nbsp;61152&nbsp; » = artefact de cadre,
+- [annot] al-Muwaṭṭaʾ, n° 1190 — nombre tranché chiffre par chiffre sur l’image (1-1-9-0), couche « &nbsp;61190&nbsp; » = artefact de cadre,
+- [annot] al-Muwaṭṭaʾ, n° 1270 — nombre tranché chiffre par chiffre sur l’image (1-2-7-0), couche « &nbsp;11270&nbsp; » = artefact de cadre,
+- [dd] Treizième leçon du livre d’al-Ḥadīth de troisième année de l’enseignement collégial traditionnel (enseignement d’origine, série « 
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [dd-QC:Statut de la livraison] SUPPRIMÉ
+- [dd-QC:Trace de la passe] SUPPRIMÉ
+- [corps] La bannière du cours 13 porte le titre « &nbsp;aʿmāl yawm ʿArafa&nbsp; » (titleAr du registre), le médaillon bleu circulaire du nu
+- [corps] La formule finale n’est pas une āya étiquetée&nbsp;: c’est la profession de foi (la kalima) prononcée par le Prophète ﷺ et les pro
+- [corps] Et quiconque a manqué le stationnement de la nuit (wa-man fāta-hu l-wuqūfu bi-l-layl — leçon de la couche fixe p.93)&nbsp;: quʾil 
+- [corps] Le récit n° 1100 (Umm al-Faḍl)&nbsp;: le Prophète ﷺ but la coupe de lait, debout sur sa monture, à ʿArafa — et pour cela (wa-li-dh
+- [corps] La consigne imprimée en fin de cours (p.96) ouvre le cours 14 (registre&nbsp;: « &nbsp;Les règles du séjour à Muzdalifa&nbsp; », s
+- [corps] bornes tranchées&nbsp;: ouverture p.90 (bannière « &nbsp;aʿmāl yawm ʿArafa&nbsp; » — titleAr du registre, médaillon du cours calli
+- [corps] lectures d’image&nbsp;: couches OCR brute et fixe de l’extraction tr-tmp/hadith3-l402-readable.txt (p.90-96, extraction 11 772 + 2
+- [corps] numéros tranchés chiffre par chiffre sur image, jamais devinés&nbsp;: 1271 (votes 1271-1271), 1157 (p.90 natif&nbsp;; p.93 psm13 1
+- [corps] adjudications majeures par preuve image, jamais devinées&nbsp;: le matn complet du n° 1188 (r669-f p.91, quatre lectures psm recou
+- [corps] ZÉRO citation coranique&nbsp;: la leçon imprimée ne comporte aucune āya étiquetée — la formule du tamhīd (تَمْهِيد) n° 1271 est la
+- [corps] GARDE-DOUBLON&nbsp;: registre hadith-3es vérifié avant la passe (leçon 13 — slot pdf-mut23h2x-402 — htmlFr vide&nbsp;; leçon 12 pd
+- [corps] double-run de session (phénomène R668-bis)&nbsp;: une seconde session du même tick 04h56 (claim rafraîchi 21h27 UTC) a écrit en 21
+- [corps] PARALLÈLE du tick&nbsp;: livraison 402 présente&nbsp;; le slot suivant hadith-3es pdf-mut23h2x-403 (« &nbsp;Les règles du séjour à
+- [annot] une quatrième raison imprimée, à la lecture dégradée, tient Muzdalifa pour une terre arrosée et balayée, et la clause “ c’est la p
+- [annot] porté sur les épaules du Prophète ﷺ — segment à la lecture dégradée, rendu au plus sûr et consigné
+- [annot] la notice mentionne Abū (أَبُو) Bakr et ʿUmar b. al-Khaṭṭāb — segment dégradé&nbsp; : rendu comme le souvenir de l’armée de Usāma 
+- [annot] sous une rubrique dont la tête est partiellement dégradée — lecture « al-istikhlāṣ » retenue sur convergence, consignée
+- [annot] — les mots “ d’une jetée ” suivent dans l’imprimé, à la lecture incertaine, consignés —
+- [annot] Sunan Abī (أَبِي) Dāwūd (دَاوُدُ) — le renvoi du numéro est coupé dans la fenêtre, consigné
+- [annot] une phrase imprimée de confirmation de la pratique suit, à la lecture dégradée, consignée
+- [annot] tient le stationnement parmi les recommandés — tête de phrase dégradée rendue au plus sûr, consignée
+- [annot] — tel que imprimé&nbsp; : les deux couches concordent sur la gauche, consigné —
+- [annot] l’imprimé porte une lecture dégradée sur le second terme, rendue au plus sûr, consignée
+- [annot] La rubrique de clôture ouvre en p.102 sur le tafsīr (تَفْسِير) — son titre imprimé est partiellement illisible, lecture « al-istit
+- [annot] al-Baqara (الْبَقَرَة), imprimé “ l’āya 196 ” — al-Baqara (الْبَقَرَة) 197 du cache ḥafṣ, écart d’une unité conforme à la doctrine
+- [annot] al-Baqara (الْبَقَرَة), imprimé “ l’āya 186 ” — al-Baqara (الْبَقَرَة) 187 du cache ḥafṣ, écart d’une unité conforme à R511&nbsp; 
+- [annot] al-Anʿām, imprimé “ l’āya 146 ” — al-Anʿām 145 du cache ḥafṣ, écart d’une unité au sens inverse de la doctrine R511, consigné jama
+- [annot] al-Ḥajj, imprimé “ l’āya 65 ” — al-Ḥajj 67 du cache ḥafṣ, décalage régional de deux unités consigné, même plage que les médaillons
+- [annot] Muwaṭṭaʾ, n° 1150 selon l’inversion de la couche — renvoi à la livraison 404
+- [dd] Quatorzième leçon du livre d’al-Ḥadīth de troisième année de l’enseignement collégial traditionnel (enseignement d’origine, série 
+- [dd] Zayd et les deux premières gloses (al-ʿanaq, an-nass)&nbsp;; p.99 porte les gloses suivantes (ad-dafʿ, maqām aṣ-ṣalāh), le résumé 
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [dd] 1165 (couche OCR « 5611 » inversée), 1193 (couche OCR altérée « 11-3 » — tranché chiffre par chiffre sur image&nbsp;: 1, 1, 9, 3),
+- [dd] Zayd lue 59 sur image (couche OCR « 95 » réinversée)&nbsp;; le hadith de Jābir est renvoyé chez Abū (أَبُو) Dāwūd (دَاوُدُ) sans n
+- [dd:Numéros du Muwaṭṭaʾ] SUPPRIMÉ (contaminé)
+- [dd-QC:Versets du cache] SUPPRIMÉ
+- [dd-QC:Preuves de la passe] SUPPRIMÉ
+- [dd-QC:État de la passe] SUPPRIMÉ
+- [corps] Zayd (l’aimé, fils de l’aimé, mawlā du Messager d’Allah ﷺ, mort en 59 de l’Hégire selon certains avis), les gloses (al-ʿanaq, an-n
+- [corps] Le texte pose la règle du mouvement&nbsp;: l’al-ʿanaq, allure moyenne entre le lent et le rapide, est le régime de base du départ 
+- [corps] Le texte est la colonne vertébrale du cours&nbsp;: la réponse « la prière est devant toi » refuse de prier le Maghrib en route — l
+- [corps] La règle du lieu est d’une ampleur maximale — tout Muzdalifa vaut stationnement —, retranché le seul Baṭn Muḥaṣṣir&nbsp;; la citat
+- [corps] Il dit&nbsp;: le fusūq&nbsp;: l’immolation pour les anṣāb — les pierres-idoles (adh-dhabḥu li-l-anṣāb — couche OCR convergente, la
+- [corps] Le tafsīr (تَفْسِير) d’exploitation fait travailler la leçon à rebours&nbsp;: les trois interdits de la āya du Baqara — interdits 
+- [corps] La préparation verrouille le passage de relais&nbsp;: la leçon 14 a clos le cycle de la nuit de Muzdalifa — du départ de ʿArafāt a
+- [corps] bornes&nbsp;: leçon 14 = p.97-103 du PDF source hadith-3-iadadi_text.pdf — p.96, dernière page de la leçon 13 « Les rites du jour 
+- [corps] numéros du Muwaṭṭaʾ tranchés chiffre par chiffre sur image (lectures VLM r675)&nbsp;: 1165 (« 5611 » inversé), 1193 (couche OCR al
+- [corps] Zayd (couche OCR « 95 » réinversée, lecture image « 5-9 »)&nbsp;;
+- [corps] versets&nbsp;: quatre āyāt rendues du cache ḥafṣ (mapping par texte sur le cache)&nbsp;: cache ḥafṣ 2:197 (« fa-lā rafatha wa-lā f
+- [corps] adjudications majeures sur image (recoupement couches + image, jamais devinées)&nbsp;: le numéro du second texte tranché 1193 (chi
+- [corps] « le plus matinal des gens » (abrad an-nās (النَّاسُ)) et « ses enfants » (wuldānah) tranchés au plus sûr entre variantes, consign
+- [corps] GARDÉ (non sécable) : Abī (أَبِي) Rabāḥ de p.101 (illisible dans les trois couches et les crops disponibles — omis de la traduction,
+- [corps] écarts canoniques consignés jamais corrigés&nbsp;: les quatre renvois de versets imprimés (Baqara 196, Baqara 186, Anʿām 146, Ḥajj
+- [corps] qa&nbsp;: qa-lesson.py (zéro arabe résiduel, zéro apostrophe droite, « » appariés), verify-hadith3-pdf403.py adapté de la méthode 
+- [annot] imprimé&nbsp; : al-Baqara (الْبَقَرَة), “ &nbsp; l’āya 201&nbsp; ” — al-Baqara (الْبَقَرَة) 203 du cache ḥafṣ, l’imprimé cite la f
+- [annot] imprimé&nbsp; : al-Baqara (الْبَقَرَة), « &nbsp; l’āya 195&nbsp; » — al-Baqara (الْبَقَرَة) 196 du cache ḥafṣ, écart d’une unité c
+- [dd] GARDÉ (non sécable) : Les rites des journées à Minā (1)&nbsp; » (slot pdf-mut23h2x-404 du pré-mappage des 29 leçons, bornes tranchée
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [dd] 1105, 1197, 1204, 1102, 1103, 1203 (deux occurrences&nbsp;: le temps puis l’initiation et la fin), 1202, 1198, 1200 — chacun tranc
+- [dd:Numéros du Muwaṭṭaʾ] SUPPRIMÉ (contaminé)
+- [dd-QC:Versets du cache] SUPPRIMÉ
+- [dd-QC:Preuves de la passe] SUPPRIMÉ
+- [dd-QC:État de la passe] SUPPRIMÉ
+- [corps] Leçon 15&nbsp;: les rites des journées à Minā (1) (aʿmāl ayyām Minā 1) — le livre d’al-Ḥadīth de troisième année de l’enseignement
+- [corps] GARDÉ (non sécable) : Allah est le plus grand&nbsp; » [al-Muntaqā l-Bājī 4/82] et la liberté d’al-Chāfiʿī, le takbīr recommandé pour
+- [corps] Le passage dédouble le concerné&nbsp;: le pèlerin en groupe ou seul, et le non-pèlerin qui s’associe au takbīr par écho avec les g
+- [corps] bornes&nbsp;: leçon 15 = p.103-109 du PDF source hadith-3-iadadi_text.pdf — la bannière du cours 16 « &nbsp; ad-dāris 16&nbsp; » n
+- [corps] numéros du Muwaṭṭaʾ tranchés chiffre par chiffre sur image 600 dpi&nbsp;: 1105 (OCR brut « &nbsp; 5011&nbsp; » inversé), 1197 (« &
+- [corps] références non-Muwaṭṭaʾ&nbsp;: ḥāchiyat al-ʿAdawī ʿalā Kifāyat aṭ-ṭālib&nbsp;: Charḥ ar-Risāla (الرِّسَالَة) 1/395 (OCR « &nbsp; 5
+- [corps] versets&nbsp;: zéro āya hors cache — al-Baqara (الْبَقَرَة) 203 du cache ḥafṣ au tamhīd (تَمْهِيد) (imprimé « &nbsp; l’āya 201&nbs
+- [corps] Abī (أَبِي) Ṭālib&nbsp; » (zooms ×2-×3 sur p.104 — la couche canonique confirme « &nbsp;
+- [corps] GARDÉ (non sécable) : Abū (أَبُو) Murra client de Umm Hānī&nbsp; » avec la variante « &nbsp; client de ʿAqīl&nbsp; », l’imprimé join
+- [corps] écarts canoniques consignés jamais corrigés&nbsp;: la citation condensée du Baqara (imprimé « &nbsp; l’āya 201&nbsp; » pour le cac
+- [corps] qa&nbsp;: qa-lesson.py (zéro arabe résiduel, zéro apostrophe droite, « &nbsp; » appariés), verify-hadith3-pdf404.py adapté de la m
+- [annot] l’imprimé tenu tel quel, consigné
+- [annot] — l’isnād (إسناد) imprimé est tenu tel quel, tranché à 600 dpi&nbsp; : ʿAbd Allāh (اللَّه) b. Abī Bakr b. Ḥazm, de son père, que ʿ
+- [annot] — « &nbsp;&nbsp;ʿAbd Allāh (اللَّه) b. ʿUmar&nbsp;&nbsp; » tranché sur image 300 dpi&nbsp; ; la bande « &nbsp;&nbsp;b. ʿAmr&nbsp;&
+- [annot] — l’incipit « &nbsp;&nbsp;bintu akhī li-Ṣafiyyata binti Abī ʿUbayd&nbsp;&nbsp; » tranché à 600 dpi sur ses deux occurrences (p.111
+- [annot] — « &nbsp;&nbsp;an turmā&nbsp;&nbsp; » tranché sur image 300 dpi&nbsp;&nbsp; ; la bande « &nbsp;&nbsp;an narmī&nbsp;&nbsp; » récus
+- [annot] — « &nbsp;&nbsp;min ḥaythu tachattara&nbsp;&nbsp; » tranché à 600 dpi&nbsp;&nbsp; ; le canon du Muwaṭṭaʾ lit « &nbsp;&nbsp;tanāsar
+- [annot] — la citation porte « &nbsp;&nbsp;ḥaṣā al-khadhf&nbsp;&nbsp; » (le caillou de fronde, ḫāʾ) et le commentaire « &nbsp;&nbsp;ḥaṣā al
+- [annot] — « &nbsp;&nbsp;ya-khburu&nbsp;&nbsp; » tranché sur image 300 dpi&nbsp;&nbsp; ; les bandes « &nbsp;&nbsp;yakhruju&nbsp;&nbsp; » ré
+- [annot] — « &nbsp;&nbsp;wa-yuh’rīqu damā’a&nbsp;&nbsp; » tranché à 600 dpi&nbsp; : l’imprimé tenu tel quel&nbsp;&nbsp; ; le canon du Muwaṭ
+- [dd] Seizième leçon imprimée du livre d’al-Ḥadīth de troisième année de l’enseignement collégial traditionnel (enseignement d’origine, 
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [dd] Quinze numéros tranchés chiffre par chiffre sur image (lectures VLM des bandes dans tr-tmp/vlm-405/, couches FIX/VUE LISIBLE recou
+- [dd:Numéros du Muwaṭṭaʾ] SUPPRIMÉ (contaminé)
+- [dd-QC:Versets du cache] SUPPRIMÉ
+- [dd-QC:Preuves de la passe] SUPPRIMÉ
+- [dd-QC:État de la passe] SUPPRIMÉ
+- [corps] Leçon 16&nbsp;: les rites des journées à Minā (2) (aʿmāl ayyām Minā (2)) — le livre d’al-Ḥadīth de troisième année de l’enseigneme
+- [corps] Le médaillon du cours porte le nombre 16 (lu sur image) — la seizième leçon imprimée du manuel, qui occupe le dix-neuvième slot li
+- [corps] La recherche légale en tirera la mesure&nbsp;: le séjour à Minā les jours du jet est wājib des wājibāt du ḥajj, et le lieu même du
+- [corps] Les charges confiées par ʿUmar b. ʿAbd al-ʿAzīz — les aumônes du Yémen, l’enseignement de la sunna en Égypte — disent l’homme publ
+- [corps] La préparation verrouille le passage de relais&nbsp;: la leçon 16 a clos le cycle des jamarāt — le séjour borné et licencié, le je
+- [corps] bornes&nbsp;: leçon 16 imprimée = p.110-116 du PDF source hadith-3-iadadi_text.pdf — p.109, dernière page de la leçon 15 « &nbsp;&
+- [corps] numéros du Muwaṭṭaʾ tranchés chiffre par chiffre sur image (lectures VLM tr-tmp/vlm-405/, couches FIX/VUE LISIBLE recoupées, re-ad
+- [corps] Abī Bakr b. Ḥazm → son père → ʿĀṣim b. ʿUmar → son père, 600 dpi&nbsp;&nbsp;; couches « &nbsp;&nbsp;ʿUbayd Allāh&nbsp;&nbsp; » et 
+- [corps] « &nbsp;&nbsp;tachattara&nbsp;&nbsp; » de l’imprimé contre « &nbsp;&nbsp;tanāsara&nbsp;&nbsp; » du canon (n° 1217, 600 dpi — trois
+- [corps] « &nbsp;&nbsp;samiʿa&nbsp;&nbsp; » sans chadda à 600 dpi contre la bande « &nbsp;&nbsp;summi’a&nbsp;&nbsp; » (n° 1214 — canon « &n
+- [corps] « &nbsp;&nbsp;yuh’rīqu damā’a&nbsp;&nbsp; » de l’imprimé contre « &nbsp;&nbsp;yuhdī dumiyyatan&nbsp;&nbsp; » du canon (n° 1218, 60
+- [corps] « &nbsp;&nbsp;bintu akhī li-Ṣafiyyata binti Abī ʿUbayd&nbsp;&nbsp; » (600 dpi, deux occurrences)&nbsp;&nbsp;;
+- [corps] « &nbsp;&nbsp;min aḥadi manāsiki l-ḥajj&nbsp;&nbsp; » du tamhīd (تَمْهِيد) (600 dpi — l’imprimé tenu tel quel)&nbsp;&nbsp;;
+- [corps] « &nbsp;&nbsp;ʿinda al-a’immati al-arbaʿa&nbsp;&nbsp; » (p.113)&nbsp;&nbsp;; la glose « &nbsp;&nbsp;al-baytūta&nbsp;&nbsp; » (600 
+- [corps] segments dégradés rendus au plus sûr&nbsp;: la formule d’ouverture du tafsīr de Mālik (مَالِك) (restaurée sur la double couche ban
+- [corps] GARDÉ (non sécable) : QA navigateur avec captures tr-tmp/qa-crops-r685/qa-r685-405-{desktop,mobile}.png&nbsp;&nbsp;; claim posé en t
+- [annot] Āl ʿImrān 97 du cache ḥafṣ — le bloc calligraphique est composite&nbsp; : au passage d’Āl ʿImrān 97 s’attachent, dans la même comp
+- [annot] imprimé&nbsp; : al-Baqara (الْبَقَرَة), « &nbsp;l’āya 195&nbsp; » — al-Baqara (الْبَقَرَة) 196 du cache ḥafṣ, écart d’une unité co
+- [annot] imprimé&nbsp; : al-Māʾida, « &nbsp;l’āya 97&nbsp; » — al-Māʾida 97 du cache ḥafṣ, aucun écart
+- [annot] imprimé&nbsp; : al-Ḥajj, « &nbsp;l’āya 30&nbsp; » — al-Ḥajj 32 du cache ḥafṣ, décalage régional de deux unités consigné
+- [annot] al-Muwaṭṭaʾ, n° 1120 — la citation rendue au plus sûr&nbsp; : trois couches divergentes, le dernier mot tranché « &nbsp;akramuh&nb
+- [annot] imprimé&nbsp; : al-Baqara (الْبَقَرَة), « &nbsp;l’āya 184&nbsp; » — le texte correspond à al-Ḥajj 37 du cache ḥafṣ, renvoi imprimé
+- [annot] le renvoi imprimé “ &nbsp;l’āya 31&nbsp; ” correspond à al-Ḥajj 33 du cache ḥafṣ — lakum fīhā manāfiʿu ilā ajalin musammā — décala
+- [annot] cache 22 :36-37
+- [dd] Dix-septième leçon du livre d’al-Ḥadīth de troisième année de l’enseignement collégial traditionnel (enseignement d’origine, série
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [dd] 1111 (palindrome, aucune inversion possible), 1141 (OCR brut « &nbsp;1411&nbsp; » inversé), 1113 (« &nbsp;3111&nbsp; »), 1106 (« &
+- [dd:Numéros du Muwaṭṭaʾ] SUPPRIMÉ (contaminé)
+- [dd-QC:Versets du cache] SUPPRIMÉ
+- [dd-QC:Preuves de la passe] SUPPRIMÉ
+- [dd-QC:État de la passe] SUPPRIMÉ
+- [corps] Leçon 17&nbsp;: les règles de la bête d’offrande (hady) (1) (aḥkām (أحكام) al-hady 1) — le livre d’al-Ḥadīth de troisième année de
+- [corps] GARDÉ (non sécable) : Muḥammad (مُحَمَّدٌ) aṣ-Ṣādiq, de son père Muḥammad (مُحَمَّدٌ) al-Bāqir, de ʿAlī relie le cours à la maison d
+- [corps] Mālik (مَالِك), de Nāfiʿ, de ʿAbdallāh b. ʿʿUmar, qui a dit&nbsp;: « &nbsp;Quand il offrait un hady de Médine, il le chaussait de 
+- [corps] Le texte montre que le hady se prend de tout bien devenu licite — même du troupeau de l’un des pires ennemis de l’islam, confisqué
+- [corps] Anas et d’autres&nbsp;; il fut l’un des premiers rapporteurs qui se consacraient à la transmission des hadiths liés aux expédition
+- [corps] un premier terme-tête dont l’édition porte une coquille d’impression (lecture d’image « &nbsp;tujitt&nbsp; », couche OCR divergent
+- [corps] On déduit de la leçon (yastafād min ad-dars) que la shariʿa noble est fondée sur la facilité et le relèvement de la contrainte&nbs
+- [corps] bornes&nbsp;: leçon 17 = p.116-123 du PDF source hadith-3-iadadi_text.pdf — la page d’annonce p.116 sans médaillon ni titre callig
+- [corps] numéros du Muwaṭṭaʾ tranchés chiffre par chiffre sur image (crops 600 dpi + adjudications 900 dpi)&nbsp;: 1111 (palindrome — couch
+- [corps] GARDÉ (non sécable) : Abī (أَبِي) Bakr (couche OCR “ &nbsp;531&nbsp; ” réinversée “ &nbsp;135&nbsp; ” sur image 600 dpi)&nbsp;;
+- [corps] versets&nbsp;: zéro āya hors cache (mapping par texte sur le cache ar/normalisé, normalisation hamza-alefs + alef suscrite conditi
+- [corps] adjudications majeures sur image (recoupement couches + image, jamais devinées)&nbsp;: la clause du n° 1143 “ &nbsp;wa-kull shayʾi
+- [corps] segments dégradés rendus au plus sûr (précédents R664/R665/R670)&nbsp;: le terme-tête du premier gloss p.119 non résolu (image “ &
+- [corps] écarts canoniques consignés jamais corrigés&nbsp;: le renvoi du tamhīd (تَمْهِيد) (bloc composite — Āl ʿImrān 97 + matériel du Ḥaj
+- [corps] qa&nbsp;: qa-lesson.py (zéro arabe résiduel, zéro apostrophe droite, “ &nbsp; ” appariés), verify-hadith3-pdf406.py adapté de la m
+- [annot] sūrat al-Ḥajj, imprimé “ l’āya 26 ” — al-Ḥajj 28 du cache ḥafṣ, décalage régional de deux unités&nbsp; : même plage que le renvoi 
+- [annot] — un membre imprimé suit ici, de lecture divergente entre les trois couches (une lecture “ et que le lieu en soit un repère ”, une
+- [annot] — le verbe, lu “ élargissez ” par une lecture d’image, est tranché “ rasez-vous ” par recoupement de la seconde lecture avec l’ana
+- [annot] — la couche texte porte « et les gens aisés », les deux lectures d’image de la zone étant dégradées au-delà de la restitution&nbsp
+- [annot] — la liste des causes court sur la jonction des pages 126-127&nbsp; : la lecture de la jonction (« l’incertitude du croissant ») e
+- [annot] — une lecture d’image porte « ce que tu peux » pour « ce qui est accessible »&nbsp; : récusée par la double convergence couche tex
+- [annot] — la couche OCR porte « deux bêtes »&nbsp; : les deux lectures d’image concordent sur « une bête », tranché par double lecture ima
+- [annot] — deux lectures d’image fragmentaires de l’ism portaient une graphie voisine illisible&nbsp; : récusées au profit de la lecture co
+- [annot] — les couches divergent sur la graphie de l’incise finale (« il accomplit l’Ifāḍa en ʿumra et offre la bête » / « il fait la ʿumra
+- [annot] — une lecture d’image portait « ce que j’ai entendu aujourd’hui », récusée par l’analyse glyphique (l’idiome aḥabb… ilā)&nbsp; : c
+- [annot] — l’imprimé porte ici « du pèlerinage » (ʿaṭbi l-ḥajj) en lieu de « de l’offrande »&nbsp; : coquille probable de l’imprimé, les de
+- [annot] — les deux entrées, à la lecture dégradée sur l’image de p.129, sont tranchées par les gloses imprimées de la leçon suivante en p.
+- [dd] Dix-huitième leçon du livre d’al-Ḥadīth de troisième année de l’enseignement collégial traditionnel (enseignement d’origine, série
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [dd] Douze numéros tranchés chiffre par chiffre sur image (lectures VLM de la ronde préparatoire dans tr-tmp/vlm-407/, couches FIX/VUE 
+- [dd:Numéros du Muwaṭṭaʾ] SUPPRIMÉ (contaminé)
+- [dd-QC:Versets du cache] SUPPRIMÉ
+- [dd-QC:Preuves de la passe] SUPPRIMÉ
+- [dd-QC:État de la passe] SUPPRIMÉ
+- [corps] La recherche légale en tirera les deux branches&nbsp;: l’interdiction de manger de l’offrande surérogatoire ainsi péris, et la per
+- [corps] Le texte est la matrice de toute la seconde section&nbsp;: le pèlerinage manqué par erreur de compte — Ḥibbār croyait être au jour
+- [corps] GARDÉ (non sécable) : Yasār est de ces sept fuqahāʾ de Médine dont la science fit l’oracle de la ville au premier siècle — la fatwā 
+- [corps] La préparation verrouille le passage de relais&nbsp;: la leçon 18 a clos le cycle de la bête d’offrande et du pèlerinage manqué — 
+- [corps] bornes&nbsp;: leçon 18 = p.124-129 du PDF source hadith-3-iadadi_text.pdf — p.123, dernière page de la leçon 17 « Les règles de la
+- [corps] numéros du Muwaṭṭaʾ tranchés chiffre par chiffre sur image (lectures VLM tr-tmp/vlm-407/)&nbsp;: 1121 (« 1211 » inversé — trois fe
+- [corps] GARDÉ (non sécable) : Yasār (couche OCR de la zone parasitée — « 855 » illisible —, double lecture image 1-0-4)&nbsp;; l’âge 73 (cou
+- [corps] verset&nbsp;: une āya rendue du cache ḥafṣ (mapping par texte sur le cache)&nbsp;: cache ḥafṣ 22&nbsp;:28 (« fa-kulū minhā wa-aṭʿi
+- [corps] adjudications majeures sur image (recoupement couches + image, jamais devinées)&nbsp;: le titre de la première sous-section des rè
+- [corps] « ce qui est accessible de bête » (mā stayasara) tranché contre une lecture « ce que tu peux » (couche texte + yaʾ médian visibles
+- [corps] « une bête » du qārin tranché par double lecture image contre la couche OCR « deux bêtes », écart consigné&nbsp;; l’ism du transme
+- [corps] « ce que j’ai le plus aimé entendre en la matière » tranché par analyse glyphique de l’idiome (une lecture « aujourd’hui » récusée
+- [corps] preuve croisée de leçon&nbsp;: les deux entrées lexicales de la préparation p.129 (mal lues « … » sur l’image) tranchées par les g
+- [corps] segments dégradés rendus au plus sûr&nbsp;: le membre intermédiaire de l’ordre de ʿUmar (n° 1135)&nbsp;; l’incise finale de l’atha
+- [corps] écarts canoniques consignés jamais corrigés&nbsp;: le renvoi coranique imprimé (Ḥajj « 26 ») contre l’identification du cache ḥafṣ
+- [corps] qa&nbsp;: qa-lesson.py (zéro arabe résiduel, zéro apostrophe droite, « » appariés), verify-hadith3-pdf407.py adapté du modèle 403 
+- [annot] sūrat at-Tawba, imprimé “ &nbsp;l’āya 3&nbsp; ” — at-Tawba 3 du cache ḥafṣ, le texte imprimé concorde à l’incipit de l’āya du cach
+- [annot] — l’imprimé porte ici « &nbsp;ʿAmr b. al-ʿĀṣ&nbsp; » en sa re-citation, quand la page des hadiths (p.131) donne l’isnād (إِسْنَاد)
+- [annot] — le membre causal, de lecture image dégradée, est restitué sur la double convergence couche texte + sens reçu de l’école&nbsp; ; 
+- [annot] — la re-citation imprimée p.133, sans renvoi de numéro, reprend le premier texte&nbsp; ; ses mots, de graphie dégradée sur image (
+- [annot] — le membre, en quatre fenêtres d’image divergentes (« &nbsp;de son blanc&nbsp; », « &nbsp;sa bête par un autre&nbsp; », « &nbsp;p
+- [annot] — la règle moderne, de lecture image dégradée sur trois fenêtres (« &nbsp;l’âge&nbsp; », « &nbsp;l’œuvre&nbsp; », « &nbsp;l’heure&
+- [annot] — la première formule du discours, de lecture image divergente (« &nbsp;quand vous est venue l’ouverture du jet&nbsp; »), est tran
+- [annot] sūrat al-Māʾida, imprimé « &nbsp;l’āya 97&nbsp; » — al-Māʾida 95 du cache ḥafṣ, le texte imprimé concorde à la règle du gibier à l
+- [annot] — la fatwā est imprimée en bas de p.128, en clôture de la leçon 18 « &nbsp;Les règles de la bête d’offrande (hady) (2)&nbsp; », et
+- [annot] — le troisième verbe de la triade, imprimé « &nbsp;ẓafarahū&nbsp; » sur la double couche image + texte, quand la citation du hadit
+- [annot] — le dernier mot, imprimé « &nbsp;au feutrage&nbsp; » sur la double convergence couche texte + lecture image, a reçu des lectures 
+- [annot] — le verbe de la question imprimée, lu « &nbsp;diffusa&nbsp; » par une lecture d’image dégradée, est tranché « &nbsp;approcha&nbsp
+- [annot] — le lieu de la rencontre, lu lettre par lettre « &nbsp;à Médine&nbsp; » en double fenêtre (une lecture fragmentaire « &nbsp;à la 
+- [dd] Dix-neuvième leçon imprimée du livre d’al-Ḥadīth de troisième année de l’enseignement collégial traditionnel (enseignement d’origi
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [dd] Neuf numéros tranchés chiffre par chiffre sur image (lectures VLM des rondes préparatorices dans tr-tmp/vlm-408/, couches FIX/VUE 
+- [dd:Numéros du Muwaṭṭaʾ] SUPPRIMÉ (contaminé)
+- [dd-QC:Versets du cache] SUPPRIMÉ
+- [dd-QC:Preuves de la passe] SUPPRIMÉ
+- [dd-QC:État de la passe] SUPPRIMÉ
+- [corps] Leçon 19&nbsp;: les rites du pèlerin au jour du sacrifice (mā yafʿaluhu l-ḥājj yawma n-naḥr) — le livre d’al-Ḥadīth de troisième a
+- [corps] Le médaillon du cours porte le nombre 19 (lu sur image) — la dix-neuvième leçon imprimée du manuel, qui occupe le dix-huitième slo
+- [corps] Le présent cours résout l’iʾdād reçu, entrée par entrée&nbsp;: les deux entrées lexicales, mal lisibles sur toutes les fenêtres d’
+- [corps] La recherche légale en tirera les deux bornes&nbsp;: l’interdit de l’immolation avant l’aube (règle a de la section de l’immolatio
+- [corps] La recherche légale y fonde le consensus des savants sur la permission de l’avancé et du différé des œuvres du jour — et y mesure 
+- [corps] La recherche légale y fondera la règle de la chevelure feutrée&nbsp;: à qui feutre, tresse ou natte, le rasage est obligatoire — n
+- [corps] Les deux dates de sa mort, 41 et 45, sont lues chiffre par chiffre sur image (couche OCR « &nbsp;14&nbsp; » réinversée&nbsp;; deux
+- [corps] La préparation verrouille le passage de relais&nbsp;: la leçon 19 a clos le cycle du jour de l’Immolation — les quatre œuvres en o
+- [corps] bornes&nbsp;: leçon 19 imprimée = p.130-135 du PDF source hadith-3-iadadi_text.pdf — p.129, dernière page de la leçon 18 « &nbsp;L
+- [corps] numéros du Muwaṭṭaʾ tranchés chiffre par chiffre sur image (lectures VLM tr-tmp/vlm-408/, couches FIX/VUE LISIBLE recoupées)&nbsp;
+- [corps] dates de la notice tranchées sur image&nbsp;: 41 H pour la mort de Ḥafṣa (couche OCR « &nbsp;14&nbsp; » réinversée, image 4-1)&nbs
+- [corps] versets&nbsp;: deux āyas rendues du cache ḥafṣ (mapping par texte sur le cache)&nbsp;: cache ḥafṣ 9&nbsp;:3 (« &nbsp;wa-adhānun mi
+- [corps] « &nbsp;ʿAmr b. al-ʿĀṣ&nbsp; » sur la re-citation p.132 — divergence d’imprimé consignée)&nbsp;; le membre de ʿAlī restitué sur la
+- [corps] segments dégradés rendus au plus sûr&nbsp;: la re-citation p.133 de la parole de Mālik (مَالِك) (restituée sur la couche texte p.1
+- [corps] écarts canoniques consignés jamais corrigés&nbsp;: le renvoi coranique imprimé de al-Māʾida (« &nbsp;97&nbsp; ») contre l’identifi
+- [corps] qa&nbsp;: qa-lesson.py (zéro arabe résiduel, zéro apostrophe droite, « &nbsp; » appariés), verify-hadith3-pdf408.py adapté du modè
+- [annot] sūrat al-Fatḥ, l’āya 27 — al-Fatḥ 27 du cache ḥafṣ, le texte imprimé concordant à l’incipit de l’āya du cache et à sa fenêtre, num
+- [annot] sūrat al-Baqara, imprimé “ &nbsp;&nbsp;l’āya 195&nbsp;&nbsp; ” — al-Baqara 196 du cache ḥafṣ, la phrase citée concordant mot à mot
+- [annot] — le walākinnah (« &nbsp;&nbsp;mais il ne revenait pas…&nbsp;&nbsp; ») est tranché à 1200 dpi contre la couche OCR « &nbsp;&nbsp;w
+- [dd] Vingtième leçon imprimée du livre d’al-Ḥadīth de troisième année de l’enseignement collégial traditionnel (enseignement d’origine,
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [dd-QC:Versets du cache] SUPPRIMÉ
+- [dd-QC:Preuves de la passe] SUPPRIMÉ
+- [dd-QC:État de la passe] SUPPRIMÉ
+- [corps] Leçon 20&nbsp;: les règles de la tonsure et de la coupe (ḥalq et taqṣīr) — le livre d’al-Ḥadīth de troisième année de l’enseigneme
+- [corps] Le médaillon du cours porte le nombre 20 (lu sur image) — la vingtième leçon imprimée du manuel, qui occupe le dix-neuvième slot l
+- [corps] Le numéro, inversé dans la couche OCR (« &nbsp;&nbsp;4711&nbsp;&nbsp; »), est tranché chiffre par chiffre sur image&nbsp;: 1174.
+- [corps] Le numéro, inversé dans la couche OCR (« &nbsp;&nbsp;8711&nbsp;&nbsp; » — que la couche lisible portait à tort « &nbsp;&nbsp;1187&
+- [corps] Le numéro, inversé dans la couche OCR (« &nbsp;&nbsp;4811&nbsp;&nbsp; »), est tranché chiffre par chiffre sur image&nbsp;: 1184.
+- [corps] Le numéro, inversé dans la couche OCR (« &nbsp;&nbsp;7711&nbsp;&nbsp; »), est tranché chiffre par chiffre sur image&nbsp;: 1177.
+- [corps] Sous la bannière « &nbsp;&nbsp;fiqh al-ḥadīth&nbsp;&nbsp; », la recherche légale se déploie en deux grandes sections — premièremen
+- [corps] Le numéro, inversé dans la couche OCR (« &nbsp;&nbsp;0811&nbsp;&nbsp; »), est tranché chiffre par chiffre sur image&nbsp;: 1180 — 
+- [corps] La page de clôture (p.140) ouvre la leçon suivante par la bannière « &nbsp;&nbsp;al-iʾdād al-qablī&nbsp;&nbsp; » et la consigne « 
+- [corps] « &nbsp;&nbsp;Que je prenne appui sur le commentaire d’az-Zarqānī pour exposer la fidiya de ce qui a été atteint, du gibier ou de 
+- [corps] La préparation verrouille le passage de relais&nbsp;: la leçon 20 a clos le cycle du corps du pèlerin — le cheveu épargné pour la 
+- [corps] bornes&nbsp;: leçon 20 imprimée = p.136-140 du PDF source hadith-3-iadadi_text.pdf — p.135, dernière page de la leçon 19 « &nbsp;&
+- [corps] numéros du Muwaṭṭaʾ tranchés chiffre par chiffre sur image (couches OCR inversées recoupées sur les lectures r686 et les adjudicat
+- [corps] adjudications d’image de la présente passe (tr-tmp/qa-crops-r687/)&nbsp;: t1 p.136 bas — l’āya du tamhīd imprimée « &nbsp;&nbsp;sū
+- [corps] āyas du cache ḥafṣ (doctrine R511)&nbsp;: al-Fatḥ 27 — imprimée « &nbsp;&nbsp;27&nbsp;&nbsp; », numéro identique, texte concordant
+- [corps] mécanique de la passe&nbsp;: claim posé en continuité directe du canal principal (21h40 UTC, rafraîchi 22h11 UTC — trace 1a1cca61c
+- [corps] PARALLÈLE&nbsp;: 1 — aucun autre slot en cours, Task ID croissant unique.
+- [corps] Leçon 21&nbsp;: les compensations (fidya) pendant le pèlerinage — le livre d’al-Ḥadīth de troisième année de l’enseignement collég
+- [corps] Le numéro, inversé dans la couche texte (« &nbsp; 0421&nbsp; »), est tranché chiffre par chiffre sur image&nbsp;: 1240.
+- [corps] Sous la bannière « &nbsp; fiqh al-ḥadīth&nbsp; », la recherche légale se déploie en deux grandes sections — premièrement&nbsp;: le
+- [corps] Les deux occurrences du numéro sont tranchées sur image (crop m410-F p.143)&nbsp;: 1260 — le chiffre six lu lettre à lettre, la co
+- [corps] Qays (la graphie du nom propre porte le mīm de al-Malik, le rāʾ et le zāy de Qurayz)&nbsp; — la couche texte inversée concordante&
+- [corps] La page de clôture (p.146) ouvre la leçon suivante par la bannière « &nbsp; al-iʾdād al-qablī&nbsp; » et la consigne « &nbsp; aḥfi
+- [corps] GARDÉ (non sécable) : Les règles de la tonsure et de la coupe&nbsp; » (livrée R686, 53 871 car au registre), porte l’annonce de prép
+- [corps] adjudications d’image de la présente passe (tr-tmp/qa-crops-r688/ — six pages plein-cadre, sept zooms, deux microcrops d’adjudicat
+- [corps] GARDÉ (non sécable) : Qays&nbsp; » récusé&nbsp;; t6 p.145-146 (m410-I)&nbsp; — le ṣād de « &nbsp; il convient (yaṣluḥ)&nbsp; » sans 
+- [corps] āyas du cache ḥafṣ (doctrine R511)&nbsp;: aṣ-Ṣāffāt 107 — imprimée « &nbsp; 107&nbsp; », numéro identique, texte concordant au cac
+- [corps] mécanique de la passe&nbsp;: claim posé par takeover légal du canal principal (hadith3-pdf-mut23h2x-410 — trace 1a1ce7065e34bd49-r
+- [corps] UTC) et tenu jusqu’à la livraison&nbsp;; doctrine WIP-10min appliquée (matériaux adjudiqués committés et poussés avant la livraiso
+- [corps] PARALLÈLE&nbsp;: 1 — aucun autre slot en cours, Task ID croissant unique.
+- [corps] Leçon 22&nbsp;: des règles de la compensation (fidya) — le livre d’al-Ḥadīth de troisième année de l’enseignement collégial tradit
+- [corps] Le numéro, inversé dans la couche texte (« &nbsp; 2521&nbsp; »), est tranché chiffre par chiffre sur image&nbsp;: 1252.
+- [corps] Sous la bannière « &nbsp; fiqh al-ḥadīth&nbsp; », la recherche légale se déploie en deux grandes sections — premièrement&nbsp;: la
+- [corps] La page de clôture (p.152) ouvre la leçon suivante par la bannière « &nbsp; al-iʾdād al-qablī&nbsp; » et la consigne « &nbsp; aḥfi
+- [corps] GARDÉ (non sécable) : Les compensations (fidya) pendant le pèlerinage&nbsp; » (livrée R689, 46 594 car au registre), porte l’annonce
+- [corps] adjudications d’image de la présente passe (tr-tmp/qa-crops-r689c/ — six pages plein-cadre, dix zooms, huit microcrops dont quatre
+- [corps] āyas du cache ḥafṣ (doctrine R511)&nbsp;: al-Baqara — imprimée « &nbsp; 195&nbsp; » deux fois, décalage régional d’une unité (le c
+- [corps] mécanique de la passe&nbsp;: claim posé par le canal principal (hadith3-pdf-mut23h2x-411 — trace 1a1cf01d0f8f7441-r689-main, 09h12
+- [corps] UTC) et libéré après livraison&nbsp;; leçon 411 produite par la mécanique rodée de la leçon 410 (couche logique PDF — mots réinver
+- [corps] PARALLÈLE&nbsp;: 1 — aucun autre slot en cours, Task ID croissant unique.
+- [corps] Leçon 23&nbsp;: les règles de la ʿumra — le livre d’al-Ḥadīth de troisième année de l’enseignement collégial traditionnel (Muwaṭṭa
+- [corps] La recherche légale re-citera ce texte pour fonder le miqāt de la ʿumra et le débat du chawwāl (l’exploitation opposera à la sente
+- [corps] Le numéro, inversé dans la couche texte (« &nbsp; 099&nbsp; »), est tranché chiffre par chiffre sur image&nbsp;: 990&nbsp;; le mat
+- [corps] Le texte porte la vocalisation du terme&nbsp;: le muhill — celui qui est revêtu de l’état — prononcé au nominatif&nbsp;; le numéro
+- [corps] Le mot naqiyy est adjudiqué sur image&nbsp;: la couche pleine-page qui portait « &nbsp; naqa&nbsp; » et le canon des notices qui p
+- [corps] Le mot de la troisième glose est adjudiqué sur image&nbsp;: le terme glosé imprimé fa-’tiriḍ lī est tenu lettre à lettre — la couc
+- [corps] La confirmation d’at-tirmidhī (ḥasan ṣaḥīḥ) scelle la première voie&nbsp;; la parole de Mālik (مَالِك) est adjudiquée sur image le
+- [corps] L’ouverture de la citation est adjudiquée sur image lettre à lettre&nbsp;: fa-ammā al-ʿumra tenu (la couche pleine-page qui portai
+- [corps] La première parole de la réponse de Saʿīd est adjudiquée sur image lettre à lettre&nbsp;: naʿam — oui — le n-’-m tenu point par po
+- [corps] L’invite ouvre la recherche&nbsp;: le statut de la ʿumra dans les mois du ḥajj — la divergence des écoles sur la ʿumra seule dans 
+- [corps] La page de clôture (p.158) ouvre la leçon suivante par la bannière « &nbsp; al-iʾdād al-qablī&nbsp; » et la consigne « &nbsp; aḥfi
+- [corps] adjudications d’image de la présente passe (tr-tmp/m412-r690/ — huit bandes calibrées 600 dpi + huit zooms ciblés, recoupées à la 
+- [corps] numéros du Muwaṭṭaʾ tranchés chiffre par chiffre (couches texte inversées signalées)&nbsp;: 991 (« &nbsp; 199&nbsp; » dans la couc
+- [corps] āyas du cache ḥafṣ (doctrine R511)&nbsp;: al-Ḥajj — imprimée « &nbsp; l’āya&nbsp;: 30&nbsp; », le cache la compte 32 (le fragment 
+- [corps] mécanique de la passe&nbsp;: claim pdf-mut23h2x-412 tenu par le canal principal (trace 1a1cf2a819520149-r690-main, posée 10h04&nbs
+- [corps] UTC, rafraîchie à l’entrée de la passe&nbsp; — la préparation d’extraction et de lectures VLM était faite&nbsp;: pages-412/ (sept 
+- [corps] PARALLÈLE&nbsp;: 1 — le présent canal seul sur le slot, claims actifs d’autres ouvriers hors hadith-3es (uh2), Task ID croissant u
+- [corps] Leçon 24&nbsp;: les règles de la victime sacrificielle (aḥkām al-aḍḥiyya) — le livre d’al-Ḥadīth de troisième année de l’enseignem
+- [corps] La calligraphie imprimée livre l’āya lettre à lettre&nbsp;: immole pour ton Seigneur et sacrifie (fa-ṣalli li-rabbika wa-nḥar) — l
+- [corps] Le numéro, inversé dans la couche texte (« &nbsp; 7631&nbsp; »), est tranché chiffre par chiffre sur image&nbsp;: 1367.
+- [corps] Le numéro, inversé dans la couche texte (« &nbsp; 4631&nbsp; »), est tranché chiffre par chiffre sur image&nbsp;: 1364.
+- [corps] Le numéro, inversé dans la couche texte (« &nbsp; 4531&nbsp; »), est tranché chiffre par chiffre sur image&nbsp;: 1354&nbsp;; la b
+- [corps] GARDÉ (non sécable) : J’expose le statut de celui qui immole sa bête après la prière et avant l’immolation de l’imām (ubayyin ḥukm m
+- [corps] adjudications d’image de la présente passe (tr-tmp/m413-r691/ — seize bandes calibrées + un zoom composite à sept bandes + un zoom
+- [corps] incertitudes consignées (une incertaine = incertaine, doctrine du corpus)&nbsp;: (1) le point du rāʾ de naḥara dans le n° 1354 est
+- [corps] (10) la distribution d’ibn al-qaṣṣār — « &nbsp; le jour de l’immolation est déterminé, non compté, non inconnu&nbsp; »&nbsp;: l’or
+- [corps] méthode de la passe&nbsp;: reprise du chantier préparé en fin de session précédente (les seize bandes extraites et committées — co
+- [corps] QA typographique qa-lesson.py avant pose (auto-fix NNBSP et apostrophes), verify-hadith3-pdf413.py avant commit (garde-doublon, ma
+- [corps] Leçon 25&nbsp;: les conditions de la victime sacrificielle et le statut de l’association dans l’offrande (chourūṭ al-aḍḥiyya wa-ḥu
+- [corps] bornes&nbsp;: leçon 25 imprimée = p.164-169 du PDF source hadith-3-iadadi_text.pdf (196 p.) — p.163, dernière page de la leçon 24 
+- [corps] numéros du Muwaṭṭaʾ imprimés&nbsp;: 1352 (al-barāʾ, p.164), 1353 (ʿabd Allāh b. ʿumar, p.165), 1360 (jābir, p.165), 1362 (citation
+- [corps] adjudications par l’image&nbsp;: (1) la chaîne du n° 1352 — مَالِكٌ عَنْ عَمْرِو بْنِ الْحَارِثِ عَنْ عُبَيْدِ بْنِ قَيْسٍ عَنِ ال
+- [corps] (2) le n° 1360 — نَحَرْنَا (« &nbsp;nous avons immolé&nbsp; »), tranché sur image p.165 (la couche logique portait تَحَرْنَا, récu
+- [corps] (3) la notice d’al-barāʾ — استَشْهَر يوم بدر (« &nbsp;s’est présenté au jour de Badr&nbsp; »), tranché sur image (les couches port
+- [corps] (4) le glosse — ظَلْعُها (non خُلْفُها que la couche texte avait produit, récusé)&nbsp;;
+- [corps] (6) p.168 — le verbe فَيُقْرَعُ (le tirage au sort), tranché par le zoom composite ×3 (la descente sous la ligne et les points du 
+- [corps] (3) p.167 — الجَمَاء dans la section de la formation (l’image et la couche logique concordent sur j-m-ʾ, le VLM avait produit الجم
+- [corps] (5) p.169 — l’iʾdād annonce النبيذة (le concept de la nabīḏ), la matière exacte sera fixée par la leçon 26 (slot 415)&nbsp;;
+- [corps] méthode de la passe&nbsp;: reprise du chantier préparé en fin de session précédente (les six pages p.164-p.169 rendues plein-cadre
+- [corps] QA typographique qa-lesson.py avant pose (auto-fix NNBSP et apostrophes), verify-hadith3-pdf414.py avant commit (garde-doublon, ma
+- [corps] Leçon 26&nbsp;: les règles de la bête d’offrande et de la ʿaqīqa (aḥkām aḍ-ḍabīḥa wa-al-ʿaqīqa (أَحْكَامُ الذَّبِيحَةِ وَالْعَقِيق
+- [corps] Éléments de preuve consignés pour cette livraison de la leçon 26 (aḥkām aḍ-ḍabīḥa wa-al-ʿaqīqa, manuel p.170-p.176, slot pdf-mut23
+- [corps] La source imprimée du manuel a été reconstituée après recyclage du bac à sable&nbsp;: le volume original (196 pages, édition 2019)
+- [corps] Les micro-crops à trois cents points par pouce ont fixé les numéros d’ordre&nbsp;: 1376 (p.170), 1378 et 1375 (p.171), 1381 (p.173
+- [corps] La chaîne de fabrication a suivi le protocole de la leçon 25&nbsp;: pages rendues en images et lues directement, zooms dédiés aux 
+- [corps] Points restés ouverts consignés pour la reprise&nbsp;: la pose effective dans le registre et la chaîne git (ramasse, poussée, sauv
+- [corps] Leçon 27&nbsp;: les règles de la chasse (aḥkām aṣ-ṣayd (أَحْكَامُ الصَّيْد)) — le livre d’al-Ḥadīth de troisième année de l’enseig
+- [corps] Lecture directe des sources&nbsp;: le manuel officiel (196 p., identité vérifiée à l’ouverture p.177 du médaillon de la leçon ving
+- [corps] Structure respectée&nbsp;: le registre des livres porte le slot pdf-mut23h2x-416 avec les sept clés intacts (docId, html, htmlFr, 
+- [corps] Contrôles de livraison&nbsp;: la porte de la faute de frappe (zéro faute&nbsp;; avertissements légitimes pour les sourates citées 
+- [corps] Points restés ouverts consignés pour la reprise&nbsp;: la poussée effective attend la remise en place de la clé d’accès après recy
+- [corps] Leçon 28: les animaux licites et illicites à la consommation (mā yajūzu min aʾkli al-ḥayawān wa-mā lā yajūzu (مَا يَجُوزُ مِنْ أَك
+- [corps] Lecture directe des sources: le manuel officiel (196 p., source content/textbooks-src/hadith-3-iadadi_text.pdf du dépôt, identité 
+- [corps] Structure respectée: le registre des livres porte le slot pdf-mut23h2x-417 avec les sept clés intacts (docId, html, htmlFr, pdfOnl
+- [corps] Contrôles de livraison: la porte de la faute de frappe (zéro faute; avertissements légitimes pour les sourates citées sans numéro 
+- [corps] Points restés ouverts consignés pour la reprise: le numéro d’identité exact du document dans le registre se fixe à la pose par le 
+- [corps] Lecture directe des sources: le manuel officiel (196 p., source content/textbooks-src/hadith-3-iadadi_text.pdf du dépôt, identité 
+- [corps] Structure respectée: le registre des livres porte le slot pdf-mut23h2x-418 avec les sept clés intacts (docId, html, htmlFr, pdfOnl
+- [corps] Arbitrages consignés: le titre p.191 « لَائِحَةُ الْمَصَادِرِ وَالْمَرَاجِعِ » (couche texte + vignette concordantes, la lecture V
+- [corps] « دَارُ الْمَعْرِفَةِ دَارُ الْبَيْضَاءِ » sans séparateur (deux lectures); l’entrée 15 imprime « بِغِنَايَةِ » (zoom + vignette, 
+- [corps] Contrôles de livraison: la porte de la faute de frappe (guillemets appariés, balises appariées, zéro marqueur interdit, zéro doubl
+- [corps] État du livre après la pose: le livre hadith-3es est complet — 29/29 slots posés (390-418), la liste des sources étant la dernière
+
+## hadith-5ep — 11 action(s)
+- [corps] « Qu’il dise du bien ou quʾil se taise »: car quiconque a cru en Dieu selon la vérité de sa foi redoute Sa menace, espère Sa récom
+- [corps] L’excellence dans le traitement du voisin et la bienveillance à son égard, comme on est bienveillant envers les proches parents; l
+- [corps] J’expose le sens de la garde de Dieu — Très-Haut — et de l’attachement à Lui (maʿnā ḥifẓi llāhi taʿālā wa-t-ta’alluqi bih (مَعْنَى
+- [corps] GARDÉ (non sécable) : (يَا غُلَامُ إِنِّي أُعَلِّمُكَ كَلِمَاتٍ: احْفَظِ اللهَ يَحْفَظْكَ…)), la leçon expose le sens de la garde de
+- [corps] Que je me familiarise avec le sens de la garde de Dieu (ʿan ’ata’arrafa maʿnā ḥifẓi llāh (أَنْ أَتَعَرَّفَ مَعْنَى حِفْظِ اللهِ)).
+- [corps] Que je réalise le fruit de la garde de Dieu et le lien entre elle et la foi en Son décret (ʿan ʿudrika ṯamarata ḥifẓi llāhi wa-l-’
+- [corps] Au nombre des fruits de la garde de Dieu — Très-Haut — et de l’attachement à Lui, en demande et en sollicitation, en secret comme 
+- [corps] Qu’est-ce donc que la garde de Dieu?
+- [corps] Quel est le mérite de la garde de Dieu — Très-Haut — et de l’attachement à Lui (mā faḍlu ḥifẓi llāhi taʿālā wa-t-ta’alluqi bih (مَ
+- [corps] Premièrement: le sens de la garde de Dieu — Très-Haut — et ses fruits (ʾawwalan: maʿnā ḥifẓi llāhi taʿālā wa-ṯamarātih (أولاً: مَع
+- [corps] Au nombre des fruits de cela (wa-min ṯamarāti ḏālika (وَمِنْ ثَمَرَاتِ ذَلِكَ)): lorsque tu gardes les commandements de Dieu comme
+
+## hadith-6ep — 23 action(s)
+- [annot] Ṣaḥīḥ Muslim, livre de la bienfaisance, des liens de parenté et des bons usages, chapitre du mérite de l’écart du nuisible du chem
+- [annot] La Génisse (al-Baqara) : 176 — le verset cité est le 177 ; le tirage imprime « 176 », coquille consignée
+- [annot] Le Repentir (at-Tawba) : 93 — le verset cité est le 92 ; le tirage imprime « 93 », coquille consignée
+- [annot] Les Femmes (an-Nisāʾ) : 58 — le verset cité est le 59 ; le tirage imprime « 58 », coquille consignée
+- [annot] La Lumière (an-Nūr) : 49 — le verset cité est le 51 ; le tirage imprime « 49 », coquille consignée
+- [annot] Les Femmes (an-Nisāʾ) : 64 — le verset cité est le 65 ; le tirage imprime « 64 », coquille consignée
+- [annot] Les Femmes (an-Nisāʾ) : 58 — le verset cité est le 59 ; le tirage imprime « 58 », coquille consignée
+- [annot] La Génisse (al-Baqara) : 176 — le verset cité est le 177 ; le tirage imprime « 176 », coquille consignée
+- [annot] L’Araignée (al-ʿAnkabūt) : 54 — le verset cité est le 45 ; le tirage imprime « 54 », coquille consignée
+- [annot] Le Repentir (at-Tawba) : 104 — le verset cité est le 103 ; le tirage imprime « 104 », coquille consignée
+- [annot] La Génisse (al-Baqara) : 182 — le verset cité est le 183 ; le tirage imprime « 182 », coquille consignée
+- [annot] al-Baqarah: 82 — le verset cité est le 83 ; le tirage imprime « 82 », coquille consignée
+- [annot] Le Repentir (at-Tawba) : 120 — le verset cité est le 119 ; le tirage imprime « 120 », coquille consignée
+- [annot] Abraham (Ibrāhīm) : 26-27 — les versets cités sont les 24-25 ; le tirage imprime « 26-27 », coquille consignée
+- [annot] La Génisse (al-Baqara) : 227— le verset cité est le 229 ; le tirage imprime « 227 », coquille consignée
+- [annot] La Génisse (al-Baqara) : 186— le verset cité est le 187 ; le tirage imprime « 186 », coquille consignée
+- [annot] La Génisse (al-Baqara) : 227— le verset cité est le 229 ; le tirage imprime « 227 », coquille consignée
+- [annot] Le Pèlerinage (al-Ḥaǧǧ) : 39 — le verset cité est le 41 ; le tirage imprime « 39 », coquille consignée
+- [annot] Le Repentir (at-Tawba) : 72 — le verset cité est le 71 ; le tirage imprime « 72 », coquille consignée
+- [annot] Les Appartements (al-Ḥuǧurāt) : 11-10 — le tirage imprime la référence dans l’ordre « 11-10 » ; l’ordre usuel serait « 10-11 », co
+- [annot] Le Repentir (at-Tawba) : 120 — le verset cité est le 119 ; coquille de référence consignée
+- [corps] l’application à saisir les temps, et la garde contre d’en négliger la mise en valeur (l-ḥarṣu ʿalà ġtināmi l-ʾawqāt, wa-l-ḥaḏaru m
+- [corps] N.d.T.: le tirage imprime (بَلَعَتْ) avec ʿayn aux deux occurrences de la leçon, là où le canon des Quarante lit (بَلَغَتْ) avec ġ
+
+## hadith-tanawi-1 — 47 action(s)
+- [annot] verset reproduit en image dans le manuel : « Et s’ils persistent en la décision du divorce, alors Allah est Audient, Scient » — la
+- [corps] Le verset de la persistance est reproduit en image dans le manuel (emplacement vide au scan): « Et s’ils persistent en la décision
+- [annot] verset reproduit en image dans le manuel : « O Prophète ! Pourquoi, en recherchant l’agrément de tes femmes, t’interdis-tu ce qu’A
+- [annot] verset reproduit en image dans le manuel : « Allah ne vous sanctionne pas pour la frivolité dans vos serments, mais Il vous sancti
+- [corps] Les deux versets de la leçon sont reproduits en images dans le manuel (emplacements vides au scan) et sont restaurés ici verbatim 
+- [annot] verset reproduit en image dans le manuel : « Pour ceux qui font le serment de se priver de leurs femmes, il y a un délai d’attente
+- [corps] Le verset de l’īlāʾ est reproduit en image dans le manuel (emplacement vide au scan); la référence imprimée porte « la sourate (2)
+- [corps] GARDÉ (non sécable) : Quand vous vous mariez avec des croyantes et qu’ensuite vous divorcez d’avec elles avant de les avoir touchées
+- [annot] reproduction en image dans le manuel — l’ouverture de la sourate : « Allah a bien entendu la parole de celle qui discutait avec to
+- [annot] suite de la reproduction : « Ceux qui comparent leurs femmes au dos de leurs mères puis reviennent sur ce qu’ils ont dit, doivent 
+- [annot] reproduction en image dans le manuel : « Ceux qui comparent leurs femmes au dos de leurs mères puis reviennent sur ce qu’ils ont d
+- [annot] reproduction en image dans le manuel : « Ceux qui comparent leurs femmes au dos de leurs mères puis reviennent sur ce qu’ils ont d
+- [annot] reproduction en image dans le manuel : « Mais celui qui n’en trouve pas les moyens doit jeûner alors deux mois consécutifs avant d
+- [corps] Le partage restauré ici (versets 1-2, puis 3-4) est reconstruit d’après la mise en page de l’imprimé.
+- [corps] Sur la formule originaire: la référence imprimée sous l’image porte « la sourate al-Mujādila, à partir du verset 3 »; le verset qu
+- [annot] reproduction en image dans le manuel, aujourd’hui vide au scan ; la référence imprimée : « la sourate al-Baqara (الْبَقَرَة), vers
+- [annot] reproduction en image dans le manuel : « On vous a permis, la nuit d’as-Siyâm, d’avoir des rapports avec vos femmes ; elles sont u
+- [annot] reproduction en image dans le manuel : « Mais s’ils se décident au divorce, (celui-ci devient exécutoire) car Allah est certes Aud
+- [annot] l’emplacement du verset est vide dans l’imprimé après « et le Très Haut a dit » : « … Et il ne vous est pas permis de reprendre qu
+- [annot] reproduction en image dans le manuel : « Mais s’ils se décident au divorce, (celui-ci devient exécutoire) car Allah est certes Aud
+- [annot] reproduction en image dans le manuel : « Et les femmes divorcées doivent observer un délai d’attente de trois menstrues ; … Quant 
+- [corps] Trois emplacements portent la référence imprimée « la sourate al-Baqara (الْبَقَرَة), verset 226 »; l’examen du contenu exégétique
+- [corps] (2) les deux emplacements de l’analyse (le commentaire « or les menstrues ne sont point un qurʾ, de sorte que le cas exigeait l’ex
+- [corps] S’y ajoutent deux citations dans le corps: le verset de aṭ-Ṭalāq (référence imprimée « 2 », concordante; le texte manquait, parent
+- [corps] La pension paie la possession perdue; la demeure paie la garde encore due: deux causes différentes, deux devoirs différents — l’an
+- [corps] La femme peut pardonner l’or qu’on lui doit; elle ne peut point défaire la garde que Dieu a dressée autour de son honneur et de ce
+- [corps] Deux parenthèses muettes de l’original — le texte du verset manquant sous la référence — sont restaurées verbatim au cache coraniq
+- [corps] « la sourate al-Baqara (الْبَقَرَة), verset 226 » à DEUX emplacements (l’apparent du Coran invoqué par les mêmes imams pour le com
+- [corps] « la sourate al-Baqara (الْبَقَرَة), verset 229 » à un emplacement (le préjudice interdit de la reprise sans besoin) — le verset 2
+- [corps] Références imprimées: « la sourate an-Nisāʾ, verset 35 » à CINQ emplacements (le verset cité dans le dire de ʿAlī sur les deux arb
+- [corps] Textes restaurés 4:35 et 5:1 verbatim au cache, chaque invocation répétée comme dans le manuel.
+- [corps] Les emplacements de versets: cinq emplacements de reproduction en image dans le manuel — 0 image portée, le scan n’y conserve que 
+- [corps] Références imprimées: « la sourate al-Baqara (الْبَقَرَة), verset 232 » à TROIS emplacements (la preuve par le Livre de l’obligati
+- [corps] Références imprimées: « la sourate al-Baqara (الْبَقَرَة), verset 232 » à UN emplacement (la preuve coranique du deuil obligatoire
+- [corps] « La sourate al-Baqara (الْبَقَرَة), verset 238 » à UN emplacement (la durée de l’année poursuivie en l’islam) — le verset 2:238 e
+- [corps] Sur l’étiquette du verset d’al-Baqara (الْبَقَرَة): l’imprimé porte « al-Baqara (الْبَقَرَة) 231 » en appui de la condition des de
+- [corps] Sur le verset d’an-Nisāʾ (4:23): le verset des prohibées, cité deux fois dans la leçon — pour l’apposition des mères de lait et de
+- [annot] reproduction en image dans le manuel, aujourd’hui vide au scan ; la référence imprimée : “ la sourate an-Nisāʾ, verset 23 ” — rest
+- [annot] reproduction en image dans le manuel, aujourd’hui vide au scan ; la référence imprimée : « la sourate an-Nisāʾ, verset 23 » — la m
+- [annot] reproduction en image dans le manuel, aujourd’hui vide au scan ; la référence imprimée : « la sourate an-Nisāʾ, verset 24 » — rest
+- [annot] reproduction en image dans le manuel, aujourd’hui vide au scan ; la référence imprimée : « la sourate an-Nisāʾ, verset 23 » — la m
+- [annot] reproduction en image dans le manuel, aujourd’hui vide au scan ; la référence imprimée : « la sourate an-Nisāʾ, verset 23 » — la m
+- [corps] Textes restaurés verbatim au cache coranique.
+- [corps] Sur le verset de l’azm: « et s’ils résolvent le divorce, alors Allah est l’Audient, le Savant » (al-Baqara (الْبَقَرَة) 2:227) — v
+- [corps] L’interdiction de la reprise après la troisième est portée par le verset suivant le compte: « puis s’il la répudia, elle ne lui es
+- [corps] Sur le demi-douaire de la non-consommée: le dire de Mālik (مَالِك) — « à elle la moitié du douaire, et nulle retraite sur elle » —
+- [corps] [glose de vocalisation de la nisba: le jīm (جِيم) portant damma et le mīm (مِيم) fatha, la lettre demeure sans point] — le Makkan;
+
+## hadith-tanawi-2 — 35 action(s)
+- [corps] Réserves de transcription: quelques portions du bloc d’analyse et du ṯarǧama restent dégradées dans la couche texte (marquées « ar
+- [annot] الموطأ رقم: 1943 — الصيغة مقروءة من المونتاج (800 dpi)، موافق من قريب لصيغة الموطأ المشهورة «فثمرها للبائع إلا أن يشترط المبتاع» —
+- [corps] Réserves de transcription: couche OCR très dégradée — le posé est ancré sur la lecture directe des pages 17-22 (135 dpi) avec micr
+- [annot] الصيغة مُتَعَثِّرَةٌ في الطبقة («المنتعع») — area؛ صيغة الموطأ المشهور «أُرِّخَتِ العرية بالخراص» — variant consigné
+- [corps] [الموطأ رقم 1951] (صيغة الطبعة «أَرَّحَصَ»، لُقِئت 800 dpi؛ الموطأ المشهور «أَرَّحَ» — variant consigné)
+- [corps] Textes légaux (an-nuṣūṣ aš-šarʿiyya): deux hadiths du Muwaṭṭaʾ — M1951 (Ibn ʿUmar): « le Prophète ﷺ a accordé un ajournement (arra
+- [corps] Réserves de transcription (détaillées): politique appliquée — garbles évidents redressés à la convergence OCR + lecture directe (u
+- [corps] Réserves de transcription (détaillées): politique appliquée — garbles évidents redressés à la convergence OCR + lecture directe (a
+- [corps] « ḥalf » et virgule du bloc dʼAbū Ḥanīfa relus au 600 dpi); passages non rétablis balisés « area » dans le posé: le qualificatif d
+- [corps] الشروح المعجمية: المزابنة: من الزبن: أي البيع بالسوم؛ وقيل من مُزاَبَنة النخل. والمحاقلة: من حقل الزرع، وهو بيع الزرع القائم بحبٍّ
+- [corps] Réserves de transcription: la couche texte du scan est fortement dégradée sur cette leçon (segmentation des mots arabes rompue); l
+- [annot] couche fortement dégradée, lecture au montage R819, réserves consignées
+- [corps] Analyse: le livre traite la murāṭala comme l’échange d’UNE monnaie avec sa même espèce à la balance (et non l’échange de denrées, 
+- [corps] Réserves de transcription: couche texte très dégradée sur p.60 et p.63 (segmentation des lignes rompue); lectures au montage R819 
+- [corps] GARDÉ (non sécable) : [يُوثَّق نقل مالك عن الزرقاني عند الإدماج — اختيار نص الدرس مرهون بمراجعة الأصل — يُستبدل نصًّا من المصدر عند 
+- [corps] GARDÉ (non sécable) : [يُوثَّق الروي عند الإدماج — يُستبدل نصًّا من المصدر عند توافره — A REMPLACER]
+- [annot] couche dégradée, réserves consignées
+- [annot] sections suite du livre pp.145-149 — couche OCR très dégradée ; les verdicts machine consignés à la MATRICE (ج 5/64 المنتقى, السمن
+- [corps] Réserves de transcription: couche texte très dégradée (segmentation rompue pp.142-149); lectures au montage R819, passages marqués
+- [corps] [تحرير من قريب، يُراجَع عند الإدماج — يُستبدل نصًّا من المصدر عند توافره — A REMPLACER]؛ ومن شائع في الموطأ عن مالك: أن بيع الخيار
+- [annot] couche dégradée, lecture area
+- [annot] couche dégradée, réserves consignées
+- [annot] couche dégradée, réserves consignées
+- [annot] sections suite pp.180-185 — couche OCR très dégradée ; pose détaillée à compléter au tour suivant
+- [corps] Réserves de transcription: couche texte très dégradée; lectures au montage R819 avec passages « area »; sections pp.180-185 à pose
+- [annot] الموطأ رقم 2105 area — couche : « 7 » résiduel
+- [annot] GARDÉE (balises traversantes) : couche : « لاَ تُبْعَوُوا الإِبَلَ وَالعَتَمَ؟ — area
+- [annot] الموطأ رقم 2106 area — couche très dégradée
+- [annot] couche : « وَإِذَا <ل» — area
+- [annot] couche — area
+- [annot] couche dégradée
+- [annot] couche dégradée, sections suite pp.188-193 à compléter au tour suivant
+- [annot] couche dégradée
+- [annot] couche fortement dégradée, réserves consignées
+- [corps] Réserves de transcription: couche texte fortement dégradée sur les dix pages de la leçon; lectures au montage R819, passages « are
+
+## hadith-tanawi-3 — 319 action(s)
+- [corps] Leçon 1: les règles de la commandite (qirāḍ) (أَحْكَامُ الْقِرَاضِ) — le livre d’al-Ḥadīth de troisième année de l’enseignement se
+- [corps] La traversée de l’Irak au retour (فَلَمَّا قَفَلَا — قِفْلَا: رَجَعَا dans le Fahm) consigne le tirage; la fin du récit est vérifi
+- [corps] GARDÉ (non sécable) : Quant à l’usure, elle ne comporte que la restitution, jamais, et il n’est pas permis d’elle peu ni beaucoup, n
+- [corps] Le verdict est celui d’al-ʿIǧlī ( lecture « al-Ḥumaydī » de la vignette 110 dpi corrigée aux passes 300 dpi — consignée)&nbsp;.
+- [corps] Deux anomalies du tirage consignées: la première calligraphie imprime l’āya de la dette ﴿وَإِذَا تَدَايَنْتُمْ بِدَيْنٍ إِلَىٰ أَج
+- [corps] Le membre de phrase final oscille aux passes entre « la bi-ḍamān » (sans garantie — retenu, cohérent avec la définition juridique 
+- [corps] Le membre final est pris aux deux passes 300 dpi concordantes (الْإِجَارَةِ الْمَجْهُولَةِ) — la lecture « al-ǧabīla » de la vigne
+- [corps] Le mot اسْتِئْنَاثِ oscille aux trois témoins (les formes « istiʾnāǧa/istiʾnāʾa » consignées); le titre de la source tenu des deux
+- [corps] Le mot du dernier membre est l’incertitude majeure de la page: les formes lues « al-ǧahūr/al-laḥhūl/al-ǧahūl » ne sont pas des mot
+- [corps] Le mot التَّقْصِيرِ tenu des deux passes (la forme « at-tafṣīl » de ma lecture 110 dpi consignée)&nbsp;.
+- [corps] La calligraphie warsh imprime ﴿فَاَنْتَشِرُوْا فِي الْاَرْضِ وَابْتَغُوْا مِنْ فَضْلِ اللّٰهِ﴾ (al-Ǧumuʿa 10, identifiée par deux 
+- [corps] Lectures consignées: la bande 300 dpi lisait « lā yahbu minhu šayʾan wa-lā yaʿṭī minhu sāʾilan wa-lā ġazīrahu » — la forme canoniq
+- [corps] Leçon 2: la condition dans la commandite (qirāḍ) (الشَّرْطُ فِي الْقِرَاضِ) — le livre d’al-Ḥadīth de troisième année de l’enseign
+- [corps] Le mot عَصْلٌ tenu des deux vignettes 110 dpi (les bandes 300 dpi lisent « ʿamal » — les deux formes consignées); عَوْدُ رَأْسِ ال
+- [corps] Les deux clauses finales — d’abord l’interdiction générale, puis l’exception de l’envoi nommé — arbitrées de la bande 300 dpi et d
+- [corps] Le membre central فَهُوَ عَمَلٌ وَعَيْنٌ مَعْلُومَةً بِعَيْنٍ مَجْهُولَةٍ arbitrés des deux témoins — la bande 300 dpi a bouclé su
+- [corps] La vignette 110 dpi lisait « al-ʿuqūl ad-dāʾima/al-ḥabba wa-l-walūda » — corrigé aux deux passes 300 dpi (الْعُقُودِ الْمَالِيَّةِ
+- [corps] Leçon 3: la dette et le rendu de comptes dans la commandite (qirāḍ) (الدَّيْنُ وَالْمُحَاسَبَةُ فِي الْقِرَاضِ) — le livre d’al-Ḥa
+- [corps] Cette leçon — résolue cette session: la bande 300 dpi, le titre de la rubrique (إِبْقَاءُ الدَّيْنِ بِيَدِ مَنْ هُوَ عَلَيْهِ قِرَ
+- [corps] GARDÉ (non sécable) : Il a dit: rien du bénéfice de la commandite n’est pris jusqu’à ce que le maître de la richesse soit présent, p
+- [corps] Le membre وَرَأْسُ الْمَالِ عِنْدِي وَافِرٌ arbitrés des deux témoins (la bande « wa-rāsu mālika wāfir ʿindī » — la vignette « wa-
+- [corps] Leçon 4: le dépassement et la garantie dans la commandite (qirāḍ) (التَّعَرُّضُ وَالضَّمَانُ فِي الْقِرَاضِ ) — le livre d’al-Ḥadī
+- [corps] La page d’ouverture p.33 porte le médaillon du titre: التَّعَرُّضُ وَالضَّمَانُ فِي الْقِرَاضِ (« le dépassement et la garantie da
+- [corps] Le membre لِصَلْحَةِ التَّعَاقُدَيْنِ مَعًا tenu de la bande (la couche lit لما لم يصلح التصرف فيه — la forme consignée); le verbe
+- [corps] Le membre فَإِذَا اشْتَرَطَ نَقَلَ الضَّمَانَ عَنْ مَحَلِّهِ tenu de la bande et de la couche (la passe اِقْتَضَى ذَلِكَ فَسَادَ ا
+- [corps] Le verbe نَقَلَهُ tenu de la bande (la couche et la vignette lisent نَفَتْهُ — les deux formes consignées, la canonique retenue av
+- [corps] Le membre فَالْأَوَّلُ ضَامِنٌ corrigé de la passe فَلَا وَلَ ضَامَنٌ (la couche فَالْأَوَّلُ ضَامِنٌ soutient); فَيَلْزَمُهُ corr
+- [corps] Le membre فِيهِمَا corrigé de la passe فِيهَا (la canonique du duel retenue — la couche de p.36 lit aussi فِيهَا , consignée)&nbsp
+- [corps] Le badge 2267 tenu des deux zooms (la couche ne l’avait pas décodé — le set leçon 5 n’est pas monotone après le set leçon 4); le m
+- [corps] Le verbe أَزْرَعَ corrigé des trois lectures أَزْدَرَعَ (la canonique أَزْرَعَ retenue, consignée); les mots قَالَ: وَإِنِ tenu du
+- [corps] Le mot زَيْتُونٍ corrigé de la lecture bande p.42 رَيْتُونٍ (la bande fiqh p.44 et la canonique lisent زَيْتُونٍ — les deux formes
+- [corps] Le membre إِذَا خَرَجَ وَاسْتَقَلَّ tenu de la bande et de la couche (la canonique probable إِذَا خَرَجَ seul consignée — les deux
+- [corps] Le label de la fiche استخلاص المضامين tenu de la couche (la bande lit استخلاص الخَصائص — les deux formes consignées); le mot بُرْد
+- [corps] Le membre وَالْمُفَاعَلَةُ فِيهَا إِمَّا لِلْمُوَاضَحَةِ corrigé des lectures fragmentées (وَالْمُتَاعَلِهِ / وَالْفَاعِلَةُ — la 
+- [corps] Le verbe فَيَخْرُصُ corrigé de la passe فَأَخْرَصَ (la canonique فَيَخْرُصُ retenue); le membre وَهِيَ مُسْتَثْنَاةٌ مِنَ الْأَصْو
+- [corps] Le membre مِكْيَالَةً مَعْلُومَةً corrigé de la passe مِكْبَلَةَ مَعْلُومَةٍ (la canonique probable consignée — les deux formes ti
+- [corps] Le membre وَلِلْقِسْمَةِ لِاخْتِلَافِ الْحَاجَةِ tenu de la couche (la bande lit والزروعِ — les deux formes consignées, la canoniq
+- [corps] Le mot أُوَضًا corrigé des lectures أُيْضًا (la canonique retenue, consignée); la citation d’ouverture أَوْ مَا أُشِبَهَ tenu de l
+- [corps] Le membre وَكَانَ الثَّلَاثُ فَدْوَنَ tenu de la bande (les passes وَكَانَ الثَّلَاثُ فَدْوَنَ consignées, la canonique probable و
+- [corps] Le membre وَتَذْكُرَى الْأَرْضَ corrigé des lectures وَتَذْكُرَى / وَتَكُونِي (la canonique وَتُكْرَى retenue, consignée); le memb
+- [corps] Le verbe يَسْتَقِي corrigé des lectures يَسْقِي (les deux formes consignées, le sens de l’irrigation pour le maître retenu); le me
+- [corps] La page d’ouverture p.49 porte le médaillon du titre: أحكام كراء الأرض (« les règles de la location de terre » — le badge lit الرَ
+- [corps] Le membre مُحْتَاجًا إِلَيْهِ tenu de la couche (la bande lit مِنْ مَحْتَاجَاتٍ إِلَيْهِ — les deux formes consignées); إِلَى مَا 
+- [corps] Les deux questions de transition: فَمَا حُكْمُ كِرَاءِ الْأَرْضِ؟ وَمَا سَبَبُ اخْتِلَافِ الْعُلَمَاءِ فِي ذَلِكَ؟ (« quel est alo
+- [corps] Le nom de l’intermédiaire رِبْعِيَّةَ tenu de la bande et de la couche (la vignette lit رَبِيعَةَ — les deux formes consignées); l
+- [corps] Le badge n° 2290 tenu de la vignette et de la bande (la couche ne le lit pas — consigné); la fin لَا بَأْسَ بِهِ tenue des trois l
+- [corps] Les arbitrages: تَكَارَى tenu de la bande, du zoom et de la couche (تَكَارَى أَرْضًا); la canonique تَحَارَى consignée; فَلَمْ تَز
+- [corps] Les arbitrages: الأَنْصَارِيُ الْحَارِثِيُ tenu de la couche, de la bande et du zoom; la vignette lisait الأَصْمَرِيُ الْحَاضِرِيُ
+- [corps] Le médaillon الفَهْم ouvre sur la rubrique الشَّرْح: avec deux gloses: ـ الْمُزَارِعُ: جَمْعُ مُزْرَعَةٍ، وَهِي مَكَانُ الزَّرْعِ 
+- [corps] Le titre اسْتِخْلَاصِ الْمَضَامِينِ tenu de la couche (استخلاص المضامين); la bande lit اسْتَخْلَاصِ الْخَصَائِمِ — consignée; l’it
+- [corps] Le membre لِاخْتِلَافِهِمْ tenu de la couche (اختلف الفقهاء... كثيرا؛ لاختلافهم في); la bande lit لَا اخْتِلَافُهُمْ — consignée; 
+- [corps] La rubrique rouge: أَوْلًا: الْمَانِعُونَ لِكِرَاءِ الْأَرْضِ (« premièrement: les interdicteurs de la location de terre») — la te
+- [corps] Les arbitrages: ذَهَبَ tenu de la couche (ذهب الحسن) et de la canonique (la bande et le zoom lisent نَهَبَ — consignée); الْأَصَمُ
+- [corps] Les arbitrages: الْغُرَرِ tenu de la couche (deux occurrences الغرر p.51 et p.52) et de la canonique; la bande lit الْعَزْرِ au p.
+- [corps] La rubrique rouge: ثَانِيًا: الْجَائِزُونَ لِكِرَاءِ الْأَرْضِ (« deuxièmement: les passants de la location de terre») — la couche
+- [corps] Le paragraphe d’introduction: ذَهَبَ جُمْهُورُ الْفُقَهَاءِ إِلَى جَوَازِ كِرَاءِ الْأَرْضِ، عَلَى تَفْصِيلٍ فِي ذَلِكَ هُوَ الْآت
+- [corps] L’item vert: 1 – جَوَازُ كِرَائِهَا بِمَا عَدَا الطَّعَامَ وَمَا تَنْبُتُهُ مِمَّا لَا يَطُولُ مَكْثُهُ (« 1 — la passabilité de s
+- [corps] Les arbitrages: مَشْهُورٌ tenu de la bande (deux occurrences) et de la couche (مشهور); عَنْ رَافِعٍ tenu de la bande et du zoom (l
+- [corps] Le membre أَنَهَى عَنْ كِرَاءِهَا tenu de la bande (أَنَهَى) et du zoom; la couche lit أنهى sans أَ — les deux formes consignées; 
+- [corps] Les arbitrages: لِلشَّيْبَانِيِّ tenu de la bande (للشيبيني / للشيْباني — les deux formes consignées); فِي بَعْضِ tenu de la canon
+- [corps] GARDÉ (non sécable) : Khadīj est relevé au Prophète, et c’est ce sur quoi était l’œuvre des Compagnons et des Suiveurs; ʿAbd ar-Raḥm
+- [corps] Le premier bloc p.52: رَضِيَ اللهُ عَنْهُ، كَمَا جَاءَ فِي الْمُوَطَّأِ، عَنْ مَالِكَ أَنَّهُ بَلَغَهُ: أَنَّ عَبْدَ الرَّحْمَنِ ب
+- [corps] Les arbitrages: بِمَا تَنْبُتُهُ tenu de la couche (أوبماتنبته) et de la bande (أَوْ بِمَا تَنْبُتُهُ); كَقُطْنٍ وَكَتَّانٍ tenu d
+- [corps] Les arbitrages: عَنْ رَافِعٍ tenu de la couche (عن رافع); la bande p.52-0 lit عَنْ رَفِيعٍ — consignée; يُؤَاجِرُونَ tenu de la ba
+- [corps] Les arbitrages: الْعُزْرَ / الْعُزْرِ tenu des deux bandes et du zoom; la couche lit الغرر aux deux occurrences — consignée; بِذَر
+- [corps] GARDÉ (non sécable) : Et les débuts des jidāwil: les commencements des petites rivières]»); les arbitrages: مَسَابِلُ tenu de la ban
+- [corps] L’item vert: 3 – جَوَازُ كِرَائِهَا بِكُلِّ شَيْءٍ (« 3 — la passabilité de son bail par toute chose»); tenu de la bande et du zoo
+- [corps] Les arbitrages: ذَهَبَ الْبَعْضُ tenu de la bande et du zoom (ذهب البعض); la couche ne le lit pas — consignée; جُزْءًا خَارِجًا te
+- [corps] Les arbitrages: مَالِكِيَّةُ الْأَنْدَلُسِ tenu de la bande et du zoom (مالكية الأندلس); خَالَفُوا فِيهَا مَالِكًا tenu de la band
+- [corps] Le médaillon التَّقْوِيم (tenu de la couche p.53, après la citation dʿIbn al-ʿArabī) porte trois questions: 1 – أَذْكُرْ مَذْهَبَ 
+- [corps] Les arbitrages: la question 1 tenu de la couche (أذكر مذهب الإمام مالك وحجته في حكم كراء الأرض); la bande lit وَحُجَّتُهُ / وَحَيْ
+- [corps] Les arbitrages: سُئِلَ سَالِمُ بْنُ عَبْدِ اللهِ tenu de la couche (أنهسألسالمَبْنعَبدالله), de la bande (سُئِلَ سَالِمٌ بْنُ عَبْ
+- [corps] Les arbitrages: يُكْرِي tenu de la canonique; la couche lit أكرّى, la bande أَكْرَى , le zoom أَكْرَى ; les formes consignées; بِم
+- [corps] La rubrique d’ouverture p.54: أَرَاجِعْ شَرْحَ الزَّرْقَانِي وَأَجِبْ عَنِ الآتِي: (« revis le Charḥ az-Zarqānī et réponds à ce qu
+- [corps] Les arbitrages: la question 1: قَوْلُ سَالِمٍ tenu de la couche (قول سالم) et du zoom; la bande lit سَعِيدٍ (la canonique probable
+- [corps] Le médaillon الْإِعْدَادُ الْقَبْلِي (tenu de la couche الإعداد القبلي, du zoom et de la bande; la vignette lisait الإِعْدَادُ الت
+- [corps] Le membre بِتَحْقِيقِ الْمَصْلَحَةِ tenu de la couche (امصلحة); la bande lit الصِّلَةِ — consignée; le membre مَا لَهُ مِنْ أَهَمِ
+- [corps] Les deux questions de transition: فَمَا الشَّفْعَةُ؟؟ وَمَا الْحُكْمَةُ مِنْهَا؟؟ وَمَا الَّذِي تَقَعُ فِيهِ الشَّفْعَةُ؟؟ وَمَا ا
+- [corps] L’intermédiaire عَنِ ابْنِ شِهَابٍ tenu de la couche (عن ابن شهاب), du zoom et de la vignette; la bande lit عَنْ أَبِي سُهَيْبٍ — 
+- [corps] Les arbitrages: شُقَّصًا arbitré: la couche lit شقصًا aux deux occurrences (p.55 et p.58), la bande p.58 شُقَّصًا , le zoom p.55 ش
+- [corps] Les arbitrages: أَحَدُ الشُّرَكَاءِ tenu de la couche (أحَدْالشركاء); la bande lit أَحَدُهُمَا — consignée; بِقَدْرِ حِصَّتِي tenu
+- [corps] Les arbitrages: فِي السِّتِّةِ tenu de la bande (في السّتّة) et de la couche (في الستة); le zoom lit فِي السَّنَةِ — consigné; تُو
+- [corps] Les arbitrages: la première glose tenu de la couche (حدود: جمع حدء وهوهنا ماتتميز بهالأملاك بعد القسمة وأصل الحدالمنع) et de la ba
+- [corps] Les arbitrages: le titre اسْتِخْلَاصِ الْمَضَامِينِ tenu de la couche (استخلاص المضامين); la bande lit اسْتِخْلَاصِ الْخَصَائِصِ —
+- [corps] Les arbitrages: لُغَةً: الْحَظْمِ arbitré: la couche lit لغة: الحضم (avec la teneur الضم من شفعت الشيء ضممته فهي ضم نصيب إلى نصيب)
+- [corps] Les arbitrages: عَلَى الشِّياعِ arbitré: la couche lit على الشياع, le zoom على الشّياع ; la bande lit عَلَى الثَّمَنِ ; la forme ع
+- [corps] L’item vert: 2 – مَشْرُوعِيَّةُ الشُّفْعَةِ وَالْحُكْمَةُ مِنْهَا (« 2 — la légitimité de la préemption et la sagesse qui en décou
+- [corps] Le corps: دَلَّ عَلَى مَشْرُوعِيَّةِ الشُّفْعَةِ مَا رَوَاهُ مَالِكٌ: «أَنَّ رَسُولَ اللهِ ﷺ قَضَى بِالشُّفْعَةِ فِيمَا لَمْ يُقْس
+- [corps] La suite: وَالْحُكْمَةُ مِنْ تَشْرِيعِ الشُّفْعَةِ هِيَ دَفْعُ ضرَرِ الشَّرِيكِ الْجَدِيدِ الَّذِي هُوَ الْمُشْتَرِي لِنَصِيبِ الش
+- [corps] La clôture: وَالْعِبْرَةُ بِمَظَنَّةِ الضرَرِ لَا بِتَحَقُّقِهِ كَمَا يَقُولُ مُحَقِّقُو عُلَمَاءِ الْأُصُولِ ، وَغَلَبَةُ الظَّنِ
+- [corps] La rubrique rouge: ثَانِيًا: مَا تَقَعُ فِيهِ الشُّفْعَةُ (« deuxièmement: ce en quoi tombe la préemption») — tenu du zoom (ثَانِي
+- [corps] L’item vert: 1 – الشُّفْعَةُ فِي الْعِقَارِ الْمُشْتَرَكِ عَلَى الشِّياعِ (« 1 — la préemption dans l’immeuble indivis commun sur 
+- [corps] Les arbitrages: لِمَا فِي الْمُوَطَّأِ مِنْ tenu de la couche (لمافيالموطأمنأن) et du zoom (لَمَا فِي الْوَطَأِ — les formes consi
+- [corps] Les arbitrages: زَادَ فِي حَدِيثِ جَابِرٍ عِنْدَ الْبُخَارِيِّ tenu de la couche (زا في حدث جابر عند البخاري) et de la bande (زَاد
+- [corps] La clôture de l’item: وَالْبَيْهَقِيُّ عَنِ ابْنِ عَبَّاسٍ مَرْفُوعًا: «الشُّفْعَةُ فِي كُلِّ شَيْءٍ » ، وَحَمَلَهُ الْجُمْهُورُ ع
+- [corps] L’item vert: 2 – الشُّفْعَةُ فِيمَا انْتَقَلَ مِنْ يَدِ الشَّرِيكِ بِعَوْضٍ (« 2 — la préemption dans ce qui s’est transféré de la
+- [corps] Les arbitrages: فَتُثْبَتُ tenu de la bande (فَتُثْبُتُ الشفعة ); la couche lit فتحق — consignée; هِبَةَ الثَّوَابِ arbitré: la ba
+- [corps] Les arbitrages: سَلِمُوا tenu de la bande (وَإِنْ شَاءُوا سَلَمُوا ) et de la couche (وإن شاؤوا سلموا — les deux formes consignées
+- [corps] Les arbitrages: وَبِمَا أَنَّ arbitré: la bande lit وَبِمَا أَنَّ , la couche وبما أن, le zoom وَبِمَا أَنَّ ; la variante بِمَا أ
+- [corps] Le premier: ـ قَالَ مَالِكٌ: «وَالشُّفْعَةُ ثَابِتَةٌ فِي مَالِ الْمَيِّتِ كَمَا هِيَ فِي مَالِ الْحَيِّ فَإِنْ خَشِيَ أَهْلُ الْم
+- [corps] (« ʾUmm Salama, que Dieu l’agrée: elle est la mère des croyants Hind b. ʾAbī ʾUmayya, que Dieu l’agrée; le Messager de Dieu l’a ép
+- [corps] Le médailon violet porte, après le badge 11 surmonté de la mention verticale اَلدَّرْسُ, le titre أَحْكَامُ غَلْقِ الرَّهْنِ; les 
+- [corps] 3 – أَنْ أَدْرِكَ الْمَعَانِيَ وَالْأَحْكَامَ الْمَقْصُودَةَ مِنَ الرَّهْنِ. — l’item 3: la lecture d’image الْعَلَانِيَةَ est con
+- [corps] شَرَعَ الْإِسْلَامُ الْمَعَامَلَاتِ الْمَالِيَّةَ بِكُلِّ أَنْوَاعِهَا، سَوَاءَ مَا تَعَلَّقَ مِنْهَا بِالْمُعَاوَضَاتِ أَوِ التَّ
+- [corps] Puis: فَقَالَ تَعَالَى ﴿يَا أَيُّهَا الَّذِينَ آمَنُوا إِذَا تَدَايَنْتُمْ بِدَيْنٍ إِلَى أَجَلٍ مُسَمًّى فَاكْتُبُوهُ﴾ [البَقَرَة
+- [corps] وَإِذَا تَعَذَّرَ التَّوْثِيقُ بِالْكِتَابَةِ لِسَفَرٍ أَوْ غَيْرِهِ، فَإِنَّ مِنْ حَقِّ السَّلَفِ أَوِ الْبَائِعِ إِلَى أَجَلٍ أَ
+- [corps] Puis le commentaire de Mālik: قَالَ يَحْيَى قَالَ مَالِكٌ «وَتَفْسِيرُ ذَلِكَ فِيمَا نَرَى وَاللهُ أَعْلَمُ، أَنْ يَرْهَنَ الرَّجُ
+- [corps] Sous le médailon الْفَهْمُ, la rubrique rouge الشَّرْحُ: donne les gloses: نَرَى: بِضَمِّ النُّونِ، مِنَ النَّظَرِ. — la première 
+- [corps] Puis فَضْلٌ: زِيَادَةٌ. puis مُنْفَسِخًا: لَا عِبْرَةَ بِهِ. puis يُغْلَقُ الرَّهْنُ: غَلْقُ الرَّهْنِ ضِدُّ افْتِكَاكِهِ.; les le
+- [corps] Sous le titre vert اسْتِخْلَاصُ الْمَضَامِينَ (les lectures d’image اسْتِخْلَاصُ الْخُصَامِينَ et الْخِصَاصِ sont consignées), tro
+- [corps] Sous le médailon فَقْهُ الْأَحَادِيثِ, la rubrique rouge أَوَّلًا: تَعْرِيفُ الرَّهْنِ وَحُكْمُهُ ouvre sur le titre vert ١ – تَعْ
+- [corps] GARDÉ (non sécable) : [حُدُودِ ابْنِ عَرْفَةَ بِشَرْحِ الرَّصَّاعِ: 304]; les lectures « المراهنة/الرهن » de la bande et du zoom son
+- [corps] Sous la rubrique rouge ثَانِيًا: تَعْرِيفُ غَلْقِ الرَّهْنِ وَحُكْمُهُ (les lectures d’image تَصْرِيفُ/غَلَّقِ sont consignées) et
+- [corps] وَالْحِكْمَةُ مِنَ النَّهْيِ عَنْ غِلَاقِ الرَّهْنِ مَا فِي ذَلِكَ مِنَ الْغَرَرِ، وَأَكْلِ أَمْوَالِ النَّاسِ بِالْبَاطِلِ، وَذَل
+- [corps] Sous le médailon الِاسْتِثْمَارُ (la lecture d’image الِاسْتِثْنَاءُ est consignée), l’encadré crème porte la citation d’al-Māzarī
+- [corps] Sous le médailon الِإِعْدَادُ الْقَبْلِيُّ (la lecture d’image التَّبْلِي est consignée): أَحْفَظْ أَحَادِيثَ الدَّرْسِ الْآتِي وَ
+- [corps] Le médailon porte, après le badge 12 surmonté de la mention اَلدَّرْسُ, le titre أَحْكَامُ رَهْنِ الثَّمَرِ وَالْحَيَوَانِ; les le
+- [corps] Le tamhīd (التَّمْهِيدُ): الْهَدَفُ مِنَ الرَّهْنِ هُوَ التَّوْثِيقُ وَضَمَانُ الْحُقُوقِ لِأَصْحَابِهَا، وَلِذَلِكَ جَازَ بِكُلِّ
+- [corps] GARDÉ (non sécable) : [الْمُوَطَّأُ رَقْم: 2143]; la forme de l’introduction diverge entre la bande (فَيَكُونُ) et le zoom (فَكَانَ)
+- [corps] GARDÉ (non sécable) : [الْمُوَطَّأُ رَقْم: 2145]; la lecture d’image أَنَّ مِنْ أُمِّ النَّاسِ est consignée (confusion de points, b
+- [corps] GARDÉ (non sécable) : [الْمُوَطَّأُ رَقْم: 2147]; arbitrage de l’ouverture (3 lectures d’image فِي الرَّجُلِ يَكُونُ لَهُ contre le 
+- [corps] Sous le titre vert اسْتِخْلَاصُ الْخُصَاصِ&nbsp;(les lectures d’image الْمَضَامِينَ consignées), deux consignes: 1 – أَسْتَخْلِصُ 
+- [corps] Sous le titre فَقْهُ الْأَحَادِيثِ et la rubrique rouge أَوَّلًا: حُكْمُ رَهْنِ الثَّمَرِ وَالْحَيَوَانِ, le titre vert ١ – حُكْمُ
+- [corps] GARDÉ (non sécable) : [الْمُوَطَّأُ: 2144]; les lectures d’image de cette phrase sont les plus corrompues de la leçon (les 3 témoins
+- [corps] 2 – أَبْحَثْ عَنْ حُكْمِ اِخْتِلَافِ الْمُتَرَاهِنِينَ فِي قِدْرِ الدَّيْنِ وَأَجْلِهِ.; la forme الْمُتَرَاهِنِينَ est tenue des 
+- [corps] Le médailon porte, après le badge 13 surmonté de la mention اَلدَّرْسُ, le titre أَحْكَامُ ضَمَانِ الرَّهْنِ; la lecture d’image d
+- [corps] GARDÉ (non sécable) : [السُّنَن الْكُبْرَى لِلْبَيْهَقِي]; le mot التَّفْرِيطِ (zoom net) arbitre les lectures d’image التَّقْرِيبِ/
+- [corps] Le para de la divergence: وَمَا سَبَقَ مِنَ التَّفْصِيلِ بَيْنَ مَا يُغْلَبُ عَلَيْهِ، وَمَا لَا يُغْلَبُ عَلَيْهِ، هُوَ مَذْهَبُ 
+- [corps] Sous le titre vert ٢ – اِخْتِلَافُ الْمُتَرَاهِنِ فِي قَدْرِ الدَّيْنِ: ذَهَبَ الْإِمَامُ مَالِكُ إِلَى أَنَّهُ إِذَا اِخْتَلَفَ ا
+- [corps] GARDÉ (non sécable) : [الْمُوَطَّأُ: 2150]; l’ouverture du quote فِي الرَّجُلَيْنِ يَخْتَلِفَانِ est arbitrée selon la leçon 12 (tro
+- [corps] وَإِنْ كَانَتْ قِيمَةُ الرَّهْنِ أَقَلَّ مِنَ الْعِشْرِينَ الَّتِي سَمَّاهَا أَحْلَفَ الْمُرْتَهِنُ عَلَى الْعِشْرِينَ الَّتِي سَم
+- [corps] Le médailon porte le titre الْقَضَاءُ فِي التَّعَدِّي وَالْخَطَأِ avec le badge 14; les deux lectures d’image du titre calligraphi
+- [corps] وَذَهَبَ أَبُو حَنِيفَةَ [؟] وَالشَّافِعِيُ [؟] وَدَاوُدُ [؟] إِلَى أَنَّهُ لَا يَقْضَى بِالْقِيمَةِ [؟] فِي شَيْءٍ إِلَّا عِنْدَ 
+- [corps] GARDÉ (non sécable) : [الْمُوَطَّأُ رَقْم: 2156]; la clause d’ouverture فَابْتَاعَ tient la bande b106-0 (300 dpi) et le canon de l’
+- [corps] Le médailon porte le titre الْقَضَاءُ فِي الْمِيَاهِ وَأَحْكَامُ الْقِسْمَةِ avec le badge 16 et le mot d’attache الدَّرْسَ; la re
+- [corps] Sous le bandeau تَمْهِيدٌ: الْمَاءُ مِنَ الْأُمُورِ الْأَسَاسِيَّةِ الَّتِي تَقُومُ عَلَيْهَا حَيَاةُ النَّاسِ، قَالَ تَعَالَى: ﴿و
+- [corps] GARDÉ (non sécable) : [الْمُوَطَّأُ رَقْم: 2174]; le mot d’attache سَيْلٍ tient le zoom serré (la passe portant سَبِيلٍ — consignée)
+- [corps] GARDÉ (non sécable) : [الْمُوَطَّأُ رَقْم: 2176]; le matn لَا يُمْنَعُ نَقِيعُ بِئْرٍ tient le zoom serré contre la couche نْقعٌبئر 
+- [corps] GARDÉ (non sécable) : [الْمُوَطَّأُ رَقْم: 2181]; le renvoi 2181 tient le zoom — NUM: 2181 (la couche inversée 1812 — consignée); la
+- [corps] GARDÉ (non sécable) : [الْمُوَطَّأُ رَقْم: 2182]; le renvoi 2182 tient le zoom — NUM: 2182 (la couche inversée 2812 — consignée); la
+- [corps] Sous le titre تَرْجَمَةُ الرَّاوِي: عَبْدُ اللهِ بْنِ أَبِي بَكْرٍ: بْنُ مُحَمَّدٍ بْنِ عَمْرٍو بْنِ حَزْمٍ، الْأَنْصَارِيُّ، الْم
+- [corps] عَمْرَةُ بِنْتُ عَبْدِ الرَّحْمَنِ: الْأَنْصَارِيَّةُ الْمَدِنِيَّةُ، ثِقَةٌ حُجَّةٌ، كَانَتْ فِي حِجْرِ عَائِشَةَ، وَأَكْثَرَتْ ع
+- [corps] ثَوْرُ بْنُ زَيْدٍ الدِّيلِيِّ: بِكَسْرِ الدَّالِ، الْمَدِنِيُّ، ثِقَةٌ، رَوَى عَنْ عِكْرِمَةَ وَجَمَاعَةٍ، وَرَوَى عَنْهُ مَالِكٌ
+- [corps] Sous le médailon الْفَهْمُ et la rubrique rouge الشَّرْحُ:, quatre gloses: الْأَعْلَى: الْأَقْرَبُ إِلَى الْمَاءِ. الْأَسْفَلُ: ال
+- [corps] Sous le bandeau اسْتِخْلَاصُ الْمَضَامِينَ:: 1 – أَسْتَخْلِصُ مِنَ الْأَحَادِيثِ أَنْوَاعَ الْمِيَاهِ وَحُكْمَ كُلِّ نَوْعٍ. 2 – أ
+- [corps] Sous le titre فِقْهُ الْحَدِيثِ et أَوَّلًا: الْقَضَاءُ فِي الْمِيَاهِ: الْمِيَاهُ نَوْعَانِ: مِيَاهٌ لَا يَمْلِكُ أَصْلَهَا كُمِي
+- [corps] Sous la rubrique verte 1 – حُكْمُ مِيَاهِ الْأَنْهَارِ وَالْأَوْدِيَةِ: الْأَصْلُ فِي هَذَا هُوَ قَضَاءُ النَّبِيِّ ﷺ فِي مَهْزُور
+- [corps] قَالَ ابْنُ عَبْدِ الْبَرِّ فِي الْحَدِيثِ: لَا أَعْلَمُهُ يَتَصِلُ مِنْ وَجْهٍ مِنَ الْوُجُوهِ، مَعَ أَنَّهُ حَدِيثٌ مَدِنِيٌّ مَ
+- [corps] Sous la rubrique verte 2 – حُكْمُ مِيَاهِ آبَارِ الْمَاشِيَةِ: الْمُرَادُ بِآبَارِ الْمَاشِيَةِ مَا حَفَرَهُ الرَّجُلُ فِي غَيْرِ 
+- [corps] جَاءَ فِي الْمُجْمُوعَةِ وَالْوَاضِحَةِ عَنْ مَالِكٍ: مَعْنَى الْحَدِيثِ فِي آبَارِ الْمَاشِيَةِ الَّتِي فِي الْفُلُوَاتِ. وُفِي ك
+- [corps] Sous la rubrique verte 3 – حُكْمُ مِيَاهِ الْآبَارِ الْمَمْلُوكَةِ: مَنْ كَانَتْ لَهُ بِئْرٌ مَمْلُوكَةٌ الْأَصْلُ، فَلَهُ التَّصَ
+- [corps] Sous le titre ثَانِيًا: الْقَضَاءُ فِي الْقِسْمَةِ et 1 – تَعْرِيفُ الْقِسْمَةِ وُحُكْمُهَا: أَ – تَعْرِيفُهَا: عَرَّفَهَا ابْنُ ع
+- [corps] بُ – حُكْمُهَا: الْقِسْمَةُ جَائِزَةٌ بِأَنْوَاعِهَا الثَّلَاثَةِ مَعَ التَّفْصِيلِ فِي أَحْكَامِهَا كَمَا هُوَ مُبِينٌ فِي كُتُبِ
+- [corps] Sous la rubrique verte 2 – حُكْمُ الْجَمْعِ بَيْنَ أَجْنَاسٍ مُخْتَلِفَةٍ فِي الْقِسْمَةِ: دَلَّ قَوْلُ الْإِمَامِ مَالِكٍ «إِنَّ 
+- [corps] يَتَجَلَّى مِمَّا سَبَقَ عِنَايَةُ الشَّرِيعَةِ بِالْضَّرُورِيَّاتِ الْخَمْسِ، وُمِنْ وُسَائِلِ حِفْظِهَا حِفْظُ الْمَاءِ الَّذِي 
+- [corps] Sous le bandeau التَّقْوِيمُ: 1 – أَذْكُرُ صُورَتَيْنِ مِنَ الصُّوَرِ الَّتِي لَا يَجُوزُ فِيهَا مَنْعُ الْمَاءِ مَعَ الِاسْتِدْلَ
+- [corps] GARDÉ (non sécable) : [صَحِيحُ الْبُخَارِيِّ، كِتَابُ الْمُسَاقَاةِ، بَابُ شُرْبِ الْأَعْلَى إِلَى الْكَعْبَيْنِ]. ; l’ouverture رَو
+- [corps] Sous l’invite أُقْرَأُ الْحَدِيثَ وُأُجِيبُ عَنِ الْآتِي:: 1 – أُعَرِّفُ بِمَا تَحْتَهُ خَطٌّ فِي الْحَدِيثِ. 2 – أُعَرِّفُ بِالْأ
+- [corps] Sous l’invite أُقْرَأُ أَحَادِيثَ الدَّرْسِ الْقَادِمِ وُأُنْجِزُ الْآتِي:: 1 – أُعَرِّفُ الِاِرْتِفَاقَ وُأَذْكُرُ حُكْمَهُ. 2 – 
+- [corps] L’iʿdād de la leçon 16 (p.119) annonce la leçon 17 sous les rubriques أُقْرَأُ أَحَادِيثَ الدَّرْسِ الْقَادِمِ: 1 – أُذْكُرُ حُكْم
+- [corps] Sous le bandeau أَهْدَافُ الدَّرْسِ (p.120): 1 – أَنْ أَتَعَرَّفَ الِاِرْتِفَاقَ وَأَحْكَامَهُ. 2 – أَنْ أُمَيِّزَ بَيْنَ أَنْوَاع
+- [corps] Sous le bandeau تَمْهِيدٌ: الِاِرْتِفَاقُ مِنَ الْمُبَادِئِ الْأَسَاسِيَّةِ وَالْقِيَمِ الْخُلُقِيَّةِ الَّتِي قَامَتْ عَلَيْهَا ا
+- [corps] مَالِكٌ، عَنْ عَمْرِو بْنِ يَحْيَى الْمَازِنِي عَنْ أَبِيهِ، أَنَّ رَسُولَ اللهِ ﷺ قَالَ: «لَا ضَرَرَ وَلَا ضِرَارَ» [الْمُوَطَّأُ
+- [corps] عَنِ الْأَغَرِّ، عَنْ أَبِي هُرَيْرَةَ: أَنَّ رَسُولَ اللهِ ﷺ قَالَ: «لَا يَمْنَعُ أَحَدُكُمْ جَارَهُ خَشَبَةَ يُغْرِزُهَا فِي جِد
+- [corps] مَالِكٌ، عَنْ عَمْرِو بْنِ يَحْيَى الْمَازِنِيّ، عَنْ أَبِيهِ، «أَنَّ الضَّحَّاكَ بْنَ خَلِيفَةَ سَاقَ خَلِيجًا لَهُ مِنَ الْعُرَي
+- [corps] Sous le titre تَرْجَمَةُ الرَّاوِي: أَبُو هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: هُوَ عَبْدُ الرَّحْمَنِ بْنُ صَخْرٍ الدُّوسِي، أَسْلَمَ 
+- [corps] Sous le médailon الْفَهْمُ et la rubrique rouge الشَّرْحُ:, quatre gloses: لَأَرْمِنَّ بِهَا: أَيْ لَأَصْرِحَنَّ بِهَذِهِ الْمَقَا
+- [corps] Sous le bandeau اسْتِخْلَاصُ الْمَضَامِينَ:: 1 – أَسْتَخْلِصُ مِنَ النُّصُوصِ مَفْهُومَ الِاِرْتِفَاقِ وَحُكْمَهُ. 2 – أَبِينَ أَن
+- [corps] Sous le titre فِقْهُ الْحَدِيثِ et أَوَّلًا: تَعْرِيفُ الِاِرْتِفَاقِ وَحُكْمُهُ: 1 – تَعْرِيفُهُ: أَ – لُغَةً: مَصْدَرُ اِرْتَفَق
+- [corps] بُ – اِصْطِلَاحًا: إِعْطَاءُ مَنَافِعِ الْعِقَارِ عَلَى اِخْتِلَافِ أَنْوَاعِهَا لِمَنْ هُوَ فِي حَاجَةٍ إِلَيْهَا: كَتَمْكِينِ ال
+- [corps] 2 – حُكْمُهُ وُحِكْمَتُهُ: حَثَّ النَّبِيُّ ﷺ فِي كَثِيرٍ مِنَ الْأَحَادِيثِ عَلَى الِاِرْتِفَاقِ، وُحَمَلَ بَعْضُ الْعُلَمَاءِ ذَ
+- [corps] بُ – أَنَّ الْضَّرَرَ مَا لَكَ فِيهِ مَنْفَعَةٌ، وَعَلَى جَارِكَ فِيهِ مُضَرَّةٌ، وَالْضِّرَارَ مَا لَيْسَ لَكَ فِيهِ مَنْفَعَةٌ و
+- [corps] وَفِي قَوْلِهِ ﷺ «لَا ضَرَرَ وَلَا ضِرَارَ» حَذْفٌ، تَقْدِيرُهُ لَا حُوقَ أَوْ إِلْحَاقًا، وُهُوَ إِجَازَةُ اللِّقاءِ: إِجْمَاعًا،
+- [corps] Sous la rubrique ثَانِيًا: مِنْ أَنْوَاعِ الِاِرْتِفَاقِ: الِاِرْتِفَاقُ مُرْتَبِطٌ بِمَنَافِعِ الْعِقَارِ، وُهُوَ يَتَنَوَّعُ بِت
+- [corps] وُقَدْ اِخْتَلَفَ الْعُلَمَاءُ فِي النَّهْيِ الْوَارِدِ فِي الْحَدِيثِ، هَلْ هُوَ لِلْكَرَاهَةِ فَيَكُونُ تَمْكِينُ الْجَارِ جَارَ
+- [corps] فُيَكُونُ تَمْكِينُ الْجَارِ جَارَهُ مِمَّا سَبَقَ وَاجِبًا، بِشَرْطِ اِحْتِيَاجِ الْجَارِ، وَأَنْ لَا يَضَعَ عَلَيْهِ مَا يَتَضَر
+- [corps] وَأُجِيبَ بِأَنَّ قَوْلَهُ هَذَا لَيْسَ نَصًّا فِي الْوُجُوبِ، بَلْ هُوَ مُحْتَمِلٌ لِلنَّدْبِ؛ إِذْ لَوْ كَانَتْ عِنْدَهُ لِلْوُج
+- [corps] Sous la rubrique verte 2 – تَمْكِينُ الْإِنْسَانِ غَيْرَهُ مِنْ إِمْرَارِ الْمَاءِ فِي أَرْضِهِ: جَاءَ فِي الْمُوَطَّأِ أَنَّ الضَ
+- [corps] وَحِينَمَا تَرَافَعَا إِلَى عُمَرَ بْنِ الْخَطَّابِ رَضِيَ اللهُ عَنْهُ قَضَى لِلضَّحَّاكِ بِإِمْرَارِ مَائِهِ، وَقَالَ لِمُحَمَّد
+- [corps] Sous le bandeau التَّقْوِيمُ: 1 – أَعْرِفُ الِاِرْتِفَاقَ مُبَيِّنًا وَجْهَ تَسْمِيَتِهِ وَحُكْمَهُ. 2 – أَسْتَخْلِصُ أَحْكَامَهُ 
+- [corps] Sous le bandeau الِاسْتِثْمَارُ: مَالِكٌ، عَنْ عَمْرِو بْنِ يَحْيَى الْمَازِنِيِّ عَنْ أَبِيهِ، أَنَّهُ قَالَ: «كَانَ فِي حَائِطِ 
+- [corps] Sous l’invite أُقْرَأُ الْحَدِيثَ وُأُجِيبُ عَنِ الْآتِي:: 1 – أُعَرِّفُ بِمَا تَحْتَهُ خَطٌّ. 2 – أُعَرِّفُ بِالصَّحَابِيِّ الْجَ
+- [corps] Sous le bandeau الِإِعْدَادُ الْقَبْلِيُّ et l’invite أُقْرَأُ أَحَادِيثَ الدَّرْسِ الْقَادِمِ وَأَقُومُ بِالْآتِي:: 1 – أُذَكِّرُ
+- [corps] La leçon 18 s’ouvre à la p.127 avec le médaillon portant الْقَضَاءُ فِي ضَمَانِ مَا أَتْلَفَتْهُ الْمَوَاشِي et le badge 18; le ti
+- [corps] Sous le bandeau أَهْدَافُ الدَّرْسِ: 1 – أَنْ أَعْرِفَ حُكْمَ ضَمَانِ الْمَوَاشِي وَمَا أَتْلَفَتْهُ. 2 – أَنْ أُمَيِّزَ بَيْنَ مَ
+- [corps] Sous le bandeau تَمْهِيدٌ: جَعَلَ الشَّرْعُ الِاِتْلَافَ سَبَبًا مِنْ أَسْبَابِ الضَّمَانِ، وَلَمْ يُفَرِّقْ فِي ذَلِكَ بَيْنَ الْ
+- [corps] مَالِكٌ، عَنِ ابْنِ شِهَابٍ عَنْ حَرَامِ بْنِ سَعْدٍ بْنِ مُحَيِّصَةَ: «أَنَّ نَاقَةً لِلْبَرَاءِ بْنِ عَازِبٍ دَخَلَتْ حَائِطَ رَ
+- [corps] - قَالَ يَحْيَى: وَسَمِعْتُ مَالِكًا يَقُولُ?: «الْأَمْرُ عِنْدَنَا فِيمَنْ أَصَابَ شَيْئًا مِنَ الْبَهَائِمِ، إِنَّ عَلَى الَّذِي
+- [corps] – قَالَ يَحْيَى: «وَسَمِعْتُ مَالِكًا يَقُولُ فِي الْجَمَلِ يَصُولُ عَلَى الرَّجُلِ، فَيُخَافُهُ عَلَى نَفْسِهِ، فَيَقْتُلُهُ أَوْ
+- [corps] Sous le titre تَرْجَمَةُ الرَّاوِي: حَرَامُ بْنُ سَعْدٍ: وَقَيْلَ?: بْنُ سَعْدَةَ بْنِ مُحَيِّصَةَ بْنِ مَسْعُودٍ بْنِ كَعْبٍ، الْ
+- [corps] Sous le médailon الْفَهْمُ et la rubrique rouge الشَّرْحُ:, quatre gloses: الْحَوَّائِطُ: جَمْعُ حَائِطٍ، وُهُوَ الْبُسْتَانُ. ; l
+- [corps] Sous le bandeau اسْتِخْلَاصُ الْمَضَامِينَ:: 1 – أَذْكُرُ حُكْمَ ضَمَانِ مَا أَفْسَدَتْهُ الْمَوَاشِي. 2 – مَا حُكْمُ مَنْ أَصَابَ
+- [corps] Sous le titre فِقْهُ الْحَدِيثِ et أَوَّلًا: ضَمَانُ مَا أَفْسَدَتْهُ الْمَوَاشِي: لَا فَرْقَ فِي ضَمَانِ مَا أَفْسَدَتْهُ الْمَوَ
+- [corps] ﴿وَدَاوُودَ وَسُلَيْمَانَ إِذْ يَحْكُمَانِ فِي الْحَرْثِ إِذْ نَفَشَتْ فِيهِ غَنَمُ الْقَوْمِ وَكُنَّا لِحُكْمِهِمْ شَاهِدِينَ﴾ [ا
+- [corps] وَرَدَّ هَذَا الِاسْتِدْلَالِ أَبُو الْوَلِيدِ الْبَاجِي قَائِلًا?: وَلَيْسَ هَذَا بَيِّنًا؛ لِأَنَّهُ لَمْ يَصْرِحْ فِي الْآيَةِ 
+- [corps] Sous la rubrique verte: وَقَالَ أَبُو حَنِيفَةَ?: لَا ضَمَانَ عَلَى أَهْلِ الْمَوَاشِي فِيمَا أَفْسَدَتْ فِي لَيْلٍ وَلَا نَهَارٍ؛
+- [corps] Sous la rubrique verte 2 – مَا يَقَعُ بِهِ ضَمَانُ مَا أَفْسَدَتْهُ الْمَوَاشِي: ذَكَرَ الْبَاجِي أَنَّهُ إِذَا ثَبَتَ أَنَّ عَلَى
+- [corps] Sous le titre ثَانِيًا: الْقَضَاءُ فِيمَنْ أَصَابَ شَيْئًا مِنَ الْبَهَائِمِ et 1 – حُكْمُ ضَمَانِ مَنْ أَصَابَ شَيْئًا مِنَ الْحَ
+- [corps] بُ – الِاعْتِدَاءُ عَلَى الْحَيَوَانِ بِمَا يُؤْثِرُ فِي مَنْفَعَتِهِ الْمَقْصُودَةِ?: إِنْ قَوْلُ الْإِمَامِ مَالِكِ فِيمَا سَبَق
+- [corps] Sous le titre vert 2 – حُكْمُ قَتْلِ الْحَيَوَانِ الصَّائِلِ: إِذَا صَالَ حَيَوَانٌ عَلَى إِنْسَانٍ وَخَافَهُ عَلَى نَفْسِهِ فَلَه
+- [corps] Sous le bandeau التَّقْوِيمُ: أَتَأَمَّلُ الْمَسَائِلَ الْآتِيَةَ وَأَبِينُ الْحُكْمَ فِيهَا مَعَ التَّعْلِيلِ وَالِاسْتِدْلَالِ: 
+- [corps] Sous le bandeau الِاسْتِثْمَارُ: جَاءَ فِي فَتَاوَى مُحَمَّدٍ عَلِيشٍ رَحِمَهُ اللهُ?: «مَا تُقُولُ لَكُمْ فِي رَجُلٍ لَهُ مَوَاشٍ
+- [corps] Sous l’invite أَقْرَأُ الْفَتْوَى وَأُجِيبُ عَنِ الْآتِي:: 1 – أُمَيِّزُ مِنْ خِلَالِ النَّصِّ بَيْنَ الصُّوَرَةِ الَّتِي يَجِبُ ف
+- [corps] Sous le bandeau الِإِعْدَادُ الْقَبْلِيُّ et l’invite أَقْرَأُ أَحَادِيثَ الدَّرْسِ الْقَادِمِ وَأُجِيبُ عَنِ الْآتِي:: 1 – أَبْحَ
+- [corps] La leçon 19 s’ouvre à la p.133 avec le médaillon portant الْقَضَاءُ فِي الِاسْتِصْنَاعِ وَالْحَوَالَةِ وَالْحَمَالَةِ et le badge 
+- [corps] Sous le bandeau أَهْدَافُ الدَّرْسِ: 1 – أَنْ أَتَعَرَّفَ مَا يُقْضَى بِهِ فِي تَضْمِينِ الصَّنَاعِ وَفِي الْحَمَالَةِ وَالْحَوَال
+- [corps] Sous le bandeau تَمْهِيدُ: أَبَاحَ الِإِسْلَامُ مَا اجْتَمَعَ عَلَيْهِ مِنَ العُقُودِ وإن كَانَ فِيهَا بَعْضُ الغَرَرِ؛ لِمَا فِيه
+- [corps] Le tamhīd se clôt sur trois questions: فَمَا الْحُكْمُ إِذَا اِخْتَلَفَ الصَّنَاعُ مَعَ أَرْبَابِ السِّلَعِ فِي الْعَمَلِ؟ وَمَتَى
+- [corps] - قَالَ يَحْيَى: «سَمِعْتُ مَالِكًا يَقُولُ?: فِيمَنْ دُفِعَ إِلَى الغَسَّالِ ثَوْبًا يُصْبِغُهُ، فَصَبَغَهُ، فَقَالَ صَاحِبُ الثَ
+- [corps] - يحيى: «وَسَمِعْتُ مَالِكًا يَقُولُ فِي الصَّبَّاغِ يُدْعَى إِلَيْهِ الثَّوْبُ، فَيُخْطِئُ بِهِ [فَيُدْفَعُهُ إِلَى رَجُلٍ آخَرَ 
+- [corps] - قَالَ يَحْيَى: وَسَمِعْتُ مَالِكًا يَقُولُ?: «الْأَمْرُ عِنْدَنَا فِي الرَّجُلِ يُحَاوِلُ الرَّجُلَ عَلَى الرَّجُلِ بِدَيْنٍ لَه
+- [corps] - قَالَ مَالِكٌ?: «فَأَمَّا الرَّجُلُ يَتَحَمَّلُ لِلرَّجُلِ بِدَيْنٍ لَهُ عَلَى رَجُلٍ آخَرَ، ثُمَّ يَهْلِكُ الْمُتَحَمِّلُ أَوْ 
+- [corps] GARDÉ (non sécable) : - الصَّائِغُ: الذي يصوغ الذهبَ والفضةَ حليًا. ; la couche concordante aux lectures directes (le laveur-teintur
+- [corps] Sous le bandeau اسْتِخْلَاصُ الْمَضَامِينِ: : 1 – أَسْتَخْلِصُ مِنَ الْآثَارِ الْعَمَلَ عِنْدَ اخْتِلَافِ الصَّنَاعِ مَعَ أَرْبَاب
+- [corps] Sous le titre فِقْهُ الْحَدِيثِ, أَوَّلًا: الْقَضَاءُ فِي الِاسْتِصْنَاعِ et 1 – اخْتِلَافُ الصَّانِعِ وَصَاحِبِ السِّلْعَةِ فِي ا
+- [corps] فَذَهَبَ الِإِمَامُ مَالِكٌ إِلَى أَنَّ الْقَوْلَ لِلصَّانِعِ مَعَ يَمِينِهِ؛ لِمَا فِي الْمُوَطَّأِ «قَالَ يَحْيَى: سَمِعْتُ مَال
+- [corps] وَقَالَ أَبُو حَنِيفَةَ وَالشَّافِعِيُّ: الْقَوْلُ لِصَاحِبِ الثَّوْبِ؛ لِأَنَّهُ مُدَّعَى عَلَيْهِ وَالصَّانِعُ مُدَّعٍ، وَبَيَان
+- [corps] 2 – حُكْمُ ضَمَانِ مَا أَتْلَفَهُ الصَّانِعُ خَطَأً: إِذَا أَتْلَفَ الصَّانِعُ سِلْعَةً فَعَلَيْهِ ضَمَانُهَا، سَوَاءٌ أَتْلَفَهَا
+- [corps] Sous ثَانِيًا: الْقَضَاءُ فِي الْحَمَالَةِ وَالْحَوَالَةِ et 1 – تَعْرِيفُ الْحَوَالَةِ وَالْحَمَالَةِ:: أ - الْحَوَالَةُ: فِي الل
+- [corps] ب - الْحَمَالَةُ: فِي اللُّغَةِ مَا يَتَحَمَّلُهُ الِإِنْسَانُ عَنْ غَيْرِهِ مِنْ دِيَةٍ أَوْ غَرَامَةٍ، رِسْبًا وَضَمَانًا وَزِعَ
+- [corps] 2 – الْفَرْقُ بَيْنَ الْحَوَالَةِ وَالْحَمَالَةِ فِي الْحُكْمِ: الْفَرْقُ بَيْنَ الْحَمَالَةِ وَالْحَوَالَةِ هُوَ الْآتِي: : - الْ
+- [corps] GARDÉ (non sécable) : - أَتَأَمَّلُ الْمَسْأَلَتَيْنِ الْآتِيَتَيْنِ وَأُبَيِّنُ كَيْفِيَّةَ الْقَضَاءِ فِيهِمَا مَعَ التَّعْلِيلِ و
+- [corps] [فَتَاوَى مُحَمَّدٍ عَلِيشٍ، 2/172]; la passe de la fatawa est entrelacée sur ses trois quarts (la couche bidi portant les fragmen
+- [corps] Les activités: 1 – أَسْتَخْرِجُ مِنَ النَّصِّ شُرُوطَ تَضْمِينِ الصَّنَاعِ، وَأُقَارِنُ ذَلِكَ بِمَا فِي الدَّرْسِ. 2 – أَسْتَخْرِ
+- [corps] Sous أَحْفَظُ نُصُوصَ الدَّرْسِ الْمُقْبِلِ وَأَبْحَثُ عَنِ الْآتِي: : 1 – أَبْحَثُ عَنْ كَيْفِيَّةِ الْقَضَاءِ فِيمَنْ اِشْتَرَى 
+- [annot] 1 – la première tête se clôt sans lecture certaine (la couche bidi portant les fragments OE / الك / E / عي / يت — consignée, arbit
+- [corps] La leçon 20 s’ouvre à la p.139 avec le médaillon portant الْقَضَاءُ فِي العُيُوبِ فِي البَيْعِ et le badge 20; le titre tient le c
+- [corps] Sous le bandeau أَهْدَافُ الدَّرْسِ: 1 – أَنْ أَتَعَرَّفَ حُكْمَ العُيُوبِ فِي البَيْعِ. 2 – أَنْ أُمَيِّزَ بَيْنَ العُيُوبِ الَّت
+- [corps] Sous le bandeau تَمْهِيدُ: دَعَا الشَّرْعُ إِلَى الصِّدْقِ وَالبَيَانِ وَالْوُضُوحِ فِي البُيُوعِ؛ طَلَبًا لِلْبَرَكَةِ فِيهَا وَح
+- [corps] Le tamhīd se clôt sur deux questions: فَمَا حُكْمُ رَدِّ الْبَيْعِ بِالْعُيُوبِ الَّتِي يَعْلَمُهَا البَائِعُ وَالَّتِي لَا يَعْلَ
+- [corps] - قَالَ يَحْيَى: سَمِعْتُ مَالِكًا يَقُولُ?: «إِذَا ابْتَاعَ الرَّجُلُ ثَوْبًا وَبِهِ عَيْبٌ مِنْ حَرْقٍ أَوْ غَيْرِهِ، قَدْ عَلِم
+- [corps] - قَالَ?: «وَإِنِ ابْتَاعَ رَجُلٌ ثَوْبًا وَبِهِ عَيْبٌ مِنْ حَرْقٍ أَوِ عَوَارٍ، فَزَعَمَ الَّذِي بَاعَهُ أَنَّهُ لَمْ يَعْلَمْ ب
+- [corps] GARDÉ (non sécable) : - مْسِكُ الثُوْبَ: يقبله. ; la couche concordante aux lectures directes (le عَوَارٌ à l’ʿayn ouverte sur le mo
+- [corps] Sous le titre فِقْهُ الْحَدِيثِ, أَوَّلًا: أَحْكَامُ شِرَاءِ سِلْعَةٍ مُعَيَّبَةٍ et 1 – شِرَاءُ سِلْعَةٍ وَبِهَا عَيْبٌ عَلِمَهُ 
+- [corps] «إِذَا ابْتَاعَ الرَّجُلُ ثَوْبًا وَبِهِ عَيْبٌ مِنْ حَرْقٍ أَوْ غَيْرِهِ قَدْ عَلِمَهُ البَائِعُ فَشُهِدَ عَلَيْهِ بِذَلِكَ أَوْ 
+- [corps] وَلَوْ قَطَعَهُ عَلَى غَيْرِ مَا جَرَتْ بِهِ عَادَةُ مِثْلَ ذَلِكَ الثَّوْبِ، مِثْلَ أَنْ يَكُونَ ثَوْبًا وَشْيًا رَفِيعًا، فَيَقْ
+- [corps] 2 – شِرَاءُ سِلْعَةٍ وَبِهَا عَيْبٌ ادَّعَى البَائِعُ أَنَّهُ لَمْ يَعْلَمْهُ: إِذَا ابْتَاعَ رَجُلٌ ثَوْبًا — مَثَلًا — وَبِهِ عَ
+- [corps] Sous ثَانِيًا: ضَمَانُ السِّلْعَةِ فِي الْبَيْعِ الْفَاسِدِ et 1 – ضَمَانُ الْعَيْبِ فِي الْبَيْعِ الْفَاسِدِ:: العِيبُ الحَادِثُ 
+- [corps] Sous 2 – الْوَقْتُ الْمُعْتَبَرُ فِي ضَمَانِ الْعَيْبِ:: الْوَقْتُ الْمُعْتَبَرُ فِي قِيمَةِ الضَّمَانِ فِي الْبَيْعِ الْفَاسِدِ ه
+- [corps] وَإِنَّمَا اعْتُبِرَ يَوْمُ الْقَبْضِ؛ لِأَنَّهَا بِذَلِكَ الْوَقْتِ دَخَلَتْ فِي ضَمَانِهِ بِعَقْدٍ تَرَاضَيَا بِهِ، فَلَهُ مَا ز
+- [corps] وَلَا فِيهِ مِنْ حِمَايَةٍ لِحُقُوقِ البَائِعِ وَالْمُشْتَرِي أَيْضًا، وَذَلِكَ الْعَهْدُ لَهُ؛ قَالَ الِإِمَامُ مَالِكٌ?: «وَإِنَ
+- [corps] Sous la citation du charḥ: قَالَ البَاجِي رَحِمَهُ اللهُ تَعَالَى?: «الْمَبِيعُ كُلُّهُ عَلَى ضَرْبَيْنِ?: ضَرْبٌ لَهُ مِثْلٌ كَال
+- [corps] GARDÉ (non sécable) : - اِمْرَأَةٌ اشْتَرَتْ ثَوْبًا مِنْ تَاجِرٍ لَمْ تَعْلَمْ أَنَّهُ بِهِ عَيْبٌ وَالتَّاجِرُ يَعْلَمُ بِذَلِكَ. 
+- [corps] 1 – أَبِينُ الْفَرْقَ فِي الرَّدِّ بِالْبَيْعِ بَيْنَ مَا لَهُ مِثْلٌ وَمَا لَا مِثْلَ لَهُ، مَعَ التَّعْلِيلِ. 2 – أَسْتَخْرِجُ م
+- [corps] Sous أَحْفَظُ أَحَادِيثَ الدَّرْسِ الْمُقْبِلِ وَأَنْجِزُ الْآتِي: :.2 – أَبْحَثُ فِي كُتُبِ فِقْهِ الْحَدِيثِ عَنْ تَعْرِيفِ الْح
+- [corps] La leçon 21 s’ouvre à la p.145 avec le médaillon portant مَا لَا يَجُوزُ مِنَ النُّحُولِ وَالْعَطِيَّةِ et le badge 21; le titre t
+- [corps] Sous le bandeau تَمْهِيدُ: دَعَتِ الشَّرِيعَةُ الْإِسْلَامِيَّةُ إِلَى البَذْلِ وَالعَطَاءِ؛ لِمَا يَحُقِّقُهُ مِنْ مَقَاصِدَ شَرْ
+- [corps] Sous le bandeau الأَحَادِيثُ, le premier texte: - مَالِكٌ، عَنِ ابْنِ شِهَابٍ، عَنْ حُمَيْدِ بْنِ عَبْدِ الرَّحْمَنِ بْنِ عَوْفٍ و
+- [corps] Le second texte: - مَالِكٌ، عَنِ ابْنِ شِهَابٍ، عَنْ عُرْوَةَ بْنِ الزُّبَيْرِ عَنْ عَائِشَةَ زَوْجِ النَّبِيِّ صَلَّى اللهُ عَلَي
+- [corps] Sous le bandeau تَرْجَمَةُ الرَّاوِي: النُّعْمَانُ بْنُ بَشِيرٍ بْنُ سَعْدٍ رَضِيَ اللهُ عَنْهُ: الأَنْصَارِيُّ الخَزْرَجِيُّ، صَا
+- [corps] Sous le médaillon فِقْهُ الحَدِيثِ, la rubrique أُولًا: تَعْرِيفُ النُّحْلِ وَأَحْكَامِهِ (la couche portant تَعْرِيفُ التَحْلِ — 
+- [corps] وَالنُّحْلُ يُطْلَقُ عَلَى العَطَاءِ لِلْأَوْلَادِ خَاصَّةً، وَيُسَمَّى العَطَاءُ لِغَيْرِهِمْ عَطِيَّةً وَهِبَةً وَصَدَقَةً، وَال
+- [corps] La seconde tête 2 - حُكْمُ النُّحْلِ لِبَعْضِ الْأَوْلَادِ دُونَ بَعْضٍ: اخْتَلَفَ الفُقَهَاءُ فِي حُكْمِ التَّسْوِيَةِ بَيْنَ الْ
+- [corps] Le second dire: الْقَوْلُ الثَّانِي: وُجُوبُ التَّسْوِيَةِ إِنْ قَصَدَ بِالتَّفْضِيلِ الْإِضْرَارَ، وَهُوَ قَوْلُ أَبِي يُوسُفَ، و
+- [corps] Le troisième dire: الْقَوْلُ الثَّالِثُ: اسْتِحْبَابُ التَّسْوِيَةِ، وَهُوَ قَوْلُ الْجُمْهُورِ، وَعَلَيْهِ فَإِنْ فَضَّلَ بَعْضُه
+- [corps] La preuve du premier dire: وَاحْتَجَ الْقَائِلُونَ بِوُجُوبِ التَّسْوِيَةِ بِظَاهِرِ الْأَمْرِ بِالتَّسْوِيَةِ فِي قَوْلِهِ صَلَّى
+- [corps] Le retour du don chez les parents: وَفِي الْحَدِيثِ دَلِيلٌ عَلَى أَنَّ لِلْأَبِ الرُّجُوعَ فِيمَا وَهَبَهُ لِابْنِهِ وَكَذَا لِلْ
+- [corps] Les enseignements du hadith: وَفِي الْحَدِيثِ أَيْضًا نَدْبُ التَّأْلِيفِ بَيْنَ الْإِخْوَةِ وَتَرْكِ مَا يُوقِعُ بَيْنَهُمُ الشَّ
+- [corps] La rubrique ثَانِيًا: حُكْمُ الحِيَازَةِ فِي العَطِيَّةِ (la lecture visuelle d’abord portant ثَالِثًا — la couche et la structure
+- [corps] Sa première tête 1 - اشْتِرَاطُ الحِيَازَةِ فِي النُّحُولِ وَالعَطِيَّةِ: الحِيَازَةُ وَالْقَبْضُ شَرْطٌ فِي تَمَامِ الْهِبَةِ؛ لِ
+- [corps] La seconde tête 2 - بَطْلَانُ العَطِيَّةِ بِمَوْتِ الْمُعْطِي قَبْلَ الحِيَازَةِ (la couche portant قبل الحوز — lire الْحِيَازَةِ 
+- [corps] La sagesse de l’annulation et le texte de ʿUmar: وَإِنَّمَا أَبْطَلَ الشَّرْعُ النِّحْلَةَ إِذَا لَمْ تُحْزَ فِي الْحَيَاةِ سَدًّا
+- [corps] GARDÉ (non sécable) : [الْمُنْتَقَى، 6/101، بِتَصْرِفٍ]; le renvoi tient la couche (المنتقى 6/101 بتصرف — même ouvrage que le renvoi
+- [corps] Sous le bandeau الْقِرَاءَةُ: أَقْرَأُ النَّصَّ مُسَحْضِرًا مُكْتَسَبَاتِ الدَّرْسِ وَأُجِيبُ عَنِ الْآتِي: 1 – أَشْرَحُ مَا تَحْت
+- [corps] Sous le bandeau الْإِعْدَادُ الْقَبْلِيُّ: أَحْفَظُ أَحَادِيثَ الدَّرْسِ الْمُقْبِلِ وَأُجِيبُ عَنِ الْآتِي: 1 – أَذْكُرُ مَا يَجُ
+- [corps] La leçon 22 s’ouvre à la p.151 avec le médaillon portant مَا يَجُوزُ مِنَ العَطِيَّةِ وَالنُّحُولِ et le badge 22; le titre tient 
+- [corps] Sous le bandeau أَهْدَافُ الدَّرْسِ: 1 – أَنْ أَتَعَرَّفَ مَا يَجُوزُ مِنَ الْعَطِيَّةِ وَالنُّحْلِ. 2 – أَنْ أَمِيزَ بَيْنَ مَا ي
+- [corps] Sous le bandeau تَمْهِيدُ: رَغِبَ الشَّرْعُ فِي الْعَطَايَا وَأَحَاطَهَا بِأَحْكَامٍ دَقِيقَةٍ لِتَحْقِيقِ الْمَقَاصِدِ الشَّرْعِي
+- [corps] Sous le bandeau الِأَحَادِيثُ, le cartouche portant le premier matn: قَالَ يَحْيَى: سَمِعْتُ مَالِكًا يَقُولُ: «الْأَمْرُ عِنْدَنَ
+- [corps] La suite du cartouche portant le second matn: قَالَ مَالِكٌ: «مَنْ أَعْطَى عَطِيَّةً لَا يُرِيدُ ثَوَابَهَا، ثُمَّ مَاتَ الْمُعْطَ
+- [corps] Le troisième matn, l’isnad portant مَالِكٌ عَنْ ابْنِ شِهَابٍ عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ: «أَنَّ عُثْمَانَ بْنَ عَفَّانَ قَالَ
+- [corps] Sous le bandeau الْفَهْمُ, la rubrique الشَّرْحُ: – لَا يُرِيدُ ثَوَابَهَا: لَا يَرِيدُ عِوَضَهَا. – فَأَعْلَنَ: أَظْهَرَ ذَلِكَ و
+- [corps] Sous la rubrique اسْتِخْلَاصُ الْمَضَامِينِ: 1 – أَسْتَخْلِصُ مِنَ الْأَثَرِ الْأَوَّلِ مَتَى تَجُوزُ الْعَطِيَّةُ. 2 – أَسْتَخْلِ
+- [corps] GARDÉ (non sécable) : Sous le médaillon فِقْهُ الحَدِيثِ, la rubrique أُولًا: مَا يَجُوزُ مِنَ الْعَطِيَّةِ (la couche portant اولا:
+- [corps] La suite à l’ouverture de la p.153: …لَا يُرِيدُ ثَوَابَهَا فَأَشْهَدَ عَلَيْهَا فَإِنَّهَا ثَابِتَةٌ لِلَّذِي أَعْطَاهَا إِلَّا أ
+- [corps] Les preuves textuelles: وَالدَّلِيلُ عَلَى ذَلِكَ قَوْلُهُ تَعَالَى: ﴿يَا أَيُّهَا الَّذِينَ آمَنُوا أَوْفُوا بِالْعُقُودِ﴾ [الْمَ
+- [corps] GARDÉ (non sécable) : [الْمُنْتَقَى: 6/108]; la ligne tenue de la lecture directe contre une couche entrelacée (les glyphes أهذاعلهو
+- [corps] La règle des deux décès: أَمَّا إِنْ مَاتَ الْمُعْطَى فَوَرَثَتُهُ يَحِلُّونَ مَحَلَّهُ؛ لِقَوْلِ الْإِمَامِ مَالِكٍ: “مَنْ أَعْطَ
+- [corps] La contrainte de la remise: وَإِذَا أَشْهَدَ الْمُعْطِي عَلَى الْعَطِيَّةِ وَقَامَ صَاحِبُهَا لِيَأْخُذَهَا فِي حَيَاةِ الْمُعْطِي
+- [corps] La seconde tête 2 – إِذَا أَنْكَرَ الْمُعْطِي الْعَطِيَّةَ وَأَثْبَتَهَا الْمُعْطَى: مَنْ أَعْطَى عَطِيَّةً ثُمَّ نَكَلَ وَأَنْكَر
+- [corps] Le matn cité: قَالَ مَالِكٌ: “وَمَنْ أَعْطَى عَطِيَّةً ثُمَّ نَكَلَ الَّذِي أَعْطَى فَجَاءَ الَّذِي أُعْطِيَهَا بِشَاهِدٍ يَشْهَدُ
+- [corps] Sous la rubrique ثَانِيًا: مَا يَجُوزُ مِنَ النُّحُولِ (la couche portant ثانياا:ملايجنوزمحنل — l’entrelacement du bandeau consign
+- [corps] GARDÉ (non sécable) : [الْمُنْتَقَى: 6/199]. ; la citation tenue couche + lecture directe (zoom 600&nbsp;dpi — la couche portant كال
+- [corps] Le cas de l’or et de l’argent: وَهَذَا مَا لَمْ تَكُنْ ذَهَبًا أَوْ فِضَّةً، فَعِنْدَهَا إِذَا مَاتَ الِابْنُ فَلَا شَيْءَ لَهُ، إ
+- [corps] GARDÉ (non sécable) : [الْمُنْتَقَى: 6/108]. ; la passe فَفِي الْعُتْبِيَّةِ لِسَحْنُونَ أَنَّ هَذِهِ الْعِدَّةَ لَازِمَةٌ tenue de 
+- [corps] Sous le bandeau الِاعْدَادُ الْقَبْلِيُّ: أَحْفَظُ أَحَادِيثَ الدَّرْسِ الْمُقَابِلِ وَأُجِيبُ عَنِ الْآتِي: 1 – أَعْرِفُ الِاعْتِ
+- [corps] La question liminaire: فَمَا الْمُرَادُ بِالْهِبَةِ وَالصَّدَقَةِ؟ وَمَا حُكْمُ الرُّجُوعِ فِيهِمَا؟ (que faut-il entendre par hib
+- [corps] Sous le bandeau الأَحَادِيثُ, le premier texte, l’isnad مَالِكٌ، عَنْ دَاوُدَ بْنِ الْحُصَيْنِ، عَنْ أَبِي عُطْفَانَ بْنِ طَرِيفٍ 
+- [corps] Le deuxième texte, la formule de relayage قَالَ يَحْيَى: سَمِعْتُ مَالِكًا يَقُولُ et le matn: «الأَمْرُ عِنْدَنَا الَّذِي لَا اخْ
+- [corps] Le troisième texte, même relayage: «الأَمْرُ الْمُجْتَمَعُ عَلَيْهِ عِنْدَنَا فِيمَنْ نَحَلَ وَلَدَهُ نَخْلًا أَوْ أَعْطَاهُ عَطَا
+- [corps] Sous le bandeau اسْتِخْلَاصُ الْمُضَامِينِ: 1 – أَعْرِفُ الْهِبَةَ وَأَبِينَ حُكْمَ الرُّجُوعِ فِيهَا (je définis la hiba et j’exp
+- [corps] La sous-rubrique 1 – تَعْرِيفُهَا: قَالَ ابْنُ عَرَفَةَ رَحِمَهُ اللَّهُ: «الْهِبَةُ لَا لِثَوَابٍ تَمْلِيكُ ذِي مَنْفَعَةٍ لِوَجْ
+- [corps] La branche ب – حُكْمُ الرُّجُوعِ فِي هِبَةِ الثَّوَابِ: وَهِيَ الَّتِي يُرِيدُ مِنْهَا الْوَاهِبُ الْجَزَاءَ وَالْعَوْضَ مِنَ الْم
+- [corps] La branche ج – حُكْمُ اِعْتِصَارِ هِبَةِ الْأَبِ لِوَلَدِهِ: إِذَا أَعْطَى الْأَبُ ابْنَهُ أَوْ بِنْتَهُ عَطَاءً أَوْ نِحْلَةً لَي
+- [corps] Le deuxième empêchement: تَزَوَّجَ الرَّجُلُ الْمَرْأَةَ بِنَاءَ عَلَى مَا أَعْطَاهَا أَبُووَهُ أَوْ أُمُّهَا، أَوْ تَزَوَّجَتِ ال
+- [corps] La sous-rubrique 2 – حُكْمُ اِعْتِصَارِ الصَّدَقَةِ: الرُّجُوعُ فِي الصَّدَقَةِ لَا يَجُوزُ أَيَّا كَانَ الْمُتَصَدَّقُ عَلَيْهِ، 
+- [corps] La clôture de la partie: فَهْيَ وَإِنْ لَمْ يُدَايِنْ وَلَمْ تَزَوَّجْ؛ لِأَنَّهَا إِنَّمَا يُرَادُ بِهَا وَجْهُ اللَّهِ تَعَالَى،
+- [corps] Sous le bandeau الِاسْتِتْمَارُ, le cartouche jaune portant la citation du commentaire: قَالَ الْبَاجِيُّ رَحِمَهُ اللَّهُ تَعَالَ
+- [corps] Le bandeau أَهْدَافُ الدَّرْسِ porte trois objectifs: 1 – أَنْ أَتَعَرَّفَ مَفْهُومَ اللُّقْطَةِ وَحُكْمَهَا (que je connaisse le 
+- [corps] La chaîne complète « son père lui rapporta » tient des zooms et du canon (la couche OCR avait perdu la clause).
+- [corps] Le dialogue bref « C’est fait — Continue — C’est fait » et la finale « tu ne l’aurais pas prise » tenus des zooms ciblés 600-1200 
+- [corps] L’année de mort tient du zoom composite contre la couche bidi « 87 » (miroir numérique); les deux autres pièces passent par des ch
+- [corps] Le mot حِذَاؤُهَا tenu des zooms contre la passe حِدَاؤُهَا de la couche (le chant du chamelier): la glose « ses sabots » tranche.
+- [corps] Sous le bandeau اسْتِخْلَاصُ الْخَصَائِصِ, en tête de la p.172: 1 – أَعْرِضُ اللُّقْطَةَ وَأُمَيِّزُهَا عَنْ غَيْرِهَا (je présent
+- [corps] La chaîne intermédiaire عَنْ أَبِيهِ عَنْ أَبِي دَاوُدَ tient des zooms et du canon d’al-Zurqānī contre la couche muette — elle dé
+- [corps] Le hadith d’Ubayy est bien attesté des deux (al-Bukhārī 2426, Muslim 1723); la venue « la quatrième » tient de la double base couc
+- [corps] La citation de Muslim «فَإِنْ أَبَتْ لَهَا طَالِبٌ فَاسْتَنْفِقْهَا» a été tranchée par le zoom 600 dpi sur la ligne entrelacée de
+- [corps] La p.174 déroule ainsi tout le régime de l’année écoulée: remise au descripteur, possession par permission, responsabilité du disp
+- [corps] La zone médiane dégradée de la couche a été tenue des zooms 600 dpi (le relatif فَقَدَهُ صَاحِبُهُ et la clause عَرَفَ صَاحِبَهُ أ
+- [corps] La chaîne sans « ibn Khālid » suit la tradition biographique de ce Thābit (le Compagnon homonyme de la généalogie de Khulayfa, mor
+- [corps] GARDÉ (non sécable) : Sa définition. قَالَ ابْنُ عَرَفَةَ رَحِمَهُ اللهُ تَعَالَى: «الوَصِيَّةُ فِي عُرْفِ الْفُقَهَاءِ لَا الْفَرَا
+- [corps] La leçon السُّنَّةُ الثَّابِتَةُ عِنْدَنَا الَّتِي لَا اخْتِلَافَ فِيهَا est tenue lettre à lettre des zooms et de l’OCR (les couc
+- [corps] Le vocable أُحَيْبٍ tenu lettre à lettre du zoom de la p.191 (les couches antérieures hésitaient entre وُهَيْبٍ et هِيْبٍ, l’impri
+- [corps] La liste est tenue entrée par entrée lettre à lettre de l’imprimé (OCR pdftotext, zooms 600 dpi et lectures micro par l’IA), année
+- [corps] C’est l’édition d’où le manuel tire ses renvois [الموطأ رقم:...]; le chiffre des centaines est celui de l’imprimé (1434, lu chiffr
+- [corps] 23. التوضيح في شرح المختصر الفرعي لابن الحاجب: للشيخ خليل بن إسحاق المالكي، تحقيق أحمد بن عبد الكريم نجيب، الناشر: مركز نجيبويه لل
+- [corps] 34. الإصابة في تمييز الصحابة: لأبي الفضل أحمد بن علي بن حجر العسقلاني، تحقيق: عادل أحمد عبد الموجود وعلي محمد معوض، الناشر: دار ال
+- [corps] 37. إسعاف المبطأ برجال الموطأ، لعبد الرحمن بن أبي بكر، جلال الدين السيوطي، الناشر: المكتبة التجارية الكبرى - مصر. — le titre exact
+- [corps] La p.200 porte le فهرس الموضوعات — l’index des matières du manuel entier: un tableau à double colonne, à en-tête gris الموضوع | ال
+
+## mantiq-tanawi-1 — 3 action(s)
+- [corps] L’Imam Al-Ghazali - que Dieu lui fasse miséricorde - dit: « Lorsqu’il y avait de nombreux faux pas dans les intelligibles et des s
+- [corps] d- Tout terme qui était composé à l’origine, puis fait nom propre d’une personne spécifique, dont les parties désignent une partie
+- [corps] Par exemple: définir l’âme (al-nafs) par le terme ḥawbāʾ, le miroir par le terme sanjāl, et l’or par le terme nadhar.
+
+## qiraat-tanawi-1 — 65 action(s)
+- [annot] la sourate (29) : 50 — restituée du cache coranique ; voir N.d.T.
+- [annot] la sourate (10) : 68 — restituée du cache ; voir N.d.T.
+- [annot] extrait de la sourate (3) : 180 — restitué du cache ; voir N.d.T.
+- [annot] la sourate (2) : 20 — restituée du cache ; voir N.d.T.
+- [annot] la sourate (2) : 200 — restituée du cache ; le manuel imprime « la Vache : 199 », numérotation du muṣḥaf marocain ; voir N.d.T.
+- [annot] la sourate (74) : 42 — restituée du cache ; le manuel imprime « l’Enveloppé : 41 » ; voir N.d.T.
+- [annot] la sourate (11) : 37 — restituée du cache ; voir N.d.T.
+- [annot] extrait de la sourate (35) : 14 — restitué du cache ; voir N.d.T.
+- [annot] la sourate (2) : 254 — restituée du cache ; voir N.d.T.
+- [annot] la sourate (9) : 88 — restituée du cache ; voir N.d.T.
+- [annot] la sourate (2) : 1 — restituée du cache ; voir N.d.T.
+- [annot] la sourate (7) : 199 — restituée du cache ; voir N.d.T.
+- [annot] passage arrivé embrouillé de l’extraction ; voir N.d.T.
+- [annot] la sourate (78) : 40 — restituée du cache ; voir N.d.T.
+- [annot] la sourate (10) : 99 — restituée du cache ; voir N.d.T.
+- [annot] la sourate (2) : 115 — restituée du cache ; le manuel imprime « la Vache : 114 » ; voir N.d.T.
+- [annot] la sourate (7) : 142 — restituée du cache ; voir N.d.T.
+- [annot] extrait de la sourate (31) : 23 — restitué du cache ; le manuel imprime « Luqmān (لُقْمَانُ) : 22 » ; voir N.d.T.
+- [corps] Verset reproduits en images dans le manuel, restitués du cache coranique et vérifiés verbatim au rasm: la sourate (29): 50 (le cas
+- [annot] la sourate (3) : 85 — restituée du cache coranique ; le manuel imprime « la Famille d’ʿImrān : 84 », numérotation du muṣḥaf maroca
+- [annot] extrait de la sourate (40) : 28 — restitué du cache ; voir N.d.T.
+- [annot] la sourate (12) : 9 — restituée du cache ; voir N.d.T.
+- [annot] la sourate (40) : 41 — restituée du cache ; voir N.d.T.
+- [annot] la sourate (11) : 30 — restituée du cache ; voir N.d.T.
+- [annot] la sourate (15) : 59 — restituée du cache ; voir N.d.T.
+- [annot] la sourate (15) : 61 — restituée du cache ; voir N.d.T.
+- [annot] la sourate (27) : 56 — restituée du cache ; le manuel imprime « les Fourmis : 58 » ; voir N.d.T.
+- [annot] la sourate (54) : 34 — restituée du cache ; voir N.d.T.
+- [annot] extrait de la sourate (12) : 5 — « Ô mon fils, ne raconte pas ta vision à tes frères, car ils monteraient un complot contre toi » 
+- [annot] la sourate (7) : 199 — restituée du cache ; voir N.d.T.
+- [annot] la sourate (62) : 11 — restituée du cache ; voir N.d.T.
+- [annot] la sourate (6) : 127 — restituée du cache ; le manuel imprime « les Troupeaux : 128 » ; voir N.d.T.
+- [annot] extrait de la sourate (16) : 63 — restitué du cache ; voir N.d.T.
+- [annot] extrait de la sourate (42) : 22 — restitué du cache ; le manuel imprime « le Conseil : 20 » ; voir N.d.T.
+- [annot] extrait de la sourate (2) : 249 — restitué du cache ; le manuel imprime « la Vache : 247 » ; voir N.d.T.
+- [annot] extrait de la sourate (74) : 31 — restitué du cache ; le manuel imprime « l’Enveloppé : 31 » ; voir N.d.T.
+- [annot] la sourate (12) : 71 — restituée du cache ; voir N.d.T.
+- [annot] la sourate (114) : 5 — restituée du cache ; voir N.d.T.
+- [annot] la sourate (42) : 47 — restituée du cache ; le manuel imprime « le Conseil : 44 » ; voir N.d.T.
+- [annot] extrait de la sourate (20) : 10 — restitué du cache ; voir N.d.T.
+- [annot] extrait de la sourate (65) : 4 — restitué du cache ; le manuel imprime « le Divorce : 4 » ; voir N.d.T.
+- [corps] Verset reproduits en images dans le manuel, restitués du cache coranique et vérifiés verbatim au rasm: la sourate (3): 85;
+- [annot] la sourate (93) : 5 — restituée du cache coranique ; voir N.d.T.
+- [annot] la sourate (3) : 103 — restituée du cache coranique ; voir N.d.T.
+- [annot] la sourate (16) : 120 — restituée du cache coranique ; voir N.d.T.
+- [annot] la sourate (3) : 185 — restituée du cache coranique ; voir N.d.T.
+- [corps] Verset reproduits en images dans le manuel, restitués du cache coranique et vérifiés verbatim au rasm: la sourate (93): 5 (« l’agr
+- [corps] Les neuf premiers vers du mathn — l’ouverture même de la Shāṭibiyya — sont rendus en table miroire, premier hémistiche en cellule 
+- [annot] la sourate (39) : 22 — restituée du cache coranique ; voir N.d.T.
+- [annot] la sourate (7) : 170 — restituée du cache coranique ; voir N.d.T.
+- [annot] la sourate (45) : 18 — les quatre versets restitués du cache coranique, images perdues du manuel ; voir N.d.T.
+- [corps] Verset reproduits en images dans le manuel, restitués du cache coranique et vérifiés verbatim au rasm: la sourate (39): 22 (le plu
+- [corps] Aucun verset coranique en citation autonome: le fragment « Māliki du Jour de la rétribution » est cité À L’INTÉRIEUR du vers du po
+- [corps] envers ses frères le miroir — à l’éclat souligné de khôl.
+- [corps] envers ses frères le miroir — à l’éclat souligné de khôl.
+- [corps] Et par sa parole “ et la noblesse est son homme … envers ses frères le miroir, à l’éclat souligné de khôl ”, il fit allusion au di
+- [corps] Les trois hadiths, rendus en français avec leurs références imprimées par le manuel (celles-ci traduites): le miroir du croyant [A
+- [corps] Métaphores soutenues: le kenning commercial (la denrée morte au marché, le contraire du bon débit) pour la poésie ignorée; le tiss
+- [corps] « Au matin, tout ruisselant » (mukhḍalan): mouillé — kenning, par le poète, des faveurs que Dieu déversa sur lui, par la garde de 
+- [annot] exemple reproduit en image dans le manuel — perdu à l’extraction : il ne subsiste de la table de jointe que le mot « la fin » (ākh
+- [annot] la source s’interrompt ici — le mot visé est perdu à l’extraction
+- [annot] exemple reproduit en image dans le manuel — perdu à l’extraction
+- [annot] exemple reproduit en image dans le manuel — perdu à l’extraction
+- [annot] le mot — l’image du site est perdue à l’extraction
+- [annot] le mot — l’image du site est perdue à l’extraction
+
+## qiraat-tanawi-2 — 31 action(s)
+- [corps] Le texte officiel du manuel étant indisponible (portail habous hors service), les bays du poème ash-Shāṭibiyya (Ḥirz al-Amānī) son
+- [corps] Le texte officiel du manuel étant indisponible (portail habous hors service), les bays du poème ash-Shāṭibiyya (Ḥirz al-Amānī) son
+- [corps] Le texte officiel du manuel étant indisponible (portail habous hors service), les bays du poème ash-Shāṭibiyya (Ḥirz al-Amānī) son
+- [corps] Le texte officiel du manuel étant indisponible (portail habous hors service), les bays du poème ash-Shāṭibiyya (Ḥirz al-Amānī) son
+- [corps] Le texte officiel du manuel étant indisponible (portail habous hors service), les bays du poème ash-Shāṭibiyya (Ḥirz al-Amānī) son
+- [corps] Le texte officiel du manuel étant indisponible (portail habous hors service), les bays du poème ash-Shāṭibiyya (Ḥirz al-Amānī) son
+- [corps] Le texte officiel du manuel étant indisponible (portail habous hors service), les bays du poème ash-Shāṭibiyya (Ḥirz al-Amānī) son
+- [corps] Le texte officiel du manuel étant indisponible (portail habous hors service), les bays du poème ash-Shāṭibiyya (Ḥirz al-Amānī) son
+- [corps] Le texte officiel du manuel étant indisponible (portail habous hors service), les bays du poème ash-Shāṭibiyya (Ḥirz al-Amānī) son
+- [corps] Le texte officiel du manuel étant indisponible (portail habous hors service), les bays du poème ash-Shāṭibiyya (Ḥirz al-Amānī) son
+- [corps] Le texte officiel du manuel étant indisponible (portail habous hors service), les bays du poème ash-Shāṭibiyya (Ḥirz al-Amānī) son
+- [corps] Le texte officiel du manuel étant indisponible (portail habous hors service), les bays du poème ash-Shāṭibiyya (Ḥirz al-Amānī) son
+- [corps] Le texte officiel du manuel étant indisponible (portail habous hors service), les bays du poème ash-Shāṭibiyya (Ḥirz al-Amānī) son
+- [corps] Le texte officiel du manuel étant indisponible (portail habous hors service), les bays du poème ash-Shāṭibiyya (Ḥirz al-Amānī) son
+- [corps] Le texte officiel du manuel étant indisponible (portail habous hors service), les bays du poème ash-Shāṭibiyya (Ḥirz al-Amānī) son
+- [corps] Le texte officiel du manuel étant indisponible (portail habous hors service), les bays du poème ash-Shāṭibiyya (Ḥirz al-Amānī) son
+- [corps] Le texte officiel du manuel étant indisponible (portail habous hors service), les bays du poème ash-Shāṭibiyya (Ḥirz al-Amānī) son
+- [corps] Le texte officiel du manuel étant indisponible (portail habous hors service), les bays du poème ash-Shāṭibiyya (Ḥirz al-Amānī) son
+- [corps] Le texte officiel du manuel étant indisponible (portail habous hors service), les bays du poème ash-Shāṭibiyya (Ḥirz al-Amānī) son
+- [corps] Le texte officiel du manuel étant indisponible (portail habous hors service), les bays du poème ash-Shāṭibiyya (Ḥirz al-Amānī) son
+- [corps] L’imāla est le geste d’école koufien par excellence chez les deux lecteurs; les instruments phonétiques — duel, passé — restaurent
+- [corps] Le texte officiel du manuel étant indisponible (portail habous hors service), les bays du poème ash-Shāṭibiyya (Ḥirz al-Amānī) son
+- [corps] La famille miroir de la vision: ruʾyāya, ar-ruʾyā, marḍāti — comme khaṭāyā.
+- [corps] Le texte officiel du manuel étant indisponible (portail habous hors service), les bays du poème ash-Shāṭibiyya (Ḥirz al-Amānī) son
+- [corps] La leçon rassemble les fins de versets — site naturel de l’imāla: le mot final fait l’inclinaison ou la garde au fatḥ selon les vo
+- [corps] Le texte officiel du manuel étant indisponible (portail habous hors service), les bays du poème ash-Shāṭibiyya (Ḥirz al-Amānī) son
+- [corps] Le texte officiel du manuel étant indisponible (portail habous hors service), les bays du poème ash-Shāṭibiyya (Ḥirz al-Amānī) son
+- [corps] Le texte officiel du manuel étant indisponible (portail habous hors service), les bays du poème ash-Shāṭibiyya (Ḥirz al-Amānī) son
+- [corps] Le texte officiel du manuel étant indisponible (portail habous hors service), les bays du poème ash-Shāṭibiyya (Ḥirz al-Amānī) son
+- [corps] Le texte officiel du manuel étant indisponible (portail habous hors service), les bays du poème ash-Shāṭibiyya (Ḥirz al-Amānī) son
+- [corps] Le texte officiel du manuel étant indisponible (portail habous hors service), les bays du poème ash-Shāṭibiyya (Ḥirz al-Amānī) son
+
+## rasm-wa-dabt-4ep — 54 action(s)
+- [corps] L’exorde instaure d’emblée le lien entre le Livre révélé et la science que ce manuel transmet&nbsp;: le rasm et le ḍabṭ ne sont po
+- [corps] Sur les exemples imprimés&nbsp;: le livre source citait ses exemples coraniques en dessous du fil du texte&nbsp;; le document numé
+- [corps] Sur les coquilles portées&nbsp;: la graphie du charḥ écrit li-n-nāʾiẓim avec une kasra déplacée là où le sens commande an-nāẓim, l
+- [corps] Sur le protocole des versets&nbsp;: aucun verset coranique n’est cité au fil du document — les citations imprimées étaient des ima
+- [annot] la numérisation est ici parcellaire
+- [annot] la suite du renvoi est tronquée dans la numérisation
+- [corps] Et son dire « &nbsp;mubārak — kayfa&nbsp; », c’est-à-dire&nbsp;: il s’élide en absolu, comme [exemple imprimé non porté par le doc
+- [corps] GARDÉ (non sécable) : Le pluriel sain du féminin: il en a mentionné « &nbsp;ṭayyibāt&nbsp; », comme [exemple imprimé non porté par l
+- [corps] Sur les exemples imprimés&nbsp;: le livre source citait ses versets en images, que la numérisation ne porte pas — les emplacements
+- [corps] Sur les restitutions brèves du chapitre&nbsp;: bāṭil (باطل) — vingt-cinq positions élidées au corpus, dont « &nbsp;al-bāṭilu&nbsp;
+- [corps] Sur la mise en œuvre&nbsp;: le tableau à remplir n’est pas porté par la numérisation&nbsp;; les six mots proposés se vérifient ain
+- [corps] Sur le protocole des versets&nbsp;: aucun verset coranique n’est cité au fil du document — les citations imprimées étaient des ima
+- [corps] Sur les exemples imprimés&nbsp;: le livre source citait ses exemples en images, que la numérisation ne porte pas — sept emplacemen
+- [corps] Sur les lacunes d’exemples — le document le plus lacunaire de la famille&nbsp;: la liste des élidées restantes tombe dans un span 
+- [annot] restaurée ci-dessus&nbsp; ; le naẓẓām y revient pour l’articuler au pluriel salim
+- [annot] restaurée d’après le corpus&nbsp; : « &nbsp;wa-man jāhada fa-innamā yujāhidu li-nafsihī&nbsp; » (29 :6), « &nbsp;wa-jāhada fī sabī
+- [annot] restaurée&nbsp; : « &nbsp;jādaltum ʿan hāʾulāʾi&nbsp; » (4 :109) et « &nbsp;qad jādaltanā fa-akthir jiddālanā&nbsp; » (11 :32)
+- [annot] restaurée&nbsp; : « &nbsp;rafaʿa baʿḍahum ʿalā baʿḍin darājātin&nbsp; » (2 :253) — le corpus en porte douze, toutes à la suscrite&
+- [annot] restaurée&nbsp; : « &nbsp;ḥamalnākum fī al-jāriyati&nbsp; » (69 :11) — mais avec une réserve du traducteur&nbsp; : le dessin du co
+- [annot] restaurée&nbsp; : « &nbsp;ẓanni al-jāhiliyati&nbsp; » (3 :154), « &nbsp;afa-ḥukma al-jāhiliyati yabghūna&nbsp; » (5 :50), « &nbsp;
+- [annot] restaurée&nbsp; : « &nbsp;wa-jāwaznā bi-banī ’isrāʾīla al-baḥra&nbsp; » (7 :138), et la même formule à 10 :90 — les deux positions
+- [annot] restaurée&nbsp; : « &nbsp;an takūna tijāratan ḥāḍiratan&nbsp; » (2 :282) — sept positions au corpus, toutes à la suscrite&nbsp; : 
+- [annot] restaurée&nbsp; : « &nbsp;falā yujzā illā mithlahā&nbsp; » (6 :160) — quatre positions, toutes au squelette fermé&nbsp; : 28 :84, 
+- [corps] (5) Le protocole de vérification&nbsp;: sept passes sur le cache coranique, squelettes nus et textes diacrités complets, positions
+- [corps] (5) Le protocole de vérification&nbsp;: trois passes sur le cache coranique, squelettes nus et textes diacrités complets, position
+- [dd:Arguzie source] SUPPRIMÉ (contaminé)
+- [dd:Arguzie source] SUPPRIMÉ (contaminé)
+- [corps] Le muṣḥaf numérisé qui sert de corpus à la présente traduction ne porte pas le toponyme visé par le fascicule&nbsp;; le lexique vo
+- [corps] Le toponyme visé par le nāẓim — Buchrā de Syrie, à la racine de la pierre — n’apparaît pas dans le muṣḥaf numérisé qui sert de cor
+- [dd:Arguzie source] SUPPRIMÉ (contaminé)
+- [corps] Et la séance se referme sur le ḥukm (حكم) de l’alif en bout de mot&nbsp;: le duel la garde constante au dessin, tout le reste pass
+- [corps] Ici le compte du corpus marque une divergence et la porte sans la reconstruire&nbsp;: le naẓīm compte cette position parmi les éli
+- [corps] Le naẓīm compte la position de la sūra az-Zumar (39:34) parmi les huit élidées&nbsp;; le muṣḥaf numérisé qui sert de corpus à la p
+- [corps] La divergence est portée telle quelle&nbsp;: l’enseignement du fascicule — une position élidée en az-Zumar — est restitué, l’écart
+- [dd:Arguzie source] SUPPRIMÉ (contaminé)
+- [corps] La préparation ouvre le chapitre du kāf (كَاف), sixième lettre du sabʿ à passer à la séance, et pose d’emblée sa question de garde
+- [corps] La traduction suit l’appareil lacunaire du fascicule&nbsp;: chaque « &nbsp;comme&nbsp;:&nbsp; » du charḥ laisse une fente à rempli
+- [corps] Aucun verset n’est cité sans vérification au cache coranique&nbsp;; quatre sondes de contrôle ont d’abord paru en écart, ramenées 
+- [corps] Quatre écarts entre l’enseignement du fascicule et le dessin du corpus numérisé se sont présentés à la séance, tous portés tels qu
+- [dd:Arguzie source] SUPPRIMÉ (contaminé)
+- [corps] La traduction suit l’appareil lacunaire du fascicule&nbsp;: chaque « &nbsp;de sa parole&nbsp;:&nbsp; » du charḥ laisse une fente à
+- [corps] Aucun verset n’est cité sans vérification au cache coranique.
+- [dd:Arguzie source] SUPPRIMÉ (contaminé)
+- [corps] Trois questions de bilan qui reprennent exactement les trois mouvements du charḥ: l’inventaire des élidées, le duel de l’ibkār — o
+- [dd:Arguzie source] SUPPRIMÉ (contaminé)
+- [dd:Arguzie source] SUPPRIMÉ (contaminé)
+- [dd:Arguzie source] SUPPRIMÉ (contaminé)
+- [corps] Le « &nbsp;al-ghamāma&nbsp; » d’abord, qui ouvre le matn au premier bayt — le muṣḥaf le porte deux fois, « &nbsp;wa-ẓallalnā ʿalay
+- [dd:Arguzie source] SUPPRIMÉ (contaminé)
+- [corps] Le rasm que Warch porte au Maghreb, le cache coranique du traducteur le vérifie en ḥafṣ, et la divergence des deux traditions s’es
+- [corps] Le document ne porte aucune fente « &nbsp;de sa parole&nbsp; » — aucune citation coranique dans la source — et l’appareil lacunair
+- [corps] Au chapitre du mīm (مِيم), la première séance a ouvert le dossier du duel&nbsp;: le naẓīm écrit les duels élidés de leur alif, mai
+- [corps] Warch, vingt-six en sept&nbsp;; le Mawrid, dix-huit en sept&nbsp;; le Kharrāz, seize en six), et les quatre citations coraniques d
+- [corps] La leçon du mīm (مِيم) avait porté sans reconstruction la divergence entre le naẓīm — qui écrit les duels élidés — et le muṣḥaf du
+
+## rasm-wa-dabt-5ep — 204 action(s)
+- [annot] aṣ-Ṣāffāt, 1 — vérifiée au cache
+- [annot] al-Aḥzāb, 35 — vérifiée au cache
+- [annot] al-Baqara, 19 — vérifiée au cache&nbsp; ; le manuel imprime 18
+- [annot] Maryam, 31 — vérifiée au cache&nbsp; ; le manuel imprime 30
+- [annot] Ibrāhīm, 36 — vérifiée au cache
+- [annot] al-Baqara, 233 — vérifiée au cache&nbsp; ; le manuel imprime 231
+- [annot] al-Baqara, 207 — vérifiée au cache
+- [corps] Les vers du poème 140 à 146, imprimés en calligraphie diacritée dense, ont été transcrits par leurs mots clés uniquement (transcri
+- [annot] la sourate des Ṭuwāl, dite al-Ghāfir, 45 — vérifiée au cache par son contenu
+- [annot] al-Mursalāt — vérifiée au cache
+- [annot] al-Aḥzāb, 35 — vérifiée au cache
+- [annot] al-ʿĀdiyāt, 1 — vérifiée au cache
+- [annot] an-Nāziʿāt, 1 — vérifiée au cache
+- [annot] al-Anfāl, 42 — vérifiée au cache
+- [annot] Ṣād, 75 — vérifiée au cache
+- [annot] al-Anʿām — vérifiée au cache
+- [annot] al-Jinn — vérifiée au cache
+- [annot] an-Naḥl, 126 — vérifiée au cache
+- [corps] Les vers du poème 147 à 153, imprimés en calligraphie diacritée dense, ont été transcrits par leurs mots clés uniquement (transcri
+- [annot] al-Maʿāriǧ, 40 — vérifiée au cache
+- [corps] Les vers du poème 154 à 157, imprimés en calligraphie diacritée dense, ont été transcrits par leurs mots clés uniquement (transcri
+- [annot] at-Tawba, 24 — vérifiée au cache
+- [annot] al-Muṭaffifīn, 31 — vérifiée au cache
+- [annot] al-Ḥiǧr, 71 — vérifiée au cache
+- [annot] aṣ-Ṣāffāt, 162 — vérifiée au cache
+- [annot] al-Baqara — vérifiée au cache&nbsp; ; l’āya réelle est la 198
+- [annot] aṣ-Ṣāffāt, 1 — vérifiée au cache
+- [annot] al-Mursalāt, 2 — vérifiée au cache
+- [annot] al-Mursalāt, 4 — vérifiée au cache
+- [annot] al-’Anʿām — vérifiée au cache&nbsp; ; l’āya réelle est la 95
+- [annot] al-’Isrāʾ, 49 — vérifiée au cache
+- [annot] an-Naḥl, 90 — vérifiée au cache
+- [corps] al-fāsiqīn absolu, indéterminé ou déterminé au pluriel (﴾وَٱللَّهُ لَا يَهْدِي ٱلْقَوْمَ ٱلْفَٰسِقِينَ﴿ )&nbsp;; son singulier est
+- [corps] Les vers du poème 158 à 161, imprimés en calligraphie diacritée dense, ont été transcrits par leurs mots clés uniquement (transcri
+- [annot] référence imprimée al-Falaq, 4 — réserve&nbsp; ; l’āya du cache al-Falaq 4 contient al-naffāṯāt fī al-’uqad
+- [annot] référence imprimée al-Baqara, 249 — réserve&nbsp; ; le cache contient yadāfiʿ en al-Ḥaǧǧ, 38
+- [annot] référence imprimée Yūsuf, 65 — réserve&nbsp; ; le cache contient al-’azīz al-ḡaffār en Ḡāfir, 42 et Ṣād, 66
+- [annot] al-Baqara — vérifiée au cache&nbsp; ; l’āya réelle est la 158
+- [annot] āl ’Imrān, 103 — vérifiée au cache
+- [corps] Les vers du poème 162 à 165, imprimés en calligraphie diacritée dense, ont été transcrits par leurs mots clés uniquement (transcri
+- [annot] al-’Aḥzāb, 35 — vérifiée au cache
+- [annot] al-’Aḥzāb, 35 — vérifiée au cache
+- [annot] al-Baqara — vérifiée au cache&nbsp; ; l’āya réelle est la 271
+- [annot] at-Tawba, 67 — vérifiée au cache
+- [annot] al-Mursalāt, 2 — vérifiée au cache
+- [annot] an-Nāzi’āt, 4 — vérifiée au cache
+- [annot] al-Falaq, 4 — vérifiée au cache
+- [annot] référence imprimée al-Fatḥ, 22 — réserve&nbsp; ; le cache contient ṯaqiftumūhum en an-Nisāʾ, 91
+- [annot] référence imprimée āl ’Imrān, 167 — réserve&nbsp; ; l’āya du cache contient qātilū fī sabīl Allāh
+- [annot] référence imprimée at-Tawba, 112 — réserve&nbsp; ; le cache contient yuqātilūn fī sabīl Allāh en at-Tawba, 111
+- [corps] Les vers du poème 166 à 169, imprimés en calligraphie diacritée dense, ont été transcrits par leurs mots clés uniquement (transcri
+- [annot] référence imprimée al-Mursalāt, 23 — réserve&nbsp; ; le cache contient qādirūn en al-Mu’minūn 18, al-Ma’āriǧ 40
+- [annot] référence imprimée an-Naḥl, 47 ? — réserve&nbsp; ; le cache contient fāriqayn en al-’An’ām 81, Hūd 24, Maryam 73
+- [corps] Les vers du poème 170 à 173, imprimés en calligraphie diacritée dense, ont été transcrits par leurs mots clés uniquement (transcri
+- [annot] Yūsuf, 70 — vérifiée au cache
+- [annot] référence imprimée al-Māʾida, 40 ? — réserve&nbsp; ; le cache contient le verset wa-s-sāriq wa-s-sāriqa fa-qṭi’ū ʾaydiyahumā en al
+- [annot] Sabaʾ, 11 — vérifiée au cache
+- [annot] āl ’Imrān, 133 — vérifiée au cache
+- [annot] al-ʿAṣr, 1 — vérifiée au cache&nbsp; ; le manuel imprime cette āya en graphie stylisée
+- [corps] Les vers du poème 174 à 178, imprimés en calligraphie diacritée dense, ont été transcrits par leurs mots clés uniquement (transcri
+- [annot] at-Taḥrīm, 5 — vérifiée au cache
+- [annot] référence imprimée ad-Dāriyāt, 52 ? — réserve&nbsp; ; le cache contient la lecture sāḥir ʿalīm en al-Aʿrāf 109 et aš-Šuʿarāʾ 34
+- [corps] Les vers du poème 179 à 182, imprimés en calligraphie diacritée dense, ont été transcrits par leurs mots clés uniquement (transcri
+- [corps] Les vers du poème 183 à 186, imprimés en calligraphie diacritée dense, ont été transcrits par leurs mots clés uniquement (transcri
+- [annot] référence imprimée an-Nisāʾ, 23 — vérifiée au cache&nbsp; ; le cache contient ʾummahātukum en an-Nisāʾ 23
+- [annot] référence imprimée az-Zukhruf, 9 ? — réserve&nbsp; ; le cache contient mahdan en aṭ-Ṭāhā 53, az-Zukhruf 10 et an-Nabaʾ 6&nbsp; ; l
+- [annot] référence imprimée al-’Ankabūt, 26 ? — réserve&nbsp; ; le cache confirme le verset ʾinnī muhāǧirun ʾilā rabbī en al-’Ankabūt 26
+- [annot] références imprimées garblées — réserves&nbsp; ; le cache confirme yuhāǧir en an-Nisāʾ 100
+- [annot] référence imprimée al-Mumtaḥana, 1 ? — réserve&nbsp; ; le cache confirme ǧihādan kabīran en al-Furqān 52
+- [annot] référence imprimée az-Zukhruf, 9 ? — réserve&nbsp; ; le cache confirme mahdan en az-Zukhruf 10
+- [annot] références imprimées al-Ḥāqqa, 19 ?, al-Baqara, 110 ? et 61 ? — réserves&nbsp; ; le cache confirme le mot en ces occurrences
+- [annot] référence imprimée an-Nisāʾ, 174 — vérifiée au cache&nbsp; ; le cache contient burhānan min rabbikum en an-Nisāʾ 174
+- [annot] référence imprimée an-Nūr, 6 — vérifiée au cache&nbsp; ; le cache contient šahādat ʾaḥadihim ʾarbaʿ šahādāt en an-Nūr 6
+- [annot] référence imprimée an-Nūr, 6 — vérifiée au cache
+- [annot] référence imprimée Yūsuf, 100 — vérifiée au cache&nbsp; ; le cache contient ǧaʿalahu en Yūsuf 100
+- [annot] référence imprimée aṭ-Ṭāhā, 53 ? — réserve&nbsp; ; le cache contient mahdan en aṭ-Ṭāhā 53
+- [annot] référence imprimée an-Nisāʾ, 1 — vérifiée au cache&nbsp; ; le cache contient ʾayyuhan-nās en an-Nisāʾ 1
+- [annot] référence imprimée an-Nūr, 31 — vérifiée au cache&nbsp; ; le cache contient ʾaymanā en an-Nūr 31, aussi 21 et 27&nbsp; ; il se pré
+- [corps] Les vers du poème 187 à 193, imprimés en calligraphie diacritée dense, ont été transcrits par leurs mots clés uniquement (transcri
+- [annot] référence imprimée al-Ḥuǧurāt, 2 ? — réserve&nbsp; ; le cache contient ʾaṣwātahum en al-Ḥuǧurāt 3
+- [annot] référence imprimée al-’Aʿrāf, 154 — vérifiée au cache&nbsp; ; le cache contient al-wāḥ en al-’Aʿrāf 154
+- [annot] référence imprimée Ṣād, 32 — vérifiée au cache&nbsp; ; le cache confirme ḥattā tawārat bil-ḥiǧāb en Ṣād 32
+- [annot] référence imprimée al-Baqara, 188 ? — réserve&nbsp; ; le cache confirme mawqīt en al-Baqara 189
+- [annot] références imprimées an-Naḥl, 22 ?, az-Zumar, 5 ? et an-Nisāʾ, 11 ? — réserves&nbsp; ; le cache confirme waḥdah en az-Zumar 45
+- [annot] référence imprimée an-Naḥl, 21 — vérifiée au cache&nbsp; ; le cache contient ʾamwāt en an-Naḥl 21
+- [annot] référence imprimée Fāṭir, 22 — vérifiée au cache&nbsp; ; le cache contient al-ʾamwāt en Fāṭir 22
+- [annot] référence imprimée aṭ-Ṭalāq, 33 ? — réserve&nbsp; ; le cache confirme yūrī en al-Māʾida 31
+- [annot] référence imprimée al-Baqara, 114 — vérifiée au cache&nbsp; ; le cache contient le verset 114 avec son numéro imprimé
+- [corps] Les vers du poème 194 à 199, imprimés en calligraphie diacritée dense, ont été transcrits par leurs mots clés uniquement (transcri
+- [annot] référence imprimée aš-Šuʿarāʾ, 136 — vérifiée au cache&nbsp; ; le cache confirme ʾa-waʿaẓtum et al-wāʿiẓīn en aš-Šuʿarāʾ 136
+- [annot] référence imprimée al-ʾIsrāʾ, 25 ? — réserve&nbsp; ; le cache confirme kāna li-llāhi biyīnan en al-ʾIsrāʾ 25&nbsp; ; le verset gar
+- [annot] référence imprimée al-Baqara, 220 ? — réserve&nbsp; ; le cache confirme ʾinna llāha yuḥibbu t-tawwābīn en al-Baqara 222
+- [annot] référence imprimée al-Ḥuǧurāt, 12 ? — réserve&nbsp; ; le cache contient at-tawwāb ar-raḥīm en al-Baqara 37, 54, 128, 160&nbsp; ; l
+- [annot] référence imprimée āl ʿImrān, 14 — vérifiée au cache&nbsp; ; le cache contient ḥubbu š-šahawāt en āl ʿImrān 14
+- [annot] référence imprimée al-Baqara, 167 ? — réserve&nbsp; ; le cache confirme w-lā tattabiʿū ḫuṭuwāt iš-šayṭān en al-Baqara 208
+- [annot] référence imprimée al-Baqara, 156 ? — réserve&nbsp; ; le cache confirme ʿalayhim ṣalawāt en al-Baqara 157
+- [annot] référence imprimée at-Tawba, 100 — vérifiée au cache&nbsp; ; le cache confirme ṣalawāt du pluriel du ṣābiqūn en at-Tawba 100
+- [annot] référence imprimée al-Muʾminūn, 9 — vérifiée au cache&nbsp; ; le cache contient ʿalā ṣalawātihim en al-Muʾminūn 9
+- [annot] référence imprimée garblée — réserve&nbsp; ; le cache confirme sabʿa samāwāt en al-Baqara 29 et rabbi s-samāwāt en al-Baqara 32
+- [annot] référence imprimée al-ʾAʿrāf, 142 — vérifiée au cache&nbsp; ; le cache contient w-wāʿadnā mūsā en al-ʾAʿrāf 142
+- [annot] référence imprimée al-ʾAnfāl, 42 — vérifiée au cache&nbsp; ; le cache contient w-law tawāʿadtum en al-ʾAnfāl 42
+- [annot] référence imprimée al-Wāqiʿa, 78 — vérifiée au cache&nbsp; ; le cache contient bi-mawāqiʿ an-nuǧūm en al-Wāqiʿa 78
+- [annot] référence imprimée al-Wāqiʿa, 78 — vérifiée au cache
+- [annot] référence imprimée al-Wāqiʿa, 1 — vérifiée au cache&nbsp; ; le cache contient ʾiḏā l-wāqiʿa waqaʿat en al-Wāqiʿa 1
+- [annot] référence imprimée al-Maʿāriǧ, 1 — vérifiée au cache&nbsp; ; le cache contient bi-ʿaḏābin wāqiʿ en al-Maʿāriǧ 1
+- [annot] référence imprimée garblée — réserve&nbsp; ; le cache confirme sabʿa samāwāt en al-Baqara 29
+- [annot] référence imprimée garblée — réserve&nbsp; ; le cache confirme rabbi s-samāwāt en al-Baqara 32
+- [annot] référence imprimée al-Ḥiǧr, 22 — vérifiée au cache&nbsp; ; le cache contient l-lawāqiḥ en al-Ḥiǧr 22
+- [annot] référence imprimée al-Muʾminūn, 19 — vérifiée au cache&nbsp; ; le cache contient fākiha en al-Muʾminūn 19
+- [annot] référence imprimée an-Naḥl, 69 — vérifiée au cache&nbsp; ; le cache contient muḫtālif alwānuh en an-Naḥl 69
+- [annot] référence imprimée Yūsuf, 21 — vérifiée au cache&nbsp; ; le cache contient ʾakrimī maṯwāh en Yūsuf 21
+- [corps] Les vers du poème 200 à 205, imprimés en calligraphie diacritée dense, ont été transcrits par leurs mots clés uniquement (transcri
+- [annot] référence imprimée Ṣ-Ṣāffāt, 3 ? — réserve&nbsp; ; le cache confirme f-at-tāliyāt en aṣ-Ṣāffāt 3
+- [annot] référence imprimée aḍ-Ḍāriyāt, 3 ? — réserve&nbsp; ; le cache confirme f-al-ǧāriyāt en aḍ-Ḍāriyāt 3
+- [annot] référence imprimée Hūd, 13 — vérifiée au cache&nbsp; ; le cache confirme ʾiftarāhu et muqtaribīn en Hūd 13
+- [annot] référence imprimée Sabaʾ, 13 — vérifiée au cache&nbsp; ; le cache confirme waqādīr rāsiyāt en Sabaʾ 13
+- [annot] référence imprimée aḍ-Ḍāriyāt, 1 — vérifiée au cache&nbsp; ; le cache contient w-aḍ-ḍāriyāt en aḍ-Ḍāriyāt 1
+- [annot] référence imprimée al-ʿĀdiyāt, 1 — vérifiée au cache&nbsp; ; le cache contient w-al-ʿādiyāt en al-ʿĀdiyāt 1
+- [annot] référence imprimée Yūsuf, 41 ? — réserve&nbsp; ; le cache confirme yiṣqī et tastafīyān en Yūsuf 41
+- [annot] référence imprimée al-Māʾida, 109 — vérifiée au cache&nbsp; ; le cache confirme al-ʾawwalīn en al-Māʾida 109&nbsp; ; et il est aus
+- [annot] référence imprimée Yūsuf, 36 — vérifiée au cache&nbsp; ; le cache confirme fatayān en Yūsuf 36
+- [annot] référence imprimée āl ʿImrān, 138 — vérifiée au cache&nbsp; ; le cache contient hāḏā bayān en āl ʿImrān 138
+- [annot] référence imprimée Hūd, 98 — vérifiée au cache&nbsp; ; le cache confirme al-qīmā en Hūd 98
+- [annot] référence imprimée aṣ-Ṣaff, 4 — vérifiée au cache&nbsp; ; le cache contient bunyān marṣūṣ en aṣ-Ṣaff 4
+- [annot] référence imprimée an-Naḥl, 26 ? — réserve&nbsp; ; le cache confirme binān en an-Naḥl 26
+- [corps] Les vers du poème 206 à 210, imprimés en calligraphie diacritée dense, ont été transcrits par leurs mots clés uniquement (transcri
+- [annot] référence imprimée az-Zumar, 64 ? — réserve&nbsp; ; le cache confirme wa-s-samāwāt maṭwiyāt bi-yamīnih en az-Zumar 67
+- [annot] référence imprimée al-ʿĀdiyāt, 2 — vérifiée au cache&nbsp; ; le cache contient al-mūriyāt qadḥan en al-ʿĀdiyāt 2
+- [annot] référence imprimée al-Ḥiǧr, 22 — vérifiée au cache&nbsp; ; le cache confirme ar-riyāḥ en al-Ḥiǧr 22
+- [annot] référence imprimée aš-Šams, 13 — vérifiée au cache&nbsp; ; le cache contient nāqata llāh w-saqiyhā en aš-Šams 13
+- [corps] Les vers du poème 211 à 216, imprimés en calligraphie diacritée dense, ont été transcrits par leurs mots clés uniquement (transcri
+- [annot] référence imprimée an-Nisāʾ, 155 — vérifiée au cache&nbsp; ; le cache contient mīṯāqihim en an-Nisāʾ 155
+- [annot] référence imprimée al-Faǧr, 27 — vérifiée au cache&nbsp; ; le cache contient yā-ʾayyatuhā n-nafs al-muṭmaʾin et irǧiʿī ʾilā rabbik
+- [annot] référence imprimée Yūsuf, 100 — vérifiée au cache&nbsp; ; le cache contient hāḏā taʾwīl ruʾyāy en Yūsuf 100
+- [annot] référence imprimée Yūsuf, 5 — vérifiée au cache&nbsp; ; le cache contient lā taqṣuṣ ruʾyāk en Yūsuf 5
+- [annot] référence imprimée al-Baqara, 28 — vérifiée au cache&nbsp; ; le cache contient kāntum ʾamwāt fa-ʾaḥyākum… ḥiyākum en al-Baqara 28
+- [corps] Les vers du poème 217 à 221, imprimés en calligraphie diacritée dense, ont été transcrits par leurs mots clés uniquement (transcri
+- [annot] référence imprimée an-Nisāʾ, 24 — réserve&nbsp; ; le cache ne contient pas l’exemple « &nbsp;ʿalīman ḥakīman&nbsp; »&nbsp; en an-N
+- [annot] référence imprimée al-Ḥadīd, 26 — réserve&nbsp; ; le cache ne contient pas l’exemple « &nbsp;rāʾiḥa w-riqwa&nbsp; »&nbsp; en al-Ḥa
+- [annot] al-ʿAnkabūt 1-2&nbsp;— vérifié au cache&nbsp; ; le cache contient l-m et ʾaḥsab
+- [corps] Et la deuxième (الم) de āl ʿimrān (vérifié au cache&nbsp;; le cache contient l-m en āl-i-ʾimrān 1)&nbsp;, on met sa liaison d’au-d
+- [corps] Les vers du poème 222 à 229, imprimés en calligraphie diacritée dense, ont été transcrits par leurs mots clés uniquement (transcri
+- [annot] référence imprimée al-Baqara, 185 — réserve&nbsp; ; le cache ne contient pas l’exemple en al-Baqara 185
+- [annot] référence imprimée Hūd, 46 — vérifiée au cache&nbsp; ; le cache contient fā-lā tastal mā laysa lak bihī ʿilm en Hūd 46
+- [annot] référence imprimée Ibrāhīm, 42 — vérifiée au cache&nbsp; ; le cache contient rabbanā wa-taqabbal duʿāʾ en Ibrāhīm 40
+- [annot] référence imprimée aṣ-Ṣāffāt, 56 — vérifiée au cache&nbsp; ; le cache contient qālat yā-waylī ʾa-kudtu lturdīn en aṣ-Ṣāffāt 56
+- [annot] référence imprimée Ṭā-Hā, 12 — vérifiée au cache&nbsp; ; le cache contient b-l-wād al-muqaddas ṭuwā en Ṭā-Hā 12
+- [annot] références imprimées al-Qamar, 16, 18, 21 et 30 — vérifiées au cache&nbsp; ; le cache contient fā-kayfa kāna ʿaḏābī w-nuḏrī en al-
+- [annot] références imprimées al-Qamar, 37 et 39 — vérifiées au cache&nbsp; ; le cache contient w-ʿaḏābī w-nuḏrī en al-Qamar 37 et 39
+- [annot] Ṭā-Hā 12&nbsp;— vérifiée au cache
+- [corps] Les vers du poème 230 à 236, imprimés en calligraphie diacritée dense, ont été transcrits par leurs mots clés uniquement (transcri
+- [corps] Mots confirmées au cache: tastal (Hūd 46), duʿāʾ (Ibrāhīm 40), nurdīn (aṣ-Ṣāffāt 56), al-wādī al-muqaddas (Ṭā-Hā 12), naḏirī (al-Q
+- [annot] référence imprimée Qāf, 41 — vérifiée au cache&nbsp; ; le cache contient « &nbsp;yawm yasmāʿūn aṣ-ṣayḥa bi-l-ḥaqq&nbsp; »&nbsp; en
+- [annot] référence imprimée al-Kahf, 17 — vérifiée au cache&nbsp; ; le cache contient « &nbsp;man yahdi l-Lāhu fa-huwa l-muhtadī&nbsp; »&nb
+- [annot] référence imprimée al-ʾIsrāʾ, 97 — vérifiée au cache&nbsp; ; le cache contient « &nbsp;man yahdi l-Lāhu fa-huwa l-muhtadī&nbsp; »&
+- [annot] référence imprimée al-ʾAʿrāf, 178 — vérifiée au cache&nbsp; ; le cache contient « &nbsp;man yahdi l-Lāhu fa-huwa l-muhtadī&nbsp; »
+- [annot] référence imprimée al-Munāfiqūn, 10 — vérifiée au cache&nbsp; ; le cache contient « &nbsp;ilā ʾaǧal qarīb&nbsp; »&nbsp; en al-Munā
+- [annot] référence imprimée Āl-i-ʾimrān, 20 — vérifiée au cache&nbsp; ; le cache contient « &nbsp;wa-man ittabaʿanī&nbsp; »&nbsp; en Āl-i-ʾ
+- [annot] référence imprimée Yūsuf, 108 — vérifiée au cache&nbsp; ; le cache contient « &nbsp;ʾadʿū ʾilā l-Lāh&nbsp; »&nbsp; en Yūsuf 108
+- [annot] référence imprimée al-Kahf, 24 — vérifiée au cache&nbsp; ; le cache contient « &nbsp;ʿasā ʾan yahdiyani rabbī&nbsp; »&nbsp; en al-
+- [annot] référence imprimée al-Qamar, 8 — vérifiée au cache&nbsp; ; le cache contient « &nbsp;ʾilā d-dāʿī&nbsp; »&nbsp; en al-Qamar 8
+- [annot] référence imprimée an-Naḥl, 90 — vérifiée au cache&nbsp; ; le cache contient « &nbsp;wa-l-baġy&nbsp; »&nbsp; en an-Naḥl 90
+- [annot] référence imprimée at-Tawba, 37 — vérifiée au cache&nbsp; ; le cache contient « &nbsp;ʾin-namā n-nasīʾ&nbsp; »&nbsp; en at-Tawba 3
+- [annot] l’impression porte Qāf 41&nbsp; dont le cache ne contient pas la formule&nbsp; ; elle se trouve en al-Qamar 8
+- [corps] Les vers du poème 236 à 240, imprimés en calligraphie diacritée dense, ont été transcrits par leurs mots clés uniquement (transcri
+- [corps] Mots confirmées au cache: al-muhtadī (al-ʾIsrāʾ 97, al-Kahf 17; muḥtaraz al-ʾAʿrāf 178), « elle guide » (al-Kahf 24), ad-dāʿī (al-
+- [annot] référence imprimée Yūsuf, 45 — vérifiée au cache&nbsp; ; le cache contient « &nbsp;fa-ʾarsalūn&nbsp; »&nbsp; en Yūsuf 45
+- [annot] références imprimées al-Muʾminūn, 26 et ash-Shuʿarāʾ, 117 — vérifiées au cache&nbsp; ; le cache contient « &nbsp;kadhdhabūn&nbsp; 
+- [annot] références imprimées ash-Shuʿarāʾ, 78 et 62 — vérifiées au cache&nbsp; ; le cache contient « &nbsp;huwa yahdīn&nbsp; »&nbsp; en as
+- [annot] référence imprimée ash-Shuʿarāʾ, 81 — vérifiée au cache&nbsp; ; le cache contient « &nbsp;yumītanī tumma yuḥyīn&nbsp; »&nbsp; en a
+- [annot] référence imprimée ash-Shuʿarāʾ, 108 — vérifiée au cache&nbsp; ; le cache contient « &nbsp;w-āṭiʿūn&nbsp; »&nbsp; en ash-Shuʿarāʾ 
+- [annot] référence imprimée Ṭā-Hā, 12 — vérifiée au cache&nbsp; ; le cache contient « &nbsp;bi-l-wād al-muqaddas ṭuwā&nbsp; »&nbsp; en Ṭā-H
+- [annot] référence imprimée al-Qaṣaṣ, 30 — vérifiée au cache&nbsp; ; le cache contient « &nbsp;al-wād al-ʾayman&nbsp; »&nbsp; en al-Qaṣaṣ 3
+- [annot] référence imprimée an-Naml, 18 — vérifiée au cache&nbsp; ; le cache contient « &nbsp;wād an-naml&nbsp; »&nbsp; en an-Naml 18
+- [annot] référence imprimée ar-Rūm, 52 — vérifiée au cache&nbsp; ; le cache contient la formule de l’appel en ar-Rūm 52
+- [annot] référence imprimée aṣ-Ṣāffāt, 16-17 — réserve&nbsp; ; la formule « &nbsp;fa-baššarnāhu bi-ġulām ʿalīm&nbsp; »&nbsp; se trouve en a
+- [annot] référence imprimée al-Ḥiǧr, 42 — réserve&nbsp; ; le cache contient « &nbsp;ʿibādī&nbsp; »&nbsp; en al-Ḥiǧr 42
+- [annot] Ṭā-Hā 12&nbsp;— vérifiée au cache
+- [corps] Les vers du poème 240 à 246, imprimés en calligraphie diacritée dense, ont été transcrits par leurs mots clés uniquement (transcri
+- [corps] Mots confirmées au cache: fa-ʾarsalūn (Yūsuf 45), kadhdhabūn (al-Muʾminūn 26, ash-Shuʿarāʾ 117), yahdīn (ash-Shuʿarāʾ 62, 78), yuḥ
+- [annot] référence imprimée al-ʾAnbiyāʾ, 37 — vérifiée au cache&nbsp; ; le cache contient « &nbsp;falā ta-staʿǧilūn&nbsp; »&nbsp; en al-ʾAn
+- [annot] lecture probable d’après le cache — réserve
+- [annot] référence imprimée Yūsuf, 60 — vérifiée au cache&nbsp; ; le cache contient ﴿فَإِنْ لَمْ تَأْتُونِي بِهِ فَلَا كِيلَ لَكُمْ عِنْدِي
+- [annot] référence imprimée an-Naml, 32 — vérifiée au cache&nbsp; ; le cache contient « &nbsp;ḥattā ta-šhadūn&nbsp; »&nbsp; en an-Naml 32
+- [annot] rétabli d’après le cache — Yūsuf 94&nbsp; ; le cache contient ﴿وَلَمَا فَصَلَتِ الْعِيرُ قَالَ أَبُوهُمْ إِنِّي لَأَجِدُ رِيحَ يُو
+- [annot] rétabli d’après le cache — al-Ḥiǧr 68&nbsp; ; le cache contient ﴿قَالَ إِنَّ هَؤُلَاءِ ضَيْفِي فَلَا تَفْضَحُونِ﴾
+- [annot] référence imprimée al-Kāfirūn, 6 — vérifiée au cache&nbsp; ; le cache contient « &nbsp;lakum dīnukum wa-liya dīn&nbsp; »&nbsp; en 
+- [annot] référence imprimée az-Zumar, 14 — vérifiée au cache&nbsp; ; le cache contient « &nbsp;la-hu dīn&nbsp; »&nbsp; en az-Zumar 14
+- [annot] référence imprimée al-Baqara, 81 — réserve&nbsp; ; la formule « &nbsp;alā hudā&nbsp; »&nbsp; se trouve en al-Baqara 5 au cache
+- [annot] référence imprimée al-ʾAʿrāf, 195 — vérifiée au cache&nbsp; ; le cache contient « &nbsp;f-ʾakīdūn&nbsp; »&nbsp; en al-ʾAʿrāf 195
+- [annot] référence imprimée al-Muʾminūn, 23 — vérifiée au cache&nbsp; ; le cache contient « &nbsp;yā qawmi ʿbudū&nbsp; »&nbsp; en al-Muʾmin
+- [annot] référence imprimée az-Zuḫruf, 68 — vérifiée au cache&nbsp; ; le cache contient « &nbsp;yā ʿibādī lā ḫawf ʿalaykum&nbsp; »&nbsp; en
+- [annot] référence imprimée garblée [« &nbsp;al-Ġanūbt&nbsp; » 56&nbsp;— sic, l’exacte est az-Zumar 53&nbsp;] — vérifiée au cache&nbsp; ; l
+- [annot] référence imprimée az-Zumar, 15 — vérifiée au cache&nbsp; ; le cache contient « &nbsp;f-ʿbudū mā šiʾtum&nbsp; »&nbsp; en az-Zumar 
+- [annot] référence imprimée Quraish, 2 — vérifiée au cache&nbsp; ; le cache contient « &nbsp;ʾīlāfuhum riḥlata ash-shitāʾ&nbsp; »&nbsp; en 
+- [annot] référence imprimée Quraish, 1 — vérifiée au cache&nbsp; ; le cache contient « &nbsp;li-ʾīlāf&nbsp; »&nbsp; en Quraish 1
+- [corps] GARDÉ (non sécable) : Nūḥ, 5 — vérifiée au cache&nbsp;; le cache contient « &nbsp;daʿawtu qawmī laylan wa-nahārān&nbsp; »&nbsp; en N
+- [corps] Les vers du poème 247 à 252, imprimés en calligraphie diacritée dense, ont été transcrits par leurs mots clés uniquement (transcri
+- [annot] ﴿وَإِذْ أَخَذَ اللهُ مِيثَاقَ النَّبِيِّينَ﴾ — Āl-i-ʾimrān 81 vérifiée au cache&nbsp; ; l’impression porte 80, numérotation compta
+- [annot] ﴿كُونُوا رَبَّانِيِّينَ﴾ — Āl-i-ʾimrān 79 vérifiée au cache&nbsp; ; l’impression porte 78
+- [annot] ﴿وَإِذْ أَوْحَيْتُ إِلَى الْحَوَارِيِّينَ﴾ — al-Māʾida 111 vérifiée au cache&nbsp; ; l’impression porte 113
+- [annot] ﴿كَلَّا إِنَّ كِتَابَ الْأَبْرَارِ لَفِي عِلِّيِّينَ﴾ — al-Muṭaffifīn 18 vérifiée au cache
+- [annot] référence imprimée al-Furqān, 49 — vérifiée au cache&nbsp; ; le cache contient « &nbsp;li-nuḥyiy bi-hi baldatan mayyitān&nbsp; »&n
+- [corps] Les vers du poème 253 à 257, imprimés en calligraphie diacritée dense, ont été transcrits par leurs mots clés uniquement (transcri
+
+## rasm-wa-dabt-6ep — 71 action(s)
+- [corps] أبيات المتن: [نص أبيات فصل حذف الواو من طبعة معكول 2022 — موضعها من المنظومة نحو الأبيات 258-262 تقريبا، بعد فصل ياء الحذف، وابتدا
+- [corps] الأول: الاكتفاء بالضمة عن الواو الساكنة في الألفاظ المألوفة التي كثر استعمالها. ومن المصداق الثابت في المصحف: ﴿وَيَدْعُ الْإِنسَان
+- [corps] الثاني: اجتماع المثلين — وهو أن تتجاور واوان في كلمة واحدة، فيُكتفى بإحداهما كراهة اجتماع الصورتين، ويُنظر في الواو الثانية: أهي أ
+- [corps] Le texte officiel du manuel étant acquis sous forme de scan sans couche texte, la matière de la leçon est dressée d’après le comme
+- [corps] أبيات المتن: [نص أبيات فصل حذف النون من طبعة معكول 2022 — موضعها نحو الأبيات 263-265 تقريبا، عقب فصل الواو مباشرة — يُستبدل نصًّا 
+- [corps] الحكم كما قرره الشرح: باب ضيق مواضعه محصورة، مبناه على اجتماع المثلين: فإذا التقت في الكلمة نونان وكانت الثانية زائدة علامة، اكتفي
+- [corps] Le texte officiel du manuel étant acquis sous forme de scan sans couche texte, la matière de la leçon est dressée d’après le comme
+- [corps] أبيات المتن: [نص أبيات فصل اللام المتكرر من طبعة معكول 2022 — موضعها نحو الأبيات 267-272 تقريبا — يُستبدل نصًّا من المصدر عند تواف
+- [corps] ويتبع الناظم ذلك بحصر الألفاظ التي جرت بهذا المجرى من مثل أحرف التوكيد وأدوات النداء وغيرها [حصر ألفاظ الفصل من طبعة معكول 2022 — 
+- [corps] التعليل: التخفيف وكراهة تكرر الصورة الواحدة ثلاثا، والرسم فيه توقيفي؛ وقد بحث الشراح الخلاف المشهور في بعض مواضع الباب كما في فتح 
+- [corps] Le texte officiel du manuel étant acquis sous forme de scan sans couche texte, la matière de la leçon est dressée d’après le comme
+- [corps] أبيات المتن: [نص أبيات تصوير الهمزة في بداية الكلمة من طبعة معكول 2022 — وهي مطلع فصل أحكام تصوير الهمز من المنظومة، بعد فصول الزو
+- [corps] وقد نبه الناظم على بدايات خالفت هذا القياس في الرسم عند المشهور، فحفظت على حالها المتلقاة [حصر البدايات المخالفة من طبعة معكول 202
+- [corps] Le texte officiel du manuel étant acquis sous forme de scan sans couche texte, la matière de la leçon est dressée d’après le comme
+- [corps] المحذوفة بعد ساكن: ألفاظ محدودة حذفت همزتها لمجاورتها ساكنا، حفظت مواضعها رسم [حصر مواضع الحذف من طبعة معكول 2022 — يُستبدل نصًّا 
+- [corps] Le texte officiel du manuel étant acquis sous forme de scan sans couche texte, la matière de la leçon est dressée d’après le comme
+- [corps] وما خالف ذلك من المواضع عند المشهور ينبه عليه المتن [مواضع الاستثناء إن ثبتت في المقرر — يُستبدل نصًّا من المصدر عند توافره — A RE
+- [corps] Le texte officiel du manuel étant acquis sous forme de scan sans couche texte, la matière de la leçon est dressée d’après le comme
+- [corps] الحكم: الهمزة الساكنة في وسط الكلمة بعد المتحرك تراعى في التصوير حركة ما قبلها مع السكون التالية له؛ والثابت من المصحف تصويرها على
+- [corps] Le texte officiel du manuel étant acquis sous forme de scan sans couche texte, la matière de la leçon est dressée d’après le comme
+- [corps] الحكم: الهمزة المتطرفة المرفوعة بالضمة تصور واوا على الكرسي؛ مشاكلة بذلك صورة الضمة حركةً وخطا. وهذا باب مواضعه محدودة، حصرها الشر
+- [corps] Le texte officiel du manuel étant acquis sous forme de scan sans couche texte, la matière de la leçon est dressée d’après le comme
+- [corps] الحكم: إذا كانت الهمزة متحركة وما قبلها متحرك نُظر في الحركتين: فإن اتفقتا صُوِّرت الهمزة على الكرسي الموافق لتلك الحركة: مفتوحةً 
+- [corps] Le texte officiel du manuel étant acquis sous forme de scan sans couche texte, la matière de la leçon est dressée d’après le comme
+- [corps] الحكم: هذه الصورة تجمع ثلاثة عناصر: كسرة قبل الهمزة، وضمة عليها، وواو جمع بعدها. وقد لاحظ العلماء في تصويرها الحركة الراجحة مع مرا
+- [corps] Le texte officiel du manuel étant acquis sous forme de scan sans couche texte, la matière de la leçon est dressée d’après le comme
+- [corps] الحكم: أصل التصوير على الكراسي تابع للحركة كما تقدم؛ لكن مواضع قد يفضي فيها مقتضى الحركة إلى صورة تجاور مثلها أو تشتبه بصورة أخرى 
+- [corps] Le texte officiel du manuel étant acquis sous forme de scan sans couche texte, la matière de la leçon est dressée d’après le comme
+- [corps] الحكم: إذا اجتمع في الكلمة همزان — أو همزة وما ينزل منزلتها من المد — عمل الرسم على تمثيل الصورتين جلاء وتمييزا. ومن الثابت المشاه
+- [corps] Le texte officiel du manuel étant acquis sous forme de scan sans couche texte, la matière de la leçon est dressée d’après le comme
+- [corps] همز أمر المزيد على أربعة أحرف فما فوقها: نحو ﴿اهْبِطُوا﴾ — هبط أمر مثلث — وعلى قياسها ما اشتق منها، على ما يفصله المتن [تفصيلها وأ
+- [corps] جملة الأسماء المسماة: ومنها الثابت في ﴿بِاسْمِ﴾ (العلق 1)؛ وحصر الأسماء المعهودة — اسم وابن وبنت وامرأ وامرأة وثمان وثمانية ونظائر
+- [corps] Le texte officiel du manuel étant acquis sous forme de scan sans couche texte, la matière de la leçon est dressée d’après le comme
+- [corps] المواضع التي قطعت همزتها مع اشتراك الصورة، فحُفظت على القطع للفارق المعنوي — من ذلك التمييز بين الموصول وأخواته عند المشهور [حصر ا
+- [corps] Le texte officiel du manuel étant acquis sous forme de scan sans couche texte, la matière de la leçon est dressée d’après le comme
+- [corps] الألفات اللاصقة بألفاظ معهودة: ألفاظ زادت فيها الألف رسما توقيفا محضا، حصرها المتن عقب هذه القاعدة [حصر الألفاظ من طبعة معكول 2022
+- [corps] ألفات الوقف: ألفاظ يزاد في طرفها ألف عند الوقف دون الوصل، كما هو شأن بعض الأفعال المعتلة وما جاورها — وتفصيل أحكامها عند المغاربة 
+- [corps] Le texte officiel du manuel étant acquis sous forme de scan sans couche texte, la matière de la leçon est dressée d’après le comme
+- [corps] حال ألف الفارقة عند الوقف: إذا وقف القارئ على فعل منته بواو الجمع سكنت الضمة قبل الواو عند التعليم في مداورة اللوح، ولا تلفظ الواو
+- [corps] بقية مواضع الزيادة المحصورة: ألفاظ زادتها ألف الرسم حصرا، تعين مواضعها في المتن وتلقيها عندنا آحاد [حصر المواضع وألفاظها من طبعة م
+- [corps] Le texte officiel du manuel étant acquis sous forme de scan sans couche texte, la matière de la leçon est dressée d’après le comme
+- [corps] أبيات المتن: [نص أبيات زيادة الياء — طبعة معكول 2022 — يُستبدل نصًّا من المصدر عند توافره — A REMPLACER].
+- [corps] الحكم: الياء من الحروف التي يزيدها الرسم في مواضع محصورة معلومة بالتلقي عن مصاحف الأمصار. وليس هذا الباب قاعدة تدرج فيها الألفاظ إ
+- [corps] Le texte officiel du manuel étant acquis sous forme de scan sans couche texte, la matière de la leçon est dressée d’après le comme
+- [corps] أبيات المتن: [نص أبيات زيادة الواو — طبعة معكول 2022 — يُستبدل نصًّا من المصدر عند توافره — A REMPLACER].
+- [corps] الحكم: الواو كالياء في هذا الباب: تزاد حروفا في ألفاظ محصورة معلومة التلقي، لا يقاس عليها. والناظم عدد مواضعها، وبيّن الشرح وجه ضب
+- [corps] Le texte officiel du manuel étant acquis sous forme de scan sans couche texte, la matière de la leçon est dressée d’après le comme
+- [corps] فيما يكتب بياءين: ألفاظ خاصة رسمت فيها الياء مثنية في الخط على حسب ما تلقته المصاحف الأولى؛ حصرها وتوجيه نظمهما عند المتن [حصر الأ
+- [corps] Le texte officiel du manuel étant acquis sous forme de scan sans couche texte, la matière de la leçon est dressée d’après le comme
+- [corps] ما مع الفعل في استعمال الذم وأخيه: نحو ﴿بِئْسَمَا اشْتَرَوْا﴾ (البقرة 90) — التحقت ﴿ما﴾ بالفعل وكتبت موصولة به في السطر؛ ويقاس علي
+- [corps] Le texte officiel du manuel étant acquis sous forme de scan sans couche texte, la matière de la leçon est dressée d’après le comme
+- [corps] الحكم: من مواد هذا الباب المؤسسة حروف يختلط فيها التعليم: ﴿أن﴾ و﴿إن﴾ وأخواتهما مع ما يجاورها من حروف الجر والنفي؛ فيقع فيها محل ال
+- [corps] Le texte officiel du manuel étant acquis sous forme de scan sans couche texte, la matière de la leçon est dressée d’après le comme
+- [corps] وسائر المواضع التي نظمها الناظم في هذه السلسلة [حصرها من طبعة معكول 2022 — يُستبدل نصًّا من المصدر عند توافره — A REMPLACER].
+- [corps] Le texte officiel du manuel étant acquis sous forme de scan sans couche texte, la matière de la leçon est dressée d’après le comme
+- [corps] وفروع كل بند تعود إلى الأبيات الناظمة له [الفروع والأمثلة المنظومة من طبعة معكول 2022 — يُستبدل نصًّا من المصدر عند توافره — A REM
+- [corps] Le texte officiel du manuel étant acquis sous forme de scan sans couche texte, la matière de la leçon est dressée d’après le comme
+- [corps] الحكم: تتمة للباب تضم جامعة المحفوظ: تضبط فيها مواضع الموصولات ومواضع المفصولات المتتابعة، على ترتيب الحروف أو ترتيب الأدوات، على 
+- [corps] Le texte officiel du manuel étant acquis sous forme de scan sans couche texte, la matière de la leçon est dressée d’après le comme
+- [corps] La règle: achèvement du chapitre comprenant la garde du mémorisé: les lieux des liés et ceux des disjoints y sont fixés à la suite
+- [corps] أبيات المتن: [نص أبيات فصل التاء المطلوقة — طبعة معكول 2022 — موضعها من المنظومة بعد المقطوعات والموصولات، نحو أواخر المنظومة قبل 
+- [corps] وما خالف هذا الأصل المستفيض — إن ورد في المقرر — ينبه عليه المتن [الاستثناءات إن ثبتت — يُستبدل نصًّا من المصدر عند توافره — A REM
+- [corps] Le texte officiel du manuel étant acquis sous forme de scan sans couche texte, la matière de la leçon est dressée d’après le comme
+- [corps] أبيات المتن: [نص أبيات الخاتمة الأولى من طبعة معكول 2022 — أبياتها الأخيرة من المنظومة نحو 376 وما بعدها — يُستبدل نصًّا من المصدر
+- [corps] وأنه نص على اتصال نسب النظم بصاحبه المولى إدريس الودغيري رحمه الله، كما نص على بعض أنسابه المشرفة — وموضع ذلك من الخاتمة بأبياتها 
+- [corps] Le texte officiel du manuel étant acquis sous forme de scan sans couche texte, la matière de la leçon est dressée d’après le comme
+- [corps] أبيات المتن: [نص أبيات الخاتمة الأخيرة من طبعة معكول 2022 — أواخر المنظومة إلى البيت 387 — يُستبدل نصًّا من المصدر عند توافره — A 
+- [corps] Le texte officiel du manuel étant acquis sous forme de scan sans couche texte, la matière de la leçon est dressée d’après le comme
+- [corps] تنبيه منهجي: هذه القائمة تجمع المصادر الرئيسة المعتمدة في بناء محتوى المقرر كما نص عليها الناظم ودراسة المحقق وقسمها الأول من الطب
+- [corps] Le texte officiel du manuel étant acquis sous forme de scan sans couche texte, la matière de la leçon est dressée d’après le comme
+- [corps] Le texte officiel du manuel étant acquis sous forme de scan sans couche texte, la matière de la leçon est dressée d’après le comme
+
+## sira-1es — 2 action(s)
+- [annot] Dalāʾil al-nubuwwa d’Abū (أَبُو) Nuʿaym, chapitre IX, sur la mention de la grossesse de sa mère et de son accouchement, t. 1, p. 5
+- [annot] Rapporté par al-Ḥākim dans son Mustadrak, qui l’a déclaré authentique selon la condition de Muslim
+
+## sira-2es — 1 action(s)
+- [corps] Son Trône (“Kursī”) déborde les cieux et la terre, dont la garde ne Lui coûte aucune peine.
+
+## sira-3es — 4 action(s)
+- [corps] Al-Muqawqis dit&nbsp;: « &nbsp;J’ai examiné l’affaire de ce prophète&nbsp;: je l’ai trouvé n’ordonnant rien de méprisable et n’int
+- [corps] Causes — rupture de la trêve par Quraysh en l’an 8; démarche d’Abū Sufyān venu restaurer le pacte à Médine sans succès; marche de 
+- [corps] Le livrable IA-4 portait la mort de Khālid b. al-Walīd en 42 H.: corrigé en 21 H.
+- [corps] Jaʿfar (8 H.), Khālid (21 H. — corrigé du livrable IA-4 qui portait 42 H.), Kaʿb (50 H.), Muʿādh (18 H.), Abū Sufyān (32 H.).
+
+## tafsir-1ep — 1 action(s)
+- [corps] Allah — exalté soit-Il — a dit&nbsp;: « &nbsp;qui amasse une fortune et la recompte&nbsp; » (al-Humaza, 2): celui qui a amassé bea
+
+## tafsir-1es — 5 action(s)
+- [corps] Et de même que Dieu fait sortir les plantes et les arbres de la terre morte par la descente de la pluie sur elle, de même Dieu fer
+- [annot] déclaré
+- [corps] Les versets ont ensuite affirmé la puissance de Dieu quant à la restauration de la création de l’homme après sa mort, et que Sa sc
+- [annot] Taḥīd (tu t’écartais)
+- [corps] C’est-à-dire: un rassemblement aisé, une restauration légère et facile pour Nous, sans peine ni difficulté.
+
+## tafsir-3es — 4 action(s)
+- [corps] [l’administrateur (al-wakīl)&nbsp;:] celui auquel on se confie&nbsp;; c’est-à-dire&nbsp;: à qui a été confiée la garde des œuvres.
+- [corps] [l’administrateur (al-wakīl)&nbsp;:] celui auquel on se confie&nbsp;; c’est-à-dire&nbsp;: à qui a été confiée la garde des œuvres.
+- [corps] [l’administrateur (al-wakīl)&nbsp;:] celui auquel on se confie&nbsp;; c’est-à-dire&nbsp;: à qui a été confiée la garde des œuvres.
+- [annot] La première consigne de l’original imprimé est altérée ; elle porte sur les expressions des versets 4 et 5 et leur sens.
+
+## tafsir-5ep — 1558 action(s)
+- [annot] Citations coraniques restaurées d’après le corpus canonique : les emplacements imprimés correspondants sont vides dans la source n
+- [annot] Table imprimée dégradée&nbsp; : seules les gloses ont survécu à la numérisation&nbsp; ; les termes ont été restitués d’après les v
+- [annot] Expressions restituées d’après les versets 1 à 6 de la sourate al-Muṭaffifīn (الْمُطَفِّفِينَ) (leçon suivante) : les lignes impri
+- [annot] Le tableau du source imprimé ne livre que la colonne des gloses — l’autre colonne est vide, perte OCR&nbsp; ; les termes sont rest
+- [annot] Expressions restituées d’après les versets 7 à 14 de la sourate al-Muṭaffifīn (الْمُطَفِّفِينَ) : les huit lignes correspondantes 
+- [annot] Citations coraniques restaurées d’après le corpus canonique : les emplacements imprimés correspondants sont vides dans la source n
+- [annot] Table imprimée dégradée&nbsp; : seules les gloses ont survécu à la numérisation&nbsp; ; les termes ont été restitués d’après les v
+- [annot] Expressions restituées d’après les versets 18 à 28 de la sourate al-Muṭaffifīn (الْمُطَفِّفِينَ) (leçon suivante) : les lignes imp
+- [annot] Citations coraniques restaurées d’après le corpus canonique : les emplacements imprimés correspondants sont vides dans la source n
+- [annot] Table imprimée dégradée&nbsp; : seules les gloses ont survécu à la numérisation&nbsp; ; les termes ont été restitués d’après les v
+- [annot] Expressions restituées d’après les versets 29 à 36 de la sourate al-Muṭaffifīn (الْمُطَفِّفِينَ) (leçon suivante) : les lignes imp
+- [annot] Les gloses du tableau du source imprimé sont vides — perte OCR&nbsp; ; les définitions sont restituées d’après le commentaire de l
+- [annot] Expressions restituées d’après les versets 1 à 9 de la sourate al-Inshiqāq (الْإِنْشِقَاقُ) : les cinq lignes correspondantes du s
+- [annot] Citations coraniques restaurées d’après le corpus canonique : les emplacements imprimés correspondants sont vides dans la source n
+- [annot] Table imprimée dégradée&nbsp; : seules les gloses ont survécu à la numérisation&nbsp; ; les termes ont été restitués d’après les v
+- [annot] Expressions restituées d’après les versets 10 à 15 de la sourate al-Inshiqāq (الْإِنْشِقَاقُ) (leçon suivante) : les lignes imprim
+- [annot] Citations coraniques restaurées d’après le corpus canonique : les emplacements imprimés correspondants sont vides dans la source n
+- [annot] Table imprimée dégradée&nbsp; : seules les gloses ont survécu à la numérisation&nbsp; ; les termes ont été restitués d’après les v
+- [annot] Expressions restituées d’après les versets 16 à 25 de la sourate al-Inshiqāq (الْإِنْشِقَاقُ) (leçon suivante) : les lignes imprim
+- [annot] Lemmés restitués&nbsp; : la colonne des termes du tableau source est perdue — omission OCR —&nbsp; ; les gloses conservées ont été
+- [annot] Expressions restituées d’après les versets 1 à 9 de la sourate al-Burūj (الْبُرُوجُ) : les six lignes correspondantes du source im
+- [annot] Citations coraniques restaurées d’après le corpus canonique : les emplacements imprimés correspondants sont vides dans la source n
+- [annot] Table imprimée dégradée&nbsp; : seules les gloses ont survécu à la numérisation&nbsp; ; les termes ont été restitués d’après les v
+- [annot] Expressions restituées d’après les versets 10 à 16 de la sourate al-Burūj (الْبُرُوجُ) (leçon suivante) : les lignes imprimées cor
+- [annot] Citations coraniques restaurées d’après le corpus canonique : les emplacements imprimés correspondants sont vides dans la source n
+- [annot] Table imprimée dégradée&nbsp; : seules les gloses ont survécu à la numérisation&nbsp; ; les termes ont été restitués d’après les v
+- [annot] Expressions restituées d’après les versets 17 à 22 de la sourate al-Burūj (الْبُرُوجُ) (leçon suivante) : les lignes imprimées cor
+- [annot] Citations coraniques restaurées d’après le corpus canonique : les emplacements imprimés correspondants sont vides dans la source n
+- [annot] Table imprimée dégradée&nbsp; : seules les gloses ont survécu à la numérisation&nbsp; ; les termes ont été restitués d’après les v
+- [annot] La ligne imprimée correspondante est vide dans la source numérisée — perte OCR.
+- [annot] La ligne imprimée correspondante est vide dans la source numérisée — perte OCR.
+- [annot] Expressions restituées d’après les versets 1 à 10 de la sourate al-Ṭāriq (leçon suivante) : les lignes imprimées correspondantes s
+- [annot] Citations coraniques restaurées d’après le corpus canonique : les emplacements imprimés correspondants sont vides dans la source n
+- [annot] Table imprimée dégradée&nbsp; : seules les gloses ont survécu à la numérisation&nbsp; ; les termes ont été restitués d’après les v
+- [annot] consignée
+- [annot] Citations coraniques restaurées d’après le corpus canonique : les emplacements imprimés correspondants sont vides dans la source n
+- [annot] consignée
+- [annot] Expressions restituées d’après les versets 24 à 32 de la sourate ʿAbasa (leçon suivante) : les lignes imprimées correspondantes so
+- [annot] Citations coraniques restaurées d’après le corpus canonique : les emplacements imprimés correspondants sont vides dans la source n
+- [annot] Expressions restituées d’après les versets 33 à 42 de la sourate ʿAbasa (leçon suivante) : les lignes imprimées correspondantes so
+- [annot] Citations coraniques restaurées d’après le corpus canonique : les emplacements imprimés correspondants sont vides dans la source n
+- [annot] Expressions restituées d’après les versets 1 à 14 de la sourate al-Takwīr (leçon suivante) : les lignes imprimées correspondantes 
+- [annot] Citations coraniques restaurées d’après le corpus canonique : les emplacements imprimés correspondants sont vides dans la source n
+- [annot] Expressions restituées d’après les versets 15 à 21 de la sourate al-Takwīr (leçon suivante) : les lignes imprimées correspondantes
+- [annot] Citations coraniques restaurées d’après le corpus canonique : les emplacements imprimés correspondants sont vides dans la source n
+- [annot] Expressions restituées d’après les versets 22 à 29 de la sourate al-Takwīr (leçon suivante) : les lignes imprimées correspondantes
+- [dd] Le portail des Habous étant fermé (bannière de maintenance, documents inaccessibles), la matière est portée par le manuel complet 
+- [dd] La couche texte de l’imprimé miroir est en ordre visuel inversé mot à mot — décodée par inversion&nbsp;; les plages de versets des
+- [corps] N.d.T. — la fin de cette pièce (dernière page de l’imprimé miroir) est partiellement corrompue dans la couche OCR&nbsp;: l’argumen
+- [dd] Le portail des Habous étant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org — c
+- [dd] Deux zones corrompues de la couche texte ont été arbitrées par les sources canoniques: le passage des quatre aspects du naṣb de « 
+- [dd] Les segments dont la couche ne porte que des lettres éparses sont déclarés perdus ou restitués en teneur reçue, jamais devinés.
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] N.d.T. — le verbe de la première question est corrompu dans la couche texte de l’imprimé miroir&nbsp;; il est restitué d’après l’o
+- [corps] N.d.T. — une brève glose intermédiaire de l’imprimé est corrompue dans la couche texte&nbsp;; les membres lisibles sont rendus int
+- [corps] N.d.T. — l’ouverture de la question est corrompue dans la couche texte de l’imprimé&nbsp;; le cœur — la parole visée et son objet,
+- [corps] N.d.T. — l’appel de note de l’imprimé est illisible dans la couche texte&nbsp;; la chaîne du propos est établie par les sources ca
+- [corps] N.d.T. — la ligne de la question est perdue dans la couche texte de l’imprimé miroir&nbsp;; elle est déclarée perdue, non devinée.
+- [corps] Je recherche les acceptions des expressions suivantes&nbsp;: « &nbsp;jāsū&nbsp; » (ils foulèrent), « &nbsp;li-yutabbirū&nbsp; » (a
+- [corps] J’analyse grammaticalement la parole d’Allah — exalté soit-Il — dont la référence, corrompue dans la couche texte, ne laisse lisib
+- [dd] Le portail des Habous étant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org — c
+- [dd] Les zones corrompues de la couche texte (l’ouverture de la première matière, la fin de l’anecdote d’Abū (أَبُو) s-Sammāl, la premi
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] N.d.T. — la ligne d’ouverture de cette matière est corrompue dans la couche texte de l’imprimé miroir&nbsp;; son contenu — l’expos
+- [corps] N.d.T. — la fin de sa réponse et la glose jointe de Sa parole « &nbsp;et ce fut une promesse accomplie&nbsp; » sont corrompues dan
+- [corps] N.d.T. — la première question de l’évaluation est perdue dans la couche texte de l’imprimé miroir&nbsp;; elle est déclarée perdue,
+- [corps] Je reviens au Tafsīr (تَفْسِير) dʿIbn ʿAṭiyya sur Sa parole — exalté soit-Il&nbsp;: « &nbsp;qui fouleront le pays de long en large
+- [corps] Je recherche les acceptions des expressions suivantes&nbsp;: N.d.T. — la liste des termes est corrompue dans la couche texte (cinq
+- [corps] N.d.T. — la troisième consigne est partiellement corrompue dans la couche texte&nbsp;; son cœur lisible porte l’exposé d’une indic
+- [corps] N.d.T. — l’étiquette de plage de la préparation, corrompue à l’OCR (« &nbsp;9-21&nbsp; » lue), est tranchée par l’en-tête de la le
+- [annot] une mention de ce rang — la suite de la règle est corrompue dans la couche texte, déclarée perdue
+- [annot] un second rapporteur, dont le nom est corrompu à l’OCR
+- [dd] Le portail des Habous restant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org —
+- [dd] Les zones corrompues de la couche texte (le membre de liaison d’une glose et son premier terme, l’attribution d’une glose, la fin 
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] N.d.T. — le membre de liaison de la glose et le premier terme de l’explicitation de « &nbsp;plus droit&nbsp; » sont corrompus dans
+- [corps] On a dit aussi&nbsp;: elle est « &nbsp;pas de divinité qu’Allah&nbsp; » — l’attribution de cette glose est corrompue à l’OCR, elle
+- [corps] N.d.T. — un court membre de la seconde opinion est corrompu dans la couche texte.
+- [corps] N.d.T. — un terme de l’analyse grammaticale est corrompu dans la couche texte&nbsp;; la construction rendue est celle des membres 
+- [corps] L’affirmation de la justice d’Allah — exalté soit-Il — entre les serviteurs en l’au-delà&nbsp;: la rétribution selon ce qu’ils aur
+- [corps] N.d.T. — plusieurs membres de la glose d’ar-Rāzī sont corrompus dans la couche texte de l’imprimé miroir&nbsp;; le cœur lisible es
+- [corps] N.d.T. — les consignes suivantes (deux) sont corrompues dans la couche texte&nbsp;: il s’y lit la recherche de fines de rhétorique
+- [corps] N.d.T. — la note de la leçon précédente sur l’étiquette de plage (« &nbsp;versets 9 à 14&nbsp; », lecture OCR de l’en-tête de la p
+- [annot] de révélation&nbsp; ; la fin de la phrase est corrompue à l’OCR, déclarée perdue
+- [annot] le segment coranique cité est corrompu à l’OCR, déclaré perdu
+- [dd] Le portail des Habous restant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org —
+- [dd] Les zones corrompues de la couche texte (le membre cité d’une note grammaticale, le détail d’une analyse, la fin de la citation d’
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] N.d.T. — une note grammaticale de l’imprimé sur un membre du verset (« &nbsp;à l’accusatif par un verbe sous-entendu&nbsp; ») port
+- [corps] « &nbsp;Il te suffit, aujourd’hui, d’avoir toi-même pour compte&nbsp; »: la bāʾ y est surérogatoire — le détail du régime de « &nb
+- [corps] Aṭ-Ṭabarī rapporta d’al-Ḥasan al-Baṣrī quʾil dit&nbsp;: « &nbsp;Ô fils d’Ādam: ta page fut déployée pour toi, et deux nobles anges
+- [corps] N.d.T. — un membre de cette matière est corrompu dans la couche texte&nbsp;; ses segments lisibles&nbsp;: il en est ainsi quand Il
+- [corps] N.d.T. — plusieurs membres de la citation d’ach-Chāṭibī sont corrompus dans la couche texte de l’imprimé miroir&nbsp;; le cœur lis
+- [corps] J’examine les versets 18 à 22 de sūrat al-Isrāʾ — N.d.T.: la plage, corrompue à l’OCR (chiffres inversés), concorde avec l’étiquet
+- [corps] N.d.T. — la liste est partiellement corrompue dans la couche texte&nbsp;; des fragments pointent vers « &nbsp;il la rencontrera&nb
+- [annot] Fakhr ad-Dīn ar-Rāzī, Mafātīḥ al-ghayb — la référence de volume est corrompue dans la couche texte
+- [dd] Le portail des Habous restant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org —
+- [dd] Les zones corrompues de la couche texte (la référence du hadith des intentions, la référence de volume de Mafātīḥ al-ghayb, la fin
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] N.d.T. — l’en-tête lexical de ce terme est corrompu dans la couche texte&nbsp;; la glose lisible (« &nbsp;empêché de ce quʾil veut
+- [corps] Le hadith rapporte&nbsp;: « &nbsp;les œuvres ne valent que par les intentions&nbsp; » — la référence du hadith est corrompue dans 
+- [corps] N.d.T. — le membre de la glose grammaticale (la substitution de « &nbsp;ceux-ci comme ceux-là&nbsp; ») est corrompu dans la couche
+- [corps] N.d.T. — le membre de la glose grammaticale sur « &nbsp;rangs plus élevés&nbsp; » est partiellement corrompu dans la couche texte&
+- [corps] N.d.T. — la fin de l’explicitation du délaissement est corrompue dans la couche texte (bas de la page 48)&nbsp;; le rendu est celu
+- [corps] N.d.T. — la citation coranique de cette consigne est corrompue dans la couche texte&nbsp;; elle est tranchée par la matière (l’ouv
+- [corps] N.d.T. — l’en-tête de la page 44, lu à l’OCR, porte une plage corrompue sur ses chiffres&nbsp;; l’étiquette du portail (« &nbsp;le
+- [annot] al-Jāmiʿ li-aḥkām al-Qurʾān d’al-Qurṭubī — la référence de volume est corrompue dans la couche texte
+- [annot] l’ouverture de la troisième question est perdue dans la couche texte
+- [annot] N.d.T. — le membre d’ouverture, corrompu dans la couche texte, est restitué d’après l’édition de Mafātīḥ al-ghayb
+- [annot] l’ouverture de la consigne est perdue dans la couche texte
+- [dd] Le portail des Habous restant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org —
+- [dd] Les zones corrompues de la couche texte (le bloc coranique imprimé, quatre en-têtes lexicaux, le membre de l’argument du décret, l
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] N.d.T. — le bloc coranique imprimé en tête de la leçon (page 52) est corrompu dans la couche texte au point de n’être pas restitua
+- [corps] N.d.T. — l’en-tête lexical du mot est corrompu dans la couche texte&nbsp;; la glose lisible et le verset qu’elle sert tranchent le
+- [corps] Ibn ʿAbbās, al-Ḥasan et Qatāda ont dit&nbsp;: « &nbsp;ce n’est pas ici un décret-décision (qaḍāʾ ḥukm (حكم))&nbsp; » — la suite de
+- [corps] Ibn Kathīr, Nāfiʿ, Abū (أَبُو) ʿAmr, ʿĀṣim et Ibn ʿĀmir ont lu « &nbsp;yablughanna&nbsp; », au nūn (نُون) fortifié — le verbe cité
+- [corps] Sur cette lecture, le propos « &nbsp;l’un des deux&nbsp; » est le substitut du pronom caché dans « &nbsp;yablughāni&nbsp; » — un s
+- [corps] N.d.T. — la citation de la question est corrompue dans la couche texte&nbsp;; le fragment lisible (« &nbsp;et dis...Seigneur&nbsp;
+- [corps] Je recherche le sens des expressions suivantes — les expressions citées sont corrompues dans la couche texte, déclarées perdues.
+- [corps] N.d.T. — l’en-tête de la page 51 porte « &nbsp;leçon 7&nbsp; »; la plage des chiffres de l’en-tête de la page 52 est corrompue à l
+- [annot] le texte coranique cité est rendu sur le rasm du cache
+- [annot] la citation qui suit est corrompue dans la couche texte, déclarée perdue
+- [annot] le texte coranique cité est rendu sur le rasm du cache
+- [annot] le texte coranique cité est rendu sur le rasm du cache
+- [annot] le texte coranique cité est rendu sur le rasm du cache
+- [annot] Jāmiʿ al-bayān d’aṭ-Ṭabarī — la référence de volume est corrompue dans la couche texte
+- [annot] La première consigne est corrompue dans la couche texte, déclarée perdue.
+- [annot] la citation coranique de la consigne est corrompue dans la couche texte, déclarée perdue
+- [dd] Le portail des Habous restant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org —
+- [dd] Les zones corrompues de la couche texte (le bloc coranique imprimé, un membre de la glose de la main entravée, le bloc comparatif 
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] N.d.T. — le bloc coranique imprimé en tête de la leçon (page 58) est corrompu dans la couche texte au point de n’être pas restitua
+- [corps] N.d.T. — la fin de la glose est partiellement corrompue dans la couche texte&nbsp;; le rendu est celui des membres lisibles.
+- [corps] N.d.T. — la ligne qui suit dans la couche texte est corrompue, déclarée perdue.
+- [corps] N.d.T. — le bloc comparatif qui précède ce jugement est corrompu dans la couche texte au point de n’être pas restituable, déclaré 
+- [corps] N.d.T. — le membre médian de ce passage est corrompu dans la couche texte&nbsp;; le rendu est celui des membres lisibles.
+- [corps] Je recherche le droit à la vie dans la Loi islamique, à partir des versets du sujet de la leçon — le membre final de la consigne e
+- [corps] N.d.T. — les chiffres des en-têtes des pages 58 et 64 sont corrompus à l’OCR&nbsp;; l’étiquette du portail (« &nbsp;les versets 26
+- [annot] le texte coranique cité est rendu sur le rasm du cache
+- [annot] Le propos qui suit est restitué sans son auteur, l’attribution étant perdue dans la couche texte&nbsp; :
+- [annot] en la sourate la Vache&nbsp; ; la citation est corrompue dans la couche texte, déclarée perdue
+- [annot] le texte coranique cité est rendu sur le rasm du cache
+- [annot] le texte coranique cité est rendu sur le rasm du cache
+- [annot] al-Māʾida 32 — le texte coranique cité est rendu sur le rasm du cache
+- [annot] La première consigne — le rangement d’expressions à ordonner — est corrompue dans la couche texte, déclarée perdue.
+- [annot] la citation coranique de la consigne est corrompue dans la couche texte, déclarée perdue
+- [dd] Le portail des Habous restant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org —
+- [dd] Les zones corrompues de la couche texte (le bloc coranique imprimé, deux notes lexicales du pied du bloc, la citation d’appui de l
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] N.d.T. — le bloc coranique imprimé en tête de la leçon (page 65) est corrompu dans la couche texte au point de n’être pas restitua
+- [corps] N.d.T. — la fin de cette glose est tronquée dans la couche texte.
+- [corps] N.d.T. — deux autres notes lexicales du pied du bloc sont corrompues dans la couche texte&nbsp;; l’une porte la glose « &nbsp;ne p
+- [corps] N.d.T. — l’ouverture du vers est corrompue dans la couche texte&nbsp;; le rendu porte les membres lisibles.
+- [corps] N.d.T. — la note qui suit porte les interdits de ces versets pour indépendants les uns des autres, contre aṭ-Ṭabarī qui les tient 
+- [corps] D’al-Taḥrīr wa-t-tanwīr d’aṭ-Ṭāhir ibn ʿĀchūr — le repère de volume est corrompu dans la couche texte.
+- [corps] N.d.T. — le verbe final de la citation est corrompu dans la couche texte&nbsp;; le rendu porte les membres lisibles.
+- [corps] J’observe l’importance de la préservation du bien et de sa protection — la fin de la consigne est corrompue dans la couche texte.
+- [corps] J’éclaircis le sens de Sa parole , en exposant les avis des exégètes et des usulistes — la fin de la consigne est corrompue dans l
+- [corps] N.d.T. — les chiffres des en-têtes des pages 65 et 71 sont corrompus à l’OCR&nbsp;; l’étiquette du portail (« &nbsp;les versets 31
+- [annot] le texte coranique cité est rendu sur le rasm du cache
+- [annot] un membre de la dérivation est corrompu dans la couche texte
+- [annot] membre partiellement dégradé dans la couche texte
+- [annot] la même visée — le mot qui désigne la catégorie commune est corrompu dans la couche texte
+- [annot] la garde — le membre de la cause est corrompu dans la couche texte
+- [annot] la sourate les Bestiaux 152 — le texte coranique cité est rendu sur le rasm du cache&nbsp; ; la sourate est lisible dans la couche
+- [annot] la sourate la Vache 215 — le texte coranique cité est rendu sur le rasm du cache
+- [annot] le texte coranique cité est rendu sur le rasm du cache
+- [annot] le texte coranique cité est rendu sur le rasm du cache
+- [annot] la suite de la phrase est corrompue dans la couche texte
+- [annot] le texte coranique cité est rendu sur le rasm du cache
+- [annot] le connecteur de la comparaison est corrompu dans la couche texte
+- [annot] le texte coranique cité est rendu sur le rasm du cache
+- [annot] le texte coranique cité est rendu sur le rasm du cache
+- [annot] le texte coranique cité est rendu sur le rasm du cache
+- [annot] la fin du membre est partiellement corrompue dans la couche texte
+- [annot] le membre final de la question, touchant l’engagement quʾil coupe sur lui-même et son jugement, est corrompu dans la couche texte
+- [annot] la suite de la citation est corrompue dans la couche texte, elle porte le début de la seconde moitié du verset 36
+- [annot] le verbe de liaison est corrompu dans la couche texte
+- [annot] le texte coranique cité est rendu sur le rasm du cache — le repère est lisible dans la couche texte
+- [annot] membres partiellement corrompus dans la couche texte
+- [annot] La liste des expressions à définir est corrompue dans la couche texte, déclarée perdue.
+- [annot] la citation coranique de la consigne est corrompue dans la couche texte, déclarée perdue
+- [dd] Le portail des Habous restant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org —
+- [dd] Les zones corrompues de la couche texte (le bloc coranique imprimé, trois gloses lexicales du bandeau, un membre de la cause de la
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] N.d.T. — le bloc coranique imprimé en tête de la leçon (page 72) est corrompu dans la couche texte au point de n’être pas restitua
+- [corps] N.d.T. — les autres gloses du bandeau de la page 73 sont partiellement corrompues dans la couche texte&nbsp;: l’une porte la force
+- [corps] N.d.T. — le premier sens qui suit dans la couche texte, avec sa glose touchant le déshonneur, est corrompu, déclaré perdu&nbsp;; l
+- [corps] N.d.T. — deux citations d’appui suivent dans la couche texte, l’une afférente à la sourate la Vache, l’autre dont le repère [la so
+- [corps] Et il porte le propos rapporté [as-Sunan al-kubrā d’al-Bayhaqī, livre de l’usurpation, chapitre « &nbsp;qui usurpe une planche et 
+- [corps] N.d.T. — une consigne suivante apparaît dans la couche texte, entièrement corrompue, déclarée perdue.
+- [corps] N.d.T. — les chiffres des en-têtes des pages 72 et 79 sont corrompus à l’OCR&nbsp;; l’étiquette du portail (« &nbsp;les versets 34
+- [annot] L’objectif deuxième est corrompu dans la couche texte, déclaré perdu.
+- [annot] Le terme défini est corrompu dans la couche texte — la matière du cours tranche que la glose porte le mot de l’ostentation
+- [annot] Le terme défini est corrompu dans la couche texte
+- [annot] le texte coranique cité est rendu sur le rasm du cache
+- [annot] le verbe cité et les membres suivants sont corrompus dans la couche texte
+- [annot] 17 :37b — le texte coranique cité est rendu sur le rasm du cache
+- [annot] 17 :38 — le texte coranique cité est rendu sur le rasm du cache
+- [annot] Sa parole — la citation coranique qui porte ce visage est corrompue dans la couche texte, déclarée perdue
+- [annot] la fin du visage est corrompue dans la couche texte
+- [annot] N.d.T. — le membre final est déclaré perdu
+- [annot] le texte coranique cité est rendu sur le rasm du cache
+- [annot] 17 :40 — le texte coranique cité est rendu sur le rasm du cache
+- [annot] un membre de la note est corrompu dans la couche texte
+- [annot] la sourate les Groupes 4 — le texte coranique cité est rendu sur le rasm du cache — le numéro du verset est dégradé dans la couche
+- [annot] le membre final est corrompu dans la couche texte
+- [annot] à l’appui, la porte du membre est corrompue dans la couche texte
+- [annot] la citation est portée au rasm warch de la leçon, la graphie de la question étant dégradée dans la couche texte
+- [annot] al-Baḥr al-muḥīṭ — le repère d’édition est dégradé dans la couche texte (7/15)
+- [annot] Sa parole — la citation est corrompue dans la couche texte, déclarée perdue
+- [annot] la seconde citation est corrompue dans la couche texte — elle porte le terme de la Géhenne, le blâmé et le banni, de la présente l
+- [annot] le membre est corrompu dans la couche texte
+- [annot] le membre d’ouverture est corrompu dans la couche texte
+- [annot] le membre final est corrompu dans la couche texte
+- [annot] le texte exact de la citation est partiellement dégradé dans la couche texte
+- [annot] la première expression est corrompue dans la couche texte, déclarée perdue
+- [annot] Le membre d’ouverture est corrompu dans la couche texte
+- [annot] la citation coranique de la consigne est corrompue dans la couche texte, déclarée perdue
+- [dd] Le portail des Habous restant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org —
+- [dd] Les zones corrompues de la couche texte (le bloc coranique imprimé, l’objectif deuxième, deux termes définis du bandeau et la glos
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] N.d.T. — le bloc coranique imprimé en tête de la leçon (page 80) est corrompu dans la couche texte au point de n’être pas restitua
+- [corps] « &nbsp;le banni&nbsp; » (madhūr) — N.d.T. la glose de ce terme est corrompue dans la couche texte, déclarée perdue.
+- [corps] Et le lecteur du premier rendu est corrompu dans la couche texte [N.d.T.] — la lecture porte le mot à la fatha du mīm (مِيم) et du
+- [corps] N.d.T. — le texte qui suit est partiellement corrompu dans la couche texte, le rendu porte les membres lisibles.
+- [corps] N.d.T. — les chiffres des en-têtes des pages 80 et 86 sont corrompus à l’OCR&nbsp;; l’étiquette du portail (« &nbsp;les versets 37
+- [annot] 17 :41 — le texte coranique cité est rendu sur le rasm du cache
+- [annot] la fin de cette lecture est corrompue dans la couche texte, déclarée perdue
+- [annot] le complément de leurs sorties est corrompu dans la couche texte, déclaré perdu
+- [annot] le verset cité est corrompu dans la couche texte
+- [annot] citation corrompue, déclarée perdue
+- [annot] le membre d’ouverture du paragraphe est corrompu dans la couche texte, déclaré perdu
+- [annot] le mot est corrompu dans la couche texte, déclaré perdu
+- [annot] le texte coranique cité est rendu sur le rasm du cache
+- [annot] le mot d’appui est corrompu dans la couche texte, déclaré perdu
+- [annot] Les Prophètes 22 — le nom de la sourate est dégradé dans la couche texte, tranché par la matière
+- [annot] le texte coranique cité est rendu sur le rasm du cache
+- [annot] 17 :43 — le texte coranique cité est rendu sur le rasm du cache
+- [annot] l’ordre du fragment est corrompu dans la couche texte
+- [annot] la source de la jointure est dégradée dans la couche texte
+- [annot] le texte coranique cité est rendu sur le rasm du cache
+- [annot] le fragment d’exemple est corrompu dans la couche texte, déclaré perdu
+- [annot] 17 :44a — le texte coranique cité est rendu sur le rasm du cache
+- [annot] la référence de la citation est dégradée dans la couche texte
+- [annot] le membre de la doctrine et sa suite sont corrompus dans la couche texte, déclarés perdus
+- [annot] le texte coranique cité est rendu sur le rasm du cache
+- [annot] un fragment du propos est corrompu dans la couche texte, déclaré perdu
+- [annot] Le troisième élément des finalités est corrompu dans la couche texte — seul le porteur « &nbsp;l’unicité de…&nbsp; » demeure lisib
+- [annot] La consigne d’évaluation est corrompue dans la couche texte — le porteur lisible&nbsp; : « &nbsp;quels sont les propos…&nbsp; » — 
+- [annot] le membre d’ouverture du texte est corrompu dans la couche texte, déclaré perdu
+- [annot] une expression de la liste est corrompue dans la couche texte — la matière du verset la portant&nbsp; : le « &nbsp;voilé&nbsp; » —
+- [annot] le texte coranique cité est rendu sur le rasm du cache
+- [annot] la citation coranique de la consigne est corrompue dans la couche texte — la matière du verset la portant&nbsp; : « &nbsp;Nous pla
+- [dd] Le portail des Habous restant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org —
+- [dd] Les zones corrompues de la couche texte (l’en-tête de leçon, le bloc coranique imprimé, la fin de la lecture du rāʾ additif, le ve
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] N.d.T. — le bloc coranique imprimé en tête de la leçon (page 87) est corrompu dans la couche texte au point de n’être pas restitua
+- [corps] N.d.T. — les intitulés de rubrique de la fin de leçon (l’évaluation, l’exploitation) sont dégradés dans la couche texte&nbsp;; la 
+- [corps] N.d.T. — les chiffres de l’en-tête des pages 87 et 93 sont corrompus à l’OCR&nbsp;; l’étiquette du portail (« &nbsp;les versets 41
+- [annot] Le terme défini est corrompu dans la couche texte
+- [annot] 17 :45 — le texte coranique cité est rendu sur le rasm du cache
+- [annot] la jointure du propos est corrompue dans la couche texte, la porte du verset demeurée lisible
+- [annot] Le membre d’ouverture du propos sur la lecture est corrompu dans la couche texte, déclaré perdu
+- [annot] 17 :46a — le texte coranique cité est rendu sur le rasm du cache
+- [annot] le texte coranique cité est rendu sur le rasm du cache
+- [annot] 17 :47 — le texte coranique cité est rendu sur le rasm du cache
+- [annot] le complément est corrompu dans la couche texte, déclaré perdu
+- [annot] les pronoms de la glose et leur agent sont corrompus dans la couche texte
+- [annot] 17 :48 — le texte coranique cité est rendu sur le rasm du cache
+- [annot] la citation est corrompue dans la couche texte, déclarée perdue
+- [annot] le membre d’ouverture est corrompu dans la couche texte, déclaré perdu
+- [annot] La quatrième consigne d’évaluation est corrompue dans la couche texte — seul le porteur « &nbsp;la sīn (سِين)&nbsp; » demeure lisi
+- [annot] al-Baḥr al-muḥīṭ, d’Abū (أَبُو) Ḥayyān, 5/822 — le bloc d’ouverture de la citation est corrompu dans la couche texte au point de n
+- [annot] un terme du corps est dégradé dans la couche texte
+- [annot] le numéro 55 est lisible dans la couche texte&nbsp; ; le 49 est restitué par l’inversion de la couche et tranché par la carte
+- [annot] les trois premières expressions sont corrompues dans la couche texte, déclarées perdues
+- [annot] la citation coranique de la consigne est corrompue dans la couche texte, déclarée perdue
+- [dd] Le portail des Habous restant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org —
+- [dd] Les zones corrompues de la couche texte (l’en-tête de leçon, le bloc coranique imprimé, le membre d’ouverture du propos sur la lec
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] Treizième leçon du volume&nbsp;: après la sanctification d’Allah de l’associé et de l’enfant, la matière tourne à la garde du Prop
+- [corps] Après qu’Allah eut distingué ce que le Coran apporte des fondements de la croyance et des ensembles des œuvres, et ce qui s’y entr
+- [corps] N.d.T. — le bloc coranique imprimé en tête de la leçon (page 94) est corrompu dans la couche texte au point de n’être pas restitua
+- [corps] N.d.T. — la glose du commentaire porte la lecture du conciliabule des trois et de leur démon lapidé&nbsp;; le rasm du muṣḥaf du ca
+- [corps] N.d.T. — les chiffres de l’en-tête des pages 94 et 100 sont corrompus à l’OCR&nbsp;; l’étiquette du portail (« &nbsp;les versets 4
+- [annot] Le terme défini est corrompu dans la couche texte — la glose s’accorde au « &nbsp;proche&nbsp; » de « &nbsp;il se peut quʾil soit 
+- [annot] Troisième glose corrompue dans la couche texte, déclarée perdue.
+- [annot] Une consigne résiduelle est corrompue dans la couche texte, déclarée perdue.
+- [annot] 17 :49 — le texte coranique cité est rendu sur le rasm du cache
+- [annot] le premier nom de la chaîne est corrompu dans la couche texte
+- [annot] 17 :50 — le texte coranique cité est rendu sur le rasm du cache
+- [annot] 17 :51a — le texte coranique cité est rendu sur le rasm du cache
+- [annot] 17 :51b — le texte coranique cité est rendu sur le rasm du cache
+- [annot] — la suite de la glose est corrompue dans la couche texte, déclarée perdue
+- [annot] Le membre de jointure est corrompu dans la couche texte, déclaré perdu
+- [annot] Tafsīr (تَفْسِير) al-Qurʾān al-ʿaẓīm dʿIbn Kathīr, sur ar-Rūm (الرُّومُ) 27 — la référence de page est corrompue dans la couche te
+- [annot] 17 :51c — le texte coranique cité est rendu sur le rasm du cache
+- [annot] le nom du second exégète est corrompu dans la couche texte
+- [annot] — le membre de jointure est corrompu dans la couche texte
+- [annot] 17 :52a — le texte coranique cité est rendu sur le rasm du cache
+- [annot] l’entrée de la note grammaticale est corrompue dans la couche texte — en position d’apposition au pronom
+- [annot] 17 :52b — le texte coranique cité est rendu sur le rasm du cache
+- [annot] — le membre est dégradé dans la couche texte
+- [annot] — le membre de liaison est corrompu dans la couche texte —
+- [annot] 17 :53 — le texte coranique cité est rendu sur le rasm du cache
+- [annot] — le membre qui suit est corrompu dans la couche texte
+- [annot] — un membre de jointure est corrompu dans la couche texte
+- [annot] 17 :53b — le texte coranique cité est rendu sur le rasm du cache
+- [annot] 17 :53c — le texte coranique cité est rendu sur le rasm du cache
+- [annot] GARDÉE (balises traversantes) : « &nbsp;— l’ouverture de la citation est corrompue dans la couche texte, déclarée perdue —
+- [annot] — un membre est corrompu dans la couche texte
+- [annot] 17 :54 — le texte coranique cité est rendu sur le rasm du cache
+- [annot] 17 :54b — le texte coranique cité est rendu sur le rasm du cache
+- [annot] — un membre de jointure est corrompu dans la couche texte, déclaré perdu —
+- [annot] 17 :55 — le texte coranique cité est rendu sur le rasm du cache
+- [annot] la formule est corrompue dans la couche texte, déclarée perdue
+- [annot] La première consigne est corrompue dans la couche texte, déclarée perdue.
+- [annot] les chiffres, inversés à l’OCR, se lisent « &nbsp;56&nbsp; » et « &nbsp;60&nbsp; » ; la carte y aligne la leçon suivante
+- [annot] la première expression est corrompue dans la couche texte, déclarée perdue
+- [annot] la citation coranique est corrompue dans la couche texte, déclarée perdue
+- [dd] Le portail des Habous restant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org —
+- [dd] Les zones corrompues de la couche texte (l’en-tête de leçon, le bloc coranique imprimé, le terme défini de la première glose, la t
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] Quatorzième leçon du volume&nbsp;: après la garde du Prophète ﷺ et l’obturation des cœurs des associateurs, la matière tourne à la
+- [corps] N.d.T. — le bloc coranique imprimé en tête de la leçon (pages 101 et 102) est corrompu dans la couche texte au point de n’être pas
+- [corps] Puis Il exposa la cause du semer du diable envers l’homme par Sa parole: [une inimitié] ancienne et enracinée — comme Il dit, en r
+- [corps] N.d.T. — les chiffres de l’en-tête des pages 101 et 109 sont corrompus ou inversés à l’OCR&nbsp;; l’étiquette du portail (« &nbsp;
+- [annot] Une glose du bandeau est corrompue dans la couche texte, déclarée perdue.
+- [annot] 17 :56 — le texte coranique cité est rendu sur le rasm du cache
+- [annot] al-Baḥr al-muḥīṭ d’Abū (أَبُو) Ḥayyān, tome 7 — les chiffres de la page sont corrompus dans la couche texte
+- [annot] Un vers d’’Antara est cité à l’appui — corrompu dans la couche texte, déclaré perdu&nbsp; ; l’ouverture du hadith où le Prophète ﷺ
+- [annot] — la suite de la note, avec son renvoi coranique, est corrompue dans la couche texte, déclarée perdue
+- [annot] 17 :58 — le texte coranique cité est rendu sur le rasm du cache
+- [annot] le commentaire d’ouverture — sur le nom d’agent de « &nbsp;Nous la détruirons&nbsp; » — est corrompu dans la couche texte, déclaré
+- [annot] 17 :59 — le texte coranique cité est rendu sur le rasm du cache
+- [annot] la note grammaticale des deux occurrences — l’une en place de nasb, l’autre de rafʿ — est corrompue dans la couche texte, déclarée
+- [annot] 17 :59b — le texte coranique cité est rendu sur le rasm du cache
+- [annot] La première glose du tort fait à la chamelle — sur la voie de l’attribution, avec sa citation parallèle — est corrompue dans la co
+- [annot] 17 :59c — le texte coranique cité est rendu sur le rasm du cache
+- [annot] 17 :60a — le texte coranique cité est rendu sur le rasm du cache
+- [annot] 17 :60b — le texte coranique cité est rendu sur le rasm du cache
+- [annot] le membre qui suit est corrompu dans la couche texte, déclaré perdu — il s’y lit que l’entrée
+- [annot] 17 :60c — le texte coranique cité est rendu sur le rasm du cache
+- [annot] — le membre de la consigne est corrompu dans la couche texte, la citation restituée d’après la matière
+- [annot] plusieurs membres de la citation sont corrompus dans la couche texte, déclarés perdus
+- [annot] Les consignes sont corrompues dans la couche texte, déclarées perdues.
+- [annot] les chiffres, inversés à l’OCR, se lisent « &nbsp;61&nbsp; » et « &nbsp;65&nbsp; » ; la carte y aligne la leçon suivante
+- [annot] les expressions sont corrompues dans la couche texte, déclarées perdues
+- [annot] la citation coranique est corrompue dans la couche texte, déclarée perdue
+- [dd] Le portail des Habous restant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org —
+- [dd] Les zones corrompues de la couche texte (l’en-tête de leçon, le bloc coranique imprimé et ses notes, une glose du bandeau, le vers
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] N.d.T. — le bloc coranique imprimé en tête de la leçon (pages 110 et 111) est corrompu dans la couche texte au point de n’être pas
+- [corps] N.d.T. — les chiffres de l’en-tête des pages 110 à 117 sont corrompus ou inversés à l’OCR&nbsp;; l’étiquette du portail (« &nbsp;l
+- [annot] d’autre qu’Allah — complément dégradé dans la couche texte, tranché par la matière de la leçon précédente
+- [annot] 17 :61-62 — le texte coranique cité est rendu sur le rasm du cache
+- [annot] un membre du désaccord est corrompu dans la couche texte, déclaré perdu
+- [annot] un membre de la note est corrompu dans la couche texte, déclaré perdu
+- [annot] l’ouverture de la note est corrompue dans la couche texte, déclarée perdue
+- [annot] la clôture du commentaire est corrompue dans la couche texte, déclarée perdue
+- [annot] la citation et son renvoi sont partiellement corrompus dans la couche texte, déclarés perdus — la matière y lit un impératif au se
+- [annot] le membre intermédiaire de la glose est dégradé dans la couche texte
+- [annot] un membre de la glose est corrompu dans la couche texte, déclaré perdu
+- [annot] un des noms est corrompu dans la couche texte, déclaré perdu
+- [annot] 17 :65a — le texte coranique cité est rendu sur le rasm du cache
+- [annot] les membres sont dégradés dans la couche texte
+- [annot] le terme de la citation — corrompu dans la couche texte, déclaré perdu
+- [annot] la citation coranique est corrompue dans la couche texte, déclarée perdue
+- [annot] Le bloc grammatical du perfectionnement par l’usage est dégradé dans la couche texte&nbsp; ; son ossature est restituée d’après la
+- [annot] membres dégradés déclarés perdus
+- [annot] les chiffres de l’en-tête sont corrompus ou inversés à l’OCR&nbsp; ; la carte y aligne la leçon suivante
+- [annot] les expressions sont corrompues dans la couche texte, déclarées perdues
+- [annot] « &nbsp;nasl&nbsp; » — la citation coranique du livre est corrompue dans la couche texte, déclarée perdue
+- [dd] Le portail des Habous restant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org —
+- [dd] Les zones corrompues de la couche texte (l’en-tête de leçon de l’ouverture, les bandeaux parasites des pages 119 et 120, un membre
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] N.d.T. — le bloc coranique imprimé en tête de la leçon (pages 118 et 119) est corrompu dans la couche texte au point de n’être pas
+- [corps] N.d.T. — les chiffres des en-têtes des pages 118 à 124 sont corrompus ou inversés à l’OCR&nbsp;; l’étiquette du portail (« &nbsp;l
+- [annot] le bienfait du navigateur — le passage d’ouverture est dégradé dans la couche texte, déclaré perdu
+- [annot] membre dégradé dans la couche texte&nbsp; : les chameaux faibles
+- [annot] le terme — dégradé dans la couche texte
+- [annot] Un membre de la glose est dégradé dans la couche texte, déclaré perdu
+- [annot] La citation du Bayḍāwī est corrompue dans la couche texte, déclarée perdue — il s’y lit l’écart entre ce qui vous est accordé aisé
+- [annot] 17 :67a — le texte coranique cité est rendu sur le rasm du cache
+- [annot] le mot glosé — dégradé dans la couche texte
+- [annot] 17 :67b — le texte coranique cité est rendu sur le rasm du cache
+- [annot] il se doit — membre dégradé dans la couche texte
+- [annot] la suite du passage est dégradée dans la couche texte, déclarée perdue
+- [annot] 17 :68 — le texte coranique cité est rendu sur le rasm du cache
+- [annot] Le bloc des lectures coraniques est dégradé dans la couche texte&nbsp; ; il s’y lit&nbsp; : Nāfiʿ, ʿĀṣim, Ibn ʿĀmir, Ḥamza et al-K
+- [annot] Un membre du bloc de lecture est dégradé dans la couche texte, déclaré perdu.
+- [annot] le collectif du terme est dégradé dans la couche texte
+- [annot] Ṣaḥīḥ Muslim, livre de la fructification, chapitre de l’interdiction absolue du riche — le titre du chapitre est tronqué dans la c
+- [annot] Le bloc du perfectionnement grammatical et ses citations coraniques sont dégradés dans la couche texte&nbsp; ; son ossature est re
+- [annot] la citation coranique est corrompue dans la couche texte, déclarée perdue — la matière y concorde&nbsp; : la détresse en mer et le
+- [annot] Fuṣṣilat — le numéro, inversé à l’OCR, se lit 50
+- [annot] la citation coranique est corrompue, déclarée perdue — la matière y concorde&nbsp; : la miséricorde goûtée après une adversité qui
+- [annot] membres dégradés déclarés perdus
+- [annot] Le bloc final des renvois transversaux est dégradé dans la couche texte&nbsp; ; il s’y lit [al-Isrāʾ 86 — un membre déclaré perdu]
+- [annot] les chiffres de l’en-tête, inversés à l’OCR, se lisent « &nbsp;70&nbsp; » et « &nbsp;72&nbsp; » ; la carte y aligne la leçon suiva
+- [annot] les expressions sont corrompues dans la couche texte, déclarées perdues
+- [annot] la citation coranique est corrompue dans la couche texte, déclarée perdue
+- [annot] le membre est dégradé dans la couche texte
+- [dd] Le portail des Habous restant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org —
+- [dd] Les zones corrompues de la couche texte (l’en-tête de leçon de l’ouverture, le premier terme du lexique de la page 126, le passage
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] N.d.T. — le bloc coranique imprimé en tête de la leçon (pages 125 et 126) est corrompu dans la couche texte au point de n’être pas
+- [corps] N.d.T. — les chiffres des en-têtes des pages 125 à 130 sont corrompus ou inversés à l’OCR&nbsp;; l’étiquette du portail (« &nbsp;l
+- [annot] 17 :70 — le texte coranique cité est rendu sur le rasm du cache
+- [annot] Un membre qui suit est dégradé dans la couche texte, déclaré perdu — il s’y lit que cet honneur n’est pas un honneur de richesse.
+- [annot] la suite du membre est dégradée dans la couche texte, déclarée perdue
+- [annot] la citation coranique est corrompue dans la couche texte, déclarée perdue
+- [annot] 17 :71 — le texte coranique cité est rendu sur le rasm du cache
+- [annot] Le bloc grammatical d’ouverture est dégradé dans la couche texte, déclaré perdu — il s’y lit que le terme d’ouverture de l’āya est
+- [annot] an-Nisāʾ : 40 — le chiffre imprimé « &nbsp;04&nbsp; », inversé à l’OCR, se lit « &nbsp;40&nbsp; »
+- [annot] la citation coranique est corrompue dans la couche texte, déclarée perdue
+- [annot] Le bloc d’ouverture des gloses du terme de l’aveugle est dégradé dans la couche texte, déclaré perdu — le nom du commentateur impr
+- [annot] la fin du membre est dégradée dans la couche texte, déclarée perdue
+- [annot] le membre se poursuit dégradé dans la couche texte, déclaré perdu
+- [annot] Le passage d’exploitation est laceré en plusieurs membres dans la couche texte&nbsp; ; son ossature est restituée d’après la matiè
+- [annot] la suite du membre est dégradée, déclarée perdue
+- [annot] membre dégradé, déclaré perdu
+- [annot] membres dégradés, déclarés perdus
+- [annot] membres dégradés, déclarés perdus
+- [annot] la fin du passage est dégradée, déclarée perdue
+- [annot] la suite de la consigne est dégradée dans la couche texte, déclarée perdue
+- [annot] les chiffres de l’en-tête, inversés à l’OCR — imprimé « &nbsp;3ml - 77&nbsp; » —, se lisent « &nbsp;73&nbsp; » et « &nbsp;77&nbsp;
+- [annot] les expressions sont corrompues dans la couche texte, déclarées perdues
+- [annot] la citation coranique imprimée est corrompue, déclarée perdue
+- [annot] Un quatrième point imprimé est tronqué dans la couche texte, déclaré perdu.
+- [dd] Le portail des Habous restant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org —
+- [dd] Les zones corrompues de la couche texte (le bloc coranique imprimé de l’ouverture et sa première glose, les têtes altérées des tro
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] N.d.T. — le bloc coranique imprimé en tête de la leçon (pages 131 et 132) est corrompu dans la couche texte au point de n’être pas
+- [corps] Et le troisième genre de ce par quoi Allah — très-Haut — a honoré l’homme&nbsp;: Il l’a exposé — pureté à Lui — par Sa parole [« &
+- [corps] Et c’est comme Sa parole — très-Haut —: « &nbsp;le poids d’un atome&nbsp; » — rendu sur le rasm du cache&nbsp;; et un second renvo
+- [corps] Cette puissance est de l’insémination des substances sacrées et des esprits abstraits — le membre est laceré dans la couche texte&
+- [corps] N.d.T. — les chiffres des en-têtes des pages 131 à 138 sont corrompus ou inversés à l’OCR&nbsp;; l’étiquette du portail (« &nbsp;l
+- [annot] les questions imprimées sont dégradées dans la couche texte, restituées d’après la matière
+- [annot] 17 :73 — le texte coranique cité est rendu sur le rasm du cache
+- [annot] Le bloc grammatical d’ouverture est dégradé dans la couche texte&nbsp; ; il s’y lit&nbsp; : l’ouverture relève de Sībawayhi — et l
+- [annot] la suite du récit est dégradée dans la couche texte, déclarée perdue
+- [annot] 17 :74 — le texte coranique cité est rendu sur le rasm du cache
+- [annot] Al-Baḥr al-muḥīṭ fī t-tafsīr d’Abū (أَبُو) Ḥayyān : 09/… — le numéro du tome est tronqué dans la couche texte.
+- [annot] la citation est corrompue dans la couche texte, déclarée perdue — le renvoi imprimé est altéré
+- [annot] la citation est corrompue dans la couche texte, déclarée perdue
+- [annot] 17 :75 — le texte coranique cité est rendu sur le rasm du cache
+- [annot] 17 :76 — le texte coranique cité est rendu sur le rasm du cache
+- [annot] le membre est dégradé dans la couche texte, déclaré perdu
+- [annot] le renvoi coranique imprimé est altéré, déclaré perdu
+- [annot] 17 :77 — le texte coranique cité est rendu sur le rasm du cache
+- [annot] Le bloc grammatical du terme de la sunna est dégradé dans la couche texte&nbsp; ; il s’y lit&nbsp; : la mise à l’accusatif sur le 
+- [annot] Le passage d’exploitation est laceré en plusieurs membres dans la couche texte&nbsp; ; son ossature est restituée d’après la matiè
+- [annot] la citation coranique imprimée est corrompue, déclarée perdue — la matière la rapporte au raffermissement
+- [annot] membre dégradé, déclaré perdu
+- [annot] membres dégradés, déclarés perdus
+- [annot] les chiffres imprimés, inversés à l’OCR — imprimé « &nbsp;87 - 08&nbsp; » —, se lisent « &nbsp;78&nbsp; » et « &nbsp;81&nbsp; », l
+- [annot] la citation coranique est corrompue dans la couche texte, déclarée perdue
+- [dd] Le portail des Habous restant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org —
+- [dd] Les zones corrompues de la couche texte (le bloc coranique imprimé des pages 140 à 142 et ses gloses d’en-tête, les questions limi
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] N.d.T. — le bloc coranique imprimé en tête de la leçon (pages 140 à 142) est corrompu dans la couche texte au point de n’être pas 
+- [corps] N.d.T. — les chiffres des en-têtes des pages 139 à 145 sont corrompus ou inversés à l’OCR&nbsp;; l’étiquette du portail (« &nbsp;l
+- [annot] 17 :78 — le texte coranique cité est rendu sur le rasm du cache
+- [annot] Le membre de transition est dégradé dans la couche texte&nbsp; ; il s’y lit&nbsp; : le premier dire est le plus solide pour sa gén
+- [annot] 17 :79 — le texte coranique cité est rendu sur le rasm du cache
+- [annot] la citation parallèle d’al-Wāqi’a est corrompue dans la couche texte, déclarée perdue — sa glose imprimée demeure&nbsp; : « &nbsp;
+- [annot] membre final dégradé dans la couche texte
+- [annot] citation coranique corrompue dans la couche texte, déclarée perdue — l’āya
+- [annot] D’une partie du hadith — membre dégradé dans la couche texte, déclaré perdu.
+- [annot] 17 :80 — le texte coranique cité est rendu sur le rasm du cache
+- [annot] 17 :81 — le texte coranique cité est rendu sur le rasm du cache
+- [annot] Le passage d’exploitation est laceré en plusieurs membres dans la couche texte&nbsp; ; son ossature est restituée d’après la matiè
+- [annot] plusieurs membres du milieu du passage — les attestations de la vision, le voile levé et la jouissance de la contemplation — sont 
+- [annot] les chiffres imprimés, inversés à l’OCR — imprimé « &nbsp;18 - 58&nbsp; » —, se lisent « &nbsp;82&nbsp; » et « &nbsp;85&nbsp; », l
+- [annot] lemme imprimé altéré, restitué d’après la matière — le verset où l’homme comblé se détourne et s’écarte de côté
+- [dd] Le portail des Habous restant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org —
+- [dd] Les zones corrompues de la couche texte (l’en-tête de leçon et le bandeau coranique d’ouverture, le terme imprimé de la glose de «
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] N.d.T. — le bloc coranique imprimé en tête de la leçon (pages 146 à 147) est corrompu dans la couche texte au point de n’être que 
+- [corps] N.d.T. — l’en-tête de leçon est corrompu dans la couche texte au point de n’être pas restituable&nbsp;; l’étiquette du livre (« &n
+- [annot] Le reste de la zone de gloses est dégradé dans la couche texte&nbsp; ; il s’y lit, pour le détour et l’écart de l’homme comblé&nbs
+- [annot] 17 :82 — le texte coranique cité est rendu sur le rasm du cache
+- [annot] un membre de l’énumération est dégradé dans la couche texte
+- [annot] la seconde moitié de l’āya — rendue sur le rasm du cache&nbsp; : « &nbsp;et il n’augmente les injustes qu’en perdition&nbsp; »
+- [annot] Le lemme coranique d’appui du milieu de la glose est corrompu dans la couche texte — il s’y lit une mention de cécité frappant ceu
+- [annot] 17 :83 — le texte coranique cité est rendu sur le rasm du cache
+- [annot] la tête de la citation est dégradée dans la couche texte&nbsp; ; il demeure&nbsp; : « &nbsp;… il se détourna, et Allah se détourna
+- [annot] le complément de la phrase de transition est dégradé dans la couche texte&nbsp; ; demeure lisible l’appui sur le verset&nbsp; : « 
+- [annot] 17 :84 — le texte coranique cité est rendu sur le rasm du cache
+- [annot] La phrase d’ouverture du point est partiellement dégradée dans la couche texte&nbsp; ; il s’y lit que les esprits ont un rôle dans
+- [annot] 17 :85 — le texte coranique cité est rendu sur le rasm du cache
+- [annot] le membre sur sa transmission est dégradé dans la couche texte
+- [annot] le membre final est dégradé dans la couche texte — déclaré perdu
+- [annot] La tête du passage d’exploitation est lacerée dans la couche texte — il s’y lit un propos du Messager d’Allah ﷺ et une mention de 
+- [annot] La première consigne est dégradée dans la couche texte — déclarée perdue.
+- [annot] les chiffres imprimés, inversés à l’OCR — imprimé « &nbsp;68 - 98&nbsp; » —, se lisent « &nbsp;86&nbsp; » et « &nbsp;89&nbsp; », l
+- [annot] lemme imprimé altéré, déclaré perdu
+- [dd] Le portail des Habous restant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org —
+- [dd] Les zones corrompues de la couche texte (l’en-tête de leçon et le bandeau coranique d’ouverture, le lemme coranique d’appui du mil
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] N.d.T. — le bloc coranique imprimé en tête de la leçon (pages 154 à 155) est corrompu dans la couche texte au point de n’être pas 
+- [corps] N.d.T. — l’en-tête de leçon et le bandeau coranique d’ouverture (pages 154-155) sont corrompus dans la couche texte au point de n’
+- [annot] 17 :86 — le texte coranique cité est rendu sur le rasm du cache
+- [annot] 17 :87 — le texte coranique cité est rendu sur le rasm du cache
+- [annot] 17 :88 — le texte coranique cité est rendu sur le rasm du cache
+- [annot] lemme coranique corrompu dans la couche texte, déclaré perdu
+- [annot] les exemples de l’argument et de la visite requérant le départ — membres dégradés dans la couche texte
+- [annot] fragment imprimé altéré — déclaré
+- [annot] « &nbsp;fa-ʾtū bi-sūratin min mithlihī&nbsp; » — le lemme coranique est rendu d’après le rasm du cache&nbsp; : al-Baqara (الْبَقَر
+- [annot] 17 :89 — le texte coranique cité est rendu sur le rasm du cache
+- [annot] Les gloses grammaticales médianes portent des lemmes imprimés altérés&nbsp; ; demeurent lisibles&nbsp; : l’une exprime le kufr des
+- [annot] 17 :88 — le texte coranique cité est rendu sur le rasm du cache
+- [annot] La tête du passage est lacerée dans la couche texte — déclarée perdue&nbsp; ; demeurent lisibles
+- [annot] La suite des consignes est dégradée dans la couche texte — déclarée perdue.
+- [annot] les chiffres imprimés, inversés à l’OCR — imprimé « &nbsp;39 - 09&nbsp; » —, se lisent « &nbsp;90&nbsp; » et « &nbsp;93&nbsp; », l
+- [annot] du récitateur — lemme imprimé altéré, déclaré perdu
+- [annot] lemme imprimé altéré, déclaré perdu
+- [dd] Le portail des Habous restant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org —
+- [dd] Les zones corrompues de la couche texte (l’en-tête de leçon et le bandeau coranique d’ouverture — dont demeure le repère de sourat
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] N.d.T. — le bloc coranique imprimé en tête de la leçon (pages 161 à 162) est corrompu dans la couche texte au point de n’être pas 
+- [corps] N.d.T. — l’en-tête de leçon et le bandeau coranique d’ouverture (pages 161-162) sont corrompus dans la couche texte au point de n’
+- [annot] La tête de la consigne est dégradée dans la couche texte — déclarée perdue&nbsp; ; demeurent lisibles
+- [annot] La deuxième consigne est dégradée dans la couche texte — déclarée perdue&nbsp; ; il s’y lit des fragments d’un exercice de convers
+- [annot] le membre médian est dégradé dans la couche texte — déclaré
+- [annot] Une première entrée du glossaire imprimé est dégradée dans la couche texte — déclarée perdue.
+- [annot] 17 :90 — le texte coranique cité est rendu sur le rasm du cache
+- [annot] al-Baqara (الْبَقَرَة) 74 au rasm du cache — lemme imprimé altéré, restitué d’après le cache
+- [annot] le bloc coranique imprimé de cette demande est corrompu dans la couche texte — déclaré perdu&nbsp; ; la matière et le glossaire tr
+- [annot] Deux micro-gloses imprimées demeurent lisibles&nbsp; : celle du « &nbsp;en abondance&nbsp; » final (tafjīran) — le redoublement y 
+- [annot] 17 :92 — le texte coranique cité est rendu sur le rasm du cache&nbsp; : « &nbsp;ou que tu fasses tomber sur nous, comme tu le prét
+- [annot] 34 :9 au rasm du cache
+- [annot] 17 :92 — cache&nbsp; : « &nbsp;ou que tu fasses venir Allah et les anges, en face de nous&nbsp; »
+- [annot] 17 :93 — cache&nbsp; : « &nbsp;ou que tu aies une maison d’ornements&nbsp; »
+- [annot] 17 :93 — cache&nbsp; : « &nbsp;ou que tu sois monté au ciel — encore ne croirons-nous pas à ta montée au ciel, jusqu’à ce que tu f
+- [annot] l’articulation de la note sur l’élision est dégradée — déclarée
+- [annot] 17 :93 — cache&nbsp; : « &nbsp;Dis&nbsp; : Gloire à mon Seigneur&nbsp; ! Ne suis-je qu’un être humain messager&nbsp; ? »
+- [annot] Le bloc coranique imprimé de cette seconde matière est corrompu dans la couche texte — déclaré perdu&nbsp; ; le rendu suit le rasm
+- [annot] 17 :92 au rasm du cache
+- [annot] Mafātīḥ al-ghayb, al-Fakhr ar-Rāzī — la pagination imprimée est dégradée, déclarée.
+- [annot] d’après as-Sīra an-nabawiyya dʿIbn Hichām — la pagination imprimée est dégradée, déclarée&nbsp; ; la tête du passage, une bande en
+- [annot] l’attache du verbe « &nbsp;croire&nbsp; » est altérée dans l’imprimé — déclarée
+- [annot] une bande imprimée entière est lacerée — déclarée&nbsp; ; demeurent lisibles
+- [annot] les membres sont entremêlés par la dégradation de l’imprimé — déclarés
+- [annot] les chiffres imprimés, inversés à l’OCR — imprimé « &nbsp;89 - 49&nbsp; » —, se lisent « &nbsp;94&nbsp; » et « &nbsp;98&nbsp; », l
+- [annot] le reste de la liste imprimée est dégradé — déclaré perdu
+- [annot] 17 :97 au rasm du cache
+- [dd] Le portail des Habous restant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org —
+- [dd] Les zones corrompues de la couche texte (l’en-tête de leçon et le bandeau coranique d’ouverture — dont demeure le repère de sourat
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] N.d.T. — le bloc coranique imprimé en tête de la leçon (pages 168 à 169) est corrompu dans la couche texte au point de n’être pas 
+- [corps] N.d.T. — l’en-tête de leçon et le bandeau coranique d’ouverture (pages 168-169) sont corrompus dans la couche texte au point de n’
+- [annot] 17 :94 — le texte coranique cité est rendu sur le rasm du cache
+- [annot] 17 :95 — rasm du cache
+- [annot] 17 :96 — rasm du cache
+- [annot] l’attache du lemme est dégradée — déclarée
+- [annot] Anwār at-tanzīl wa-asrār at-taʿwīl, al-Bayḍāwī : 3/762 — la suite du membre est dégradée, déclarée
+- [annot] 17 :97 — rasm du cache
+- [annot] verbe imprimé altéré, déclaré
+- [annot] 17 :98 — rasm du cache
+- [annot] l’articulation exacte du membre est dégradée, déclarée
+- [annot] Une bande de citation imprimée du milieu est lacerée — déclarée.
+- [annot] lemme coranique imprimé altéré, déclaré perdu
+- [annot] lemme coranique imprimé altéré, déclaré perdu — il s’y lit des fragments de « &nbsp;fa-huwa l-muhtadī&nbsp; »
+- [annot] La quatrième consigne est dégradée dans la couche texte — déclarée perdue.
+- [annot] La tête du passage est partiellement lacerée dans la couche texte — déclarée&nbsp; ; demeurent lisibles
+- [annot] les membres finaux sont dégradés — déclarés
+- [annot] les chiffres imprimés, inversés à l’OCR — imprimé « &nbsp;99 - 001&nbsp; » —, se lisent « &nbsp;99&nbsp; » et « &nbsp;100&nbsp; »,
+- [annot] lemme coranique imprimé altéré, déclaré perdu — il s’y lit des fragments de « &nbsp;awa-lam&nbsp; » et de « &nbsp;alā&nbsp; »
+- [dd] Le portail des Habous restant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org —
+- [dd] Les zones corrompues de la couche texte (l’en-tête de leçon aux chiffres altérés, le bandeau coranique d’ouverture et la bande de 
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] N.d.T. — le bloc coranique imprimé en tête de la leçon (pages 175 à 176) est corrompu dans la couche texte au point de n’être pas 
+- [corps] N.d.T. — l’en-tête de leçon et le bandeau coranique d’ouverture (pages 175-176) sont corrompus dans la couche texte au point de n’
+- [annot] Une première entrée du glossaire imprimé est dégradée dans la couche texte — déclarée perdue.
+- [annot] 17 :99 — rendu sur le rasm du cache
+- [annot] l’articulation exacte de la glose est dégradée, déclarée
+- [annot] al-Aḥqāf (الْأَحْقَافُ) : 33 — lemme imprimé partiellement altéré&nbsp; ; il s’y lit des fragments conformes au rasm du cache de c
+- [annot] lemme coranique imprimé partiellement altéré&nbsp; ; il s’y lit des fragments de « &nbsp;ajalan&nbsp; » et de « &nbsp;lā rayba fīh
+- [annot] 17 :100 — rendu sur le rasm du cache
+- [annot] la suite du membre est dégradée, déclarée
+- [annot] la suite de la glose est dégradée, déclarée
+- [annot] « &nbsp;wa-kāna l-insāna qatūrā&nbsp; » — lemme imprimé altéré, tranché par le rasm du cache
+- [annot] Ṣaḥīḥ al-Bukhārī, Livre du tawḥīd — le lemme imprimé du chapitre est partiellement altéré, déclaré
+- [annot] lemme coranique imprimé altéré, déclaré perdu — il s’y lit des fragments de « &nbsp;yuḥyīkum&nbsp; » et de « &nbsp;al-khalq&nbsp; 
+- [annot] La tête du passage est partiellement lacerée dans la couche texte — déclarée&nbsp; ; demeurent lisibles
+- [annot] bande dégradée, déclarée
+- [annot] la suite du membre est dégradée, déclarée
+- [annot] les membres finaux sont dégradés — déclarés
+- [annot] les chiffres imprimés, inversés à l’OCR — imprimé « &nbsp;401 - 101&nbsp; » —, se lisent « &nbsp;101&nbsp; » et « &nbsp;104&nbsp; 
+- [annot] les lemmes imprimés sont partiellement altérés&nbsp; ; il s’y lit des fragments de « &nbsp;tisʿa&nbsp; », de « &nbsp;masḥūrā&nbsp;
+- [annot] la suite de la consigne est dégradée dans la couche texte, déclarée.
+- [dd] Le portail des Habous restant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org —
+- [dd] Les zones corrompues de la couche texte (l’en-tête de leçon aux chiffres altérés, le bandeau coranique d’ouverture, la première en
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] N.d.T. — le bloc coranique imprimé en tête de la leçon (page 182) est corrompu dans la couche texte au point de n’être pas restitu
+- [corps] « &nbsp;très avare&nbsp; » (qatūr — lemme imprimé sans point, tranché par le rasm du cache): exagérant dans l’avarice.
+- [corps] N.d.T. — l’en-tête de leçon et le bandeau coranique d’ouverture (pages 182-183) sont corrompus dans la couche texte au point de n’
+- [annot] Une première entrée du glossaire imprimé est dégradée dans la couche texte — déclarée perdue.
+- [annot] D’autres entrées du glossaire imprimé sont dégradées dans la couche texte — déclarées perdues.
+- [annot] La première consigne est dégradée dans la couche texte — déclarée perdue.
+- [annot] La tête de la première section est lacérée dans la couche texte — déclarée&nbsp; ; demeurent lisibles
+- [annot] lemme imprimé altéré, tranché par le Muḥarrar — une bande médiane de la glose est dégradée, déclarée
+- [annot] 17 :103 — rendu sur le rasm du cache
+- [annot] des bandes lemmatiques de la tête portent des fragments de « &nbsp;yasta’izzuhum&nbsp; » et d’une lecture d’appui — la glose tranc
+- [annot] 17 :104 — rendu sur le rasm du cache — le bandeau coranique de la page 192 est corrompu dans la couche texte&nbsp; ; il s’y lit un
+- [annot] un membre est lacéré dans la couche texte et dans l’édition d’appui elle-même — déclaré
+- [annot] La tête du passage est lacerée dans la couche texte — déclarée&nbsp; ; demeurent lisibles
+- [annot] la suite du membre est dégradée, déclarée
+- [annot] lemme coranique imprimé altéré, déclaré — les membres intermédiaires sont lacérés dans la couche texte, déclarés
+- [annot] Al-Mafātīḥ (Mafātīḥ al-ghayb), de Fakhr ad-Dīn ar-Rāzī — le rang de la référence imprimée est altéré, déclaré
+- [annot] le membre imprimé est dégradé, restitué d’après la matière et déclaré
+- [annot] le membre imprimé est dégradé, restitué d’après la matière et déclaré
+- [annot] les chiffres imprimés, inversés à l’OCR — imprimé « &nbsp;801 - 5&nbsp; » —, se lisent « &nbsp;105&nbsp; » et « &nbsp;108&nbsp; »,
+- [annot] les lemmes imprimés sont altérés&nbsp; : il s’y lit un fragment de « &nbsp;fir’awna fa-gharqanā-h&nbsp; », conforme au rasm du cac
+- [annot] lemme coranique imprimé altéré, déclaré
+- [annot] la suite de la consigne est dégradée dans la couche texte, déclarée.
+- [dd] Le portail des Habous restant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org —
+- [dd] Les zones corrompues de la couche texte (l’en-tête de leçon aux chiffres altérés, les bandeaux coraniques — l’ouverture, sa contin
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] N.d.T. — le bandeau coranique d’ouverture (page 188) et sa continuation (page 189) sont corrompus dans la couche texte au point de
+- [corps] N.d.T. — l’en-tête de leçon et le bandeau coranique d’ouverture (pages 188-189) sont corrompus dans la couche texte au point de n’
+- [annot] Le lemme coranique cité du tamhīd (تَمْهِيد) est altéré dans la couche texte — déclaré&nbsp; ; la plage du repère de sourate est t
+- [annot] Des bandes d’entrées du glossaire imprimé sont dégradées dans la couche texte — déclarées perdues.
+- [annot] une bande de la glose est dégradée dans la couche texte — déclarée
+- [annot] les membres d’ouverture de la glose sont lacérés dans la couche texte — déclarés
+- [annot] les noms des lecteurs sont tronqués dans la couche texte — tranchés par le Muḥarrar : Ibn ʿAbbās, Qatāda, Abū (أَبُو) Rajāʾ, ʿAlī 
+- [annot] le nom du rapporteur est tronqué dans la couche texte — tranché par le Muḥarrar : d’al-Ḥasan al-Baṣrī
+- [annot] la suite de la transition est dégradée dans la couche texte — déclarée
+- [annot] la tête du membre est dégradée dans la couche texte — déclarée
+- [annot] une bande de la glose est lacérée dans la couche texte — tranchée par le Muḥarrar
+- [annot] lemme coranique imprimé altéré&nbsp; ; tranché par le Muḥarrar : « &nbsp;in kāna wa’du rabbinā lamaf’ūlan&nbsp; » — al-Isrāʾ : 108
+- [annot] la suite du membre est dégradée dans la couche texte — déclarée
+- [annot] lemme coranique imprimé altéré&nbsp; ; tranché par la matière&nbsp; : « &nbsp;wa-yakhirrūna li-l-’adhqāni yabkūna wa-yazīdu-hum kh
+- [annot] le membre de suite est tronqué dans la couche texte — tranché par le Muḥarrar : une exhortation pour quiconque s’est appliqué dans
+- [annot] lemme coranique imprimé altéré — déclaré
+- [annot] La tête du passage est dégradée dans la couche texte — déclarée&nbsp; ; demeurent lisibles
+- [annot] la citation coranique imprimée est altérée&nbsp; : il s’y lit les repères de « &nbsp;Maryam&nbsp; » et d’« &nbsp;az-Zumar&nbsp; » 
+- [annot] un membre du texte est dégradé dans la couche texte — déclaré
+- [annot] lemme coranique imprimé altéré — tranché par le titre du chapitre imprimé&nbsp; : « &nbsp;fa-kayfa idhā ji’nā min kulli ummatin bi
+- [annot] une première question est dégradée dans la couche texte — déclarée
+- [annot] les chiffres imprimés, inversés à l’OCR — imprimé « &nbsp;901 - 011&nbsp; » —, se lisent « &nbsp;109&nbsp; » et « &nbsp;110&nbsp; 
+- [annot] les lemmes imprimés sont altérés — déclarés
+- [annot] lemme coranique imprimé altéré — il s’y lit des fragments de « &nbsp;tadʿū&nbsp; » et de « &nbsp;al-’asmāʾ&nbsp; », conformes au r
+- [dd] Le portail des Habous restant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org —
+- [dd] Les zones corrompues de la couche texte (l’en-tête de leçon aux chiffres altérés, le bandeau coranique d’ouverture, le lemme coran
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] N.d.T. — le bandeau coranique d’ouverture (page 195) est corrompu dans la couche texte au point de n’être pas restituable (il s’y 
+- [corps] N.d.T. — l’en-tête de leçon et le bandeau coranique d’ouverture (page 195) sont corrompus dans la couche texte au point de n’être 
+- [annot] Le lemme coranique cité du tamhīd (تَمْهِيد) est altéré dans la couche texte — déclaré&nbsp; ; la plage du repère de sourate est t
+- [annot] Des bandes d’entrées du glossaire imprimé sont dégradées dans la couche texte — déclarées perdues&nbsp; ; les lemmes demeurent tra
+- [annot] le membre final de l’en-tête est dégradé dans la couche texte — déclaré&nbsp; ; il s’y lit la racine de « &nbsp;l’unicité&nbsp; »
+- [annot] lemme coranique imprimé lacéré&nbsp; ; tranché par le Muḥarrar : « &nbsp;quli dʿū llāha awi dʿū r-raḥmān&nbsp; » — al-Isrāʾ : 110 
+- [annot] passage altéré dans la couche texte — tranché par le Muḥarrar
+- [annot] la tête du passage est dégradée dans la couche texte — déclarée
+- [annot] lemme coranique imprimé lacéré — tranché par le rasm du cache&nbsp; : « &nbsp;wa-lā tajhar bi-ṣalāti-ka wa-lā tukhāfit bi-hā&nbsp;
+- [annot] un membre est dégradé dans la couche texte — déclaré
+- [annot] lemme coranique imprimé lacéré&nbsp; ; tranché par le Muḥarrar : « &nbsp;wa-quli l-ḥamdu li-llāhi lladī lam yattākhidh waladan wa-
+- [annot] La tête du passage est dégradée dans la couche texte — déclarée&nbsp; ; demeure lisible
+- [annot] Un membre d’introduction de l’exemple est dégradé — déclaré.
+- [annot] toutes les espèces — bande dégradée, déclarée
+- [annot] fragment perdu — déclaré
+- [annot] des strates — bande dégradée, déclarée
+- [annot] la fin du passage est dégradée dans la couche texte — déclarée
+- [dd] Le portail des Habous restant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org —
+- [dd] Les zones corrompues de la couche texte (l’en-tête de leçon et le bandeau coranique d’ouverture aux repères altérés, les lemmes du
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] N.d.T. — le bandeau coranique d’ouverture (page 202) est corrompu dans la couche texte au point de n’être pas restituable (il s’y 
+- [dd] L’annexe du livre&nbsp;: l’index des figures citées (fihris al-aʿlām (لَام)), pages 209 à 213 de l’imprimé miroir, porté en tablea
+- [dd] Le portail des Habous restant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org —
+- [dd] Les dates hégiriennes du fihris arrivent en ordre visuel inversé sur la couche OCR&nbsp;&nbsp;; la règle de ré-inversion est valid
+- [dd] Les noms des figures de la colonne de gauche, rendus en relief à l’imprimé et restés hors de la couche OCR pour plusieurs entrées,
+- [dd] Les zones corrompues tranchées par l’imprimé, jamais devinées&nbsp;: la date d’aḍ-Ḍaḥḥāk (202 — la couche OCR tronquée), le « &nbs
+- [dd] Sarjis — la couche OCR), le découpage des quatre titres dʿIbn al-ʿArabī (le OCR éparpillait les jetons — l’imprimé&nbsp;: al-ʿAwāṣ
+- [dd] L’annexe du livre&nbsp;: les sources et références (al-maṣādir wa-l-marājiʿ), pages 214 à 220 de l’imprimé miroir, portées en tabl
+- [dd] Le portail des Habous restant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org —
+- [dd] L’extraction (scripts-translate/isra-sources.py, mécanique R458-R462&nbsp;: décodage mot-à-mot puis ré-inversion de la séquence de
+- [dd] Le sommaire de la page 219, dont la couche texte ne livre que des fragments épars, est porté d’après les titres des vingt-huit leç
+- [annot] at-Taḥrīr wa-t-tanwīr — les cotes restées altérées sont déclarées, ainsi que les notes du passage sur le rang des lettres et le pl
+- [dd] Le portail des Habous restant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org —
+- [dd] L’extraction (mécanique R458&nbsp;: décodage mot-à-mot puis ré-inversion de la séquence des mots) fut faite par la passe antérieur
+- [dd] Les versets sont rendus en français sur le rasm de la lecture de Warch d’après Nāfiʿ du cache du projet — le comptage du Muṣḥaf ma
+- [dd] Les zones corrompues de la couche texte sont tranchées par l’imprimé et le rasm du cache, jamais devinées&nbsp;: les nuances de la
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] «De Sa part»&nbsp;: le pronom renvoie à Allah taʿālā, auprès de Lui&nbsp;&nbsp;; la couche porte la mention des lectures d’Abū (أَ
+- [corps] «Et pour avertir ceux qui ont dit&nbsp;: Allah s’est pris un enfant»&nbsp;: les gens de cette parole sont quelques-uns des juifs —
+- [corps] Abū (أَبُو) Ḥayyān, sur «pour avertir», a relevé l’économie de l’expression&nbsp;: l’avertissement répété puis condensé, la bonne 
+- [dd] Le portail des Habous restant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org —
+- [dd] L’extraction (mécanique R458&nbsp;: décodage mot-à-mot puis ré-inversion de la séquence des mots) fut faite par la passe antérieur
+- [dd] Les versets sont rendus en français sur le rasm de la lecture de Warch d’après Nāfiʿ du cache du projet.
+- [dd] Les zones corrompues de la couche texte sont tranchées par l’imprimé et le rasm du cache, jamais devinées&nbsp;: le verbe du membr
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] Aussi Allah taʿālā a-t-Il décrit Son Prophète, pour ce souci même, par Sa parole [at-Tawba 128]&nbsp;: « &nbsp;&nbsp;Un Messager d
+- [corps] «À leur suite»&nbsp;: métaphore éloquente — comme s’ils avaient, du fait de leur extrême détour, laissé des traces derrière eux, e
+- [corps] Az-Zajjāj a dit&nbsp;: «l’affliction est l’excès dans le chagrin» — et il est dit&nbsp;: ou dans la colère&nbsp;&nbsp;; parmi cela
+- [corps] Mujāhid l’a porté comme Sa parole [az-Zukhruf 55]&nbsp;: « &nbsp;&nbsp;Quand ils Nous eurent mis en colère, Nous Nous vengeâmes d’
+- [corps] L’āya est un développement de la consolation&nbsp;: ne te soucie point de l’ici-bas, de ses gens ni de ses affaires — son terme es
+- [corps] Sur «ce qui est sur elle»&nbsp;: un groupe a entendu les bienfaits — les vêtements, les fruits, la verdure, les eaux et ce qui leu
+- [corps] Abū (أَبُو) ʿAṭiyya, qu’Allah lui fasse miséricorde, disait&nbsp;: «la meilleure œuvre»&nbsp;: prendre la foi selon son droit, dép
+- [corps] «Un sol aride»&nbsp;: les sens du terme sont multiples dans la couche — le dessus de la terre, la poussière en général, la bonne t
+- [corps] Ibn ʿAbbās, qu’Allah soit satisfait d’eux deux&nbsp;: tout ce qui est sur elle s’anéantit — ne t’afflige donc point, et que ne t’a
+- [corps] Ibn ʿAbbās a dit encore&nbsp;: ar-Raqīm est un livre inscrit qui était parmi eux, portant la Loi à laquelle ils s’étaient tenus, t
+- [corps] Et une transmission dʿIbn ʿAbbās, qu’Allah soit satisfait d’eux deux&nbsp;: «je ne sais ce qu’est ar-Raqīm&nbsp;: un livre ou un é
+- [corps] Les āyāt signalent le détachement de l’ici-bas, le renoncement à elle et consolent le Messager ﷺ de ce qu’elle renferme — ces bien
+- [corps] La préparation préalable de la leçon suivante demande de réviser le tafsīr (تَفْسِير) des āyāt de sūrat al-Kahf dont les bornes re
+- [annot] Ṣaḥīḥ al-Bukhārī, livre du tahajjud — la veille nocturne — le bāb, resté altéré dans la couche, est déclaré
+- [annot] al-Muwaṭṭaʾ, livre de la Jahannam — la cote, restée altérée, est déclarée
+- [annot] Ṣaḥīḥ al-Bukhārī, livre des cœurs attendris — les riqāq —, bāb du bassin, le bāb et la cote, restés altérés, étant déclarés
+- [annot] Jāmiʿ al-bayān d’aṭ-Ṭabarī — la cote, restée altérée, est déclarée
+- [annot] Mafātīḥ al-ghayb — les clés de l’invisible — la cote, restée altérée, est déclarée
+- [annot] at-Taḥrīr wa-t-tanwīr — la cote, restée altérée, est déclarée
+- [dd] Le portail des Habous restant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org —
+- [dd] L’extraction (mécanique R458&nbsp;: décodage mot-à-mot puis ré-inversion de la séquence des mots) fut faite par la passe antérieur
+- [dd] Les versets sont rendus en français sur le rasm de la lecture de Warch d’après Nāfiʿ du cache du projet.
+- [dd] Les zones corrompues de la couche texte sont tranchées par l’imprimé et le rasm du cache, jamais devinées&nbsp;: le bloc des āyāt 
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] L’āya s’exprime, pour le sommeil, par la métonymie du frappement sur les oreilles — en sorte qu’ils n’entendissent des sons et des
+- [corps] La mention de l’oreille dans le sommeil est portée par la parole du Prophète ﷺ — le démon venant au dormeur en son oreille (le lib
+- [corps] Sur Sa parole « &nbsp;des années comptées&nbsp; »&nbsp;: « &nbsp;sinīn&nbsp; » est le pluriel de « &nbsp;sana&nbsp; », pluriel mas
+- [corps] Sur Sa parole « &nbsp;saurait le mieux compter&nbsp; »&nbsp;: l’apparent du bien en cela est que ce fut un verbe du passé (le memb
+- [corps] Des exemples descriptifs y viennent&nbsp;: la Jahannam, noire du goudron et de la poix &nbsp;&nbsp;; le bassin, son eau blanche co
+- [corps] Ibn ʿAṭiyya a dit&nbsp;: le lemme est de la mesure du quadrilittère, « &nbsp;la durée&nbsp; » à l’accusatif (le membre, resté alté
+- [corps] L’Imām (إِمَام) ar-Rāzī, qu’Allah lui fasse miséricorde, a dit&nbsp;: « &nbsp;&nbsp;Sache que les gens furent étonnés du récit des
+- [corps] L’invocation est une adoration dont les prophètes, les awliyāʾ et les serviteurs vertueux d’Allah firent leur voie dans le rapproc
+- [corps] Ibn ʿAṭiyya, qu’Allah lui fasse miséricorde, a argumenté par ce hadith — « &nbsp;celui-là, le démon en son oreille&nbsp; » (le lem
+- [corps] Quelles sont les lectures rapportées sur la parole du Très-Haut « &nbsp;&nbsp;afin de savoir&nbsp;&nbsp; » — la graphie du lemme, 
+- [corps] L’investissement de la leçon est la parole de l’Imām (إِمَام) aṭ-Ṭāhir Ibn ʿĀshūr, qu’Allah lui fasse miséricorde, sur la parole d
+- [corps] Je révise le tafsīr (تَفْسِير) des āyāt de sūrat al-Kahf depuis l’āya 6 — la borne, restée altérée dans la couche, est déclarée — 
+- [corps] Quelle est la faveur du témoignage porté sur l’étape d’âge des compagnons de la Caverne et sur le fait qu’ils furent des « &nbsp;&
+- [corps] Je recherche les sens des expressions suivantes — la liste, restée altérée dans la couche, est déclarée.
+- [corps] La leçon s’achève en la page imprimée 28 — la fin de la page, restée altérée dans la couche, est déclarée&nbsp;&nbsp;; la leçon su
+- [annot] Tafsīr (تَفْسِير) al-Qurʾān al-ʿaẓīm dʿIbn Kathīr — la cote, restée altérée dans la couche, est déclarée
+- [annot] Jāmiʿ al-bayān d’aṭ-Ṭabarī — la cote, restée partiellement altérée, est déclarée
+- [annot] d’après sūrat Muḥammad (مُحَمَّدٌ) — la référence, restée altérée, est déclarée
+- [annot] al-Qaṣaṣ — la référence de l’āya, restée altérée, est déclarée
+- [annot] Jāmiʿ al-bayān d’aṭ-Ṭabarī — la cote, restée altérée, est déclarée
+- [annot] Jāmiʿ al-bayān d’aṭ-Ṭabarī — la cote, restée altérée, est déclarée
+- [annot] at-Taghābun (التَّغَابُنُ) — la référence précise, restée altérée, est déclarée
+- [annot] at-Tawba — la référence précise, restée altérée, est déclarée
+- [annot] Ṣaḥīḥ al-Bukhārī, livre de la foi, bāb de la grâce de celui qui éprouve sa religion — le hadith, resté partiellement altéré dans l
+- [annot] le Rafṣ al-mabānī, commentaire des lettres des sens, d’al-Mālaqī — la cote, restée altérée, est déclarée
+- [dd] Le portail des Habous restant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org —
+- [dd] L’extraction (mécanique R458&nbsp;: décodage mot-à-mot puis ré-inversion de la séquence des mots) fut faite par la passe antérieur
+- [dd] Les versets sont rendus en français sur le rasm de la lecture de Warch d’après Nāfiʿ du cache du projet.
+- [dd] Les zones corrompues de la couche texte sont tranchées par l’imprimé et le rasm du cache, jamais devinées&nbsp;: le bloc des āyāt 
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] La quête de la leçon suit la méthodologie du récit&nbsp;: nous racontons l’histoire et nous la narrative — la fin du membre, resté
+- [corps] En quoi décrivirent-ils leur peuple, et comment argumentèrent-ils contre sa corruption — le dernier lemme, resté altéré dans la co
+- [corps] En la prise en charge par Allah taʿālā de l’énonciation du récit des gens de la Caverne — le libellé de la citation imprimée, rest
+- [corps] Puis le Très-Haut dit — le lemme de l’āya, resté altéré dans la couche et relevant du rendu de la leçon passée, porté pour la tram
+- [corps] Et plus d’un des imāms — al-Bukhārī et autre — a argumenté par cette āya et ses semblables de l’accroissement de la foi et de sa d
+- [corps] Le lien du cœur est l’expression de l’intensité de la résolution et de la force de la patience qu’Allah leur prodigua&nbsp;&nbsp;;
+- [corps] Sa parole portant leur appel — la citation, restée au titre de l’āya précédente et altérée dans la couche, trame portée, déclarée 
+- [corps] Sa parole du lemme du mensonge forgé — le lemme de la citation, resté partiellement altéré dans la couche, porté pour la trame seu
+- [corps] Sa parole du lemme de la mise à l’écart — le libellé de la citation imprimée, resté altéré dans la couche, le rendu de la āya port
+- [corps] Quant à l’exemption dans Sa parole portant « &nbsp;&nbsp; en dehors d’Allah&nbsp;&nbsp; »&nbsp;: si nous posons que les mécréants 
+- [corps] Et le sens implicite de cette āya est que certains d’entre eux se dirent l’un à l’autre&nbsp;: lorsque nous aurons quitté les mécr
+- [corps] Et Il a dit&nbsp;: « &nbsp;&nbsp; voici qu’en le corps est une morsure de chair&nbsp;: si elle est saine, tout le corps est sain —
+- [corps] Ô Celui qui retourne les cœurs, affermis mon cœur sur Ta religion&nbsp;&nbsp; »&nbsp;&nbsp;; elle dit&nbsp;: je dis&nbsp;: Ô Messa
+- [corps] Que tire-t-on de Sa parole du Très-Haut — le lemme cité, resté altéré dans la couche, est déclaré&nbsp;&nbsp;?
+- [corps] Quel est le type d’exemption dans Sa parole du Très-Haut portant « &nbsp;&nbsp; en dehors d’Allah&nbsp;&nbsp; » — le libellé de la
+- [corps] GARDÉ (non sécable) : Sulaymān (سُلَيْمَانُ) dire&nbsp;: j’ai entendu al-Mubarrad dire qu’elle est telle — le libellé de l’exemple, 
+- [corps] Quelles sont les lectures rapportées sur le lemme d’ouverture de la āya portant le soleil — le libellé du lemme, resté altéré dans
+- [corps] Quelle est la lecture de Ḥasan al-Baṣrī sur le lemme du retournement — le libellé, resté partiellement altéré dans la couche, tram
+- [corps] Je recherche les sens des expressions suivantes — la liste, restée altérée dans la couche, est déclarée.
+- [annot] Jāmiʿ al-bayān d’aṭ-Ṭabarī — la cote, restée partiellement altérée dans la couche, est déclarée
+- [annot] d’après sūrat al-Anʿām — la référence, restée altérée dans la couche, est déclarée
+- [annot] le pluriel — le lemme, resté altéré dans la couche, est déclaré
+- [annot] Mafātīḥ al-ghayb d’ar-Rāzī — la cote, restée partiellement altérée dans la couche, est déclarée
+- [annot] Tafsīr (تَفْسِير) — la cote, restée altérée dans la couche, est déclarée
+- [annot] Ṣaḥīḥ al-Bukhārī&nbsp; : livre des invocations, bāb du mérite de l’évocation d’Allah, ḥadīth (حَدِيث) 7046 — le hadith est porté p
+- [annot] Tafsīr (تَفْسِير) ar-Rāzī&nbsp; : j12, p.454 — la cote, restée partiellement altérée dans la couche, est déclarée
+- [annot] citation imprimée, restée partiellement altérée dans la couche, portée pour la trame seule, déclarée
+- [annot] lemme imprimé, resté altéré dans la couche, porté pour la trame seule, déclaré
+- [dd] Le portail des Habous restant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org —
+- [dd] L’extraction (mécanique R458&nbsp;: décodage mot-à-mot puis ré-inversion de la séquence des mots) fut faite par la passe antérieur
+- [dd] Les versets sont rendus en français sur le rasm de la lecture de Warch d’après Nāfiʿ du cache du projet.
+- [dd] Les zones corrompues de la couche texte sont tranchées par l’imprimé et le rasm du cache, jamais devinées&nbsp;: le bloc des āyāt 
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] Le tamhīd (تَمْهِيد) — les āyāt précédentes ont traité l’état des gens de la Caverne, la cause de leur sortie et de leur fuite, et
+- [corps] Les lectures du lemme du soleil détourné&nbsp;: Ibn Kathīr, Nāfiʿ et Abū (أَبُو) ʿAmr l’ont lu « &nbsp;&nbsp; tazāwar&nbsp;&nbsp; 
+- [corps] Et la suppression de l’alif dans la lecture « &nbsp;&nbsp; tazwār&nbsp;&nbsp; » est une indication de la lecture « &nbsp;&nbsp; ta
+- [corps] Sa parole du lemme de leur coupure — la majorité l’a lu « &nbsp;&nbsp; taqriḍuhum&nbsp;&nbsp; » avec la tāʾ, et la minorité « &nbs
+- [corps] az-Zajjāj a tenu que l’acte du soleil était une āya d’Allah taʿālā, sans que la porte de la Caverne y fût pour quelque chose — la 
+- [corps] Sa parole portant la partie spacieuse — Qiṭāda a dit&nbsp;: dans un espace spacieux d’elle&nbsp;: « &nbsp;&nbsp; al-fajwa&nbsp;&nb
+- [corps] Sa parole du Très-Haut portant « &nbsp;&nbsp; cela est des signes d’Allah&nbsp;&nbsp; » — le bloc imprimé de la citation, resté al
+- [corps] Sa parole du Très-Haut portant la guidée — le bloc imprimé de la āya, resté altéré dans la couche, est porté par le rasm du cache 
+- [corps] Et les āyāt semblables à celle-ci dans le Livre d’Allah sont nombreuses, parmi lesquelles Sa parole taʿālā — le lemme cité, resté 
+- [corps] La phrase portant « &nbsp;&nbsp; et quiconque Il égare&nbsp;&nbsp; » est conditionnelle, et le verbe de la condition est au jussif
+- [corps] Et l’arrêt sur le lemme de la guidée en ce lieu — dans al-Kahf et en sūrat al-Isrāʾ — se fait par la suppression de la yāʾ et le f
+- [corps] Sa parole taʿālā portant « &nbsp;&nbsp; tu les estimeras éveillés&nbsp;&nbsp; » — le bloc imprimé, resté altéré dans la couche, es
+- [corps] Et le pluriel du lemme des dormants — la couche demeurant partiellement altérée en ses membres, le lemme du pluriel et la mesure d
+- [corps] Et Son dire portant « &nbsp;&nbsp; éveillés&nbsp;&nbsp; » — le lemme imprimé, resté altéré dans la couche, est déclaré — et Son di
+- [corps] Et une faction a tenu que le retournement est précisément ce pour quoi le contemplateur les eût estimés éveillés&nbsp;&nbsp;; et b
+- [corps] Et il est rapporté dʿIbn ʿAbbās — qu’Allah soit satisfait d’eux deux — quʾil a dit&nbsp;: si le soleil les avait frappés, il les a
+- [corps] Et l’évident du propos des exégètes est que le retournement était par l’ordre d’Allah et l’acte de Ses anges&nbsp;&nbsp;; et il se
+- [corps] Sa parole taʿālā portant « &nbsp;&nbsp; et leur chien étendant ses deux pattes au seuil&nbsp;&nbsp; » — l’ouverture de la citation
+- [corps] Et « &nbsp;&nbsp; le seuil&nbsp;&nbsp; » est le vestibule — ainsi dit Ibn ʿAbbās, Mujāhid et Ibn Jubayr —, c’est-à-dire&nbsp;: le 
+- [corps] GARDÉ (non sécable) : Crois-tu que les gens de la Caverne…&nbsp;&nbsp; » — le lemme cité, resté partiellement altéré dans la couche,
+- [corps] Et « &nbsp;&nbsp; tu te serais détourné&nbsp;&nbsp; » — le membre du tranchage, resté partiellement altéré dans la couche, est déc
+- [corps] Et une faction a dit&nbsp;: cette frayeur qu’ils inspiraient n’était que pour la longueur de leurs cheveux et de leurs ongles — me
+- [corps] Et c’est pourquoi les Compagnons du Bien-aimé ﷺ furent la meilleure des générations et la plus noble des bandes après les prophète
+- [corps] Quelles sont les lectures rapportées dans le lemme du soleil détourné — le lemme cité, resté altéré dans la couche, est déclaré —,
+- [corps] Traduis les passages suivants — la liste des fragments imprimés, restée altérée dans la couche, est déclarée.
+- [annot] citation, restée altérée dans la couche, portée pour la trame seule, déclarée
+- [annot] Jāmiʿ al-bayān d’aṭ-Ṭabarī — la cote, restée partiellement altérée dans la couche, est déclarée
+- [annot] citation, restée altérée dans la couche, portée pour la trame seule, déclarée
+- [annot] la référence, restée altérée dans la couche, est déclarée
+- [annot] Tafsīr (تَفْسِير) al-Qurʾān al-ʿaẓīm dʿIbn Kathīr — la cote, restée partiellement altérée dans la couche, est déclarée
+- [annot] le membre, resté altéré dans la couche, est déclaré
+- [annot] Jāmiʿ al-bayān d’aṭ-Ṭabarī — la cote, restée partiellement altérée dans la couche, est déclarée
+- [annot] al-Baḥr al-muḥīṭ — la cote, restée altérée dans la couche, est déclarée
+- [annot] le lemme de la licéité — resté altéré dans la couche, porté pour la trame seule, déclaré
+- [annot] citation, restée altérée dans la couche, portée pour la trame seule, déclarée
+- [annot] al-Kashshāf d’az-Zamakhsharī — la cote, restée partiellement altérée dans la couche, est déclarée
+- [annot] citation, restée altérée dans la couche, est déclarée
+- [annot] la référence, restée altérée dans la couche, est déclarée — d’après sūrat aṣ-Ṣaff
+- [annot] par les pierres — le membre, resté partiellement altéré dans la couche, est déclaré
+- [annot] citation, restée altérée dans la couche, portée pour la trame seule, déclarée
+- [annot] MARYAM&nbsp; : 46 — la référence, restée inversée en ses chiffres (64), tranchée, est déclarée
+- [annot] citation, restée altérée dans la couche, portée pour la trame seule, déclarée
+- [annot] ach-Chu’arāʾ : 116 — la référence, restée inversée en ses chiffres (611), tranchée, est déclarée
+- [annot] bloc, resté altéré dans la couche, porté par le rasm du cache seul, déclaré
+- [annot] bloc, resté altéré dans la couche, porté par le rasm du cache seul, déclaré
+- [annot] l’objet du troisième bienfait — resté altéré dans la couche, porté pour la trame seule, déclaré
+- [annot] bloc, resté altéré dans la couche, porté par le rasm du cache seul, déclaré
+- [annot] citation, restée altérée dans la couche, portée pour la trame seule, déclarée
+- [annot] Yūsuf (يُوسُفُ)&nbsp; : 67 — la référence, restée inversée en ses chiffres (76), tranchée, est déclarée
+- [annot] citation imprimée, restée partiellement altérée dans la couche, portée pour la trame seule, déclarée
+- [annot] lemme imprimé, resté altéré dans la couche, porté pour la trame seule, déclaré
+- [annot] la première considération, restée altérée dans la couche, portée pour la trame seule, déclarée
+- [annot] le membre, resté altéré dans la couche, est déclaré
+- [annot] le membre, resté altéré dans la couche, est déclaré
+- [annot] lemme imprimé, resté altéré dans la couche, porté pour la trame seule, déclaré
+- [annot] le membre final, resté altéré dans la couche, est déclaré
+- [annot] le membre du dire, resté altéré dans la couche, est déclaré
+- [annot] al-Itqān fī ʿulūm al-Qurʾān d’al-Suyūṭī — la cote, restée partiellement altérée dans la couche, est déclarée
+- [annot] de Son propos portant leur affaire — les lemmes imprimés, restés altérés dans la couche, portés pour la trame seule, déclarés
+- [dd] Le portail des Habous restant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org —
+- [dd] L’extraction (mécanique R458&nbsp;: décodage mot-à-mot puis ré-inversion de la séquence des mots) fut faite par kahf-readable.py 6
+- [dd] Les versets sont rendus en français sur le rasm de la lecture de Warch d’après Nāfiʿ du cache du projet.
+- [dd] Les zones corrompues de la couche texte sont tranchées par l’imprimé et le rasm du cache, jamais devinées&nbsp;: le bloc des āyāt 
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] Le lexique d’ouverture de la couche&nbsp;: « &nbsp;&nbsp; al-ba’th&nbsp;&nbsp; » — le mouvement&nbsp;&nbsp;;
+- [corps] « &nbsp;&nbsp; al-īqāẓ&nbsp;&nbsp; » ici&nbsp;: le sens, resté partiellement altéré dans la couche, est déclaré&nbsp;&nbsp;; et le
+- [corps] GARDÉ (non sécable) : De là leur interrogation mutuelle&nbsp;: combien avez-vous demeuré&nbsp;&nbsp;? — c’est-à-dire&nbsp;: combien 
+- [corps] Sa parole portant l’envoi — le bloc imprimé de la citation, resté altéré dans la couche, est porté par le rasm du cache seul, décl
+- [corps] Et au lemme imprimé portant l’argent&nbsp;: les lecteurs de la Médine, en général, et quelques Irakiens l’ont lu avec la wāw (وَاو
+- [corps] Et ils dirent — le premier membre, resté altéré dans la couche, est déclaré — des dirhams avec eux, de leurs demeures, pour leur b
+- [corps] Sa parole portant la pureté — les têtes du propos, restées partiellement altérées dans la couche, sont déclarées&nbsp;: la zakāt (
+- [corps] Lors donc quʾil en est ainsi, c’est une métaphore relâchée, du chapitre de l’emploi du lieu et de la visée de l’état, ou de la fam
+- [corps] Et le verbe du regard fut coordonné à ce qui le précédait — l’envoi —, les deux phrases étant verbales, inchoatives, le lām (لَام)
+- [corps] Sa parole portant l’apport — le bloc imprimé de la citation, resté altéré dans la couche, est porté par le rasm du cache seul, déc
+- [corps] Et Son dire portant « &nbsp;&nbsp; quʾil agisse avec douceur&nbsp;&nbsp; »&nbsp;: quʾil use de douceur en son achat de ce quʾil ac
+- [corps] Et la majorité l’a lu avec le lām (لَام) frappé de sukūn&nbsp;&nbsp;; et Ḥasan l’a lu avec le lām (لَام) — la lettre du tranchage,
+- [corps] Sa parole portant l’information — le bloc de la citation, resté altéré dans la couche, est porté par le rasm du cache seul, déclar
+- [corps] Sa parole portant leur manifestation — le lemme du pronom, resté altéré dans la couche, est déclaré —, le pronom y revient sur les
+- [corps] Et la phrase de la lapidation est la réponse de la condition — le membre grammatical de la condition et de sa réponse, resté altér
+- [corps] Et Son dire portant leur retour en leur religion&nbsp;: c’est-à-dire&nbsp;: ils vous y ramèneraient de force — vous ramenant — en 
+- [corps] Sa parole portant la clause finale&nbsp; — la lettre de la réponse, restée altérée dans la couche, est déclarée —, le tanwīn y ten
+- [corps] L’indication du fait que les jeunes gens recherchaient le bon licite — dans la parole du Très-Haut — le membre du premier sens, re
+- [corps] L’indication de la licéité de la délégation et de sa validité — dans la parole du Très-Haut — le fragment, resté partiellement alt
+- [annot] &nbsp;Jāmiʿ al-bayān&nbsp; : 46/71 tel qu’imprimé — le livre porte une pagination altérée, déclarée&nbsp;
+- [annot] &nbsp;Jāmiʿ al-bayān&nbsp; : 622 tel qu’imprimé — le livre porte 722, pagination altérée déclarée, avec taṣrīf&nbsp;
+- [annot] &nbsp;le renvoi du livre à ce propos porte une pagination altérée, déclarée telle qu’imprimée&nbsp;
+- [dd] Le portail des Habous restant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org —
+- [dd] Les versets sont rendus en français sur le rasm warch du cache de référence&nbsp;&nbsp;; les āyāt 19-20, déjà livrées en la leçon 
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] Les āyāt de la leçon, rendues sur le rasm warch du cache&nbsp;: « &nbsp;&nbsp;Et c’est ainsi que Nous fîmes qu’ils furent découver
+- [corps] GARDÉ (non sécable) : Quṭāda rend la conjecture par le jeter de la pierre sur l’invisible (qaḍf) — « &nbsp;&nbsp;qaḍfan bi-ẓ-ẓann&nb
+- [annot] fragment imprimé altéré, déclaré, rendu par la matière&nbsp; : Son commandement et Son décret
+- [annot] fragment imprimé altéré, déclaré, rendu par la matière
+- [annot] &nbsp;le nom imprimé porte un fragment altéré, déclaré&nbsp;
+- [annot] &nbsp;fragment imprimé déclaré, rendu par la matière&nbsp;
+- [annot] &nbsp;Jāmiʿ al-bayān&nbsp; : pagination imprimée divergente, déclarée&nbsp;
+- [annot] &nbsp;titre perdu de l’imprimé, déclaré&nbsp;
+- [annot] fragment imprimé altéré, déclaré, rendu par la matière
+- [annot] &nbsp;fragment imprimé altéré, déclaré, rendu par la matière&nbsp;
+- [dd] Le portail des Habous restant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org —
+- [dd] Les versets sont rendus en français sur le rasm warch du cache de référence&nbsp;&nbsp;; les āyāt 21-24, livrées en la leçon 7, so
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] GARDÉ (non sécable) : Les āyāt de la leçon, rendues sur le rasm warch du cache&nbsp;: « &nbsp;&nbsp;Or, ils demeurèrent dans leur ca
+- [corps] Le lexique d’ouverture de la couche&nbsp;: « &nbsp;&nbsp;wa-labithū&nbsp;&nbsp; » — le séjour&nbsp;&nbsp;; la durée&nbsp;&nbsp;; l
+- [corps] En le propos qu’imprime le livre &nbsp;: l’indication au serviteur de ne point revenir en ses affaires qu’auprès de son Seigneur, 
+- [annot] &nbsp;premier terme du glosatoire imprimé altéré, déclaré&nbsp;
+- [annot] &nbsp;suite du hadith&nbsp; : membres imprimés altérés, déclarés&nbsp;
+- [annot] &nbsp;fragment imprimé altéré, déclaré&nbsp;
+- [annot] al-Jāmiʿ li-aḥkām al-Qurʾān, appel imprimé altéré — déclaré
+- [annot] &nbsp;fragment imprimé altéré, déclaré&nbsp;
+- [annot] &nbsp;fragments imprimés altérés, déclarés&nbsp;
+- [annot] &nbsp;fragment imprimé altéré, déclaré&nbsp;
+- [annot] &nbsp;fragment imprimé altéré, déclaré&nbsp;
+- [annot] &nbsp;fragment imprimé altéré, déclaré&nbsp;
+- [annot] &nbsp;al-Mursalāt (الْمُرْسَلَاتُ)&nbsp; : 30 imprimé — fragment altéré, déclaré&nbsp;
+- [annot] &nbsp;fragments de glose imprimés altérés, déclarés&nbsp;
+- [annot] &nbsp;fragment imprimé altéré, déclaré&nbsp;
+- [annot] &nbsp;fragment du hadith imprimé altéré, déclaré&nbsp;
+- [annot] &nbsp;fragments imprimés altérés, déclarés&nbsp;
+- [annot] &nbsp;fragment imprimé altéré, déclaré&nbsp;
+- [annot] &nbsp;fragment imprimé altéré, déclaré&nbsp;
+- [annot] &nbsp;deuxième question&nbsp; : absente de l’imprimé — déclarée&nbsp;
+- [annot] &nbsp;fragment imprimé altéré, déclaré&nbsp;
+- [annot] &nbsp;fragment imprimé altéré, déclaré — Sa parole des invoquant leur Seigneur au matin et au soir&nbsp;
+- [annot] &nbsp;fragment imprimé altéré, déclaré&nbsp;
+- [annot] &nbsp;fragment imprimé altéré, déclaré — rendu à sa livraison&nbsp;
+- [annot] &nbsp;fragments imprimés altérés, déclarés&nbsp;
+- [dd] Le portail des Habous restant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org —
+- [dd] Les versets sont rendus en français sur le rasm warch du cache de référence&nbsp;&nbsp;; les āyāt 25-27, livrées en la leçon 8, so
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [annot] premier terme du glosatoire imprimé altéré, déclaré
+- [annot] déclarés
+- [annot] jumla ’i’tirāḍiyya — fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments de glose imprimés altérés, déclarés
+- [annot] lecture imprimée altérée, déclarée
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [annot] az-Zukhruf imprimé 35 — renvoi altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] la troisième grâce que Dieu — Gloire à Lui — a mentionnée&nbsp;&nbsp; ; fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment du hadith imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés — la liste des mots glosés imprimée altérée, déclarée
+- [dd] Le portail des Habous restant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org —
+- [dd] Les versets sont rendus en français sur le rasm warch du cache de référence&nbsp;&nbsp;; les āyāt 28-29, livrées en la leçon 9, so
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [annot] fragment de glose imprimé altéré, déclaré
+- [annot] terme du glosatoire imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [annot] que Dieu y a établi — fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [annot] renvoi coranique imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [annot] citation coranique imprimée altérée, déclarée
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [annot] en-tête imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] citation coranique imprimée altérée, déclarée
+- [annot] renvoi imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] renvoi imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés — les consignes imprimées altérées, déclarées
+- [dd] Le portail des Habous restant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org —
+- [dd] Les versets sont rendus en français sur le rasm warch du cache de référence&nbsp;&nbsp;; les āyāt 30-31, livrées en la leçon 10, s
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [annot] cache 37
+- [annot] cache 45-46
+- [annot] répartition explicite, déclarée
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [annot] Mafātīḥ al-Ghayb — renvoi imprimé partiellement altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] ouvrage d’’i’rāb — renvoi imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [annot] renvoi imprimé altéré, déclaré
+- [annot] renvoi imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] nom imprimé partiellement altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] renvoi imprimé altéré, déclaré
+- [annot] āyāt 45-46 du cache canonique&nbsp;&nbsp; ; consignes imprimées altérées, déclarées
+- [dd] Le portail des Habous restant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org —
+- [dd] Les versets sont rendus en français sur le rasm warch du cache de référence — la numérotation de l’imprimé suit le décompte warch&
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [annot] cache 47-49
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] Ṣaḥīḥ Ibn Ḥibbān&nbsp;&nbsp; ; Sunan an-Nasāʾī al-Kubrā, Kitāb de l’œuvre du jour et de la nuit — renvois imprimés altérés, déclar
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] renvoi imprimé altéré, déclaré
+- [annot] Aḥkām (أحكام) al-Qurʾān — renvois imprimés 332 et 432, chiffres partiellement altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] passage imprimé altéré, déclaré en son entier
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] de l’imprimé — āyāt 47-49 du cache canonique&nbsp;&nbsp; ; consignes imprimées altérées, déclarées
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [dd] Le portail des Habous restant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org —
+- [dd] Les versets sont rendus en français sur le rasm warch du cache de référence — la numérotation de l’imprimé suit le décompte warch&
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] La borne de la leçon — p.96-101 — fut tranchée par le sondage textuel de la sonde&nbsp;: l’en-tête des objectifs du cours en p.102
+- [annot] cache 50-53
+- [annot] la terre gāzira — mot imprimé altéré, déclaré
+- [annot] tête imprimée altérée, déclarée
+- [annot] tête imprimée altérée, déclarée
+- [annot] tête imprimée altérée, déclarée
+- [annot] fragments imprimés altérés, déclarés
+- [annot] at-Takwīr (التَّكْوِيرُ) 3&nbsp; ; renvoi imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] renvoi imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] citation au renvoi imprimé altéré, déclarée
+- [annot] fragments imprimés altérés, déclarés
+- [annot] Ṣaḥīḥ Muslim, Kitāb de la janna et la description de sa félicité et de ses gens — bāb de l’anéantissement de la duniyā et de l’exp
+- [annot] al-Muʿjam al-Kabīr d’at-Ṭabarānī — renvoi imprimé altéré, déclaré
+- [annot] Ṣaḥīḥ Muslim — même Kitāb, renvoi imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] citation au renvoi imprimé altéré, déclarée
+- [annot] fragment imprimé altéré, déclaré
+- [annot] al-Muʿjam al-Kabīr d’at-Ṭabarānī — renvoi imprimé altéré, déclaré
+- [annot] al-Muḥarrar al-wajīz — renvoi imprimé altéré, déclaré
+- [annot] an-Nisāʾ — renvoi imprimé altéré, déclaré
+- [annot] al-Maʿārij 63 — renvoi imprimé altéré, déclaré
+- [annot] renvoi imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [annot] Musnad dʿAḥmad (أَحْمَد) — renvoi imprimé altéré, déclaré
+- [annot] 49-52 de l’imprimé — celles de la leçon suivante, āyāt 50-53 du cache canonique
+- [annot] lexie imprimée altérée, déclarée
+- [annot] suivantes — fragments imprimés altérés, déclarés
+- [dd] Le portail des Habous restant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org —
+- [dd] Les versets sont rendus en français sur le rasm warch du cache de référence — la numérotation de l’imprimé suit le décompte warch&
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] La borne de la leçon — p.102-109 — fut tranchée par le sondage textuel de la sonde&nbsp;: l’en-tête des objectifs du cours en p.11
+- [annot] cache 54-56
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] de l’imprimé — āyāt 54 à 56 du cache canonique&nbsp;&nbsp; ; consignes imprimées altérées, déclarées
+- [annot] fragments imprimés altérés, déclarés
+- [dd] Le portail des Habous restant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org —
+- [dd] Les versets sont rendus en français sur le rasm warch du cache de référence — la numérotation de l’imprimé suit le décompte warch&
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] La borne de la leçon — p.110-117 — fut tranchée par le sondage textuel de la sonde&nbsp;: l’en-tête des objectifs du cours en p.11
+- [annot] cache 57-59
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] Consigne imprimée altérée, déclarée
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] Consigne imprimée altérée, déclarée
+- [annot] Consigne imprimée altérée, déclarée
+- [annot] de l’imprimé — āyāt 57 à 59 du cache canonique&nbsp;&nbsp; ; consignes imprimées altérées, déclarées
+- [annot] fragments imprimés altérés, déclarés
+- [dd] Le portail des Habous restant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org —
+- [dd] Les versets sont rendus en français sur le rasm warch du cache de référence — la numérotation de l’imprimé suit le décompte warch&
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] La borne de la leçon — p.118-124 — fut tranchée par le sondage textuel de la sonde&nbsp;: l’’i’dād qiblī de p.124 au badge inversé
+- [annot] cache 60-65
+- [annot] fragment imprimé altéré, déclaré
+- [annot] l’entrée suivante du glosatoire est imprimée altérée, déclarée
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés — exemple coranique au renvoi imprimé altéré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [annot] réponse imprimée altérée, déclarée
+- [annot] al-Baḥr al-Muḥīṭ — renvoi imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] lexie imprimée altérée, déclarée
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] introduction imprimée altérée, déclarée
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] un temps déterminé — fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] Rūḥ (رُوح) al-Maʿānī — renvoi imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] consigne imprimée altérée, déclarée
+- [annot] de l’imprimé — āyāt 60 à 65 du cache canonique&nbsp;&nbsp; ; consignes imprimées altérées, déclarées
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [dd] Le portail des Habous restant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org —
+- [dd] Les versets sont rendus en français sur le rasm warch du cache de référence — la numérotation de l’imprimé suit le décompte warch&
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] La borne de la leçon — p.125-131 — fut tranchée par le sondage textuel de la sonde kahf-probe-l18.py&nbsp;: p.132 porte les object
+- [annot] cache 66-73
+- [annot] fragments imprimés altérés, déclarés
+- [annot] l’entrée suivante du glosatoire est imprimée altérée, déclarée
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] Aḥkām (أحكام) al-Qurʾān — renvoi imprimé altéré, déclaré
+- [annot] al-Muwaṭṭaʾ&nbsp; : kitāb al-ʿamal, ḥadīth (حَدِيث) du sahû — fragments imprimés altérés, déclarés
+- [annot] le second sens du fragment est imprimé altéré, déclaré
+- [annot] l’on s’arrête — fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] Zād al-Masīr — renvoi imprimé altéré, déclaré
+- [annot] al-Jāmiʿ li-ʿaḥkām (أحكام) al-Qurʾān — renvoi imprimé altéré, déclaré
+- [annot] lexie imprimée altérée, déclarée
+- [annot] lexie imprimée altérée, déclarée
+- [annot] de l’imprimé — āyāt 66 à 73 du cache canonique&nbsp;&nbsp; ; consignes imprimées altérées, déclarées
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [dd] Le portail des Habous restant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org —
+- [dd] Les versets sont rendus en français sur le rasm warch du cache de référence — la numérotation de l’imprimé suit le décompte warch&
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] La borne de la leçon — p.132-141 — fut tranchée par le sondage textuel de la sonde kahf-probe-l19.py&nbsp;: l’en-tête des objectif
+- [annot] cache 74 et suivantes, plage imprimée à la grille du portail
+- [annot] fragments imprimés altérés, déclarés
+- [annot] l’entrée suivante du glosatoire est imprimée altérée, déclarée
+- [annot] al-Jāmiʿ li-aḥkām al-Qurʾān — renvoi imprimé altéré, déclaré
+- [annot] la forme allégée au sukūn de la tāʾ n’eût point dénoté la complétude du désir — fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] Ṣaḥīḥ al-Bukhārī&nbsp; : kitāb tafsīr (تَفْسِير) al-Qurʾān, sūrat al-Kahf, bāb qawlihi — renvoi imprimé altéré, déclaré
+- [annot] le propos est imprimé altéré, déclaré
+- [annot] ce qui pèse sur toi — fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] al-Baḥr al-Muḥīṭ&nbsp; : 7/602 — renvoi imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] avec le redoublement du verbe de la noyade — fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] al-Jāmiʿ li-aḥkām al-Qurʾān — renvoi imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] et le fragment de ḥadīth (حَدِيث) suivi est imprimé altéré, déclaré
+- [annot] Aḥkām (أحكام) al-Qurʾān — renvoi imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] lexie imprimée altérée, déclarée
+- [annot] lexie imprimée altérée, déclarée
+- [annot] Quatrième consigne imprimée altérée, déclarée.
+- [annot] de l’imprimé — cache 74 et suivantes&nbsp;&nbsp; ; consignes imprimées altérées, déclarées
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [dd] Le portail des Habous restant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org —
+- [dd] Les versets sont rendus en français sur le rasm warch du cache de référence — la numérotation de l’imprimé suit le décompte warch&
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] La borne de la leçon — p.142-149 — fut tranchée par le sondage textuel de la sonde kahf-probe-l19.py&nbsp;: l’en-tête des objectif
+- [annot] cache 79 et suivantes, plage imprimée à la grille du portail
+- [annot] son ouvrant de citation y est imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] l’entrée du glosatoire portant le terme du ḥadīth (حَدِيث) est imprimée altérée, déclarée
+- [annot] le ḥāl de l’âme fut décrit de la sorte — fragment imprimé altéré, déclaré
+- [annot] d’un être humain — fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] que le visé y est ce quʾil en est de son élivation — fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] cache 79 et suivantes&nbsp; ; NUM imprimé inversé relu (78-81) en l’’i’dād qiblī de p.156
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [dd] Le portail des Habous restant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org —
+- [dd] Les versets sont rendus en français sur le rasm warch du cache de référence — la numérotation de l’imprimé suit le décompte warch&
+- [dd] L’āya de la séparation est rendue telle qu’imprimée au cache.
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [annot] cache 83 et suivantes, plage imprimée à la grille du portail
+- [annot] première entrée imprimée altérée, déclarée
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] au redoublement du sīn (سِين) — fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] le pluriel des cuirs, sur une autre racine — fragments imprimés altérés, déclarés
+- [annot] Le nom d’agent et le nom de patient de la racine, l’original « &nbsp;rendu-défectueux&nbsp; » se dressant sur la mesure du complém
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] la lexie du remplacement — fragments imprimés altérés, déclarés
+- [annot] au fatḥ et au redoublement — fragments imprimés altérés, déclarés
+- [annot] à l’allègement des deux — fragments imprimés altérés, déclarés
+- [annot] de la volonté — imprimé altéré, déclaré
+- [annot] nom d’action de la racine, sur les couples du nom et du verbe — fragments imprimés altérés, déclarés
+- [annot] qu’ils se l’eussent mutuellement — fragment imprimé altéré, déclaré
+- [annot] au ḍamm — fragment imprimé altéré, déclaré
+- [annot] à l’allègement — fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [annot] Jāmiʿ al-Bayān — renvoi imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] car il y avait en la lexie une « &nbsp;déféction&nbsp; » : il s’édifia en cela, comme s’édifia Ibrāhīm (إِبْرَاهِيمُ) — sur lui la
+- [annot] un espoir que lui et les vertueux ses compagnons avaient vu, et dont ils parlèrent, en le sens de la crainte sur les deux parents,
+- [annot] fragments imprimés altérés, déclarés
+- [annot] note sur la forme allégée du verbe de la capacité, en l’usage des Arabes — fragments imprimés altérés, déclarés
+- [annot] la préservation étendue à sept de sa postérité — fragment imprimé altéré, déclaré
+- [annot] le renvoi coranique d’appui — imprimé altéré, déclaré
+- [annot] al-Jāmiʿ li-aḥkām al-Qurʾān — renvoi imprimé altéré, déclaré
+- [annot] Muwaṭṭaʾ — renvoi imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] al-Muḥarrar al-wajīz — renvoi imprimé altéré, déclaré
+- [annot] lexie imprimée altérée, déclarée
+- [annot] plage imprimée 82 à 84 — cache 83 à 85 selon le décalage établi&nbsp; ; NUM imprimé relu en chiffres latins intacts en l’’i’dād qi
+- [annot] lexie imprimée altérée, déclarée
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [dd] Le portail des Habous restant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org —
+- [dd] Les versets sont rendus en français sur le rasm warch du cache de référence — la numérotation de l’imprimé suit le décompte warch&
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] La borne de la leçon — p.157-164 — fut tranchée par le sondage textuel de la sonde kahf-probe-l21.py&nbsp;: l’en-tête des objectif
+- [annot] entrée du glosatoire imprimée altérée, déclarée
+- [annot] fragment imprimé altéré, déclaré
+- [annot] la question visant la āya du couchant, āya de la leçon suivante — déclarée
+- [annot] al-Isrāʾ : 85 — renvoi imprimé, numérotation OCR altérée déclarée
+- [annot] fragments imprimés altérés, déclarés
+- [annot] al-Aḥqāf (الْأَحْقَافُ) — renvoi imprimé, numérotation OCR altérée déclarée
+- [annot] al-Baḥr al-Muḥīṭ — fragment imprimé altéré, déclaré
+- [annot] cache 86 et suivantes
+- [annot] fragments imprimés altérés, déclarés
+- [annot] al-Jāmiʿ li-aḥkām al-Qurʾān — pagination imprimée altérée, déclarée
+- [annot] āya de la leçon suivante — déclarée
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [dd] Le portail des Habous restant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org —
+- [dd] Les versets sont rendus en français sur le rasm warch du cache de référence — la numérotation de l’imprimé suit le décompte warch&
+- [dd] Les āyāt 1 à 82 du cache, livrées en les leçons 739 à 759, la cache 86 à 92 (leçon suivante, livrée en la leçon 761), la cache 93 
+- [dd] Le commentaire imprimé de la leçon déborde sur le contenu de l’āya 86 du cache — le bloc de la course au couchant du soleil (p.168
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] La préparation préalable porte la révision de l’exégèse des āyāt (85-91) de l’imprimé de sūrat al-Kahf [NUM relu (85-91) en l’’i’d
+- [corps] La leçon s’achève en la page imprimée 170&nbsp;; la leçon suivante ouvre en la page 171 du même manuel, au badge relu sur rendu im
+- [corps] La borne de la leçon — p.165-170 — fut tranchée par le sondage documenté R522 (badge de p.165 relu sur rendu image, l’’i’dād qiblī
+- [annot] cache 93 à 98, plage imprimée 92-97
+- [annot] l’entre-deux — fin de la question imprimée altérée, déclarée
+- [annot] couche imprimée fortement altérée, déclarée
+- [annot] la glose de « &nbsp;&nbsp;&nbsp;ils comprennent&nbsp;&nbsp;&nbsp; » — ils raisonnent — est imprimée altérée, déclarée
+- [annot] La première consigne — sur les peuples du couchant et du levant — est imprimée altérée, déclarée.
+- [annot] passage introductif imprimé altéré, déclaré
+- [annot] al-Baḥr al-Muḥīṭ — renvoi imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] citations comparatives imprimées altérées, renvois al-Wāqiʿa et Yūsuf (يُوسُفُ) déclarés
+- [annot] Jāmiʿ al-Bayān — renvoi imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] al-Jāmiʿ li-aḥkām al-Qurʾān — renvoi imprimé altéré, déclaré
+- [annot] l’allusion est à la suite de la marche — fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [annot] comme il agit avec ceux-là au couchant, il agit avec ceux-ci au levant — fragments imprimés altérés, déclarés
+- [annot] al-Baḥr al-Muḥīṭ&nbsp; : 7/422 — renvoi imprimé altéré, déclaré
+- [annot] al-Anʿām&nbsp; : 97 — verset comparatif imprimé altéré, déclaré — chez qui lit l’élévation de « &nbsp;&nbsp;&nbsp;votre demeure&nb
+- [annot] attribution imprimée altérée, déclarée
+- [annot] la première lexie — fragment imprimé altéré, déclaré
+- [annot] fragment coranique comparatif imprimé altéré, déclaré
+- [annot] il les trouva en la contrée jouxtant les habitats des hommes — fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] les rapportait — fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] compact — lexie imprimée altérée, déclarée
+- [annot] amorce imprimée altérée, déclarée
+- [annot] lexie imprimée altérée, déclarée
+- [annot] Très-Haut — lexie coranique imprimée altérée, déclarée
+- [annot] il était roi — fragment inaugural imprimé altéré, déclaré
+- [annot] de l’imprimé — leçon suivante, cache 93 à 98&nbsp;&nbsp; ; badge p.179 relu sur rendu image R523, plage confirmée par sondage
+- [annot] première lexie imprimée altérée, déclarée
+- [annot] liste imprimée altérée, déclarée
+- [dd] Le portail des Habous restant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org —
+- [dd] Les versets sont rendus en français sur le rasm warch du cache de référence — la numérotation de l’imprimé suit le décompte warch&
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] La leçon s’achève en la page imprimée 178&nbsp;&nbsp;; la leçon suivante ouvre en la page 179 du même manuel — plage imprimée 92-9
+- [corps] La borne de la leçon — p.171-178 — fut tranchée par le sondage&nbsp;: le badge p.171 « &nbsp;&nbsp;&nbsp;al-Kahf (85-91)&nbsp;&nbs
+- [annot] mécanique du fendo déclarée&nbsp; ; la couverture de la cache 93 à 99 tranchée sur le contenu du livre, jamais devinée
+- [annot] cache 100 et suivantes&nbsp; ; la cache 99, rendue en cette leçon, interdite de double rendu
+- [annot] l’une des entrées du glosatoire imprimée altérée, déclarée
+- [annot] ach-Chu’arāʾ : 196 — renvoi imprimé, numérotation OCR altérée déclarée
+- [annot] renvoi imprimé à sūrat aṣ-Ṣabāʾ, numérotation OCR altérée déclarée
+- [annot] an-Naml&nbsp; : 40 — renvoi imprimé, numérotation OCR altérée déclarée
+- [annot] fragments d’i’rāb imprimés altérés, déclarés
+- [annot] al-Anbiyāʾ : 96 — renvoi imprimé, numérotation OCR altérée déclarée
+- [annot] citation coranique imprimée altérée, déclarée&nbsp; ; renvoi imprimé à sūrat al-Aʿrāf, numérotation OCR altérée
+- [annot] al-Taḥrīr wa-t-Tanwīr — fragment imprimé altéré, déclaré
+- [annot] citation imprimée altérée, déclarée
+- [annot] NUM imprimé relu (98-101) en l’’i’dād qiblī de p.187&nbsp; ; la cache 99 — rendue en cette leçon — interdite de double rendu à la 
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [dd] Le portail des Habous restant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org —
+- [dd] Les versets sont rendus en français sur le rasm warch du cache de référence — la numérotation de l’imprimé suit le décompte warch&
+- [dd] Les āyāt 1 à 92 du cache, livrées en les leçons 1 à 23, et les āyāt de la leçon suivante , sont interdites de double rendu.
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] La leçon s’achève en la page imprimée 187&nbsp;; la leçon suivante ouvre en la page 188 du même manuel, au badge relu sur rendu im
+- [annot] R529, amendé&nbsp; : la boîte de la leçon suivante ouvre (102) sur l’āya 107 du cache (R528), l’āya 106 ne portant aucune boîte im
+- [annot] cache 107 et suivantes, plage imprimée (102-105) — la cache 106 étant réunie au (101) de la présente leçon par le fendo warch
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [annot] renvoi imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] renvoi à al-Tawba&nbsp; : 65-66 — crocher imprimé, fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré — la question troisième du taqwīm imprimé est dégradée en la couche texte
+- [annot] cache 106 et suivantes&nbsp; ; NUM relu sur rendu image en l’’i’dād qiblī de p.194
+- [annot] fragments imprimés altérés, déclarés
+- [dd] Le portail des Habous restant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org —
+- [dd] DÉCOUVERTE DE DÉCALAGE tranchée sur le contenu&nbsp;: la boîte des āyāt de p.188, relue sur rendus image 300 et 500 dpi, ouvre sur
+- [dd] Les āyāt 1 à 101 du cache, couvertes par les leçons 1 à 24 [les āyāt 93 à 99 rendues en la leçon 24&nbsp;; les āyāt 100-101 réunie
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] La borne de la leçon — p.188-194 — fut tranchée par le sondage de la sonde kahf-probe-l25.py et des rendus image relus par vision&
+- [corps] Le décalage imprimé→cache, de un des leçons 12 à 23 [tranché R511] puis de deux dans la zone de la leçon 24 [tranché R523], passe 
+- [annot] en autre qu’elle — fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] renvoi à al-Ḥijr&nbsp; : 87 — les sept répétées et le noble Coran, crocher imprimé, fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] al-Jāmiʿ li-aḥkām al-Qurʾān — tel qu’imprimé, fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] renvoi à Luqmān (لُقْمَانُ) : 27 — si tous les arbres de la terre étaient des stylets et la mer, après lui, sept mers en renfort —
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [annot] Musnad al-Imām Aḥmad (أَحْمَد) — tel qu’imprimé, fragment imprimé altéré, déclaré
+- [annot] fragment imprimé altéré, déclaré
+- [annot] fragments imprimés altérés, déclarés — le reste de l’exploitation imprimée est dégradé en la couche texte
+- [dd] Le portail des Habous restant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org —
+- [dd] TRANCHAGE DU DÉCALAGE PAR LE CONTENU&nbsp;: la boîte des āyāt de p.195, relue sur le rendu image du sondage de la passe R527, port
+- [dd] L’āya 106 du cache (« &nbsp;Leur rétribution sera l’Enfer, pour avoir mécru et pris en raillerie Mes signes et Mes messagers&nbsp;
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] La leçon s’achève en la page imprimée 201, dernière leçon de la section tafsīr (تَفْسِير) du second livre&nbsp;; l’annexe des acti
+- [corps] Le décalage imprimé→cache, de un des leçons 12 à 23 [tranché R511], de deux dans la zone de la leçon 24 [tranché R523], de quatre 
+- [corps] Le second livre du parcours touche ici sa fin&nbsp;: cent dix āyāt du cache rendues en vingt-six leçons, de la première parabole d
+- [annot] fragment imprimé altéré, déclaré — la consigne septième de la couche texte est dégradée&nbsp; ; s’y lit néanmoins, en son terme&nb
+- [annot] le tableau imprimé des bienfaits est altéré dans la couche texte, déclaré
+- [annot] al-Taḥrīr wa-l-Tanwīr, en le lieu du récit — cote imprimée altérée, déclarée
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré — première consigne de la liste
+- [annot] fragment imprimé altéré, déclaré — la numérotation imprimée passe de trois à cinq
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragments imprimés altérés, déclarés
+- [annot] fragment imprimé altéré, déclaré
+- [dd] Annexe de clôture du second livre du parcours, venant après les vingt-six leçons de la section tafsīr (تَفْسِير) consacrées à sūra
+- [dd] Le portail des Habous restant fermé (documents inaccessibles), la matière est portée par le manuel complet du miroir archive.org —
+- [dd] TRANCHAGE DE LA BORNE&nbsp;: la couche texte de p.202 portait un titre corrompu — trois lexies déformées que la couche OCR transfo
+- [dd] DIVERGENCE DÉCLARÉE&nbsp;: la grille du portail intitule cette annexe « &nbsp;anchaṭat at-tathbīt wa-d-da’m&nbsp; » (activités de 
+- [dd] DÉGRADATIONS DÉCLARÉES&nbsp;: les tableaux de travail imprimés (les bienfaits de la sūra p.203, les āyāt de la deuxième activité p
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] Puis les consignes de cette seconde partie, en leur ordre imprimé — la numérotation de la couche texte y saute, deux consignes aya
+- [corps] Elle s’appuie sur un tableau où la boîte cite « &nbsp;Allah Très-Haut a dit&nbsp; », suivi de āyāt de la sūra à crochets — dont la
+- [corps] « &nbsp;J’exploite mes acquis des leçons de tafsīr (تَفْسِير) et de rhétorique, et je m’attelle aux figures de style de sūrat al-K
+- [corps] La borne de cette annexe — pages 202 à 207 — fut tranchée par le sondage de la sonde kahf-probe-annexes.py&nbsp;: la couche texte 
+- [annot] dates de naissance et de mort non lisibles en la couche — fragment imprimé altéré, déclaré
+- [annot] cotes de naissance et de mort croisées en la couche — fragment imprimé altéré, déclaré
+- [annot] cotes de naissance et de mort croisées en la couche — fragment imprimé altéré, déclaré
+- [annot] cotes de naissance et de mort croisées en la couche — les dates attestées du maître demeurent par ailleurs connues&nbsp; ; fragmen
+- [annot] cotes croisées entre naissance et mort par le reflow de la couche — la date de sa mort, 377, est rétablie par convergence&nbsp; ; 
+- [annot] cotes divergentes en la couche — fragment imprimé altéré, déclaré
+- [annot] cotes croisées entre naissance et mort par le reflow de la couche — fragment imprimé altéré, déclaré
+- [annot] cote de mort tronquée en la couche — fragment imprimé altéré, déclaré
+- [annot] imprimé « &nbsp;al-kabīr&nbsp; » — la tradition imprimée le connaît comme le Jāmiʿ aṣ-ṣaghīr, divergence déclarée
+- [dd] Deuxième annexe de clôture du second livre du parcours&nbsp;: l’index des personnages cités (fihris al-aʿlām (لَام) — pages 208 à 
+- [dd] BORNE TRANCHÉE PAR IMAGE&nbsp;: la couche OCR ne porte AUCUN titre sur p.208 — la notice dʿIbn Abī (أَبِي) as-Su’ūd y suit immédia
+- [dd] MÉCANIQUE DES COTES&nbsp;: la couche OCR renverse la chaîne des nombres (le mot « &nbsp;542&nbsp; » de l’imprimé y devient « &nbsp
+- [corps] Muṣliḥ d-Dīn Muṣṭafā ʿImād d-Dīn al-ʿImādī al-Asklībī al-ḥanafī, connu sous le nom « &nbsp;d’Abū (أَبُو) as-Su’ūd Efendi&nbsp; », 
+- [corps] C’est Abū (أَبُو) ʿUmar Yūsuf (يُوسُفُ) b. ʿAbd Allāh (اللَّه) an-Namarī al-Qurṭubī, connu sous le nom dʿIbn ʿAbd al-Barr, le ḥāfi
+- [corps] La borne de cette annexe — pages 208 à 213 — fut tranchée par le sondage de la sonde kahf-probe-annexes.py&nbsp;: la couche texte 
+- [annot] aucune année d’édition lisible en la couche — déclarée
+- [annot] fin de notice dans la zone altérée de la bascule de la page 214 — éditeur et année déclarés absents, jamais devinés
+- [annot] année méridienne dissonante après inversion — déclarée
+- [annot] entrée déclarée partiellement lisible, titre et année non inventés
+- [annot] entrée déclarée partiellement lisible&nbsp; ; la maison et l’année portent, parmi les compositions du maître du Rūḥ (رُوح) al-maʿā
+- [annot] année d’édition absente en la couche — déclarée
+- [annot] édition et année non lisibles en la couche — déclarées
+- [annot] cote portée par la page relu image — la couche la porte fragmentaire
+- [annot] paires portées par la page relu image&nbsp; ; l’écart calendaire des deux chiffres demeure celui de l’imprimé
+- [dd] Troisième et dernière annexe de clôture du second livre du parcours&nbsp;: l’index des sources et références (fihris al-maṣādir wa
+- [dd] BORNES TRANCHÉES PAR IMAGE&nbsp;: l’ouverture p.214 porte le badge relu image à 150 dpi (tranche R530) « &nbsp;fihris al-maṣādir w
+- [dd] MÉCANIQUE DES COTES, ÉTENDUE AUX ANNÉES D’ÉDITION&nbsp;: la couche OCR renverse chaque groupe de chiffres (le mot « &nbsp;1412&nbs
+- [dd] (paires croisées en la couche, rétablies), l’Aḥkām (أحكام) 1424 h. / 2003 m., l’al-Adab al-Mufrad 1409 h. / 1989 m., le Jāmiʿ al-b
+- [dd] Deux entrées demeurent à titre altéré en la couche (l’entrée aux éditeurs Muḥammad (مُحَمَّدٌ) ʿAlī Muʿawwaḍ et ’Ādel Aḥmad (أَحْم
+- [dd] Aucune āya du cache canonique n’est rendue dans l’index&nbsp;: les plages d’āyāt de la table sont des repères imprimés du muṣḥaf w
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] (paires croisées en la couche, rétablies par cohérence).
+- [corps] Une notice dont le titre demeure dans la zone altérée de la page 217, dont la couche porte seuls les éditeurs — revu par le chaykh
+- [corps] Une notice d’al-Ālūsī dont le titre demeure en la zone altérée de la bascule des pages 217-218 — la couche porte seuls la revue pa
+- [corps] [cote portée par la page relu image]), revu par ʿAbd al-Fattāḥ Abū (أَبُو) Ghudda, Maktab al-Maṭbūʾāt al-Islāmiyya, Ḥalab, deuxièm
+- [corps] La page 222 porte, sous le badge relu image « &nbsp;fihris al-mawāḍiʿ&nbsp; » — l’index des loci —, une table à deux colonnes (le 
+- [corps] LA TABLE EST LA PREUVE DE FERMETURE DE TOUT LE FRONT&nbsp;: les trente pages d’ouverture qu’elle porte coïncident, ligne à ligne, 
+- [corps] Avec cette troisième annexe, le second livre du parcours est refermé de bout en bout&nbsp;: vingt-six leçons de tafsīr (تَفْسِير) 
+
+## tafsir-tanawi-1 — 553 action(s)
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 5-9 — span imprimé « an-Naḥl (النَّحْلُ) : 5-9 ») restaurée d’après le corpus canonique :
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 5) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 80) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 66) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Citation coranique (al-Muʾminūn, 21) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 6) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 6, reprise) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — pert
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 7) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 7, reprise) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — pert
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 8) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 8, reprise) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — pert
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 8, reprise) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — pert
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 8, reprise) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — pert
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 9) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Citation coranique (al-Layl, 12 — span imprimé « al-Layl : 12 ») restaurée d’après le corpus canonique : l’emplacement imprimé est
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 9, reprise) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — pert
+- [annot] Citations coraniques (Ghāfir (غَافِرٌ), 78-80 — span imprimé « Ghāfir (غَافِرٌ) : 78-80 ») restaurées d’après le corpus canonique 
+- [annot] Citations coraniques (Yā-Sīn, 70-72 — span imprimé « Yā-Sīn : 70-72 ») restaurées d’après le corpus canonique : l’emplacement impr
+- [annot] La liste des mots à expliquer n’apparaît pas dans la page imprimée : cinq emplacements vides s’y succèdent — perte OCR.
+- [corps] La page imprimée est un cas limite du chantier: leçon de tafsīr (تَفْسِير) dont TOUT le matériau versical a disparu à la numérisat
+- [corps] Dix-huit blocs coraniques ont été restaurés d’après le corpus canonique et vérifiés au cache coranique du corpus: le bloc principa
+- [corps] L’impression avait placé chaque verset restauré sous son span de référence; seuls trois spans subsistent dans la source (« an-Naḥl
+- [corps] Impossible à restaurer avec certitude.
+- [corps] Fente de définition vide en tête de page (dl/dt/dd sans contenu) — troisième occurrence de la classe, après les deux index du manu
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 15-23 — span imprimé « an-Naḥl (النَّحْلُ) : 15-23 ») restaurée d’après le corpus canoniq
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 15-16) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR
+- [annot] Citation coranique (an-Nāziʿāt, 32 — span imprimé « an-Nāziʿāt : 32 ») restaurée d’après le corpus canonique : l’emplacement impri
+- [annot] Mot coranique restauré (an-Naḥl (النَّحْلُ), 15 — alqā, « il a jeté ») : l’emplacement imprimé du mot, après « et le mot », est vi
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 15 — premier membre) restaurée d’après le corpus canonique : l’emplacement imprimé est vi
+- [annot] Citation coranique (al-Anbiyāʾ, 31 — span imprimé « al-Anbiyāʾ : 31 ») restaurée d’après le corpus canonique : l’emplacement impri
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 16) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 15 — clôture) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — pe
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 17) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 18 — premier membre) restaurée d’après le corpus canonique : l’emplacement imprimé est vi
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 18 — clôture) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — pe
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 19) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 20) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Citation coranique (aṣ-Ṣāffāt, 95-96 — span imprimé « aṣ-Ṣāffāt : 95-96 ») restaurée d’après le corpus canonique : l’emplacement i
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 20, reprise) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — per
+- [annot] Mot coranique restauré (an-Naḥl (النَّحْلُ), 21 — premier mot) : l’emplacement imprimé est vide — perte OCR.
+- [annot] Mot coranique restauré (an-Naḥl (النَّحْلُ), 21 — suite du premier membre) : l’emplacement imprimé est vide — perte OCR.
+- [annot] Citation coranique (al-Anʿām, 122 — le span imprimé porte « al-Anʿām : 123 », coquille de référence) restaurée d’après le corpus c
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 21 — clôture) restaurée d’après le corpus canonique : la citation a entièrement disparu d
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 22) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 23 — premier membre) restaurée d’après le corpus canonique : l’emplacement imprimé est vi
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 23 — clôture) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — pe
+- [annot] Citation coranique (az-Zukhruf, 12-13 — le span imprimé porte « az-Zukhruf : 12-8 », coquille de référence) restaurée d’après le c
+- [annot] Liste de mots perdue : six emplacements vides se succèdent dans la source numérisée après la consigne — perte OCR. La consigne est
+- [corps] La page imprimée est, comme la précédente du même fil, un cas limite du chantier: leçon de tafsīr (تَفْسِير) dont la quasi-totalit
+- [corps] Vingt-deux blocs coraniques ont été restaurés d’après le corpus canonique et vérifiés au cache coranique du corpus: le bloc princi
+- [corps] S’y ajoute un mot lexical isolé (an-Naḥl (النَّحْلُ), 15 — alqā) restauré dans le corps du commentaire.
+- [corps] La citation a donc été restaurée en an-Naʿām 122, la coquille de référence étant signalée.
+- [corps] La citation a été restaurée en az-Zukhruf 12-13, la coquille de référence étant signalée.
+- [corps] Les deux emplacements ont été restaurés séquentiellement, fidèles à cet agencement; ils composent ensemble le verset 18.
+- [corps] Elle a été restaurée d’après le contexte et le cache coranique.
+- [corps] Fente de définition vide en tête de page (dl/dt/dd sans contenu) — quatrième occurrence de la classe, après les deux index du manu
+- [corps] Le mot restauré après « et le mot » dans le commentaire des montagnes est alqā (« il a jeté »), tiré de l’ouverture d’an-Naḥl (الن
+- [corps] Précision grammaticale vérifiée au cache coranique: la parole « Et Allah sait ce que vous cachez et ce que vous divulguez » (an-Na
+- [corps] Chaque verset restauré a été vérifié, en graphie canonique et en version française, au cache coranique du corpus; les guillemets i
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 24-29 — span imprimé « an-Naḥl (النَّحْلُ) : 24-29 ») restaurée d’après le corpus canoniq
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 24) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 25) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Mot coranique restauré (an-Naḥl (النَّحْلُ), 25 — li-yaḥmilū, « qu’ils portent ») : l’emplacement imprimé du mot, après « la lām (
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 25 — second membre) restaurée d’après le corpus canonique : l’emplacement imprimé est vid
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 25 — bi-ghayri ʿilm) restaurée d’après le corpus canonique : l’emplacement imprimé est vi
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 25 — clôture) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — pe
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 26) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 26 — ouverture) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — 
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 26 — l’attaque des fondations) restaurée d’après le corpus canonique : l’emplacement impr
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 26 — l’écroulement du toit) restaurée d’après le corpus canonique : l’emplacement imprimé
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 26 — clôture) restaurée d’après le corpus canonique : le verset entre les crochets corani
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 27 — ouverture) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — 
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 27 — l’ignominie) restaurée d’après le corpus canonique : l’emplacement imprimé est vide 
+- [annot] Citation coranique (Āl ʿImrān, 192 — span imprimé « Āl ʿImrān : 192 ») restaurée d’après le corpus canonique : l’emplacement impri
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 27 — l’adresse aux associants) restaurée d’après le corpus canonique : l’emplacement impr
+- [annot] Citation coranique (Ghāfir (غَافِرٌ), 73 — le span imprimé porte « ad-Dukhān (الدُّخَانُ) : 46 », coquille de référence) restaurée
+- [annot] Citation coranique (az-Zukhruf, 48 — span imprimé « az-Zukhruf : 48 ») restaurée d’après le corpus canonique : l’emplacement impri
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 27 — clôture) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — pe
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 28 — premier membre) restaurée d’après le corpus canonique : l’emplacement imprimé est vi
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 28 — second membre) restaurée d’après le corpus canonique : l’emplacement imprimé est vid
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 28 — l’emport des âmes) restaurée d’après le corpus canonique : l’emplacement imprimé est
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 28 — l’injustice) restaurée d’après le corpus canonique : l’emplacement imprimé est vide 
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 28 — la soumission) restaurée d’après le corpus canonique : l’emplacement imprimé est vid
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 28 — la négation) restaurée d’après le corpus canonique : l’emplacement imprimé est vide 
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 28 — la négation, reprise) restaurée d’après le corpus canonique : l’emplacement imprimé 
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 28 — clôture) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — pe
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 29) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Liste de mots perdue : cinq emplacements vides se succèdent dans la source numérisée après la consigne — perte OCR. La consigne es
+- [corps] tushāqqūna (« vous vous querelliez »): « vous me montrez de l’hostilité à leur sujet » — mot-tête restauré, voir les notes du trad
+- [corps] Cas limite du chantier, troisième leçon consécutive du fil: leçon de tafsīr (تَفْسِير) dont la quasi-totalité du matériau versical
+- [corps] Trente-trois emplacements vides ont été cartographiés dans la source: une fente de définition (dl/dt/dd), un paragraphe de séparat
+- [corps] Au total, VINGT-HUIT blocs coraniques ont été restaurés d’après le corpus canonique et vérifiés au cache coranique du corpus — rec
+- [corps] Classe nouvelle consignée: la citation restaurée au sein d’un span.
+- [corps] Dans le commentaire de l’écroulement, le span imprimé porte « le sens de Sa parole: [crochets coraniques vides] c’est-à-dire que l
+- [corps] Coquille versicale de span détectée par la vérification systématique au cache: le span imprimé porte « ad-Dukhān (الدُّخَانُ): 46 
+- [corps] Mot-tête lexical perdu dans l’explication: l’item sept de la liste porte une glose subsistante (« vous me montrez de l’hostilité à
+- [corps] Tête restaurée d’après le verset 27 (tushāqqūna, « vous vous querelliez »), conformément à la position de l’item dans la liste, en
+- [corps] Fente de définition vide en tête de page (dl/dt/dd sans contenu) — cinquième occurrence de la classe, après les deux index du manu
+- [corps] Chaque verset restauré a été vérifié, en graphie canonique et en version française, au cache coranique du corpus; les guillemets i
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 36-40 — span imprimé « an-Naḥl (النَّحْلُ) : 36-40 ») restaurée d’après le corpus canoniq
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 36 — ouverture) restaurée d’après le corpus canonique : la citation est entièrement dispa
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 36 — le message) restaurée d’après le corpus canonique : la citation est entièrement disp
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 36 — les deux camps) restaurée d’après le corpus canonique : la citation est entièrement 
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 36 — clôture) restaurée d’après le corpus canonique : la citation est entièrement disparu
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 37 — ouverture) restaurée d’après le corpus canonique : la citation est entièrement dispa
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 37 — clôture) restaurée d’après le corpus canonique : la citation est entièrement disparu
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 38) restaurée d’après le corpus canonique : la citation est entièrement disparue de la so
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 38 — la réponse) restaurée d’après le corpus canonique : l’emplacement imprimé est vide —
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 38 — le serment) restaurée d’après le corpus canonique : l’emplacement imprimé est vide —
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 38 — le mourant) restaurée d’après le corpus canonique : l’emplacement imprimé est vide —
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 39 — ouverture) restaurée d’après le corpus canonique : la citation est entièrement dispa
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 38 — yabʿathu) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — p
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 38 — la réponse, reprise) restaurée d’après le corpus canonique : la citation est entière
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 40) restaurée d’après le corpus canonique : la citation est entièrement disparue de la so
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 40 — kun) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte 
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 40 — fa-yakūn) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — p
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 40 — ardnāhu) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — pe
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 40 — naqūla) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — per
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 40 — kun fa-yakūn, reprise) restaurée d’après le corpus canonique : l’emplacement imprimé
+- [annot] Citation coranique (at-Tawba, 106 — span imprimé « at-Tawba : 106 ») restaurée d’après le corpus canonique : l’emplacement imprimé
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 40 — citation de la quatrième question) restaurée d’après le corpus canonique : l’emplace
+- [annot] Citation coranique (Āl ʿImrān, 164 — span imprimé « Āl ʿImrān : 164 ») restaurée d’après le corpus canonique : la citation est ent
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 64 — span imprimé « an-Naḥl (النَّحْلُ) : 64 ») restaurée d’après le corpus canonique : l
+- [annot] Liste de mots perdue : cinq emplacements vides se succèdent dans la source numérisée après la consigne — perte OCR. La consigne es
+- [corps] Cas limite du chantier, quatrième leçon consécutive du fil: leçon de tafsīr (تَفْسِير) dont la quasi-totalité du matériau versical
+- [corps] Au total, VINGT-QUATRE blocs coraniques ont été restaurés d’après le corpus canonique et vérifiés au cache coranique du corpus (le
+- [corps] Classe « citation sans emplacement » en masse: la première section s’ouvre sur une chaîne de six introductions imprimées (« l’allu
+- [corps] Dans l’évaluation, la citation attendue par la quatrième question (« explique le sens de la Volonté dans Sa parole ») occupait un 
+- [corps] L’exploitation cite deux versets par des spans de référence seuls survivants (« Āl ʿImrān: 164 » et « an-Naḥl (النَّحْلُ): 64 »), 
+- [corps] Fente de définition vide en tête de page (dl/dt/dd sans contenu) — sixième occurrence de la classe, après les deux index du manuel
+- [corps] Chaque verset restauré a été vérifié, en graphie canonique et en version française, au cache coranique du corpus; les guillemets i
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 51-56 — le bloc entier des versets de la leçon) restaurée d’après le corpus canonique : l
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 51 — fā-iyyāya fa-rhabūnī) restaurée d’après le corpus canonique : le tronçon du tableau 
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 52 — ad-dīn) restaurée d’après le corpus canonique : le tronçon du tableau de compréhensi
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 52 — wāṣiban) restaurée d’après le corpus canonique : le tronçon du tableau de compréhens
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 53 — wā mā bikum min niʿma) restaurée d’après le corpus canonique : le tronçon du tableau
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 53 — idhā massakumu ḍ-ḍurr) restaurée d’après le corpus canonique : le tronçon du tableau
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 53 — fa-ilayhi tajharūna) restaurée d’après le corpus canonique : le tronçon du tableau d
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 56 — ʿammā kuntum taftarūna) restaurée d’après le corpus canonique : le tronçon du tablea
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 51 — l’ouverture) restaurée d’après le corpus canonique : l’emplacement imprimé correspon
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 51 — la confirmation) restaurée d’après le corpus canonique : l’emplacement imprimé corre
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 51 — la description de l’unicité) restaurée d’après le corpus canonique : l’emplacement i
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 51 — lā tattakhidhū) restaurée d’après le corpus canonique : l’emplacement imprimé corres
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 51 — ilahayni) restaurée d’après le corpus canonique : l’emplacement imprimé correspondan
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 51 — ithnayni) restaurée d’après le corpus canonique : l’emplacement imprimé correspondan
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 51 — ilahun wāḥidun) restaurée d’après le corpus canonique : l’emplacement imprimé corres
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 52 — l’ouverture) restaurée d’après le corpus canonique : l’emplacement imprimé correspon
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 52 — la conséquence) restaurée d’après le corpus canonique : l’emplacement imprimé corres
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 52 — wa-lahu) restaurée d’après le corpus canonique : l’emplacement imprimé correspondant
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 51 — ilahun wāḥidun, reprise) restaurée d’après le corpus canonique : l’emplacement impri
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 52 — mā) restaurée d’après le corpus canonique : l’emplacement imprimé correspondant est 
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 52 — as-samāwāt) restaurée d’après le corpus canonique : l’emplacement imprimé correspond
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 52 — ad-dīn) restaurée d’après le corpus canonique : l’emplacement imprimé correspondant 
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 52 — wāṣiban) restaurée d’après le corpus canonique : l’emplacement imprimé correspondant
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 52 — l’interrogation) restaurée d’après le corpus canonique : l’emplacement imprimé corre
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 52 — ghayra) restaurée d’après le corpus canonique : l’emplacement imprimé correspondant 
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 52 — tattaqūna) restaurée d’après le corpus canonique : l’emplacement imprimé corresponda
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 52 — ghayra, le régime mentionné) restaurée d’après le corpus canonique : l’emplacement i
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 53 — l’ouverture) restaurée d’après le corpus canonique : l’emplacement imprimé correspon
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 53 — la clôture) restaurée d’après le corpus canonique : l’emplacement imprimé correspond
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 53 — tajharūna) restaurée d’après le corpus canonique : l’emplacement imprimé corresponda
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 54) restaurée d’après le corpus canonique : l’emplacement imprimé correspondant est vide 
+- [annot] Citation coranique (al-Isrāʾ, 67) restaurée d’après le corpus canonique : la citation est disparue au sein du span de référence im
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 55 — l’ouverture) restaurée d’après le corpus canonique : l’emplacement imprimé correspon
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 55 — la clôture) restaurée d’après le corpus canonique : l’emplacement imprimé correspond
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 56 — l’ouverture) restaurée d’après le corpus canonique : l’emplacement imprimé correspon
+- [annot] Citation coranique (al-Anʿām, 137) restaurée d’après le corpus canonique : la citation est disparue au sein du span de référence i
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 56 — la clôture) restaurée d’après le corpus canonique : l’emplacement imprimé correspond
+- [annot] Citation coranique (az-Zumar, 8 — extrait) restaurée d’après le corpus canonique : la citation est entièrement disparue de la sour
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 53 — citation de la première question) restaurée d’après le corpus canonique : l’emplacem
+- [annot] Citation coranique (al-Anbiyāʾ, 21-24 — le bloc entier de l’exploitation) restaurée d’après le corpus canonique : la citation est 
+- [annot] La liste des expressions de la préparation préalable est entièrement disparue de la source numérisée : trois emplacements imprimés
+- [corps] L’exercice imprimé sous l’intitulé de la compréhension juxtaposait à ces versets une série d’interprétations; les interprétations 
+- [corps] Cas limite du chantier, cinquième leçon consécutive du fil: leçon de tafsīr (تَفْسِير) dont le matériau versical a disparu à la nu
+- [corps] La section imprimée « Les versets » est vide en son entier — le bloc principal (an-Naḥl (النَّحْلُ), 51-56) y a été restauré.
+- [corps] Quarante restaurations coraniques au total, d’après le corpus canonique et vérifiées au cache coranique du corpus — nouveau record
+- [corps] Trois citations ont été restaurées au sein de spans de référence imprimés subsistants seuls (al-Isrāʾ, 67; al-Anʿām, 137; le bloc 
+- [corps] Méthode de restauration: outre le cache coranique du corpus, le texte original du Muḥarrar al-wajīz dʿIbn ʿAṭiyya sur an-Naḥl (الن
+- [corps] (2) la section « Les versets » est vide en son entier (bloc principal restauré);
+- [corps] (3) quarante emplacements ou citations coraniques vides à la numérisation — record battu;
+- [corps] (10) dans l’analyse du premier régime direct, une lettre orpheline (un bāʾ détaché) subsiste du print — c’est la particule d’annex
+- [corps] Les versions françaises du cache coranique du corpus priment; les guillemets internes en ont été reformattés.
+- [corps] Les trois candidats explicitement signalés comme tels (an-Naḥl (النَّحْلُ) 53 au tableau de compréhension, az-Zumar 8 en troisième
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 57-59 — le bloc entier des versets de la leçon) restaurée d’après le corpus canonique et 
+- [annot] En-tête « Premièrement » restauré avec adaptation : l’imprimé saute de l’ouverture du commentaire directement à l’en-tête « Deuxiè
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 57 — l’ouverture du commentaire) restaurée d’après le corpus canonique : l’emplacement im
+- [annot] Citation coranique (az-Zukhruf, 16) restaurée d’après le corpus canonique à titre de candidat signalé : l’emplacement imprimé est 
+- [annot] Citation coranique (an-Najm, 21-22) restaurée d’après le corpus canonique : la référence imprimée a subsisté dans la source numéri
+- [annot] Citation coranique (aṣ-Ṣāffāt, 151-152) restaurée d’après le corpus canonique : la référence imprimée a subsisté dans la source nu
+- [annot] Citation coranique (Maryam, 89-94 — six versets) restaurée d’après le corpus canonique : la référence imprimée a subsisté dans la 
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 58) restaurée d’après le corpus canonique : l’emplacement imprimé après l’appel de citati
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 58 — le tronçon « son visage s’assombrit ») restaurée d’après le corpus canonique : l’emp
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 58 — le tronçon « la rage profonde ») restaurée d’après le corpus canonique : l’emplaceme
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 59 — l’ouverture) restaurée d’après le corpus canonique : l’emplacement imprimé après l’a
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 59 — l’alternative) restaurée d’après le corpus canonique : l’emplacement imprimé après l
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 59 — la clôture) restaurée d’après le corpus canonique : l’emplacement imprimé après l’ap
+- [annot] Citation coranique (at-Takwīr (التَّكْوِيرُ), 8-9) restaurée d’après le corpus canonique : la référence imprimée a subsisté dans l
+- [annot] La liste des mots imprimée a disparu à la numérisation : quatre emplacements vides subsistent dans la source ; les expressions rel
+- [corps] L’exercice imprimé sous l’intitulé de l’explication juxtaposait aux tronçons coraniques une série d’interprétations; les interprét
+- [corps] N.d.T. — Cas limite du chantier, sixième leçon consécutive du fil: leçon de tafsīr (تَفْسِير) dont le matériau versical a disparu 
+- [corps] La section imprimée « Les versets » est vide en son entier — le bloc principal (an-Naḥl (النَّحْلُ), 57-59) y a été restauré.
+- [corps] Vingt restaurations coraniques au total, d’après le corpus canonique et vérifiées au cache coranique du corpus: le bloc principal 
+- [corps] L’en-tête « Premièrement » de la première section du commentaire est perdu (l’imprimé saute directement à « Deuxièmement »); l’int
+- [corps] N.d.T. — Les versions françaises des versets sont reprises du cache coranique du corpus; le tronçon « Allah a engendré » conservai
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 41-44 — le bloc entier des versets de la leçon) restaurée d’après le corpus canonique et 
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 41 — l’ouverture du commentaire) restaurée d’après le corpus canonique et vérifiée au cac
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 42) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’em
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 41 — le tronçon « s’ils savaient », la clôture du verset) restaurée d’après le corpus can
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 42 — l’ouverture de la deuxième section) restaurée d’après le corpus canonique et vérifié
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 43 — l’ouverture du commentaire) restaurée d’après le corpus canonique et vérifiée au cac
+- [annot] Citation coranique (Yūnus (يُونُسَ), 2) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : la référe
+- [annot] Citation coranique (al-Muʾminūn, 33-34) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : la référe
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 43 — le tronçon de la clôture) restaurée d’après le corpus canonique et vérifiée au cache
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 44 — l’ouverture du commentaire) restaurée d’après le corpus canonique et vérifiée au cac
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 44 — le tronçon de l’exposition) restaurée d’après le corpus canonique et vérifiée au cac
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 44 — le tronçon de la clôture) restaurée d’après le corpus canonique et vérifiée au cache
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 43) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus à titr
+- [annot] La liste des mots imprimée a disparu à la numérisation : cinq emplacements vides subsistent dans la source ; les expressions relev
+- [corps] N.d.T. — Leçon du fil consacré au Naḥl dont le matériau versical a disparu à la numérisation.
+- [corps] La section imprimée « Les versets » est vide en son entier — le bloc principal (an-Naḥl (النَّحْلُ), 41-44) y a été restauré.
+- [corps] Treize restaurations coraniques au total, d’après le corpus canonique et vérifiées au cache coranique du corpus: le bloc principal
+- [corps] Le candidat de la quatrième question de l’évaluation reste soumis à caution: l’emplacement imprimé est perdu, et le verset retenu 
+- [corps] (4) les trois appels de citation restés sans emplacement imprimé du tout;
+- [corps] N.d.T. — Les versions françaises des versets sont reprises du cache coranique du corpus; les numéros de versets entre parenthèses 
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 45-50 — le bloc entier des versets de la leçon) restaurée d’après le corpus canonique et 
+- [annot] Mots-glosses rétablis d’après le corpus canonique et vérifiés au cache coranique du corpus : les six explications imprimées ont su
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 45 — l’ouverture du commentaire) restaurée d’après le corpus canonique et vérifiée au cac
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 45 — la clôture) restaurée d’après le corpus canonique et vérifiée au cache coranique du 
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 46) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’ap
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 47 — l’ouverture) restaurée d’après le corpus canonique et vérifiée au cache coranique du
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 47 — la clôture) restaurée d’après le corpus canonique et vérifiée au cache coranique du 
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 48 — l’ouverture du commentaire) restaurée d’après le corpus canonique et vérifiée au cac
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 48 — la lecture au tāʾ) restaurée d’après le corpus canonique et vérifiée au cache corani
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 48 — le tronçon « toute chose ») restaurée d’après le corpus canonique et vérifiée au cac
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 48 — le tronçon « que les ombres s’allongent ») restaurée d’après le corpus canonique et 
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 49 — l’ouverture du commentaire) restaurée d’après le corpus canonique et vérifiée au cac
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 49 — le tronçon « tout être vivant ») restaurée d’après le corpus canonique et vérifiée a
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 49 — le tronçon « ce qui est dans les cieux ») restaurée d’après le corpus canonique et v
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 49 — le tronçon « et ce qui est sur la terre comme être vivant ») restaurée d’après le co
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 49 — le tronçon « ainsi que les Anges », première mention) restaurée d’après le corpus ca
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 49 — le tronçon « ainsi que les Anges », seconde mention) restaurée d’après le corpus can
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 50 — l’ouverture du commentaire) restaurée d’après le corpus canonique et vérifiée au cac
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 50 — le tronçon « au-dessus d’eux ») restaurée d’après le corpus canonique et vérifiée au
+- [annot] Citations coraniques (an-Naḥl (النَّحْلُ), 50 — les tronçons « au-dessus d’eux » et « ils craignent », appelés au sein du second s
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 50 — la clôture) restaurée d’après le corpus canonique et vérifiée au cache coranique du 
+- [annot] Citation coranique (ar-Raʾd, 15) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’emplacement im
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 49-50) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l
+- [annot] La liste des mots imprimée a disparu à la numérisation : trois emplacements vides subsistent dans la source ; les expressions rele
+- [corps] N.d.T. — Leçon du fil consacré au Naḥl dont le matériau versical a disparu à la numérisation.
+- [corps] La section imprimée « Les versets » est vide en son entier — le bloc principal (an-Naḥl (النَّحْلُ), 45-50) y a été restauré.
+- [corps] Vingt-neuf restaurations coraniques au total, d’après le corpus canonique et vérifiées au cache coranique du corpus: le bloc princ
+- [corps] Le verset de l’exploitation est établi comme ar-Raʾd 15 par le double critère du cache coranique: le tronçon « bon gré mal gré » e
+- [corps] (6) la corruption OCR dans la citation d’ach-Chanqīṭī: le fragment orphelin au cœur de « ceux des cieux et de la terre se prostern
+- [corps] N.d.T. — Les versions françaises des versets sont reprises du cache coranique du corpus; les numéros de versets entre parenthèses 
+- [corps] La version du cache rend l’expression de l’engloutissement par « les engloutisse en terre », l’expression de l’effroi par « en ple
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 75-77 — le bloc entier des versets de la leçon) restaurée d’après le corpus canonique et 
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 75 — l’ouverture du commentaire) restaurée d’après le corpus canonique et vérifiée au cac
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 75 — le second pôle du Temple) restaurée d’après le corpus canonique et vérifiée au cache
+- [annot] Citation coranique (al-Baqara (الْبَقَرَة), 3 — le tronçon « et dépensent de ce que Nous leur avons attribué ») restaurée d’après 
+- [annot] Citation coranique (al-Baqara (الْبَقَرَة), 254) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : 
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 75 — « Louange à Allah ») restaurée d’après le corpus canonique et vérifiée au cache cora
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 75 — « sont-ils égaux ? ») restaurée d’après le corpus canonique et vérifiée au cache cor
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 75 — la clôture) restaurée d’après le corpus canonique et vérifiée au cache coranique du 
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 76 — l’ouverture du commentaire) restaurée d’après le corpus canonique et vérifiée au cac
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 76 — le tronçon « serait-il l’égal de celui qui ordonne la justice et qui est sur le droi
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 77 — l’ouverture du troisième sens) restaurée d’après le corpus canonique et vérifiée au 
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 77 — le tronçon de l’Heure) restaurée d’après le corpus canonique et vérifiée au cache co
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 40 — « Sois, et c’est ») restaurée d’après le corpus canonique et vérifiée au cache coran
+- [annot] Citation coranique (al-Qamar (الْقَمَرُ), 50) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’e
+- [annot] Citation coranique (Luqmān (لُقْمَانُ), 27) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’emp
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 77 — la clôture) restaurée d’après le corpus canonique et vérifiée au cache coranique du 
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 77 — le tronçon « ou plus bref encore ») restaurée d’après le corpus canonique et vérifié
+- [annot] Citation coranique (al-Isrāʾ, 70) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’emplacement i
+- [annot] Liste de mots de la préparation préalable perdue à la numérisation : les cinq emplacements imprimés sous « Explique les mots suiva
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 81-85 — le bloc entier des versets de la leçon) restaurée d’après le corpus canonique et 
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 81 — le tronçon des ombres) restaurée d’après le corpus canonique et vérifiée au cache co
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 81 — le tronçon des montagnes) restaurée d’après le corpus canonique et vérifiée au cache
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 81 — le tronçon des vêtements) restaurée d’après le corpus canonique et vérifiée au cache
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 81 — le tronçon des armures) restaurée d’après le corpus canonique et vérifiée au cache c
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 81 — le tronçon de l’achèvement) restaurée d’après le corpus canonique et vérifiée au cac
+- [annot] Citation coranique (an-Nūr (النُّورُ), 53) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’empl
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 81 — la clôture) restaurée d’après le corpus canonique et vérifiée au cache coranique du 
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 82) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’em
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 83 — l’ouverture) restaurée d’après le corpus canonique et vérifiée au cache coranique du
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 83 — la clôture) restaurée d’après le corpus canonique et vérifiée au cache coranique du 
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 84 — le verset entier, à double exposition) restaurée d’après le corpus canonique et véri
+- [annot] Citation coranique (al-Mursalāt (الْمُرْسَلَاتُ), 35-36) restaurée d’après le corpus canonique et vérifiée au cache coranique du c
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 85) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’em
+- [annot] Citation coranique (az-Zalzala, 7-8) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’emplacemen
+- [annot] Citation coranique (al-Kahf, 52) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’emplacement im
+- [annot] Citation coranique (al-Furqān (الْفُرْقَانُ), 13-14) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpu
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 81 — le tronçon de l’achèvement et sa clôture, appelée au sein du troisième item du bilan
+- [annot] Liste de la préparation préalable perdue à la numérisation : les quatre emplacements imprimés sous « Explique les propositions sui
+- [corps] Cela tient à ce que les pays des Arabes, étant d’une chaleur âpre et leur besoin de l’ombre obligatoire, la garde contre la chaleu
+- [corps] N.d.T. — Le dénombrement des bienfaits est ici calé sur l’économie géographique du texte: aṭ-Ṭabarī rapporte, d’après ʿAṭāʿ al-Khu
+- [corps] N.d.T. — La référence d’attribution « az-Zalzala, 8 - 9 » subsistante dans la source numérisée porte une référence erronée: la sou
+- [corps] C’est le troisième cas du fil d’attribution erronée subsistante, après le « 237/2 » de la leçon précédente du même manuel et le « 
+- [corps] De même, la citation perdue du bilan (un seul crochet ornemental fermant subsistant) n’est rétablie qu’à titre raisonnable, l’iden
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 60-62 — le bloc entier des versets de la leçon) restaurée d’après le corpus canonique et 
+- [annot] Les sept explications subsistantes de la source numérisée ne portaient AUCUN de leurs mots-glosses — les mots des versets qu’elles
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 60 — l’ouverture) restaurée d’après le corpus canonique et vérifiée au cache coranique du
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 60 — le milieu) restaurée d’après le corpus canonique et vérifiée au cache coranique du c
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 60 — la clôture) restaurée d’après le corpus canonique et vérifiée au cache coranique du 
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 60 — le mot « mathal », cité par le groupe d’exégètes) restaurée d’après le Muḥarrar orig
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 61) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : la c
+- [annot] Citation coranique (al-Anfāl (الْأَنْفَال), 25 — le tronçon de la calamité) restaurée d’après le corpus canonique et vérifiée au c
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 61 — le tronçon « min dābba », appuyant la note lexicale du min) restaurée d’après le Muḥ
+- [annot] Citation coranique (Ṣād, 32 — le tronçon du voile) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus,
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 62) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : la c
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 57) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : la c
+- [annot] Citation coranique (al-Anʿām, 137 — le tronçon de l’embellissement du meurtre des enfants) restaurée d’après le corpus canonique e
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 62 — les deux mots-glosses du fil, « mā yakrahūna » puis « al-ḥusnā ») restaurée d’après 
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 62 — le tronçon de la sentence) restaurée d’après le corpus canonique et vérifiée au cach
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 62 — la lecture « mufraṭūna », avec fatha du rāʾ) restaurée d’après le Muḥarrar original 
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 62 — la lecture « mufriṭūna », avec kasra du rāʾ, celle dʿIbn Masʿūd, dʿIbn ʿAbbās, d’Abū
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 61 — le verset cité par ach-Chanqīṭī) restaurée d’après le corpus canonique et vérifiée a
+- [annot] Citation coranique (al-Fāṭir, 45 — le verset entier, l’āya finale de la sourate) restaurée d’après le corpus canonique et vérifiée
+- [annot] Citation coranique (al-Kahf, 57) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : la citation impr
+- [annot] Citation coranique (Ibrāhīm (إِبْرَاهِيمُ), 44) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l
+- [annot] Citation coranique (al-ʿAnkabūt, 53) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : la citation 
+- [annot] Liste de la préparation préalable perdue à la numérisation : les cinq emplacements imprimés sous « Explique les mots suivants » so
+- [corps] « le lexème sāʾa » — identification restaurée à caution: l’explication subsistante porte « masdar de sāʾa, c’est-à-dire quʾil lui 
+- [corps] N.d.T. — L’exploitation ne conserve de la citation d’ach-Chanqīṭī, dans la source numérisée, que les cinq étiquettes textuelles et
+- [corps] Les cinq versets sont rétablis au texte du muṣḥaf, vérifiés au cache coranique du corpus; les extraits exacts choisis par ach-Chan
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 68-70 — le bloc entier des versets de la leçon) restaurée d’après le corpus canonique et 
+- [annot] Les six explications subsistantes de la source numérisée ne portaient AUCUN de leurs mots-têtes — les mots des versets qu’elles ex
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 68) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : la c
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 68 — le lexème de la révélation, al-waḥy, au cœur de « et Il révéla ») restaurée d’après 
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 68 — le mot « yaʿrichūna ») restaurée d’après le Muḥarrar original consulté en ligne (« e
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 69 — l’ouverture) restaurée d’après le corpus canonique et vérifiée au cache coranique du
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 69 — le milieu) restaurée d’après le corpus canonique et vérifiée au cache coranique du c
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 69 — le tronçon de la guérison) restaurée d’après le corpus canonique et vérifiée au cach
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 69 — la clôture) restaurée d’après le corpus canonique et vérifiée au cache coranique du 
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 70 — l’ouverture) restaurée d’après le corpus canonique et vérifiée au cache coranique du
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 70 — la clôture) restaurée d’après le corpus canonique et vérifiée au cache coranique du 
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 70 — le tronçon de l’âge le plus vil, cité par la question 4 du bilan) restaurée d’après 
+- [annot] Liste de la préparation préalable perdue à la numérisation : les cinq emplacements imprimés sous « Explique les mots suivants » so
+- [corps] « des demeures » (buyūtan) — identification restaurée à caution: sans le mot-tête subsistant, l’appariement s’appuie sur l’ordre d
+- [corps] N.d.T. — Pour l’āya 70, le Muḥarrar conserve, et le manuel omet: la portée d’ouverture — « ceci est une mise en garde sur l’exempl
+- [corps] N.d.T. — État de la source numérisée de cette leçon: la section « Les versets » est vide entière — douzième cas consécutif du fil;
+- [corps] Les six gloses de l’explication des mots subsistaient sans leurs mots-têtes — troisième occurrence de la règle (y); la liste des m
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 86-89 — le bloc entier des versets de la leçon) restaurée d’après le corpus canonique et 
+- [annot] Les six explications subsistantes de la source numérisée portaient TOUTES leurs mots-têtes — exception favorable du fil : à la dif
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 86 — l’āya de la scène d’incrimination) restaurée d’après le corpus canonique et vérifiée
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 86 — le tronçon du désaveu des divinités) restaurée d’après le corpus canonique et vérifi
+- [annot] Citation coranique (al-Aḥqāf (الْأَحْقَافُ), 4-5) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus :
+- [annot] Citation coranique (Maryam, 82-83) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’emplacement 
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 86 — le tronçon du pronom) restaurée d’après le corpus canonique et vérifiée au cache cor
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 87) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’em
+- [annot] Citation coranique (Maryam, 37) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’emplacement imp
+- [annot] Citation coranique (as-Sajda, 12) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’emplacement i
+- [annot] Citation coranique (Ṭāhā, 108) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’emplacement impr
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 87 — le tronçon du pronom) restaurée d’après le corpus canonique et vérifiée au cache cor
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 87 — le tronçon de l’évanouissement) restaurée d’après le corpus canonique et vérifiée au
+- [annot] Citation coranique (Yūnus (يُونُسَ), 18) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’emplac
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 88) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’em
+- [annot] Citation coranique (al-Anʿām, 26) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’emplacement i
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 89 — l’āya du témoignage) restaurée d’après le corpus canonique et vérifiée au cache cora
+- [annot] Citation coranique (an-Nisāʾ, 41) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’emplacement i
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 89 — le tronçon « du milieu d’eux-mêmes ») restaurée d’après le corpus canonique et vérif
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 89 — le tronçon de la descente du Livre) restaurée d’après le corpus canonique et vérifié
+- [annot] Citation coranique (al-Aʿrāf, 6) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’emplacement im
+- [annot] Citation coranique (al-Ḥijr, 92-93) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’emplacement
+- [annot] Citation coranique (al-Ḥachr, 7 — le tronçon de l’obéissance au Messager) restaurée d’après le corpus canonique et vérifiée au cac
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 44 — le tronçon de l’éclaircissement par le Prophète) restaurée d’après le corpus canoniq
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 44) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’em
+- [annot] Liste de la préparation préalable perdue à la numérisation : les cinq emplacements imprimés sous « Explique les mots suivants » so
+- [corps] Les deux spans ont été tranchés au cache coranique contre la formule glosée par le commentaire, et signalés en note de restauratio
+- [corps] N.d.T. — État de la source numérisée de cette leçon: la section « Les versets » est vide entière — treizième cas consécutif du fil
+- [corps] La liste des mots de la préparation préalable est perdue — onzième occurrence; la fente liminaire dl/dt/dd est vide — quinzième; l
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 94-97 — le bloc entier des versets de la leçon) restaurée d’après le corpus canonique et 
+- [annot] Les six explications subsistantes de la source numérisée portaient TOUTES leurs mots-têtes — exception favorable du fil : à la dif
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 94 — le tronçon d’ouverture) restaurée d’après le corpus canonique et vérifiée au cache c
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 94 — la suite de l’āya) restaurée d’après le corpus canonique et vérifiée au cache corani
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 92 — le tronçon de la première mention du dak̲h̲l) restaurée d’après le corpus canonique 
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 94 — l’āya entière) restaurée d’après le corpus canonique et vérifiée au cache coranique 
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 95 — le tronçon d’ouverture) restaurée d’après le corpus canonique et vérifiée au cache c
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 94 — la première clause d’attache, lecture de ʿĀṣim) restaurée d’après le corpus canoniqu
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 94 — la seconde clause d’attache, lecture de ʿĀṣim) restaurée d’après le corpus canonique
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 95 — l’attribut du prix) restaurée d’après le corpus canonique et vérifiée au cache coran
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 95 — le tronçon final) restaurée d’après le corpus canonique et vérifiée au cache coraniq
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 96 — le tronçon d’ouverture) restaurée d’après le corpus canonique et vérifiée au cache c
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 96 — le tronçon final) restaurée d’après le corpus canonique et vérifiée au cache coraniq
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 96 — le déterminé) restaurée d’après le corpus canonique et vérifiée au cache coranique d
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 96 — la fin de l’āya) restaurée d’après le corpus canonique et vérifiée au cache coraniqu
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 97 — l’āya entière) restaurée d’après le corpus canonique et vérifiée au cache coranique 
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 97 — le tronçon de l’évaluation) restaurée d’après le corpus canonique et vérifiée au cac
+- [annot] Liste de la préparation préalable perdue à la numérisation : les cinq emplacements imprimés sous « Explique les mots suivants » so
+- [corps] N.d.T. — État de la source numérisée de cette leçon: la section « Les versets » est vide entière — quatorzième cas consécutif du f
+- [corps] SEIZE emplacements coraniques sont perdus — le bloc principal (portant toutefois son étiquette subsistante « an-Naḥl (النَّحْلُ): 
+- [corps] La liste des mots de la préparation préalable est perdue — douzième occurrence; la fente liminaire dl/dt/dd est vide — seizième; l
+- [corps] Ces deux clauses sont la lettre même de la lecture de ʿĀṣim (via Ḥafṣ) pour l’āya 94 — wa-lā tajʿalū llāha ’urḍatan li-aymānikum a
+- [corps] N.d.T. — Deux précisions de restitution: le hadith de K̲h̲abbāb b. al-Aratt subsiste dans la forme du manuel, dont la fin — les fr
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 98-103 — le bloc entier des versets de la leçon) restaurée d’après le corpus canonique et
+- [annot] Les six explications subsistantes de la source numérisée portaient TOUTES leurs mots-têtes — exception favorable du fil : à la dif
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 98 — l’āya de la recherche de protection) restaurée d’après le corpus canonique et vérifi
+- [annot] Citation coranique (al-Aʿrāf, 201) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’emplacement 
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 98 — le tronçon de la conjonction) restaurée d’après le corpus canonique et vérifiée au c
+- [annot] Citation coranique (al-Māʾida, 6 — le tronçon cité) restaurée d’après le corpus canonique : l’emplacement imprimé après « comme l’
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 99 — l’āya du premier groupe) restaurée d’après le corpus canonique et vérifiée au cache 
+- [annot] Citation coranique (al-Ḥijr, 42) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’emplacement im
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 100 — l’āya du second groupe) restaurée d’après le corpus canonique et vérifiée au cache 
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 101 — le tronçon d’ouverture) restaurée d’après le corpus canonique et vérifiée au cache 
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 101 — le tronçon central) restaurée d’après le corpus canonique et vérifiée au cache cora
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 102 — l’āya du Saint Esprit) restaurée d’après le corpus canonique et vérifiée au cache c
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 103 — le tronçon d’ouverture) restaurée d’après le corpus canonique et vérifiée au cache 
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 103 — le tronçon de la réfutation) restaurée d’après le corpus canonique et vérifiée au c
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 103 — l’épithète) restaurée d’après le corpus canonique et vérifiée au cache coranique du
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 103 — la seconde moitié) restaurée d’après le corpus canonique et vérifiée au cache coran
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 68) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’em
+- [annot] Citation coranique (al-Qaṣaṣ, 7) restaurée d’après le corpus canonique : l’emplacement imprimé après « Et le Très-Haut a dit : » e
+- [annot] Citation coranique (Maryam, 11) restaurée d’après le corpus canonique : l’emplacement imprimé après « Et le Très-Haut a dit : » es
+- [annot] Liste de la préparation préalable perdue à la numérisation : les quatre emplacements imprimés sous « Explique les mots suivants » 
+- [corps] Les trois spans ont été tranchés au cache coranique et, pour le troisième, au Muḥarrar original lui-même, et signalés en note à ch
+- [corps] N.d.T. — État de la source numérisée de cette leçon: la section « Les versets » est vide entière — quinzième cas consécutif du fil
+- [corps] DIX-HUIT emplacements coraniques sont perdus — le bloc principal (portant son étiquette subsistante « an-Naḥl (النَّحْلُ): 98 - 10
+- [corps] La liste des mots de la préparation préalable est perdue — treizième occurrence (QUATRE emplacements vides); la fente liminaire dl
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 104-109 — le bloc entier des versets de la leçon) restaurée d’après le corpus canonique e
+- [annot] Les six explications subsistantes de la source numérisée portaient TOUTES leurs mots-têtes — exception favorable du fil : à la dif
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 104) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’e
+- [annot] Citation coranique (aṣ-Ṣaff, 5 — le tronçon cité) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus :
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 105 — le tronçon de l’information) restaurée d’après le corpus canonique et vérifiée au c
+- [annot] Restauration NON coranique, d’après la lettre du Muḥarrar original : l’emplacement imprimé après « leur propos tenu sur le Prophèt
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 105 — le tronçon de l’attribut) restaurée d’après le corpus canonique et vérifiée au cach
+- [annot] Citation coranique (an-Nisāʾ, 171 — le tronçon cité) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpu
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 105 — le tronçon de l’attribut, cité derechef) restaurée d’après le corpus canonique et v
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 106 — le tronçon de la contrainte) restaurée d’après le corpus canonique et vérifiée au c
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 106 — la fin de l’āya) restaurée d’après le corpus canonique et vérifiée au cache coraniq
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 106 — le tronçon de l’expansion) restaurée d’après le corpus canonique et vérifiée au cac
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 107 — le tronçon de la cause) restaurée d’après le corpus canonique et vérifiée au cache 
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 107 — le tronçon de la clôture) restaurée d’après le corpus canonique et vérifiée au cach
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 108) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’e
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 108 — le tronçon du sceau) restaurée d’après le corpus canonique et vérifiée au cache cor
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 109) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’e
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 106 — l’āya commentée dans l’exploitation) restaurée d’après le corpus canonique et vérif
+- [annot] Liste de la préparation préalable restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus — an-Naḥl (النَّح
+- [corps] N.d.T. — État de la source numérisée de cette leçon: la section « Les versets » est vide entière — seizième cas consécutif du fil;
+- [corps] DIX-SEPT emplacements porteurs de citations perdues — le bloc principal (portant son étiquette subsistante « an-Naḥl (النَّحْلُ): 
+- [corps] SEIZE restitutions coraniques et UNE restauration NON coranique — la prétention des associateurs « Tu n’es qu’un forgeur de menson
+- [corps] La liste des mots de la préparation préalable est perdue — quatorzième occurrence (TROIS emplacements vides); la fente liminaire d
+- [corps] N.d.T. — Précisions de restitution: le tronçon d’aṣ-Ṣaff 5, les deux tronçons de l’āya 105 (information et attribut), le tronçon d
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 110-114 — le bloc entier des versets de la leçon) restaurée d’après le corpus canonique e
+- [annot] Les quatre explications subsistantes de la source numérisée portaient TOUTES leurs mots-têtes — exception favorable du fil : à la 
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 110) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’e
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 110 — le tronçon des émigrants) restaurée d’après le corpus canonique et vérifiée au cach
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 110 — le tronçon du combat) restaurée d’après le corpus canonique et vérifiée au cache co
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 110 — la lecture de la majorité) restaurée d’après le corpus canonique et vérifiée au cac
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 110 — la lecture dʿIbn ʿĀmir) restituée d’après la description imprimée du manuel, qui la
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 111) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’e
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 111 — le tronçon de la rétribution) restaurée d’après le corpus canonique et vérifiée au 
+- [annot] Citation coranique (’Abas, 37) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’emplacement impr
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 112) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’e
+- [annot] Citation coranique (al-Isrāʾ, 15 — le tronçon cité) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 113) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’e
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 114) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’e
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 114 — le tronçon du bon) restaurée d’après le corpus canonique et vérifiée au cache coran
+- [annot] Hadith subsistant ENTIER et diacrité dans la source numérisée — traduit in extenso ; les deux demandes des Anṣār et les dons succe
+- [annot] Liste de la préparation préalable NON restituée : la liste imprimée des mots à expliquer est perdue dans la source numérisée — QUA
+- [corps] N.d.T. — État de la source numérisée de cette leçon: la section « Les versets » est vide entière — dix-septième cas consécutif du 
+- [corps] QUATORZE emplacements porteurs de pertes: le bloc principal (portant son étiquette subsistante « an-Naḥl (النَّحْلُ): 110 - 114 »,
+- [corps] La liste des mots de la préparation préalable est perdue — quinzième occurrence (QUATRE emplacements vides); la fente liminaire dl
+- [corps] N.d.T. — Précisions de restitution: le bloc principal (an-Naḥl (النَّحْلُ), 110-114) et les quatre āyāt entières (110, 111, 112, 1
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 115-119 — le bloc entier des versets de la leçon) restaurée d’après le corpus canonique e
+- [annot] Les six explications subsistantes de la source numérisée portaient TOUTES leurs mots-têtes — exception favorable du fil : à la dif
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 115 — le tronçon des interdits) restaurée d’après le corpus canonique et vérifiée au cach
+- [annot] Citation coranique (al-Anʿām, 146) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’emplacement 
+- [annot] Citation coranique (al-Māʾida, 4) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’emplacement i
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 115 — le tronçon de la contrainte) restaurée d’après le corpus canonique et vérifiée au c
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 115 — le tronçon du rebelle) restaurée d’après le corpus canonique et vérifiée au cache c
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 115 — le tronçon du transgresseur) restaurée d’après le corpus canonique et vérifiée au c
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 115 — le tronçon du pardon) restaurée d’après le corpus canonique et vérifiée au cache co
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 116 — le tronçon de la parole interdite) restaurée d’après le corpus canonique et vérifié
+- [annot] Citation coranique (al-Anʿām, 140) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’emplacement 
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 116 — le tronçon de la forgerie) restaurée d’après le corpus canonique et vérifiée au cac
+- [annot] Hadith subsistant ENTIER et diacrité dans la source numérisée — traduit in extenso ; la double supposition (« a ordonné… ou a inte
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 116 — le tronçon de la clôture) restaurée d’après le corpus canonique et vérifiée au cach
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 117) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’e
+- [annot] Citation coranique (Luqmān (لُقْمَانُ), 23) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’emp
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 118 — le tronçon de l’interdit) restaurée d’après le corpus canonique et vérifiée au cach
+- [annot] Citation coranique (al-Anʿām, 146 — le tronçon cité) restaurée d’après la lettre du Muḥarrar original et vérifiée au cache coraniq
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 118 — le tronçon de la clôture) restaurée d’après le corpus canonique et vérifiée au cach
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 119) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’e
+- [annot] Hadith subsistant ENTIER et diacrité dans la source numérisée — traduit in extenso ; les six volets de l’invocation (« humilié — é
+- [annot] Hadith subsistant ENTIER et diacrité dans la source numérisée — traduit in extenso ; la question posée à Mālik (مَالِك), le statut
+- [annot] Liste de la préparation préalable NON restituée : la liste imprimée des mots à expliquer est perdue dans la source numérisée — QUA
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 120 — le tronçon de la ḥanīfiyya) restaurée d’après le corpus canonique et vérifiée au ca
+- [corps] N.d.T. — État de la source numérisée de cette leçon: la section « Les versets » est vide entière — dix-huitième cas consécutif du 
+- [corps] GARDÉ (non sécable) : Luqmān (لُقْمَانُ) 23 — CORRECT; al-Anʿām 147 — ERRONÉ et tranché à 146, dixième cas du fil) et QUINZE sans au
+- [corps] N.d.T. — Précisions de restitution: le bloc principal (an-Naḥl (النَّحْلُ), 115-119) et les āyāt entières citées (al-Anʿām 146, al
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 120-124 — le bloc entier des versets de la leçon) restaurée d’après le corpus canonique e
+- [annot] Les cinq explications subsistantes de la source numérisée portaient TOUTES leurs mots-têtes — exception favorable du fil : à la di
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 120) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’e
+- [annot] Citation coranique (al-Baqara (الْبَقَرَة), 124 — le tronçon de l’imamat) restaurée d’après le corpus canonique et vérifiée au cac
+- [annot] Hadith subsistant ENTIER et diacrité dans la source numérisée — traduit in extenso ; la formule « Muʿādh est une communauté obéiss
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 120 — le tronçon de l’obéissance) restaurée d’après le corpus canonique et vérifiée au ca
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 120 — le tronçon du ḥanīf) restaurée d’après le corpus canonique et vérifiée au cache cor
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 120 — le tronçon de l’innocence) restaurée d’après le corpus canonique et vérifiée au cac
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 121 — le tronçon de la gratitude) restaurée d’après le corpus canonique et vérifiée au ca
+- [annot] Citation coranique (an-Najm, 37 — le tronçon cité) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus 
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 121 — le tronçon de l’élection) restaurée d’après le corpus canonique et vérifiée au cach
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 122 — le tronçon de la belle part) restaurée d’après le corpus canonique et vérifiée au c
+- [annot] Citation coranique (ach-Chuʿarāʿ, 83) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’emplaceme
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 123) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’e
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 123 — le tronçon de la révélation) restaurée d’après le corpus canonique et vérifiée au c
+- [annot] Citation coranique (Āl ʿImrān, 19 — le tronçon cité) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpu
+- [annot] Citation coranique (Āl ʿImrān, 67 — le tronçon cité) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpu
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 120 — le tronçon de la description ancienne) restaurée d’après le corpus canonique et vér
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 123 — le tronçon de la description présente) restaurée d’après le corpus canonique et vér
+- [annot] Citation coranique (al-Ḥajj, 78 — le tronçon de la milla d’Abraham) restaurée d’après le corpus canonique et vérifiée au cache cor
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 124 — le tronçon du sabbat) restaurée d’après le corpus canonique et vérifiée au cache co
+- [annot] Restauration non coranique : la narration du jour du sabbat (l’ordre de Mūsā (مُوسَى), la réponse de la majorité, la fraction soum
+- [annot] Hadith subsistant ENTIER et diacrité dans la source numérisée — traduit in extenso ; la divergence des Juifs et des Nazaréens, la 
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 124 — le tronçon du jugement) restaurée d’après le corpus canonique et vérifiée au cache 
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 124 — le tronçon du sabbat, à la quatrième question de l’évaluation) restaurée d’après le
+- [annot] Citation subsistante ENTIÈRE et diacritée dans la source numérisée — traduite in extenso ; la distinction du Coran sur les autres 
+- [annot] Liste de la préparation préalable NON restituée : la liste imprimée des mots à expliquer est perdue dans la source numérisée — QUA
+- [corps] N.d.T. — État de la source numérisée de cette leçon: la section « Les versets » est vide entière — dix-neuvième cas consécutif du 
+- [corps] VINGT ET UN emplacements porteurs de pertes: le bloc principal (portant son étiquette subsistante « an-Naḥl (النَّحْلُ): 120 - 124
+- [corps] EXCEPTION MARQUANTE: QUATRE spans s’avèrent ERRONÉS et sont tranchés au cache coranique — al-Baqara (الْبَقَرَة) 123 → 124 (l’imam
+- [corps] La fente liminaire dl/dt/dd est vide — vingtième fente vide du fil; le nom de l’enseignement secondaire ancien est CORRECTEMENT or
+- [corps] N.d.T. — Précisions de restitution: le bloc principal (an-Naḥl (النَّحْلُ), 120-124) et les āyāt entières citées (al-Baqara (الْبَ
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 125-128 — le bloc entier des versets de la leçon) restaurée d’après le corpus canonique e
+- [annot] Les trois explications subsistantes de la source numérisée portaient TOUTES leurs mots-têtes — exception favorable du fil, DEUXIÈM
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 125) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’e
+- [annot] Citation coranique (al-ʿAnkabūt, 46) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’emplacemen
+- [annot] Citation coranique SUBSISTANTE en texte et diacritée dans la source numérisée — traduite telle quelle d’après le cache coranique ;
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 93) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’em
+- [annot] Citation coranique (al-Qaṣaṣ, 56) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’emplacement i
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 37) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’em
+- [annot] Citation coranique (al-Baqara (الْبَقَرَة), 272 — le tronçon de la guidée) restaurée d’après le corpus canonique et vérifiée au ca
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 126) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’e
+- [annot] Citation coranique (az-Zumar, 10) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’emplacement i
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 127) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’e
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 127 — le tronçon de la patience) restaurée d’après le corpus canonique et vérifiée au cac
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 127 — le tronçon de l’affliction) restaurée d’après le corpus canonique et vérifiée au ca
+- [annot] Citation coranique (al-Aʿrāf, 2) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’emplacement im
+- [annot] Citation coranique (Hūd (هُودٌ), 12) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’emplacemen
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 128) restaurée d’après le corpus canonique et vérifiée au cache coranique du corpus : l’e
+- [annot] Hadith subsistant ENTIER et diacrité dans la source numérisée — traduit in extenso ; la définition de l’excellence — adorer Allah 
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 128 — le tronçon de la présence) restaurée d’après le corpus canonique et vérifiée au cac
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 128 — le tronçon de la crainte) restaurée d’après le corpus canonique et vérifiée au cach
+- [annot] Citation coranique (an-Naḥl (النَّحْلُ), 128 — le tronçon de l’excellence) restaurée d’après le corpus canonique et vérifiée au ca
+- [annot] Citation coranique (az-Zumar, 10 — seconde occurrence) restaurée d’après le corpus canonique et vérifiée au cache coranique du cor
+- [corps] N.d.T. — État de la source numérisée de cette leçon: la section « Les versets » est vide entière — vingtième cas consécutif du fil
+- [corps] DIX-NEUF emplacements porteurs de pertes: le bloc principal (portant son étiquette subsistante « an-Naḥl (النَّحْلُ): 125 - 128 »,
+- [corps] EXCEPTION MARQUANTE: CINQ spans s’avèrent ERRONÉS et sont tranchés au cache coranique — les quatre spans d’emplacement, décalés ch
+- [corps] UN espace parasite déchire le nom divin en la seconde question de l’extraction (« celui qui est lésé sur Sa voie ») — artefact OCR
+- [corps] GARDÉ (non sécable) : Hūd (هُودٌ) 12) ont été restituées d’après le corpus canonique et vérifiées au cache coranique du corpus, les 
+- [corps] N.d.T. — État de la source numérisée: la fente liminaire de listes est vide — vingt-deuxième fente vide du fil; le tatwīl court à 
+- [corps] Des altérations typographiques de la numérisation, sans effet sur le sens: une lettre intervertie au nom de ʿUmar b. ʿAbd al-ʿAzīz
+- [corps] N.d.T. — État de la source numérisée de ce dernier document: la fente liminaire de listes est vide — vingt-troisième fente vide du
+- [corps] Des altérations typographiques de la numérisation, sans effet sur le sens: la préposition « dār » imprimée avec un alef dédoublé à
+- [corps] Al-Bayhaqī porte la double année imprimée 458 puis 303 — la seconde étant l’année d’an-Nasāʾī, altération de numérisation ou dérap
+
+## tafsir-tanawi-2 — 245 action(s)
+- [annot] Citations coraniques restaurées d’après le corpus canonique : l’emplacement imprimé correspondant est vide dans la source numérisé
+- [annot] Citation coranique restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Citations coraniques partielles (v. 18) restaurées d’après le corpus canonique : les emplacements imprimés sont vides — perte OCR.
+- [annot] Citations coraniques (v. 19) restaurées d’après le corpus canonique : les emplacements imprimés sont vides — perte OCR.
+- [annot] Citation coranique (v. 20) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Citations coraniques partielles (v. 20) restaurées d’après le corpus canonique : les emplacements imprimés sont vides — perte OCR.
+- [annot] Citation coranique (v. 21) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Citations coraniques (v. 21 et parallèle al-Anʿām, 132) restaurées d’après le corpus canonique : les emplacements imprimés sont vi
+- [annot] Citation coranique (v. 22) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Expressions restituées du lexique de la leçon suivante (versets 23-25) : les emplacements imprimés sont vides — perte OCR.
+- [annot] Citation coranique (v. 24 de la leçon suivante) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR
+- [annot] Citations coraniques restaurées d’après le corpus canonique : l’emplacement imprimé correspondant est vide dans la source numérisé
+- [annot] Citation coranique (v. 23, début) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Citations coraniques partielles (v. 23) restaurées d’après le corpus canonique : les emplacements imprimés sont vides — perte OCR.
+- [annot] Citation coranique (v. 23, suite) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Citation coranique (v. 24, début) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Citations coraniques partielles (v. 24 et parallèle ash-Shuʿarāʾ) restaurées d’après le corpus canonique : les emplacements imprim
+- [annot] Citation coranique (v. 24, fin) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Citation coranique (v. 25, début) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Citation coranique (v. 25, fin) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Expressions restituées des versets canoniques 26-30 : la leçon suivante (versets 26-30) figure au manuel imprimé mais est absente 
+- [annot] Citation coranique (v. 29, de la leçon suivante) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OC
+- [annot] Citations coraniques restaurées d’après le corpus canonique : l’emplacement imprimé correspondant est vide dans la source numérisé
+- [annot] Citation coranique (v. 34, début) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Citation coranique partielle (v. 34) et mot « aḥsan » restaurés d’après le corpus canonique : les emplacements imprimés sont vides
+- [annot] Citations coraniques (v. 34 et an-Nisāʾ, 6) restaurées d’après le corpus canonique : les emplacements imprimés sont vides — perte 
+- [annot] Citations coraniques du hadith (al-Anʿām, 153 ; an-Nisāʾ, 10 ; al-Baqara (الْبَقَرَة), 220) restaurées d’après le corpus canonique
+- [annot] Citation coranique (v. 34, fin) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Mots et citations coraniques (v. 34) restaurés d’après le corpus canonique : les emplacements imprimés sont vides — perte OCR.
+- [annot] Citations coraniques (v. 35) restaurées d’après le corpus canonique : les emplacements imprimés sont vides — perte OCR.
+- [annot] Citations coraniques et mots (v. 35) restaurés d’après le corpus canonique : les emplacements imprimés sont vides — perte OCR.
+- [annot] Citation coranique (v. 36) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Citations coraniques et mots (v. 36) restaurés d’après le corpus canonique : les emplacements imprimés sont vides — perte OCR.
+- [annot] Le manuel imprime « ثالثا » une seconde fois — duplication OCR ; la numérotation logique est restituée.
+- [annot] Citations coraniques du dossier « le remplissement des engagements » (al-Māʾida, 1 ; an-Naḥl (النَّحْلُ), 91 ; ar-Raʾd, 20 ; al-Aḥ
+- [annot] Expressions restituées du lexique de la leçon suivante (versets 37-40) : les emplacements imprimés sont vides — perte OCR.
+- [annot] Citation coranique (v. 38, de la leçon suivante) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OC
+- [annot] Citations coraniques restaurées d’après le corpus canonique : l’emplacement imprimé correspondant est vide dans la source numérisé
+- [annot] Heading absent de la source numérisée — restitué selon la convention du corpus.
+- [annot] Citation coranique (v. 37) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Citation coranique (v. 37, fin) et mot « yamshī » restaurés d’après le corpus canonique : les emplacements imprimés sont vides — p
+- [annot] Citation coranique (v. 38) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Citations coraniques (v. 22 ; v. 38) restaurées d’après le corpus canonique : les emplacements imprimés sont vides — perte OCR. La
+- [annot] Citations coraniques (v. 36 ; v. 37 ; v. 38) et mot « dhālika » restaurés d’après le corpus canonique : les emplacements imprimés 
+- [annot] Mots de la discussion d’iʿrāb restaurés d’après le corpus canonique : les emplacements imprimés sont vides — perte OCR.
+- [annot] Citation coranique (v. 39, début) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Citation coranique (v. 39, fin) et mot « wa-lā tajʿal » restaurés d’après le corpus canonique : les emplacements imprimés sont vid
+- [annot] Citation coranique (v. 40) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Citation coranique (az-Zumar, 4) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; référence im
+- [annot] Citations coraniques (v. 22 et v. 39) de la citation d’Abū (أَبُو) Ḥayyān restaurées d’après le corpus canonique : les emplacement
+- [annot] Expressions restituées du lexique de la leçon suivante (versets 41-44) : les emplacements imprimés sont vides — perte OCR.
+- [annot] Citation coranique (v. 42, de la leçon suivante) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OC
+- [annot] Fin de l’interrogation d’ouverture : la source numérisée conserve après la seconde question un débris OCR (« آخر ؟ ») — non tradui
+- [annot] Citations coraniques restaurées d’après le corpus canonique : l’emplacement imprimé correspondant est vide dans la source numérisé
+- [annot] Citation coranique (v. 41) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Mot « fī » restauré d’après le texte dʿIbn ʿAṭiyya (« إن قوله ﴿في﴾ زائد ») : l’emplacement imprimé est vide — perte OCR.
+- [annot] Mot « li-yadhdhakkarū » restauré d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Mots « li-yadhdhakkarū » (pronom renvoyant aux interpellés du v. 40) et « wa-mā yazīduhum illā nufūran » (jumla en position de ḥāl
+- [annot] Citation coranique (v. 42) et mots « qul » et « ka-mā yaqūlūna » restaurés d’après le corpus canonique : les emplacements imprimés
+- [annot] Phrase « la-btaghaw ilā dhī l-ʿarshi sabīlā » restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Citation coranique (al-Muzzammil, 19 — parallèle du 1er taʾwīl) restaurée d’après le corpus canonique : l’emplacement imprimé est 
+- [annot] Citation coranique (al-Anbiyāʾ, 22 — parallèle du tamānuʿ) restaurée d’après le corpus canonique : l’emplacement imprimé est vide 
+- [annot] Citation coranique (v. 43) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR. Indexation sur le v
+- [annot] Citation coranique (v. 43) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Mots « subḥānahu », « wa-taʿālā », « ʿammā yaqūlūna », « ʿuluwwan kabīran » et citation de Nūḥ (نُوحٌ) 17 (span imprimé « [نوح: 17
+- [annot] Citations coraniques (v. 44, ouverture ; mots « wa-man fīhinna » ; « wa-in min shayʾin illā yusabbiḥu bi-ḥamdihi ») restaurées d’a
+- [annot] Citation coranique (Ṣād, 18 — preuve du premier avis) et mot « lā tafqahūna » restaurés d’après le corpus canonique : les emplacem
+- [annot] Mot « innahu kāna ḥalīman ghafrān » restauré d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Objet de la question « Que signifie » restitué : la phrase disputée du v. 42 — l’emplacement imprimé est vide, perte OCR.
+- [annot] Expressions restituées du lexique de la leçon suivante (versets 45-48) : les emplacements imprimés sont vides — perte OCR.
+- [annot] Citations coraniques (v. 45 et v. 46, de la leçon suivante) restaurées d’après le corpus canonique : les emplacements imprimés son
+- [annot] Citations coraniques restaurées d’après le corpus canonique : l’emplacement imprimé correspondant est vide dans la source numérisé
+- [annot] Citation coranique (v. 45) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Clause « wa-idhā qaraʿta l-Qurʾān » restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Mot « mastūran » restauré d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Citation coranique (v. 46) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Clause « wa-idhā dhakarta rabbaka fī l-Qurʾāni waḥdahu wa-wallaw ʿalā adbhārihim nufūran » restaurée d’après le corpus canonique :
+- [annot] Mot « nufūran » restauré d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Clause « wa-wallaw ʿalā adbhārihim nufūran » restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR. L
+- [annot] Citation coranique (v. 47, ouverture) et mots “ bi-hī ” et “ mā ” restaurés d’après le corpus canonique : les emplacements imprimé
+- [annot] Mot “ idh ” restauré d’après le texte dʿIbn ʿAṭiyya (“ والعامل في ﴿إذ﴾ الأولى وفي المعطوفة عليها ﴿يستمعون﴾ الأول ”) : l’emplacemen
+- [annot] Clause “ wa-idh hum najwā ” restaurée d’après le corpus canonique (deux occurrences) : les emplacements imprimés sont vides — pert
+- [annot] Mots “ masḥūran ” et citation “ en lui est une folie ” (al-Muʾminūn, 25) restaurés d’après le corpus canonique : les emplacements 
+- [annot] Citation coranique (v. 48) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Mots “ fa-lā yastaṭīʿūna sabīlā ” et citation de Isrāʾ 46 (span imprimé “ [الإسراء: 46] ”) restaurés d’après le corpus canonique :
+- [annot] Citation coranique (al-Aʿrāf, 179 — span imprimé “ [الأعراف: 179] ”) restaurée d’après le corpus canonique : l’emplacement imprimé
+- [annot] Expressions restituées du lexique de la leçon suivante (versets 49-55) : les emplacements imprimés sont vides — perte OCR.
+- [annot] Citation coranique (v. 53, de la leçon suivante) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OC
+- [annot] Citations coraniques restaurées d’après le corpus canonique : l’emplacement imprimé correspondant est vide dans la source numérisé
+- [annot] Citation coranique (v. 49) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Vedettes « rufātan » et « jadīdan » restaurées du lexique (têtes perdues — perte OCR) ; gloses conformes au texte dʿIbn ʿAṭiyya.
+- [annot] Citation coranique (v. 50) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Citation coranique (v. 51, ouverture) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Citation coranique (v. 51, milieu) et citation d’ar-Rūm (الرُّومُ) 27 (span imprimé « [الروم: 27] ») restaurées d’après le corpus 
+- [annot] Citation coranique (v. 51, fin) et mot « ʿasā » restaurés d’après le corpus canonique : les emplacements imprimés sont vides — per
+- [annot] Citation coranique (v. 52) et mots « yakūna » (×2), « ʿasā an yakūna qarīban » et « yadʿūkum » restaurés d’après le corpus canoniq
+- [annot] Mots « fa-tastajībūna » et « bi-ḥamdi rabbikum » (×3) restaurés d’après le corpus canonique et le texte dʿIbn ʿAṭiyya : les emplac
+- [annot] Citation coranique (al-Muʾminūn, 113-114 — span imprimé « [المؤمنون: 113-114] ») restaurée d’après le corpus canonique : l’emplace
+- [annot] Mots « wa-taẓunnūna in labithtum illā qalīlā » restaurés d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Citation coranique (v. 53) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Mot « yaqūlū » restauré d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; le différend Sībawayh/al-Akhfas
+- [annot] Mots « allatī hiya aḥsan » et « li-ʿibādī » (×2) restaurés d’après le corpus canonique et le texte dʿIbn ʿAṭiyya : les emplacement
+- [annot] Citations coraniques (an-Naḥl (النَّحْلُ), 125 et al-ʿAnkabūt, 46 — spans imprimés « [النحل: 125] » et « [العنكبوت: 46] ») restaur
+- [annot] Clause « inna l-shayṭāna yanzaghu baynahum » restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Clause « inna l-shayṭāna kāna li-l-insāni ʿaduwwan mubīnā » et citations d’al-Aʿrāf 16 et al-Ḥashr 16 (spans imprimés « [الأعراف: 
+- [annot] Citations coraniques (v. 54 complet ; mots « rabbukum aʾlamu bikum », « wa-mā arsalnāka ʾalayhim wakīlā » (×2) et « yarḥamkum ») r
+- [annot] Citations coraniques (v. 55 complet ; mots « bi-man fī s-samāwāti wa-l-arḍi », « aʾlamu » (×2), « wa-la-qad faḍḍalnā baʿḍa l-nabiy
+- [annot] Citation coranique (Sabāʾ, 24) restituée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; identification
+- [annot] Citation coranique (v. 52 — objet de la troisième question) restaurée d’après le corpus canonique : l’emplacement imprimé est vide
+- [annot] Citations coraniques (Āl ʿImrān, 159 ; Ṭā-Hā, 43-44 ; al-Anʿām, 108 ; an-Naḥl (النَّحْلُ), 125) restaurées d’après le corpus canon
+- [annot] Expressions restituées du lexique de la leçon suivante (versets 56-60) : les emplacements imprimés sont vides — perte OCR.
+- [annot] Citation coranique (v. 57, de la leçon suivante) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OC
+- [annot] Citations coraniques restaurées d’après le corpus canonique : l’emplacement imprimé correspondant est vide dans la source numérisé
+- [annot] Citation coranique (v. 56) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Mot « yadʿūna » restauré d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; citation d’Abū (أَبُو) Ḥayyān 
+- [annot] Mots « ulāʿika », « yabtaghūna » (×2), « yadʿūna » (×2) et « al-wasīla » restaurés d’après le corpus canonique : les emplacements 
+- [annot] Mots « ayyuhum », « aqrabu », « ulāʿika lladhīna yadʿūna », « yadʿūna » et « yabtaghūna » restaurés d’après le corpus canonique : 
+- [annot] Mots « min », « muhlikūhā », « muʿadhdhibūhā », « fī l-kitābi » et « masṭūran » restaurés d’après le corpus canonique : les emplac
+- [annot] Citation coranique (v. 59, première partie) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; l
+- [annot] Citations coraniques (v. 59, seconde partie ; mots « mubṣiratan », « fa-ẓalamū bihā ») et extrait d’al-Isrāʾ 12 (span imprimé « [ا
+- [annot] Citation coranique (v. 59, fin) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Citations coraniques (v. 60, ouverture ×2 et milieu) restaurées d’après le corpus canonique : les emplacements imprimés sont vides
+- [annot] Mots « al-malʿūna », « fī l-Qurʾāni » et coordination de « wa-l-shajarata l-malʿūnata fī l-Qurʾāni » sur « al-ruʾyā » restaurés d’
+- [annot] Citation coranique (v. 60, fin) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Citation coranique (v. 57 — objet de la deuxième question, la divergence des pronoms) restaurée d’après le corpus canonique : l’em
+- [annot] Citation coranique (al-Anfāl (الْأَنْفَال), 23 — span imprimé « [الأنفال: 23] ») restaurée d’après le corpus canonique : l’emplace
+- [annot] Expressions restituées du lexique de la leçon suivante (versets 61-65) : les emplacements imprimés sont vides — perte OCR.
+- [annot] Citation coranique (v. 64, de la leçon suivante) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OC
+- [annot] Citations coraniques restaurées d’après le corpus canonique : l’emplacement imprimé correspondant est vide dans la source numérisé
+- [annot] Citation coranique (v. 61) et mots « idh », « illā Iblīs », « a-asjudū », « ṭīnā », « khalqtū » restaurés d’après le corpus canoni
+- [annot] Citation coranique (v. 62, ouverture) et mots “ araytak(a) ” (×2), “ hādhā ”, “ alladhī ”, “ karramta ”, “ arayta ” restaurés d’ap
+- [annot] Citation coranique (v. 62, fin) et mot “ la-aḥtankanna ” restaurés d’après le corpus canonique : les emplacements imprimés sont vi
+- [annot] Citation coranique (v. 63) et mots “ idhhab ”, “ man tabiʿak(a) ”, “ jazāʾan ”, “ mawfūran ” restaurés d’après le corpus canonique
+- [annot] Citation coranique (v. 64) et mots “ istafziz ”, “ bi-ṣawtik(a) ”, “ wa-ajlib ”, “ bi-khaylik(a) wa-rajilik(a) ” restaurés d’après
+- [annot] Mots “ wa-shārikhum fī l-amwāli ”, “ wa-l-awlād ”, “ waʿidhum ” et clause “ wa-mā yaʿiduhumu l-shayṭānu illā ghurūrā ” restaurés d
+- [annot] Citation coranique (v. 65) et mots « ʿibādī », « al-sulṭān », « wa-kafā bi-rabbika wakīlā », avec les spans imprimés « [الإسراء: 6
+- [annot] Mot « idhhab » (objet de la troisième question) restauré d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Vedettes « araytaka hādhā lladhī karramta ’alayy(a) », « a-asjudū li-man khalaqtū ṭīnā », « araytaka » et « arayt(a) » restaurées 
+- [annot] Expressions restituées du lexique de la leçon suivante (versets 66-69) : les emplacements imprimés sont vides — perte OCR.
+- [annot] Vocable « al-insān (الْإِنْسَانُ) » et citation coranique (v. 67, fin — de la leçon suivante) restaurés d’après le corpus canoniqu
+- [annot] Citations coraniques restaurées d’après le corpus canonique : l’emplacement imprimé correspondant est vide dans la source numérisé
+- [annot] Citation coranique (v. 66) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Mots « yuzjī », « al-baḥr », « li-tabtaghū min faḍlih » et citation d’an-Nūr (النُّورُ) 43 (span imprimé « [النور: 42] ») restauré
+- [annot] Citation coranique (v. 67, ouverture) et mots « al-ḍurr », « ḍalla » restaurés d’après le corpus canonique : les emplacements impr
+- [annot] Citation coranique (v. 67, fin) et mots « aʿraḍtum », « al-insān (الْإِنْسَانُ) », « kafūrā » restaurés d’après le corpus canoniqu
+- [annot] Citation coranique (v. 68) et mots « a-fa-amintum », « yakhsifa », « al-ḥāṣib », « al-wakīl » restaurés d’après le corpus canoniqu
+- [annot] Mots « yakhsifa », « yursila », « yughrikum » et lecture « tughrikum » restitués d’après le corpus canonique et le texte dʿIbn ʿAṭ
+- [annot] Citation coranique (v. 69) et mots « am », « al-qāṣif », « tāratan », « bi-mā kafartum », « al-tabīʿ » restaurés d’après le corpus
+- [annot] Vocable « al-insān (الْإِنْسَانُ) » (objet de la troisième question) restauré d’après le corpus canonique : l’emplacement imprimé 
+- [annot] Citations coraniques (Fuṣṣilat 50 — réf. imprimée « فصلت الآية 50 » ; Ibrāhīm (إِبْرَاهِيمُ) 7 — span imprimé « [إبراهيم: 7] ») et
+- [annot] Expressions restituées du lexique de la leçon suivante (versets 70-72) : les emplacements imprimés sont vides — perte OCR.
+- [annot] Citation coranique (v. 71, de la leçon suivante) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OC
+- [annot] Citations coraniques restaurées d’après le corpus canonique : l’emplacement imprimé correspondant est vide dans la source numérisé
+- [annot] Citation coranique (v. 70) et mot « karramnā » restaurés d’après le corpus canonique : les emplacements imprimés sont vides — pert
+- [annot] Clause « wa-ḥamalnāhum fī l-barri wa-l-baḥr » restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Clause « wa-razaqnāhum min aṭ-ṭayyibāt » restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Clause « wa-faḍḍalnāhum ʿalā kathīrin mimman khalaqnā tafḍīlā » restaurée d’après le corpus canonique : l’emplacement imprimé est 
+- [annot] Citation coranique (an-Nisāʾ, 172 — span imprimé « [النساء: 171] ») restaurée d’après le corpus canonique : l’emplacement imprimé 
+- [annot] Citation coranique (v. 71) et mots « yawma », « wa-lā yuẓlamūna », « wa-faḍḍalnāhum », « fa-man ūtiya kitābahū bi-yamīnih », « wa-
+- [annot] Mots « kulla unāsin », « bi-imāmihim » (×2), « nadʿū » et « al-imām » restaurés d’après le corpus canonique : les emplacements imp
+- [annot] Clauses « fa-man ūtiya kitābahū bi-yamīnih », « yaqraʾūna kitābahum », « fatīlā » et citations d’al-Isrāʾ 23 et an-Nisāʾ 40 (spans
+- [annot] Citations coraniques (v. 72 ; v. 70 requoté) et mot « wa-laqad karramnā banī Ādama » restaurés d’après le corpus canonique : les e
+- [annot] Mots « aʿmā » (les lectures de l’imāla), « wa-aḍalla sabīlā » restaurés d’après le corpus canonique : les emplacements imprimés so
+- [annot] Expressions restituées du lexique de la leçon suivante (versets 73-77) : les emplacements imprimés sont vides — perte OCR.
+- [annot] Vocable « minhā » et citation coranique (v. 76 — de la leçon suivante) restaurés d’après le corpus canonique : les emplacements im
+- [annot] Citations coraniques restaurées d’après le corpus canonique : l’emplacement imprimé correspondant est vide dans la source numérisé
+- [annot] Citation coranique (v. 73) et mots « inna », « li-yaftinūnak(a) », « kādū » restaurés d’après le corpus canonique : les emplacemen
+- [annot] Citations d’al-Zajjāj et dʿIbn Isḥāq (إِسْحَاقُ) intactes. Citation coranique (al-Qalam (الْقَلَمُ), 9 — span imprimé « [القلم: 9]
+- [annot] Clause « ʿan alladhī awḥaynā ilayk(a) » restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Citations coraniques (v. 74 ; Hūd (هُودٌ), 80 — span imprimé « [هود: 80] ») et mots « lawlā », « thabbatnāk(a) », « la-qadta », « 
+- [annot] Citation coranique (v. 75) et clause « ḍiʿfa l-ḥayāti wa-ḍiʿfa l-mamāt » (le ṭibāq) restaurées d’après le corpus canonique : les e
+- [annot] Citation coranique (v. 76) et mot « minhā » restaurés d’après le corpus canonique : les emplacements imprimés sont vides — perte O
+- [annot] Mots « minhā », « min al-arḍ » et citation d’al-Māʾida 33 (span imprimé « [المائدة: 35] ») restaurés d’après le corpus canonique :
+- [annot] Citations coraniques (v. 77) et mots « sunna », « qalīlā » restaurés d’après le corpus canonique : les emplacements imprimés sont 
+- [annot] Mot « lawlā » (objet de la deuxième question — l’empêchement pour existence) restauré d’après le corpus canonique : l’emplacement 
+- [annot] Expressions restituées du lexique de la leçon suivante (versets 78-80) : les emplacements imprimés sont vides — perte OCR.
+- [annot] Vocable « dulūk » et citation coranique (v. 78 — de la leçon suivante) restaurés d’après le corpus canonique : les emplacements im
+- [annot] Citations coraniques restaurées d’après le corpus canonique : l’emplacement imprimé correspondant est vide dans la source numérisé
+- [annot] Citation coranique (v. 78) et mots « al-ṣalāta », « li-dulūki l-shams » (×2), « ghasaqi l-layl », « qurʾāna l-fajr » restaurés d’a
+- [annot] Mots « dulūk al-shams », « ghasaq al-layl », « qurʾān al-fajr » (deuxième lecture) restaurés d’après le corpus canonique : les emp
+- [annot] Clauses « wa-qurʾāna l-fajr » (×2) et « inna qurʾāna l-fajri kāna mashūdā » restaurées d’après le corpus canonique : les emplaceme
+- [annot] Citation coranique (v. 79) et mots « min », « bi-hī », « fa-tahajjad » et citation d’al-Wāqiʿa 65 (span imprimé « [الواقعة: 68] »)
+- [annot] Clause « nāfilatan lak(a) » et citation « aqimi l-ṣalāta » (v. 78 — le parallèle de l’interpellation au Prophète visant lui et sa 
+- [annot] Clauses « ʿasā an yabʿathak(a) rabbuk(a) maqāman maḥmūdā », « ʿasā », « maqāman » et hadiths (« أنا سيد ولد آدم », « المقام المحمو
+- [annot] Citation coranique (v. 80) et mots « ṣidq », « wa-jʿal lī min ladunk(a) sulṭānan naṣīrā » restaurés d’après le corpus canonique : 
+- [annot] Citation coranique (v. 81) et mots « jāʾa l-ḥaqqu wa-zahaqa l-bāṭil », « kāna zahūqā » restaurés d’après le corpus canonique : les
+- [annot] Expressions restituées du lexique de la leçon suivante (versets 82-85) : les emplacements imprimés sont vides — perte OCR.
+- [annot] Citation coranique (v. 82 — de la leçon suivante) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte O
+- [annot] Citations coraniques restaurées d’après le corpus canonique : l’emplacement imprimé correspondant est vide dans la source numérisé
+- [annot] Citation coranique (v. 82) et mots « min al-Qurʾān », « min » (×2) restaurés d’après le corpus canonique : les emplacements imprim
+- [annot] Mot « raḥmatan » restauré d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; l’emprunt de la guérison véri
+- [annot] Citation coranique (v. 82, fin) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; citation d’al
+- [annot] Citation coranique (v. 83) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Mots « aʿraḍ(a) » et « naʿā bi-jānibihi » restaurés d’après le corpus canonique : les emplacements imprimés sont vides — perte OCR
+- [annot] Clause « wa-idhā massahu l-sharru kāna yaʾūsā » restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR
+- [annot] Citations coraniques (v. 84 ; v. 84, fin) et mots « qul », « shākilatahi » restaurés d’après le corpus canonique : les emplacement
+- [annot] Citations coraniques (v. 84 requoté — span imprimé « [الإسراء: 84] » ; v. 85) et mot « yasʾalūnak(a) » restaurés d’après le corpus
+- [annot] Mots « min amri rabbī » (×2), « wa-mā ūtū », « wa-mā ūtītum », « quli l-rūḥu min amri rabbī » (requoté) restaurés d’après le corpu
+- [annot] Citation coranique (v. 83 — le p vide + le span imprimé « [الإسراء 83] ») restaurée d’après le corpus canonique : l’emplacement im
+- [annot] Expressions restituées du lexique de la leçon suivante (versets 86-89) : les emplacements imprimés sont vides — perte OCR.
+- [annot] Citations coraniques (v. 86-87 — de la leçon suivante) restaurées d’après le corpus canonique : l’emplacement imprimé est vide — p
+- [annot] Citations coraniques restaurées d’après le corpus canonique : l’emplacement imprimé correspondant est vide dans la source numérisé
+- [annot] Citation coranique (v. 86) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; le commentaire qui
+- [annot] Citation « illā raḥmatan min rabbik(a) » restaurée d’après le texte dʿIbn ʿAṭiyya (« وقوله ﴿إلا رحمة﴾ استثناء منقطع ») : l’emplace
+- [annot] Citation « inna faḍlaka kāna ʿalayka kabīrā » restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ;
+- [annot] Citation coranique (v. 88) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Citations « la-in », « lā yaʾtūna bi-mithlihi », « wa-law kāna baʿḍuhum li-baʿḍin ẓahīrā », « al-ẓahīr » et « wa-in taẓāharā ʿalay
+- [annot] Citation « ḥattā zurtumu l-maqābira » restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la réfé
+- [annot] Citation « in kuntum fī rayb » restaurée d’après le texte dʿIbn ʿAṭiyya (« بل قال ﴿إن كنتم في ريب﴾ ») : l’emplacement imprimé est 
+- [annot] Citation coranique (v. 89) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR.
+- [annot] Citation « wa-ttakhdhū min maqāmi Ibrāhīma muṣallan » restaurée d’après le corpus canonique : l’emplacement imprimé est vide — per
+- [annot] Mots « fa-abā », « yabā », « kufūran », « abā » restaurés d’après le texte dʿIbn ʿAṭiyya (« وقوله ﴿فأبى﴾… و﴿كفوراً﴾ مصدر كالخروج »
+- [annot] Citation coranique (v. 88 — objet du commentaire d’al-Rāzī) restaurée d’après le corpus canonique : l’emplacement imprimé est vide
+- [annot] Vedettes restituées du lexique de la leçon suivante (versets 90-93) : les emplacements imprimés sont vides — perte OCR.
+- [annot] Citation coranique (v. 90) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la question prépar
+- [annot] Citations coraniques restaurées d’après le corpus canonique : l’emplacement imprimé correspondant est vide dans la source numérisé
+- [annot] Gloses imprimées intactes ; vedettes restituées du vocabulaire des versets (les emplacements imprimés sont vides — perte OCR) ; en
+- [annot] Citations « tufajjira » et « fanfajarat » restaurées d’après le texte dʿIbn ʿAṭiyya et le corpus canonique : les emplacements impr
+- [annot] Citations « fa-tufajjira », « wa-ghallaqati l-abwāba » et « khilālahā » restaurées d’après le texte dʿIbn ʿAṭiyya et le corpus can
+- [annot] Citations « kamā zaʿamta » et « in nachaʾ nakhkuf bihimu l-arḍa… » restaurées d’après le texte dʿIbn ʿAṭiyya et le corpus canoniqu
+- [annot] Citation « qabīlā » restaurée d’après le texte dʿIbn ʿAṭiyya : l’emplacement imprimé est vide — perte OCR.
+- [annot] Citation « ḥattā idhā akhadhati l-arḍu zukhrufahā » restaurée d’après le texte dʿIbn ʿAṭiyya et le corpus canonique : l’emplacemen
+- [annot] Citations « tarqā » et « fī l-samāʾi » restaurées d’après le texte dʿIbn ʿAṭiyya : les emplacements imprimés sont vides — perte OC
+- [annot] Citation « qul subḥāna rabbī hal kuntu illā basharan rasūlā » restaurée d’après le texte dʿIbn ʿAṭiyya : l’emplacement imprimé est
+- [annot] Citations « subḥāna rabbī » et « aw taʾtiya bi-llāhi wa-l-malāʾikati qabīlā » restaurées du verset : les emplacements imprimés son
+- [annot] Vedettes restituées du vocabulaire des versets 94-98 (gloses reconstituées d’après le lexique et le commentaire dʿIbn ʿAṭiyya) : l
+- [annot] Citation (v. 97) restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; l’élision du yāʾ de al-muhta
+- [annot] Citations coraniques restaurées d’après le corpus canonique : l’emplacement imprimé correspondant est vide dans la source numérisé
+- [annot] Gloses imprimées intactes ; vedettes restituées du vocabulaire des versets (les emplacements imprimés sont vides — perte OCR) ; en
+- [annot] Citation coranique (v. 99) et « a-wa-lam yaraw » restaurées d’après le corpus canonique : les emplacements imprimés sont vides — p
+- [annot] Citations « qādirun ʿalā an yakhluqa mithlahum » et « wa-in tatawallaw yastabdil qawman ghayrakum » restaurées d’après le corpus c
+- [annot] Citations restaurées d’après le corpus canonique : les emplacements imprimés sont vides — perte OCR ; le manuel imprime « al-Aḥqāf
+- [annot] Citation « wa-jaʿala lahum ajalan lā rayba fīhi » restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte O
+- [annot] Citation « fa-abā » restaurée d’après le texte dʿIbn ʿAṭiyya (« وقوله ﴿فأبى﴾ عبارة عن تكسبهم وجنوحهم ») : l’emplacement imprimé es
+- [annot] Citation coranique (v. 100) et « law », « antum » restaurées d’après le corpus canonique et le texte dʿIbn ʿAṭiyya : les emplaceme
+- [annot] Vedettes « al-raḥma » et « al-infāq » restaurées d’après le texte dʿIbn ʿAṭiyya (« و“الرحمة” في هذه الآية… و﴿الإنفاق﴾ المعروف ذهاب
+- [annot] Citation « qatūran » restaurée d’après le texte dʿIbn ʿAṭiyya (l’édition en ligne porte « فتورا » en ce lieu — coquille : le verse
+- [annot] Hadith d’Abū (أَبُو) Hurayra intact (le « ʿanhu » de raḍiya llāhu ʿanhu élidé par l’OCR — rendu normalement) ; réf. imprimée confo
+- [annot] Citation « wa-huwa lladhī yabdaʾu l-khalqa thumma yuʾīduhu wa-huwa ahwanu ʿalayhi » restaurée d’après le corpus canonique : l’empl
+- [annot] Vedettes restituées du vocabulaire des versets 101-104 (gloses reconstituées d’après le lexique) : les emplacements imprimés sont 
+- [annot] Le tampon de date de la page source (« lundi 19 août 2019 ») est un artefact du site d’extraction — non rendu.
+- [annot] En-tête « al-Qurṭubī » restitué : le nom s’était fondu dans le paragraphe par perte OCR (« القرطبيأبو عبد الله… »).
+- [annot] Le tampon de date de la page source (« lundi 19 août 2019 ») est un artefact du site d’extraction — non rendu.
+- [annot] Titre de l’entrée restitué : l’entrée imprimée commence à « برواية ورش » — le titre est perdu (perte OCR).
+- [annot] Titre en en-tête restitué : l’entrée s’était fondue dans l’entrée « al-Aʿlām (لَام) » par perte OCR.
+
+## tafsir-tanawi-3 — 4 action(s)
+- [corps] Certains l’ont mise à l’accusatif en mode interprétatif, sur le modèle de Sa parole « combien mauvaise est la couche » (sourate al
+- [corps] Le qāḍī Abū Muḥammad dit: en Syrie, d’après ce que j’ai entendu de nombreuses personnes, il y avait une caverne où se trouvaient d
+- [corps] « Les arā’ik » est le pluriel de « arīka »: la couche dans l’enclos (al-mijāl).
+- [corps] قال تعالى: ۞**[فَرَأَيْتُهُمْ يُبْحَثُونَ مِنْهَا مَقْتُرِبِينَ رَأْعَقَالَ ۞]** الخطاب للنبي ﷺ. أي: قل يا محمد للكافرين على جهة ا
+
+## tajwid-2es — 52 action(s)
+- [corps] N.d.T. — (1) Cette leçon ouvre le chapitre de la hamza du Naẓm ad-Durar al-lawāmiʾ dʿIbn Barrī (m. 730 H); le mathn et son comment
+- [corps] GARDÉ (non sécable) : N.d.T. — (1) Cette leçon suit, pas à pas, le chapitre de la hamza redoublée en un mot du commentaire d’al-Marg
+- [annot] schéma reproduit en image dans le manuel, non transcrit dans la source numérique — restitué ci-dessous en tableau d’après le texte
+- [annot] schéma reproduit en image dans le manuel, non transcrit dans la source numérique — restitué ci-dessous en tableau d’après le texte
+- [corps] GARDÉ (non sécable) : N.d.T. — (1) Cette leçon suit, pas à pas, la section de l’insertion du commentaire d’al-Marghanī (scandé d’Ale
+- [annot] schéma reproduit en image dans le manuel, non transcrit dans la source numérique — restitué ci-dessous en tableau d’après le texte
+- [corps] GARDÉ (non sécable) : N.d.T. — (1) Cette leçon suit, pas à pas, la section de l’élision des deux ouvertes en deux mots du commentair
+- [corps] GARDÉ (non sécable) : N.d.T. — (1) Cette leçon suit, pas à pas, la section des deux brisées en deux mots du commentaire d’al-Marghan
+- [corps] (5) Images différées (habous.gov.ma toujours en erreur 503): l’exemple « du nombre » du premier axe (candidats: al-Baqara (الْبَقَ
+- [corps] GARDÉ (non sécable) : La leçon suivante (18015): les deux hamzas brisées en deux mots selon Qālūn — il atténue la première et réalis
+- [annot] passage reproduit en image dans le manuel : la graphie du lieu en la transmission de Qālūn — non restituible en l’état de la sourc
+- [annot] forme de lecture reproduite en image dans le manuel : non restituible en l’état de la source numérique (l’OCR l’a amputée) — voir 
+- [corps] Images différées: le verset du tamhīd (تَمْهِيد) (candidat les Poètes 187 — point 5); l’exemple du troisième axe (candidat de prem
+- [annot] schéma reproduit en image dans le manuel, non transcrit dans la source numérique — restitué ci-dessous en tableau d’après le texte
+- [annot] schéma reproduit en image dans le manuel, non transcrit dans la source numérique — restitué ci-dessous en tableau d’après le texte
+- [annot] schéma reproduit en image dans le manuel, non transcrit dans la source numérique — restitué ci-dessous en tableau d’après le texte
+- [annot] schéma reproduit en image dans le manuel, non transcrit dans la source numérique — restitué ci-dessous en tableau d’après le texte
+- [annot] schéma reproduit en image dans le manuel, non transcrit dans la source numérique — restitué en les tableaux du troisième axe ; voi
+- [corps] (6) Images différées: les cinq exemples du premier axe, amputés de l’OCR, sont restaurés par les puces en verset — les cinq exempl
+- [annot] schéma reproduit en image dans le manuel, non transcrit dans la source numérique — restitué ci-dessous en tableau d’après le texte
+- [annot] schéma reproduit en image dans le manuel, non transcrit dans la source numérique — restitué ci-dessous en tableau d’après le texte
+- [corps] La sourate de Jonas compte donc trois lieux — les deux al-ʾāna et ʾa-llāhu ʾadhina lakum; la phrase de la source scolaire, amputée
+- [corps] L’OCR du commentaire est en outre corrompu pour le quatrième verbe (lu « a-ṣalfa »): la lecture est ʾa-ṣṭafā, le lieu aṣ-Ṣāffāt 37
+- [corps] (6) Les deux versets de l’application et leurs mots interrogés, amputés de l’OCR, sont restaurés par les puces en verset: candidat
+- [annot] table reproduite en image dans le manuel, non transcrite dans la source numérique — restituée ci-dessous en tableau d’après la lis
+- [annot] verset reproduit en image dans le manuel : « …Et ceux qui ont mécru ont dit : “Quand nous serons poussière, nous et nos pères, ser
+- [corps] La table de la source scolaire, amputée par l’OCR, est restituée d’après cette liste; le commentaire imprime en marge de ses notes
+- [corps] (7) Les images différées: le second verset de l’application est identifié avec certitude (les Fourmis 27: 67 — voir (4)); le premi
+- [annot] tableau reproduit en image dans le manuel, non transcrit dans la source numérique — restitué ci-dessous en cadre de travail d’aprè
+- [corps] (2) Les quatre versets de la deuxième activité, amputés de l’OCR, sont restaurés par les puces en verset, en candidats de premier 
+- [corps] (3) Le tableau de la méditation, amputé de l’OCR, est restitué en cadre de travail: ses colonnes — le lieu, l’espèce de la rencont
+- [annot] schéma reproduit en image dans le manuel, non transcrit dans la source numérique — restitué ci-dessous en tableau d’après le texte
+- [annot] schéma reproduit en image dans le manuel, non transcrit dans la source numérique — restitué ci-dessous en tableau d’après le texte
+- [annot] schéma reproduit en image dans le manuel, non transcrit dans la source numérique — restitué ci-dessous en tableau d’après la liste
+- [corps] (3) Les sept mots de l’ʾīwāʾ sont ceux de la liste imprimée du commentaire — « al-maʾwā, maʾwāhu, maʾwāhum, maʾwākum, fa-ʾawū, tuʾ
+- [corps] (6) Les deux versets de l’application, amputés de l’OCR, restaurés par les puces en verset: candidats de premier ordre les Croyant
+- [annot] schéma reproduit en image dans le manuel, non transcrit dans la source numérique — restitué ci-dessous en tableau d’après le texte
+- [annot] schéma reproduit en image dans le manuel, non transcrit dans la source numérique — restitué ci-dessous en tableau d’après la leçon
+- [corps] (5) L’exemple de la leçon, man āmana, est imprimé en la source scolaire avec sa lecture warshienne mana-āmana; le verset d’applica
+- [corps] (2) Les deux citations de la section d’application sont perdues dans le scan du manuel: le texte du verset est reproduit en image,
+- [corps] Le premier passage — lu « selon la face du transfert, en la transmission de Warsh, puis selon Qālūn » — contient par nécessité le 
+- [corps] (3) Les deux citations de la section d’application sont perdues dans le scan; le second exercice — lire « selon la lecture de l’im
+- [corps] (5) L’objectif 2 et la seconde question du tamhīd (تَمْهِيد) portent, dans le manuel, sur « les faces établies »: l’OCR y laisse u
+- [corps] N.d.T. — (1) Cette leçon suit le chapitre du commentaire « le chapitre de la manifestation et de l’assimilation »: le chapitre tra
+- [corps] (4) Le verset de la section d’application, où le dāl (دَال) de « qad » est devant le ḍād (ضَاد), est perdu au scan: les six lieux 
+- [corps] (4) Le verset de la section d’application, où le tāʾ du féminin est devant le ẓāʾ, est perdu au scan: il n’est au Coran que trois 
+- [corps] (4) Les deux versets de la section d’application sont perdus au scan: le premier doit porter le lām (لَام) de « hal » devant le tā
+- [corps] (4) Les deux versets de la section d’application sont perdus au scan: sans exercice énoncé qui les déterminât, nous les laissons e
+- [corps] Le troisième des quatre est tombé au scan (lacune de deux points): ses deux notes (al-Aḥqāf (الْأَحْقَافُ) 46: 31 « yaghfir lakum 
+- [corps] (4) Le verset de l’application est perdu au scan: l’énoncé (« appliquer les deux règles à chaque tanwīn, et donner à la nasalisati
+- [corps] (3) Deux slots de la table restituée — le tanwīn devant le dhāl (ذَال) et le tanwīn devant le ṭāʾ — n’ont point d’exemple au texte
+- [corps] (3) Les versets d’exercice ne sont pas identifiés avec certitude: l’énoncé demande les manifestations, le transfert du tanwīn deva
+
+## tajwid-3es — 88 action(s)
+- [corps] Le texte officiel du manuel étant indisponible (portail habous hors service), les vers du poème sont consignés depuis la copie arc
+- [corps] Le texte officiel du manuel étant indisponible (portail habous hors service), les vers du poème sont consignés depuis la copie arc
+- [corps] Le texte officiel du manuel étant indisponible (portail habous hors service), les vers du poème sont consignés depuis la copie arc
+- [corps] Le texte officiel du manuel étant indisponible (portail habous hors service), les vers du poème sont consignés depuis la copie arc
+- [annot] قراءة OCR غير مؤكدة
+- [annot] قراءة OCR غير مؤكدة
+- [annot] قراءة OCR غير مؤكدة
+- [corps] Le texte officiel du manuel étant indisponible (portail habous hors service), les vers du poème sont consignés depuis la copie arc
+- [corps] Réserve de consignation: les bays sont balisés OCR et le recroisement au commentaire al-Nujūm aṭ-Ṭawāliʿ reste à faire.
+- [corps] Bays balisés OCR: recroisement au commentaire à faire.
+- [annot] قراءة OCR غير مؤكدة
+- [annot] قراءة OCR غير مؤكدة
+- [annot] قراءة OCR غير مؤكدة
+- [corps] Le texte officiel du manuel étant indisponible (portail habous hors service), les vers du poème sont consignés depuis la copie arc
+- [corps] Réserve de consignation: le verbatim des bays est fragile à l’OCR et la doctrine nominative se vérifie au commentaire (pp. ~102-10
+- [corps] Bays balisés OCR: recroisement au commentaire à faire.
+- [annot] قراءة OCR غير مؤكدة
+- [annot] قراءة OCR غير مؤكدة
+- [corps] Le texte officiel du manuel étant indisponible (portail habous hors service), les vers du poème sont consignés depuis la copie arc
+- [annot] قراءة OCR غير مؤكدة، الورد الثاني فُقد في المسح
+- [corps] Le texte officiel du manuel étant indisponible (portail habous hors service), les vers du poème sont consignés depuis la copie arc
+- [corps] Réserve: le bay du maqṣūr est perdu à l’OCR — verbatim à lever au commentaire.
+- [annot] قراءة OCR غير مؤكدة
+- [annot] قراءة OCR غير مؤكدة
+- [annot] قراءة OCR غير مؤكدة
+- [annot] قراءة OCR غير مؤكدة
+- [corps] Le texte officiel du manuel étant indisponible (portail habous hors service), les vers du poème sont consignés depuis la copie arc
+- [annot] قراءة OCR غير مؤكدة
+- [annot] قراءة OCR غير مؤكدة
+- [corps] Le texte officiel du manuel étant indisponible (portail habous hors service), les vers du poème sont consignés depuis la copie arc
+- [corps] Les hémistiches exacts de ce volet restent fragiles à l’OCR et la doctrine générale (épaississement avant ou après mustaʿlā quiesc
+- [corps] Les hémistiches exacts de ce volet restent balisés OCR.
+- [annot] قراءة OCR غير مؤكدة
+- [annot] قراءة OCR غير مؤكدة
+- [corps] Le texte officiel du manuel étant indisponible (portail habous hors service), les vers du poème sont consignés depuis la copie arc
+- [annot] قراءة OCR غير مؤكدة
+- [annot] segment OCR
+- [corps] Le texte officiel du manuel étant indisponible (portail habous hors service), les vers du poème sont consignés depuis la copie arc
+- [corps] Clôture du chapitre: à l’arrêt, la règle se referme sur une exécution bornée (maḥṣūra) que le poème compare au dossier de az-Zar —
+- [corps] Le texte officiel du manuel étant indisponible (portail habous hors service), les vers du poème sont consignés depuis la copie arc
+- [annot] قراءة OCR غير مؤكدة
+- [annot] قراءة OCR غير مؤكدة، والورد غير مأمون
+- [corps] Le texte officiel du manuel étant indisponible (portail habous hors service), les vers du poème sont consignés depuis la copie arc
+- [corps] Réserve: le second bay est fragile à l’OCR, recroisement au commentaire à faire.
+- [corps] Le dossier de la lām après voyellée reste disputé et balisé OCR.
+- [annot] قراءة OCR غير مؤكدة، الورد الثاني فُقد
+- [corps] Le texte officiel du manuel étant indisponible (portail habous hors service), les vers du poème sont consignés depuis la copie arc
+- [corps] Réserve: le second bay est perdu à l’OCR, verbatim à lever au commentaire.
+- [annot] قراءة OCR غير مؤكدة
+- [annot] قراءة OCR غير مؤكدة
+- [corps] Le texte officiel du manuel étant indisponible (portail habous hors service), les vers du poème sont consignés depuis la copie arc
+- [annot] قراءة OCR غير مؤكدة
+- [corps] Le texte officiel du manuel étant indisponible (portail habous hors service), les vers du poème sont consignés depuis la copie arc
+- [corps] Réserve: le premier bay est fragile à l’OCR (deux leçons du md IA-4 se superposaient ici; la consignation est réattribuée aux titr
+- [annot] قراءة OCR غير مؤكدة
+- [annot] قراءة OCR غير مؤكدة
+- [annot] قراءة OCR غير مؤكدة
+- [annot] قراءة OCR غير مؤكدة
+- [corps] Le texte officiel du manuel étant indisponible (portail habous hors service), les vers du poème sont consignés depuis la copie arc
+- [corps] Réserve: les bays sont balisés OCR et le recroisement au commentaire reste à faire.
+- [annot] قراءة OCR غير مؤكدة
+- [annot] قراءة OCR غير مؤكدة
+- [annot] قراءة OCR غير مؤكدة
+- [corps] Le texte officiel du manuel étant indisponible (portail habous hors service), les vers du poème sont consignés depuis la copie arc
+- [corps] Réserve: les bays sont balisés OCR et le recroisement au commentaire al-Nujūm aṭ-Ṭawāliʿ (pp. ~122-125) reste à faire.
+- [annot] قراءة OCR غير مؤكدة
+- [annot] قراءة OCR غير مؤكدة
+- [corps] Le texte officiel du manuel étant indisponible (portail habous hors service), les vers du poème sont consignés depuis la copie arc
+- [annot] قراءة OCR غير مؤكدة
+- [annot] قراءة OCR غير مؤكدة
+- [annot] قراءة OCR غير مؤكدة
+- [corps] Le texte officiel du manuel étant indisponible (portail habous hors service), les vers du poème sont consignés depuis la copie arc
+- [corps] Réserve: la liste nominale exacte des mots est balisée bay par bay; le recroisement du commentaire (pp. ~125-128) est indispensabl
+- [annot] قراءة OCR غير مؤكدة
+- [annot] قراءة OCR غير مؤكدة
+- [corps] Le texte officiel du manuel étant indisponible (portail habous hors service), les vers du poème sont consignés depuis la copie arc
+- [annot] قراءة OCR غير مؤكدة
+- [annot] قراءة OCR غير مؤكدة
+- [corps] Le texte officiel du manuel étant indisponible (portail habous hors service), les vers du poème sont consignés depuis la copie arc
+- [corps] Réserve: les bays sont balisés OCR, recroisement au commentaire à faire.
+- [annot] قراءة OCR غير مؤكدة
+- [annot] قراءة OCR غير مؤكدة
+- [annot] قراءة OCR غير مؤكدة
+- [corps] Le texte officiel du manuel étant indisponible (portail habous hors service), les vers du poème sont consignés depuis la copie arc
+- [corps] Le texte officiel du manuel étant indisponible (portail habous hors service), les vers du poème sont consignés depuis la copie arc
+- [corps] Le texte officiel du manuel étant indisponible (portail habous hors service), les vers du poème sont consignés depuis la copie arc
+- [corps] [A REMPLACER: la bibliographie officielle complète des fascicules ministériels — à recopier à la disponibilité du document officie
+- [corps] 1) Ibn Barrī al-Ḥalabī (m. 802 H./1399), le poème (ẓarfa) al-Durar al-lawāmiʿ fī uṣūl qirāʾat Nāfiʿ: le matn principal du livre, e
+
+## tajwid-5ep — 43 action(s)
+- [corps] « &nbsp;laṭīfun khabīrun&nbsp; », tanwīn) sont restitués sans ambiguïté&nbsp;; la restauration du premier attend la remise en serv
+- [annot] verset reproduit en image dans le manuel&nbsp; : « &nbsp;et quiconque Dieu égare n’a point, après Lui, de protecteur — et tu verra
+- [corps] Le second, vérifié verbatim, ne porte au texte de contrôle aucune jonction de la mīm (مِيم) quiescente devant le bāʾ: la référence
+- [annot] Le Ṣaḥīḥ d’al-Bukhārī, livre des mérites du Coran, chapitre de l’allongement de la récitation, hadith n° 4759 — les mots de la bas
+- [annot] Fatḥ al-Bārī, 9/91 — les mots entre crochets, perdus au scan, restaurés du contexte — voir N.d.T.
+- [corps] (4) Le hadith de Qatāda est imprimé avec sa référence (al-Bukhārī, livre des mérites du Coran, chapitre de l’allongement de la réc
+- [corps] (5) Le propos dʿIbn Ḥajar (Fatḥ al-Bārī 9/91) traduit avec ses lacunes restaurées du contexte (le lām (لَام) avant le hāʾ de la Ja
+- [corps] (2) « &nbsp;fa-Warsh min ṭarīq al-Azraq&nbsp; » à l’OCR = « &nbsp;fa-ʿan Warsh min ṭarīq al-Azraq&nbsp; » (« &nbsp;quant à Warsh, 
+- [corps] (6) Le hadith, imprimé avec sa référence (Ibn Mājah 1339 — numérotation variable), est rendu entier&nbsp;; ses formes « &nbsp;sami
+- [annot] restauré
+- [annot] restauré
+- [annot] restauré
+- [corps] (5) Mots perdus au scan, restaurés des formes imprimées et du contrôle&nbsp;: « &nbsp;abramū&nbsp; »;
+- [corps] (6) Le hadith est imprimé entier, avec sa référence (al-Bukhārī, livre de l’exégèse, chapitre du verset, hadith 4582 — numérotatio
+- [corps] « &nbsp;marḍiyyā&nbsp;&nbsp; », Maryam 55, porte le même aloi à l’arrêt sur lui)&nbsp;&nbsp;; les candidats parallèles notés en do
+- [annot] versets reproduits en images dans le manuel — perdues à l’extraction du site source, sans références imprimées qui permettraient d
+- [corps] GARDÉ (non sécable) : (9) La date de publication imprimée au document&nbsp;: leçon mise en ligne au site du programme&nbsp;; aucun d
+- [annot] versets reproduits en images dans le manuel — perdus à l’extraction du site source, sans références imprimées qui permettraient de
+- [annot] exercice reproduit en images dans le manuel — perdu à l’extraction du site source&nbsp; ; voir N.d.T.
+- [annot] versets reproduits en images dans le manuel — perdus à l’extraction du site source, sans références imprimées qui permettraient de
+- [annot] versets reproduits en images dans le manuel — perdus à l’extraction du site source, sans références imprimées qui permettraient de
+- [annot] texte reproduit en image dans le manuel — perdu à l’extraction du site source&nbsp; ; voir N.d.T.
+- [annot] les mots d’exception étaient des images au manuel — perdus à l’extraction du site source&nbsp; ; la doctrine imprimée&nbsp; : il e
+- [annot] tableau reproduit en image dans le manuel — perdu à l’extraction du site source&nbsp; ; voir N.d.T.
+- [annot] versets reproduits en images dans le manuel — perdus à l’extraction du site source, sans références imprimées qui permettraient de
+- [annot] versets reproduits en images dans le manuel — perdus à l’extraction du site source, sans références imprimées qui permettraient de
+- [annot] tableau reproduit en images dans le manuel — perdu à l’extraction du site source&nbsp; ; voir N.d.T.
+- [annot] les mots d’exemple du manuel étaient des images — perdus à l’extraction du site source&nbsp; ; l’exemple du lourd est rétabli de l
+- [annot] versets reproduits en images dans le manuel — perdus à l’extraction du site source, sans références imprimées qui permettraient de
+- [annot] ouvertures reproduites en images dans le manuel — perdues à l’extraction du site source&nbsp; ; voir N.d.T.
+- [annot] versets reproduits en images dans le manuel — perdus à l’extraction du site source, sans références imprimées qui permettraient de
+- [corps] (6) La captation présente une fusion d’OCR au dernier item (« &nbsp;min bimiqdāri&nbsp; »): le mot d’appui manque — l’exemple impr
+- [annot] versets reproduits en images dans le manuel — perdus à l’extraction du site source, sans références imprimées qui permettraient de
+- [annot] schéma reproduit en images dans le manuel — perdu à l’extraction du site source&nbsp; ; il porte les traits du lecteur habile du C
+- [annot] tableau reproduit en images dans le manuel — perdu à l’extraction du site source&nbsp; ; voir N.d.T.
+- [annot] tableau reproduit en images dans le manuel — perdu à l’extraction du site source&nbsp; ; voir N.d.T.
+- [annot] la Mère du Coran — la sourate (1) : 1-7 — restituée du cache coranique, rasm vérifié verbatim&nbsp; ; voir N.d.T.
+- [corps] (4) La Mère du Coran (la sourate (1): 1-7) est restituée du cache coranique du corpus — rasm uthmani vérifié verbatim, verset par 
+- [annot] versets reproduits en images dans le manuel — perdus à l’extraction du site source, sans références imprimées qui permettraient de
+- [annot] mots d’exemple reproduits en images dans le manuel — perdus à l’extraction du site source&nbsp; ; voir N.d.T.
+- [annot] versets reproduits en images dans le manuel — perdus à l’extraction du site source, sans références imprimées qui permettraient de
+- [annot] la sourate (51) : 43-49 — restitués du cache coranique, rasm vérifié verbatim&nbsp; ; le passage porte les lieux de l’allongement 
+- [corps] (5) Les versets de l’écoute préparatoire (la sourate (51): 43-49): référence imprimée au manuel — restitués du cache coranique du 
+
+## taqtit-tanawi-1 — 188 action(s)
+- [corps] Le tableau d’exercice que le bilan demande de recopier arrive lui aussi absent du document: le manuel imprimé le porte, la source 
+- [corps] La première demande à l’élève la comparaison que la source a perdue — les paragraphes vides de l’analyse reparaissent ici comme ex
+- [corps] La demande est claire — et le tableau quʾil faut contempler arrive absent du document: après la consigne, la source ne garde qu’un
+- [corps] Trois chemins, et le cours en a déjà marché trois: la citation ne raconte pas une histoire ancienne, elle décrit ce que l’élève a 
+- [corps] Deux fentes formelles en deux leçons, deux āyāt perdues par la numérisation et restituées par le voisinage: la mécanique du livre 
+- [corps] L’exercice ne donne aucun corrigé, et le déroulé est porté ici pour la garde du traducteur, la règle du tableau suffisant à l’élèv
+- [dd-Position] réécrit : pages 1 à 5
+- [corps] Le second constat donne les burūj par le grand charkh du naẓim: trois par faṣl, « comme il est montré dans le tableau » — le renvo
+- [corps] C’est le second renvoi de la leçon au même tableau perdu — le bilan demandait de le recopier et de le relier, l’istitmār demande d
+- [dd-Position] réécrit : pages 1 à 5
+- [corps] Le livre ne déroule pas l’écart d’un jour entre les deux corrections: la garde du traducteur note seulement que l’année des fellah
+- [corps] Le seize de A est celui que la première règle donnait en prose; le dix-neuf de B est la réponse tombée de l’exercice B — le docume
+- [corps] La question ne dit pas de quoi est fait le tableau — les lignes et les colonnes que la numérisation n’a pas gardées devaient porte
+- [dd-Position] réécrit : pages 1 à 5
+- [dd:Arjūza source] SUPPRIMÉ (contaminé)
+- [dd-Position] réécrit : pages 1 à 5
+- [corps] Sur le déroulé de la garde à l’ancre du bilan — garde du traducteur.
+- [dd-Position] réécrit : pages 1 à 5
+- [corps] Quatre de ces valeurs, le livre les confirmera de sa propre main dans les exemples travaillés de la seconde branche; les huit autr
+- [corps] Et le fuh du quatrième bayt — la syllabe de rime qui ferme « yulyaza, gushtajin, chutanbarw » — reste sans glose: le charkh passe 
+- [corps] La glose du qāʾid porte en son corps la fracture de la copie: « parce quʾil conduit yanāyir et l’amène. lui. » — la phrase brisée 
+- [corps] Le livre compte ici trois tables annoncées pour trois emplacements vides: l’analyse parle de tables que la copie ne porte pas, et 
+- [corps] La table absente de la page est présente au vers: la garde en donne la dérivation aux notes, lettre par lettre, valeur par valeur 
+- [corps] La pédagogie de la fente a sa logique: la machine difficile se laisse à l’exercice, la machine simple se montre à l’exemple; et la
+- [corps] Quant au fuh du quatrième bayt — la syllabe de rime qui ferme « yulyaza, gushtajin, chutanbarw » et porte avec yunyih la rime en -
+- [corps] Sur les lettres des mois — la dérivation de la garde du traducteur.
+- [corps] Les huit autres, la garde les dérive de l’arithmétique des semaines de l’année solaire: en l’année commune, il s’écoule de l’ancre
+- [corps] Le cinquième bayt porte: « leur total: adad, zabah, zajaw, ḥadaw » — quatre mots, et la garde les vérifie lettre à lettre: adad = 
+- [corps] GARDÉ (non sécable) : Majmūʾuhā — « leur total » — est la seule glose que le vers donne de ses propres sommes: le livre commande de 
+- [corps] La baseline, elle, corrompt la phrase: elle rend l’excès « de l’année arabe par rapport à l’année arabe » — l’année ʿajmiyya de la
+- [corps] Sur le déroulé de la garde — les deux exemples et l’ancre du bilan.
+- [corps] La baseline rend « par ses points » et laisse le geste muet; la garde lit le compte aux traits de la valeur — la lettre vaut, la m
+- [corps] Le poème écrit le mois sans ses alif brefs — yannayr au matn —, la prose l’écrit avec — yanāyir: les deux rasm coexistent dans le 
+- [corps] Et la glose du qāʾid porte en son corps la micro-fente de la copie: « parce quʾil conduit yanāyir et l’amène. lui. » — la source b
+- [dd-Position] réécrit : pages 1 à 5
+- [corps] Puis le livre ouvre son folklore: deux phrases-souvenirs — un homme qui a vaincu et conclu par le pèlerinage, un repenti qui avoue
+- [corps] Sur le déroulé de la garde — les conversions vérifiées.
+- [corps] Les deux sont portées telles quelles, sans correction: la garde vérifie, ne réécrit pas — et le livre lui-même a posé la hiérarchi
+- [dd-Position] réécrit : pages 1 à 5
+- [corps] La garde ne reconstruit pas ce que la copie a perdu: la commande est portée telle quelle, le tableau reste à sa fente, et l’élève 
+- [corps] La matière de la table, le cours la donne ailleurs: les jours importants de l’année ʿajmiyya sont l’inventaire de la leçon sept, l
+- [corps] Sur le déroulé de la garde — ḥarakat al-iqbāl et l’iʿtidāl rabīʾī.
+- [corps] Sur le déroulé de la garde — la règle des sept cents à 1441 h.
+- [dd-Position] réécrit : pages 1 à 5, 7 à 12
+- [corps] La question du milieu, la répartition, est celle dont la réponse visuelle, le tableau de la page 102, ne survit pas à la numérisat
+- [corps] La rubrique annonce la répartition — et son paragraphe arrive vide: le tableau de la page 102, celui qui devait mettre les sept ma
+- [corps] Le vide est porté à sa place en chacun, la consigne au-dessus; la garde du traducteur marche les deux comptes aux notes — les déro
+- [corps] La quatrième commande, elle, est la seule dont la matière survive: une date, 29 gusht falaḥī, et la règle pour la tenir — la garde
+- [corps] Le paragraphe liminaire de l’exploitation arrive vide lui aussi — le vide porté à sa place —, et la consigne qui suit s’y rattache
+- [corps] Le livre donne l’entrée du rabīʾ — 15 fabrāyir — et la garde tient les trois autres du compte: chaque faṣl porte sept manāzil à tr
+- [corps] La quatrième commande du bilan est la seule dont la matière survive — la garde la déroule.
+- [corps] Le tableau de la répartition des manāzil sur les faṣl — annoncé à la rubrique trois, contemplé au bilan, recopié à l’exploitation 
+- [corps] La quatorzième grande fente du cours frappe la table de la répartition — la rubrique trois de la première partie arrive vide, le p
+- [dd-Position] réécrit : pages 1 à 5, 7 à 12
+- [corps] GARDÉ (non sécable) : Comment extraire le degré du Soleil dans son burj? » — les trois questions du préambule dessinent les deux par
+- [corps] La rubrique annonce les divisions — et son paragraphe arrive vide: la définition des partages des burūj, celle qui devait nommer l
+- [corps] « C’est cela qui est consigné dans le tableau précédent. » — le tableau annoncé, invoqué une seconde fois ici — et il n’est pas da
+- [corps] Mais la garde ne reconstruit pas la table — les deux chaînes sont portées par le document même, le croisement complet, la colonne 
+- [corps] Les deux exemples d’application arrivent avec leur énoncé et sans leur calcul: le premier paragraphe est strictement vide, le seco
+- [corps] Les énoncés sont conservés tels quels, et la garde déroule les deux machines à leur place, en note — le 8 mars, où le bord du burj
+- [corps] La troisième donne trois dates de l’année falaḥī — deux de l’automne, une du printemps — qui couvrent, sans le dire, les trois cas
+- [corps] L’exercice survit à son objet, comme le bilan de la leçon précédente survivait à sa table: l’élève est appelé à recopier une carte
+- [corps] Les trois dates du bilan couvrent les trois branches de la règle, la garde le vérifie.
+- [corps] La table que la leçon promet quatre fois ne survit pas à la numérisation: la rubrique 2 l’annonce sous son titre — « la table des 
+- [corps] Le document donne néanmoins les deux chaînes que la table devait croiser — les douze lettres en ordre avec leurs valeurs, les douz
+- [dd:Arjūza source] SUPPRIMÉ (contaminé)
+- [dd-Position] réécrit : pages 1 à 5, 7 à 12
+- [corps] La table demandée — « on peut clarifier cela par le tableau qui suit » — arrive à un paragraphe vide: la seizième grande fente du 
+- [corps] Le troisième objectif — « que je perçoive les āyāt d’Allāh (اللَّه) dans ce qu’Il a créé de manāzil » — est le seul du cours qui o
+- [corps] Les deux versets ne sont pas dans le document — la garde les porte ici comme l’horizon que l’objectif ouvre, vérifiés au cache, no
+- [corps] Le document porte ses vides en série: le mīm (مِيم) isolé du rasm avant la date de l’exemple — une lettre seule, réduite, que la g
+- [corps] Les deux figures de la règle, elles, ont leur texte: le livre les décrit sans les dessiner, et la garde porte la description.
+- [dd-Position] réécrit : pages 1 à 5, 7 à 12
+- [corps] Mais le croisement — quelle manzila vers quel faṣl, quelle station au nord, laquelle au sud — reste l’autorité pleine de la table:
+- [corps] Les trois consignes dessinent le champ de la leçon du burj de la Lune: les trois vocables d’abord — yulfā, yansalib, iqṭaʿā —, les
+- [corps] La matière, le cours la possède ailleurs: les vingt-huit noms sont aux leçons de la manzila du Soleil et de la Lune, donnés en ord
+- [corps] La présentation demandée reste le travail de l’élève — le livre commande la recherche, il ne la fait pas; la garde porte la comman
+- [corps] Le texte cité ne calcule pas et la garde a marché le sien: vingt-huit manāzil, et l’horizon qui coupe le cercle des stations — qua
+- [corps] Et la garde ne devine pas les informations perdues: les vérifications possibles restent derrière la fente avec la table qui les po
+- [corps] Les vocables restent à leur rasm translittéré et leur sens attend la leçon qui les porte — la garde ne les traduit pas par avance:
+- [dd:Arjūza source] SUPPRIMÉ (contaminé)
+- [dd-Position] réécrit : pages 1 à 5, 7 à 12, 14 à 16
+- [corps] La répartition elle-même, annoncée par les deux points qui ferment le paragraphe — ordonnées sur les douze burūj et réparties comm
+- [corps] Deux des trois vocables portaient la promesse de l’iʾdād de la leçon d’exploitation — yulfā, yansalib, iqṭaʿā, la garde avait véri
+- [corps] La liste n’est pas dans le document; la garde la porte ici comme l’horizon que la consigne ouvre, non comme le texte de la leçon —
+- [corps] L’identification de ce second auteur est celle du livre lui-même: le répertoire des sources du cours — le dernier document du tabl
+- [corps] « les maisons » et « positions » pour les manāzil — le terme que la garde tient depuis la leçon de la manzila du Soleil;
+- [corps] « systèmes » pour le naẓm — le poème rendu système, la garde tenant le naẓm depuis la première leçon du poème; et « Al-Muqinʿ », «
+- [corps] Le verset n’est pas dans le document; la garde le porte ici comme l’horizon que la thèse ouvre, vérifié au cache du Qorʾān, non co
+- [dd-Position] réécrit : pages 1 à 5, 7 à 12, 14 à 16
+- [corps] Le troisième bayt arrive réduit: les points du rasm couvrent son premier hémistiche, et « maʿa sabʿatin li-l-ʿaṣr » subsiste seul 
+- [corps] Et le charkh de chiffrer lui-même: deux pieds, non un quart — la tension des deux voix portée comme le livre la porte: le quart de
+- [corps] Les deux horloges disent la même année: l’ombre du zawāl qui s’effondre de yanāyir au solstice — les six premiers mois, tous en dé
+- [corps] Les confirmations de la prose restent les seules cases que le document rend: le milieu de yanāyir à huit pieds, le vingtième à sep
+- [corps] Le ʿallāma Ṣāliḥ al-Ilghī a mentionné dans sa hāchiya sur al-Malṭaʿ, p. 133, que dans (Kifāyat dhawī l-albāb), le charkh de la « J
+- [corps] Et la règle finale ouvre le second instrument du métier: le ẓill inversé — le mankūs — par le produit de la qāma par elle-même, se
+- [corps] La première ouvre le compte: les indications numériques des quatre mots du naẓm — le compte jummal que la leçon des lettres des no
+- [corps] La troisième marche la règle complète sur trois dates — l’une dans la pente descendante, deux dans la pente montante —, le ẓill du
+- [corps] Le texte d’exploitation ouvre la qāma — l’unité mère de toute la leçon — en ses trois systèmes de division: le doigt, dont la prop
+- [corps] La comparaison que la rubrique demande — le doigt et la qāma, la qāma et le chibr, la qāma et le pied — est l’exercice même des pr
+- [corps] Et la boucle se referme d’elle-même: les trois tâches que cette feuille redemande sont celles-là mêmes que la leçon vient d’accomp
+- [corps] Les deux horloges du livre s’accordent sur ses deux exemples: huit au milieu de yanāyir aux deux comptes — la division exacte et l
+- [corps] L’ordre des dix lettres que la prose ne nomme pas suit le principe énoncé (« et ainsi de suite jusqu’à la fin ») et l’ordre du bay
+- [corps] La hāchiya d’al-Ilghī les juge « plus proches de la vérification » que les lettres dʿIbn Ḥabīb; le jugement est porté comme le liv
+- [corps] Le troisième énonce la proportion du pied comme « un dixième, une moitié et trois dixièmes », dont la somme fait neuf dixièmes — l
+- [corps] Le verset n’est pas dans le document; la garde le porte ici comme l’horizon que la leçon ouvre, vérifié au cache du Qorʾān, non co
+- [dd-Position] réécrit : pages 1 à 5, 7 à 12, 14 à 16
+- [corps] Les quatre codes du bayt restent les seules cases que le document rend: huit pour le maghrib et le milieu du ciel, dix pour lʿichā
+- [corps] Al-manẓila al-mutawassiṭa est rendue « la manzila moyenne » — la culminante du milieu du ciel (wasaṭ as-samāʾ) —, le GT la rendant
+- [corps] « mémorisez-le comme un imam » pour « iḥfaẓhu imāman » — l’adverbe « en réserve, désormais » lu comme l’imam de la prière, la gard
+- [corps] La garde note la structure du diviseur sans la re-étalonner: quarante-deux est sept fois six — les sept pieds de la qāma du bayt d
+- [corps] Et le code (ḥayy) du saḥūr porte les deux mêmes lettres que le dernier mot des lettres du ẓill de la leçon d’avant — le ḥāʾ huit d
+- [corps] C’est la vingt-et-unième grande fente du cours, après les dix-neuf précédentes et la table des lettres du ẓill; les quatre codes d
+- [corps] Le livre tire lui-même la conclusion: « sept manāzil levées en six heures — qui est la moitié du jour » — six fois sept sixièmes, 
+- [corps] GARDÉ (non sécable) : Abū (أَبُو) Maqriʾ, « qu’Allāh (اللَّه) lui fasse miséricorde », est nommé sans présentation, et la garde n’aj
+- [corps] Le verset n’est pas dans le document; la garde le porte ici comme l’horizon que la leçon ouvre, vérifié au cache du Qorʾān, non co
+- [dd-Position] réécrit : pages 1 à 5, 7 à 12, 14 à 16
+- [corps] Les codes sont trois lettres consécutives de l’ordre abjad — jīm (جِيم) trois, dāl (دَال) quatre, hā cinq — et elles numérotent tr
+- [corps] Le livre donne lui-même les deux noms — an-niẓām ach-chamsī, le système solaire, et al-majmūʾa ach-chamsiyya, le groupe solaire —,
+- [corps] Ce que la table aurait rendu: les cases — les noms, les diamètres, les densités, les lunes — la garde ne les invente pas; la règle
+- [corps] La distinction rejoint le verset que l’exploitation devait porter et que le rasm a perdu: la Lune faite nūr — lumière reçue —, le 
+- [corps] La garde ne les reconstruit pas: la citation vide garde son autorité, et l’horizon se porte en N.d.T. — les deux versets consécuti
+- [corps] La coïncidence est notée sans être imposée: les deux versets de Nūḥ (نُوحٌ) portent exactement les deux axes de la pièce, la super
+- [corps] Le livre porte deux termes et la garde les rend tous les deux: an-niẓām ach-chamsī — le système solaire — et al-majmūʾa ach-chamsi
+- [corps] Le rasm cite « Allāh (اللَّه) — exalté et glorifié soit-Il — a dit: » et ne rend rien; les exercices suivants appellent « les deux
+- [corps] L’horizon se porte ici comme aux leçons précédentes (Yūnus (يُونُسَ) 10:5 à la leçon du burj, al-Furqān (الْفُرْقَانُ) 25:45-46 à 
+- [corps] La leçon ne le commente pas: elle le pose dans la définition, et le commentaire de la garde le note — le cours ancien mesurait le 
+- [corps] Quand l’analyse dira les corps « captivés dans le champ de gravitation » tournant « d’une rotation permanente », c’est le même fal
+- [dd-Position] réécrit : pages 1 à 5, 7 à 12, 14 à 16
+- [corps] Le nom de l’auteur est porté avec son apparat — le nom, la miséricorde, la référence au titre et à la page —, et la garde translit
+- [corps] Et à 45 degrés, les deux échelles se rencontrent: le mabsūṭ y tient 12 degrés de la sienne, le mankūs 60 de la sienne — la même ég
+- [corps] Voici la quatrième pause fentée à son tour, et la garde tient la règle sans la plier: ce que la table aurait porté — les échelles 
+- [corps] La matière, le cours la possède ailleurs: les définitions, les échelles et les règles du ẓill sont aux leçons du bouquet — mais le
+- [corps] Le poète qui a porté vingt-deux leçons de machines se signe ici en son nom — “ je l’ai nommé ” —, et le bayt donne le titre comple
+- [corps] GARDÉ (non sécable) : Chīm: chīn trois cents, mīm (مِيم) quarante — trois cent quarante, l’année de l’Hégire que le millième porté p
+- [corps] La première consigne de la troisième activité demande de convertir “ ce qui est souligné ” en nombres — et le rasm ne porte aucune
+- [corps] Le soulignement de l’imprimé a vécu au papier — la numérisation n’a pas suivi l’encre, comme elle n’a pas suivi les tables: la fen
+- [corps] Le quatrième bayt porte les deux mots du chronogramme: chīm — chīn 300, mīm (مِيم) 40 = 340 — l’année de l’Hégire que le millième 
+- [corps] Le troisième bayt donne le titre complet du matn — “ al-Muqniʿ fī ʿilmi abī (أَبِي) miqraʾ ” —: la garde rend le titre au rasm, le
+- [dd] Document enseigné ici: la pièce de recherche qui ouvre l’appareil final du cours — les activités de recherche et l’apprentissage a
+- [dd-Position] réécrit : pages 1 à 5, 7 à 12, 14 à 16
+- [corps] La troisième porte la finalité, et elle est double: le tafakkur — la contemplation qui pense — sur la création des cieux et de la 
+- [corps] Ce que le sujet aurait pu porter — ce qu’est une galaxie, ce que la Voie lactée montre du ciel de l’élève, la place du Soleil dans
+- [corps] La garde tient la règle sans la plier: le plan reste l’autorité pleine de la page perdue, et l’élève du cours — lui — le tiendrait
+- [corps] Ce que les rubriques elles-mêmes autorisent, la garde le note comme le squelette rendu: la pièce dessine la marche de tout projet 
+- [corps] Les étapes perdues auraient donné le calendrier du projet: quand choisir les sources, quand rédiger, quand présenter le dossier à 
+- [corps] La garde ne reconstruit pas: les trois vides gardent leurs autorités, et l’objectif deuxième — développer les compétences de reche
+- [corps] L’écho coranique de l’objectif — vérifié au cache du Qorʾān.
+- [corps] L’objectif troisième tisse la langue du Coran dans sa commande: « que je contemple la création des cieux et de la terre » — l’écho
+- [corps] La plus petite pièce du cours (725 caractères au rasm) reçoit de la garde l’appareil au ratio le plus haut de la série — et l’inve
+- [corps] La pièce tient tout entière dans ce qu’elle commande, non dans ce qu’elle montre: trois commandes et trois vides, la méthode nommé
+- [dd-Position] réécrit : pages 1 à 5, 7 à 12, 14 à 16
+- [corps] Le glossaire est la seule pièce du livre que la garde pourrait remplir sans quitter le cours: chaque terme y a sa leçon, chaque dé
+- [corps] Et c’est précisément la pièce que la garde ne remplit pas: la règle ne se plie pas, le vide garde son autorité, et la raison est c
+- [corps] La garde lit le vocabulaire DU cours — les notes qui suivent le disent terme à terme — mais elle ne le substitue pas AU cours: les
+- [corps] GARDÉ (non sécable) : Yūnus (يُونُسَ) 10:5, vérifié verbatim au cache du Qorʾān: « huwa alladhī jaʿala ch-chamsa ḍiyāʾan wa-l-qamara
+- [corps] Le cours se clôt en outillant: la méthode d’abord — le sujet, le plan, les étapes, toutes trois fentées —, le vocabulaire ensuite 
+- [corps] La garde ne reconstruit pas: les quatre vides gardent leur autorité pleine, et rien ne vient dans la page à la place du lexique — 
+- [corps] L’écho coranique — vérifié au cache du Qorʾān.
+- [corps] Quatre versets, tous vérifiés verbatim au cache: Yūnus (يُونُسَ) 10:5 — « huwa alladhī jaʿala ch-chamsa ḍiyāʾan wa-l-qamara nūran 
+- [corps] Chaque terme garde sa leçon, chaque définition sa page: la garde les lit DU cours, dans l’ordre où le livre les a portés, et ne le
+- [corps] Le descripteur porte « at-taʾyīm » pour « at-taʿlīm » — le lām (لَام) de l’enseignement perdu dans l’encre ou la lecture —: la piè
+- [corps] La pièce au deuxième plus petit rasm du cours (385 caractères, après les 725 de la recherche) reçoit de la garde l’appareil au rat
+- [corps] La pièce tient tout entière dans ce qu’elle nomme, non dans ce qu’elle montre: un titre qui promet une langue, quatre vides qui la
+- [dd-Position] réécrit : pages 1 à 5, 7 à 12, 14 à 16
+- [corps] L’index des aʾlām (لَام) est, comme le glossaire avant lui, une pièce que la garde pourrait remplir sans quitter le cours: les hom
+- [corps] Cinq noms, cinq leçons — et précisément la page que la garde ne remplit pas: la règle ne se plie pas, le vide garde son autorité, 
+- [corps] La garde lit les aʾlām (لَام) DU cours — la note qui suit les dit un à un, chacun à sa leçon — et ne les réécrit pas DANS la page:
+- [corps] Le Coran commande de demander aux hommes de la science — an-Naḥl (النَّحْلُ) 16:43, vérifié verbatim au cache du Qorʾān: « wa-mā a
+- [corps] Deux pièces d’outillage consécutives arrivées évidées, la troisième à venir: l’outillage final du livre étant aussi ce que la numé
+- [corps] Quant au titre de la machine, il avait tranché l’homographe au drapeau: al-aʾlām (لَام), les hommes éminents, lus « drapeaux » — l
+- [corps] L’écho coranique — vérifié au cache du Qorʾān.
+- [corps] Quatre versets, tous vérifiés verbatim au cache, en deux registres: an-Naḥl (النَّحْلُ) 16:43 — « wa-mā arsalnā min qablika illā r
+- [corps] Cinq noms, chacun gardant sa leçon: la garde les lit DU cours, dans l’ordre où le livre les a nommés, et ne les réécrit pas DANS l
+- [corps] Le cours s’ouvrait par des lettres — les jummal — et se ferme par son outillage évidé: la méthode, les mots, les hommes partis à l
+- [corps] La pièce à la plus petite source du cours (360 caractères au rasm, descendant sous les 385 du glossaire et les 725 de la recherche
+- [corps] La pièce tient tout entière dans ce qu’elle nomme, non dans ce qu’elle montre: un titre qui promet des hommes, cinq vides qui les 
+- [dd-Position] réécrit : pages 1 à 5, 7 à 12, 14 à 16
+- [corps] Ici, après le descripteur, vient une liste: quatorze entrées, nommées une à une, du premier livre de la série au dernier — l’appar
+- [corps] Quatorze entrées, et la garde les rend toutes, une à une, dans l’ordre du rasm, sans addition ni correction de nom — la première p
+- [corps] La garde ne remplissait pas les pages perdues parce que le livre ne les portait plus — composer la liste là, aurait écrit un AUTRE
+- [corps] Les maṣādir, les sources d’eau, d’abord: az-Zumar 39:21, vérifiée verbatim au cache du Qorʾān — « a-lam tara anna llāha anzala min
+- [corps] « à Al-Tay’im Al-Atiq » — le lām (لَام) perdu pour la troisième pièce consécutive, la machine tombant dans la même faute que le ra
+- [corps] La numérisation aura tout pris au livre: les tables, les images, l’encre, la méthode, la langue, les hommes — et lui aura laissé s
+- [corps] L’élève du tawqīt ferme le livre en sachant où tout a été appris — et le rasm, lui, referme la page sur un silence: le dernier élé
+- [corps] Pour la première fois de l’appareil final, la garde rend la pièce tout entière — et la différence n’est pas dans la règle mais dan
+- [corps] L’écho coranique vérifié au cache. az-Zumar 39:21 — les yanābīʾ, les sources d’eau que l’eau du ciel se fraie dans la terre, porta
+- [corps] La règle du premier au dernier tour ne change pas: le rasm est l’autorité, et ce quʾil ne porte pas reste vide — le livre des temp
+
+## taqtit-tanawi-2 — 220 action(s)
+- [annot] L’imprimé titre la branche des tables « الأَنْسَابِ اللُّوْغَارِيْتِمِيَّةِ » — particularité orthographique de l’ouvrage pour le 
+- [dd-Position] réécrit : pages p. 219, p. 10, p. 19
+- [dd-Position] réécrit : pages p. 219, 19 à 25, pp. 12
+- [corps] L’imprimé introduit le bayt ainsi: قال العلائمة محمد العلمي -رحمه الله:- — « Dit l’éminent (العلائمة) Muḥammad al-ʿIlmī — que Dieu
+- [corps] « الجَذْر: عَدَدٌ إذا ضُرِبَ بمِثْلِهِ أعْطَى ذلك العَدَدْ، كَالجَذْرِ التَّرْبِيعِي لِلتِّسْعَةِ هو الثَّلَاثَةْ » — « La racine 
+- [dd-Position] réécrit : pages p. 219, 26 à 36, pp. 19
+- [corps] L’imprimé introduit le bayt ainsi: قال العلائمة محمد العلمي -رحمه الله:- — « Dit l’éminent (العلائمة) Muḥammad al-ʿIlmī — que Dieu
+- [corps] Les nombres de cette page ne dépassent pas trois rangs — l’imprimé porte لا تنقدي الثلاثة, graphie conservée sans restauration —; 
+- [corps] « Je cherche dans le logarithme et je remplis le tableau suivant avec ce qui lui convient, après l’avoir recopié dans mon cahier »
+- [dd-Position] réécrit : pages p. 219, 37 à 45, pp. 26
+- [corps] Le matn de la leçon compte quatre vers de la manẓūma: l’imprimé introduit le bloc ainsi: قال العلائمة محمد العلمي -رحمه الله:- — «
+- [corps] GARDÉ (non sécable) : Et ménage son remède au traitement dans la seconde, si [le surplus] ne s’est pas emparé de lui. » Deux graphie
+- [dd:Manẓūma source] SUPPRIMÉ (contaminé)
+- [dd-Position] réécrit : pages p. 219, 46 à 54, pp. 37
+- [annot] mots consignés tels qu’imprimés
+- [annot] consigné
+- [annot] consigné
+- [annot] doigts, consigné
+- [annot] consigné
+- [annot] consigné
+- [annot] وإِنْ فَئِي فَتَّشْرِيجِ, consigné
+- [annot] consigné
+- [annot] consigné tel qu’imprimé
+- [annot] consigné
+- [annot] consigné tel qu’imprimé
+- [annot] impression fine — consigné avec réserve
+- [annot] consigné tel qu’imprimé
+- [annot] consigné tel qu’imprimé, sens “ six ” tranché par la suite du texte
+- [dd-Position] réécrit : pages p. 219, 55 à 65, pp. 55
+- [corps] Que je connaisse l’ombre directe et l’ombre inversée — la graphie calligraphique du scan rend le sīn de المَبْسُوط à peine distinc
+- [corps] Les étiquettes de la figure, consignées du zoom 600 dpi et du rendu 200 dpi avec réserve sur l’impression fine du centre: قَطْر ال
+- [corps] a — On extrait l’ombre décimale suivante, directe, pour le qaws de 60°: la table de l’imprimé juxtapose les étapes de travail et l
+- [annot] réserve de consignation : la forme وَهَنِيَّةً est lexicalement opaque au scan, lection possible هَنِيَّةً « saine, bénéfique », j
+- [annot] réserve de consignation : lection naturelle أُميِّز, « que je distingue », rendue ici par ce sens sans altérer la consigne
+- [annot] consigné tel qu’imprimé, réserve de consignation documentée ci-dessous
+- [annot] consigné tel qu’imprimé, lection possible مدارِكهم, “ leurs capacités d’entendement ”
+- [annot] consigné tel qu’imprimé, lection possible الأكران
+- [annot] consigné tel qu’imprimé, lection possible انبثق
+- [annot] consigné tel qu’imprimé, lection possible البرودة
+- [annot] consigné tel qu’imprimé, réserve de consignation : lection possible القِيَة
+- [annot] consigné tel qu’imprimé, lection possible « dans leurs deux genres »
+- [annot] consigné tel qu’imprimé, notation sexagésimale du livre à l’ordre de lecture inversé, lection naturelle 56° 22′ 55″
+- [annot] consigné tel qu’imprimé, lection possible « décimale »
+- [annot] consigné tel qu’imprimé, lection naturelle 5° 22′
+- [annot] consigné tel qu’imprimé, un signe d’interligne ص surplombe les deux-points dans l’imprimé, lection naturelle 32 ص 58′ 12″, cf. la 
+- [dd] Ce septième slot n’est pas un chapitre de la manẓūma ʿUmdat ahl ath-thabt fī ʿilm al-awqāt wa-samt al-bayt — « L’Appui des gens de
+- [dd:Manẓūma source] SUPPRIMÉ (contaminé)
+- [dd-Position] réécrit : pages p. 219, 66 à 69, pp. 55
+- [corps] La figure de la question 4: l’imprimé donne un dessin au trait, consigné ici structurellement du rendu 600 dpi sans reproduction g
+- [annot] consigné tel qu’imprimé, réserve de consignation : lection naturelle أوقاتها, “ ses temps ”
+- [annot] consigné tel qu’imprimé — le jour falaḥī suit exactement la règle de la leçon, 15 moins 13 égale 2, et l’année falaḥī imprimée 233
+- [annot] réserve de consignation : le titre connu du commentaire, établi par la leçon 6 du livre, est حل العقدة عن مقاصد العمدة — « La Réso
+- [annot] consigné tel qu’imprimé, réserve de consignation : lection naturelle لِخِصارِها ou لِاِخْتِصارِها, “ pour sa concision ”
+- [annot] consigné tel qu’imprimé, lection naturelle وتَمُكُث, “ il demeure ”
+- [annot] consigné tel qu’imprimé, réserve de consignation : lection naturelle الانقلاب, “ le solstice ”, corroborée par la légende de la fi
+- [annot] consigné tel qu’imprimé, lection naturelle تَناهى, “ il atteignait l’extrême de ”
+- [annot] consigné tel qu’imprimé, lection naturelle التناقص, “ la diminution ”
+- [annot] consigné tel qu’imprimé, réserve de consignation : la clausure du vers reste lexicalement opaque, le décompte des six du nord et d
+- [annot] lettres consignées avec réserve sur l’impression fine
+- [annot] consigné tel qu’imprimé, réserve sur la voyelle finale
+- [annot] consigné tel qu’imprimé, réserve sur l’impression fine de l’étiquette
+- [annot] consigné tel qu’imprimé, réserve sur l’impression fine
+- [annot] consigné tel qu’imprimé, réserve de consignation : lection naturelle الأسماء الاثني عشر, “ les douze noms ”
+- [annot] quatre noms consignés tels qu’imprimés, le reste des douze noms n’étant pas énuméré par l’imprimé
+- [annot] consigné tel qu’imprimé
+- [annot] consigné tel qu’imprimé, réserve de consignation : sens établi par les exemples travaillés, “ ajoute-lui trente ”
+- [annot] consigné tel qu’imprimé, réserve sur l’enchaînement fin des clauses de la fin de la règle
+- [annot] consigné tel qu’imprimé
+- [annot] réserve de consignation : lection naturelle وأسماءها, « et leurs noms »
+- [annot] consigné tel qu’imprimé, réserve sur l’impression fine, sens non tranché au-delà de la consignation
+- [annot] consigné tel qu’imprimé, réserve sur la voyelle finale
+- [annot] le terme الدلجة est consigné tel qu’imprimé dans les cinq items, réserve de consignation : il est lexicalement opaque, les exemple
+- [annot] consigné tel qu’imprimé au zoom 600 dpi — réserve de consignation : le tableau d’application contigu porte pour ce même item 25° م
+- [annot] consigné tel qu’imprimé — la phrase de la cellule paraît tronquée à l’impression, réserve de consignation
+- [annot] consigné tel qu’imprimé بتنتبع, réserve de consignation : lection naturelle يتتبّع
+- [annot] consigné tel qu’imprimé, réserve de consignation : sens établi par le contexte, « encourage à la participation »
+- [dd-Position] réécrit : pages p. 219, 70 à 78, pp. 66
+- [corps] La figure du mouvement (ach-chakl): l’imprimé donne un dessin de la sphère céleste, consigné ici structurellement du rendu 600 dpi
+- [corps] GARDÉ (non sécable) : La légende du dessin, consignée telle qu’imprimée et vérifiée au zoom 600 dpi, porte les points par lettres [r
+- [corps] Les lettres d’abjad et leurs valeurs, consignées telles qu’imprimées au zoom 600 dpi, portent l’as de chaque mois — la glose de la
+- [corps] Les deux figures explicatives: l’imprimé donne deux dessins, consignés ici structurellement du rendu 600 dpi sans reproduction gra
+- [corps] La légende du dessin, consignée telle qu’imprimée et vérifiée au zoom 600 dpi: (ن) منطقة ذلك البروج.(ب) زاوية بعد الدرجة.(90°) بعد
+- [corps] Les douze secteurs portent, consignés du zoom 600 dpi avec la légende du dessin ش: شمالي، ج: جنوبي، ص: صاعد، هـ: هابط — « nordique
+- [corps] La consigne qui clôt le tableau est imprimée: أحسب درجة الشمس وبعدها عن أقرب الاعتدالين إليها لليوم الذي كُلّفت باستخراج أوقات صلا
+- [annot] réserve sur l’impression fine des numéros de la figure, vérifiée au zoom 600 dpi
+- [annot] réserve sur l’impression fine de quelques étiquettes, vérifiée au zoom 600 dpi
+- [annot] réserve sur l’impression fine des deux légendes, vérifiée au zoom 600 dpi
+- [annot] consigné tel qu’imprimé, réserve de consignation : la clause بعد نقله إلى دفتري, « après son report dans mon cahier »
+- [annot] le mois imprimé رضبان est consigné tel qu’imprimé, réserve de consignation : lection naturelle رمضان, les deux lectures de vision 
+- [dd-Position] réécrit : pages p. 219, 79 à 89
+- [corps] 3 — La figure de l’inclinaison dans la configuration (ṣūrat al-mayl fī l-hayʾa): l’imprimé donne un dessin de la sphère, consigné 
+- [corps] La figure des cercles de latitude (duwal al-ʿurūḍ): l’imprimé donne deux dessins sous un bandeau دوائر العرض — « les cercles de la
+- [corps] La figure de la longitude (chakl khaṭūṭ aṭ-ṭūl): l’imprimé donne un dessin de la sphère graduée, consigné ici structurellement du 
+- [corps] Les noms suivants ont été vérifiés comme localités réelles aux coordonnées imprimées près: أوسرد (Aousserd), فم زكيد (Foum Zguid),
+- [dd:La manẓūma et son commentaire] SUPPRIMÉ (contaminé)
+- [dd-Position] réécrit : pages p. 219, 90 à 97
+- [annot] la donnée étant la valeur sinus du résultat, l’extraction se fait par le lieu et la composition de la première partie, selon la rè
+- [dd:Le matn versifié d’al-ʿIlmī et] SUPPRIMÉ (contaminé)
+- [dd-Position] réécrit : pages p. 219, 98 à 105
+- [dd:Le matn en prose de la Marqa (] SUPPRIMÉ (contaminé)
+- [dd-Position] réécrit : pages p. 219, 106 à 116
+- [dd] Ce treizième slot n’est pas un chapitre de la manẓūma ʿUmdat ahl ath-thabt fī ʿilm al-awqāt wa-samt al-bayt — « L’Appui des gens d
+- [dd:Manẓūma source] SUPPRIMÉ (contaminé)
+- [dd-Position] réécrit : pages p. 219, 117 à 119, pp. 106
+- [corps] J’indique, à partir du texte, le critère pertinent pour juger du coucher du soleil (أبين من خلال النص المقياس المعتبر في الحكم على
+- [corps] La première rangée redonne la journée-modèle de Rabat (mercredi 4 shaʿbān 1440, 10 avril 2019 — latitude nordique 34°.01) avec une
+- [corps] L’encadré porte الإعداد القبلي — « la préparation préalable » — et donne la consigne أحفظ متن الدرس القادم، ثم أبحث عن الآتي: — « 
+- [annot] le libellé de l’encadré est consigné tel qu’imprimé ; l’exemple appliqué de la page 124 désigne sans ambiguïté l’opération : تقوسه
+- [annot] les deux écritures, la somme brute 18,96307 et sa forme normalisée après retranchement du rayon 10, sont consignées telles qu’impr
+- [annot] le mot دايره est consigné tel qu’imprimé, avec son alif
+- [dd:Manẓūma source] SUPPRIMÉ (contaminé)
+- [dd-Position] réécrit : pages 120 à 125, 8 à 12, pp. 117
+- [corps] Les lettres du vers sont consignées telles qu’imprimées, avec trois arbitrages de cette livraison: le mot اخْطَطْ est tranché au z
+- [corps] Les mots الزِّوالِ متقدما كان de la seconde définition sont consignés au recoupement du zoom 1200 dpi contre une première passe وو
+- [corps] GARDÉ (non sécable) : Puis nous le doublons: s’obtient le faḍl du dāʾir complet; et nous le soustrayons de l’arc du jour véritable: 
+- [annot] la clause لأن العدد 12 — « parce que le nombre est 12 » — est consignée telle qu’imprimée
+- [annot] la pose du calcul est consignée telle qu’imprimée, chaque ligne en son rang : la division sur 15 des degrés, le produit des degrés
+- [dd:Manẓūma source] SUPPRIMÉ (contaminé)
+- [dd-Position] réécrit : pages 126 à 133, pp. 120
+- [annot] la clause لأن العدد 12 — « parce que le nombre est 12 » — est consignée telle qu’imprimée
+- [annot] la lettre de l’index est consignée (…) : elle est illisible au scan 300 dpi
+- [annot] la liste des données est consignée telle qu’imprimée dans la première colonne
+- [dd] La leçon est appuyée sur le chapitre de l’ʿaṣr de la manẓūma ʿUmdat ahl ath-thabt fī ʿilm al-awqāt wa-samt al-bayt — « L’Appui des
+- [dd:Manẓūma source] SUPPRIMÉ (contaminé)
+- [dd-Position] réécrit : pages 134 à 141, pp. 126, 136-137
+- [annot] le quart est imprimé (03) avec son zéro, consigné tel quel
+- [annot] le verbe نطر est consigné tel qu’imprimé, pour نطرح, nous soustrayons
+- [dd] La leçon est appuyée sur le chapitre de l’ʿaṣr de la manẓūma ʿUmdat ahl ath-thabt fī ʿilm al-awqāt wa-samt al-bayt — « L’Appui des
+- [dd:Manẓūma source] SUPPRIMÉ (contaminé)
+- [dd-Position] réécrit : pages 142 à 146, pp. 134, 144-145
+- [corps] L’imprimé vocalise le vers et le pose en une ligne séparée par trois astérisques à l’hémistiche; la ligne est celle que la leçon 1
+- [corps] نضعفه يكون فضل دائر ارتفاع العصر الثاني لليوم المطلوب. — nous le doublons: se fait le faḍl du dāʾir de la hauteur du second ʿaṣr d
+- [annot] le tirage de cette page consigne le second hémistiche en points de suspension
+- [annot] l’éclaircissement du dire véridique sur la mesure de la dépression du soleil au lever du faǧr et au coucher du šafaq, p.36
+- [dd] La leçon ouvre le chapitre de l’ʿišāʾ et du šafaq de la manẓūma ʿUmdat ahl ath-thabt fī ʿilm al-awqāt wa-samt al-bayt — « L’Appui 
+- [dd-Position] réécrit : pages pp.147, p.219
+- [corps] « Un peloton d’imams de l’observation vérifiée l’a mesuré, tel l’imam observateur ʿAlāʾ ad-Dīn Ibn aš-Šāṭir le Damascène — son obs
+- [annot] l’éclaircissement du dire véridique sur la mesure de la dépression du soleil au lever du faǧr et au coucher du šafaq, p.17
+- [dd] La leçon poursuit le chapitre de lʿišāʾ et du šafaq de la manẓūma ʿUmdat ahl ath-thabt fī ʿilm al-awqāt wa-samt al-bayt — « L’Appu
+- [dd-Position] réécrit : pages pp.155, p.219
+- [corps] Le matn est le beyt du chapitre de lʿišāʾ et du šafaq pour l’aube, introduit par la formule de l’imprimé قال العلامة محمد العلمي ـ
+- [corps] « Le faǧr fallacieux, appelé aussi le premier faǧr, est celui qui se lève en s’allongeant droit vers le ciel, comme la queue du si
+- [dd] Ce vingtième slot n’est pas un chapitre de la manẓūma ʿUmdat ahl ath-thabt fī ʿilm al-awqāt wa-samt al-bayt — « L’Appui des gens d
+- [dd:Manẓūma source] SUPPRIMÉ (contaminé)
+- [dd-Position] réécrit : pages pp. 164, p. 219
+- [corps] L’encadré vert s’ouvre sur l’amorce قَالَ اِبْنُ أَبِي زَيْدٍ القَيْرَوَانِيِّ -رَحِمَهُ اللهُ-: — « a dit Ibn Abī Zayd al-Qayrawā
+- [corps] La traduction française, au plus près de la lettre du juriste — la lettre imprime انْصِعَافُ (la passe انْصِدَاعُ des passes basse
+- [corps] 1. j’explique ce qui est souligné (أَشْرَحُ مَا تَحْتَهُ خَط) — les mots soulignés de l’extrait (المُعْتَرِضِ بِالضُّبَاءِ, حَاجِب
+- [corps] La grille est celle du livre entier pour le travail d’ateliers — la première phase prépare (groupes, grille, espace, outils, temps
+- [corps] Les deux arbitrages notables sont consignés en passant dans le tableau lui-même: le mot مقررا de la première étape de réalisation 
+- [annot] la finale فكليا est consignée telle qu’imprimée, lection فكُلِّيًّا, « globalement »
+- [annot] la conjonction ولتقام est consignée telle qu’imprimée, lection attendue ولتمام ; les deux données se recoupent
+- [annot] la graphie الطوان est consignée telle qu’imprimée, lection attendue تطوان (Tétouan) — le complément imprimé 54°.26′ se recoupe à l
+- [dd-Position] réécrit : pages 169 à 174, p. 219, 175-184
+- [corps] Le terme imprimé سعة (saʿa) — « l’étendue », demandée par la recherche de la préparation du slot précédent — est rendu « amplitude
+- [annot] 9,74775, déjà consigné aux leçons 21 et 22
+- [annot] le résolu 0,3374 est consigné tel qu’imprimé, le recalcule donnant 0,33747
+- [annot] une latitude nouvelle par rapport aux exemples du livre, consignée telle qu’imprimée
+- [annot] consigné tel qu’imprimé, sans virgule — lection naturelle 0,4797
+- [dd-Position] réécrit : pages 175 à 184, p. 219, 2-83
+- [corps] « السعت لغة: الجهة المقصودة، واصطلاحا: مقدار انحراف الشمس عن دائرة أول السموت، وهي دائرة فوق خط الاعتدال. » — « L’étendue (saʿa), 
+- [annot] l’imprimé porte la graphie ثامنًا, consignée, pour « secondement »
+- [annot] l’imprimé porte المحارب, consigné, pour المحراب
+- [annot] graphie البَخْشُ consignée, double passe concordante
+- [annot] lecture de contrôle ; les passes natives donnent التجيب/التجيوب, graphies limites consignées
+- [annot] graphie consignée d’après la double passe native ; la transcription de contrôle donne الهَدْفَقَان et قَائِمَة الظِّل — lections e
+- [annot] graphie consignée ; terme du lexique de l’instrument, non résolu
+- [annot] graphie limite consignée, proche du précédent
+- [annot] graphie maghrébine de l’imprimé, pour الشاقول, consignée
+- [dd:La manẓūma et son commentaire] SUPPRIMÉ (contaminé)
+- [dd-Position] réécrit : pages 185 à 193, p. 219, 192-193
+- [corps] نضعه يحصل فضل الدائر للارتفاع الذي لا سمَت له. — nous le doublons: d’où le faḍl du cercle [34°50′ × 2 = 69°.40′, recalculé à 69°40
+- [annot] graphie de l’imprimé consignée ; la lection attendue الإعداد القبلي est en réserve
+- [annot] graphie consignée, pour التطبيق
+- [annot] graphies يتنمّل consignées, pour يتضمن
+- [annot] l’arc du sinus 9,83054 vaut 42°33′ ; le complément de l’arc vaut 47°.24′ imprimé — recalculé à 47°27′, écart d’arrondi de table co
+- [annot] le complément de la latitude — arc 90° − 34°01′ — vaut 55°.59′, conforme à la leçon 23 ; le mot عرض de l’imprimé porte ici le comp
+- [annot] 90° − 85°30′ = 4°.30′, recalculé sans divergence ; la comparaison géodésique sphérique donne 4°33′ du sud vers l’est — écart de 3′
+- [annot] le log-sinus de 34°01′, consigné depuis les leçons 21-22
+- [annot] graphie de l’imprimé consignée ; la lection attendue الإعداد القبلي est en réserve
+- [dd:La manẓūma et son commentaire] SUPPRIMÉ (contaminé)
+- [dd-Position] réécrit : pages 194 à 201, p. 219
+- [corps] La lection de l’imprimé est recoupée à trois endroits: les citations du commentaire (p. 196) portent تُمَامُ عَرْضِ مكّةَ أُجْرِهِ
+- [annot] graphie de l’imprimé consignée, pour النشاط الأول
+- [annot] وَنْتَقَهَا, graphie de l’imprimé consignée, lection attendue وَنْتَاقَهَا
+- [annot] graphie أُشَارُ consignée, pour أُشِيرُ
+- [annot] les deux résolus sont consignés tels qu’imprimés ; l’exercice n’est pas travaillé par l’imprimé
+- [dd:La manẓūma et son commentaire] SUPPRIMÉ (contaminé)
+- [dd-Position] réécrit : pages 202 à 204, p. 219
+- [annot] graphie الْأَصْفَرِ consignée, lection الأُصُولِ en réserve
+- [annot] graphie غَيْرَتِي consignée
+- [annot] نَبِيْلِ, graphie consignée, lection attendue النَّيْلِ de la famille تَنَالْ
+- [annot] titre de l’imprimé consigné tel qu’imprimé, les lections attendues التَّوْثِيْق/التَّوْكِيْت étant en réserve
+- [annot] graphie consignée, lettre-nombre de la convention du livre
+- [annot] graphie de l’imprimé consignée ; lection attendue مَقْرُوْنٍ — « couplé » — en réserve
+- [annot] graphie اشْتِعَارْ consignée
+- [annot] graphie النُّجْلَى consignée, lection اللَّيْلَى en réserve
+- [annot] le gnomon perpendiculaire, graphie de l’imprimé consignée
+- [annot] graphie تَوْقِيْعٌ consignée, lection attendue التَّوْقِيْتِ
+- [annot] graphie قِيْمَنْ consignée, lection attendue قِيَّمَ
+- [annot] graphie لِلدَّيْنِيَا consignée, lection attendue لِلدُّنْيَا
+- [annot] graphie عَالِهِ consignée, lection attendue آلِهِ
+- [dd:La manẓūma et son commentaire] SUPPRIMÉ (contaminé)
+- [dd-Position] réécrit : pages 205 à 211, p. 219
+- [corps] — la variance graphique de la grande lisérée par rapport à l’encadré de la leçon 24 est consignée à sa place: تَصَامُ (pour تُمَام
+- [corps] — « Puis, par la garde de Dieu, ce qui a été visé d’œuvre de calcul au tawqīt , avec l’exactitude, des valeurs qualifiées; puis la
+- [dd] Ce vingt-septième slot, non numéroté comme leçon, n’est pas un chapitre de la manẓūma ʿUmdat ahl ath-thabt fī ʿilm al-awqāt wa-sam
+- [dd:Manẓūma source] SUPPRIMÉ (contaminé)
+- [dd-Position] réécrit : pages pp. 212, p. 219, p. 212
+- [dd] Ce vingt-huitième slot, non numéroté comme leçon, n’est pas un chapitre de la manẓūma ʿUmdat ahl ath-thabt fī ʿilm al-awqāt wa-sam
+- [dd:Manẓūma source] SUPPRIMÉ (contaminé)
+- [dd-Position] réécrit : pages pp. 214, p. 219, p. 213
+- [corps] Les huit notices sont consignées telles qu’imprimées, en table (الأعلام — « l’autorité savante » —, تراجمهم — « sa notice biograph
+- [corps] العجالة الشرحية على الرسالة الفتحية. — la ʿAǧāla explicative sur la Risāla fatiḥide — l’ouvrage même que l’index des sources du sl
+- [corps] Les arbitrages natifs sont consignés au fil des notices: le mot الأوائلِ de la notice d’al-Ḫwārizmī est tranché au sens des Ancien
+- [annot] la séquence imprimée porte le nombre 19 — consignée telle qu’imprimée, probable artefact de composition avant le nom de la maison
+- [dd] Ce vingt-neuvième slot ferme le volume sans être un chapitre de la manẓūma ʿUmdat ahl ath-thabt fī ʿilm al-awqāt wa-samt al-bayt —
+- [dd:Manẓūma source] SUPPRIMÉ (contaminé)
+- [dd-Position] réécrit : pages pp. 217, p. 219
+- [corps] Marqāt al-ḥisāb fī ʿamal at-tawqīt bi-l-ansāb — « l’échelle du calcul pour l’opération des horaires par les rapports » —, Muḥammad
+
+## taqtit-tanawi-3 — 1 action(s)
+- [corps] Carte de navigation: chaque leçon à son rang, relue en sens inverse au moment du jugement.
+
+## tawhid-1es — 133 action(s)
+- [annot] Trois citations coraniques perdues à l’OCR — restituées d’après le triple objet qu’annonce la phrase : l’essence (Āl ʿImrān 18), l
+- [annot] Citations restaurées d’après le corpus canonique : les emplacements imprimés sont vides — perte OCR ; les références imprimées seu
+- [annot] Citations restaurées d’après le corpus canonique : les emplacements imprimés sont vides — perte OCR ; les références imprimées seu
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée seule.
+- [annot] Le segment « croyants en la voie de la facilité... de ce qu’Il leur interdit » est imprimé deux fois entrelacé — duplication OCR r
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée seule.
+- [annot] Trois citations restaurées d’après le corpus canonique : les emplacements imprimés sont vides — perte OCR ; les références imprimé
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée porte « 52 », 
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée CONFORME.
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée porte « 107 »,
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée CONFORME.
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée porte « 254 »,
+- [annot] Citations restaurées d’après le corpus canonique : les emplacements imprimés sont vides — perte OCR ; les références imprimées CON
+- [annot] Trois citations restaurées d’après le corpus canonique : les emplacements imprimés sont vides — perte OCR ; les références imprimé
+- [annot] Deux citations restaurées d’après le corpus canonique : les emplacements imprimés sont vides — perte OCR ; les références imprimée
+- [annot] Deux citations restaurées d’après le corpus canonique : les emplacements imprimés sont vides — perte OCR ; les références imprimée
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée CONFORME.
+- [annot] Deux citations restaurées d’après le corpus canonique : les emplacements imprimés sont vides — perte OCR ; les références imprimée
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée CONFORME.
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée porte « 19 », 
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée CONFORME.
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée CONFORME.
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée porte « 4 », l
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée CONFORME.
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée porte « 88 », 
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée CONFORME. Le p
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée porte « 4 », l
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée porte « 53 », 
+- [annot] Quatre citations restaurées d’après le corpus canonique : les emplacements imprimés sont vides — perte OCR ; les références imprim
+- [annot] référence imprimée CONFORME ; citation restaurée
+- [annot] Deux citations restaurées d’après le corpus canonique : les emplacements imprimés sont vides — perte OCR ; la première référence i
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée porte « 163 »,
+- [annot] Paragraph imprimé deux fois par l’OCR — duplication rendue une seule fois.
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée CONFORME.
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée CONFORME. Le v
+- [annot] Queue de phrase imprimée deux fois en soudure par l’OCR — duplication rendue une seule fois.
+- [annot] Trois citations restaurées d’après le corpus canonique : les emplacements imprimés sont vides — perte OCR ; les références imprimé
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée CONFORME.
+- [annot] Sunan d’at-Tirmidhī — chapitre de ce qui est venu sur la foi à la prédestination, son bien et son mal ; vérifié : Tirmidhī 2144, v
+- [annot] Quatre citations restaurées d’après le corpus canonique : les emplacements imprimés sont vides — perte OCR ; les trois premières e
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée CONFORME (le m
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée porte « 40 », 
+- [annot] Quatre citations restaurées d’après le corpus canonique : les emplacements imprimés sont vides — perte OCR ; la référence imprimée
+- [annot] Deux citations restaurées d’après le corpus canonique : les emplacements imprimés sont vides — perte OCR ; la première référence i
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée CONFORME — déj
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée CONFORME.
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée CONFORME.
+- [annot] Trois citations restaurées d’après le corpus canonique : les emplacements imprimés sont vides — perte OCR ; la référence imprimée 
+- [annot] référence imprimée CONFORME ; citation restituée d’après le corpus canonique.
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée CONFORME.
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée CONFORME — l’a
+- [annot] Trois citations restaurées d’après le corpus canonique : les emplacements imprimés sont vides — perte OCR ; les références imprimé
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée porte « 21 », 
+- [annot] Deux citations restaurées d’après le corpus canonique : les emplacements imprimés sont vides — perte OCR ; la référence imprimée d
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée CONFORME.
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée porte « 1 », l
+- [annot] Deux citations restaurées d’après le corpus canonique : les emplacements imprimés sont vides — perte OCR ; la référence imprimée d
+- [annot] Deux citations restaurées d’après le corpus canonique : les emplacements imprimés sont vides — perte OCR ; les références imprimée
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée porte « 49-50 
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée CONFORME.
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée CONFORME.
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée porte Luqmān (
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; cible univoque : la reprise littéral
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée (Yā-Sīn 50) es
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée porte Baqara 2
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée CONFORME.
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée CONFORME.
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée CONFORME.
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée CONFORME.
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée porte Nisāʾ 11
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée CONFORME.
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR. Référence imprimée : [Zalzala 8] — le
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée CONFORME.
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR. Référence imprimée : [Ṭā-Hā 109] — éc
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée CONFORME.
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée CONFORME — l’i
+- [annot] Jawharat al-tawḥīd d’al-Laqqānī : trois vers sur l’intercession et le statut du croyant désobéissant, imprimés en tableau à deux c
+- [annot] L’annonce imprimée est répétée en tête du premier item — imbrication d’extraction détangle : rendue une fois.
+- [annot] Deux citations imprimées sans référence — emplacements vides, perte OCR ; cibles univoques par le verbe « a été préparé » (uʿiddat
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée écrit la paire
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR. Référence imprimée : [Baqara 34] — éc
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée CONFORME — « l
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR. Référence imprimée : « les deux verse
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR. Référence imprimée : [Ṭā-Hā 112] — éc
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR. Référence imprimée : [Baqara 29] — éc
+- [annot] Titre de section fondu dans le paragraphe précédent par l’extraction — restitué.
+- [annot] Al-Tanwīr fī isqāṭ (إسقاط) al-tadbīr dʿIbn ʿAṭāʾillāh, § 26, adapté (bi-taṣarruf) — réf imprimée conservée. La citation coranique,
+- [annot] Titre absent de l’extraction — restitué d’après la série.
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR. Référence imprimée : [Fajr 24] — écar
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée CONFORME — « t
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la même cible que la première occurr
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée CONFORME — les
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée CONFORME — le 
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR. Référence imprimée : la paire écrite 
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée CONFORME — « p
+- [annot] Al-Muḥarrar al-wajīz, 12/414 — réf imprimée conservée. Le bloc de citations et de la réplique dʿIbn ʿAṭiyya est imprimé deux fois 
+- [annot] Le membre “ en levant sur eux le voile… ” est imprimé deux fois au sein de l’item — coupe-répétition d’extraction : rendu une fois
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée CONFORME — les
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée CONFORME — « E
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée CONFORME — le 
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR. Référence imprimée : [Kahf 48] — écar
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR. Référence imprimée : « les versets 12
+- [annot] Trois citations sans référence — emplacements vides, perte OCR ; cibles univoques par la doctrine des feuillets : le trio canoniqu
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée CONFORME — le 
+- [annot] Titre absent de l’extraction (paragraphe fondu) — restitué d’après la série.
+- [annot] Īḍāʾat al-dujna d’al-Maqqarī : cinq vers sur le Pont, imprimés en tableau à deux colonnes d’hémistiches — la colonne médiane vide 
+- [annot] Citation imprimée vide, sans référence — perte OCR ; cible univoque : la leçon suivante traite du Bassin du Prophète ﷺ, dont l’anc
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée CONFORME — l’a
+- [annot] Al-Tanbīh wa-l-irshād fī ʿilm al-iʿtiqād d’Abū (أَبُو) l-Ḥajjāj Yūsuf (يُوسُفُ) al-Ḍarīr (m. 520 H), p. 236 — réf imprimée conserv
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée CONFORME — le 
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR. Référence imprimée : [Baqara 142] — é
+- [annot] Trois citations restaurées d’après le corpus canonique : les emplacements imprimés sont vides — perte OCR ; les références imprimé
+- [annot] Paragraphe imprimé scindé en deux par l’extraction — rejoint.
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée CONFORME — le 
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée CONFORME — le 
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée CONFORME — le 
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée CONFORME — le 
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; cible univoque : la question porte s
+- [annot] Citations restaurées d’après le corpus canonique : les emplacements imprimés sont vides — perte OCR ; les références imprimées CON
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée CONFORME.
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée « versets 12-1
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée CONFORME — la 
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée CONFORME — nul
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée CONFORME — le 
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée « verset 39 » 
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée CONFORME — sec
+- [corps] Le maître al-ʿArabī al-Lawh — que Dieu lui fasse miséricorde — dit: « Parmi eux — les anges —: celui qui est chargé de la révélati
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée CONFORME — « l
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée CONFORME — l’a
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée CONFORME — la 
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée CONFORME — le 
+- [annot] Citation restaurée d’après le corpus canonique : l’emplacement imprimé est vide — perte OCR ; la référence imprimée CONFORME — le 
+- [annot] Note : le muṣḥaf de référence déclaré du manuel est le muṣḥaf maghrébin (Warsh) — d’où les écarts de numérotation des versets sur 
+
+## tawhid-2es — 12 action(s)
+- [corps] Son Iḍāʾat ad-dujna fī ʿaqāʾid ahl as-sunna (« L’illumination de la pénombre sur le credo des gens de la Sunna ») est une matn ver
+- [annot] verset reproduit en image dans le manuel, sans référence transmissible dans la source numérique — identification différée à la con
+- [annot] tableau reproduit en image dans le manuel, non transmissible dans la source numérique — voir N.d.T.
+- [annot] verset reproduit en image dans le manuel, sans référence transmissible dans la source numérique — identification différée à la con
+- [annot] verset reproduit en image dans le manuel, sans référence transmissible dans la source numérique — identification différée à la con
+- [annot] tableau reproduit en image dans le manuel, non transmissible dans la source numérique — voir N.d.T.
+- [annot] verset reproduit en image dans le manuel, sans référence transmissible dans la source numérique — identification différée ; le lie
+- [annot] tableau reproduit en image dans le manuel, non transmissible dans la source numérique — voir N.d.T.
+- [corps] [verset reproduit en image dans le manuel: « Dieu vous enjoint de restituer les dépôts à leurs ayants droit… » — an-Nisāʾ (4): 58,
+- [corps] Je lis le verset en méditation et je prépare un résumé de l’effet de Sa vigilance — exalté soit-Il — dans la garde des dépôts.
+- [annot] section reproduite en image dans le manuel, non transmissible dans la source numérique — voir N.d.T.
+- [annot] schéma reproduit en image dans le manuel, non transmissible dans la source numérique — voir N.d.T.
+
+## ulum-hadith-tanawi-1 — 424 action(s)
+- [annot] verses imprimés partiellement altérés, déclarés
+- [annot] suite imprimée altérée, déclarée
+- [annot] fragments imprimés altérés, déclarés
+- [annot] verses imprimés partiellement altérés, déclarés — la lecture du terme final du troisième vers est incertaine entre le « khabar » e
+- [annot] fin imprimée altérée, déclarée
+- [annot] an-Nūr (النُّورُ) : 14 — renvoi imprimé tel quel&nbsp; ; le texte imprimé correspond à l’āya 16 du cache canonique — écart documen
+- [annot] verses imprimés partiellement altérés, déclarés
+- [dd] Première leçon du livre des sciences du ḥadīth (حَدِيث) de première année secondaire (al-Manẓūma al-Bayqūniyya, dite la Biqūniyya,
+- [dd] La source est neuve&nbsp;: acquise au miroir archive.org [item 1_20220304_20220304_2251] au tour R576, route « raw »&nbsp;; le gar
+- [dd] La couche texte du PDF est double et en ordre visuel&nbsp;; la matière fut extraite par OCR tesseract arabe local à 300 dpi, et le
+- [dd] Les āyāt sont rendues en français du cache de référence&nbsp;; le renvoi imprimé [an-Nūr (النُّورُ): 14] porte un texte qui corres
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [annot] terme final imprimé incertain, déclaré
+- [annot] verses imprimés partiellement altérés, déclarés
+- [annot] verses imprimés partiellement altérés, déclarés
+- [annot] suite imprimée altérée, déclarée
+- [annot] verses imprimés partiellement altérés, déclarés
+- [annot] verses imprimés partiellement altérés, déclarés
+- [annot] suite imprimée altérée, non restituable, déclarée
+- [dd] Deuxième leçon du livre des sciences du ḥadīth (حَدِيث) de première année secondaire (al-Manẓūma al-Bayqūniyya avec le commentaire
+- [dd] La leçon ouvre sur le texte même de la manẓūma (مَنْظُومَة) et le début de son commentaire&nbsp;; la bannière imprimée « leçon 2&n
+- [dd] La couche texte du PDF est double et en ordre visuel&nbsp;; la matière fut extraite par OCR tesseract arabe local à 300 dpi, et le
+- [dd] Aucune āya n’est citée en cette leçon&nbsp;: le cache coranique n’est pas sollicité.
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] et que le transmetteur soit au complet de la discipline — et la discipline est de deux espèces&nbsp;: la discipline du cœur, qui e
+- [annot] vers imprimé&nbsp; : verbe médian incertain entre trois lectures, déclaré
+- [annot] rendu en sens, altération déclarée
+- [annot] tel qu’imprimé, tranché par image à 900 dpi
+- [annot] nom final tranché par recadrage à 1200 dpi, jamais deviné
+- [dd] Troisième leçon du livre des sciences du ḥadīth (حَدِيث) de première année secondaire (al-Manẓūma al-Bayqūniyya avec le commentair
+- [dd] La leçon traite la définition du ḥadīth (حَدِيث) ḥasan, ses espèces, puis son jugement et ses rangs&nbsp;; la bannière imprimée « 
+- [dd] La matière fut extraite par OCR tesseract arabe local à 300 dpi, et les zones sensibles adjudiquées sur recadrages&nbsp;: bannière
+- [dd] Aucune āya n’est citée en cette leçon&nbsp;: le cache coranique n’est pas sollicité.
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [annot] vers imprimé&nbsp; : le verbe « il fut réparé » tranché par l’image à 1200 dpi, jamais deviné
+- [dd] Quatrième leçon du livre des sciences du ḥadīth (حَدِيث) de première année secondaire (al-Manẓūma al-Bayqūniyya avec le commentair
+- [dd] La leçon traite la définition du ḥadīth (حَدِيث) faible, les causes de sa faiblesse, puis ses divisions et le jugement porté sur l
+- [dd] La matière fut extraite par OCR tesseract arabe local à 300 dpi, et les zones sensibles adjudiquées sur recadrages à 600 dpi&nbsp;
+- [dd] Les bornes p.28-32 furent tranchées par le sondage&nbsp;: la bannière « leçon 5 » (le ḥadīth (حَدِيث) marfūʾ et le ḥadīth (حَدِيث)
+- [dd] Aucune āya n’est citée en cette leçon&nbsp;: le cache coranique n’est pas sollicité.
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] La leçon s’ouvre en la page imprimée 28 et s’achève en la page 32&nbsp;; la leçon suivante (le ḥadīth (حَدِيث) marfūʾ et le ḥadīth
+- [annot] p.34, lues à 600 dpi
+- [annot] rendu de l’imprimé, tranché par l’image à 1200 dpi
+- [annot] fragment imprimé tranché par l’image à 1200 dpi&nbsp; ; la séquence imprimée « mithnā matā » est tenue telle qu’imprimée, non inte
+- [annot] fin du fragment tranchée par l’image à 1200 dpi
+- [annot] tel qu’imprimé, tranché par l’image à 1200 dpi
+- [annot] rendu en sens — le verbe imprimé tranché par l’image à 1200 dpi, sa construction déclarée
+- [annot] Muwaṭṭaʾ de l’ʿimām (إِمَام) Mālik (مَالِك)&nbsp; ; kitāb al-buyūʾ&nbsp; ; bāb jāmiʿ al-buyūʾ — termes tranchés par l’image à 1200
+- [annot] Ṣaḥīḥ Muslim&nbsp; ; kitāb al-qadar&nbsp; ; bāb fī al-amr bil-quwwa wa-tark al-ʿajz wa-l-istiʿāna bi-Llāh wa-tafwīḍ al-maqādīr — l
+- [annot] Muwaṭṭaʾ de l’ʿimām (إِمَام) Mālik (مَالِك)&nbsp; ; kitāb al-buyūʾ&nbsp; ; bāb jāmiʿ al-buyūʾ — tranché par l’image à 1200 dpi
+- [dd] Cinquième leçon du livre des sciences du ḥadīth (حَدِيث) de première année secondaire (al-Manẓūma al-Bayqūniyya avec le commentair
+- [dd] La leçon traite la définition du ḥadīth (حَدِيث) marfūʾ, ses quatre exemples, l’étendue de son rasm selon al-Khaṭīb al-Bagdādī, Ib
+- [dd] La matière fut extraite par OCR tesseract arabe local à 300 dpi, et les zones sensibles adjudiquées sur recadrages à 600 dpi puis 
+- [dd] Aucune āya n’est citée en cette leçon&nbsp;: le cache coranique n’est pas sollicité.
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] La leçon s’ouvre en la page imprimée 33 et s’achève en la page 37&nbsp;; la leçon suivante (le ḥadīth (حَدِيث) musnad et le ḥadīth
+- [annot] rendu de l’imprimé, tranché par l’image à 1200 dpi
+- [annot] bayt tenu tel qu’imprimé, sa fin déclarée
+- [annot] Ṣaḥīḥ al-Bukhārī&nbsp; ; kitāb aṣ-ṣalāh&nbsp; ; bāb idā ṣallā fī ath-thawb al-wāḥid fal-yajʾal ʿalā ʿātiqayh — matn tranché par l’
+- [annot] rendu de l’imprimé, tranché par l’image à 1200 dpi
+- [annot] Muwaṭṭaʾ&nbsp; ; kitāb as-sahw&nbsp; ; faḍl ṣalāt al-jamāʾa ʿalā ṣalāt al-fard — matn tranché par l’image à 1200 dpi, tenu tel qu’
+- [annot] verbe imprimé tenu tel qu’imprimé, tranché par l’image à 1200 dpi
+- [annot] an-Nukat ʿalā kitāb Ibn aṣ-Ṣalāḥ du ḥāfiẓ Ibn Ḥajar&nbsp; : 1/506 — tranché par l’image à 1200 dpi
+- [dd] Sixième leçon du livre des sciences du ḥadīth (حَدِيث) de première année secondaire (al-Manẓūma al-Bayqūniyya avec le commentaire 
+- [dd] La leçon traite les trois emplois du terme musnad chez les muḥaddiths, ses trois définitions (al-Ḥākim, Ibn ʿAbd al-Barr, al-Khaṭī
+- [dd] La matière fut extraite par OCR tesseract arabe local à 300 dpi, et les zones sensibles adjudiquées sur recadrages à 600 dpi puis 
+- [dd] Aucune āya n’est citée en cette leçon&nbsp;: le cache coranique n’est pas sollicité.
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] La leçon s’ouvre en la page imprimée 38 et s’achève en la page 42&nbsp;; la leçon suivante (le ḥadīth (حَدِيث) musalsal) ouvre en 
+- [annot] rendu de l’imprimé, tranché par l’image à 1200 dpi
+- [annot] Sunan an-Nasaʿī&nbsp; ; kitāb ʿamal al-yawm wa-l-layla&nbsp; ; l’incitation au dire « seigneur, aide-moi pour ton souvenir, ta gra
+- [annot] chaîne tranchée par l’image à 1200 dpi
+- [annot] dire tranché par l’image à 1400 dpi, tenu tel qu’imprimé, sa fin déclarée
+- [annot] al-Asmāʾ wa-ṣ-Ṣifāt d’al-Bayhaqī&nbsp; ; bāb badʾ al-khalq — matn tranché par l’image à 1200 dpi, tenu tel qu’imprimé
+- [annot] Maʿrifa ʿulūm al-ḥadīth d’al-Ḥākim&nbsp; : 1/29 — matn tranché par l’image à 1200 dpi, tenu tel qu’imprimé
+- [annot] lecture tranchée par l’image à 1400 dpi
+- [annot] as-Sunan al-kubrā d’al-Bayhaqī&nbsp; ; kitāb ṣalāt al-ʿīdayn&nbsp; ; bāb&nbsp; : yabdaʾ bi-ṣ-ṣalāt qabl al-khuṭba — matn tranché p
+- [dd] Septième leçon du livre des sciences du ḥadīth (حَدِيث) de première année secondaire (al-Manẓūma al-Bayqūniyya avec le commentaire
+- [dd] La leçon traite la définition du ḥadīth (حَدِيث) musalsal et ses formes&nbsp;: le musalsal par les états des narrateurs (état de p
+- [dd] La matière fut extraite par OCR tesseract arabe local à 300 dpi, et les zones sensibles adjudiquées sur recadrages puis par lectur
+- [dd] Muslim) fut tranchée par l’image&nbsp;; le dire du musalsal « et moi aussi je t’aime — dis [de même] » fut tranché par l’image à 1
+- [dd] Aucune āya n’est citée en cette leçon&nbsp;: le cache coranique n’est pas sollicité.
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] La leçon s’ouvre en la page imprimée 43 et s’achève en la page 46&nbsp;; la leçon suivante (le ḥadīth (حَدِيث) ʿazīz) ouvre en la 
+- [annot] glose rendue en sens d’après l’OCR 300 dpi, construction déclarée
+- [annot] bayt tranché par l’image à 1200 dpi, tenu tel qu’imprimé
+- [annot] Nuzhat an-naẓar, dʿIbn Ḥajar&nbsp; : 49 — citation tranchée par l’image à 1200 dpi
+- [annot] Ṣaḥīḥ al-Bukhārī&nbsp; ; kitāb al-īmān&nbsp; ; bāb&nbsp; : l’amour du messager ﷺ fait partie de la foi — matn tranché par l’image 
+- [annot] chaîne tranchée par l’image à 1200 dpi
+- [annot] « sans que s’y réunissent en eux » — accord du duel tranché par l’image à 1400 dpi, concordant à l’OCR
+- [annot] verbe yuwammaʾu tranché par l’image à 1400 dpi, tenu tel qu’imprimé
+- [annot] formule imprimée « lā yuʿtaru bihā&nbsp; », tranchée par l’image à 1200 puis 1400 dpi, tenue telle qu’imprimée, construction décla
+- [annot] verbe faqāma tranché par l’image à 1400 dpi
+- [annot] mmot al-farāʾiḍ tranché par l’image à 1400 dpi — un point unique, contre la lecture “ al-qarāʾiḍ ” de l’OCR, déclarée
+- [dd] Huitième leçon du livre des sciences du ḥadīth (حَدِيث) de première année secondaire (al-Manẓūma al-Bayqūniyya avec le commentaire
+- [dd] La leçon traite la définition du ḥadīth (حَدِيث) ʿazīz, la raison de sa nomination, la controverse dʿIbn Ḥibbān récusée par Ibn Ḥa
+- [dd] La matière fut extraite par OCR tesseract arabe local à 300 dpi, et les zones sensibles adjudiquées sur recadrages puis par lectur
+- [dd] Aucune āya n’est citée en cette leçon&nbsp;: le cache coranique n’est pas sollicité.
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] Et l’ʿizza est-elle une condition en la validité du ḥadīth (حَدِيث)&nbsp;? — la seconde est imprimée en tête de la page 48, la pre
+- [corps] La leçon s’ouvre en la page imprimée 47 et s’achève en la page 50&nbsp;; la leçon suivante (le ḥadīth (حَدِيث) machhūr) ouvre en l
+- [annot] bayt tranché par l’image à 1200 puis 1400 dpi, tenu tel qu’imprimé — l’OCR 300 dpi portait « machhūrou marwī fawqā mā khalathnu » 
+- [annot] glose tranchée par l’image à 1200 dpi
+- [annot] extraction imprimée tenue telle quelle
+- [annot] citation tranchée par l’image à 1400 dpi
+- [annot] citation tranchée par l’image à 1400 dpi — les « il est nommé gharīb / ʿazīz / machhūr » récusant les lectures fautives de l’OCR
+- [annot] verbe imprimé « ghāyara » tenu tel qu’imprimé, construction déclarée
+- [annot] Ṣaḥīḥ al-Bukhārī&nbsp; ; kitāb al-jihād et les marches&nbsp; ; bāb&nbsp; : l’assistance par le renfort — matn tranché par l’image 
+- [annot] chaîne concordante à l’OCR et à l’image 1400 dpi
+- [dd] Neuvième leçon du livre des sciences du ḥadīth (حَدِيث) de première année secondaire (al-Manẓūma al-Bayqūniyya avec le commentaire
+- [dd] La bannière imprimée « leçon 9: le ḥadīth (حَدِيث) machhūr » fut lue à 1200 dpi [preuve commise].
+- [dd] La matière fut extraite par OCR tesseract arabe local à 300 dpi (pages 51-52 pré-seedées du cache R585), et les zones sensibles ad
+- [dd] Aucune āya n’est citée en cette leçon&nbsp;: le cache coranique n’est pas sollicité.
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] La leçon s’ouvre en la page imprimée 51 et s’achève en la page 54&nbsp;; la leçon suivante (le ḥadīth (حَدِيث) muʾʾan) ouvre en la
+- [annot] bayt tranché par l’image à 1200 dpi, tenu tel qu’imprimé — l’OCR 300 dpi portait « maʿanawa ka-ʿan » fautif&nbsp; ; les astérisque
+- [annot] glose confirmée par l’image à 1200 dpi
+- [annot] extraction imprimée tenue telle quelle
+- [annot] citation tranchée par l’image à 1200 dpi
+- [annot] le Muwaṭṭaʾ&nbsp; ; kitāb al-sahw&nbsp; ; bāb&nbsp; : l’agir en le grand lavage du jour du vendredi — référence tenue telle qu’imp
+- [annot] définition tenue telle qu’imprimée, construction déclarée
+- [annot] citation tranchée par l’image à 2000 dpi — l’OCR portant « wa-fīmā » récusable, divergence consignée
+- [annot] « fa-la-dā » tenu tel qu’imprimé, image 1600 dpi, construction déclarée
+- [annot] al-Tamhīd&nbsp; : de ce que le Muwaṭṭaʾ contient comme significations et isnāds&nbsp; : 12/1 — citation tenue telle qu’imprimée à 
+- [dd] Dixième leçon du livre des sciences du ḥadīth (حَدِيث) de première année secondaire (al-Manẓūma al-Bayqūniyya avec le commentaire 
+- [dd] La bannière imprimée « leçon 10&nbsp;: le ḥadīth (حَدِيث) muʾanʿan » fut lue à 1200 dpi [preuve commise].
+- [dd] La matière fut extraite par OCR tesseract arabe local à 300 dpi, et les zones sensibles adjudiquées sur recadrages à 1200, 1400, 1
+- [dd] Les bornes p.55-58 furent tranchées par le sondage&nbsp;: les objectifs imprimés de la présente leçon ouvrent en p.55 (bannière « 
+- [dd] Aucune āya n’est citée en cette leçon&nbsp;: le cache coranique n’est pas sollicité.
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] La leçon s’ouvre en la page imprimée 55 et s’achève en la page 58&nbsp;; la leçon suivante (le ḥadīth (حَدِيث) mubham) ouvre en la
+- [annot] bayt tranché par l’image à 1200 dpi, tenu tel qu’imprimé&nbsp; : les points de suspension de la boîte abrègent le premier hémistic
+- [annot] glose confirmée par l’image à 1600 dpi
+- [annot] extraction imprimée tenue telle quelle, image 1600 dpi
+- [annot] citation tranchée par l’image à 1200 dpi
+- [annot] liste tenue telle qu’imprimée, fin tranchée par l’image à 1600 dpi — le « nāsun » de l’OCR portait un nūn (نُون) parasite, récusé
+- [annot] l’imprimé orthographie « aṣ-sannad », tenu tel qu’imprimé, construction déclarée
+- [annot] al-Muwaṭṭaʾ&nbsp; ; kitāb al-jāmiʿ&nbsp; ; ce qui vint en l’interdiction de Médine — référence tenue telle qu’imprimée, image 1200
+- [annot] Ṣaḥīḥ Muslim&nbsp; ; kitāb al-ḥayḍ&nbsp; ; bāb&nbsp; : il est recommandé à celle qui se lave des menstrues d’employer une frange d
+- [annot] Ṣaḥīḥ al-Bukhārī&nbsp; ; kitāb aṣ-ṣalāh&nbsp; ; bāb&nbsp; : la prière en un seul vêtement, enveloppée — isnād (إِسْنَاد) tranché p
+- [dd] Onzième leçon du livre des sciences du ḥadīth (حَدِيث) de première année secondaire (al-Manẓūma al-Bayqūniyya avec le commentaire 
+- [dd] La bannière imprimée « leçon 11&nbsp;: le ḥadīth (حَدِيث) mubham » fut lue à 1200 dpi [preuve commise].
+- [dd] La matière fut extraite par OCR tesseract arabe local à 300 dpi, et les zones sensibles adjudiquées sur recadrages à 1200 puis 160
+- [dd] Les bornes p.59-62 furent tranchées par le sondage&nbsp;: les objectifs imprimés de la présente leçon ouvrent en p.59 (bannière « 
+- [dd] Aucune āya n’est citée en cette leçon&nbsp;: le cache coranique n’est pas sollicité.
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] La leçon s’ouvre en la page imprimée 59 et s’achève en la page 62&nbsp;; la leçon suivante (le ḥadīth (حَدِيث) ʿālī et le ḥadīth (
+- [annot] bayt tranché par l’image à 1800 dpi, tenu tel qu’imprimé avec sa vocalisation&nbsp; : les astérisques séparent les hémistiches&nbs
+- [annot] glose récupérée au recadrage 1600 dpi, l’OCR 300 dpi l’ayant omise
+- [annot] extraction imprimée tenue telle quelle
+- [annot] citation tranchée par l’image à 1800 dpi
+- [annot] les « &nbsp;taqadduma&nbsp; » de l’imprimé tranchés par l’image à 1200 dpi, le « &nbsp;btaqām&nbsp; » de l’OCR 300 dpi récusé
+- [annot] même bayt, double occurrence concordante consignée
+- [annot] al-Muwaṭṭaʾ&nbsp; ; kitāb aṣ-ṣalāh&nbsp; ; bāb&nbsp; : la supériorité de la prière en commun sur la prière de l’individu — référen
+- [dd] Douzième leçon du livre des sciences du ḥadīth (حَدِيث) de première année secondaire (al-Manẓūma al-Bayqūniyya avec le commentaire
+- [dd] La bannière imprimée « &nbsp;leçon 12&nbsp;: le ḥadīth (حَدِيث) ʿālī et le ḥadīth (حَدِيث) nāzil des isnāds&nbsp; » fut lue à l’im
+- [dd] La matière fut extraite par OCR tesseract arabe local à 300 dpi, et les zones sensibles adjudiquées sur recadrages à 1200 puis 160
+- [dd] Les bornes p.64-67 furent tranchées par le sondage&nbsp;: les objectifs imprimés de la présente leçon ouvrent en p.64 (bannière « 
+- [dd] Aucune āya n’est citée en cette leçon&nbsp;: le cache coranique n’est pas sollicité.
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] L’isnād (إِسْنَاد) fut tranché par l’image à 2000 dpi&nbsp;: le nom « &nbsp;al-ʿAṭṭār&nbsp; » (tāʾ redoublée) tenu tel qu’imprimé,
+- [corps] « &nbsp;al-Chāfiʿī&nbsp; » confirmé à 1200 dpi, lʿ« &nbsp;al-āfiʾī&nbsp; » de l’OCR 300 dpi récusé&nbsp;;
+- [corps] GARDÉ (non sécable) : Abū (أَبُو) Hurayra&nbsp; » confirmés à l’image 1200 dpi, l’OCR 300 dpi portant « &nbsp;az-zatad&nbsp; », « &n
+- [corps] La leçon s’ouvre en la page imprimée 64 et s’achève en la page 67&nbsp;; la leçon suivante (le ḥadīth (حَدِيث) mawqūf) ouvre en la
+- [annot] preuve commise R589 à 1200 dpi
+- [annot] bayt tranché par l’image à 2400 dpi, tenu tel qu’imprimé avec sa vocalisation&nbsp; : les astérisques séparent les hémistiches&nbs
+- [annot] tranchée par double lecture visuelle à 1800 puis 3000 dpi&nbsp; ; le « &nbsp;ghulima&nbsp; » de l’OCR 300 et 1200 dpi récusé
+- [annot] le mot « &nbsp;mulāhaẓāt&nbsp; » de la seconde tranché par l’image à 3000 dpi, le « &nbsp;maẓāna&nbsp; » de l’OCR 300 dpi récusé
+- [annot] même bayt, double occurrence consignée
+- [annot] deux bayts tranchés par l’image à 3000 dpi&nbsp; : le « &nbsp;wa-ʿadu&nbsp; » (fatḥa sur ʿayn, ḍamma sur dāl (دَال)) tenu tel qu’i
+- [dd] Treizième leçon du livre des sciences du ḥadīth (حَدِيث) de première année secondaire (al-Manẓūma al-Bayqūniyya avec le commentair
+- [dd] La bannière imprimée « &nbsp;leçon 13&nbsp;: le ḥadīth (حَدِيث) mawqūf&nbsp; » avec son badge « &nbsp;al-dars 13&nbsp; » fut relue
+- [dd] La matière fut extraite par OCR tesseract arabe local à 300 dpi, et les zones sensibles adjudiquées sur recadrages à 1200 puis 150
+- [dd] Les bornes p.69-71 furent tranchées par le sondage&nbsp;: les objectifs imprimés et la bannière « &nbsp;al-dars 13&nbsp; » ouvrent
+- [dd] Aucune āya n’est citée en cette leçon&nbsp;: le cache coranique n’est pas sollicité.
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] La leçon s’ouvre en la page imprimée 69 et s’achève en la page 71&nbsp;; la leçon suivante (le ḥadīth (حَدِيث) mursal) ouvre en la
+- [annot] texte imprimé sous le bandeau « &nbsp;al-matn&nbsp; »&nbsp; ; le second hémistiche de l’imprimé est des points de suite, tranché p
+- [annot] bandeau « &nbsp;ach-charḥ&nbsp; », glose unique, relue à 1600 dpi
+- [annot] relues à l’image à 1600 dpi en tête de la page 73
+- [annot] Mariam&nbsp; : 84 de l’imprimé — l’āya est rendue du cache canonique 19 :8 pour la portion imprimée&nbsp; ; le marqueur « &nbsp;84
+- [annot] passage relu à l’image à 1600 dpi
+- [annot] lecture « &nbsp;ʿurifa&nbsp; » tranchée par l’image à 1400 dpi, le « &nbsp;gharafa&nbsp; » de l’OCR 300 dpi récusé
+- [annot] relues à l’image à 2400 dpi en bas de la page 74
+- [annot] relus à l’image à 1600 dpi en la page 75
+- [dd] Quatorzième leçon du livre des sciences du ḥadīth (حَدِيث) de première année secondaire (al-Manẓūma al-Bayqūniyya avec le commenta
+- [dd] La bannière imprimée « &nbsp;leçon 14&nbsp;: le ḥadīth (حَدِيث) mursal&nbsp; » avec son badge « &nbsp;al-dars 14&nbsp; » fut relue
+- [dd] La matière fut extraite par OCR tesseract arabe local à 300 dpi, et les zones sensibles adjudiquées sur recadrages à 1400 puis 150
+- [dd] Les bornes p.72-75 furent tranchées par le sondage&nbsp;: la bannière « &nbsp;al-dars 14&nbsp; » et les objectifs imprimés ouvrent
+- [dd] La seule āya de la leçon fut rendue du cache coranique par le texte.
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] La leçon s’ouvre en la page imprimée 72 et s’achève en la page 75&nbsp;; la leçon suivante (le ḥadīth (حَدِيث) gharīb) ouvre en la
+- [annot] texte imprimé sous le bandeau « &nbsp;al-matn&nbsp; »&nbsp; ; le premier hémistiche de l’imprimé est des points de suite, tranché 
+- [annot] bandeau « &nbsp;ach-charḥ&nbsp; », glose unique, relue à 1600 dpi
+- [annot] le bandeau rouge, muet pour tesseract sur son calligraphique, fut tranché PAR L’IMAGE à 2400 dpi en tête de la page 77
+- [annot] al-Muwaṭṭaʾ&nbsp; ; kitāb al-istiʾdhān&nbsp; ; bāb mā yuʾmaru min al-ʿamal fī as-safar — relus à l’image à 1600 dpi
+- [annot] relue à l’image à 2000 dpi
+- [annot] chaînes tranchées à 2000 puis 3600 dpi&nbsp; ; l’alif de « &nbsp;wa-ʿAbbād&nbsp; » tranché à 3600 dpi&nbsp; ; le « &nbsp;as-sabṭān
+- [annot] al-Muwaṭṭaʾ&nbsp; ; de l’imām (إِمَام) Mālik (مَالِك)&nbsp; ; kitāb az-zakāt&nbsp; ; bāb makīlat zakāt (زَكَاة) al-fiṭr — relus à 
+- [annot] le bandeau, muet pour tesseract, fut tranché PAR L’IMAGE à 2400 dpi en tête de la page 79&nbsp; ; la troisième question, manquante
+- [annot] relue à l’image à 2400 puis 3600 dpi en la page 79&nbsp; : « &nbsp;bi-ʿannahu fī ghalabi l-ʿabwāb&nbsp; » avec l’alif de « &nbsp;ʿ
+- [dd] Quinzième leçon du livre des sciences du ḥadīth (حَدِيث) de première année secondaire (al-Manẓūma al-Bayqūniyya avec le commentair
+- [dd] La bannière imprimée « &nbsp;leçon 15&nbsp;: le ḥadīth (حَدِيث) gharīb&nbsp; » avec son badge « &nbsp;al-dars 15&nbsp; » fut relue
+- [dd] La matière fut extraite par OCR tesseract arabe local à 300 dpi (pages 76-83 du cache R592, crash-safe), et les zones sensibles ad
+- [dd] Les bornes p.76-79 furent tranchées par le sondage&nbsp;: la bannière « &nbsp;al-dars 15&nbsp; » et les objectifs imprimés ouvrent
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] La leçon s’ouvre en la page imprimée 76 et s’achève en la page 79&nbsp;; la leçon suivante (le ḥadīth (حَدِيث) munqaṭiʿ et le ḥadī
+- [annot] texte imprimé sous le bandeau « &nbsp; al-matn&nbsp; »&nbsp; ; le second hémistiche du second bayt est imprimé en points de suite 
+- [annot] bandeau « &nbsp; ach-charḥ&nbsp; », glose unique en p.80, relue à l’image à 600 dpi
+- [annot] gloses de la page 81, tranchées à l’image à 1200 puis 2400 dpi&nbsp; ; le « &nbsp; ʿuḍāl&nbsp; » de l’imprimé est tenu, la lecture
+- [annot] relue à l’image à 600 dpi
+- [annot] le titre rouge, relu à l’image à 600 dpi
+- [annot] le bandeau « &nbsp; at-taḥlīl&nbsp; », muet pour tesseract, fut tranché PAR L’IMAGE à 600 dpi en tête de la page 81
+- [annot] citation en ligne relue à l’image à 600 dpi
+- [annot] relus à l’image à 600 dpi
+- [annot] charḥ at-tabṣira wa-t-tadhkira d’al-ʿIrāqī&nbsp; : 215/1 — citation relue à l’image à 600 dpi&nbsp; ; l’imprimé porte « &nbsp; qab
+- [annot] Sunan ath-Tirmidhī&nbsp; ; les chapitres de la pureté&nbsp; ; le chapitre de l’istinjāʾ avec les deux pierres — relus à l’image à 
+- [annot] relus à l’image à 600 dpi
+- [annot] citation en ligne relue à l’image à 600 dpi
+- [annot] relus à l’image à 600 dpi
+- [annot] « &nbsp; aʾḍalahu wa-aʾyāhu&nbsp; » tranché à l’image à 2400 dpi
+- [annot] relus à l’image à 600 dpi
+- [annot] maʿrifat ʿulūm al-ḥadīth d’al-Ḥākim&nbsp; : 38/1 — la parole de la langue fut tranchée PAR L’IMAGE à 2400 dpi&nbsp; : une première
+- [annot] relus à l’image à 600 dpi
+- [annot] relus à l’image à 600 dpi
+- [annot] le bandeau, muet pour tesseract, fut tranché PAR L’IMAGE à 600 dpi en tête de la page 83
+- [annot] le bandeau, muet pour tesseract, fut tranché PAR L’IMAGE à 600 dpi&nbsp; ; la citation fut relue à l’image à 600 dpi&nbsp; : « &nb
+- [dd] Seizième leçon du livre des sciences du ḥadīth (حَدِيث) de première année secondaire (al-Manẓūma al-Bayqūniyya avec le commentaire
+- [dd] La bannière imprimée « &nbsp; leçon 16&nbsp;: le ḥadīth (حَدِيث) munqaṭiʿ et le ḥadīth (حَدِيث) muʿḍal&nbsp; » avec son badge « &n
+- [dd] La matière fut extraite par OCR tesseract arabe local à 300 dpi (pages 80-83 du cache R592 tr-tmp/r592-uh1/, crash-safe&nbsp;; p.8
+- [dd] « &nbsp; aʾḍalahu wa-aʾyāhu&nbsp; » fut tranché à l’image à 2400 dpi.
+- [dd] Les bornes p.80-84 furent tranchées par le sondage&nbsp;: la bannière « &nbsp; al-dars 16&nbsp; » et les trois objectifs imprimés 
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] La leçon s’ouvre en la page imprimée 80 et s’achève en la page 84&nbsp;; la leçon suivante (le ḥadīth (حَدِيث) mudallas) ouvre en 
+- [annot] glose d’ouverture du bandeau « &nbsp;ach-charḥ », page 86, tranchée à l’image à 1200 dpi — « &nbsp;à l’acheteur » (al-mushtarī) co
+- [annot] le titre rouge, relu à l’image à 600 dpi
+- [annot] phrase tranchée à l’image à 2400 dpi — « &nbsp;wa-awhama samāʾahu »
+- [annot] tranché à 2400 dpi, la lecture « &nbsp;li-chtigālihimā » récusée
+- [annot] tranché à l’image à 2400 dpi — « &nbsp;wa-lam yasmaʿ minhu », la restitution « &nbsp;wa-lam yalqahu » récusée par l’image
+- [annot] la ligne de l’imprimé s’achève sur « &nbsp;ou plus âgé » ; la suite « &nbsp;lākin basīr » aperçue à basse résolution fut récusée p
+- [annot] le bandeau, muet pour tesseract, fut tranché PAR L’IMAGE à 600 dpi en tête de la page 89
+- [annot] le bandeau, muet pour tesseract, fut tranché PAR L’IMAGE à 600 dpi ; la citation fut tranchée à l’image à 1200 dpi — « &nbsp;min a
+- [annot] la première et la troisième questions, manquantes à l’OCR 300 dpi, furent recouvrées à l’image à 1200 dpi
+- [dd] Dix-septième leçon du livre des sciences du ḥadīth (حَدِيث) de première année secondaire (al-Manẓūma al-Bayqūniyya avec le comment
+- [dd] La bannière imprimée « &nbsp;leçon 17: le ḥadīth (حَدِيث) mudallas » avec ses trois objectifs fut lue à l’OCR 300 dpi (cache R593,
+- [dd] La matière fut extraite par OCR tesseract arabe local à 300 dpi (p.85-87 du cache tr-tmp/r592-uh1/ issus de la passe R593; p.88-93
+- [dd] « &nbsp;wa-th-thāni lā yusqiṭuhū lākin yaṣif » — la ḍamma du préfixe fut tranchée par quatre lectures image (dont le recadrage 360
+- [dd] « &nbsp;awṣāfahu bi-mā bihi lā yanʿarif » — le mot final fut tranché PAR L’IMAGE à 3600 dpi, énumération des lettres yāʾ-nūn-ʿayn-
+- [dd] Les bornes p.85-90 furent tranchées par le sondage: la bannière « &nbsp;al-dars 17 » et les trois objectifs imprimés ouvrent en p.
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] C’est à quoi le nāẓim fait allusion par sa parole: « &nbsp;et le second: il ne le supprime pas, mais il décrit — de descriptions p
+- [corps] La leçon s’ouvre en la page imprimée 85 et s’achève en la page 90; la leçon suivante (le ḥadīth (حَدِيث) chādhdh) ouvre en la page
+- [annot] texte imprimé sous le bandeau « &nbsp; al-matn&nbsp; », lu à l’image à 600 dpi&nbsp ; le second hémistiche est imprimé en points d
+- [annot] le bandeau « &nbsp; al-fahm&nbsp; » précède la section, muet pour tesseract, adjudiqué à l’image à 600 dpi ; le titre « &nbsp; ach
+- [annot] relue à l’image à 600 dpi
+- [annot] le bandeau, muet pour tesseract, fut adjudiqué à l’image à 600 dpi
+- [annot] le bandeau « &nbsp; at-taḥlīl&nbsp; », muet pour tesseract, fut adjudiqué à l’image à 600 dpi
+- [annot] le bandeau, muet pour tesseract, fut adjudiqué à l’image à 600 dpi
+- [annot] le bandeau, muet pour tesseract, fut adjudiqué à l’image à 600 dpi
+- [dd] Dix-huitième leçon du livre des sciences du ḥadīth (حَدِيث) de première année secondaire (al-Manẓūma al-Bayqūniyya avec le comment
+- [dd] La bannière imprimée « &nbsp; leçon 18&nbsp;: le ḥadīth (حَدِيث) chādhdh&nbsp; » avec son badge « &nbsp; ad-dars 18&nbsp; » fut tr
+- [dd] La matière fut extraite par OCR tesseract arabe local à 300 dpi (pages 88-92 du cache R592/R594 tr-tmp/r592-uh1/, crash-safe&nbsp;
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] La leçon s’ouvre en la page imprimée 91 et s’achève en la page 94&nbsp; la leçon suivante (le ḥadīth (حَدِيث) maqlūb) ouvre en la 
+- [annot] le titre « &nbsp; ach-charḥ&nbsp; » s’imprime en rouge au-dessus, adjudiqué à l’image à 600 dpi
+- [annot] le bandeau, muet pour tesseract, fut adjudiqué à l’image à 600 dpi
+- [annot] le bandeau « &nbsp; at-taḥlīl&nbsp; », muet pour tesseract, fut adjudiqué à l’image à 600 dpi
+- [annot] le point sous le bāʾ de « &nbsp; ibdāl&nbsp; » tranché à 1200 dpi&nbsp ; concordance canon de la Manẓūma (مَنْظُومَة), six édition
+- [annot] le bandeau, muet pour tesseract, fut adjudiqué à l’image à 600 dpi
+- [annot] le bandeau, muet pour tesseract, fut adjudiqué à l’image à 600 dpi
+- [dd] Dix-neuvième leçon du livre des sciences du ḥadīth (حَدِيث) de première année secondaire (al-Manẓūma al-Bayqūniyya avec le comment
+- [dd] La bannière imprimée « &nbsp; leçon 19&nbsp;: le ḥadīth (حَدِيث) maqlūb&nbsp; » avec son badge « ad-dars 19 » et ses trois objecti
+- [dd] La matière fut extraite par OCR tesseract arabe local à 300 dpi (cache R592/R595 tr-tmp/r592-uh1/p95-p98-300.txt, hérité, crash-sa
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] La leçon s’ouvre en la page imprimée 95 et s’achève en la page 98&nbsp; la leçon suivante (le ḥadīth (حَدِيث) fard et le ḥadīth (ح
+- [annot] le bandeau « &nbsp; ach-charḥ&nbsp; » s’imprime en rouge au-dessus, adjudiqué à l’image à 600 dpi
+- [annot] le bandeau, muet pour tesseract, fut adjudiqué à l’image à 600 dpi
+- [annot] la forme imprimée du mot après « &nbsp; mā&nbsp; » fut tranchée à l’image à 3600 dpi effectif&nbsp; : tête fāʾ à un point, tāʾ à d
+- [annot] erratum R597-ter : khafā — rime avec ʿurifā, OCR ×4 passes concordantes&nbsp; ; le commentaire imprime le cas direct « &nbsp; bi-ʿ
+- [annot] le bandeau, muet pour tesseract, fut adjudiqué à l’image à 600 dpi
+- [annot] le bandeau, muet pour tesseract, fut adjudiqué à l’image à 600 dpi
+- [annot] Charḥ at-tabṣira wa-t-tadhkira d’al-ʿIrāqī, 1/290&nbsp; ; l’ellipse « &nbsp; (...)&nbsp; » s’imprime dans le manuel&nbsp; ; le mot
+- [dd] Vingtième leçon du livre des sciences du ḥadīth (حَدِيث) de première année secondaire (al-Manẓūma al-Bayqūniyya avec le commentair
+- [dd] La bannière imprimée « &nbsp; ad-dars 20&nbsp;: al-ḥadīth al-fard wa-l-ḥadīth al-muʿallal&nbsp; » avec ses trois objectifs fut tra
+- [dd] La matière fut extraite par OCR tesseract arabe local à 300 dpi (cache R592/R595/R596 tr-tmp/r592-uh1/p99-p104-300.txt, chaîne R57
+- [dd] ERRATUM R597-ter: la lecture « &nbsp; al-ḥadīth al-muʾaḍḍal&nbsp; » du tamhīd (تَمْهِيد) est RÉCUSÉE — le tamhīd (تَمْهِيد) imprim
+- [dd] Aucun doublon&nbsp;: le slot ne portait aucun rendu antérieur au registre.
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] La leçon s’ouvre en la page imprimée 99 et s’achève en la page 103&nbsp;; la leçon suivante (le ḥadīth (حَدِيث) muḍṭarib) ouvre en
+- [annot] texte imprimé sous la bannière du cours, tranché à l’image à 1200 dpi
+- [annot] la fin de ligne « &nbsp; sawā l-iḍṭirāb&nbsp; » fut tranchée par recadrage du bord gauche à 1200 dpi, la ligne « &nbsp; al-iḍṭirāb
+- [dd] Vingt-et-unième leçon du livre des sciences du ḥadīth (حَدِيث) de première année secondaire (al-Manẓūma al-Bayqūniyya avec le comm
+- [dd] La leçon traite le ḥadīth (حَدِيث) muḍṭarib (troublé)&nbsp;: la définition du nāẓim par son bayt (« &nbsp; wa-dhū khtilāfi sanadin
+- [dd] La bannière imprimée « &nbsp; ad-dars 21&nbsp; » et ses trois objectifs furent tranchées PAR L’IMAGE (cache OCR 300 dpi p.104, num
+- [dd] La matière fut extraite par OCR tesseract arabe local à 300 dpi (cache R592/R595/R596/R597 tr-tmp/r592-uh1/p104-p109-300.txt, chaî
+- [dd] « &nbsp; muḍṭaribun ʿinda ahli l-fanni&nbsp; » — l’OCR « &nbsp; amayl al-fann&nbsp; » récusé, rendu deux fois&nbsp;: bannière p.10
+- [dd] [Sunan Ibn Mājah, livre de la zakāt (زَكَاة), chapitre imprimé « &nbsp; mā addā zakātahu laysa bi-kanz&nbsp; »] — rendue telle qu’
+- [dd] Aucun doublon&nbsp;: le slot ne portait aucun rendu antérieur au registre.
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] La leçon s’ouvre en la page imprimée 104 et s’achève en la page 107&nbsp;; la leçon suivante (le ḥadīth (حَدِيث) mudraj) ouvre en 
+- [annot] Ṣaḥīḥ al-Bukhārī, livre du tafsīr (تَفْسِير), chapitre de la parole du Très-Haut « &nbsp;wa-lā tajʾalū li-llāhi andādan wa-antum t
+- [annot] texte imprimé sous la bannière du cours, tranché à l’image à 1200 dpi
+- [annot] lues à l’OCR 300 dpi, concordantes dans les deux passes psm6/psm4
+- [annot] reprise du bayt imprimée sous le bandeau de l’analyse, tranchée à l’image à 1200 dpi — la lecture OCR psm6 « &nbsp;mā aqat&nbsp; »
+- [annot] la fin de la phrase, coupée par l’OCR en bas de page 110, fut découverte par recadrage image à 600 dpi
+- [annot] la définition imprimée s’achève sur « &nbsp;fayurwā ʿanhu ka-dhālika&nbsp; » — fin de ligne tranchée à l’image&nbsp; ; le manuel n
+- [annot] le bandeau et les questions, muets pour tesseract, furent lus à l’image — la question 1 tranchée à 4800 dpi&nbsp; : le rāʾ de « &n
+- [dd] Vingt-deuxième leçon du livre des sciences du ḥadīth (حَدِيث) de première année secondaire (al-Manẓūma al-Bayqūniyya avec le comme
+- [dd] La leçon traite le ḥadīth (حَدِيث) mudraj (interpolé)&nbsp;: la définition du nāẓim par son bayt (« &nbsp;wa-l-mudrajātu fī l-ḥadī
+- [dd] Wāʾil ibn Ḥujr&nbsp; » fut tranché à l’image 1200 dpi, l’OCR « &nbsp;
+- [dd] « &nbsp;jiʾtuhum&nbsp; » tranché de même contre les garbles OCR&nbsp;; 2° l’interpolation d’un ḥadīth (حَدِيث) dans un autre qui l
+- [dd] La bannière imprimée « &nbsp;ad-dars 22&nbsp; » et ses trois objectifs furent lus à l’OCR 300 dpi (cache tr-tmp/r592-uh1/p108-300.
+- [dd] La matière fut extraite par OCR tesseract arabe local à 300 dpi (cache R592/R595/R596/R598 p.104-p.113, chaîne R578+, crash-safe)&
+- [dd] Aucun doublon&nbsp;: le slot ne portait aucun rendu antérieur au registre (htmlFr absent, vérifié programmatiquement avant claim).
+- [corps] La leçon s’ouvre en la page imprimée 108 et s’achève en la page 112&nbsp;; la leçon suivante (le ḥadīth (حَدِيث) croisé, mudbaj) o
+- [annot] al-Musalsalāt al-muqaddama amāma l-majālis al-mubtakara, p. 70 — l’isnād (إِسْنَاد) et le ḥadīth (حَدِيث) imprimés diacrités, lus 
+- [annot] texte imprimé sous la bannière du cours, diacrité, tranché à l’image à 600 dpi
+- [annot] lues à l’OCR 300 dpi, concordantes dans les deux passes psm6/psm4
+- [annot] reprise du bayt imprimée dans le taʾrīf, tranchée à l’image à 600 dpi aux deux emplacements — concordante avec le matn p.113&nbsp;
+- [annot] sous-titre rouge « &nbsp; thāniyahumā&nbsp; : al-mudbaj bi-wāsiṭa&nbsp; », tranché à l’image 2400 dpi
+- [annot] al-Musalsalāt al-muqaddama amāma l-majālis al-mubtakara, p. 70 — le ḥadīth (حَدِيث) et sa référence imprimés diacrités, lus à l’im
+- [annot] le bandeau et les questions, muets pour tesseract, furent lus à l’image 600 dpi
+- [annot] le texte imprimé est diacrité et fut lu à l’image&nbsp; : « &nbsp; wa-minhā&nbsp; : ghayru l-mudbaj, wa-huwa an yaruwiya aḥadu l-q
+- [dd] Vingt-troisième leçon du livre des sciences du ḥadīth (حَدِيث) de première année secondaire (al-Manẓūma al-Bayqūniyya avec le comm
+- [dd] La leçon traite le ḥadīth (حَدِيث) croisé — le titleFr pré-mappé du registre porte « &nbsp; mudbaj&nbsp; », tandis que l’imprimé é
+- [dd] « &nbsp; ainsi Aḥmad (أَحْمَد) et les quatre au-dessus de lui sont des pairs&nbsp; », comme l’a dit al-Khaṭīb), le rappel en trois
+- [dd] Sulaymān (سُلَيْمَانُ)&nbsp; » lu à l’image, l’OCR « &nbsp;
+- [dd] GARDÉ (non sécable) : Saymān&nbsp; » récusé&nbsp;; l’exemple de Sulaymān (سُلَيْمَانُ) at-Taymī et de Michar — consigne unique sans 
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] La leçon s’ouvre en la page imprimée 113 et s’achève en la page 116&nbsp;; la leçon suivante (les transmetteurs homographes, mutta
+- [annot] texte imprimé dans l’encadré du matn, diacrité, tranché à l’image à 2400 dpi
+- [annot] le mot « takarranā » tenu à l’image 2400 dpi&nbsp; : la tāʾ y porte ses deux points surmontés et le rāʾ sa chadda — l’OCR 300 dpi 
+- [annot] les trois noms tranchés PAR L’IMAGE à 2400 dpi&nbsp; : chadda nette sur les deux yāʾ de « ḥayyān » et de « jayyān », aucune sur le
+- [annot] forme entière adjudiquée PAR L’IMAGE à 600 dpi, absente de l’OCR 300 dpi
+- [annot] fin adjudiquée à 2400 dpi&nbsp; : « athnān ayḍan », les points du yāʾ effacés à l’impression, « abḍā » n’étant point un mot
+- [annot] tenu tel qu’imprimé « wa-huwa bi-jīm warāʾ » aux deux passes OCR 300/2400 dpi, tournure non interpolée
+- [annot] continuation adjudiquée PAR L’IMAGE à 2400 dpi, absente de l’OCR 300 dpi
+- [annot] texte imprimé diacrité, lu à l’image 600/1200 dpi — le mot « fa-yuʿtaqad » tranché PAR L’IMAGE à 4800 dpi&nbsp; : glyphes fāʾ-yāʾ-
+- [annot] trois questions — la seconde, « mā ahammiyyatu maʿrifatih », DÉCOUVERTE PAR L’IMAGE 600 dpi, absente de l’OCR p.120
+- [dd] Vingt-quatrième leçon du livre des sciences du ḥadīth (حَدِيث) de première année secondaire (al-Manẓūma al-Bayqūniyya avec le comm
+- [dd] La leçon traite les transmetteurs homographes (al-muttafiq wa-l-muftariq) — le titleFr pré-mappé du registre porte « Les transmett
+- [dd] La bannière imprimée « ad-dars 24 » et ses trois objectifs furent lus à l’OCR 300 dpi (cache tr-tmp/r592-uh1/p117-300.txt) — zéro 
+- [dd] Les bornes furent tranchées par le DOUBLE sondage&nbsp;: la leçon s’ouvre en la page imprimée 117 et s’achève en la page 120 — sa 
+- [dd] La matière fut extraite par OCR tesseract arabe local à 300 dpi (cache R592, chaîne R578+, crash-safe)&nbsp;; les zones sensibles 
+- [dd] Aucun doublon&nbsp;: le slot ne portait aucun rendu antérieur au registre (htmlFr absent, vérifié programmatiquement avant claim).
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] La leçon s’ouvre en la page imprimée 117 et s’achève en la page 120&nbsp;; la leçon suivante (les transmetteurs homonymes — al-muʾ
+- [annot] texte imprimé dans l’encadré du matn, diacrité, tranché à l’image à 900/4800&nbsp;dpi
+- [annot] le dernier mot tranché PAR L’IMAGE à 4800&nbsp;dpi&nbsp; : le point unique de la ghayn et le ḍamma du tanwīn au-dessus du ṭāʾ fina
+- [annot] le trio Ḥabān/Ḥayyān/Jayyān concordant à l’adjudication PAR L’IMAGE 2400&nbsp;dpi de la leçon 24 — chadda sur les deux yāʾ de « &n
+- [annot] le qualificatif imprimé du nom dans cette introduction — lu « &nbsp;mutaqal&nbsp; » à 1800&nbsp;dpi et « &nbsp;mithqal&nbsp; » à l
+- [annot] cette fin de phrase DÉCOUVERTE PAR L’IMAGE à 150/1800&nbsp;dpi — l’OCR 300&nbsp;dpi s’interrompait à « &nbsp;wa-stanada&nbsp; »
+- [annot] en-tête rouge « &nbsp;an-nawʿ ath-thānī&nbsp; : wa-huwa l-makhṣūṣ bi-ṣ-ṣaḥīḥayn wa-l-Muwaṭṭaʾ&nbsp; » DÉCOUVERT PAR L’IMAGE, absen
+- [annot] « &nbsp;arbaʾa aqsām&nbsp; » tel qu’imprimé, vérifié à l’image 1200&nbsp;dpi — la leçon explicite l’un des deux divisions et les d
+- [annot] le bandeau et l’encadré, muets pour tesseract, lus à l’image 1200&nbsp;dpi en deux moitiés
+- [annot] deux questions imprimées — la seconde numérotée « &nbsp;1&nbsp; » à l’imprimé, coquature de numérotation rendue telle quelle, véri
+- [dd] Vingt-cinquième leçon du livre des sciences du ḥadīth (حَدِيث) de première année secondaire (al-Manẓūma al-Bayqūniyya avec le comm
+- [dd] La leçon traite les transmetteurs homonymes (al-muʾtalif wa-l-mukhtalif) — le titleFr pré-mappé du registre porte « &nbsp;Les tran
+- [dd] Sulaym ibn Abī (أَبِي) l-Ḥaqīq&nbsp;; et Sulaym ibn Michkam, qui est mukhtalif en sa lecture — al-Ḥāfiẓ Ibn Ḥajar y a préféré la l
+- [dd] La bannière imprimée « &nbsp;ad-dars 25&nbsp; » et ses trois objectifs furent lus à l’OCR 300&nbsp;dpi (cache tr-tmp/r592-uh1/p121
+- [dd] Les bornes furent tranchées par le DOUBLE sondage&nbsp;: la leçon s’ouvre en la page imprimée 121 et s’achève en la page 124 — sa 
+- [dd] La matière fut extraite par OCR tesseract arabe local à 300&nbsp;dpi (cache R592, chaîne R578+, reconstruit après recyclage du bac
+- [dd] Aucun doublon&nbsp;: le slot ne portait aucun rendu antérieur au registre (htmlFr absent de pdf-mut23h2r-136, vérifié programmatiq
+- [corps] Et le muʾtalif et le mukhtalif est un art important dont on a besoin pour parer l’atteinte (maʿarra — le mot imprimé ainsi, lu à 2
+- [corps] L’autre&nbsp;: ce qui se règle par la rareté (qilla) en l’un de ses deux côtés — l’OCR porte la lecture « &nbsp;li-qillatihi&nbsp;
+- [corps] La première forme&nbsp;: par elle on entend la généralisation (at-taʿmīm (مِيم) — tranché PAR L’IMAGE à 1800&nbsp;dpi&nbsp;: la mī
+- [corps] La leçon s’ouvre en la page imprimée 121 et s’achève en la page 124&nbsp;; la leçon suivante (le ḥadīth (حَدِيث) méconnu — al-munk
+- [annot] texte imprimé dans l’encadré du matn, en couleur distincte, deux occurrences pp. 125-126, tranché par croisement OCR 300&nbsp;dpi,
+- [annot] phrase imprimée interrompue en cet endroit — aucune suite n’apparaît à l’imprimé avant le bandeau de la seconde définition&nbsp; ;
+- [annot] rasm imprimé&nbsp; : le premier site porte ghayn-yāʾ-zāy (زَاي), le second ʿayn-yāʾ-zāy (زَاي) — points diacritiques peu nets à l’
+- [annot] fin imprimée tranchée PAR L’IMAGE à 2400&nbsp;dpi en ligne complète — la ghayn et le fāʾ y sont nets, la ligne entière « …wa-l-mun
+- [annot] Ṣaḥīḥ Muslim, avec les recherches de Muḥammad (مُحَمَّدٌ) Fuʾād ʿAbd al-Bāqī, la Préface (Muqaddima)&nbsp; : 1/7, tel qu’imprimé&n
+- [dd] Vingt-sixième leçon du livre des sciences du ḥadīth (حَدِيث) de première année secondaire (al-Manẓūma al-Bayqūniyya avec le commen
+- [dd] La leçon traite le ḥadīth (حَدِيث) méconnu (al-ḥadīth al-munkar) — le titleFr pré-mappé du registre porte « &nbsp;Le hadith méconn
+- [corps] La leçon s’ouvre en la page imprimée 125 et s’achève en la page 128&nbsp;; la leçon suivante (le ḥadīth (حَدِيث) délaissé — al-mat
+- [annot] texte imprimé dans l’encadré du matn, p. 129, en couleur distincte, occurrence croisée par les deux citations partielles pp. 130-1
+- [annot] Sunan ad-Dāraquṭnī&nbsp; ; kitāb al-ʿīdayn, tel qu’imprimé&nbsp; ; le mot « &nbsp; &nbsp;wa-ʿAmmār&nbsp; &nbsp; » de l’isnaḍ attes
+- [annot] les deux vers d’al-Alfiyya d’as-Suyūṭī tranchés PAR L’IMAGE à 2400&nbsp;dpi en bande pleine ligne — le rasm « &nbsp; &nbsp;rāwīhi&
+- [annot] citation imprimée telle quelle&nbsp; ; le mot d’ouverture « &nbsp; &nbsp;yusammā&nbsp; &nbsp; » lu à l’image 1200&nbsp;dpi, l’OCR 
+- [annot] citation poursuivie sur les pages 131 et 132, rendue selon l’ordre imprimé&nbsp; ; le mot de charnière, réparti entre la fin de la
+- [annot] bayt tranché PAR L’IMAGE à 2400&nbsp;dpi en deux demi-bandes pleine largeur&nbsp; : le premier mot « &nbsp; &nbsp;charru&nbsp; &nb
+- [annot] deux questions imprimées — la première, muette pour l’OCR automatique, fut lue à l’image 1200&nbsp;dpi
+- [dd] Vingt-septième leçon du livre des sciences du ḥadīth (حَدِيث) de première année secondaire (al-Manẓūma al-Bayqūniyya avec le comme
+- [dd] La leçon traite le ḥadīth (حَدِيث) délaissé (al-maṭrūk) — le titleFr pré-mappé du registre porte « &nbsp; &nbsp;Le hadith délaissé
+- [dd] Chimr al-Juʿfī ← Jābir al-Juʿfī ← Abū (أَبُو) Ṭufayl ← ʿAlī et ʿAmmār — le mot « &nbsp; &nbsp;ʿAmmār&nbsp; &nbsp; » verrouillé par
+- [dd] Chimr, le non-traitement du type à part par al-Ḥākim, Ibn aṣ-Ṣalāḥ, Ibn Daqīq al-ʿĪd et al-ʿIrāqī, les deux vers d’as-Suyūṭī en so
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] La leçon s’ouvre en la page imprimée 129 et s’achève en la page 132&nbsp;; la leçon suivante (le ḥadīth (حَدِيث) fabriqué — al-maw
+- [annot] citation du bayt imprimée p. 133, tranchée PAR L’IMAGE à 900&nbsp;dpi en bande pleine ligne&nbsp; ; l’ornement « &nbsp;*&nbsp;*&nb
+- [annot] question de transition imprimée p. 133, tranchée à l’image 900&nbsp;dpi
+- [annot] texte imprimé dans l’encadré du matn, p. 133, en couleur distincte, sous l’introduction « &nbsp; &nbsp;qāla n-nāẓimu raḥimahu llāh
+- [annot] les trois définitions de la glose imprimées p. 133&nbsp; ; les deux premières lues à l’image 900&nbsp;dpi&nbsp; ; la dernière port
+- [annot] bandeau tranché PAR L’IMAGE à 900&nbsp;dpi — muet pour l’OCR automatique
+- [annot] première question, muette pour l’OCR automatique, lue à l’image 900&nbsp;dpi
+- [annot] deuxième question portée par l’OCR 300&nbsp;dpi
+- [annot] le même bayt répété en la page 134 après « &nbsp; &nbsp;bi-qawlihi&nbsp; &nbsp; », occurrence conforme à l’encadré du matn p. 133,
+- [annot] phrase imprimée p. 134, rendue selon l’image 900&nbsp;dpi en deux tuiles — l’OCR automatique ayant dégradé la fin de la phrase&nbs
+- [annot] le matn du pseudo-ḥadīth tranché PAR L’IMAGE à 900&nbsp;dpi en deux tuiles — la lecture OCR dégradée « &nbsp; &nbsp;khabu d-dunyā 
+- [annot] p. 134, matn imprimé concordant à l’OCR
+- [annot] p. 135, lecture de la ligne « &nbsp; &nbsp;al-qismu l-awwal&nbsp; &nbsp; » tranchée à l’image 900&nbsp;dpi — le dessein « &nbsp; &
+- [annot] histoire imprimée p. 135&nbsp; ; le matn du rappel dʿIbn Ḥibbān tranché PAR L’IMAGE à 900&nbsp;dpi — la lecture OCR « &nbsp; &nbsp
+- [annot] première cause « &nbsp; &nbsp;tachakkuku n-nāsi fī dīnihim&nbsp; &nbsp; », omise par l’OCR automatique, tranchée PAR L’IMAGE à 900
+- [annot] « &nbsp; &nbsp;al-iktisābu wa-l-irtizāqu awi l-ightirābu li-qaṣdi l-ichtihār&nbsp; &nbsp; » — la lecture OCR « &nbsp; &nbsp;al-igh
+- [annot] les deux bayts imprimés en clôture de la page 135 et en ouverture de la page 136, tranchés PAR L’IMAGE à 900&nbsp;dpi en bande ple
+- [annot] badge tranché PAR L’IMAGE à 900&nbsp;dpi en ouverture de la page 136
+- [annot] Ṣaḥīḥ d’al-Bukhārī&nbsp; ; livre des funérailles&nbsp; ; chapitre de ce qui est blâmé des pleureuses sur le mort — citation imprim
+- [dd] Vingt-huitième leçon du livre des sciences du ḥadīth (حَدِيث) de première année secondaire (al-Manẓūma al-Bayqūniyya avec le comme
+- [dd] La leçon traite le ḥadīth (حَدِيث) fabriqué (al-mawḍūʾ) — le titleFr pré-mappé du registre porte « &nbsp; &nbsp;Le hadith fabriqué
+- [corps] Et le nāẓim — que Dieu le Très-Haut lui fasse miséricorde — a clôturé sa manẓūma (مَنْظُومَة) par l’exposé de sa dénomination « &n
+- [corps] La leçon s’ouvre en la page imprimée 133 et s’achève en la page 136&nbsp;; la section suivante du manuel (les notices biographique
+- [corps] Les notices biographiques (pages 137 à 139) furent livrées au tour R611 par le sous-agent parallèle du présent tour (directive PAR
+- [annot] ligne vocalisée lue en recadrage 1200 dpi, psm 13
+- [annot] le mot imprimé porte « &nbsp;al-Marī&nbsp; », lu identiquement aux trois passes de lecture — OCR 300 dpi, recadrage 1200 dpi, couc
+- [dd] Section terminale du livre des sciences du ḥadīth (حَدِيث) de première année secondaire (al-Manẓūma al-Bayqūniyya avec le commenta
+- [dd] Les bornes furent tranchées par le DOUBLE sondage, jamais devinées&nbsp;: la page 139 se termine par la notice de Yaḥyā (يَحْيَى) 
+- [dd] La matière fut extraite de la couche texte incorporée du PDF (pdftotext, ordre logique propre), recoupée par OCR tesseract arabe l
+- [dd] Les deux bannières calligraphiques d’ouverture (p.137 et p.140) restent muettes pour tesseract à 1200 dpi et trois binarisations (
+- [dd] Aucune āya rendue, aucun ḥadīth (حَدِيث) prophétique cité dans la section, zéro caractère arabe résiduel, zéro apostrophe droite, 
+- [dd] Section terminale du livre des sciences du ḥadīth (حَدِيث) de première année secondaire (al-Manẓūma al-Bayqūniyya avec le commenta
+- [dd] Les bornes furent tranchées par le DOUBLE sondage, jamais devinées&nbsp;: la page 140 s’ouvre sur la bannière « &nbsp;al-maṣādir w
+- [dd] La matière fut extraite de la couche texte incorporée du PDF (pdftotext, ordre logique propre, caches tr-tmp/r612-incorporated-p14
+- [dd] Aucune āya rendue, aucun ḥadīth (حَدِيث) prophétique cité dans la section, zéro caractère arabe résiduel, zéro apostrophe droite, 
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+
+## ulum-hadith-tanawi-2 — 341 action(s)
+- [annot] date imprimée dégradée dans la couche (« &nbsp;258&nbsp; »), tranchée par l’OCR 300 dpi de la page 15, concordante au canon et aux
+- [annot] al-Jawāhir wa-d-durar fī tarjamat chaykh al-islām Ibn Ḥajar, as-Sakhāwī, 2/956 — référence imprimée dégradée dans la couche (« &nb
+- [dd] Première leçon du livre des sciences du ḥadīth (حَدِيث) de deuxième année secondaire (le commentaire de la Nakhbat al-fikr dʿIbn Ḥ
+- [dd] Les bornes furent tranchées par le DOUBLE sondage, jamais devinées&nbsp;: la page 11 s’ouvre sur les objectifs puis le tamhīd (تَم
+- [dd] La matière fut extraite de la couche texte incorporée (pdftotext, cache tr-tmp/r613-uh2-fulltext.txt), recoupée par l’OCR tesserac
+- [dd] TRAITS SPÉCIFIQUES DU LIVRE 2, documentés&nbsp;: (1) les NOMBRES de la couche texte sont PORTÉS EN ORDRE INVERSÉ (le piège documen
+- [dd] (2) la couche dégrade le texte vocalisé du muṣḥaf d’ouverture (« &nbsp;al-ḥamdu li-llāhi ll-adhī lā yazālu ʿāliman qadīran&nbsp; »
+- [dd] (3) les références bibliographiques imprimées « &nbsp;1/421&nbsp; » et « &nbsp;2/956&nbsp; » (al-Jawāhir wa-d-durar d’as-Sakhāwī) 
+- [dd] (4) le TROISIÈME PASSAGE de la citation d’as-Sakhāwī de l’exploitation (« &nbsp;si j’avais reçu… restreint à adh-Dhahabī… livre or
+- [dd] Aucune āya rendue&nbsp;; aucun ḥadīth (حَدِيث) prophétique cité dans la leçon (les citations du muṭūn sont des paroles d’auteurs)&
+- [annot] aṣ-Ṣiḥāḥ d’al-Jawharī, t. 1, p. 178 — référence imprimée dégradée dans la couche (« &nbsp;1/871&nbsp; »), tranchée par l’OCR 300 d
+- [annot] charḥ Nukhbat al-fikr d’al-Qārī, p. 157 — fragment de référence dégradé dans la couche (« &nbsp;1ṣ7 :5&nbsp; »), tranché par l’OCR
+- [annot] Maqāyīs al-lugha dʿIbn Fāris, t. 2, p. 36, avec retouche — référence lue à 300 dpi, concordante au canon de l’édition Hārūn
+- [annot] ach-Chifā bi-taʿrīf ḥuqūq al-Muṣṭafā d’al-Qāḍī ʿIyāḍ, t. 2, p. 45, avec retouche — référence imprimée dégradée dans la couche (« &
+- [annot] Alfiyya d’as-Suyūṭī, p. 15 — page imprimée dégradée dans la couche (« &nbsp;ṣ51&nbsp; »), tranchée par l’OCR 300 dpi et le recadra
+- [dd] Deuxième leçon du livre des sciences du ḥadīth (حَدِيث) de deuxième année secondaire (le commentaire de la Nakhbat al-fikr dʿIbn Ḥ
+- [dd] Les bornes furent tranchées par le DOUBLE sondage, jamais devinées&nbsp;: la page 17 s’ouvre sur les objectifs, le tamhīd (تَمْهِي
+- [dd] La matière fut extraite de la couche texte incorporée (pdftotext, cache tr-tmp/r614-l2-layer.txt), recoupée par l’OCR tesseract ar
+- [dd] TRAITS SPÉCIFIQUES DE LA LEÇON, documentés&nbsp;: (1) les NOMBRES de la couche texte sont PORTÉS EN ORDRE INVERSÉ (le piège docume
+- [dd] (2) le TROISIÈME HÉMISTICHE des vers d’as-Suyūṭī de l’exploitation est muet pour la couche ET pour tesseract psm 6 à 300 dpi&nbsp;
+- [dd] (3) le tronçon moyen de l’histoire de Mālik (مَالِك) (« &nbsp;il entrait à son bain… il ne cessait de brûler de l’ʿūd&nbsp; ») est
+- [dd] Aucune āya rendue&nbsp;; aucun ḥadīth (حَدِيث) prophétique cité dans la leçon (les récits et citations sont des paroles d’auteurs 
+- [annot] Maqāyīs al-lugha dʿIbn Fāris, t. 6, p. 84 — référence imprimée « &nbsp;84/6&nbsp; », portée « &nbsp;6/48&nbsp; » en miroir par pdf
+- [annot] Lisān al-ʿarab dʿIbn Manẓūr, t. 5, p. 298 — référence imprimée « &nbsp;298/5&nbsp; », portée « &nbsp;5/892&nbsp; » en miroir par p
+- [annot] Al-Kifāya fī ʿilm ar-riwāya d’al-Khaṭīb al-Baghdādī, p. 159 — référence imprimée portée « &nbsp;ṣ951&nbsp; » en miroir par pdftote
+- [annot] Al-Kifāya fī ʿilm ar-riwāya, al-Khaṭīb al-Baghdādī, p. 31 — référence tranchée par le recadrage 900 dpi de la page 25 et par la co
+- [dd] Troisième leçon du livre des sciences du ḥadīth (حَدِيث) de deuxième année secondaire (le commentaire de la Nakhbat al-fikr dʿIbn 
+- [dd] Les bornes furent tranchées par le DOUBLE sondage, jamais devinées&nbsp;: la page 20 s’ouvre sur la bannière, les objectifs (trois
+- [dd] La matière fut extraite de la couche texte incorporée (pdftotext, cache tr-tmp/r615-l3-layer.txt), recoupée par l’OCR tesseract ar
+- [dd] TRAITS SPÉCIFIQUES DE LA LEÇON, documentés&nbsp;: (1) les NOMBRES de la couche pdftotext sont PORTÉS EN ORDRE INVERSÉ (miroir), pi
+- [dd] (2) LE MÉCANISME DE L’INVERSION fut élucidé lors de ce pass&nbsp;: la couche texte lue par la bibliothèque PyMuPDF (ordre logique)
+- [dd] (3) la LISTE DES CONDITIONS du rapporteur du khabar āḥād (page 23), rendue en trois pavés-flèches graphiques MUETS pour la couche 
+- [dd] (4) le premier des trois objectifs de la page 20, muet pour la couche et l’OCR, fut tranché par recadrage (r3-p20-objectifs.png), 
+- [dd] (5) la graphie imprimée « &nbsp;al-fuqahāʾ al-khalafīn&nbsp; » de la citation d’al-Khaṭīb al-Baghdādī (page 25) fut rendue telle q
+- [dd] Aucune āya rendue&nbsp;; les deux ḥadīths prophétiques cités par le manuel (« &nbsp;man kadhaba ʾalayya mutaʿammidan fa-l-yatabaww
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] Il faut que se réunissent chez le rapporteur du khabar āḥād les conditions suivantes, rendues par l’imprimé en trois pavés-flèches
+- [annot] Maqāyīs al-lugha, Ibn Fāris, t. 3, p. 222 — la couche tronque la référence, l’imprimé porte « &nbsp;&nbsp;3/222&nbsp;&nbsp; », rec
+- [annot] Fatḥ al-mughīth, le commentaire de l’Alfiyya du hadith d’al-ʿIrāqī, d’aṣ-Ṣakhāwī, t. 4, p. 11 — l’imprimé grave « &nbsp;&nbsp;11/4
+- [dd] Quatrième leçon du livre des sciences du ḥadīth (حَدِيث) de deuxième année secondaire (le commentaire de la Nakhbat al-fikr dʿIbn 
+- [dd] Les bornes furent tranchées par le DOUBLE sondage, jamais devinées&nbsp;&nbsp;: la page 26 s’ouvre sur la bannière calligraphique 
+- [dd] La matière fut extraite des couches texte incorporées et de l’OCR tesseract arabe local à 300 dpi (psm 4, tessdata ara du dépôt sc
+- [dd] TRAITS SPÉCIFIQUES DE LA LEÇON, documentés&nbsp;&nbsp;: (1) les NOMBRES de la couche pdftotext sont PORTÉS EN ORDRE INVERSÉ (miroi
+- [dd] (2) les PAVÉS GRAPHIQUES muets pour la couche et pour l’OCR 300 dpi furent lus par recadrages&nbsp;&nbsp;: la boîte jaune des obje
+- [dd] (3) le TROISIÈME OBJECTIF — « &nbsp;&nbsp;distinguer le machhūr terminologique du machhūr non terminologique&nbsp;&nbsp; » — fut O
+- [dd] (4) HONNÊTETÉ D’APPARAT&nbsp;&nbsp;: l’OCR 300 dpi de la page 27 porte « &nbsp;&nbsp;ṣaḥḥa-hu Ibn Ḥibbān&nbsp;&nbsp; » là où l’imp
+- [dd] Aucune āya rendue&nbsp;&nbsp;; les cinq ḥadīths prophétiques cités par le manuel sont rendus de l’imprimé en traduction française 
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] Quatre objectifs tracés par la boîte jaune de l’ouverture (quatrième objectif rétabli par le recadrage r02, omis par l’OCR)&nbsp;&
+- [corps] Pour que le hadith soit réputé célèbre, deux conditions se réalisent (boîte jaune, recadrage r04)&nbsp;&nbsp;: (1) que le nombre n
+- [corps] — « &nbsp;&nbsp;al-Laʾāliʾ al-manthūra fī l-aḥādīth al-machhūra&nbsp;&nbsp; » (les perles éparses dans les hadiths célèbres), conn
+- [corps] — « &nbsp;&nbsp;al-Laʾāliʾ al-manthūra fī l-aḥādīth al-machhūra&nbsp;&nbsp; », « &nbsp;&nbsp;ce que la nature a composé et qui n’a
+- [corps] — « &nbsp;&nbsp;al-Maqāṣid al-ḥasana fī bayān kathīr min al-aḥādīth al-muchtahara ʿalā l-alsina&nbsp;&nbsp; » (les fins excellente
+- [corps] — « &nbsp;&nbsp;ad-Durar al-muntathara fī l-aḥādīth al-muchtahara&nbsp;&nbsp; » (les perles éparses dans les hadiths célèbres), d’
+- [corps] — « &nbsp;&nbsp;Kachf al-khafāʾ wa-muzīl al-ilbās ʿammā uchtuhira min al-aḥādīth ʿalā alsinat in-nās&nbsp;&nbsp; » (la levée du vo
+- [annot] Maqāyīs al-lugha dʿIbn Fāris, t. 4, p. 38 — référence imprimée « &nbsp;&nbsp;38/4&nbsp;&nbsp; », portée « &nbsp;&nbsp;4/83&nbsp;&n
+- [annot] Lisān al-ʿarab dʿIbn Manẓūr, t. 1, p. 640, avec aménagement — référence imprimée « &nbsp;&nbsp;640/1&nbsp;&nbsp; », portée « &nbsp
+- [annot] Le Maʿjam al-awsaṭ d’aṭ-Ṭabarānī, t. 7, p. 72 — référence imprimée « &nbsp;&nbsp;72/7&nbsp;&nbsp; », portée « &nbsp;&nbsp;7/27&nbs
+- [annot] Al-Faqīh wa-l-mutafaqqih, al-Khaṭīb al-Baghdādī, t. 2, p. 139 — référence imprimée « &nbsp;&nbsp;139/2&nbsp;&nbsp; », portée « &nb
+- [annot] Muqaddimat Ibn aṣ-Ṣalāḥ, p. 456 — référence imprimée « &nbsp;&nbsp;ṣ&nbsp; : 456&nbsp;&nbsp; », portée « &nbsp;&nbsp;654&nbsp;&nbs
+- [dd] Cinquième leçon du livre des sciences du ḥadīth (حَدِيث) de deuxième année secondaire (le commentaire de la Nakhbat al-fikr dʿIbn 
+- [dd] Les bornes furent tranchées par le DOUBLE sondage, jamais devinées&nbsp;&nbsp;: la page 30 s’ouvre sur la bannière calligraphique 
+- [dd] La matière fut extraite de la couche texte incorporée (pdftotext, caches tr-tmp/r617/p030-dual.txt à p034-dual.txt, couches de la 
+- [dd] TRAITS SPÉCIFIQUES DE LA LEÇON, documentés&nbsp;&nbsp;: (1) les NOMBRES de la couche pdftotext sont PORTÉS EN ORDRE INVERSÉ (miroi
+- [dd] (2) les PAVÉS GRAPHIQUES muets pour la couche et pour l’OCR 300 dpi furent lus par recadrages&nbsp;&nbsp;: les trois pavés verts d
+- [dd] GARDÉ (non sécable) : Mūsā (مُوسَى) fut lue au recadrage 1200 dpi (c4a), la lexie « &nbsp;&nbsp;il fut isolé par al-Ghinjār&nbsp;&nb
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] Comment nomme-t-on celui dont les rapporteurs de toutes les couches ne descendent jamais au-dessous de deux&nbsp;&nbsp;?
+- [corps] Le manuel expose ensuite, en trois pavés graphiques muets pour la couche et pour l’OCR 300 dpi, lus par recadrages 700 à 1800 dpi,
+- [corps] (2) l’isolement d’après l’état des rapporteurs&nbsp;&nbsp;: la narration du hadith se trouve restreinte à un rapporteur unique fia
+- [corps] Le manuel convoque trois activités&nbsp;&nbsp;: (1) exposer la différence entre le ʿazīz et le gharīb — l’élève restituera la dist
+- [annot] Maqāyīs al-lugha dʿIbn Fāris, t. 3, p. 281 — référence imprimée « &nbsp;&nbsp;3/281&nbsp;&nbsp; », portée « &nbsp;&nbsp;182/3&nbsp
+- [annot] Le Grand Dictionnaire (al-Muʿjam al-kabīr) d’aṭ-Ṭabarānī, t. 12, p. 355 — référence imprimée « &nbsp;&nbsp;355/12&nbsp;&nbsp; », p
+- [annot] Taqrīb at-tahdhīb dʿIbn Ḥajar, t. 1, p. 459 — référence imprimée « &nbsp;&nbsp;459/1&nbsp;&nbsp; », tranchée par la lecture image 
+- [annot] Maʿrifat ʿulūm al-ḥadīth (la connaissance des sciences du hadith) d’al-Ḥākim an-Nīsābūrī, p. 59 — référence imprimée « &nbsp;&nbsp
+- [annot] Nuzhat an-naẓar charḥ Nukhbat al-fikr (la promenade de la contemplation) dʿIbn Ḥajar, p. 35 — référence imprimée « &nbsp;&nbsp;ṣ&n
+- [dd] Sixième leçon du livre des sciences du ḥadīth (حَدِيث) de deuxième année secondaire (le commentaire de la Nakhbat al-fikr dʿIbn Ḥa
+- [dd] Les bornes furent tranchées par le DOUBLE sondage, jamais devinées&nbsp;&nbsp;: la page 35 s’ouvre sur la bannière calligraphique 
+- [dd] La matière fut extraite de la couche texte incorporée (pdftotext borné, cache tr-tmp/r619/p035-041-embed.txt), recoupée par l’OCR 
+- [dd] TRAITS SPÉCIFIQUES DE LA LEÇON, documentés&nbsp;&nbsp;: (1) les NOMBRES de la couche pdftotext sont PORTÉS EN ORDRE INVERSÉ (miroi
+- [dd] (2) la LISTE des degrés de l’authentique (page 39) compte SEPT items numérotés&nbsp;&nbsp;: l’OCR 300 dpi en perdit deux (les item
+- [dd] (3) la CHAÎNE d’az-Zuhrī (« &nbsp;&nbsp;az-Zuhrī, de Sālim b. ʿAbd Allāh (اللَّه) b. ʿUmar, de son père&nbsp;&nbsp; »), première d
+- [dd] (4) la fin du matn du hadith d’al-Bukhārí, « &nbsp;&nbsp;après que Dieu l’en a sauvé&nbsp;&nbsp; » (imprimé « &nbsp;&nbsp;baʿda id
+- [dd] (5) l’ISNĀD (إِسْنَاد) du hadith d’aṭ-Ṭabarāní fut tranché par bande image directe 900 dpi concordante à la couche incorporée&nbsp
+- [dd] (6) les PAVÉS GRAPHIQUES muets pour la couche et pour l’OCR furent lus en image directe&nbsp;&nbsp;: la boîte jaune ahdāf ad-dars 
+- [dd] Aucune āya rendue&nbsp;&nbsp;; les deux ḥadīths prophétiques cités par le manuel (celui d’Anas chez al-Bukhārī, « &nbsp;&nbsp;troi
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] La maîtrise se divise en deux&nbsp;&nbsp;: la maîtrise du cœur (ḍabṭ ṣadr), qui est quʾil fixe ce quʾil a entendu de sorte à se le
+- [annot] Lisān al-ʿarab (la langue des Arabes) dʿIbn Manẓūr, t. 13, p. 114 — renvoi imprimé « &nbsp;114/13&nbsp; », inversé en miroir par p
+- [annot] Muqaddimat Ibn aṣ-Ṣalāḥ (l’introduction dʿIbn aṣ-Ṣalāḥ), p. 31-32 — renvoi imprimé « &nbsp;32-31&nbsp; », inversé en miroir par pd
+- [annot] Ach-Chifāʾ bi-taʿrīf ḥuqūq al-Muṣṭafā (la guérison par la reconnaissance des droits de l’Élu) du qāḍī ʿIyāḍ, t. 2, p. 45 — renvoi 
+- [annot] al-Mūqiẓa fī ʿilm al-muṣṭalaḥ (l’avertisseur en la science de la terminologie) d’adh-Dhahabī, p. 28-29 — renvoi imprimé « &nbsp;29
+- [dd] Septième leçon du livre des sciences du ḥadīth (حَدِيث) de deuxième année secondaire (le commentaire de la Nakhbat al-fikr dʿIbn Ḥ
+- [dd] Les bornes furent tranchées par le DOUBLE sondage, jamais devinées&nbsp;&nbsp;: la page 41 s’ouvre sur la bannière calligraphique 
+- [dd] Extraction MULTICOUCHE tr-tmp/r619/ et tr-tmp/r620/ (couche incorporée pdftotext, OCR 300 dpi tesseract psm 4 avec tessdata du dép
+- [dd] Nombres de la couche pdftotext INVERSÉS EN MIROIR (mécanisme R511/R613-R619)&nbsp;&nbsp;: « &nbsp;114/13&nbsp; » → t. 13, p. 114 (
+- [dd] « &nbsp;29-28&nbsp; » → p. 28-29 (al-Mūqiẓa)&nbsp;&nbsp;; chaque inversion tranchée par la couche PyMuPDF fidèle et l’image.
+- [dd] Adjudications mot à mot documentées&nbsp;&nbsp;: matn du quote tranché au 900 dpi — « &nbsp;fa-l-tatardad fī t-taqlīd ḥaythu t-taf
+- [dd] « &nbsp;min al-machhūrīn&nbsp; » (OCR 300 dpi) face à « &nbsp;min ach-chuhūrīn&nbsp; » (image 600-900 dpi), même racine ch-h-r, re
+- [dd] « &nbsp;wa-huwa maʿa dhālika yarfaʿu ʿan ḥālin min baʿdi mā nfarada bi-hi min ḥadīthi-hi munkaran&nbsp; » porté tel qu’imprimé (le
+- [dd] « &nbsp;b. ʿĀqiba&nbsp; » porté d’après la lecture image directe 600 dpi (l’OCR 300 dpi lit « &nbsp;b. ʿAlqama&nbsp; », divergence
+- [dd] Un seul hadith prophétique rendu de l’imprimé dans les exemples&nbsp;&nbsp;; aucune āya rendue (doctrine de muṣṭalaḥ, zéro verset 
+- [corps] La boîte jaune du matn livre la parole du ḥāfiẓ Ibn Ḥajar — que Dieu lui fasse miséricorde&nbsp;&nbsp;: « &nbsp;&nbsp;Si la maîtri
+- [corps] La deuxième section&nbsp;&nbsp;: que son rapporteur soit du nombre des plus célèbres par la véracité et la fiabilité (al-machhūrīn
+- [annot] Maqāyīs al-lugha (les mesures de la langue) dʿIbn Fāris, t. 2, p. 87 — renvoi imprimé « &nbsp;&nbsp;87/2&nbsp;&nbsp; », inversé en
+- [annot] Maqāyīs al-lugha dʿIbn Fāris, t. 3, p. 180, avec adaptation — renvoi imprimé « &nbsp;&nbsp;180/3&nbsp;&nbsp; », inversé en miroir 
+- [dd] Huitième leçon du livre des sciences du ḥadīth (حَدِيث) de deuxième année secondaire (le commentaire de la Nakhbat al-fikr dʿIbn Ḥ
+- [dd] Les bornes furent tranchées par le DOUBLE sondage, jamais devinées&nbsp;&nbsp;: la page 47 s’ouvre sur la bannière calligraphique 
+- [dd] Extraction MULTICOUCHE tr-tmp/r621/ (couches pdftotext, OCR 300 dpi tesseract avec tessdata du dépôt scripts-translate/tessdata, c
+- [dd] Nombres de la couche pdftotext INVERSÉS EN MIROIR (mécanisme R511/R613-R620)&nbsp;&nbsp;: « &nbsp;&nbsp;2/78&nbsp;&nbsp; » → t. 2,
+- [dd] « &nbsp;&nbsp;3/081&nbsp;&nbsp; » → t. 3, p. 180, avec adaptation (entrée ch-dh-dh, OCR et image concordantes « &nbsp;&nbsp;180/3&
+- [dd] « &nbsp;&nbsp;97&nbsp;&nbsp; » → p. 79 (Muqaddimat Ibn aṣ-Ṣalāḥ, ADJ6 image directe, vlm-I concordant)&nbsp;&nbsp;; chaque inversi
+- [dd] Adjudications mot à mot documentées&nbsp;&nbsp;: matn du quote p. 47 tranché par QUATRE lectures concordantes (crops A, P, S1, S2 
+- [dd] « &nbsp;&nbsp;fa-in khuwwifa bi-arjaḥ&nbsp;&nbsp; » porté d’après l’OCR, vlm-A et vlm-S2 — le « &nbsp;&nbsp;khullifa&nbsp;&nbsp; »
+- [dd] Dīnār&nbsp;&nbsp; » rétabli par ADJ3 (l’OCR avait perdu « &nbsp;&nbsp;fa-rāwā-hu&nbsp;&nbsp; »)&nbsp;&nbsp;; renvoi at-Tirmidhī p.
+- [dd] Abū (أَبُو) l-Aswad&nbsp;&nbsp; » (OCR concordant&nbsp;&nbsp;; vlm-H « &nbsp;&nbsp;
+- [dd] GARDÉ (non sécable) : Abū (أَبُو) Hurayra&nbsp;&nbsp; » récusé)&nbsp;&nbsp;; citation d’al-Khaṭīb p. 50-51 tranchée par ADJ4/ADJ5 im
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] La boîte du matn livre la parole du ḥāfiẓ Ibn Ḥajar — que Dieu lui fasse miséricorde&nbsp;&nbsp;: « &nbsp;&nbsp;Et l’ajout du rapp
+- [annot] al-Mufradāt fī gharīb al-Qurʾān (les mots à sens unique du Coran) d’ar-Rāghib al-Aṣfahānī, p. 560 — renvoi imprimé « &nbsp;&nbsp;6
+- [annot] Maqāyīs al-lugha (les mesures de la langue) dʿIbn Fāris, t. 5, p. 476 — renvoi imprimé « &nbsp;&nbsp;5/674&nbsp;&nbsp; », inversé 
+- [annot] an-Nukat ʿalā kitāb Ibn aṣ-Ṣalāḥ (les remarques critiques sur le livre dʿIbn aṣ-Ṣalāḥ) du ḥāfiẓ Ibn Ḥajar, t. 2, p. 675 — renvoi i
+- [annot] al-ʿIlal (les défauts) dʿIbn Abī (أَبِي) Ḥātim, t. 5, p. 359 — renvoi imprimé « &nbsp;&nbsp;5/953&nbsp;&nbsp; », inversé en miroir
+- [annot] an-Nukat ʿalā kitāb Ibn aṣ-Ṣalāḥ du ḥāfiẓ Ibn Ḥajar, t. 2, p. 680 — renvoi imprimé « &nbsp;&nbsp;86&nbsp;&nbsp; », inversé en miro
+- [annot] Muqaddimat Ibn aṣ-Ṣalāḥ (l’introduction dʿIbn aṣ-Ṣalāḥ), p. 338 — renvoi imprimé mangé par pdftotext (« &nbsp;&nbsp;3 :8&nbsp;&nbs
+- [annot] al-Kifāya fī ʿilm ar-riwāya (le suffisant en science de la transmission) d’al-Khaṭīb al-Baghdādī, p. 141 — renvoi imprimé « &nbsp;
+- [annot] Ṣaḥīḥ Muslim avec le charḥ d’an-Nawawī, t. 1, p. 65 — citation portée telle qu’imprimée, image 1800 dpi et OCR concordantes&nbsp;&
+- [dd] Neuvième leçon du livre des sciences du ḥadīth (حَدِيث) de deuxième année secondaire (le commentaire de la Nakhbat al-fikr dʿIbn Ḥ
+- [dd] Les bornes furent tranchées par le DOUBLE sondage, jamais devinées&nbsp;&nbsp;: la page 52 s’ouvre sur la bannière calligraphique 
+- [dd] Extraction MULTICOUCHE tr-tmp/r622/ (couches pdftotext, couches logiques p052-pymu à p056-pymu, OCR tesseract 300-1800 dpi avec te
+- [dd] Nombres de la couche pdftotext INVERSÉS EN MIROIR (mécanisme R511/R613-R620), chaque inversion tranchée par l’image, jamais deviné
+- [dd] « &nbsp;&nbsp;5/674&nbsp;&nbsp; » → t. 5, p. 476 (Maqāyīs al-lugha dʿIbn Fāris, entrée n-k-r — ADJ23 image directe, OCR 1800 dpi c
+- [dd] « &nbsp;&nbsp;576&nbsp;&nbsp; » → t. 2, p. 675 (an-Nukat ʿalā kitāb Ibn aṣ-Ṣalāḥ du ḥāfiẓ Ibn Ḥajar — ADJ19 image directe et OCR 3
+- [dd] « &nbsp;&nbsp;5/953&nbsp;&nbsp; » → t. 5, p. 359 (al-ʿIlal dʿIbn Abī (أَبِي) Ḥātim — ADJ37 image directe et OCR 1500 dpi concordan
+- [dd] « &nbsp;&nbsp;3:8&nbsp;&nbsp; » mangé par pdftotext → p. 338 (Muqaddimat Ibn aṣ-Ṣalāḥ — ADJ31b image directe 1200 dpi)&nbsp;&nbsp;
+- [dd] « &nbsp;&nbsp;86&nbsp;/&nbsp;68&nbsp;&nbsp; » → t. 2, p. 680 (an-Nukat, seconde citation — ADJ30 zoom 1800 dpi, OCR et image conco
+- [dd] « &nbsp;&nbsp;1141&nbsp;&nbsp; » → p. 141 (al-Kifāya fī ʿilm ar-riwāya d’al-Khaṭīb al-Baghdādī — ADJ47b image directe 1800 dpi, OC
+- [dd] Adjudications mot à mot documentées&nbsp;&nbsp;: gloses du fahm tranchées par ADJ36/ADJ38/ADJ39 image directe 1500-1800 dpi (« &nb
+- [dd] « &nbsp;&nbsp;ar-rājiḥ&nbsp;&nbsp;: le fort en poids, et peser la chose de sa main: l’avoir pesée et examiné ce qui s’incline en e
+- [dd] Saʿd tranché par ADJ9/ADJ13/ADJ14/ADJ15/ADJ21 et ADJ41 image directe 1500-1800 dpi, mot « &nbsp;&nbsp;al-mawāqiʾ&nbsp;&nbsp; » por
+- [dd] « &nbsp;&nbsp;ʿan Ḥumayd&nbsp;&nbsp; », « &nbsp;&nbsp;munqaṭiʿan&nbsp;&nbsp; », « &nbsp;&nbsp;arāda Wākiʿ as-sitr&nbsp;&nbsp; » co
+- [dd] Deux hadiths prophétiques rendus de l’imprimé dans les exemples (le hadith de la voie de Ḥabīb b. Ḥabīb, avec l’arrêt Abū (أَبُو) 
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] La boîte du matn livre la parole du ḥāfiẓ Ibn Ḥajar — que Dieu lui fasse miséricorde&nbsp;&nbsp;: « &nbsp;&nbsp;Et avec la faibles
+- [corps] Les expressions des muḥaddithūn ont varié dans la délimitation du méconnu, suivant la variation de ses emplois dans le dire des im
+- [dd] Dixième leçon du livre des sciences du ḥadīth (حَدِيث) de deuxième année secondaire (le commentaire de la Nakhbat al-fikr dʿIbn Ḥa
+- [dd] Les bornes furent tranchées par le DOUBLE sondage, jamais devinées&nbsp;&nbsp;: la page 57 s’ouvre sur la bannière calligraphique 
+- [dd] Extraction MULTICOUCHE tr-tmp/r630/ (couche incorporée pdftotext p057-063-embed.txt, couches logiques p057-pymu à p063-pymu, OCR t
+- [dd] « &nbsp;&nbsp;at-tafarrud&nbsp;&nbsp; » retenu contre « &nbsp;&nbsp;an-infirād&nbsp;&nbsp; » dans la glose du fard relatif (recadr
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] La bannière de la leçon ouvre sur la boîte des objectifs portant quatre buts, lus en image directe sur le recadrage dédié des obje
+- [corps] Le commentaire du manuel pose d’abord les deux gloses du texte&nbsp;&nbsp;: le fard relatif (al-fard an-nasabī) est le fait d’être
+- [corps] GARDÉ (non sécable) : Ibn Fāris&nbsp;&nbsp;; 1/3636]&nbsp;&nbsp; », chiffres tranchés sur l’image à 2400 dpi (glyphes 3-6-3-6 puis b
+- [corps] GARDÉ (non sécable) : Dīnār d’après Ibn ʿUmar que le Messager de Dieu (que Dieu prie sur lui et lui donne la paix) a dit&nbsp;&nbsp;
+- [corps] L’apparat consigne que la lettre exacte de ce passage, dans la couche OCR, porte des lignes entremêlées&nbsp;&nbsp;; le sens ci-de
+- [corps] GARDÉ (non sécable) : Ibn Fāris&nbsp;&nbsp;; 3/221]&nbsp;&nbsp; », tranché contre la suite renversée « &nbsp;&nbsp;122&nbsp;&nbsp; »
+- [corps] GARDÉ (non sécable) : Ziyād d’après Abū (أَبُو) Hurayrah avec la formule « &nbsp;&nbsp;fa-in ghumma ʿalaykum fa-akmilū ʿuddata chaʿb
+- [corps] GARDÉ (non sécable) : Ibn Fāris&nbsp;&nbsp;; 4/210]&nbsp;&nbsp; », tranché à 900 dpi (glyphes lus de droite à gauche&nbsp;&nbsp;: 4 
+- [corps] Si l’on trouve, l’on sait par cela que le ḥadīth (حَدِيث) a un original vers qui revenir&nbsp;&nbsp;; sinon, non — renvois de l’im
+- [corps] GARDÉ (non sécable) : Ibn Rajab&nbsp;&nbsp;; p.&nbsp;&nbsp;126]&nbsp;&nbsp; », chiffres épelés 1-2-6 à 900 dpi et concordants à la s
+- [corps] La boîte de l’évaluation porte trois consignes, lues en image directe sur le recadrage ADJ13 et recoupées par la couche logique&nb
+- [corps] La boîte d’exploitation cite l’imām (إِمَام) Ibn aṣ-Ṣalāḥ, que Dieu lui fasse miséricorde&nbsp;&nbsp;: « &nbsp;&nbsp;ce n’est pas 
+- [corps] La consigne d’exploitation demande ensuite&nbsp;&nbsp;: considère(?) le propos dʿIbn aṣ-Ṣalāḥ et extrais-en la sorte de faiblesse 
+- [dd] Onzième leçon du livre des sciences du ḥadīth (حَدِيث) de deuxième année de l’enseignement secondaire traditionnel (le commentaire
+- [dd] Bornes tranchées par double sondage jamais deviné&nbsp;&nbsp;: la page 62 porte la fin de la leçon 10 (exploitation et préparation
+- [dd] Méthode&nbsp;&nbsp;: trois couches de lecture par page (texte incorporé, couche logique, reconnaissance optique à 300 points au po
+- [dd] Nombres d’édition tranchés sur l’image, jamais devinés&nbsp;&nbsp;: la référence lexicographique de la page 64 se lit [Lisān al-ʿa
+- [dd] La ligne d’ouverture de la liste des livres est tranchée par la couche logique&nbsp;&nbsp;: « &nbsp;&nbsp; les traditionnistes&nbs
+- [dd] Aucune citation coranique ne figure dans cette leçon&nbsp;&nbsp;: nul recours au cache coranique, rien à rendre.
+- [dd] Le verbe médian de la citation de l’Imām (إِمَام) Sufyān ath-Thawrī (bloc d’exploitation de la page 66) fut lu en divergence entre
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] Seconde question&nbsp;&nbsp;: « &nbsp;&nbsp; pourquoi celui qui examine le hadith divergent a-t-il besoin des deux métiers&nbsp;&n
+- [dd] Douzième leçon du livre des sciences du ḥadīth (حَدِيث) de deuxième année de l’enseignement secondaire traditionnel (le commentair
+- [dd] Bornes tranchées par double sondage jamais deviné&nbsp;&nbsp;: la page 67 clôt la leçon 11 (bloc « &nbsp;&nbsp; je m’inspire et j’
+- [dd] Voisins intacts&nbsp;&nbsp;: les leçons 1 à 11 (docIds pdf-mut23h2u-255 à pdf-mut23h2u-265, toutes livrées — la leçon 10 en R630, 
+- [dd] Méthode&nbsp;&nbsp;: trois couches de lecture par page (texte incorporé, couche logique, reconnaissance optique à 300 points au po
+- [dd] Loi des chiffres vérifiée sur cette leçon&nbsp;&nbsp;: la couche optique échange l’ordre volume/page et peut renverser la suite de
+- [dd] Divergences de lecture consignées et non retenues&nbsp;&nbsp;: le verbe de la condition du Compagnon tardif — « &nbsp;&nbsp; lam y
+- [dd] Zéro āya dans cette leçon (cache coranique non sollicité), zéro arabe, zéro apostrophe droite.
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] La consigne de préparation oriente vers la leçon 13, consacrée aux activités pratiques&nbsp;&nbsp;: « &nbsp;&nbsp; prépare, en coo
+- [dd] Treizième leçon du livre des sciences du ḥadīth (حَدِيث) de deuxième année de l’enseignement secondaire traditionnel (le commentai
+- [dd] Bornes tranchées par double sondage jamais deviné&nbsp;: la page 71 clôt la leçon 12 (bloc « &nbsp;&nbsp;je m’inspire et j’inspire
+- [dd] Aucun renvoi bibliographique chiffré dans cette leçon — la loi d’inversion des chiffres (la couche texte renverse l’ordre des chif
+- [dd] Méthode&nbsp;: trois couches de lecture par page (texte incorporé, couche logique, reconnaissance optique à 300 points au pouce — 
+- [dd] Divergences de lecture consignées et non retenues&nbsp;: la bande verte du champ des activités — « &nbsp;&nbsp;taṭbīqāt fī maṣādir
+- [corps] Le sondage de la page 74 en fixe le seuil&nbsp;: la bannière « &nbsp;&nbsp;ad-dars 14&nbsp;&nbsp; » y ouvre une leçon consacrée au
+- [dd] Quatorzième leçon du livre des sciences du ḥadīth (حَدِيث) de deuxième année de l’enseignement secondaire traditionnel (le comment
+- [dd] Bornes tranchées par le DOUBLE sondage, jamais devinées&nbsp;: la page 73 clôt la leçon 13 (les activités de présentation, puis la
+- [dd] Extraction MULTICOUCHE&nbsp;: extraction dédiée scripts-translate/uh2-extract-268.py (patron hadith2-extract-l11.py — PyMuPDF page
+- [dd] NOMBRES et renvois tranchés par recoupement des couches et de l’image, jamais devinés&nbsp;: la référence lexicographique de la pa
+- [dd] TRANCHEMENT DOCUMENTÉ DU MATN&nbsp;: la fin du texte encadré de la page 74 est portée par la bande d’image dédiée « &nbsp;et le pr
+- [dd] Zéro āya imprimée dans cette leçon (cache coranique non sollicité, rien à rendre)&nbsp;; aucun ḥadīth (حَدِيث) prophétique à référ
+- [dd] Zéro arabe, zéro apostrophe droite, guillemets appariés&nbsp;; voisins intacts&nbsp;: la leçon 13 (docId pdf-mut23h2u-267, livrée,
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] GARDÉ (non sécable) : Et la chute (as-saqaṭ)&nbsp;: elle n’est que du commencement de la chaîne, du côté du compilateur (muṣannif), 
+- [corps] À cela renvoie la parole du ḥāfiẓ Ibn Ḥajar — que Dieu lui fasse miséricorde&nbsp;: « &nbsp;et la chute&nbsp;: elle n’est que du c
+- [annot] fragment final de la condition dégradé dans les deux couches, rendu par le sens, consigné
+- [annot] Muqaddimat Ibn aṣ-Ṣalāḥ (l’introduction dʿIbn aṣ-Ṣalāḥ), page 51 — le nom du premier exemple tranché par la couche brute univoque 
+- [annot] à voir&nbsp; : Muqaddimat Ibn aṣ-Ṣalāḥ, pages 53, en modifiant — le « &nbsp; 53&nbsp; » porté par la lecture d’image, la couche in
+- [annot] at-Tamhīd (le remplissage), dʿIbn ʿAbd al-Barr, tome 1, page 2 — le fragment final de la citation diverge entre couches, la lectur
+- [annot] item porté en fragments colonnés par la couche incorporée et en entier par la lecture d’image — convergence des deux couches
+- [annot] Fatḥ al-Maghīth bi-charḥ alfiyyat al-ḥadīth li-l-ʿIrāqī (la victoire accordée au commentaire de l’Alfiyya du ḥadīth (حَدِيث) d’al-
+- [annot] passage porté par la lecture d’image seule, la couche incorporée dégradée à un jeton isolé à cet endroit — rendu par le sens, jama
+- [annot] at-Tamhīd, dʿIbn ʿAbd al-Barr, tome 1, page 2 — le fragment central tranché par la lecture d’image contre le jeton fantôme « &nbsp
+- [dd] Quinzième leçon du livre des sciences du ḥadīth (حَدِيث) de deuxième année de l’enseignement secondaire traditionnel (le commentai
+- [dd] Bornes tranchées par le DOUBLE sondage, jamais devinées&nbsp;: la page 77 clôt la leçon 14 (livrée en R642, docId pdf-mut23h2u-268
+- [dd] PAGE 79&nbsp; » de tr-tmp/uh2-l268-raw.txt, extraction dédiée de la leçon 14), couches incorporées des pages 80 à 83 (tr-tmp/qa-cr
+- [dd] GARDÉ (non sécable) : TST&nbsp; » est tranché par la lecture d’image « &nbsp; si tu interroges celui que tu veux d’entre eux au suje
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [corps] En la langue&nbsp;: l’origine de « &nbsp; arsala&nbsp; » dénote l’extension (al-imtidād — la couche fixe portant « &nbsp; al-mutam
+- [corps] le dire des jeunes Successeurs (aṣghar at-tābiʿīn) — comme az-Zuhrī et Yaḥyā (يَحْيَى) b.&nbsp;Saʿīd al-Anṣārī&nbsp;: « &nbsp; le 
+- [annot] Fatḥ al-Maghīth (la victoire accordée au commentaire de l’Alfiyya du ḥadīth (حَدِيث)), d’ath-Ṣakhāwī, tome 1, page 199 — le lexème
+- [dd] Seizième leçon du livre des sciences du ḥadīth (حَدِيث) de deuxième année de l’enseignement secondaire traditionnel (le commentair
+- [dd] Extraction MULTICOUCHE&nbsp;: couches brute et fix à mots réinversés des pages 83 à 91 (tr-tmp/uh2-l270-raw.txt, extraction dédiée
+- [dd] DIX lectures d’images consignées en deux sous-passes (loi du budget&nbsp;: six lectures par sous-passe, méthode R645)&nbsp;: R646 
+- [dd] Sahl b. ʿAskar, la rupture aux deux places) — les jetons dégradés de la couche texte « &nbsp; al-faqīh&nbsp; » (lu « &nbsp; al-faf
+- [dd] CORRIGÉS D’OCR documentés&nbsp;: les inversions de graphie « &nbsp; ṭaqis&nbsp; » = as-suqūṭ et « &nbsp; manqaṭaʿ&nbsp; » = al-mun
+- [dd] LOI DES NOMBRES (définie en R646)&nbsp;: dans les couches extraites, les groupes de chiffres joints par une barre oblique se lisen
+- [corps] GARDÉ (non sécable) : Sahl b. ʿAskar sont deux fiables (thiqatān)&nbsp;; et la transmission de ʿAbd ar-Razzāq d’après Sufyān ath-Tha
+- [dd] Dix-septième leçon du livre des sciences du ḥadīth (حَدِيث) de deuxième année de l’enseignement secondaire traditionnel (le commen
+- [dd] Extraction MULTICOUCHE&nbsp;: couches brute et fix à mots réinversés des pages 88 à 97 (tr-tmp/uh2-l271-raw.txt, extraction dédiée
+- [dd] DIX lectures d’images consignées en trois sous-passes (loi du budget&nbsp;: six lectures par sous-passe, méthode R646)&nbsp;: sous
+- [dd] LOI DES NOMBRES (définie en R646, étendue en R648)&nbsp;: dans la couche brute, les nombres isolés se lisent à l’identique de l’im
+- [dd] ZÉRO ĀYA dans la leçon (aucun verset imprimé aux pages 88 à 92 — cache coranique non sollicité)&nbsp;; la définition lexicale du m
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [dd] Dix-huitième leçon du livre des sciences du ḥadīth (حَدِيث) de deuxième année de l’enseignement secondaire traditionnel (le commen
+- [dd] Charf an-Nawawī, page 31 — telle qu’imprimée] avec ses deux consignes, puis l’en-tête de la préparation de la leçon suivante à deu
+- [dd] Extraction MULTICOUCHE&nbsp;: couches brute et décodée des pages 93 à 97 (tr-tmp/uh2-l272-raw.txt, matière préparée en R651 par l’
+- [dd] ONZE lectures d’images consignées (tr-tmp/qa-crops-r653/, loi du budget)&nbsp;: la page 93 entière à 300 dpi (objectifs, tamhīd (ت
+- [dd] ADJUDICATIONS PAR IMAGE&nbsp;: le troisième objectif lu « &nbsp; que j’évite ce qui atteint la probité et la précision&nbsp; » con
+- [dd] ORDRE DES DIX CAUSES du matn établi par double lecture d’image (300 dpi + 600 dpi) — le mensonge, le soupçon, la grave erreur, la 
+- [dd] ANOMALIE DE POINT documentée&nbsp;: le quatrième terme du matn imprimé avec le point du ghayn effacé (lu « &nbsp; ʿafalth&nbsp; » 
+- [dd] EN-TÊTE DE L’EXPOSITION lu « &nbsp; at-tabṣīṭ&nbsp; » à l’image (p94-titre2.png) contre « &nbsp; at-taḥlīl&nbsp; » de la couche te
+- [dd] NUMÉRO DE RENVOI rendu tel qu’imprimé&nbsp;: at-Taqrīb wa-t-taysīr page 31 (zoom image p96-num2.png — l’inversion mécanique « &nbs
+- [dd] ZÉRO ĀYA dans la leçon (aucun verset imprimé aux pages 93 à 96 — cache coranique non sollicité)&nbsp;; la citation d’an-Nawawī ren
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [annot] Muqaddimat Ibn aṣ-Ṣalāḥ, page 236 — l’inversion « &nbsp;632&nbsp; » de la couche décodée récusée par l’image
+- [dd] Dix-neuvième leçon du livre des sciences du ḥadīth (حَدِيث) de deuxième année de l’enseignement secondaire traditionnel (le commen
+- [dd] Extraction MULTICOUCHE&nbsp;: couches brute et décodée des pages 97 à 101 (tr-tmp/uh2-l273-raw.txt — la matière de la page 97 prép
+- [dd] ADJUDICATIONS PAR IMAGE&nbsp;: le texte encadré lu « &nbsp;le premier&nbsp;: le forgé, le deuxième&nbsp;: le délaissé, le troisièm
+- [dd] ZÉRO ĀYA dans la leçon (aucun verset imprimé aux pages 97 à 101 — cache coranique non sollicité).
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [dd] Vingtième leçon du livre des sciences du ḥadīth (حَدِيث) de deuxième année de l’enseignement secondaire traditionnel (le commentai
+- [dd] Extraction MULTICOUCHE&nbsp;: couches brute, réinversée et décodée des pages 102 à 116 (tr-tmp/uh2-l274-raw.txt — 39 054 car, tr-t
+- [dd] TRENTE lectures d’images consignées (tr-tmp/qa-crops-r655/, 300 dpi entières + recadrages 600 dpi + zooms 900-1200 dpi)&nbsp;: la 
+- [dd] ADJUDICATIONS PAR IMAGE&nbsp;: le mot final du texte encadré lu « &nbsp;fa-l-maʿlūl&nbsp; » (« &nbsp;alors c’est le motivé&nbsp; »
+- [dd] « &nbsp;ʿindanā&nbsp; » (chez nous) confirmé au même zoom (z5)&nbsp;; le premier item de l’évaluation lu « &nbsp;ce par quoi se co
+- [dd] « &nbsp;al-muṣraḥ bi-hi&nbsp; » (l’explicité) adjudiqué mot à mot au zoom 1200 dpi (z13) contre les bruits de couche&nbsp;; le jug
+- [dd] ZÉRO ĀYA dans la leçon (aucun verset imprimé aux pages 102 à 106 — cache coranique non sollicité).
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [annot] fin de la clause imprimée dégradée, déclarée telle quelle
+- [annot] fin de la clause imprimée dégradée, déclarée telle quelle
+- [annot] fin de la clause imprimée fragmentée, déclarée telle quelle
+- [dd] GARDÉ (non sécable) : Vingt-et-unième leçon du livre des sciences du ḥadīth (حَدِيث) de deuxième année de l’enseignement secondaire 
+- [dd] Extraction MULTICOUCHE&nbsp;: couches brute, réinversée et décodée des pages 107 à 121 (tr-tmp/uh2-l275-raw.txt — 40 471 car, tr-t
+- [dd] QUARANTE-CINQ lectures d’images consignées (tr-tmp/qa-crops-r656/&nbsp;: vingt-quatre bandes 300 dpi + zooms 900-1600 dpi) et les 
+- [dd] ADJUDICATIONS PAR IMAGE&nbsp;: le quatrième objectif complété par l’image « &nbsp;que je maîtrise les ḥadīth (حَدِيث) que j’appren
+- [dd] Masʿūd] contre la couche fragmentée&nbsp;; la recommandation de ʿAlī b. Abī (أَبِي) Ṭālib rendue « &nbsp;tadhākarū ce ḥadīth (حَدِ
+- [dd] ZÉRO ĀYA dans la leçon (aucun verset imprimé aux pages 107 à 114 — cache coranique non sollicité).
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [annot] Sunan Ibn Māja, le livre de l’aumône légale, le chapitre de ce qui est venu — fin du titre imprimée fragmentée, déclarée telle que
+- [dd] Vingt-deuxième leçon du livre des sciences du ḥadīth (حَدِيث) de deuxième année de l’enseignement secondaire traditionnel (le comm
+- [dd] Extraction MULTICOUCHE&nbsp;: couches brute, réinversée et décodée des pages 115 à 133 (tr-tmp/uh2-l276-raw.txt — 45 209 car, tr-t
+- [dd] VINGT lectures d’images consignées (tr-tmp/qa-crops-r657/&nbsp;: 18 bandes 300 dpi + 2 zooms + 2 zooms 900 dpi p.115-116) — TOUTE 
+- [dd] « &nbsp;incomplet, et il a commis la dissimulation&nbsp; » — imprimé « &nbsp;bi-laʿnatih&nbsp; » tranché par deux lectures d’image
+- [dd] « &nbsp;ātqana/ittafaqa&nbsp; » — deux variantes d’impression du même passage (condition a&nbsp;: « &nbsp;ittafaqa&nbsp; » à 900 d
+- [dd] ZÉRO ĀYA (cache coranique non sollicité).
+- [dd] Rédaction FR-seule tr-tmp/lesson-uh2-pdf-mut23h2u-276-fr.html sur le gabarit R656 (h1 summary + lesson-meta documentation + object
+- [dd] Task ID R657&nbsp;: livraison conforme, pas de doublon (hadith-2es CLOS 30/30, tafsir-5ep CLOS 122/122, GARDE-DOUBLON par htmlFr)&
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [dd] Leçon 23 du livre des sciences du ḥadīth (حَدِيث) de deuxième année de l’enseignement secondaire traditionnel (pages 120 à 124 de 
+- [dd] TROU DE SÉQUENCE COMBLÉ&nbsp;: la leçon 23 était la seule du volume restée sans htmlFr après les livraisons R659-R664 (leçons 22/2
+- [dd] EXTRACTION MULTICOUCHE (héritage R658 recomplété)&nbsp;: couche texte BRUTE en ordre LTR brut (les pages de ce manuel versent le t
+- [dd] CHIFFRES DES CITATIONS en inversion par paires documentée (règle « &nbsp;94-25&nbsp; » = 49-52, jamais devinée — l’IMAGE fait auto
+- [dd] TROIS lectures d’images nouvelles consignées (tr-tmp/qa-crops-r665&nbsp;: composites bande gauche p.123 et p.124 à 600 dpi)&nbsp;+
+- [dd] ADJUDICATIONS MAJEURES&nbsp;: le matn dʿIbn Ḥajar rendu tel qu’imprimé par image 600 dpi (crop p120-tamhid-matn)&nbsp;: « &nbsp;… 
+- [dd] GARDÉ (non sécable) : Marjim&nbsp; » rendu tel qu’imprimé à la première mention (image 600 dpi)&nbsp;: la correction du ḥadīth (حَدِ
+- [dd] « &nbsp;à Uḥud&nbsp; » rendu tel qu’imprimé (« bi-Uḥud », sans damme)&nbsp;; l’akḥal rendu tel qu’imprimé « &nbsp;une veine de la 
+- [dd] ZÉRO ĀYA (aucun verset coranique dans la leçon — le cache coranique n’est pas sollicité)&nbsp;;
+- [dd] Rédaction FR-seule tr-tmp/lesson-uh2-pdf-mut23h2u-277-fr.html sur le gabarit R664 (h1 summary + lesson-meta documentation + les ne
+- [dd] Task ID R665&nbsp;: livraison conforme, pas de doublon (GARDE-DOUBLON par htmlFr — leçon 277 jamais touchée avant ce tour, registr
+- [dd] MACHINE du tick&nbsp;: token push PRÉSENT (.auth/gh-token, jamais affiché — réinstallé par l’utilisateur 09-11 soir, push réel de 
+- [dd] PARALLÈLE&nbsp;: 1 (sous-agent sur hadith-3es-401 lancé en fin de passe)&nbsp;; jamais deux ouvriers sur le même slot.
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [dd] Vingt-quatrième leçon du livre des sciences du ḥadīth (حَدِيث) de deuxième année de l’enseignement secondaire traditionnel (le com
+- [dd] Extraction MULTICOUCHE&nbsp;: couches brute, réinversée et décodée des pages 125 à 140 (tr-tmp/uh2-l278-raw.txt — 36 329 car, tr-t
+- [dd] ONZE lectures d’images consignées (tr-tmp/qa-crops-r658/&nbsp;: 15 bandes 300 dpi + 4 pages pleines + 5 zooms 900 dpi + 2 zooms co
+- [dd] « &nbsp; al-Ilmāʿ&nbsp; » à la couche texte et au zoom complémentaire)&nbsp;: rendu sous la forme canonique du titre « &nbsp; al-I
+- [dd] ZÉRO ĀYA (l’énoncé « &nbsp; ne vendez pas l’or contre l’or, sinon à égalité&nbsp; » est un ḥadīth (حَدِيث) du Ṣaḥīḥ d’al-Bukhārī, 
+- [dd] Rédaction FR-seule tr-tmp/lesson-uh2-pdf-mut23h2u-278-fr.html sur le gabarit R657 (h1 summary + lesson-meta documentation + object
+- [dd] Task ID R658&nbsp;: livraison conforme, pas de doublon (hadith-2es CLOS 30/30, tafsir-5ep CLOS 122/122, GARDE-DOUBLON par htmlFr —
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [annot] point d’interrogation de la couche texte
+- [dd] Vingt-cinquième leçon du livre des sciences du ḥadīth (حَدِيث) de deuxième année de l’enseignement secondaire traditionnel (pages 
+- [dd] Extraction MULTICOUCHE&nbsp;: couches brute et réinversée des pages 128 à 150 (tr-tmp/uh2-l279-raw.txt — 27 820 car, script script
+- [dd] QUINZE lectures d’images consignées (tr-tmp/qa-crops-r659-uh2&nbsp;: 2 pages pleines 300 dpi, 6 zooms 300 dpi, 3 zooms 900 dpi, 4 
+- [dd] « &nbsp; al-mutaʿalliqa bi-ʿulūm al-ḥadīth&nbsp; » (relatifs aux sciences du ḥadīth (حَدِيث)) rendu par image directe 1200 dpi con
+- [dd] « &nbsp; al-maqṣūd&nbsp; » confirmé (zoom 900 dpi + couche texte) contre « &nbsp; al-quṣūd&nbsp; » de la lecture pleine page récus
+- [dd] « &nbsp; al-iqtiṣār&nbsp; » confirmé par la couche texte réinversée + l’image directe contre « &nbsp; al-iqtiṣād&nbsp; » de la lec
+- [dd] « &nbsp; miftāḥ al-ʿināya&nbsp; » (la clef du soin) confirmé par deux images directes 1500 dpi contre « &nbsp; miftāḥan li-ʿināya&
+- [dd] « &nbsp; wa-an takūn&nbsp; » confirmé au rendu 1500 dpi (wāw (وَاو) de conjonction + an&nbsp;: une seule conjonction, lecture « &n
+- [dd] « &nbsp; anchīṭa warachāt ad-daʿm wa-t-taṭbīq&nbsp; » confirmé par l’image contre « &nbsp; warachāt ʿamal li-d-daʿm&nbsp; » de la 
+- [dd] ZÉRO ĀYA (le ḥadīth (حَدِيث) de Ṭalḥa ibn ʿUbayd Allāh (اللَّه) est un ḥadīth (حَدِيث) du Sunan d’at-Tirmidhī, non un verset — cac
+- [dd] Rédaction FR-seule tr-tmp/lesson-uh2-pdf-mut23h2u-279-fr.html sur le gabarit R658 (h1 summary + lesson-meta documentation + object
+- [dd] Task ID R659&nbsp;: livraison conforme, pas de doublon (hadith-2es CLOS 30/30, tafsir-5ep CLOS 122/122, GARDE-DOUBLON par htmlFr —
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+- [dd] Vingt-sixième leçon du livre des sciences du ḥadīth (حَدِيث) de deuxième année de l’enseignement secondaire traditionnel (page 131
+- [dd] Extraction MULTICOUCHE&nbsp;: la couche texte de la page 131 est gravement garblée (lignes verticales dispersées « &nbsp; iq&nbsp;
+- [dd] SEIZE lectures d’images consignées (tr-tmp/qa-crops-r661&nbsp;: 1 page pleine 300 dpi, 3 zooms bloc/lignes 1200 dpi, 2 stacks de m
+- [dd] « &nbsp; yuʿraḍ muqarrir kull waracha natāʿij ʿamalihā li-tunāqach bi-chakl jamāʿī wa-tudawna fī d-dafātir&nbsp; » (présentation c
+- [dd] « &nbsp; wal-nuqṭaʿ&nbsp; » rendu SANS mīm (مِيم) (crop 2400 dpi natif&nbsp;: le nūn (نُون) pointé suit directement le lām (لَام) 
+- [dd] « &nbsp; wal-ʿilal&nbsp; » rendu avec DEUX lām (لَام) et sans mīm (مِيم) (crop 2400 dpi natif&nbsp;: deux hampes verticales parall
+- [dd] « &nbsp; an-nuqṭaʿ&nbsp; » sans wāw (وَاو) ni mīm (مِيم) (récurrence du terme imprimé de l’atelier premier — cohérence de l’imprim
+- [dd] ZÉRO ĀYA (aucun verset sur la page&nbsp;: la leçon d’ateliers ne cite que la terminologie des leçons — cache coranique non sollici
+- [dd] Rédaction FR-seule tr-tmp/lesson-uh2-pdf-mut23h2u-280-fr.html sur le gabarit R659 (h1 summary + lesson-meta documentation + object
+- [dd] Task ID R661&nbsp;: livraison conforme, pas de doublon (hadith-2es CLOS 30/30, tafsir-5ep CLOS 122/122, GARDE-DOUBLON par htmlFr —
+- [dd] WIP du tick&nbsp;: le sous-agent R660-WIP-2 (hadith-3es pdf-mut23h2x-400, extraction 32 021 car + scripts) reste committé et réuti
+- [dd] Section annexe de clôture du livre des sciences du ḥadīth (حَدِيث) de deuxième année de l’enseignement secondaire traditionnel (pa
+- [dd] SOURCE TRANCHÉE PAR SONDAGE&nbsp;: le PDF dédié du pdfUrl pré-mappé est un FANTÔME — 404 serveur (habous.gov.ma, essai curl SSL 60
+- [dd] EXTRACTION MULTICOUCHE&nbsp;: couche texte des pages 132 et 134 lisible en ordre direct, couche texte de la page 133 inversée mot 
+- [dd] QUATORZE lectures d’images consignées (tr-tmp/qa-crops-r664)&nbsp;: 3 pages pleines 300 dpi (p.131-135 pour bornes + 5 pages biogr
+- [dd] QUINZE lectures VLM SDK tentées en parallèle (patron hadith3-vlm-read-400-r660, SDK isolé /tmp/vlm-r664 hors arbre git) — TOUTES R
+- [dd] ADJUDICATIONS MAJEURES&nbsp;: « manḥ ar-rawḍ al-azhar fī charḥ al-fiqh al-akbar » de l’al-Qārī tranché 600 dpi (alif-rāʿ-wāw-ḍād d
+- [dd] « Mirqāt al-mafātīḥ charḥ Machkāt al-maṣābīḥ » rendu au pluriel tel qu’imprimé (titre canonique complet du commentaire d’al-Qārī)&
+- [dd] « az-Zuhd » dʿIbn Abī (أَبِي) Ḥātim tranché (image 600 dpi + couche texte convergentes, contre « az-zad » de la première lecture 3
+- [dd] « min aḥiyāʾ Baghdād » d’ad-Dāraquṭnī rendu « l’un des quartiers de Bagdad » (couche et image portent « aḥibbāʾ » à la 300 dpi — l
+- [dd] « al-Ilāʾ » d’al-Qāḍī ʿIyāḍ rendu tel qu’imprimé au 600 dpi (sans mīm (مِيم) visible) — ÉCART CANONIQUE consigné (canon attendu al
+- [dd] « bi-Marrākich » d’al-Qāḍī ʿIyāḍ rendu tel qu’imprimé (sans alif — canon attendu bi-Marrākuch, écart consigné)&nbsp;; lignage d’al
+- [dd] « ibn Sābiq ad-Dīn » d’as-Suyūṭī tranché au bāʾ (image 1200 dpi + couche convergentes)&nbsp;;
+- [dd] « al-Muʿīn fī ṭabaqāt al-ḥadīth » d’adh-Dhahabī tranché au mīm (مِيم) (image 1200 dpi + couche convergentes, contre « al-ʿAyn » de
+- [dd] « al-Muchtabah fī asmāʾ ar-rijāl » d’adh-Dhahabī tranché au bāʾ (micro-crop 1200 dpi)&nbsp;;
+- [dd] « at-Turkumānī » d’adh-Dhahabī rendu par les DEUX couches (image 300 dpi + couche texte, contre une hésitation 600 dpi consignée)&
+- [dd] « rawāyatihī » dʿIbn ʿAbd al-Barr rendu par la couche dict (lecture image possible « rubāyatihī » consignée, canon attendu rawātih
+- [dd] « al-Ḥizāmī » d’an-Nawawī rendu tel qu’imprimé (le ḥāʾ de la couche, nisba plausible de Ḥizām du lignage nawawī)&nbsp;;
+- [dd] ZÉRO ĀYA (aucun verset coranique dans la section — le cache coranique n’est pas sollicité)&nbsp;;
+- [dd] Rédaction FR-seule tr-tmp/lesson-uh2-pdf-mut23h2u-281-fr.html sur le gabarit R661 (h1 summary + lesson-meta documentation + h2 nat
+- [dd] Task ID R664&nbsp;: livraison conforme, pas de doublon (GARDE-DOUBLON par htmlFr — leçon 281 jamais touchée avant ce tour, registr
+- [dd] MACHINE du tick&nbsp;: token push RÉINSTALLÉ par l’utilisateur au chat (09-11 soir,.auth/gh-token 40 octets chmod 600 jamais affic
+- [dd] PARALLÈLE&nbsp;: 1&nbsp;; jamais deux ouvriers sur le même slot.
+- [dd:Source du cours] SUPPRIMÉ (contaminé)
+
+## ulum-hadith-tanawi-3 — 1 action(s)
+- [corps] Le nuzūl en est le miroir: plus les maillons, plus la chaîne descend.
+
+## ulum-quran-1es — 2 action(s)
+- [annot] Ṣaḥīḥ de Muslim, Livre de l’ascèse et des exhortations, chapitre de la vérification dans le hadith et du statut de la consignation
+- [corps] Muḥammad (مُحَمَّدٌ) ibn al-Ṭayyib, le juge, l’un des grands savants de son temps: la préséance de l’école achʿarite aboutit à lui
+
+## ulum-quran-3es — 1 action(s)
+- [annot] consigne non reproduite dans le manuel
+
+## usul-fiqh-tanawi-1 — 1 action(s)
+- [corps] Le blâmé suit la même route au miroir: la Loi contient des refus portant sur des actes blâmés, comme le refus de vendre dans la mo
+
+## usul-fiqh-tanawi-3 — 3 action(s)
+- [corps] La doctrine la garde donc pour les généralisations prudentes, et la subordonne aux preuves déclarées.
+- [corps] La numérisation qui a servi de base est d’une qualité inégale: quelques bays n’ont pas survécu à l’extraction et manquent à leur p
+- [corps] La restitution ici suit le texte corrigé et vocalisé du commentaire, par blocs numérotés; quelques bays manquent à cause de la num
+
+## usul-fiqh-waraqat — 10 action(s)
+- [corps] Sur la position du document: il est l’introduction du livre des fondements du droit (usul-fiqh-waraqat), première des vingt-neuf p
+- [corps] Sur la liste des leçons: les trente entrées du sommaire imprimé sont traduites selon le sens, avec alignement sur les titres établ
+- [corps] Et l’auteur a choisi quʾil est interdit de son contraire, lorsqu’il a dit: « et l’ordre de la chose est interdit de son contraire 
+- [corps] La définition de l’interdit est le miroir exact de celle de l’ordre (leçon sept): « la requête du faire » y devient « la requête d
+- [annot] Ṣaḥīḥ al-Bukhārī, livre des temps de la prière, chapitre : point de recherche de la prière avant le coucher du soleil.
+- [corps] Le texte des deux versets est restauré d’après le muṣḥaf — les mêmes versets, reproduits en image en la leçon 18, forment la matri
+- [corps] Le texte des deux versets est restauré d’après le muṣḥaf.
+- [corps] Le texte est restauré d’après le muṣḥaf.
+- [corps] La science de la DIVERGENCE (la condition 3): sa fin — ne pas DÉCHIRER (kharq) le consensus: produire un dire TIERS que personne n
+- [corps] Terminologie: mujtahid; muftī (مُفْتِي) (le respondateur); mustaftī (le questionneur); muqallid (l’imitateur); fatwā (la consultat
+
+## usul-qiyam-4ep — 4 action(s)
+- [corps] Isrāfīl au souffle dans la Trompe au jour de la Résurrection; l’ange de la mort à la saisie des âmes; les nobles scribes à la gard
+- [corps] Les anges ne désobéissent point à ce que Dieu leur commande et font ce qui leur est ordonné — créés de lumière, porteurs de foncti
+- [corps] [نصوص التمارين الدقيقة من النسخة الورقية عند توفرها — يُستبدل من أصل الفصل الوزاري عند توفّره — A REMPLACER]
+- [corps] [نصوص التمارين الدقيقة من النسخة الورقية عند توفرها — يُستبدل من أصل الفصل الوزاري عند توفّره — A REMPLACER]
+
+## usul-qiyam-5ep — 44 action(s)
+- [corps] [الجدول منقول حرفيًّا من الكتاب الرسمي الممسوح محليًّا: الصفحة 9 المطبوعة (الممسوح الصفحة 8)، الطبعة الأولى 1447هـ/2026م، ردمك 978
+- [corps] Le tableau officiel est retranscrit mot à mot du livre imprimé, page 9 du volume (scan local page 8), première édition 1447 h./202
+- [corps] [النصّ منقول حرفيًّا من الكتاب الرسمي الممسوح محليًّا: الصفحات المطبوعة 10-14 (الممسوح الصفحات 9-13)، الطبعة الأولى 1447هـ/2026م، 
+- [annot] Leçon retranscrite mot à mot du livre officiel scanné localement : pages imprimées 10 à 14 (pages 9 à 13 du scan), première éditio
+- [corps] [تُقابَل بألفاظ الفصل الوزاري — A REMPLACER]
+- [corps] La formulation exacte du fascicule ministériel reste à confronter et à substituer (scan local content/textbooks-src/usul-qiyam-5ep
+- [corps] [تُقابَل بألفاظ الفصل الوزاري — A REMPLACER]
+- [corps] La formulation exacte du fascicule ministériel reste à confronter et à substituer (scan local content/textbooks-src/usul-qiyam-5ep
+- [corps] [تُقابَل بألفاظ الفصل الوزاري — A REMPLACER]
+- [corps] La formulation exacte du fascicule ministériel reste à confronter et à substituer (scan local content/textbooks-src/usul-qiyam-5ep
+- [corps] L’hégire fut un plan serré: guide loué, ʿAlī couché dans la couche du Prophète, vivres préparés chez Asmāʾ (rapporté par les auteu
+- [corps] [تُقابَل بألفاظ الفصل الوزاري — A REMPLACER]
+- [corps] La formulation exacte du fascicule ministériel reste à confronter et à substituer (scan local content/textbooks-src/usul-qiyam-5ep
+- [corps] [تُقابَل بألفاظ الفصل الوزاري — A REMPLACER]
+- [corps] La formulation exacte du fascicule ministériel reste à confronter et à substituer (scan local content/textbooks-src/usul-qiyam-5ep
+- [corps] [تُقابَل بألفاظ الفصل الوزاري — A REMPLACER]
+- [corps] La formulation exacte du fascicule ministériel reste à confronter et à substituer (scan local content/textbooks-src/usul-qiyam-5ep
+- [corps] [تُقابَل بألفاظ الفصل الوزاري — A REMPLACER]
+- [corps] La formulation exacte du fascicule ministériel reste à confronter et à substituer (scan local content/textbooks-src/usul-qiyam-5ep
+- [corps] [تُقابَل بألفاظ الفصل الوزاري — A REMPLACER]
+- [corps] La formulation exacte du fascicule ministériel reste à confronter et à substituer (scan local content/textbooks-src/usul-qiyam-5ep
+- [corps] [تُقابَل بألفاظ الفصل الوزاري — A REMPLACER]
+- [corps] La formulation exacte du fascicule ministériel reste à confronter et à substituer (scan local content/textbooks-src/usul-qiyam-5ep
+- [corps] [تُقابَل بألفاظ الفصل الوزاري — A REMPLACER]
+- [corps] La formulation exacte du fascicule ministériel reste à confronter et à substituer (scan local content/textbooks-src/usul-qiyam-5ep
+- [corps] [تُقابَل بألفاظ الفصل الوزاري — A REMPLACER]
+- [corps] La formulation exacte du fascicule ministériel reste à confronter et à substituer (scan local content/textbooks-src/usul-qiyam-5ep
+- [corps] [نصوص التمارين الدقيقة من النسخة الورقية عند توفرها — تُستبدل من النسخة الورقية للفصل الوزاري عند توفّرها — A REMPLACER]
+- [corps] [تُقابَل بألفاظ الفصل الوزاري — A REMPLACER]
+- [corps] La formulation exacte du fascicule ministériel reste à confronter et à substituer (scan local content/textbooks-src/usul-qiyam-5ep
+- [corps] [تُقابَل بألفاظ الفصل الوزاري — A REMPLACER]
+- [corps] La formulation exacte du fascicule ministériel reste à confronter et à substituer (scan local content/textbooks-src/usul-qiyam-5ep
+- [corps] [تُقابَل بألفاظ الفصل الوزاري — A REMPLACER]
+- [corps] La formulation exacte du fascicule ministériel reste à confronter et à substituer (scan local content/textbooks-src/usul-qiyam-5ep
+- [corps] La formulation exacte du fascicule ministériel reste à confronter et à substituer (scan local content/textbooks-src/usul-qiyam-5ep
+- [corps] [تُقابَل بألفاظ الفصل الوزاري — A REMPLACER]
+- [corps] La formulation exacte du fascicule ministériel reste à confronter et à substituer (scan local content/textbooks-src/usul-qiyam-5ep
+- [corps] [تُقابَل بألفاظ الفصل الوزاري — A REMPLACER]
+- [corps] La formulation exacte du chapitre ministériel reste à confronter et à substituer depuis le fascicule officiel (scan local, page 84
+- [corps] [تُقابَل بألفاظ الفصل الوزاري — A REMPLACER]
+- [corps] La formulation exacte du fascicule ministériel reste à confronter et à substituer (scan local content/textbooks-src/usul-qiyam-5ep
+- [corps] [تُقابَل بألفاظ الفصل الوزاري — A REMPLACER]
+- [corps] La formulation exacte du fascicule ministériel reste à confronter et à substituer (scan local content/textbooks-src/usul-qiyam-5ep
+- [corps] [نصوص التمارين الدقيقة من النسخة الورقية — تُستبدل من النسخة الورقية للفصل الوزاري عند توفّرها — A REMPLACER]
+
+## usul-qiyam-6ep — 26 action(s)
+- [corps] [تُقابَل بألفاظ الفصل الوزاري — A REMPLACER]
+- [corps] [تُقابَل بألفاظ الفصل الوزاري — A REMPLACER]
+- [corps] [تُقابَل بألفاظ الفصل الوزاري — A REMPLACER]
+- [corps] [تُقابَل بألفاظ الفصل الوزاري — A REMPLACER]
+- [corps] [تُقابَل بألفاظ الفصل الوزاري — A REMPLACER]
+- [corps] [تُقابَل بألفاظ الفصل الوزاري — A REMPLACER]
+- [corps] [يُقابَل بنص الفصل الوزاري لضبط صيغه — A REMPLACER]
+- [corps] [تُقابَل بألفاظ الفصل الوزاري — A REMPLACER]
+- [corps] [تُقابَل بألفاظ الفصل الوزاري — A REMPLACER]
+- [corps] [تُقابَل بألفاظ الفصل الوزاري — A REMPLACER]
+- [corps] [تُقابَل بألفاظ الفصل الوزاري — A REMPLACER]
+- [corps] [نصوص التمارين الدقيقة ومواقفها من النسخة الورقية عند توفرها — لا يملأ هذا الموضع إلا من أصل الفصل الوزاري — يُستبدل من أصل الفصل 
+- [corps] [يُقابَل بنص الفصل الوزاري لضبط ما أراد من صيغ — A REMPLACER]
+- [corps] Le soufisme sunnite est la voie de la purification des âmes et des mœurs sur la méthode des anciens, joignant la garde du Livre et
+- [corps] Le soufisme sunnite: purification des âmes et des mœurs sur la méthode des anciens, joignant la garde du Livre et de la Sunna à la
+- [corps] [تُقابَل بألفاظ الفصل الوزاري — A REMPLACER]
+- [corps] [تُقابَل بألفاظ الفصل الوزاري — A REMPLACER]
+- [corps] [تُقابَل بألفاظ الفصل الوزاري — A REMPLACER]
+- [corps] [تُقابَل بألفاظ الفصل الوزاري — A REMPLACER]
+- [corps] [تُقابَل بألفاظ الفصل الوزاري — A REMPLACER]
+- [corps] [يُقابَل بنص الفصل الوزاري لما خُصّه من أوجه — A REMPLACER]
+- [corps] [تُقابَل بألفاظ الفصل الوزاري — A REMPLACER]
+- [corps] [تُقابَل بألفاظ الفصل الوزاري — A REMPLACER]
+- [corps] [تُقابَل بألفاظ الفصل الوزاري — A REMPLACER]
+- [corps] [تُقابَل بألفاظ الفصل الوزاري — A REMPLACER]
+- [corps] [نصوص التمارين الدقيقة من النسخة الورقية عند توفرها — يُستبدل من أصل الفصل الوزاري عند توفّره — A REMPLACER]
+
