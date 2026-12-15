@@ -6,12 +6,15 @@
  *     31 Mo, ni les 2016 pages — celles-ci se mettent en cache à la visite) ;
  *   - pages HTML : réseau d'abord (fraîcheur à chaque visite en ligne ; le
  *     site est régénéré à chaque poussée), repli sur le cache hors connexion ;
- *   - polices Google (cross-origin, opaques) et autres ressources locales :
- *     cache d'abord, réseau ensuite, mises en cache au premier passage.
+ *   - feuille de style, moteur de recherche, manifeste : réseau d'abord
+ *     (chaque déploiement est visible dès la première visite en ligne),
+ *     repli sur le cache hors connexion ;
+ *   - icônes : périmé-puis-revalide (servi du cache, rafraîchi en fond) ;
+ *   - polices Google (cross-origin, opaques) : cache d'abord (stables).
  * Le nom de cache est versionné : une nouvelle version du sw.js purge les
  * anciennes entrées à l'activation.
  */
-const CACHE = 'minhaj-v1';
+const CACHE = 'minhaj-v2';
 const PRECACHE = [
   './',
   'assets/style.css',
@@ -69,11 +72,34 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  /* autres ressources locales : cache d'abord, réseau ensuite */
+  /* feuille de style, scripts et manifeste : réseau d'abord (fraîcheur
+     immédiate à chaque déploiement), cache en repli hors connexion */
+  const chemin = url.pathname.replace(/^[^]*/, '');
+  const critique = /\.(css|js|webmanifest)$/.test(url.pathname) ||
+                   url.pathname.endsWith('/manifest.webmanifest');
+  if (critique) {
+    event.respondWith(
+      fetch(requete).then((rep) => {
+        if (rep.ok) {
+          const copie = rep.clone();
+          caches.open(CACHE).then((c) => c.put(requete, copie));
+        }
+        return rep;
+      }).catch(() =>
+        caches.match(requete).then((r) => r || Response.error())
+      )
+    );
+    return;
+  }
+
+  /* autres ressources locales (icônes…) : périmé-puis-revalide */
   event.respondWith(
-    caches.open(CACHE).then((c) => c.match(requete).then((r) => r || fetch(requete).then((rep) => {
-      if (rep.ok) c.put(requete, rep.clone());
-      return rep;
-    })))
+    caches.open(CACHE).then((c) => c.match(requete).then((r) => {
+      const reseau = fetch(requete).then((rep) => {
+        if (rep.ok) c.put(requete, rep.clone());
+        return rep;
+      }).catch(() => r);
+      return r || reseau;
+    }))
   );
 });
