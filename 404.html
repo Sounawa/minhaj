@@ -40,7 +40,9 @@
   --naskh:"Noto Naskh Arabic","Amiri","Scheherazade New","Geeza Pro","Traditional Arabic",serif;
   --amiri:"Amiri","Noto Naskh Arabic","Scheherazade New","Traditional Arabic",serif;
   --serif:"EB Garamond","Iowan Old Style","Palatino Linotype",Georgia,serif;
-  --motif:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='84' height='84' viewBox='0 0 84 84'%3E%3Cg fill='none' stroke='%238a9a55' stroke-opacity='.16'%3E%3Cpath d='M42 9 L50 34 L75 42 L50 50 L42 75 L34 50 L9 42 L34 34 Z'/%3E%3Crect x='27' y='27' width='30' height='30' transform='rotate(45 42 42)'/%3E%3Ccircle cx='42' cy='42' r='5'/%3E%3Ccircle cx='0' cy='0' r='15'/%3E%3Ccircle cx='84' cy='0' r='15'/%3E%3Ccircle cx='0' cy='84' r='15'/%3E%3Ccircle cx='84' cy='84' r='15'/%3E%3C/g%3E%3C/svg%3E");
+  --motif:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='84' height='84' viewBox='0 0 84 84'%3E%3Cg fill='none' stroke='%238a9a55' stroke-opacity='.22'%3E%3Cpath d='M42 9 L50 34 L75 42 L50 50 L42 75 L34 50 L9 42 L34 34 Z'/%3E%3Crect x='27' y='27' width='30' height='30' transform='rotate(45 42 42)'/%3E%3Ccircle cx='42' cy='42' r='5'/%3E%3Ccircle cx='0' cy='0' r='15'/%3E%3Ccircle cx='84' cy='0' r='15'/%3E%3Ccircle cx='0' cy='84' r='15'/%3E%3Ccircle cx='84' cy='84' r='15'/%3E%3C/g%3E%3C/svg%3E");
+  --motif-or:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='84' height='84' viewBox='0 0 84 84'%3E%3Cg fill='none' stroke='%23b98a2e' stroke-opacity='.26'%3E%3Cpath d='M42 9 L50 34 L75 42 L50 50 L42 75 L34 50 L9 42 L34 34 Z'/%3E%3Crect x='27' y='27' width='30' height='30' transform='rotate(45 42 42)'/%3E%3Ccircle cx='42' cy='42' r='5'/%3E%3Ccircle cx='0' cy='0' r='15'/%3E%3Ccircle cx='84' cy='0' r='15'/%3E%3Ccircle cx='0' cy='84' r='15'/%3E%3Ccircle cx='84' cy='84' r='15'/%3E%3C/g%3E%3C/svg%3E");
+  --frise:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='14' viewBox='0 0 56 14'%3E%3Cg fill='none' stroke='%23a98b3a' stroke-width='1' opacity='.9'%3E%3Cline x1='0' y1='7' x2='8' y2='7'/%3E%3Cline x1='48' y1='7' x2='56' y2='7'/%3E%3Cpath d='M14 2.2 L16 4.9 L19 7 L16 9.1 L14 11.8 L12 9.1 L9 7 L12 4.9 Z'/%3E%3Ccircle cx='14' cy='7' r='1.7'/%3E%3Cline x1='20' y1='7' x2='25' y2='7'/%3E%3Cline x1='31' y1='7' x2='36' y2='7'/%3E%3Cpath d='M42 2.2 L44 4.9 L47 7 L44 9.1 L42 11.8 L40 9.1 L37 7 L40 4.9 Z'/%3E%3Ccircle cx='42' cy='7' r='1.7'/%3E%3C/g%3E%3Cpath d='M28 4.6 L30.4 7 L28 9.4 L25.6 7 Z' fill='%238a9a55'/%3E%3C/svg%3E");
   --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3CfeComponentTransfer%3E%3CfeFuncA type='linear' slope='.05'/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 /* Accent par matière (automne : olives, terres, bronzes) */
@@ -711,6 +713,98 @@ details.cycle,.cycle{scroll-margin-top:78px}
 
 /* pied de page : bande ornementale slim (le texte a été supprimé) */
 .pied .interieur{padding:16px 22px 18px}
+
+/* ==============================================================
+   Z2-98 — le zellige devient leitmotiv (audit graphisme « site
+   magnifique ») : l'utilisateur aime les motifs mais le milieu
+   des pages en est dépourvu — « le site est fade ». Trois outils
+   nouveaux : --motif-or (sceau doré), --frise (bande étoilée
+   or+olive), zellige masqué teinté couleur du cycle. Aucun
+   changement de couleur de texte : le QA contraste reste vert.
+   ============================================================== */
+
+/* — 1. surfaces existantes : le motif redevient perceptible — */
+.en-tete::before{opacity:.55}
+.heros.pleine::before{opacity:.9}
+main .heros::before{opacity:.75}
+.cycle-tete::before{opacity:.55}
+.pied::before{opacity:.62}
+
+/* — 2. frise étoilée : la signature descend au milieu de page — */
+/* héro : frise au-dessus des rayures dorées du bas */
+.heros.pleine{
+  background-image:var(--frise),linear-gradient(180deg,#f2e7cf,#f7f0de);
+  background-repeat:repeat-x,no-repeat;
+  background-position:0 calc(100% - 17px),0 0;
+  background-size:auto 12px,auto}
+/* pied : frise sous la bordure haute, miroir du héro */
+.pied{
+  background-image:var(--frise),linear-gradient(180deg,#f3e9d2,#efe4c9);
+  background-repeat:repeat-x,no-repeat;
+  background-position:0 5px,0 0;
+  background-size:auto 14px,auto}
+/* sommaire d'un livre : frise sous la barre de couleur du sujet */
+.livre-tete{
+  background-image:var(--frise);
+  background-repeat:repeat-x;
+  background-position:0 11px;
+  background-size:auto 12px}
+/* liste des leçons : frise en tête du registre */
+.lecons{
+  background-image:var(--frise);
+  background-repeat:repeat-x;
+  background-position:0 0;
+  background-size:auto 12px;
+  padding-top:16px}
+/* carte de lecture : frise au pied, comme un bord de reliure */
+.contenu{
+  background-image:var(--frise);
+  background-repeat:repeat-x;
+  background-position:0 calc(100% - 24px);
+  background-size:auto 12px}
+
+/* — 3. zellige teinté couleur du cycle dans les corps — */
+.cycle-corps{position:relative;z-index:0;overflow:hidden}
+.cycle-corps::after{content:"";position:absolute;inset:0;z-index:-1;
+  background-color:var(--cycle,#7a5418);opacity:.075;pointer-events:none;
+  -webkit-mask-image:var(--motif);-webkit-mask-size:84px 84px;
+  mask-image:var(--motif);mask-size:84px 84px}
+/* halo doré autour de la médaille du cycle */
+.cycle-medaille{box-shadow:inset 0 0 0 3px rgba(255,255,255,.18),0 0 0 5px rgba(185,138,46,.22)}
+
+/* — 4. sceaux dorés aux coins des cartes — */
+.carte{
+  background-image:var(--motif-or);
+  background-position:right -20px bottom -20px;
+  background-size:96px 96px;
+  background-repeat:no-repeat;
+  background-color:var(--carte)}
+.carte:hover{box-shadow:0 16px 30px -16px rgba(70,50,15,.5),0 0 0 1.5px rgba(185,138,46,.4)}
+/* pager de leçon : sceau discret (hors bouton central olive) */
+.pn a:not(.pn-sommaire),.pn .pn-vide{
+  position:relative;overflow:hidden;
+  background-image:var(--motif-or);
+  background-position:right -16px bottom -16px;
+  background-size:78px 78px;
+  background-repeat:no-repeat;
+  background-color:var(--carte)}
+
+/* — 5. points-diamants « reliure cousue » entre les leçons — */
+.lecons li{position:relative}
+.lecons li + li::before{content:"";position:absolute;top:-4.5px;left:50%;
+  width:6px;height:6px;transform:translateX(-50%) rotate(45deg);
+  background:var(--fond-2);border:1px solid var(--or);pointer-events:none}
+
+/* — 6. avancement : motif doré derrière les têtes de colonnes — */
+.av-table th{background-image:var(--motif-or);background-size:64px 64px}
+
+/* — 7. narrow screens : sceaux et frises resserrés — */
+@media (max-width:760px){
+  .carte{background-position:right -26px bottom -26px;background-size:84px 84px}
+  .pn a:not(.pn-sommaire),.pn .pn-vide{background-position:right -22px bottom -22px;background-size:66px 66px}
+  .heros.pleine{background-position:0 calc(100% - 16px),0 0;background-size:auto 11px,auto}
+}
+
 
 </style>
 </head>

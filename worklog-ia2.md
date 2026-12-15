@@ -1841,3 +1841,14 @@ Stage Summary:
 - CI : le rendu se régénère au push (compteurs publics synchrones).
 - SUIVANT : le travail interne (passes QC, bornes, preuves) reste intégralement conservé dans l'historique git et les journaux scripts-ia2/ ; les quelques dizaines de phrases QC non sécables (em traversant) restent consignées dans les journaux de passage.
 - trace 1a27837460137335-z2-86-nettoyage
+
+## Z2-98 — 15/12/2026 — IA-2 — AUDIT GRAPHISME « SITE MAGNIFIQUE » : LE ZELLIGE DEVIENT LEITMOTIV AU MILIEU DES PAGES
+
+- trace 1a27992527f3db81 (mandat utilisateur : « LES MOTIFS DE ZELIJ SONT JOLIS J'AIME BEAUCOUP MAIS DANS LE MILIEU DU SITE IL Y EN A PAS JE TROUVE QUE LE SITE EST FADE — FAIS UN AUDIT DE GRAPHISME AVEC LE SKILLS NECESSAIRE POUR FAIRE UN SITE MAGNIFIQUE » ; skill frontend-design chargé).
+- AUDIT (captures Playwright 4 pages × desktop 1440/mobile 390, full-page) : le motif zellige ne couvrait que 4 surfaces (en-tête, héro, têtes de cycle, pied) à opacité effective 0.05-0.08 (stroke .16 × voile .35-.55) ; sommaire accueil, listes de leçons, carte de lecture, pager, avancement = 0 ornementation.
+- OUTILS NOUVEAUX (scripts/site-style.css, section Z2-98) : --motif-or (sceau doré 84px, stroke .26), --frise (bande étoilée or+olive 56×14, tuile cousue ligne-étoile-losange), zellige masqué coloré (background-color + mask-image = motif en couleur du cycle sans nouveau data-URI).
+- POSE : frise héro bas (au-dessus des rayures dorées) + miroir pied haut + livre-tete sous la barre sujet + tête du registre .lecons + pied de la carte de lecture (.contenu, à l'intérieur du filet) ; zellige teinté cycle-corps (opacité .075, z-index:-1) ; sceaux dorés coins .carte et pager (:not(.pn-sommaire)) ; points-diamants « reliure cousue » entre les leçons ; motif doré derrière les th de l'avancement ; opacités relevées (en-tête .55, héro .9, cycle-tete .55, pied .62, motif global stroke .22).
+- CORRECTIF EN SÉANCE : background-image:none sur .pn-sommaire tuait le dégradé olive (bouton « Sommaire du livre » vide) → sélecteur :not(.pn-sommaire), mobile compris.
+- QA : audit-couleur-Z94.py 59 paires / 0 échec AA (aucune couleur de texte changée) ; overflow mobile 0px sur les 4 pages ; build-site.py exit 0 (2 016 pages, 2 028 fichiers publiés à la racine Pages).
+- FICHIERS : scripts/site-style.css (source) ; 404.html + hors-ligne.html (racine et site/ — CSS embarqué inline) ; site/assets/style.css ; worklog-ia2.md.
+- trace 1a27992527f3db81-z2-98-zellige-milieu
