@@ -615,3 +615,173 @@ details.lecon .contenu::before,details.lecon .contenu::after{display:none}
 .comm-sig{font-size:.75rem;color:var(--gris);border-top:1px dashed var(--ligne);
   padding-top:.5rem;margin:1rem 0 0}
 .comm-sig .comm-ar{margin-inline-start:.4rem}
+
+/* ============================================================
+   Mode nuit — le même automne maghrébin, lu à la lune.
+   [data-theme="nuit"] : choix explicite via le bouton d'en-tête ;
+   prefers-color-scheme: dark : défaut du système,
+   sauf si l'utilisateur a explicitement choisi « jour ».
+   Le motif zellige et le grain (traits clairs, faible opacité)
+   sont conservés tels quels : ils gagnent en éclat sur fond nuit.
+   ============================================================ */
+:root[data-theme="nuit"]{
+  --fond:#13160c;
+  --fond-2:#191d0f;
+  --carte:#1e2311;
+  --carte-2:#181c0e;
+  --encre:#e8dfc6;
+  --encre-2:#c3b48c;
+  --gris:#9e916d;
+  --terracotta:#d98d4e;
+  --terracotta-f:#e0995c;
+  --or:#d2a649;
+  --or-f:#c79c3f;
+  --or-p:#3a3112;
+  --or-haut:#d9bc78;
+  --olive:#94aa4e;
+  --olive-f:#aabd63;
+  --olive-nuit:#232c14;
+  --ligne:#2e3820;
+  --ligne-2:#3d4a2a;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="jour"]){
+    --fond:#13160c;
+    --fond-2:#191d0f;
+    --carte:#1e2311;
+    --carte-2:#181c0e;
+    --encre:#e8dfc6;
+    --encre-2:#c3b48c;
+    --gris:#9e916d;
+    --terracotta:#d98d4e;
+    --terracotta-f:#e0995c;
+    --or:#d2a649;
+    --or-f:#c79c3f;
+    --or-p:#3a3112;
+    --or-haut:#d9bc78;
+    --olive:#94aa4e;
+    --olive-f:#aabd63;
+    --olive-nuit:#232c14;
+    --ligne:#2e3820;
+    --ligne-2:#3d4a2a;
+  }
+}
+/* accents matière éclaircis pour rester lisibles sur fond nuit */
+:root[data-theme="nuit"] [data-sujet="tawhid"]{--sujet:#a4bc5e}
+:root[data-theme="nuit"] [data-sujet="fiqh"]{--sujet:#d3a052}
+:root[data-theme="nuit"] [data-sujet="sira"]{--sujet:#e08a4e}
+:root[data-theme="nuit"] [data-sujet="tajwid"]{--sujet:#d9b45a}
+:root[data-theme="nuit"] [data-sujet="tafsir"]{--sujet:#a9bd62}
+:root[data-theme="nuit"] [data-sujet="hadith"]{--sujet:#d69a6e}
+:root[data-theme="nuit"] [data-sujet="faraid"]{--sujet:#dda04f}
+:root[data-theme="nuit"] [data-sujet="usul-fiqh"]{--sujet:#c2b25f}
+:root[data-theme="nuit"] [data-sujet="mantiq"]{--sujet:#8fb0a2}
+:root[data-theme="nuit"] [data-sujet="ulum-hadith"]{--sujet:#d08a4c}
+:root[data-theme="nuit"] [data-sujet="ulum-quran"]{--sujet:#a0b85c}
+:root[data-theme="nuit"] [data-sujet="qiraat"]{--sujet:#d3a356}
+:root[data-theme="nuit"] [data-sujet="rasm-wa-dabt"]{--sujet:#7fb096}
+:root[data-theme="nuit"] [data-sujet="taqtit"]{--sujet:#c9ab5e}
+:root[data-theme="nuit"] [data-sujet="fikr-islami"]{--sujet:#db8a52}
+:root[data-theme="nuit"] [data-sujet="usul-qiyam"]{--sujet:#a7bd60}
+:root[data-theme="nuit"] [data-sujet="nahu"]{--sujet:#cc8a5e}
+:root[data-theme="nuit"] [data-sujet="balagha"]{--sujet:#d0a04e}
+:root[data-theme="nuit"] [data-sujet="adab"]{--sujet:#b0a054}
+:root[data-theme="nuit"] [data-sujet=""]{--sujet:#c2b25f}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="jour"]) [data-sujet="tawhid"]{--sujet:#a4bc5e}
+  :root:not([data-theme="jour"]) [data-sujet="fiqh"]{--sujet:#d3a052}
+  :root:not([data-theme="jour"]) [data-sujet="sira"]{--sujet:#e08a4e}
+  :root:not([data-theme="jour"]) [data-sujet="tajwid"]{--sujet:#d9b45a}
+  :root:not([data-theme="jour"]) [data-sujet="tafsir"]{--sujet:#a9bd62}
+  :root:not([data-theme="jour"]) [data-sujet="hadith"]{--sujet:#d69a6e}
+  :root:not([data-theme="jour"]) [data-sujet="faraid"]{--sujet:#dda04f}
+  :root:not([data-theme="jour"]) [data-sujet="usul-fiqh"]{--sujet:#c2b25f}
+  :root:not([data-theme="jour"]) [data-sujet="mantiq"]{--sujet:#8fb0a2}
+  :root:not([data-theme="jour"]) [data-sujet="ulum-hadith"]{--sujet:#d08a4c}
+  :root:not([data-theme="jour"]) [data-sujet="ulum-quran"]{--sujet:#a0b85c}
+  :root:not([data-theme="jour"]) [data-sujet="qiraat"]{--sujet:#d3a356}
+  :root:not([data-theme="jour"]) [data-sujet="rasm-wa-dabt"]{--sujet:#7fb096}
+  :root:not([data-theme="jour"]) [data-sujet="taqtit"]{--sujet:#c9ab5e}
+  :root:not([data-theme="jour"]) [data-sujet="fikr-islami"]{--sujet:#db8a52}
+  :root:not([data-theme="jour"]) [data-sujet="usul-qiyam"]{--sujet:#a7bd60}
+  :root:not([data-theme="jour"]) [data-sujet="nahu"]{--sujet:#cc8a5e}
+  :root:not([data-theme="jour"]) [data-sujet="balagha"]{--sujet:#d0a04e}
+  :root:not([data-theme="jour"]) [data-sujet="adab"]{--sujet:#b0a054}
+  :root:not([data-theme="jour"]) [data-sujet=""]{--sujet:#c2b25f}
+}
+/* bouton bascule nuit/jour — même pilule que les liens d'en-tête */
+.en-tete .bascule-nuit{margin-inline-start:16px;color:#e8dbb2;background:rgba(232,219,178,.08);border:1px solid rgba(232,219,178,.35);border-radius:99px;padding:4px 14px;font:inherit;letter-spacing:.02em;cursor:pointer}
+.en-tete .bascule-nuit:hover{color:#fff3d0;border-color:rgba(240,223,174,.8);background:rgba(240,223,174,.12);text-decoration:none}
+.en-tete .bascule-nuit:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+
+/* éléments à couleurs codées en dur — équivalents nuit */
+:root[data-theme="nuit"] .contenu [lang="ar"]{color:#e9dfc2}
+:root[data-theme="nuit"] .puce-trad.sav{color:#b9cd7a;border-color:#6d7d3e;background:#20280f}
+:root[data-theme="nuit"] .chip-sav{color:#b9cd7a;border-color:#6d7d3e;background:#20280f}
+:root[data-theme="nuit"] .t-regle{background:#232c14;color:#b9cd7a}
+:root[data-theme="nuit"] .t-attention{background:#2e1a17;color:#e09080}
+:root[data-theme="nuit"] .t-methode{background:#17241b;color:#85c095}
+:root[data-theme="nuit"] .t-langue{color:#d2a649}
+:root[data-theme="nuit"] .essentiel-comm{background:linear-gradient(135deg,#1f2612,#1a1f0f);border-color:#3a4626}
+:root[data-theme="nuit"] .cycle-nav{background:rgba(19,22,12,.92)}
+:root[data-theme="nuit"] .cycle-nav a:hover{color:#aabd63}
+:root[data-theme="nuit"] .cycle-nav a b.nav-n{color:#aabd63}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="jour"]) .contenu [lang="ar"]{color:#e9dfc2}
+  :root:not([data-theme="jour"]) .puce-trad.sav{color:#b9cd7a;border-color:#6d7d3e;background:#20280f}
+  :root:not([data-theme="jour"]) .chip-sav{color:#b9cd7a;border-color:#6d7d3e;background:#20280f}
+  :root:not([data-theme="jour"]) .t-regle{background:#232c14;color:#b9cd7a}
+  :root:not([data-theme="jour"]) .t-attention{background:#2e1a17;color:#e09080}
+  :root:not([data-theme="jour"]) .t-methode{background:#17241b;color:#85c095}
+  :root:not([data-theme="jour"]) .t-langue{color:#d2a649}
+  :root:not([data-theme="jour"]) .essentiel-comm{background:linear-gradient(135deg,#1f2612,#1a1f0f);border-color:#3a4626}
+  :root:not([data-theme="jour"]) .cycle-nav{background:rgba(19,22,12,.92)}
+  :root:not([data-theme="jour"]) .cycle-nav a:hover{color:#aabd63}
+  :root:not([data-theme="jour"]) .cycle-nav a b.nav-n{color:#aabd63}
+}
+
+/* feuille de leçon et dernières bulles claires — équivalents nuit */
+:root[data-theme="nuit"] .contenu{background:#1e2311;border-color:#3d4a2a}
+:root[data-theme="nuit"] .chip-comm{background:#20280f;color:#aabd63}
+:root[data-theme="nuit"] .t-def{background:#1a2230;color:#8fa3c9}
+:root[data-theme="nuit"] .t-debat{background:#2a1a10;color:#e0995c}
+:root[data-theme="nuit"] .cycle-corps{background:rgba(30,35,17,.5)}
+:root[data-theme="nuit"] details.niveau[open]{background:rgba(30,35,17,.5)}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="jour"]) .contenu{background:#1e2311;border-color:#3d4a2a}
+  :root:not([data-theme="jour"]) .chip-comm{background:#20280f;color:#aabd63}
+  :root:not([data-theme="jour"]) .t-def{background:#1a2230;color:#8fa3c9}
+  :root:not([data-theme="jour"]) .t-debat{background:#2a1a10;color:#e0995c}
+  :root:not([data-theme="jour"]) .cycle-corps{background:rgba(30,35,17,.5)}
+  :root:not([data-theme="jour"]) details.niveau[open]{background:rgba(30,35,17,.5)}
+}
+
+/* titres, emphases et compteurs à encre foncée codée — équivalents nuit */
+:root[data-theme="nuit"] .contenu h1,
+:root[data-theme="nuit"] .contenu h2,
+:root[data-theme="nuit"] .contenu dt,
+:root[data-theme="nuit"] .carte .t-ar,
+:root[data-theme="nuit"] .livre-tete h1 .arabe,
+:root[data-theme="nuit"] .section-livre>h2,
+:root[data-theme="nuit"] .hors-ligne-partie{color:#ddd3ab}
+:root[data-theme="nuit"] .contenu [lang="ar"],
+:root[data-theme="nuit"] .sav-ar{color:#e9dfc2}
+:root[data-theme="nuit"] .contenu em{color:#d9a75c}
+:root[data-theme="nuit"] .av-table td.n.reste{color:#e09060}
+:root[data-theme="nuit"] .av-table td.n.av-zero{color:#e07a5c}
+:root[data-theme="nuit"] .pied .pied-liens span{color:#a49a78}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="jour"]) .contenu h1,
+  :root:not([data-theme="jour"]) .contenu h2,
+  :root:not([data-theme="jour"]) .contenu dt,
+  :root:not([data-theme="jour"]) .carte .t-ar,
+  :root:not([data-theme="jour"]) .livre-tete h1 .arabe,
+  :root:not([data-theme="jour"]) .section-livre>h2,
+  :root:not([data-theme="jour"]) .hors-ligne-partie{color:#ddd3ab}
+  :root:not([data-theme="jour"]) .contenu [lang="ar"],
+  :root:not([data-theme="jour"]) .sav-ar{color:#e9dfc2}
+  :root:not([data-theme="jour"]) .contenu em{color:#d9a75c}
+  :root:not([data-theme="jour"]) .av-table td.n.reste{color:#e09060}
+  :root:not([data-theme="jour"]) .av-table td.n.av-zero{color:#e07a5c}
+  :root:not([data-theme="jour"]) .pied .pied-liens span{color:#a49a78}
+}

@@ -332,6 +332,109 @@ details.lecon .contenu::before,details.lecon .contenu::after{display:none}
   .sujet-titre .sujet-ar{font-size:1.45rem}
   .sujet-titre .sujet-fr{font-size:.72rem;letter-spacing:.08em}
 }
+
+/* ============================================================
+   Mode nuit — le même manuscrit d’automne, lu à la lune.
+   [data-theme="nuit"] : choix explicite via le bouton d’en-tête ;
+   prefers-color-scheme: dark : défaut du système,
+   sauf si l’utilisateur a explicitement choisi « jour ».
+   ============================================================ */
+:root[data-theme="nuit"]{
+  --fond:#15180e;
+  --fond-2:#1b1f11;
+  --carte:#202514;
+  --carte-2:#1a1e0f;
+  --encre:#e8dfc6;
+  --encre-2:#c1b48e;
+  --gris:#9d9271;
+  --terracotta:#d98d4e;
+  --terracotta-f:#e0995c;
+  --or:#d2a649;
+  --or-f:#c79c3f;
+  --or-p:#3c3211;
+  --olive:#94aa4e;
+  --olive-f:#aabd63;
+  --olive-nuit:#2a341a;
+  --ligne:#2f3a1e;
+  --ligne-2:#3f4c2a;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="jour"]){
+    --fond:#15180e;
+    --fond-2:#1b1f11;
+    --carte:#202514;
+    --carte-2:#1a1e0f;
+    --encre:#e8dfc6;
+    --encre-2:#c1b48e;
+    --gris:#9d9271;
+    --terracotta:#d98d4e;
+    --terracotta-f:#e0995c;
+    --or:#d2a649;
+    --or-f:#c79c3f;
+    --or-p:#3c3211;
+    --olive:#94aa4e;
+    --olive-f:#aabd63;
+    --olive-nuit:#2a341a;
+    --ligne:#2f3a1e;
+    --ligne-2:#3f4c2a;
+  }
+}
+/* accents matière éclaircis pour rester lisibles sur fond nuit */
+:root[data-theme="nuit"] [data-sujet="tawhid"]{--sujet:#a4bc5e}
+:root[data-theme="nuit"] [data-sujet="fiqh"]{--sujet:#d3a052}
+:root[data-theme="nuit"] [data-sujet="sira"]{--sujet:#e08a4e}
+:root[data-theme="nuit"] [data-sujet="tajwid"]{--sujet:#d9b45a}
+:root[data-theme="nuit"] [data-sujet="tafsir"]{--sujet:#a9bd62}
+:root[data-theme="nuit"] [data-sujet="hadith"]{--sujet:#d69a6e}
+:root[data-theme="nuit"] [data-sujet="faraid"]{--sujet:#dda04f}
+:root[data-theme="nuit"] [data-sujet="usul-fiqh"]{--sujet:#c2b25f}
+:root[data-theme="nuit"] [data-sujet="mantiq"]{--sujet:#8fb0a2}
+:root[data-theme="nuit"] [data-sujet="ulum-hadith"]{--sujet:#d08a4c}
+:root[data-theme="nuit"] [data-sujet="ulum-quran"]{--sujet:#a0b85c}
+:root[data-theme="nuit"] [data-sujet="qiraat"]{--sujet:#d3a356}
+:root[data-theme="nuit"] [data-sujet="rasm-wa-dabt"]{--sujet:#7fb096}
+:root[data-theme="nuit"] [data-sujet="taqtit"]{--sujet:#c9ab5e}
+:root[data-theme="nuit"] [data-sujet="fikr-islami"]{--sujet:#db8a52}
+:root[data-theme="nuit"] [data-sujet="usul-qiyam"]{--sujet:#a7bd60}
+:root[data-theme="nuit"] [data-sujet="nahu"]{--sujet:#cc8a5e}
+:root[data-theme="nuit"] [data-sujet="balagha"]{--sujet:#d0a04e}
+:root[data-theme="nuit"] [data-sujet="adab"]{--sujet:#b0a054}
+:root[data-theme="nuit"] [data-sujet=""]{--sujet:#c2b25f}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="jour"]) [data-sujet="tawhid"]{--sujet:#a4bc5e}
+  :root:not([data-theme="jour"]) [data-sujet="fiqh"]{--sujet:#d3a052}
+  :root:not([data-theme="jour"]) [data-sujet="sira"]{--sujet:#e08a4e}
+  :root:not([data-theme="jour"]) [data-sujet="tajwid"]{--sujet:#d9b45a}
+  :root:not([data-theme="jour"]) [data-sujet="tafsir"]{--sujet:#a9bd62}
+  :root:not([data-theme="jour"]) [data-sujet="hadith"]{--sujet:#d69a6e}
+  :root:not([data-theme="jour"]) [data-sujet="faraid"]{--sujet:#dda04f}
+  :root:not([data-theme="jour"]) [data-sujet="usul-fiqh"]{--sujet:#c2b25f}
+  :root:not([data-theme="jour"]) [data-sujet="mantiq"]{--sujet:#8fb0a2}
+  :root:not([data-theme="jour"]) [data-sujet="ulum-hadith"]{--sujet:#d08a4c}
+  :root:not([data-theme="jour"]) [data-sujet="ulum-quran"]{--sujet:#a0b85c}
+  :root:not([data-theme="jour"]) [data-sujet="qiraat"]{--sujet:#d3a356}
+  :root:not([data-theme="jour"]) [data-sujet="rasm-wa-dabt"]{--sujet:#7fb096}
+  :root:not([data-theme="jour"]) [data-sujet="taqtit"]{--sujet:#c9ab5e}
+  :root:not([data-theme="jour"]) [data-sujet="fikr-islami"]{--sujet:#db8a52}
+  :root:not([data-theme="jour"]) [data-sujet="usul-qiyam"]{--sujet:#a7bd60}
+  :root:not([data-theme="jour"]) [data-sujet="nahu"]{--sujet:#cc8a5e}
+  :root:not([data-theme="jour"]) [data-sujet="balagha"]{--sujet:#d0a04e}
+  :root:not([data-theme="jour"]) [data-sujet="adab"]{--sujet:#b0a054}
+  :root:not([data-theme="jour"]) [data-sujet=""]{--sujet:#c2b25f}
+}
+:root[data-theme="nuit"] .heros.pleine{background:
+  radial-gradient(1100px 420px at 50% -60px,rgba(185,138,46,.08),transparent 62%),
+  linear-gradient(180deg,#1b1f11,var(--fond))}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="jour"]) .heros.pleine{background:
+    radial-gradient(1100px 420px at 50% -60px,rgba(185,138,46,.08),transparent 62%),
+    linear-gradient(180deg,#1b1f11,var(--fond))}
+}
+
+/* bouton bascule nuit/jour (dans les liens d’en-tête) */
+.en-tete .bascule-nuit{margin-inline-start:16px;background:rgba(243,230,195,.10);color:#e6d9ae;border:1px solid rgba(230,217,174,.45);border-radius:999px;padding:2px 13px;font:inherit;font-size:.82rem;letter-spacing:.02em;cursor:pointer}
+.en-tete .bascule-nuit:hover{color:#fff3d0;border-color:#fff3d0;background:rgba(243,230,195,.18)}
+.en-tete .bascule-nuit:focus-visible{outline:3px solid var(--or);outline-offset:2px}
 """
 
 # Feuille de style externe (scripts/site-style.css) si présente :
@@ -1650,10 +1753,22 @@ def _fil_jsonld(segments):
             'itemListElement': items}
 
 
+SCRIPT_THEME_INIT = ("<script>(function(){try{var v=localStorage.getItem(\"minhaj-theme\");"
+                    "if(v===\"nuit\"||v===\"jour\"){document.documentElement.setAttribute(\"data-theme\",v);}}"
+                    "catch(e){}})();</script>")
+
+SCRIPT_BASCULE = """<script>(function(){
+var b=document.querySelector('.bascule-nuit');
+if(!b)return;
+function maj(){var nuit=document.documentElement.getAttribute('data-theme')==='nuit';b.textContent=nuit?'Jour':'Nuit';b.setAttribute('aria-pressed',nuit?'true':'false');b.setAttribute('aria-label',nuit?'Revenir au mode jour':'Passer en mode nuit');}
+maj();
+b.addEventListener('click',function(){var d=document.documentElement;var v=d.getAttribute('data-theme')==='nuit'?'jour':'nuit';d.setAttribute('data-theme',v);try{localStorage.setItem('minhaj-theme',v);}catch(e){}maj();});
+})();</script>"""
+
 def entete(rel, programme_ar):
     return f"""<header class="en-tete"><div class="interieur">
 <span class="marque"><a href="{rel}index.html"><span class="arabe" dir="rtl" lang="ar">{programme_ar}</span><span class="sous-marque">Manuels de l’enseignement traditionnel — Maroc</span></a></span>
-<span class="liens"><a href="{rel}avancement.html">Avancement</a><a href="{rel}hors-ligne.html">Hors connexion</a><a href="https://github.com/Sounawa/minhaj" target="_blank" rel="noopener">Dépôt GitHub</a></span>
+<span class="liens"><a href="{rel}avancement.html">Avancement</a><a href="{rel}hors-ligne.html">Hors connexion</a><a href="https://github.com/Sounawa/minhaj" target="_blank" rel="noopener">Dépôt GitHub</a><button type="button" class="bascule-nuit" aria-pressed="false">Nuit</button></span>
 </div></header>"""
 
 
@@ -1662,7 +1777,7 @@ def pied(rel, date_fr):
 <p class="pied-orn" aria-hidden="true"><span></span><i></i><i></i><i></i><span></span></p>
 <p>Transcription mot à mot en arabe et traduction savante en français du curriculum de l’enseignement traditionnel marocain<br>Ministère des Habous et des Affaires islamiques — Royaume du Maroc</p>
 <p class="pied-liens"><a href="{rel}ancien-lecteur.html">Ancien lecteur</a><span aria-hidden="true">·</span><a href="https://github.com/Sounawa/minhaj" target="_blank" rel="noopener">Dépôt GitHub</a><span aria-hidden="true">·</span>site statique généré le {date_fr}</p>
-</div></footer>"""
+</div></footer>""" + SCRIPT_BASCULE
 
 
 def bootstrap_recherche_racine(fragments):
@@ -1734,6 +1849,7 @@ def coquille(titre, description, rel, programme_ar, date_fr, corps, scripts_html
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+{SCRIPT_THEME_INIT}
 <title>{uniformiser_lettres(titre)}</title>
 <meta name="description" content="{uniformiser_lettres(description)}">{extras}
 <meta name="theme-color" content="#2a340c">
@@ -2751,6 +2867,7 @@ ouvrirAncre();
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+{SCRIPT_THEME_INIT}
 <title>Minhaj — consultation hors connexion | {esc(nom_ar)}</title>
 <meta name="description" content="Variante mono-fichier du site Minhaj : tous les livres et leçons transcrites embarqués, consultable hors connexion (file://).">
 <meta name="robots" content="noindex">
@@ -2849,6 +2966,7 @@ if(c)c.href=pref+'index.html';
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+{SCRIPT_THEME_INIT}
 <title>Page introuvable — Minhaj</title>
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#2a340c">
