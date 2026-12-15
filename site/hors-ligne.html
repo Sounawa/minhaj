@@ -1374,6 +1374,172 @@ main .heros::before{opacity:.75}
   .heros.pleine{background-position:0 calc(100% - 16px),0 0;background-size:auto 11px,auto}
 }
 
+/* ==============================================================
+   Z2-99 — « ÉCRIN DORÉ » : intensification premium (mandat
+   utilisateur : « rends le site premium et extraordinaire »).
+   Contrainte d'histoire : Z2-97 a retiré les bandes sombres à la
+   demande de l'utilisateur (parchemin continu) — le premium se
+   construit donc DANS le monde parchemin : zellige doré partout,
+   calligraphie en or dégradé (chaque stop ≥ 3:1, texte géant),
+   rosette khatim, plaque dorée des chiffres, brillance des barres,
+   entrée en cascade du héros, profondeur atmosphérique. Aucune
+   couleur de texte de corps n'est dégradée : QA contraste mis à
+   jour dans audit-couleur-Z94.py (v6).
+   ============================================================== */
+
+/* — 0. nouvel outillage : rosette khatim (étoile à 8 branches) — */
+:root{
+  --rosette:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 48 48'%3E%3Cg fill='none' stroke='%23a9821f' stroke-width='1.4'%3E%3Crect x='11' y='11' width='26' height='26'/%3E%3Crect x='11' y='11' width='26' height='26' transform='rotate(45 24 24)'/%3E%3Ccircle cx='24' cy='24' r='10.5'/%3E%3Ccircle cx='24' cy='24' r='4.5'/%3E%3C/g%3E%3Cpath d='M24 2 L26.2 7.4 L24 9.6 L21.8 7.4 Z M24 46 L26.2 40.6 L24 38.4 L21.8 40.6 Z M2 24 L7.4 21.8 L9.6 24 L7.4 26.2 Z M46 24 L40.6 26.2 L38.4 24 L40.6 21.8 Z' fill='%23a9821f'/%3E%3C/svg%3E");
+  --or-titre:linear-gradient(94deg,#6b4f10 6%,#9c7619 44%,#7a5a14 74%,#8f6c1a 98%);
+  --or-titre-clair:linear-gradient(94deg,#6b4f10 6%,#a9821f 44%,#8a651c 74%,#9c7619 98%);
+}
+
+/* — 1. profondeur atmosphérique du parchemin (lueurs douces) — */
+body{
+  background-image:
+    radial-gradient(1100px 520px at 8% -6%,rgba(217,180,92,.14),transparent 62%),
+    radial-gradient(900px 480px at 96% 2%,rgba(122,106,44,.10),transparent 60%),
+    radial-gradient(1400px 780px at 50% 118%,rgba(140,110,45,.11),transparent 65%),
+    var(--grain);
+}
+@supports (scrollbar-width:thin){
+  html{scrollbar-width:thin;scrollbar-color:#a9821f #efe4c9}
+}
+::-webkit-scrollbar{width:11px;height:11px}
+::-webkit-scrollbar-track{background:#efe4c9}
+::-webkit-scrollbar-thumb{background:linear-gradient(#c39a3b,#8a651c);border-radius:99px;border:2.5px solid #efe4c9}
+::-webkit-scrollbar-thumb:hover{background:linear-gradient(#d9b45c,#a9821f)}
+
+/* liens de contenu : soulignement or raffiné */
+.contenu p a,.contenu li a,.commentaire p a{text-decoration-color:rgba(185,138,46,.55);text-decoration-thickness:1.5px;text-underline-offset:3px}
+
+/* — 2. le zellige passe à l'or sur toutes les surfaces de couverture — */
+.en-tete::before{background-image:var(--motif-or);opacity:.5}
+.heros.pleine::before{background-image:var(--motif-or);opacity:.85}
+main .heros::before{background-image:var(--motif-or);opacity:.6}
+.cycle-tete::before{background-image:var(--motif-or);opacity:.45}
+.pied::before{background-image:var(--motif-or);opacity:.5}
+
+/* — 3. héro « alcôve d'or » : lueur, rosette, calligraphie d'or — */
+.heros.pleine{
+  background-image:
+    var(--frise),
+    radial-gradient(680px 320px at 50% 22%,rgba(217,180,92,.32),transparent 72%),
+    linear-gradient(180deg,#f2e7cf,#f7f0de);
+  background-repeat:repeat-x,no-repeat,no-repeat;
+  background-position:0 calc(100% - 17px),0 0,0 0;
+  background-size:auto 12px,auto,auto}
+.heros-interieur::before{content:"";display:block;width:50px;height:50px;margin:0 auto 16px;
+  background:var(--rosette) center/contain no-repeat}
+.heros.pleine h1 .arabe{
+  font-size:clamp(2.6rem,7vw,4.1rem);
+  color:#7a5a14;
+  background:var(--or-titre);
+  -webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent}
+.heros.pleine .surline{letter-spacing:.22em;font-size:.8rem}
+.heros.pleine .sous{font-size:1.12rem}
+
+/* rosette du héro-panneau (404, hors-ligne) + titre or */
+main .heros::after{content:"";position:absolute;top:12px;left:50%;transform:translateX(-50%);
+  width:38px;height:38px;background:var(--rosette) center/contain no-repeat;opacity:.85}
+main .heros h1 .arabe{color:#7a5a14;background:var(--or-titre);-webkit-background-clip:text;
+  background-clip:text;-webkit-text-fill-color:transparent}
+
+/* — 4. plaque dorée des chiffres + compteurs en or — */
+.stats{border-color:rgba(185,138,46,.5);background:rgba(255,253,246,.8);
+  box-shadow:0 1px 0 rgba(255,255,255,.7) inset,0 0 0 4px rgba(217,180,92,.13),0 14px 30px -20px rgba(120,90,30,.4)}
+.stat b{color:#7a5a14;background:var(--or-titre-clair);-webkit-background-clip:text;
+  background-clip:text;-webkit-text-fill-color:transparent}
+.stat{border-inline-end-color:rgba(185,138,46,.35)}
+.stat span{color:#6b5d43}
+
+/* — 5. barres de progression : brillance qui traverse l'or — */
+.barre span{position:relative;overflow:hidden}
+.barre span::after{content:"";position:absolute;inset:0;
+  background:linear-gradient(100deg,transparent 18%,rgba(255,248,225,.8) 50%,transparent 82%);
+  transform:translateX(-105%);animation:brillance-or 5.6s ease-in-out 1.4s infinite}
+@keyframes brillance-or{48%,100%{transform:translateX(105%)}}
+@media (prefers-reduced-motion:reduce){.barre span::after{animation:none;content:none}}
+
+/* — 6. entrée en cascade du héros (une seule fois, au chargement) — */
+@media (prefers-reduced-motion:no-preference){
+  @keyframes surgit{to{opacity:1;transform:none}}
+  .heros.pleine .heros-interieur>*{opacity:0;transform:translateY(14px);
+    animation:surgit .62s cubic-bezier(.22,.8,.36,1) forwards}
+  .heros.pleine .heros-interieur>:nth-child(1){animation-delay:.04s}
+  .heros.pleine .heros-interieur>:nth-child(2){animation-delay:.13s}
+  .heros.pleine .heros-interieur>:nth-child(3){animation-delay:.22s}
+  .heros.pleine .heros-interieur>:nth-child(4){animation-delay:.31s}
+  .heros.pleine .heros-interieur>:nth-child(5){animation-delay:.4s}
+  .heros.pleine .heros-interieur>:nth-child(6){animation-delay:.49s}
+  .heros.pleine .heros-interieur>:nth-child(7){animation-delay:.58s}
+  .heros.pleine .heros-interieur>:nth-child(8){animation-delay:.67s}
+  .heros.pleine .heros-interieur::before{opacity:0;animation:surgit .5s ease .02s forwards}
+}
+
+/* — 7. recherche : bague d'or au focus — */
+.recherche input:focus{border-color:#d9b45c;outline:2px solid rgba(217,180,92,.4);
+  box-shadow:0 10px 26px -12px rgba(120,90,30,.45),0 0 0 4px rgba(217,180,92,.16)}
+
+/* — 8. en-tête : pilules à liseré d'or au survol — */
+.en-tete .liens a{transition:border-color .15s ease,box-shadow .15s ease,background .15s ease}
+.en-tete .liens a:hover{box-shadow:0 0 0 2px rgba(217,180,92,.28)}
+
+/* — 9. barre d'onglets : fil d'or au bas + anneau d'or sur l'onglet ouvert — */
+.cycle-nav::after{content:"";display:block;height:1px;position:relative;
+  background:linear-gradient(90deg,transparent,rgba(185,138,46,.55) 30%,rgba(185,138,46,.55) 70%,transparent)}
+.cycle-nav a[data-ouvert]{box-shadow:0 6px 14px -7px rgba(50,32,8,.6),0 0 0 2px rgba(217,180,92,.45)}
+
+/* — 10. têtes de cycle : diamant devant le titre + médaille frappée — */
+.cycle-titres h2{padding-inline-start:20px;position:relative}
+.cycle-titres h2::before{content:"";position:absolute;inset-inline-start:2px;top:.5em;width:9px;height:9px;
+  background:var(--cycle,#8a651c);transform:rotate(45deg)}
+.cycle-medaille{box-shadow:inset 0 0 0 2px rgba(255,255,255,.28),inset 0 0 0 3.5px rgba(90,62,15,.35),
+  0 0 0 5px rgba(185,138,46,.3),0 8px 18px -8px rgba(90,60,10,.55)}
+
+/* — 11. cartes : cadre plus chaud, envol + lueur d'or au survol, sceau qui s'affermit — */
+.carte{border-color:#cdb787;box-shadow:0 1px 0 rgba(255,255,255,.6) inset,0 10px 24px -18px rgba(70,50,15,.4)}
+.carte::after{transition:border-color .18s ease,width .18s ease,height .18s ease}
+.carte:hover{transform:translateY(-4px);
+  box-shadow:0 20px 36px -16px rgba(122,90,25,.42),0 0 0 1.5px rgba(185,138,46,.4),0 1px 0 rgba(255,255,255,.6) inset}
+.carte:hover::after{border-color:rgba(185,138,46,.9);width:26px;height:26px}
+
+/* — 12. registre des leçons : survol doré en gradin, badges cerclés d'or — */
+.lecons li a:hover{background:linear-gradient(90deg,rgba(240,223,174,.3),rgba(240,223,174,.08) 58%,transparent)}
+.lecons .fait .badge{box-shadow:0 0 0 2px rgba(217,180,92,.4)}
+.lecons .intro-l .badge{box-shadow:0 0 0 2px rgba(217,180,92,.4)}
+.lecons .pdf{border-color:rgba(185,138,46,.55)}
+
+/* — 13. tête de livre : calligraphie d'or — */
+.livre-tete::before{border-color:rgba(185,138,46,.55)}
+.livre-tete h1 .arabe{color:#35420f;background:var(--or-titre-clair);-webkit-background-clip:text;
+  background-clip:text;-webkit-text-fill-color:transparent}
+
+/* — 14. bouton sommaire : liseré d'or cousu — */
+.pn .pn-sommaire{box-shadow:inset 0 0 0 1.5px rgba(217,180,92,.55),0 8px 18px -10px rgba(50,60,10,.55)}
+.pn .pn-sommaire:hover{box-shadow:inset 0 0 0 1.5px rgba(240,223,174,.85),0 10px 22px -10px rgba(50,60,10,.6)}
+
+/* — 15. pied : lueur d'or sous la frise — */
+.pied{background-image:
+  var(--frise),
+  radial-gradient(620px 220px at 50% 0%,rgba(217,180,92,.16),transparent 70%),
+  linear-gradient(180deg,#f3e9d2,#efe4c9);
+  background-repeat:repeat-x,no-repeat,no-repeat;
+  background-position:0 5px,0 0,0 0;
+  background-size:auto 14px,auto,auto}
+.pied-orn i{background:#a9821f}
+
+/* — 16. avancement : or sur les têtes de colonnes — */
+.av-table th{border-bottom-color:#b98a2e;color:#614f38}
+
+/* — 17. mobile : lueur et sceaux déjà gérés ; rosette réduite — */
+@media (max-width:760px){
+  .heros-interieur::before{width:40px;height:40px;margin-bottom:12px}
+  .heros.pleine h1 .arabe{font-size:clamp(2.3rem,9.4vw,3rem)}
+  main .heros::after{width:32px;height:32px;top:10px}
+  .stats{box-shadow:0 1px 0 rgba(255,255,255,.7) inset,0 0 0 3px rgba(217,180,92,.13),0 12px 26px -20px rgba(120,90,30,.4)}
+}
 
 </style>
 </head>

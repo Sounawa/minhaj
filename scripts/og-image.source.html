@@ -4,35 +4,54 @@
 <meta charset="utf-8">
 <style>
 /* Source de l’image de partage og-image.png (1200×630) — rendue par
-   scripts/generer-og-image.py (Playwright). Charte du site : fond crème,
-   olive profond, or. Polices embarquées depuis content/fonts/ (aucun réseau). */
+   scripts/generer-og-image.py (Playwright). Charte Z2-99 « écrin doré » :
+   parchemin continu (Z2-97, aucune bande sombre), zellige doré, rosette
+   khatim, calligraphie en or dégradé, frise étoilée. Polices embarquées
+   depuis content/fonts/ (aucun réseau). */
 @font-face{font-family:'Amiri';font-weight:700;src:url('../content/fonts/J7acnpd8CGxBHp2VkaY6zp5yGw.woff2') format('woff2')}
 @font-face{font-family:'GaramondLocal';font-weight:600;src:url('../content/fonts/SlGUmQSNjdsmc35JDF1K5GR4SDktYw.woff2') format('woff2')}
 *{margin:0;padding:0;box-sizing:border-box}
 html,body{width:1200px;height:630px;overflow:hidden}
-.cadre{width:1200px;height:630px;background:#f5edda;position:relative;display:flex;flex-direction:column;align-items:center}
-.bande{position:absolute;left:0;right:0;height:132px;background:#2a340c;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px}
-.bande.haut{top:0}
-.bande.bas{bottom:0;height:88px}
-.filet{width:520px;height:1px;background:#b98a2e}
-.surline{font-family:'GaramondLocal',serif;font-weight:600;font-size:21px;letter-spacing:.16em;text-transform:uppercase;color:#e8cf9a}
-.editeur{font-family:'GaramondLocal',serif;font-size:21px;color:#e8cf9a;letter-spacing:.03em}
-.ar{position:relative;z-index:1;font-family:'Amiri',serif;font-weight:700;font-size:88px;line-height:1.3;color:#2a340c;margin-top:170px}
-.fr{position:relative;z-index:1;font-family:'GaramondLocal',serif;font-weight:600;font-size:34px;color:#2b2113;margin-top:20px;letter-spacing:.01em}
-.sous{position:relative;z-index:1;font-family:'GaramondLocal',serif;font-size:23px;color:#614f38;margin-top:10px}
-.puces{position:relative;z-index:1;display:flex;gap:14px;justify-content:center;margin-top:22px}
-.puce{font-family:'GaramondLocal',serif;font-size:19px;color:#37430f;background:#f0dfae;border:1px solid #d9c07a;border-radius:999px;padding:6px 19px}
-.orne{position:absolute;z-index:1;left:0;right:0;top:452px;display:flex;align-items:center;justify-content:center;gap:0}
-.orne i{width:7px;height:7px;background:#b98a2e;border-radius:50%;margin:0 7px;flex:none}
-.orne span{width:170px;height:1px;background:#b98a2e}
+.cadre{width:1200px;height:630px;position:relative;display:flex;flex-direction:column;align-items:center;
+  background:
+    radial-gradient(760px 360px at 50% 30%,rgba(217,180,92,.30),transparent 72%),
+    radial-gradient(520px 260px at 12% 100%,rgba(140,110,45,.14),transparent 65%),
+    #f5edda}
+.cadre::before{content:"";position:absolute;inset:0;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='84' height='84' viewBox='0 0 84 84'%3E%3Cg fill='none' stroke='%23b98a2e' stroke-opacity='.20'%3E%3Cpath d='M42 9 L50 34 L75 42 L50 50 L42 75 L34 50 L9 42 L34 34 Z'/%3E%3Crect x='27' y='27' width='30' height='30' transform='rotate(45 42 42)'/%3E%3Ccircle cx='42' cy='42' r='5'/%3E%3Ccircle cx='0' cy='0' r='15'/%3E%3Ccircle cx='84' cy='0' r='15'/%3E%3Ccircle cx='0' cy='84' r='15'/%3E%3Ccircle cx='84' cy='84' r='15'/%3E%3C/g%3E%3C/svg%3E")}
+.filet-haut,.filet-bas{position:absolute;left:0;right:0;height:5px;z-index:2;
+  background:repeating-linear-gradient(90deg,#d9b45c 0 18px,#a98b3a 18px 21px,#7d8c3e 21px 38px,#a98b3a 38px 41px)}
+.filet-haut{top:0}
+.filet-bas{bottom:0}
+.frise{position:absolute;left:0;right:0;height:14px;z-index:2;top:11px;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='14' viewBox='0 0 56 14'%3E%3Cg fill='none' stroke='%23a98b3a' stroke-width='1' opacity='.9'%3E%3Cline x1='0' y1='7' x2='8' y2='7'/%3E%3Cline x1='48' y1='7' x2='56' y2='7'/%3E%3Cpath d='M14 2.2 L16 4.9 L19 7 L16 9.1 L14 11.8 L12 9.1 L9 7 L12 4.9 Z'/%3E%3Ccircle cx='14' cy='7' r='1.7'/%3E%3Cline x1='20' y1='7' x2='25' y2='7'/%3E%3Cline x1='31' y1='7' x2='36' y2='7'/%3E%3Cpath d='M42 2.2 L44 4.9 L47 7 L44 9.1 L42 11.8 L40 9.1 L37 7 L40 4.9 Z'/%3E%3Ccircle cx='42' cy='7' r='1.7'/%3E%3C/g%3E%3Cpath d='M28 4.6 L30.4 7 L28 9.4 L25.6 7 Z' fill='%238a9a55'/%3E%3C/svg%3E");
+  background-repeat:repeat-x;background-size:auto 14px}
+.rosette{position:relative;z-index:1;width:56px;height:56px;margin-top:64px;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 48 48'%3E%3Cg fill='none' stroke='%23a9821f' stroke-width='1.4'%3E%3Crect x='11' y='11' width='26' height='26'/%3E%3Crect x='11' y='11' width='26' height='26' transform='rotate(45 24 24)'/%3E%3Ccircle cx='24' cy='24' r='10.5'/%3E%3Ccircle cx='24' cy='24' r='4.5'/%3E%3C/g%3E%3Cpath d='M24 2 L26.2 7.4 L24 9.6 L21.8 7.4 Z M24 46 L26.2 40.6 L24 38.4 L21.8 40.6 Z M2 24 L7.4 21.8 L9.6 24 L7.4 26.2 Z M46 24 L40.6 26.2 L38.4 24 L40.6 21.8 Z' fill='%23a9821f'/%3E%3C/svg%3E") center/contain no-repeat}
+.surline{position:relative;z-index:1;font-family:'GaramondLocal',serif;font-weight:600;font-size:20px;
+  letter-spacing:.2em;text-transform:uppercase;color:#9c4a12;margin-top:16px}
+.ar{position:relative;z-index:1;font-family:'Amiri',serif;font-weight:700;font-size:92px;line-height:1.28;
+  margin-top:8px;color:#7a5a14;
+  background:linear-gradient(94deg,#6b4f10 6%,#9c7619 44%,#7a5a14 74%,#8f6c1a 98%);
+  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.fr{position:relative;z-index:1;font-family:'GaramondLocal',serif;font-weight:600;font-size:33px;color:#2b2113;margin-top:14px;letter-spacing:.01em}
+.sous{position:relative;z-index:1;font-family:'GaramondLocal',serif;font-size:22px;color:#614f38;margin-top:8px}
+.puces{position:relative;z-index:1;display:flex;gap:14px;justify-content:center;margin-top:20px}
+.puce{font-family:'GaramondLocal',serif;font-size:19px;color:#7a5a17;background:#f7edcb;border:1px solid #d9c07a;border-radius:999px;padding:6px 19px;box-shadow:0 1px 0 rgba(255,255,255,.7) inset}
+.editeur{position:absolute;z-index:2;bottom:26px;left:0;right:0;text-align:center;
+  font-family:'GaramondLocal',serif;font-size:20px;color:#6b5d43;letter-spacing:.03em}
+.orne{position:absolute;z-index:1;left:0;right:0;bottom:64px;display:flex;align-items:center;justify-content:center}
+.orne i{width:7px;height:7px;background:#a9821f;margin:0 8px;flex:none;transform:rotate(45deg)}
+.orne span{width:170px;height:1px;background:linear-gradient(90deg,transparent,#a9821f)}
+.orne span:last-child{background:linear-gradient(90deg,#a9821f,transparent)}
 </style>
 </head>
 <body>
 <div class="cadre">
-  <div class="bande haut">
-    <p class="surline">Manuels de l’enseignement traditionnel — Maroc</p>
-    <div class="filet" aria-hidden="true"></div>
-  </div>
+  <div class="filet-haut"></div>
+  <div class="frise"></div>
+  <div class="rosette" aria-hidden="true"></div>
+  <p class="surline">Manuels de l’enseignement traditionnel — Maroc</p>
   <p class="ar" dir="rtl" lang="ar">المنهاج النموذجي للتعليم العتيق</p>
   <p class="fr">Leçons transcrites mot à mot, traduction savante en français</p>
   <p class="sous">64 manuels · du primaire au lycée · recherche en français et en arabe</p>
@@ -42,9 +61,8 @@ html,body{width:1200px;height:630px;overflow:hidden}
     <span class="puce">Commentaires pédagogiques</span>
   </div>
   <div class="orne" aria-hidden="true"><span></span><i></i><span></span></div>
-  <div class="bande bas">
-    <p class="editeur">Ministère des Habous et des Affaires islamiques — Royaume du Maroc</p>
-  </div>
+  <p class="editeur">Ministère des Habous et des Affaires islamiques — Royaume du Maroc</p>
+  <div class="filet-bas"></div>
 </div>
 </body>
 </html>

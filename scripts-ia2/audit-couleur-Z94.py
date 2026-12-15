@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Audit couleur WCAG 2.1 du site Minhaj — v5 (Z2-97 « parchemin continu »).
+"""Audit couleur WCAG 2.1 du site Minhaj — v6 (Z2-99 « écrin doré » :
+les titres de couverture passent en or dégradé, chaque stop vérifié).
 Depuis Z2-96/Z2-97 le site n'a plus qu'UNE palette (parchemin, aucun chrome
 sombre : le mode nuit a été supprimé en Z2-96, les bandes sombres en Z2-97).
 Lit les valeurs réelles de scripts/site-style.css et calcule le ratio de
@@ -14,7 +15,10 @@ Critères (skill color-system / WCAG 2.1) :
 import re, sys
 from pathlib import Path
 
-CSS = Path('/home/z/my-project/minhaj/scripts/site-style.css').read_text(encoding='utf-8')
+_CSS_CANDIDATS = [Path(__file__).resolve().parent.parent / 'scripts' / 'site-style.css',
+                  Path('/home/z/my-project/minhaj-clone/scripts/site-style.css'),
+                  Path('/home/z/my-project/minhaj/scripts/site-style.css')]
+CSS = next(c.read_text(encoding='utf-8') for c in _CSS_CANDIDATS if c.exists())
 
 def luminance(hexc):
     hexc = hexc.strip().lstrip('#')
@@ -84,9 +88,11 @@ P = [
     ('en-tête liens pilule',        '#4c5d1f', '#f3e9d2', 'petit'),
     # ---- héros ----
     ('héros surline',               '#9c4a12', '#f2e7cf', 'petit'),
-    ('héros titre arabe',           '#3c4818', '#f2e7cf', 'grand'),
+    ('héros titre arabe (or dégradé, stop le plus clair)', '#9c7619', '#f2e7cf', 'grand'),
+    ('héros titre arabe (or dégradé, stop le plus sombre)', '#6b4f10', '#f2e7cf', 'grand'),
     ('héros sous-titre',            '#614f38', '#f2e7cf', 'corps'),
-    ('stat chiffre',                '#7a5418', '#fffcf3', 'grand'),
+    ('stat chiffre (or dégradé, stop le plus clair)', '#a9821f', '#fffcf3', 'grand'),
+    ('livre titre arabe (or dégradé, stop le plus clair)', '#a9821f', '#fffcf3', 'grand'),
     ('stat étiquette',              '#6b5d43', '#fffcf3', 'petit'),
     ('compte progression',          '#6b5d43', '#f2e7cf', 'petit'),
     ('compte progression fort',     '#3c4818', '#f2e7cf', 'petit'),
@@ -127,7 +133,7 @@ nav_claire = max([c for _, _, c, _ in VOILES], key=luminance)
 P.append(('nav cycle active', '#f6efdb', nav_claire, 'petit'))
 
 echecs, sous_obj = [], []
-print('===== THÈME UNIQUE « PARCHEMIN CONTINU » (Z2-97) =====')
+print('===== ÉCRIN DORÉ SUR PARCHEMIN CONTINU (v6, Z2-99) =====')
 for lib, fg, bg, taille in P:
     fg = hexalpha(fg, bg)
     r = ratio(fg, bg)
