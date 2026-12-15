@@ -1765,6 +1765,15 @@ maj();
 b.addEventListener('click',function(){var d=document.documentElement;var v=d.getAttribute('data-theme')==='nuit'?'jour':'nuit';d.setAttribute('data-theme',v);try{localStorage.setItem('minhaj-theme',v);}catch(e){}maj();});
 })();</script>"""
 
+def script_sw(rel):
+    """Enregistrement du service worker (PWA) — https uniquement (GitHub Pages) ;
+    silencieux en file:// où l'API n'existe pas."""
+    return ("<script>if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost')){"
+            "window.addEventListener('load',function(){navigator.serviceWorker.register('" + rel
+            + "sw.js').catch(function(){});});}</script>")
+
+SCRIPT_SW_RACINE = script_sw('')
+
 def entete(rel, programme_ar):
     return f"""<header class="en-tete"><div class="interieur">
 <span class="marque"><a href="{rel}index.html"><span class="arabe" dir="rtl" lang="ar">{programme_ar}</span><span class="sous-marque">Manuels de l’enseignement traditionnel — Maroc</span></a></span>
@@ -1855,6 +1864,7 @@ def coquille(titre, description, rel, programme_ar, date_fr, corps, scripts_html
 <meta name="theme-color" content="#2a340c">
 <meta name="generator" content="minhaj-build {date_fr}">
 <link rel="icon" href="{FAVICON}">
+<link rel="manifest" href="{rel}manifest.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Noto+Naskh+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
@@ -1864,6 +1874,7 @@ def coquille(titre, description, rel, programme_ar, date_fr, corps, scripts_html
 {entete(rel, programme_ar)}
 {corps}
 {pied(rel, date_fr)}
+{script_sw(rel)}
 {scripts_html}
 </body>
 </html>
@@ -2889,6 +2900,7 @@ ouvrirAncre();
 <script>
 {bootstrap}
 </script>
+{SCRIPT_SW_RACINE}
 </body>
 </html>
 """

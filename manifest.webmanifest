@@ -1,0 +1,40 @@
+{
+  "name": "Minhaj — المنهاج النموذجي للتعليم العتيق",
+  "short_name": "Minhaj",
+  "description": "Manuels de l’enseignement traditionnel marocain transcrits mot à mot en arabe et traduits en français, leçon par leçon.",
+  "lang": "fr",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#2a340c",
+  "theme_color": "#2a340c",
+  "categories": ["education", "books"],
+  "icons": [
+    {
+      "src": "icone-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icone-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Avancement du corpus",
+      "short_name": "Avancement",
+      "url": "./avancement.html"
+    },
+    {
+      "name": "Consultation hors connexion",
+      "short_name": "Hors connexion",
+      "url": "./hors-ligne.html"
+    }
+  ]
+}
