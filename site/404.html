@@ -36,8 +36,8 @@
   --olive:#5b6a2c;
   --olive-f:#3c4818;
   --olive-nuit:#2c360f;
-  --ligne:#e2d3b1;
-  --ligne-2:#c9b98d;
+  --ligne:#d2ba8a;
+  --ligne-2:#b39d68;
   --naskh:"Noto Naskh Arabic","Amiri","Scheherazade New","Geeza Pro","Traditional Arabic",serif;
   --amiri:"Amiri","Noto Naskh Arabic","Scheherazade New","Traditional Arabic",serif;
   --serif:"EB Garamond","Iowan Old Style","Palatino Linotype",Georgia,serif;
@@ -99,7 +99,7 @@ main{max-width:1160px;margin:0 auto;padding:26px 22px 44px}
 main.lecture{max-width:960px}
 .fil{font-size:.8rem;letter-spacing:.05em;text-transform:uppercase;color:var(--gris);margin:2px 0 20px}
 .fil a{color:var(--olive-f)}
-.fil .sep{margin:0 9px;color:var(--or)}
+.fil .sep{margin:0 9px;color:var(--or-f)}
 
 /* ================= héro ================= */
 .heros.pleine{position:relative;background:linear-gradient(160deg,#33400f,#242d09 78%);color:#f2ecd9;
@@ -214,7 +214,7 @@ details.cycle[open] .cycle-corps{animation:cycle-apparait .28s ease}
   box-shadow:inset 0 0 0 3px rgba(0,0,0,.18)}
 .cycle-titres{position:relative;flex:1;min-width:230px}
 .cycle-titres h2{margin:0;font-size:1.42rem;line-height:1.35;font-weight:600;letter-spacing:.01em;color:#f8f1dd}
-.cycle-titres .cycle-meta{margin:3px 0 0;font-size:.86rem;color:#ddd2ac;letter-spacing:.03em}
+.cycle-titres .cycle-meta{margin:3px 0 0;font-size:.86rem;color:#eee1c3;letter-spacing:.03em}
 .cycle-ar{position:relative;font-family:var(--amiri);font-size:1.85rem;line-height:1.7;color:#f0dfae;white-space:nowrap}
 .cycle-compte{position:relative;flex:none;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:#f0dfae;border:1px solid rgba(232,207,154,.55);border-radius:99px;padding:6px 14px;background:rgba(0,0,0,.18);white-space:nowrap}
 
@@ -577,9 +577,9 @@ details.lecon .contenu::before,details.lecon .contenu::after{display:none}
 .ancre-comm > input{position:absolute;opacity:0;pointer-events:none}
 .ancre-comm .num{display:inline-flex;align-items:center;justify-content:center;
   min-width:1.15em;height:1.15em;margin:0 .15em;border-radius:50%;
-  background:var(--or-p);color:var(--or-f);border:1px solid var(--or);
+  background:var(--or-p);color:#7a5a17;border:1px solid var(--or);
   font-size:.72em;font-weight:800;vertical-align:super}
-.ancre-comm > input:checked ~ .num{background:var(--or);color:#fffdf6}
+.ancre-comm > input:checked ~ .num{background:var(--or-f);color:#fffdf6}
 .ancre-comm > input:focus-visible ~ .num{outline:2px solid var(--or);outline-offset:2px}
 .ancre-comm .note{display:none;white-space:normal}
 @media (max-width:1059px){
@@ -604,7 +604,7 @@ details.lecon .contenu::before,details.lecon .contenu::after{display:none}
 .t-debat{background:#f7e6dd;color:#8c4212}
 .t-attention{background:#fbeaea;color:#a33a3a}
 .t-methode{background:#eef4ee;color:#3f7a46}
-.t-langue{background:var(--or-p);color:#8f6a1e}
+.t-langue{background:var(--or-p);color:#7a5a17}
 .carte-note .note-txt{display:block;margin:0;line-height:1.55}
 .carte-note .num-note{display:inline-block;font-size:.75rem;font-weight:800;
   color:var(--or-f);margin-inline-end:.4rem}
@@ -639,45 +639,45 @@ details.lecon .contenu::before,details.lecon .contenu::after{display:none}
    sont conservés tels quels : ils gagnent en éclat sur fond nuit.
    ============================================================ */
 :root[data-theme="nuit"]{
-  --fond:#13160c;
-  --fond-2:#191d0f;
-  --carte:#1e2311;
-  --carte-2:#181c0e;
-  --encre:#e8dfc6;
-  --encre-2:#c3b48c;
-  --gris:#9e916d;
-  --terracotta:#d98d4e;
-  --terracotta-f:#e0995c;
-  --or:#d2a649;
-  --or-f:#c79c3f;
-  --or-p:#3a3112;
-  --or-haut:#d9bc78;
-  --olive:#94aa4e;
-  --olive-f:#aabd63;
-  --olive-nuit:#232c14;
-  --ligne:#2e3820;
-  --ligne-2:#3d4a2a;
+  --fond:#2a3220;
+  --fond-2:#313a26;
+  --carte:#353e2b;
+  --carte-2:#2f3824;
+  --encre:#f2ecd9;
+  --encre-2:#d9cea9;
+  --gris:#b6ac84;
+  --terracotta:#efab6a;
+  --terracotta-f:#f3b377;
+  --or:#e0b858;
+  --or-f:#e4bd62;
+  --or-p:#4a411e;
+  --or-haut:#e8cf9a;
+  --olive:#a6ba5e;
+  --olive-f:#b4c770;
+  --olive-nuit:#39451f;
+  --ligne:#556340;
+  --ligne-2:#72805a;
 }
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="jour"]){
-    --fond:#13160c;
-    --fond-2:#191d0f;
-    --carte:#1e2311;
-    --carte-2:#181c0e;
-    --encre:#e8dfc6;
-    --encre-2:#c3b48c;
-    --gris:#9e916d;
-    --terracotta:#d98d4e;
-    --terracotta-f:#e0995c;
-    --or:#d2a649;
-    --or-f:#c79c3f;
-    --or-p:#3a3112;
-    --or-haut:#d9bc78;
-    --olive:#94aa4e;
-    --olive-f:#aabd63;
-    --olive-nuit:#232c14;
-    --ligne:#2e3820;
-    --ligne-2:#3d4a2a;
+    --fond:#2a3220;
+    --fond-2:#313a26;
+    --carte:#353e2b;
+    --carte-2:#2f3824;
+    --encre:#f2ecd9;
+    --encre-2:#d9cea9;
+    --gris:#b6ac84;
+    --terracotta:#efab6a;
+    --terracotta-f:#f3b377;
+    --or:#e0b858;
+    --or-f:#e4bd62;
+    --or-p:#4a411e;
+    --or-haut:#e8cf9a;
+    --olive:#a6ba5e;
+    --olive-f:#b4c770;
+    --olive-nuit:#39451f;
+    --ligne:#556340;
+    --ligne-2:#72805a;
   }
 }
 /* accents matière éclaircis pour rester lisibles sur fond nuit */
@@ -730,44 +730,44 @@ details.lecon .contenu::before,details.lecon .contenu::after{display:none}
 
 /* éléments à couleurs codées en dur — équivalents nuit */
 :root[data-theme="nuit"] .contenu [lang="ar"]{color:#e9dfc2}
-:root[data-theme="nuit"] .puce-trad.sav{color:#b9cd7a;border-color:#6d7d3e;background:#20280f}
-:root[data-theme="nuit"] .chip-sav{color:#b9cd7a;border-color:#6d7d3e;background:#20280f}
-:root[data-theme="nuit"] .t-regle{background:#232c14;color:#b9cd7a}
-:root[data-theme="nuit"] .t-attention{background:#2e1a17;color:#e09080}
-:root[data-theme="nuit"] .t-methode{background:#17241b;color:#85c095}
-:root[data-theme="nuit"] .t-langue{color:#d2a649}
-:root[data-theme="nuit"] .essentiel-comm{background:linear-gradient(135deg,#1f2612,#1a1f0f);border-color:#3a4626}
-:root[data-theme="nuit"] .cycle-nav{background:rgba(19,22,12,.92)}
-:root[data-theme="nuit"] .cycle-nav a:hover{color:#aabd63}
-:root[data-theme="nuit"] .cycle-nav a b.nav-n{color:#aabd63}
+:root[data-theme="nuit"] .puce-trad.sav{color:#b9cd7a;border-color:#6d7d3e;background:#343f24}
+:root[data-theme="nuit"] .chip-sav{color:#b9cd7a;border-color:#6d7d3e;background:#343f24}
+:root[data-theme="nuit"] .t-regle{background:#35411f;color:#b9cd7a}
+:root[data-theme="nuit"] .t-attention{background:#402822;color:#e09080}
+:root[data-theme="nuit"] .t-methode{background:#263828;color:#85c095}
+:root[data-theme="nuit"] .t-langue{color:#e0b858}
+:root[data-theme="nuit"] .essentiel-comm{background:linear-gradient(135deg,#333d28,#2e3723);border-color:#4e5b3c}
+:root[data-theme="nuit"] .cycle-nav{background:rgba(42,50,32,.94)}
+:root[data-theme="nuit"] .cycle-nav a:hover{color:#b4c770}
+:root[data-theme="nuit"] .cycle-nav a b.nav-n{color:#b4c770}
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="jour"]) .contenu [lang="ar"]{color:#e9dfc2}
-  :root:not([data-theme="jour"]) .puce-trad.sav{color:#b9cd7a;border-color:#6d7d3e;background:#20280f}
-  :root:not([data-theme="jour"]) .chip-sav{color:#b9cd7a;border-color:#6d7d3e;background:#20280f}
-  :root:not([data-theme="jour"]) .t-regle{background:#232c14;color:#b9cd7a}
-  :root:not([data-theme="jour"]) .t-attention{background:#2e1a17;color:#e09080}
-  :root:not([data-theme="jour"]) .t-methode{background:#17241b;color:#85c095}
-  :root:not([data-theme="jour"]) .t-langue{color:#d2a649}
-  :root:not([data-theme="jour"]) .essentiel-comm{background:linear-gradient(135deg,#1f2612,#1a1f0f);border-color:#3a4626}
-  :root:not([data-theme="jour"]) .cycle-nav{background:rgba(19,22,12,.92)}
-  :root:not([data-theme="jour"]) .cycle-nav a:hover{color:#aabd63}
-  :root:not([data-theme="jour"]) .cycle-nav a b.nav-n{color:#aabd63}
+  :root:not([data-theme="jour"]) .puce-trad.sav{color:#b9cd7a;border-color:#6d7d3e;background:#343f24}
+  :root:not([data-theme="jour"]) .chip-sav{color:#b9cd7a;border-color:#6d7d3e;background:#343f24}
+  :root:not([data-theme="jour"]) .t-regle{background:#35411f;color:#b9cd7a}
+  :root:not([data-theme="jour"]) .t-attention{background:#402822;color:#e09080}
+  :root:not([data-theme="jour"]) .t-methode{background:#263828;color:#85c095}
+  :root:not([data-theme="jour"]) .t-langue{color:#e0b858}
+  :root:not([data-theme="jour"]) .essentiel-comm{background:linear-gradient(135deg,#333d28,#2e3723);border-color:#4e5b3c}
+  :root:not([data-theme="jour"]) .cycle-nav{background:rgba(42,50,32,.94)}
+  :root:not([data-theme="jour"]) .cycle-nav a:hover{color:#b4c770}
+  :root:not([data-theme="jour"]) .cycle-nav a b.nav-n{color:#b4c770}
 }
 
 /* feuille de leçon et dernières bulles claires — équivalents nuit */
-:root[data-theme="nuit"] .contenu{background:#1e2311;border-color:#3d4a2a}
-:root[data-theme="nuit"] .chip-comm{background:#20280f;color:#aabd63}
-:root[data-theme="nuit"] .t-def{background:#1a2230;color:#8fa3c9}
-:root[data-theme="nuit"] .t-debat{background:#2a1a10;color:#e0995c}
-:root[data-theme="nuit"] .cycle-corps{background:rgba(30,35,17,.5)}
-:root[data-theme="nuit"] details.niveau[open]{background:rgba(30,35,17,.5)}
+:root[data-theme="nuit"] .contenu{background:#333d29;border-color:#556340}
+:root[data-theme="nuit"] .chip-comm{background:#343f24;color:#b4c770}
+:root[data-theme="nuit"] .t-def{background:#2a3547;color:#a3b6d9}
+:root[data-theme="nuit"] .t-debat{background:#3d2a1c;color:#eba870}
+:root[data-theme="nuit"] .cycle-corps{background:rgba(47,56,36,.55)}
+:root[data-theme="nuit"] details.niveau[open]{background:rgba(47,56,36,.55)}
 @media (prefers-color-scheme: dark){
-  :root:not([data-theme="jour"]) .contenu{background:#1e2311;border-color:#3d4a2a}
-  :root:not([data-theme="jour"]) .chip-comm{background:#20280f;color:#aabd63}
-  :root:not([data-theme="jour"]) .t-def{background:#1a2230;color:#8fa3c9}
-  :root:not([data-theme="jour"]) .t-debat{background:#2a1a10;color:#e0995c}
-  :root:not([data-theme="jour"]) .cycle-corps{background:rgba(30,35,17,.5)}
-  :root:not([data-theme="jour"]) details.niveau[open]{background:rgba(30,35,17,.5)}
+  :root:not([data-theme="jour"]) .contenu{background:#333d29;border-color:#556340}
+  :root:not([data-theme="jour"]) .chip-comm{background:#343f24;color:#b4c770}
+  :root:not([data-theme="jour"]) .t-def{background:#2a3547;color:#a3b6d9}
+  :root:not([data-theme="jour"]) .t-debat{background:#3d2a1c;color:#eba870}
+  :root:not([data-theme="jour"]) .cycle-corps{background:rgba(47,56,36,.55)}
+  :root:not([data-theme="jour"]) details.niveau[open]{background:rgba(47,56,36,.55)}
 }
 
 /* titres, emphases et compteurs à encre foncée codée — équivalents nuit */
@@ -777,13 +777,13 @@ details.lecon .contenu::before,details.lecon .contenu::after{display:none}
 :root[data-theme="nuit"] .carte .t-ar,
 :root[data-theme="nuit"] .livre-tete h1 .arabe,
 :root[data-theme="nuit"] .section-livre>h2,
-:root[data-theme="nuit"] .hors-ligne-partie{color:#ddd3ab}
+:root[data-theme="nuit"] .hors-ligne-partie{color:#e2d8b3}
 :root[data-theme="nuit"] .contenu [lang="ar"],
 :root[data-theme="nuit"] .sav-ar{color:#e9dfc2}
-:root[data-theme="nuit"] .contenu em{color:#d9a75c}
-:root[data-theme="nuit"] .av-table td.n.reste{color:#e09060}
-:root[data-theme="nuit"] .av-table td.n.av-zero{color:#e07a5c}
-:root[data-theme="nuit"] .pied .pied-liens span{color:#a49a78}
+:root[data-theme="nuit"] .contenu em{color:#dfb271}
+:root[data-theme="nuit"] .av-table td.n.reste{color:#e6a069}
+:root[data-theme="nuit"] .av-table td.n.av-zero{color:#e58f75}
+:root[data-theme="nuit"] .pied .pied-liens span{color:#b3a983}
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="jour"]) .contenu h1,
   :root:not([data-theme="jour"]) .contenu h2,
@@ -791,13 +791,38 @@ details.lecon .contenu::before,details.lecon .contenu::after{display:none}
   :root:not([data-theme="jour"]) .carte .t-ar,
   :root:not([data-theme="jour"]) .livre-tete h1 .arabe,
   :root:not([data-theme="jour"]) .section-livre>h2,
-  :root:not([data-theme="jour"]) .hors-ligne-partie{color:#ddd3ab}
+  :root:not([data-theme="jour"]) .hors-ligne-partie{color:#e2d8b3}
   :root:not([data-theme="jour"]) .contenu [lang="ar"],
   :root:not([data-theme="jour"]) .sav-ar{color:#e9dfc2}
-  :root:not([data-theme="jour"]) .contenu em{color:#d9a75c}
-  :root:not([data-theme="jour"]) .av-table td.n.reste{color:#e09060}
-  :root:not([data-theme="jour"]) .av-table td.n.av-zero{color:#e07a5c}
-  :root:not([data-theme="jour"]) .pied .pied-liens span{color:#a49a78}
+  :root:not([data-theme="jour"]) .contenu em{color:#dfb271}
+  :root:not([data-theme="jour"]) .av-table td.n.reste{color:#e6a069}
+  :root:not([data-theme="jour"]) .av-table td.n.av-zero{color:#e58f75}
+  :root:not([data-theme="jour"]) .pied .pied-liens span{color:#b3a983}
+}
+
+/* ============================================================
+   Z2-94 — correctifs de contraste nuit : puces, badges et
+   dégradés olive dont le texte clair tombait sous 4,5:1.
+   ============================================================ */
+:root[data-theme="nuit"] .puce-comm{background:#333d29;color:#b4c770;border-color:#556340}
+:root[data-theme="nuit"] .lecons .fait .badge{background:linear-gradient(150deg,#5c6d27,#62702a);border-color:#62702a;color:#f6f2df}
+:root[data-theme="nuit"] .pn .pn-sommaire{background:linear-gradient(150deg,#5c6d27,#62702a);border-color:#62702a;color:#f2ecd9}
+:root[data-theme="nuit"] .bascule-lang button.actif{background:#5c6d27;border-color:#62702a}
+:root[data-theme="nuit"] .ancre-comm .num{color:#e0b858}
+:root[data-theme="nuit"] .ancre-comm > input:checked ~ .num{background:#4a411e;color:#e8cf9a}
+:root[data-theme="nuit"] .mini-barre span{background:linear-gradient(90deg,#a6ba5e,#7d8c3e)}
+:root[data-theme="nuit"] .livre-tete .barre span{background:linear-gradient(90deg,#a6ba5e,#7d8c3e)}
+:root[data-theme="nuit"] .cycle-comm>summary.cycle-tete{background:radial-gradient(620px 220px at 88% -46%,rgba(178,196,120,.28),transparent 62%),linear-gradient(122deg,#262f13,#39431b 88%)}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="jour"]) .puce-comm{background:#333d29;color:#b4c770;border-color:#556340}
+  :root:not([data-theme="jour"]) .lecons .fait .badge{background:linear-gradient(150deg,#5c6d27,#62702a);border-color:#62702a;color:#f6f2df}
+  :root:not([data-theme="jour"]) .pn .pn-sommaire{background:linear-gradient(150deg,#5c6d27,#62702a);border-color:#62702a;color:#f2ecd9}
+  :root:not([data-theme="jour"]) .bascule-lang button.actif{background:#5c6d27;border-color:#62702a}
+  :root:not([data-theme="jour"]) .ancre-comm .num{color:#e0b858}
+  :root:not([data-theme="jour"]) .ancre-comm > input:checked ~ .num{background:#4a411e;color:#e8cf9a}
+  :root:not([data-theme="jour"]) .mini-barre span{background:linear-gradient(90deg,#a6ba5e,#7d8c3e)}
+  :root:not([data-theme="jour"]) .livre-tete .barre span{background:linear-gradient(90deg,#a6ba5e,#7d8c3e)}
+  :root:not([data-theme="jour"]) .cycle-comm>summary.cycle-tete{background:radial-gradient(620px 220px at 88% -46%,rgba(178,196,120,.28),transparent 62%),linear-gradient(122deg,#262f13,#39431b 88%)}
 }
 
 </style>
