@@ -38,6 +38,7 @@
 <style>.bascule-lang{display:flex;gap:8px;margin:18px 0 0}.bascule-lang button{font:inherit;padding:7px 18px;border-radius:99px;border:1px solid var(--ligne-2,#d8cfb4);background:transparent;cursor:pointer}.bascule-lang button.actif{background:var(--olive-f,#5b6a2c);color:#f2ecd9;border-color:var(--olive-f,#5b6a2c)}.contenu-ar{direction:rtl;text-align:right;line-height:1.9;font-size:1.06rem}.contenu-ar ul{padding-right:1.6em;padding-left:0}.contenu-ar h1,.contenu-ar h2,.contenu-ar h3,.contenu-ar h4{text-align:right}</style>
 <script>(function(){var bs=document.querySelectorAll(".bascule-lang button");if(!bs.length)return;var fr=document.querySelector(".lang-fr"),ar=document.querySelector(".lang-ar");bs.forEach(function(b){b.addEventListener("click",function(){bs.forEach(function(x){x.classList.toggle("actif",x===b);x.setAttribute("aria-pressed",x===b?"true":"false")});var a=b.dataset.lang==="ar";fr.hidden=a;ar.hidden=!a;});});})();</script>
 <article class="contenu lang-fr">
+<aside class="essentiel-comm"><span class="puce" aria-hidden="true">✦</span><div class="texte"><strong>L’essentiel</strong><p>Ouverture du chapitre de l’arrêt : « L’arrêt (al-waqf) est l’interruption de la récitation au moins un temps, avec reprise de souffle — pendant lequel la finale du mot s’assied selon les règles du chapitre ». « le waqf ferme la voyelle finale et la reprise (al-ibtidāʾ) ouvre la suite ». Trois espèces chez Warsh : « l’iskān (la sukūn franche, l’origine), le rawm (la voyelle murmurée à demi) et l’ishmām (l’inflexion des lèvres sans voix) »  ; « le rawm et l’ishmām se produisent dans le rafʿ et le jarr — et n’ont pas lieu au naṣb, où la fatḥa n’admet pas de récupération ».</p></div><span class="compte">4 notes</span></aside>
 <h1>Chapitre de l’arrêt (waqf): définition et types</h1>
 <p>Leçon 16 du manuel de tajwīr de la troisième année du cycle secondaire, sur le poème <em>ad-Durar al-lawāmiʿ</em>.Elle ouvre le chapitre de l’arrêt par sa définition et ses trois espèces.</p>
 <h2>La définition de l’arrêt</h2>
@@ -53,6 +54,82 @@
 <blockquote><p>قِفْ بِالسُّكُونِ فَهُوَ أَصْلْ <span style="color:gray"></span></p>
 <p>يَكُونُ فِي الْمَرْفُوعِ وَالْمَجْرُورِ — وَلَا يُرَى فِي النَّصْبِ لِلْقَرَّاءِ <span style="color:gray"></span></p></blockquote>
 </article>
+<style>
+/* — Bandeau « L'essentiel », notes ancrées (motif Tufte),
+     cartes typées au padding uniforme, fin coulée sans onglet. — */
+.essentiel-comm{display:flex;flex-wrap:wrap;gap:.7rem;align-items:flex-start;
+  background:linear-gradient(135deg,#eef1e4,#fbfaf4);border:1px solid #cdd8b6;
+  border-left:5px solid var(--olive-f,#5b6a2c);border-radius:10px;
+  padding:.85rem 1rem;margin:1rem 0}
+.essentiel-comm .puce{font-size:1.25rem;line-height:1;color:var(--olive-f,#5b6a2c)}
+.essentiel-comm .texte{flex:1 1 24ch;min-width:0}
+.essentiel-comm .texte strong{color:var(--olive-f,#5b6a2c)}
+.essentiel-comm .texte p{margin:.15rem 0;font-size:.97rem}
+.essentiel-comm .compte{font-size:.76rem;font-weight:700;color:var(--olive-f,#5b6a2c);
+  background:#fff;border:1px solid #cdd8b6;border-radius:999px;
+  padding:.15rem .7rem;white-space:nowrap}
+.ancre-comm{white-space:nowrap}
+.ancre-comm>input{position:absolute;opacity:0;pointer-events:none}
+.ancre-comm .num{display:inline-flex;align-items:center;justify-content:center;
+  min-width:1.15em;height:1.15em;margin:0 .15em;border-radius:50%;
+  background:#f7edd4;color:#8a6300;border:1px solid #d8b96a;
+  font-size:.72em;font-weight:800;vertical-align:super;cursor:pointer}
+.ancre-comm>input:checked~.num{background:#8a6300;color:#fff}
+.ancre-comm>input:focus-visible~.num{outline:2px solid #8a6300;outline-offset:2px}
+.ancre-comm .note{display:none;white-space:normal}
+/* Carte de note : même padding sur les quatre côtés, quel que soit le type. */
+.carte-note{display:block;background:#fff;border:1px solid #e3dccb;border-radius:10px;
+  padding:.8rem .95rem;box-shadow:0 1px 3px rgba(60,50,30,.08)}
+.carte-note .type{font-size:.72rem;font-weight:800;letter-spacing:.03em;
+  display:inline-flex;align-items:center;gap:.3rem;padding:.18rem .6rem;
+  border-radius:999px;margin:0 0 .5rem}
+.carte-note .num-note{font-size:.72rem;font-weight:800;color:#9a917f;margin-right:.4rem}
+.t-def{background:#e7ebf3;color:#3f4d6b}
+.t-regle{background:#eef1e4;color:#5b6a2c}
+.t-debat{background:#f7e6dd;color:#9c4523}
+.t-attention{background:#fbeaea;color:#a33333}
+.t-methode{background:#eef4ee;color:#3f7a46}
+.t-langue{background:#f7edd4;color:#8a6300}
+.carte-note .note-txt{display:block}
+@media (max-width:1059px){
+  .ancre-comm>input:checked~.note{display:block;margin:.5rem 0}
+  .ancre-comm>input:checked~.note .carte-note{border-left:4px solid #8a6300}
+}
+@media (min-width:1060px){
+  article.avec-notes{padding-right:21rem}
+  article.avec-notes :is(p,h1,h2,h3,h4,h5,h6,li,blockquote){position:relative}
+  .ancre-comm>input:checked~.note{display:block;position:absolute;z-index:2;
+    left:calc(100% + 1.2rem);width:calc(21rem - 2.4rem);
+    font-size:.84rem;line-height:1.55}
+}
+/* Fin du commentaire, coulée dans la page (R839 : sans onglet). */
+.comm-fin{margin:1.6rem 0 0;display:grid;gap:1rem}
+.comm-fin h3{font-size:.85rem;text-transform:uppercase;
+  letter-spacing:.05em;color:#7a7261;margin:.2rem 0 .5rem}
+.comm-retenir{background:#f2ede2;border:1px solid #e3dccb;border-radius:10px;
+  padding:1rem 1.2rem}
+.comm-points{list-style:none;margin:0;padding:0}
+.comm-points li{display:flex;gap:.5rem;align-items:baseline;margin:.3rem 0}
+.comm-points li::before{content:"✓";color:var(--olive-f,#5b6a2c);font-weight:800;flex:none}
+.comm-notes-libres{display:grid;gap:.6rem;margin:.8rem 0}
+.comm-explication p{margin:.4rem 0}
+.comm-vocab{width:100%;border-collapse:collapse;font-size:.92rem;margin:.4rem 0}
+.comm-vocab td{border-top:1px dashed #e3dccb;padding:.4rem .5rem;vertical-align:top}
+.comm-v-ar{white-space:nowrap}
+.comm-avert{background:#fbeaea;border:1px solid #ecc8c8;border-radius:8px;
+  padding:.6rem .8rem;font-size:.92rem}
+@media (max-width:640px){
+  .comm-vocab{display:block;overflow-x:auto}
+}
+</style>
+<div class="comm-fin" id="commentaire">
+<div class="comm-retenir"><h3>À retenir — 4 points</h3>
+<ul class="comm-points"><li><span>Waqf — interruption au moins un temps, avec reprise de souffle.</span></li><li><span>Le waqf ferme, l’ibtidāʾ ouvre — une seule opération.</span></li><li><span>Trois espèces — iskān (l’origine), rawm, ishmām.</span></li><li><span>Rawm et ishmām — dans le rafʿ et le jarr, jamais au naṣb.</span></li></ul></div>
+<div class="comm-notes-libres"><span class="carte-note"><span class="num-note">1</span><span class="type t-def">📖 Contenu</span><span class="note-txt">Troisième grand chapitre du volume   : l’arrêt  . Après imāla et rāʾ/lām, le poème traite le geste qui « distingue la lecture d’office de la récitation continue »  . La leçon donne la définition « et annonce les espèces »   — le plan des trois leçons suivantes est annoncé dès l’ouverture  .</span></span><span class="carte-note"><span class="num-note">2</span><span class="type t-regle">⚖️ Règle / position</span><span class="note-txt">La définition porte trois éléments  : l’interruption « au moins un temps », « la reprise de souffle », et la finale qui « s’assied selon les règles du chapitre »  . La paire waqf/ibtidāʾ encadre l’opération »  : « le waqf ferme la voyelle finale et la reprise (al-ibtidāʾ) ouvre la suite » — arrêter et reprendre sont un seul apprentissage  .</span></span><span class="carte-note"><span class="num-note">3</span><span class="type t-def">📖 Contenu</span><span class="note-txt">Les trois espèces et leur domaine  : iskān, rawm, ishmām  . « le poème fixe le domaine »   : rawm et ishmām « se produisent dans le rafʿ et le jarr — où la voyelle disparue se récupère par geste — et n’ont pas lieu au naṣb, où la fatḥa n’admet pas de récupération »  . La logique phonétique gouverne le domaine   : on ne récupère que ce qui peut l’être » .</span></span><span class="carte-note"><span class="num-note">4</span><span class="type t-langue">💡 Langue / approfondissement</span><span class="note-txt">Le lexique de l’arrêt  : iskān — la sukūn franche, « l’origine »   ; rawm — la murmurée à demi   ; ishmām — l’inflexion des lèvres   ; rafʿ, jarr, naṣb — les trois voyelles qui fixent le domaine  . Les trois leçons suivantes « traitent chaque espèce en » détail  .</span></span></div>
+<h3>Vocabulaire</h3>
+<table class="comm-vocab"><tbody><tr><td class="comm-v-ar" dir="rtl" lang="ar">الوقف</td><td class="comm-v-tr">al-waqf</td><td class="comm-v-fr">l’arrêt : interruption avec reprise de souffle</td></tr><tr><td class="comm-v-ar" dir="rtl" lang="ar">الابتداء</td><td class="comm-v-tr">al-ibtidāʾ</td><td class="comm-v-fr">la reprise : elle ouvre la suite du waqf</td></tr><tr><td class="comm-v-ar" dir="rtl" lang="ar">الروم</td><td class="comm-v-tr">ar-rawm</td><td class="comm-v-fr">la voyelle murmurée à demi : seconde espèce d’arrêt</td></tr></tbody></table>
+<p class="comm-avert">Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi.</p>
+</div>
 <nav class="pn" aria-label="Navigation entre les leçons"><a class="pn-prec" href="pdf-mut23h2z-461.html" rel="prev"><span class="pn-l">Précédent</span><span class="pn-t">← Leçon 15</span></a><a class="pn-sommaire" href="index.html">Sommaire du livre</a><a class="pn-suiv" href="pdf-mut23h2z-463.html" rel="next"><span class="pn-l">Suivant</span><span class="pn-t">→ Leçon 17</span></a></nav>
 </main>
 <footer class="pied"><div class="interieur">

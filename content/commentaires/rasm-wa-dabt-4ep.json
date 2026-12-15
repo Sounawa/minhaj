@@ -1,0 +1,868 @@
+{
+  "commentaires": {
+    "13995": {
+      "auteur": "IA-3, vague W129 (14/12/2026)",
+      "resume": "Rasm et ḍabṭ — l’exorde du manuel — l’hamdala qui nomme le Livre « miracle qui demeure »  ; la thèse : « le rasm et le ḍabṭ ne sont point une technique de scribe parmi d’autres — ils sont la GARDE VIGILANTE du texte coranique »  ; la chaîne : « sous la plume des scribes de la révélation, sous les califes qui firent rassembler le muṣḥaf, et sous les maîtres de l’école de Médine dont l’Andalus et le Maghreb gardèrent l’héritage graphique »  ; « chaque planche que l’élève rédigera cette année sera une déclaration de fidélité à la lettre du texte ».",
+      "notes": [
+        {
+          "cible": "le rasm et le ḍabṭ ne sont point une technique de scribe",
+          "note": "La THÈSE du livre, posée dès l’exorde  : le rasm et le ḍabṭ — « la GARDE vigilante du texte coranique tel qu’il s’est fixé »  ; la chaîne d’autorité est graphique ET historique  : scribes de la révélation, califes rassembleurs, « maîtres de l’école de Médine dont l’ANDALUS et le MAGHREB gardèrent l’héritage graphique »  ; écrire le muṣḥaf, c’est hériter une chaîne."
+        },
+        {
+          "cible": "inscrit le geste de copier dans le geste de croire",
+          "note": "Le lien entre le Livre révélé et la science transmise  : l’hamdala « nomme le Livre MIRACLE qui demeure »   — « le geste de COPIER dans le geste de CROIRE »  ; l’objective annuelle s’y rattache  : « chaque planche… une déclaration de fidélité à la LETTRE du texte »  ; l’auxiliaire éducatif vise « l’affermissement de l’habileté de l’élève garçon et de l’élève fille… sans laquelle la formation scientifique du diplômé »."
+        }
+      ],
+      "points": [
+        "Rasm + ḍabṭ — la garde du texte révélé.",
+        "Chaîne : scribes → califes → Médine → Andalus/Maghreb.",
+        "Le Livre « miracle qui demeure ».",
+        "Chaque planche — une déclaration de fidélité."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "ar-rasm",
+          "translit": "ar-rasm",
+          "fr": "le dessin — l’orthographe du muṣḥaf"
+        },
+        {
+          "ar": "aḍ-ḍabṭ",
+          "translit": "aḍ-ḍabṭ",
+          "fr": "le réglage — voyelles et consonnes silencieuses"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, l’arjūza ʿUmdat al-Bayān d’al-Wudghirī et son commentaire Bahjat an-Naẓar d’al-Massārī font foi."
+    },
+    "18961": {
+      "auteur": "IA-3, vague W129 (14/12/2026)",
+      "resume": "Dessin et réglage — introduction aux deux sciences — le préambule : le Livre préservé « par la facilitation de sa transcription sous le califat du calife bien guidé ʿUthmān b. ʿAffān » — le « Muṣḥaf ʿUthmānī » sur lequel « les savants de la communauté se sont mis d’accord sur l’obligation de suivre son orthographe »  ; « la science du dessin (ʿilm al-rasm) »  ; puis à l’époque des Tābiʿūn est apparue « la science du réglage (ʿilm al-ḍabṭ) » — « les voyelles et les consonnes silencieuses des mots coraniques » ; le matn d’al-Kharrāz : la science établie « par les gens de l’autorité… comme l’a indiqué ʿUmar, le Farūq ».",
+      "notes": [
+        {
+          "cible": "l’obligation de suivre son orthographe",
+          "note": "La base du rasm  : l’accord des savants sur « l’OBLIGATION de suivre l’orthographe du Muṣḥaf ʿUthmānī »  ; le rasm n’est pas une convention typographique  : c’est une « science particulière » fixée par la communaut  ; et sa naissance  : « établie par les gens de l’autorité et de la science… comme l’a indiqué ʿUMAR, le Farūq »  ; « le sincère l’a rassemblé dans les feuillets »."
+        },
+        {
+          "cible": "science du réglage (ʿilm al-ḍabṭ",
+          "note": "La seconde science, datée et délimitée  : « à l’époque des TĀBIʿŪN (les successeurs) »  ; son objet  : « les VOYELLES et les CONSONNES SILENCIEUSES des mots coraniques »  ; l’objective demandait la DISTINCTION des deux termes « théorique et pratique » — rasm : l’écrit ; ḍabṭ : le réglage vocalique de l’écrit."
+        }
+      ],
+      "points": [
+        "Muṣḥaf ʿUthmānī — l’orthographe obligatoire.",
+        "Rasm — établi dès ʿUmar, le Farūq.",
+        "Ḍabṭ — à l’époque des Tābiʿūn.",
+        "Rasm = l’écrit ; ḍabṭ = voyelles et silencieuses."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "al-Muṣḥaf al-ʿUthmānī",
+          "translit": "",
+          "fr": "le codex uthmānien — l’orthographe suivie"
+        },
+        {
+          "ar": "aṣ-ṣamṭ",
+          "translit": "aṣ-ṣamṭ",
+          "fr": "la consonne silencieuse — objet du ḍabṭ"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, l’arjūza ʿUmdat al-Bayān d’al-Wudghirī et son commentaire Bahjat an-Naẓar d’al-Massārī font foi."
+    },
+    "19722": {
+      "auteur": "IA-3, vague W129 (14/12/2026)",
+      "resume": "Aux origines de la science du rasm et du ḍabṭ — le but unique : « la sauvegarde des paroles du Coran Glorieux de toute altération et de toute erreur de prononciation, tant à l’écrit qu’à l’oral »  ; le texte du matn d’al-Kharrāz : « chacun explique comment elles furent écrites… et les gens ont établi dessus des écrits » ; le texte : l’arjūza « ʿUmdat al-Bayān » d’Idrīs al-Wudghirī avec son explication « Bahjat an-Naẓar wa-l-Ayān » de Muḥammad b. al-ʿArabī al-Massārī  ; l’objective : « S’ENORGUEILLIR des efforts des savants du Maghreb au service du Coran Glorieux ».",
+      "notes": [
+        {
+          "cible": "la sauvegarde des paroles du Coran Glorieux",
+          "note": "Le BUT UNIQUE des deux sciences, double  : « de toute ALTÉRATION (à l’écrit — le rasm) et de toute ERREUR DE PRONONCIATION (à l’oral — le ḍabṭ) »  ; les étapes demandées par la mise en route  : « quelles sont les ÉTAPES… les œuvres FONDATRICES ? »  ; l’histoire des sciences est ici une histoire de la protection."
+        },
+        {
+          "cible": "Bahjat al-Nazar wa-l-Ayān",
+          "note": "Le commentaire du poème, nommé avec son auteur  : « Bahjat an-Naẓar wa-l-Ayān de Muḥammad b. al-ʿArabī al-MASSĀRĪ » — l’école marocaine du rasm  ; la fierté demandée par l’objective  : « les efforts des savants du MAGHREB au service du Coran »  ; le manuel apprend la lettre en transmettant la chaîne qui la garde."
+        }
+      ],
+      "points": [
+        "But unique — altération et erreur de prononciation.",
+        "À l’écrit (rasm) et à l’oral (ḍabṭ) — ensemble.",
+        "ʿUmdat al-Bayān — al-Wudghirī ; Bahjat an-Naẓar — al-Massārī.",
+        "S’enorgueillir des savants du Maghreb."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "Bahjat an-Naẓar wa-l-Ayān",
+          "translit": "",
+          "fr": "la splendeur du regard et des yeux — le commentaire de l’arjūza"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, l’arjūza ʿUmdat al-Bayān d’al-Wudghirī et son commentaire Bahjat an-Naẓar d’al-Massārī font foi."
+    },
+    "19723": {
+      "auteur": "IA-3, vague W129 (14/12/2026)",
+      "resume": "La finalité du poème ʿUmdat al-Bayān sur l’élision coranique — « l’arjūza (poème en mètre al-KĀMIL) ʿUmdat al-Bayān par l’Imam Idrīs al-Wudghirī »  ; son titre complet : « ʿUmdat al-Bayān fī ḥukm al-MAḤḌŪF fī l-Qurʾān »  ; le matn : « le rappel de ce que les gens de science ont élidé… tel que NĀFIʿ l’a rapporté d’après les anciens »  ; « de lettres qui sont apparues dans le Muṣḥaf — il suffit à celui qui le voulut par les règles » ; « je les ai ordonnées selon les lettres de l’alphabet … j’ai ajouté d’autres lettres que celles qu’il a mentionnées »  .",
+      "notes": [
+        {
+          "cible": "al-maḥḍūf fī l-Qur ʾ ān",
+          "note": "Le TITRE complet et son objet  : le MAḤḌŪF — « le rappel de ce que les gens de science ont ÉLIDÉ… tel que NĀFIʿ l’a rapporté d’après les ANCIENS »  : les lettres écrites mais non prononcées (ou l’inverse) « apparues dans le Muṣḥaf »  ; la source première est la lecture médinoise de Nāfiʿ — le fil rouge de l’école marocaine."
+        },
+        {
+          "cible": "ai ordonnées selon les lettres",
+          "note": "La MÉTHODE du poète, dite par lui même  : « ordonnées selon les lettres de l’ALPHABET » — le livre suit l’ordre des chapitres  ; « IL SUFFIT à celui qui le voulut par les règles »  ; et l’apport propre  : « j’ai AJOUTÉ d’autres lettres que celles qu’il a mentionnées »  ; « l’auteur de Mawrid, comme il est devenu célèbre »  : l’arjūza prolonge le Mawrid al-Ḍamʾān."
+        }
+      ],
+      "points": [
+        "Arjūza — mètre al-Kāmil.",
+        "Le maḥḍūf — l’élision coranique du Muṣḥaf.",
+        "Source : Nāfiʿ, d’après les anciens.",
+        "Méthode alphabétique + apports propres.",
+        "Prolonge le Mawrid al-Ḍamʾān."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "al-maḥḍūf",
+          "translit": "al-maḥḍūf",
+          "fr": "l’élidé — la lettre écrite non prononcée"
+        },
+        {
+          "ar": "al-Kāmil",
+          "translit": "al-Kāmil",
+          "fr": "le mètre du poème"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, l’arjūza ʿUmdat al-Bayān d’al-Wudghirī et son commentaire Bahjat an-Naẓar d’al-Massārī font foi."
+    },
+    "19724": {
+      "auteur": "IA-3, vague W129 (14/12/2026)",
+      "resume": "La méthode du poète dans ʿUmdat al-Bayān — le matn : « à l’instar de comment le singulier englobe le singulier… cet autre exemple dans la position — comment il vient avec le duel et le pluriel »  ; « parfois je l’ai contraint pour la mémorisation — pour une raison ou pour écarter une objection, alors connais »  ; « j’ai mentionné quelques règles de la vocalisation » ; le nom : « je l’ai nommé ʿUmdat al-Bayān PUISQU’IL A RASSEMBLÉ l’essentiel de Mawrid al-Ḍamʾān »  ; l’objective : « s’inspirer des savants pour persévérer à invoquer l’assistance d’Allah dans le chemin de la science ».",
+      "notes": [
+        {
+          "cible": "il a rassemblé l’essentiel de",
+          "note": "Le NOM du poème, justifié par son auteur  : « ʿUmdat al-Bayān — PUISQU’IL A RASSEMBLÉ l’essentiel de Mawrid al-Ḍamʾān »  ; la méthode résumée  : « le singulier englobe le singulier », « le duel et le pluriel », « voisin et par la conjonction »  ; et l’aveu honnête  : « parfois je l’ai contraint pour la mémorisation — pour une raison ou pour ÉCARTER une objection »  : la contrainte métrique est signalée."
+        },
+        {
+          "cible": "à invoquer l’assistance",
+          "note": "L’ISTIGĀDA, fin du poème et objective comportementale  : « je demande à Allah Son assistance » — « persévérer à invoquer l’assistance dans le chemin de la science, tant dans l’apprentissage que dans l’enseignement »  ; la triple gloire du matn »  : « Gloire à Lui, gloire à Lui, gloire à Lui »  ; la science commence et finit dans la prière."
+        }
+      ],
+      "points": [
+        "ʿUmdat al-Bayān — l’essentiel du Mawrid rassemblé.",
+        "Méthode : singulier, duel, pluriel, conjonction.",
+        "Contrainte métrique — signalée par l’auteur.",
+        "Istigāda — l’assistance d’Allah dans la science."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "al-istigāda",
+          "translit": "al-istigāda",
+          "fr": "l’invoque de l’assistance — en tête des sciences"
+        },
+        {
+          "ar": "ar-rajaz",
+          "translit": "ar-rajaz",
+          "fr": "le mètre rajaz — le registre didactique"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, l’arjūza ʿUmdat al-Bayān d’al-Wudghirī et son commentaire Bahjat an-Naẓar d’al-Massārī font foi."
+    },
+    "19725": {
+      "auteur": "IA-3, vague W129 (14/12/2026)",
+      "resume": "Chapitre de la hamza — « la hamza, portée par l’alif, gouverne l’ENTRÉE du cours » ; l’alif extrême après la hamza : « ses élisions et ses maintiens, feront tout l’objet de cette leçon » ; le matn : « au commencement de Yūsuf et d’az-Zukhruf — sawʾat, munchaʾat, qurʾanan — ôte [l’alif] »  ; « et à la droite du lām, attache — c’est l’éclaircissement »  ; « et l’alif d’insertion, hors celui d’al-Jinn » ; objectifs : les mots au ḥadhaf du chapitre, « ménager la fuṣḥa et d’y attacher l’alif élidé », « préserver le rasm du noble Coran et son ḍabṭ ».",
+      "notes": [
+        {
+          "cible": "au commencement de Yūsuf",
+          "note": "Les EXEMPLES du matn, répartis en trois cas  : l’élision — « sawʾat, munchaʾat, qurʾanan — ÔTE l’alif » (Yūsuf, az-Zukhruf)  ; le maintien — « à la DROITE du lām, ATTACHE »  ; l’exception »  : « l’alif d’insertion, HORS celui d’al-Jinn »  ; le chapitre d’ouverture du poème fixe les trois gestes du rasm  : ôter, attacher, exceptionner."
+        },
+        {
+          "cible": "préserver le rasm du noble Coran et son ḍabṭ",
+          "note": "L’OBJECTIVE comportementale, le geste de tout le livre  : « accoutumer mon âme à PRÉSERVER le rasm du noble Coran et son ḍabṭ »  ; la mise en route la pose   : « comment l’alif extrême après la hamza est-il dessiné ? et quelle est la manière de l’attache de l’alif élidé ? »  ; copier, c’est préserver — la thèse de l’exorde retrouvée à la première leçon."
+        }
+      ],
+      "points": [
+        "La hamza gouverne l’entrée du cours.",
+        "Ôter — sawʾat, munchaʾat, qurʾanan.",
+        "Attacher — à la droite du lām.",
+        "Exception — l’alif d’insertion, hors al-Jinn."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "al-ḥadhaf",
+          "translit": "al-ḥadhaf",
+          "fr": "l’élision — la lettre omise au rasm"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, l’arjūza ʿUmdat al-Bayān d’al-Wudghirī et son commentaire font foi."
+    },
+    "19726": {
+      "auteur": "IA-3, vague W129 (14/12/2026)",
+      "resume": "Chapitre du bāʾ (1) — « le naẓẓām prolonge ainsi, verset après verset, son dessein de mise en vers : DÉCLARER le ḥadhaf — ce qui fut élidé — parmi les mots du Coran, LETTRE après lettre, jusqu’au terme de l’alphabet »  ; le matn : « bāsiṭ, en ar-Raʾd, puis en al-Kahf — tubāchirū et bāchirū, à l’élision »  ; « rubāʾ… comment bāligh… insib ḥusbān … barizūn, bākhiʾ, ghaḍbān … al-bāqiyāt, tāʾibāt, thayyibāt » ; objectifs : les mots élidés du chapitre, « les applications du ḥadhaf du pluriel sain », « faire éprouver la grandeur du noble Coran à travers son rasm et son ḍabṭ ».",
+      "notes": [
+        {
+          "cible": "déclarer le ḥadhaf — ce qui fut élidé",
+          "note": "Le DESSEIN d’ensemble du poème, rappelé à chaque chapitre  : « LETTRE après lettre, jusqu’au TERME de l’alphabet »  ; la leçon six ouvre le bāʾ — « l’alif qui se tient après lui — élidée ou maintenue — qui en constitue la matière »  ; le chemin alphabétique voulu par l’auteur (leçon 3) se déroule ici."
+        },
+        {
+          "cible": "tubāchirū et bāchirū",
+          "note": "Les EXEMPLES du pluriel sain élidé  : « bāsiṭ, en ar-Raʾd, puis en al-Kahf — TUBĀCHIRŪ et BĀCHIRŪ, à l’élision »  ; puis « barizūn, bākhiʾ, ghaḍbān », « al-bāqiyāt, tāʾibāt, thayyibāt »  ; l’objective 2 les cadre  : « les APPLICATIONS du ḥadhaf du pluriel SAIN dans le chapitre du bāʾ »  ; chaque verset cité est une planche à copier."
+        }
+      ],
+      "points": [
+        "Le dessein : lettre après lettre, jusqu’à la fin de l’alphabet.",
+        "Pluriel sain — tubāchirū, bāchirū (ar-Raʾd, al-Kahf).",
+        "Barizūn, bākhiʾ, ghaḍbān — à l’élision.",
+        "La grandeur du Coran — par le rasm et le ḍabṭ."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "an-naẓẓām",
+          "translit": "an-naẓẓām",
+          "fr": "le versificateur — l’auteur de l’arjūza"
+        },
+        {
+          "ar": "al-jamʿ aṣ-ṣalīm",
+          "translit": "",
+          "fr": "le pluriel sain — une des formes du ḥadhaf"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, l’arjūza ʿUmdat al-Bayān d’al-Wudghirī et son commentaire font foi."
+    },
+    "19743": {
+      "auteur": "IA-3, vague W129 (14/12/2026)",
+      "resume": "Chapitre du bāʾ (2) — « le fil annoncé d’une leçon à l’autre se referme » ; « après les pluriels, les duels, les maq ṣ ūrāt, et le lexème du ribā »  ; trois questions : les mots élidés restants  ; « les mots à l’alif fixe à l’extrémité après le bāʾ »  ; « les maq ṣ ūrāt à l’alif élidée après le bāʾ, avec un yāʾ et sans lui » ; objectifs : « distinguer les mots à l’alif fixe… et les maq ṣ ūrāt à l’alif élidée sans yāʾ », « saisir les CAUSES de l’élision de certains mots et du maintien de certains autres »  ; le matn : « et pour li-ʾibadatihi, la première, en M… ».",
+      "notes": [
+        {
+          "cible": "après les pluriels, les duels, les maq ṣ ūrāt",
+          "note": "La PROGRESSION de la leçon, en étages  : « après les PLURIELS, les DUELS, les maq ṣ ūrāt — et le lexème du RIBĀ »  ; la leçon 6 avait posé les pluriels sains  ; la 7 « se referme » sur le reste du chapitre  ; les maq ṣ ūrāt — « avec un yāʾ et SANS lui » — introduisent la question du dessin final de l’alif."
+        },
+        {
+          "cible": "les causes de l’élision de certains mots et du maintien",
+          "note": "L’OBJECTIVE des causes (ʿilal)  : « SAISIR les causes de l’élision de CERTAINS mots et du MAINTIEN de certains autres dans ce chapitre »  ; le ḥadhaf n’est pas uniforme  : élision et maintien obéissent à des causes que l’analyse déplie  ; l’élève ne mémorise pas une liste — il comprend un système."
+        }
+      ],
+      "points": [
+        "Le fil se referme — pluriels, duels, maq ṣ ūrāt, ribā.",
+        "Alif fixe à l’extrémité — après le bāʾ.",
+        "Maq ṣ ūrāt — avec yāʾ et sans lui.",
+        "Les causes — élision et maintien expliqués."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "al-maq ṣ ūrāt",
+          "translit": "al-maq ṣ ūrāt",
+          "fr": "les mots à l’alif maq ṣ ūra — dessinée au yāʾ ou sans"
+        },
+        {
+          "ar": "al-alif ath-thābita",
+          "translit": "",
+          "fr": "l’alif fixe — maintenue à l’extrémité"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, l’arjūza ʿUmdat al-Bayān d’al-Wudghirī et son commentaire font foi."
+    },
+    "19750": {
+      "auteur": "IA-3, vague W129 (14/12/2026)",
+      "resume": "Chapitre du tāʾ (1) — « ne change RIEN à la méthode, mais il change TOUT au domaine »  ; l’alif après le tāʾ « concentre une masse considérable d’élisions », « sait depuis ad-DĀNĪ »  : « les pluriels salim (tā ʾ ibūna), les duels (matā ʾ āni, jannatāni), les participes à préforme impérative (mustaʾnisīna), les noms de forme faʿāla prolongés en finale »  ; la clé : « l’orthographe coranique n’écrit pas tout ce qu’elle fait lire, et chaque ALIF MANQUANTE est une INFORMATION, non une négligence »  ; la marche : matn → glose → analyse (ʿilal) → taqwīm, istitmār, iʿdād  .",
+      "notes": [
+        {
+          "cible": "chaque alif manquante est une information, non une négligence",
+          "note": "La PHRASE-clé du manuel  : « l’orthographe coranique N’ÉCRIT PAS tout ce qu’elle fait LIRE »  ; « chaque alif manquante — une INFORMATION, non une négligence »  ; l’élève passe du constat (« il manque un alif ») à la lecture du sens  : l’absence dessinée porte une règle, une cause, une tradition."
+        },
+        {
+          "cible": "sait depuis ad-Dānī qu’elle concentre",
+          "note": "L’AUTORITÉ invoquée  : la science du rasm « SAIT DEPUIS ad-DĀNĪ » que la position après le tāʾ « concentre une masse considérable d’élisions »  ; quatre familles d’élisions  : pluriels salim « tā ʾ ibūna » , duels « matā ʾ āni, jannatāni » , « participes à préforme impérative (mustaʾnisīna) » , « noms de forme faʿāla »  ; l’histoire de la science justifie l’ordre du programme."
+        }
+      ],
+      "points": [
+        "Même méthode — nouveau domaine.",
+        "Le tāʾ — massif en élisions.",
+        "Quatre familles : salim, duels, impératifs, faʿāla.",
+        "L’alif manquante — une information, non une négligence.",
+        "Marche : matn, glose, analyse, taqwīm, istitmār."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "ad-Dānī",
+          "translit": "ad-Dānī",
+          "fr": "le maître du rasm — autorité citée du chapitre"
+        },
+        {
+          "ar": "al-jamʿ as-sālim",
+          "translit": "",
+          "fr": "le pluriel salim — tā ʾ ibūna et semblables"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, l’arjūza ʿUmdat al-Bayān d’al-Wudghirī et son commentaire font foi."
+    },
+    "19754": {
+      "auteur": "IA-3, vague W129 (14/12/2026)",
+      "resume": "Chapitre du tāʾ (2) — la question de l’extrémité : « lorsque l’alif d’un mot, tombée après le tāʾ, arrive à l’extrémité du mot, le rasm la maintient-il ou la remplace-t-il par un yāʾ ? »  ; « le duel médian que l’on élise, le duel à l’extrémité que l’on atteste, les maq ṣ ūrāt que l’on dessine au yāʾ »  ; « lire le RASM comme un SYSTÈME où la position du mot dans le propos commande le dessin de sa lettre finale »  ; gloses : kayfa atā « quel que soit son cas », ʾiʾtalaf « il a été écrit au yāʾ », fī ṭarafin « à l’extrémité du mot »  ; l’istitmār dépayse avec « le célèbre poème d’ al-Khabbāz sur l’alif maq ṣ ūra — pièce classique que l’enseignement du rasm a mémorisée depuis des siècles »  .",
+      "notes": [
+        {
+          "cible": "lire le rasm comme un système où la position du mot",
+          "note": "La LEÇON de méthode du chapitre  : « l’élève est convié à ne plus seulement repérer des élisions » — « LIRE LE RASM COMME UN SYSTÈME où la POSITION du mot dans le propos COMMANDE le dessin de sa lettre finale »  ; médian → élision  ; extrémité → attestation ou yāʾ  ; la position dans la phrase est une donnée du rasm."
+        },
+        {
+          "cible": "al-Khabbāz sur l’alif maq ṣ ūra",
+          "note": "L’ISTITMĀR élargi  : « dépaysse volontairement l’élève en lui soumettant, à côté de l’arjūza du Wadghīrī , le célèbre poème d’ al-KHABBĀZ sur l’alif maq ṣ ūra — pièce classique… mémorisée depuis des siècles »  ; « que le manuel invite ici l’élève à DÉCOMPTER mot à mot »  ; deux poèmes, une même discipline du décompte."
+        }
+      ],
+      "points": [
+        "La question : maintenir ou remplacer par le yāʾ ?",
+        "Duel médian → élision ; à l’extrémité → attesté.",
+        "Maq ṣ ūrāt — dessinées au yāʾ.",
+        "Le rasm — un système commandé par la position.",
+        "Istitmār — le poème d’al-Khabbāz, décompté mot à mot."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "ʾiʾtalaf",
+          "translit": "ʾiʾtalaf",
+          "fr": "il a été écrit au yāʾ"
+        },
+        {
+          "ar": "fī ṭarafin",
+          "translit": "fī ṭarafin",
+          "fr": "à l’extrémité du mot"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, l’arjūza ʿUmdat al-Bayān d’al-Wudghirī et son commentaire font foi."
+    },
+    "19759": {
+      "auteur": "IA-3, vague W129 (14/12/2026)",
+      "resume": "Chapitre de la thāʾ — la différence « un point, littéralement : la tāʾ et la thāʾ ne se distinguent que par les trois points de la muʾjama »  ; la leçon silencieuse : « les LETTRES ne vivent pas séparément ; elles se répondent, se font écho, et la règle qui vaut pour l’une se déplace vers l’autre en se modifiant — JAMAIS en se copiant »  ; « la mémoire de l’écriture sacrée est une mémoire de DIFFÉRENCES »  ; triple question : les mots à suppression d’alif ; « les réserves (quwayūd) que le naẓẓām y a posées » ; leurs exceptions.",
+      "notes": [
+        {
+          "cible": "les lettres ne vivent pas séparément",
+          "note": "La loi des ÉCHO  : « elles se répondent, se font écho » — « la règle qui vaut pour l’une se DÉPLACE vers l’autre en se MODIFIANT — JAMAIS en se copiant »  ; l’économie du rasm ʿUthmānien est un réseau, pas une table de cas  ; le tāʾ et le thāʾ — « un point » de la muʾjama — « basculent tout un pan de l’inventaire graphique »."
+        },
+        {
+          "cible": "une mémoire de différences",
+          "note": "La formule de la leçon  : « la mémoire de l’écriture sacrée est une MÉMOIRE DE DIFFÉRENCES » »  : « là où la tāʾ supprimait d’une manière, la thāʾ supprime d’une AUTRE »  ; « le corpus coranique porte les témoins de chaque dessin »  ; et la triple question du seuil  : suppression, « RÉSERVES (quwayūd)… posées pour qu’elles soient distinguées », exceptions."
+        }
+      ],
+      "points": [
+        "Tāʾ/thāʾ — trois points de la muʾjama, tout un pan bascule.",
+        "Les lettres se répondent — se modifier, jamais se copier.",
+        "Une mémoire de différences — les témoins du corpus.",
+        "Quwayūd — les réserves à distinguer."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "al-muʾjama",
+          "translit": "al-muʾjama",
+          "fr": "les points diacritiques"
+        },
+        {
+          "ar": "al-quwayūd",
+          "translit": "al-quwayūd",
+          "fr": "les réserves — les cas à part du ḥadhaf"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, l’arjūza ʿUmdat al-Bayān d’al-Wudghirī et son commentaire font foi."
+    },
+    "19762": {
+      "auteur": "IA-3, vague W129 (14/12/2026)",
+      "resume": "Chapitre du jīm — « ne change rien à la méthode et change tout au domaine »  ; l’alif après le jīm — « depuis ad-Dānī jusqu’à l’inventaire d’al-Wadghīrī, se concentrent les māddas les plus nettes de tout le muṣḥaf — CELLES DU JIHĀD ET DU JIDĀL »  ; « une population de pluriels, de duels et de noms dont le dessin décide, lettre à lettre, de la graphie coranique »  ; la même clé : « chaque alif manquante est une information, non une négligence »  ; question : « comment distingue-t-on entre elles et les thābitāt de l’alif ?»  ; onzième leçon du chapitre.",
+      "notes": [
+        {
+          "cible": "celles du jihād et du jidāl",
+          "note": "Les māddas les plus NETTES du muṣḥaf  : « celles du JIHĀD et du JIDĀL » — l’alif élidée du mot jihād est « nette » parce qu’elle se retrouve partout et se reconnaît au premier trait  ; la leçon en fait la vitrine du chapitre »  ; autour, « une population de pluriels, de duels et de noms » dont le dessin « décide, lettre à lettre, de la graphie coranique »."
+        },
+        {
+          "cible": "depuis ad-Dānī jusqu’à l’inventaire",
+          "note": "La double autorité du chapitre  : « la science du rasm sait, DEPUIS ad-DĀNĪ JUSQU’À l’inventaire d’al-WADGHĪRĪ »   — le classique et le poème du programme se confirment mutuellement  ; et la distinction demandée  : élidées contre « thābitāt de l’alif » — l’alif fixe témoigne l’exception, comme aux chapitres précédents."
+        }
+      ],
+      "points": [
+        "Jīm — les māddas les plus nettes du muṣḥaf.",
+        "Jihād et jidāl — les vitrines du chapitre.",
+        "Ad-Dānī → al-Wadghīrī — la chaîne des inventaires.",
+        "Élidées contre thābitāt — la distinction."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "al-mādda",
+          "translit": "al-mādda",
+          "fr": "l’alif prolongative — étirée de la fatiḥa"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, l’arjūza ʿUmdat al-Bayān d’al-Wudghirī et son commentaire font foi."
+    },
+    "19768": {
+      "auteur": "IA-3, vague W129 (14/12/2026)",
+      "resume": "Chapitre du ḥāʾ — une population « d’une autre ampleur encore »  : « le nom isḥāq que l’appareil déclare élidée où quʾil soit mentionné dans le Coran »  ; quatre pluriels masculins salim, cinq féminins salim ; « le nom maḥārīb », « le lexème aṣḥāb pris absolument », « la louange subḥāna muḍāfa au nom explicite ou au pronom » » ; et « la māddat al-ḥifẓ tout entière, dont l’alif après le ḥāʾ est élidée — à DEUX EXCEPTIONS près que le naẓẓām nomme nommément dans son quatrième bayt »  .",
+      "notes": [
+        {
+          "cible": "où quʾil soit mentionné dans le Coran",
+          "note": "L’élision TOTALE  : « le nom isḥāq… élidée OÙ QUʾIL SOIT MENTIONNÉ dans le Coran »   — aucune occurrence n’échappe au ḥadhaf  ; c’est la classe la plus ferme de l’inventaire  ; contre elle se lisent les grands nombres  : « quatre pluriels masculins salim, cinq pluriels féminins salim »   — chaque compte est un examen à passer."
+        },
+        {
+          "cible": "la māddat al-ḥifẓ tout entière",
+          "note": "La règle dominante du chapitre  : « la MĀDDAT AL-ḤIFẒ TOUT ENTIERE, dont l’alif après le ḥāʾ est élidée »   — avec « DEUX EXCEPTIONS près que le naẓẓām NOMME NOMMÉMENT dans son quatrième bayt »  ; l’exception nommée vaut une règle  ; et le détail de la louange  : « subḥāna MUḌĀFA au nom explicite ou au pronom » — l’élision dépend de ce qui suit."
+        }
+      ],
+      "points": [
+        "Ishāq — élidé où qu’il soit mentionné.",
+        "4 + 5 pluriels salim — l’inventaire compté.",
+        "Maḥārīb ; aṣḥāb pris absolument.",
+        "Subḥāna — muḍāf au nom ou au pronom.",
+        "Māddat al-ḥifẓ — élidée, deux exceptions nommées."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "māddat al-ḥifẓ",
+          "translit": "māddat al-ḥifẓ",
+          "fr": "l’alif du garde — élidée après le ḥāʾ"
+        },
+        {
+          "ar": "subḥāna",
+          "translit": "subḥāna",
+          "fr": "la louange — dont l’alif suit la régence"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, l’arjūza ʿUmdat al-Bayān d’al-Wudghirī et son commentaire font foi."
+    },
+    "19769": {
+      "auteur": "IA-3, vague W129 (14/12/2026)",
+      "resume": "Chapitre du khāʾ — « la loi du ḥadhf, la suppression de l’alif dans le rasm ʿUthmānien, qui distingue l’écriture sacrée de toute écriture profane et fait du corpus une image dont chaque trait est thésaurisé »  ; « ces leçons ne sont pas des exercices de calligraphie : elles sont l’apprentissage d’une FIDÉLITÉ , celle qui garde à l’écriture révélée sa face intacte à travers les siècles de copie »  ; double question : les mots à suppression et « leurs réserves (muḥtaraẓāt) à alif stable » ; deux sections : « l’élision absolue, sans exception » et celle qui « tantôt se dessine à l’alif élidée, tantôt se restitue à l’alif pleine selon le qiyās — le dessin étymologique ».",
+      "notes": [
+        {
+          "cible": "l’apprentissage d’une fidélité",
+          "note": "La définition du cours  : « ces leçons ne sont pas des EXERCICES DE CALLIGRAPHIE » — « elles sont l’apprentissage d’une FIDÉLITÉ, celle qui garde à l’écriture révélée sa face INTACTE à travers les siècles de copie »  ; le ḥadhf « fait du corpus une image dont chaque trait est THÉSAURISÉ »  ; chaque planche de l’élève prolonge la garde millénaire."
+        },
+        {
+          "cible": "selon le qiyās",
+          "note": "La division de l’analyse en DEUX sections  : « l’élision ABSOLUE, sans exception »  ; et le mot « tantôt se dessine à l’alif élidée, tantôt se restitue à l’alif pleine SELON LE QIYĀS — le dessin étymologique »  ; le dessin d’analogie suit l’étymologie, pas la prononciation  ; contre eux, les « réserves (muḥtaraẓāt) à alif stable »  ; l’objectif comportemental  : rédiger les planches avec règles et causes."
+        }
+      ],
+      "points": [
+        "Ḥadhf — distingue l’écrit sacré du profane.",
+        "Leçons = fidélité — pas de la calligraphie.",
+        "Chaque trait — thésaurisé.",
+        "Élision absolue / dessin par qiyās.",
+        "Muḥtaraẓāt — à alif stable."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "al-ḥadhf",
+          "translit": "al-ḥadhf",
+          "fr": "la suppression — de l’alif au rasm ʿUthmānien"
+        },
+        {
+          "ar": "al-qiyās",
+          "translit": "al-qiyās",
+          "fr": "l’analogie — le dessin étymologique"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, l’arjūza ʿUmdat al-Bayān d’al-Wudghirī et son commentaire font foi."
+    },
+    "19771": {
+      "auteur": "IA-3, vague W129 (14/12/2026)",
+      "resume": "Chapitre du dāl — « le domaine change de nature »  : le dāl « déroule une véritable GRAMMAIRE du dessin »   — le pluriel féminin salim, le pluriel masculin salim, « le muthannā à alif médiane », puis « la réserve des mots qui n’entrent sous aucune règle » ; et « un code de dessin explicite »: « thabūt ici, élision là, wāw et yāʾ ailleurs, chaque régime annoncé par son bayt »  ; « un corpus qui, loin d’obéir aveuglément aux catégories, les IRRIGUE, les CORRIGE, et en porte les EXCEPTIONS nommées ».",
+      "notes": [
+        {
+          "cible": "déroule une véritable grammaire du dessin",
+          "note": "Le TOURNANT du livre  : après les pluriels et noms isolés du ḥāʾ, le dāl « DÉROULE une véritable GRAMMAIRE »  : quatre régimes (féminin salim, masculin salim, « muthannā à alif médiane », la réserve)  ; et le « code de dessin EXPLICITE »  : « thabūt ici, élision là, wāw et yāʾ AILLEURS — chaque régime ANNONCÉ par son bayt »  ; le vers devient une table des matières."
+        },
+        {
+          "cible": "les irrigue, les corrige, et en porte les exceptions nommées",
+          "note": "Le rapport du corpus aux catégories, renversé par la leçon  : « LOIN d’obéir aveuglément aux catégories, il les IRRIGUE, les CORRIGE, et en porte les EXCEPTIONS nommées »  ; la classification n’écrase pas les mots  : les exceptions « NOMMÉES » valent des lois particulières  ; l’élève apprend la hiérarchie véritable du rasm : règle, réserve, exception."
+        }
+      ],
+      "points": [
+        "Dāl — une grammaire du dessin en quatre régimes.",
+        "Code explicite — thabūt, élision, wāw, yāʾ.",
+        "Chaque régime — annoncé par son bayt.",
+        "Le corpus irrigue et corrige les catégories."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "al-muthannā",
+          "translit": "al-muthannā",
+          "fr": "le duel — ici à alif médiane"
+        },
+        {
+          "ar": "ath-thubūt",
+          "translit": "ath-thubūt",
+          "fr": "le maintien — de l’alif au rasm"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, l’arjūza ʿUmdat al-Bayān d’al-Wudghirī et son commentaire font foi."
+    },
+    "19774": {
+      "auteur": "IA-3, vague W129 (14/12/2026)",
+      "resume": "Chapitre du dhāl — « un population plus resserrée mais plus fine »  : « le mulḥaq bil-muthannā , les deux pluriels salim d’une paire de démonstration , la dhāriyāt aux deux alifs élidées d’un seul trait , le judhdhan hors règle , l’adhān de la repentance avec sa réserve aux trois formes , le dhālika élidé de manière absolue » ; « la loi de l’extrémité, où le naẓẓām RENVERSE l’ordonnance du dāl : le thabūt de toutes les mutaṭarrifa, SAUF le ḥarf de l’adhā et l’hamza ouverte de l’adhan, données à la yāʾ »  ; « la mémoire du muṣḥaf est une mémoire de POINTS — le point qui sépare le dāl du dhāl suffit à redistribuer toutes les écritures de l’alif »  .",
+      "notes": [
+        {
+          "cible": "renverse l’ordonnance du dāl",
+          "note": "L’INVERSION de la loi d’extrémité  : « le naẓẓām RENVERSE l’ordonnance du dāl » — « le THABŪT de TOUTES les mutaṭarrifa »  ; « SAUF le ḥarf de l’adhā et l’hamza ouverte de l’adhan, données à la YĀʾ »  ; dāl → élision ; dhāl → maintien  ; la symétrie brisée, mais brisée par un verset  : la réserve « aux trois formes » de l’adhān de la repentance montre la méthode."
+        },
+        {
+          "cible": "une mémoire de points",
+          "note": "La formule du chapitre  : « la mémoire du muṣḥaf est une MÉMOIRE DE POINTS »   — « le POINT qui sépare le dāl du dhāl suffit à REDISTRIBUER toutes les écritures de l’alif »  ; et la cascade des cas fins »  : « la dhāriyāt aux deux alifs élidées d’UN SEUL trait », « le dhālika élidé de manière ABSOLUE »  ; l’observation graphique la plus minuscule porte la règle la plus large."
+        }
+      ],
+      "points": [
+        "Dhāl — resserré mais fin.",
+        "Dhāriyāt — deux alifs élidées d’un seul trait.",
+        "Dhālika — élidé absolument.",
+        "Renversement — thabūt des mutaṭarrifa, sauf deux cas à la yāʾ.",
+        "Un point — redistribue toutes les écritures de l’alif."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "al-mulḥaq bil-muthannā",
+          "translit": "",
+          "fr": "ce qui est assimilé au duel"
+        },
+        {
+          "ar": "al-mutaṭarrifa",
+          "translit": "al-mutaṭarrifa",
+          "fr": "les mots à l’alif extrême après le dhāl"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, l’arjūza ʿUmdat al-Bayān d’al-Wudghirī et son commentaire font foi."
+    },
+    "19776": {
+      "auteur": "IA-3, vague W129 (14/12/2026)",
+      "resume": "Chapitre du rāʾ (1) — la double interrogation : les mots à suppression d’alif dans le rāʾ  ; « lesquels d’entre eux obéissent aux RÈGLES GÉNÉRALES du rasm, et lesquels s’en départent ?»  ; « le matn dresse l’inventaire rimé des élidées du rāʾ »  ; l’analyse les répartit entre « celles que nulle règle ne fait connaître — PUREMENT leçon de mémoire » et « celles que les SCHÈMES du pluriel sain et du duel expliquent d’eux-mêmes »  ; l’appareil consigne l’écart de numérotation : « la seizième leçon de l’imprimé… le numérotage du livre la porte en dix-huitième position de la série des trente leçons ».",
+      "notes": [
+        {
+          "cible": "purement leçon de mémoire",
+          "note": "Les DEUX familles du rāʾ  : « celles que NULLE règle ne fait connaître — PUREMENT leçon de MÉMOIRE »  ; contre « celles que les SCHÈMES du pluriel sain et du duel EXPLIQUENT d’eux-mêmes »  ; le rasm distingue l’à-mémoriser de l’à-comprendre  ; la méthode d’étude suit  : décompter, regrouper, expliquer, puis retenir le reste."
+        },
+        {
+          "cible": "le numérotage du livre la porte en dix-huitième position",
+          "note": "L’appareil des positions, consigné honnêtement  : « ad-dars as-sādis ʿashar — la SEIZIÈME leçon de l’imprimé, selon le descripteur liminaire du fascicule » — et « le numérotage du livre la porte en DIX-HUITIÈME position de la série des TRENTE leçons »  ; deux comptages coexistent dans l’imprimé  ; la transcription les signale tous deux au lieu d’en choisir un."
+        }
+      ],
+      "points": [
+        "Inventaire rimé des élidées du rāʾ.",
+        "Règles générales / exceptions.",
+        "Purement mémoire — vs schèmes explicatifs.",
+        "Écart de numérotation — consigné par l’appareil."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "al-awzān",
+          "translit": "al-awzān",
+          "fr": "les schèmes — moules du pluriel et du duel"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, l’arjūza ʿUmdat al-Bayān d’al-Wudghirī et son commentaire font foi."
+    },
+    "19785": {
+      "auteur": "IA-3, vague W129 (14/12/2026)",
+      "resume": "Chapitre du rāʾ (2) — « une autre famille de ces mots, tirée du même chapitre »  ; « quel est le raisonnement (taʿlīl) de l’élision en eux ? » ; « le chapitre du rāʾ, le PLUS FOURNI de l’arguzie, distribue ses élidées entre trois régimes : celles que les règles générales portent (les pluriels sains, le duel, les noms étrangers) , celles dont l’élision est elle-même un signe (le ḥadhf ʾichāra) , et celles… »  ; dix-septième leçon de l’imprimé, dix-neuvième de la série — l’écart de nouveau consigné.",
+      "notes": [
+        {
+          "cible": "le plus fourni de l’arguzie",
+          "note": "Le chapitre le plus RICHE  : « le rāʾ — le PLUS FOURNI de l’arguzie »  ; il « distribue ses élidées entre TROIS régimes »  : règles générales « pluriels sains, duel, noms étrangers »  ; « l’élision SIGNIFIANT »  ; et un troisième régime annoncé  ; la réponse « à trois étages » structure la leçon et la suivante."
+        },
+        {
+          "cible": "ḥadhf ’ ichāra",
+          "note": "L’élision qui parle  : « celles dont l’élision est elle-même un SIGNE — le ḥadhf ʾichāra »  ; l’alif n’y manque pas par accident  : elle signale — distingue, renvoie, décompte  ; et la question du seuil  : « quel est le raisonnement (taʿlīl) de l’élision ? »  ; au rāʾ, on n’apprend pas des listes  : on cherche la cause de chaque dessin »  ; l’écart de numérotation (17e imprimé / 19e série) de nouveau consigné."
+        }
+      ],
+      "points": [
+        "Le rāʾ — le plus fourni de l’arguzie.",
+        "Trois régimes : règles, signe, suite.",
+        "Taʿlīl — le raisonnement de l’élision.",
+        "Deux comptages — 17e imprimé / 19e série."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "at-taʿlīl",
+          "translit": "at-taʿlīl",
+          "fr": "le raisonnement — la cause cherchée"
+        },
+        {
+          "ar": "al-ḥadhf ʾichāra",
+          "translit": "",
+          "fr": "l’élision-signifiant — l’alif qui indique"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, l’arjūza ʿUmdat al-Bayān d’al-Wudghirī et son commentaire font foi."
+    },
+    "19798": {
+      "auteur": "IA-3, vague W129 (14/12/2026)",
+      "resume": "Chapitre du rāʾ (3) — « un reste de cette population… avec d’autres mots du même chapitre qui, EUX, sont dessinés à l’ALIF CONSTANTE »  ; la double question : les élidées restantes , les mots « que le nāẓim a mentionnés à l’alif constante » ; l’appareil : « ad-dars ath-thāmin ʿachar — la dix-huitième leçon de l’imprimé… vingtième position de la série des trente leçons » ; et « le fascicule porte une date — le LUNDI 13 MAI 2024 — réapparition remarquée après une longue suite de leçons livrées sans rubrique datée »  .",
+      "notes": [
+        {
+          "cible": "remarqu ée après une longue suite",
+          "note": "L’appareil des rubriques, documenté par la transcription  : « le fascicule PORTE une date — le lundi 13 mai 2024 — RÉAPPARITION REMARQUÉE après une longue suite de leçons livrées SANS rubrique datée »  ; la date d’un fascicule daté, entourée de vacances  ; l’appareil la signale au lieu de la taire — la matérialité du livre est transmise avec sa science."
+        },
+        {
+          "cible": "dessinés à l’alif constante",
+          "note": "L’opposition qui clôt le chapitre  : les élidées du rāʾ face aux mots « EUX, DESSINÉS à l’ALIF CONSTANTE »  ; « un reste de cette population… que cette leçon fait connaître à son tour »  ; l’élision et le maintien se lisent sur la même page — la double question du seuil commande la double liste."
+        }
+      ],
+      "points": [
+        "Le rāʾ clôturé — élidées et constantes.",
+        "La date du fascicule — lundi 13 mai 2024.",
+        "Réapparition d’une rubrique datée — remarquée.",
+        "Positions consignées — 18e imprimé / 20e série."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "al-alif ath-thābita",
+          "translit": "al-alif ath-thābita",
+          "fr": "l’alif constante — dessinée en toutes occurrences"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, l’arjūza ʿUmdat al-Bayān d’al-Wudghirī et son commentaire font foi."
+    },
+    "19799": {
+      "auteur": "IA-3, vague W129 (14/12/2026)",
+      "resume": "Chapitre du zāy — « la rubrique liminaire revient ici à la VACANCE : ni jour ni date, la fente du jour de la semaine et celle de la date restant toutes deux vides » — après la rubrique datée du « lundi 13 mai 2024 » ; le contenu : cette leçon fait connaître « de nouveaux mots, dessinés à l’alif élidée, dans le chapitre du zāy »  ; le seuil du fascicule rappelle que la leçon précédente avait exposé « ce qui regarde le chapitre du rāʾ… les ḥukm qui s’y rattachent »  ; positions : 19e imprimé / 21e série.",
+      "notes": [
+        {
+          "cible": "rubrique liminaire revient ici à la vacance",
+          "note": "La VACANCE, documentée après la date  : « ni jour ni date, la FENTE du jour de la semaine et celle de la date restant toutes deux VIDES »  ; la transcription transmet l’état matériel du fascicule — la fente vide est une donnée, pas un oubli  ; le lecteur situe chaque leçon dans le rythme réel de l’imprimé  : datée, vide, vide…"
+        },
+        {
+          "cible": "de nouveaux mots, dessinés à l’alif élidée",
+          "note": "Le contenu du chapitre  : « faire connaître de NOUVEAUX mots, DESSINÉS à l’alif élidée, dans le chapitre du ZĀY »  ; le seuil rappelle la continuité »  : la leçon précédente « avait déjà exposé ce qui regarde le chapitre du rāʾ — les mots à l’alif élidée et ceux à l’alif constante, et les ḥukm qui s’y rattachent »  ; l’alphabet avance, la méthode ne change pas."
+        }
+      ],
+      "points": [
+        "Zāy — nouveaux mots à l’alif élidée.",
+        "La fente de la date — vide, après le fascicule daté.",
+        "Continuité — le rāʾ clôturé, le zāy ouvert.",
+        "Positions consignées — 19e imprimé / 21e série."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "ar-rubʿ",
+          "translit": "ar-rubʿ",
+          "fr": "la rubrique liminaire — jour et date du fascicule"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, l’arjūza ʿUmdat al-Bayān d’al-Wudghirī et son commentaire font foi."
+    },
+    "19800": {
+      "auteur": "IA-3, vague W129 (14/12/2026)",
+      "resume": "Chapitres du ṭāʾ et du ẓāʾ — « une raison unique : le ṭāʾ fait suite au zāy dont la première livraison s’est achevée à la leçon précédente, et le ẓāʾ l’y joint SANS SÉPARATION »  ; « huitième tour consécutif sans rubrique datée depuis le lundi 13 mai 2024 qu’avait portée la leçon du chapitre du rāʾ (3) »  ; « nous poursuivons le propos sur les mots élidées de leur alif à travers les bayts du naẓīm »  ; positions : 20e imprimé / 22e série.",
+      "notes": [
+        {
+          "cible": "huitième tour consécutif sans rubrique datée",
+          "note": "Le COMPTE de l’appareil  : « HUITIÈME tour consécutif SANS rubrique datée depuis le lundi 13 mai 2024 »   — l’ancre datée du rāʾ (3) sert de repère à toute la série  ; la transcription compte les vacances comme les leçons  : la matérialité du fascicule est un calendrier."
+        },
+        {
+          "cible": "l’y joint sans séparation",
+          "note": "La RAISON du double chapitre  : « le ṭāʾ fait suite au zāy dont la première livraison s’est achevée à la leçon précédente, et le ẓĀʾ L’Y JOINT SANS SÉPARATION »  ; deux lettres, une seule leçon  ; le contenu reste le propos de l’arjūza »  : « les mots élidées de leur alif à travers les BAYTS du naẓīm »  ; la matière suit la matière — l’appareil n’intervient pas."
+        }
+      ],
+      "points": [
+        "Ṭāʾ + ẓāʾ — une seule leçon, sans séparation.",
+        "Huitième tour sans rubrique datée — compté depuis le 13 mai 2024.",
+        "Le propos — les bayts du naẓīm.",
+        "Positions consignées — 20e imprimé / 22e série."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "an-naẓīm",
+          "translit": "an-naẓīm",
+          "fr": "le versificateur — l’auteur de l’arjūza"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, l’arjūza ʿUmdat al-Bayān d’al-Wudghirī et son commentaire font foi."
+    },
+    "19805": {
+      "auteur": "IA-3, vague W129 (14/12/2026)",
+      "resume": "Chapitre du kāf — le fascicule la nomme « une leçon entre deux leçons » (dars bayna darsayn) , « encadrée par le chapitre du ẓāʾ derrière et la suite du kāf devant »  ; « neuvième tour consécutif sans rubrique datée depuis le lundi 13 mai 2024 »  ; « le naẓīm a mentionné dans… » ; positions : 21e imprimé / 23e série  .",
+      "notes": [
+        {
+          "cible": "une leçon entre deux leçons",
+          "note": "Le DARS BAYNA DARSAYN  : le fascicule même la nomme « unE LEÇON ENTRE DEUX LEÇONS » — « encadrée par le chapitre du ẓāʾ DERRIÈRE et la suite du kāf DEVANT »  ; la position d’entre-deux est assumée par l’imprimé lui-même  ; l’appareil de la transcription reprend le nom du fascicule au lieu de le gommé  : tout ce que le livre dit de sa propre structure est livré."
+        },
+        {
+          "cible": "neuvième tour consécutif sans rubrique datée",
+          "note": "Le compte continue  : « NEUVIÈME tour consécutif sans rubrique datée depuis le lundi 13 mai 2024 qu’avait portée la leçon du chapitre du rāʾ (3) »  ; chaque leçon repart de la même ancre datée  ; le lecteur peut reconstituer d’un seul regard la suite des rubriques du fascicule  ; et le contenu avance  : « le naẓīm a mentionné dans… » — l’inventaire du kāf s’ouvre."
+        }
+      ],
+      "points": [
+        "Dars bayna darsayn — le nom du fascicule.",
+        "Encadrée — ẓāʾ derrière, kāf devant.",
+        "Neuvième tour sans rubrique datée — depuis le 13 mai 2024.",
+        "Positions consignées — 21e imprimé / 23e série."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "dars bayna darsayn",
+          "translit": "dars bayna darsayn",
+          "fr": "une leçon entre deux leçons — l’entre-deux assumé"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, l’arjūza ʿUmdat al-Bayān d’al-Wudghirī et son commentaire font foi."
+    },
+    "19806": {
+      "auteur": "IA-3, vague W129 (14/12/2026)",
+      "resume": "Chapitre du kāf (II) — nommée par le fascicule « complément du cours dans le chapitre du kāf »  ; « le naẓīm a montré dans le cours passé… » ; l’appareil : « dixième tour consécutif sans rubrique datée depuis le lundi 13 mai 2024 »  ; positions : 22e imprimé / 24e série  .",
+      "notes": [
+        {
+          "cible": "complément du cours dans le chapitre du kāf",
+          "note": "Le nom du fascicule  : « COMPLÉMENT du cours dans le chapitre du kāf » — la leçon s’annonce elle-même comme le second temps d’un cours  ; le seuil rappelle  : « le naẓīm a montré dans le cours passé… »  ; la matière avance par compléments successifs — la première leçon du kāf avait ouvert, celle-ci achève le chapitre."
+        },
+        {
+          "cible": "dixième tour consécutif sans rubrique datée",
+          "note": "Le compte de l’appareil, sans trêve  : « DIXIÈME tour consécutif SANS rubrique datée depuis le lundi 13 mai 2024… »  ; la fente du jour et celle de la date « vides »  ; la matérialité du fascicule reste transmise leçon après leçon — le calendrier du livre est lui-même une donnée du livre."
+        }
+      ],
+      "points": [
+        "Kāf (II) — le complément du cours.",
+        "Dixième tour sans rubrique datée — depuis le 13 mai 2024.",
+        "Positions consignées — 22e imprimé / 24e série."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "at-takmila",
+          "translit": "at-takmila",
+          "fr": "le complément — second temps d’un cours"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, l’arjūza ʿUmdat al-Bayān d’al-Wudghirī et son commentaire font foi."
+    },
+    "19807": {
+      "auteur": "IA-3, vague W129 (14/12/2026)",
+      "resume": "Chapitre du lām — « le naẓīm suit l’ordre des lettres de l’alphabet et passe au chapitre du lām, la SEPTIÈME LETTRE du sabʿ »  ; le fascicule la nomme « une leçon entre deux leçons, dans le chapitre du lām »  ; positions : 23e imprimé / 25e série  .",
+      "notes": [
+        {
+          "cible": "la septième lettre du sabʿ",
+          "note": "La place du lām, donnée par l’ordre  : « le naẓĪM SUIT l’ordre des lettres de l’ALPHABET et passe au chapitre du lām — la SEPTIÈME LETTRE du sabʿ »  ; l’avancement du poème est alphabétique  ; le décompte des lettres se suit d’une leçon à l’autre — kāf derrière, lām devant."
+        },
+        {
+          "cible": "une leçon entre deux leçons, dans le chapitre du lām",
+          "note": "Le nom du fascicule, répété  : « UNE LEÇON ENTRE DEUX LEÇONS, dans le chapitre du lām »  ; la formule de l’entre-deux (dars bayna darsayn) revient — le fascicule du lām s’insère entre deux livraisons  ; l’appareil cite le nom INTEGRAL du fascicule, avec sa matière et l’arjūza entière."
+        }
+      ],
+      "points": [
+        "Lām — septième lettre du sabʿ, dans l’ordre de l’alphabet.",
+        "Dars bayna darsayn — le nom du fascicule.",
+        "Positions consignées — 23e imprimé / 25e série."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "al-lām",
+          "translit": "al-lām",
+          "fr": "le lām — chapitre du poème"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, l’arjūza ʿUmdat al-Bayān d’al-Wudghirī et son commentaire font foi."
+    },
+    "19818": {
+      "auteur": "IA-3, vague W129 (14/12/2026)",
+      "resume": "Chapitre du lām (II) — « le naẓīm achève la liste et livre la GÉOGRAPHIE de l’ATTACHE : où l’alif élidée se fait FINE, où elle se fait ROUGE, où elle se tient à l’écart »  ; nommée « complément du cours précédent dans le chapitre du lām »  ; positions : 24e imprimé / suivante  .",
+      "notes": [
+        {
+          "cible": "la géographie de l’attache",
+          "note": "La formule du manuel  : « la GÉOGRAPHIE de l’ATTACHE » — une carte des dessins  : « où l’alif élidée se fait FINE »  , « où elle se fait ROUGE »  , « où elle se tient à l’ÉCART »  ; le ḍabṭ n’est pas qu’une liste de règles  : c’est un paysage de traits, où chaque région du mot a son dessin propre."
+        },
+        {
+          "cible": "où elle se fait rouge",
+          "note": "Le détail le plus remarquable de la carte  : l’alif élidée qui « se fait ROUGE »  ; le manuel lit le muṣḥaf comme un objet graphique complet   — la couleur fait partie du dessin transmis  ; l’élève apprend à décrire, pas seulement à tracer  ; et la liste « s’achève »  : le lām clôt ses élidées et ses constantes."
+        }
+      ],
+      "points": [
+        "Lām (II) — la carte des dessins de l’attache.",
+        "Fine / rouge / à l’écart — trois régions.",
+        "La liste du lām — achevée."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "al-ʿaqda",
+          "translit": "al-ʿaqda",
+          "fr": "l’attache — le dessin de liaison de l’alif"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, l’arjūza ʿUmdat al-Bayān d’al-Wudghirī et son commentaire font foi."
+    },
+    "19820": {
+      "auteur": "IA-3, vague W129 (14/12/2026)",
+      "resume": "Chapitre du mīm — « le naẓīm poursuit l’ordre des lettres de l’alphabet et ouvre le chapitre du mīm, la LETTRE RONDE de la vingt-quatrième position du sabʿ »  ; nommée « une leçon entre deux leçons, dans le chapitre du mīm »  ; positions : 25e imprimé / 27e série  .",
+      "notes": [
+        {
+          "cible": "la lettre ronde de la vingt-quatri ème position",
+          "note": "L’ouverture du chapitre, par la FORME  : « le mīm — la LETTRE RONDE de la vingt-quatrième position du sabʿ »  ; le manuel décrit la lettre avant de régler son rasm  : ronde — fermée sur elle-même  ; l’ordre alphabétique se poursuit  : lām derrière, mīm devant  ; le compte des positions se continue avec l’alphabet  ."
+        },
+        {
+          "cible": "une leçon entre deux leçons, dans le chapitre du mīm",
+          "note": "Le nom du fascicule, une troisième fois  : « UNE LEÇON ENTRE DEUX LEÇONS, dans le chapitre du mīm »  ; la formule n’est pas une coïncidence  : la fin du fascicule concentre les entre-deux  ; l’appareil la signale où elle est — l’honnêteté du compte rendu vaut méthode du livre."
+        }
+      ],
+      "points": [
+        "Mīm — la lettre ronde, 24e position du sabʿ.",
+        "Dars bayna darsayn — le nom du fascicule.",
+        "Positions consignées — 25e imprimé / 27e série."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "al-mīm",
+          "translit": "al-mīm",
+          "fr": "le mīm — chapitre du poème"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, l’arjūza ʿUmdat al-Bayān d’al-Wudghirī et son commentaire font foi."
+    },
+    "20048": {
+      "auteur": "IA-3, vague W129 (14/12/2026)",
+      "resume": "Chapitre du mīm (2) — « REFERMER l’inventaire par ce qui en reste, les bayts 118 à 123 que l’iʿdād de la leçon précédente tendait déjà »  ; présentée comme « la suite de la leçon du chapitre du mīm »  ; positions : 26e imprimé / 28e série  .",
+      "notes": [
+        {
+          "cible": "les bayts 118 à 123",
+          "note": "La clôture par le DÉCOMPTE  : « REFERMER l’inventaire par ce qui en reste — les BAYTS 118 À 123 »  ; le poème est décompté verset par verset  : la fin du mīm s’annonce par ses NUMÉROS »  ; l’élève sait toujours où il en est de l’arjūza  ; le livre entier s’achève sur des comptes tenus — lettres, bayts, positions  ."
+        },
+        {
+          "cible": "dād de la leçon précédente tendait",
+          "note": "La continuité pédagogique  : « l’iʿdād — la PRÉPARATION — de la leçon précédente TENDAIT déjà » vers ces derniers bayts  ; chaque leçon prépare la suivante  ; l’iʿdād n’est pas un préambule jeté  : il tisse la chaîne des leçons — la méthode du manuel se conclut comme elle avait commencé  : en annonçant la suite (par la même conscience que l’exorde donnait sa fidélité)."
+        }
+      ],
+      "points": [
+        "Mīm (2) — l’inventaire refermé, bayts 118 à 123.",
+        "L’iʿdād — la préparation qui annonçait.",
+        "Positions consignées — 26e imprimé / 28e série."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "al-iʿdād",
+          "translit": "al-iʿdād",
+          "fr": "la préparation — liminaire de la leçon"
+        },
+        {
+          "ar": "al-bayt",
+          "translit": "al-bayt",
+          "fr": "le vers — unité du décompte du poème"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, l’arjūza ʿUmdat al-Bayān d’al-Wudghirī et son commentaire font foi."
+    },
+    "20052": {
+      "auteur": "IA-3, tour W135 (15/12/2026)",
+      "resume": "Les biographies des savants — « ls arrêt » du livre sur ses hommes : « Une table de vingt et une notices », chacune appariée nom/vie — généalogies, kunyas, nisbas, maîtres, chaires, morts — du muṣḥaf d’ʿUthmān au ḍabṭ du Kharrāz ; positions consignées : 27ᵉ séance / 29ᵉ de la série des trente, avant-dernière pièce avant le fihrist  .",
+      "notes": [
+        {
+          "cible": "Une table de vingt et une notices",
+          "note": "La pièce qui donne des visages aux noms   : « UNE TABLE DE VINGT ET UNE NOTICES, chacune appariée : le nom à gauche, la vie à droite »   — pendant vingt-sept leçons savantes les noms « ont travaillé dans l’ombre du texte »   — « voici l’arrêt »    : le syllabaire nomme enfin ses maîtres  ."
+        },
+        {
+          "cible": "scellé au tick R350 en trentième position, l’attend",
+          "note": "Le décompte de positions   : « l fihrist, SCELLÉ AU TICK R350 EN TRENTIÈME POSITION, l’attend »   — « l’vant-dernière pièce, celle qui donne des visages aux noms avant que le fihrist ne nomme les œuvres »   — la chaîne se referme    : « l règle, les œuvres, les hommes — tout sera dit »  ."
+        }
+      ],
+      "points": [
+        "Tarājim — 21 notices : des visages pour les noms.",
+        "Positions consignées — 27ᵉ séance / 29ᵉ série, avant le fihrist.",
+        "La chaîne — la règle, les œuvres, les hommes."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "الترجمة",
+          "translit": "at-tarjama",
+          "fr": "la notice biographique"
+        },
+        {
+          "ar": "الأرجوزة",
+          "translit": "al-arjūza",
+          "fr": "le poème didactique — ʿUmdat al-bayān"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, l’arjūza ʿUmdat al-Bayān d’al-Wudghirī et son commentaire font foi."
+    }
+  }
+}

@@ -1,0 +1,1354 @@
+{
+  "commentaires": {
+    "11366": {
+      "auteur": "IA-3, vague W117 (14/12/2026)",
+      "resume": "Leçon 1 : la purification — propreté au sens linguistique, « qualité légale qui rend licite ce qui était interdit » au sens technique ; deux sortes (impureté rituelle ḥadath : wuḍūʾ, ghusl et leurs remplaçants ; souillure khabath : vêtement, corps, lieu). Elle n’est valable qu’avec une eau pure et purifiante — couleur, saveur, odeur inchangées par ce qui s’en sépare d’ordinaire. Règles : souillure localisée → laver l’endroit, indistincte → le vêtement entier ; doute d’avoir été atteint → aspergement ; souvenance en prière → interruption, sauf crainte de la fin du temps ; prière refaite tant que dure son temps.",
+      "notes": [
+        {
+          "cible": "tamhid",
+          "note": "L’eau, bienfait créé pour l’homme « afin quʾil s’en purifie » — la purification est la porte de l’adoration : première leçon de fiqh du manuel, elle installe la grille de lecture de tout le livre (notion, statut, règles)."
+        },
+        {
+          "cible": "aucune des deux n’est valable si ce n’est avec une eau pure et purifiante",
+          "note": "La définition-grille de l’eau purifiante : les trois attributs — couleur, saveur, odeur — inchangés « par quelque chose qui, d’ordinaire, s’en sépare ». L’huile, le beurre fondu, la graisse, le waḍaḥ (graisse de laine souillée), le savon, la crasse altèrent → eau non purifiante ; la terre, la boue noire (ḥamʾa), le sol salé (sabkha), la brique n’empêchent rien. C’est la première classification des eaux que l’objectif de la leçon demande de maîtriser."
+        },
+        {
+          "cible": "si elle est indistincte, on lave le vêtement tout entier",
+          "note": "Le doute gradué, cœur de la méthode fiqhique : souillure localisée → laver l’endroit ; indistincte → le vêtement entier ; doute d’avoir été atteint → l’aspergement (naḍḥ) ; doute sur la NATURE de la chose qui a atteint → rien n’est imposé. Certitude et doute ont des règles précises, pas des angoisses."
+        },
+        {
+          "cible": "l’interrompt, sauf s’il craint que le temps",
+          "note": "L’arbitrage du matn : la souvenance de la souillure en prière impose d’interrompre — sauf si le temps de la prière menace de finir, car le temps est une condition plus large que la propreté du vêtement. Et celui qui a prié par oubli refait « tant que dure son temps » — la réparation reste dans le cadre du temps."
+        }
+      ],
+      "points": [
+        "Deux sortes de purification : ḥadath (wuḍūʾ, ghusl, remplaçants) et khabath (vêtement, corps, lieu).",
+        "L’eau purifiante : couleur, saveur, odeur inchangées.",
+        "Altérations exclues (savon, graisse, waḍaḥ) vs tolérées (terre, sabkha, brique).",
+        "Souillure : localisée → l’endroit ; indistincte → tout le vêtement ; doute → naḍḥ.",
+        "Souvenance en prière → interruption, sauf fin du temps ; refaire tant que le temps dure."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "Khabath",
+          "translit": "khabath",
+          "fr": "souillure : toute chose répugnante"
+        },
+        {
+          "ar": "Ḥamʾa",
+          "translit": "ḥamʾa",
+          "fr": "boue noire à l’odeur altérée"
+        },
+        {
+          "ar": "Dasam",
+          "translit": "dasam",
+          "fr": "la graisse de la viande et ce qui est semblable"
+        },
+        {
+          "ar": "Waḍaḥ",
+          "translit": "waḍaḥ",
+          "fr": "excréments et urine attachés à la laine des moutons"
+        },
+        {
+          "ar": "Sabkha",
+          "translit": "sabkha",
+          "fr": "la terre salée"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le matn d’al-Akhḍarī et l’exégèse du manuel (école mālikite) font foi."
+    },
+    "11367": {
+      "auteur": "IA-3, vague W117 (14/12/2026)",
+      "resume": "Leçon 2 : les ablutions — sept obligations : intention, lavage du visage, des mains aux coudes, essuyage de la tête, des pieds aux chevilles, frottement (dalk) et enchaînement continu (fawr) ; sunan : mains aux poignets au début, rinçage de la bouche, aspiration et rejet par le nez, retour de l’essuyage de la tête, oreilles avec renouvellement de l’eau, ordre des obligations. L’oubli gradué : obligation rappelée peu après → l’accomplir et ce qui suit ; après longtemps → elle seule et refaire les prières ; sunna oubliée → accomplir sans refaire ; partie omise (luqma) → lavée seule avec intention et prière refaite.",
+      "notes": [
+        {
+          "cible": "tamhid",
+          "note": "La dépendance des deux adorations : « l’adoration de la prière n’est valable que si l’adoration de l’ablution l’est elle-même ». Le wuḍūʾ n’est pas un préalable mécanique : c’est une adoration à part entière, avec ses propres règles."
+        },
+        {
+          "cible": "des ablutions sont au nombre de sept",
+          "note": "Les sept obligations, à mémoriser par cœur : intention, visage, mains aux coudes, essuyage de la tête, pieds aux chevilles, frottement, continuité. Le glossaire du manuel délimite chaque membre avec précision anatomique : les coudes (mirkafayn — l’articulation sur laquelle on s’appuie), les chevilles (ka’bayn), les poignets (kūʾayn)."
+        },
+        {
+          "cible": "s’il s’en rappelle peu après, il l’accomplit ainsi que ce qui la suit",
+          "note": "La réparation proportionnée à l’oubli : rappel rapproché → l’obligation oubliée ET ce qui la suit ; intervalle prolongé → elle seule, et refaire les prières passées ; sunna délaissée → accomplie sans refaire la prière ; luqma — endroit que l’eau n’a pas atteint — lavée seule, avec l’intention, et prière refaite. Le fiqh répare au juste."
+        },
+        {
+          "cible": "n’y revient pas avant d’avoir achevé ses ablutions",
+          "note": "Le cas du rinçage de la bouche et de l’aspiration par le nez rappelés après le début du lavage du visage : ne pas revenir avant l’achèvement des ablutions. La continuité (fawr) l’emporte : la règle protège la cohésion de l’acte plus que la rectification immédiate."
+        }
+      ],
+      "points": [
+        "Sept obligations : niyya, visage, mains, tête, pieds, dalk, fawr.",
+        "Sunan : poignets, bouche, nez, retour de tête, oreilles, ordre.",
+        "Obligation oubliée : peu après → + ce qui suit ; longtemps → seule + refaire les prières.",
+        "Sunna oubliée → sans refaire ; luqma → lavée seule avec intention.",
+        "Bouche/nez rappelés en cours → après l’achèvement."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "Mirkafayn",
+          "translit": "mirkafayn",
+          "fr": "les deux coudes : l’articulation avant-bras/bras, point d’appui"
+        },
+        {
+          "ar": "Ka’bayn",
+          "translit": "ka’bayn",
+          "fr": "les deux chevilles : os saillants jambe/pied"
+        },
+        {
+          "ar": "Kū ʾayn",
+          "translit": "kūʾayn",
+          "fr": "les deux poignets : extrémité de l’avant-bras côté main"
+        },
+        {
+          "ar": "Luqma",
+          "translit": "luqma",
+          "fr": "partie omise : endroit que l’eau n’a pas atteint"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le matn d’al-Akhḍarī et l’exégèse du manuel (école mālikite) font foi."
+    },
+    "11368": {
+      "auteur": "IA-3, vague W117 (14/12/2026)",
+      "resume": "Leçon 3 : les mérites des ablutions (faḍāʾil / mandūbāt) — tasmiya, siwāk, complément aux premières ablutions du visage et des mains, commencement par l’avant de la tête, ordre entre sunan, parcimonie d’eau, priorité de la droite. Le takhlīl : obligatoire entre les doigts des mains, recommandé entre les orteils ; obligatoire dans la barbe clairsemée aux ablutions, non dans la barbe épaisse — mais obligatoire au ghusl même épaisse.",
+      "notes": [
+        {
+          "cible": "tamhid",
+          "note": "« Le souci du perfectionnement dans l’acte » : la leçon relie la description fine des ablutions à l’exigence islamique de propreté — le fiqh comme pédagogie du geste juste, pas seulement du geste valide."
+        },
+        {
+          "cible": "celui qui les délaisse n’est pas châtié",
+          "note": "La hiérarchie légale posée explicitement : mandūbāt — « ce que le Législateur a demandé sans insister » — récompensées si accomplies, non châtiées si délaissées, « un rang inférieur à celui des sunan ». La leçon enseigne aux élèves à nommer les degrés : obligatoire, sunna, recommandé."
+        },
+        {
+          "cible": "ne pas gaspiller l’eau",
+          "note": "La sagesse de la parcimonie : « limiter la quantité d’eau à ce qui suffit » — « sa sagesse  : éduquer à ne pas gaspiller l’eau ». Chaque sunna du matn porte sa ḥikma dans l’analyse : tasmiya → recherche de l’assistance et sincérité ; siwāk → parfumer la bouche pour le recueillement ; deux ou trois fois → aller au bout de la purification."
+        },
+        {
+          "cible": "fût-elle épaisse",
+          "note": "La casuistique du takhlīl, à lire comme une table : entre les doigts des mains → obligatoire ; entre les orteils → recommandé ; barbe clairsemée aux ablutions → obligatoire ; barbe épaisse aux ablutions → non ; ghusl → obligatoire même épaisse. Le commentaire du manuel explique : l’eau doit atteindre la peau là où elle le peut."
+        }
+      ],
+      "points": [
+        "Mandūbāt : récompensées si faites, non châtiées si délaissées.",
+        "Tasmiya, siwāk — avec leurs sagesses.",
+        "Parcimonie d’eau : éducation au non-gaspillage.",
+        "Commencer par la droite (tayāmun).",
+        "Takhlīl : mains obligatoire, orteils recommandé, barbe selon la cas."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "Tasmiya",
+          "translit": "tasmiya",
+          "fr": "dire « Au nom de Dieu » en entamant les ablutions"
+        },
+        {
+          "ar": "Siwāk",
+          "translit": "siwāk",
+          "fr": "se frotter les dents avec un bâton d’arak"
+        },
+        {
+          "ar": "Takhlīl",
+          "translit": "takhlīl",
+          "fr": "introduire les doigts entre les doigts ou les orteils pour bien frictionner"
+        },
+        {
+          "ar": "Barbe épaisse",
+          "translit": "",
+          "fr": "poils fournis qui s’enchevêtrent, les uns pénétrant les autres"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le matn d’al-Akhḍarī et l’exégèse du manuel (école mālikite) font foi."
+    },
+    "11371": {
+      "auteur": "IA-3, vague W117 (14/12/2026)",
+      "resume": "Leçon 4 : les annulateurs des ablutions — impuretés rituelles (aḥdāth : urine, selles, vent, maḍī, wadī) et causes (asbāb : sommeil profond, évanouissement, ivresse, folie, baiser, toucher de la femme avec plaisir recherché ou éprouvé, toucher du sexe). Le douteur refait ses ablutions, sauf le sujet aux doutes obsédants (waswās) : rien ne lui est imposé. Sans ablutions : ni prière, ni ṭawāf, ni toucher le Coran ou sa reliure — ni de la main ni par un bâton — sauf la partie qu’on étudie ; l’enfant est comme l’adulte, la faute pèse sur celui qui le lui remet.",
+      "notes": [
+        {
+          "cible": "tamhid",
+          "note": "La purification comme « perfection et beauté » rendant possible l’« entretien intime avec Dieu » — et les annulateurs comme états qui suspendent cette beauté. Le cadre spirituel précède la liste juridique."
+        },
+        {
+          "cible": "le sommeil profond, l’évanouissement, l’ivresse, la folie",
+          "note": "Les trois catégories de l’analyse : les aḥdāth — ce qui sort des deux voies naturelles ; les asbāb — ce qui entraîne l’annulation (sommeil profond, évanouissement, ivresse, folie, baiser, touchers) ; et ce qui n’est ni l’une ni l’autre. La distinction est dans le mécanisme : l’impureté rituelle annule par elle-même, la cause par conséquence."
+        },
+        {
+          "cible": "sauf s’il est sujet aux doutes obsédantes",
+          "note": "La miséricorde de la Loi avec les obsédés du doute (waswās) : à lui, « rien ne lui est alors imposé ». La règle oppose le doute ordinaire (on refait) au doute pathologique (on ignore) : le fiqh protège la santé intérieure du croyant autant que la pureté du geste."
+        },
+        {
+          "cible": "ni de la main, ni au moyen d’un bâton ou semblable",
+          "note": "Les interdits sans ablution, gradués et motivés : prière, ṭawāf, toucher du Coran ou de sa reliure — même indirectement. Deux exceptions pragmatiques : la partie qu’on étudie, et la planchette pour l’élève ou le maître qui corrige. L’enfant est comme l’adulte : la responsabilité remonte à « celui qui le lui remet » — une règle pédagogique avant d’être une sanction."
+        }
+      ],
+      "points": [
+        "Annulateurs : aḥdāth (deux voies) et asbāb (sommeil, évanouissement, touchers…).",
+        "Maḍī et wadī distingués : fluide au plaisir mineur / épais après l’urine.",
+        "Waswās : rien n’est imposé au doute obsédant.",
+        "Sans ablutions : pas de prière, de ṭawāf, de toucher du Coran — sauf la partie étudiée.",
+        "L’enfant comme l’adulte : faute sur celui qui remet."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "Aḥdāth",
+          "translit": "aḥdāth",
+          "fr": "impuretés rituelles : ce qui annule par lui-même"
+        },
+        {
+          "ar": "Asbāb",
+          "translit": "asbāb",
+          "fr": "causes : ce qui entraîne l’annulation"
+        },
+        {
+          "ar": "Waswās",
+          "translit": "waswās",
+          "fr": "celui que le doute assaille le plus souvent"
+        },
+        {
+          "ar": "Maḍī",
+          "translit": "maḍī",
+          "fr": "liquide blanc et fluide du plaisir mineur"
+        },
+        {
+          "ar": "Wadī",
+          "translit": "wadī",
+          "fr": "liquide blanc et épais après l’urine"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le matn d’al-Akhḍarī et l’exégèse du manuel (école mālikite) font foi."
+    },
+    "11372": {
+      "auteur": "IA-3, vague W117 (14/12/2026)",
+      "resume": "Leçon 5 : le ghusl — obligatoire pour trois causes : janāba, ḥayḍ, nifās. Janāba de deux sortes : émission de sperme avec plaisir habituel (sommeil ou veille), intromission du gland. Songe sans émission → rien ; sperme sec de date inconnue → ghusl et refaire les prières depuis le dernier sommeil fait avec ce vêtement. Obligations : intention, fawr, dalk, extension à tout le corps ; sunan : mains aux poignets, bouche, nez, rejet, conduit auditif — le pavillon, lui, est obligatoire.",
+      "notes": [
+        {
+          "cible": "tamhid",
+          "note": "Le cadre spirituel du ghusl : les dispositions naturelles (union charnelle, menstrues) « éloignent de la sérénité intérieure face à l’adoration » — le lavage intégral est institué pour « retrouver ce qui apporte à l’âme quiétude ». Le corps et le cœur sont traités ensemble."
+        },
+        {
+          "cible": "Le lavage intégral est obligatoire pour trois choses",
+          "note": "Les trois causes, à réciter : janāba, ḥayḍ, nifās — avec la janāba déclinée en deux sortes précises : émission de sperme avec plaisir habituel (sommeil ou veille), intromission du gland. Le glossaire définit ḥayḍ (écoulement habituel sans accouchement ni maladie) et nifās (écoulement après accouchement)."
+        },
+        {
+          "cible": "refait les prières accomplies depuis le dernier sommeil",
+          "note": "Le cas du sperme sec de date inconnue : ghusl, et refaire les prières « depuis le dernier sommeil quʾil a fait [vêtu] de ce vêtement ». Le fiqh assigne un point de départ au doute par une présomption fondée — le sommeil comme borne du compte."
+        },
+        {
+          "cible": "l’extension à tout le corps",
+          "note": "Quatre obligations seulement : intention, fawr, dalk, ʿumūm (extension à tout le corps) — contre sept pour le wuḍūʾ : les membres nommés sont remplacés par la globalité du corps. Moment idéal pour un tableau comparatif wuḍūʾ/ghusl au tableau ; côté oreille : le conduit est sunna, le pavillon obligatoire."
+        }
+      ],
+      "points": [
+        "Trois causes : janāba, ḥayḍ, nifās.",
+        "Janāba : émission avec plaisir habituel / intromission du gland.",
+        "Songe sans émission → rien ; sperme sec → ghusl + refaire depuis le dernier sommeil.",
+        "Obligations : niyya, fawr, dalk, ʿumūm.",
+        "Oreille : conduit sunna, pavillon obligatoire."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "Ghusl",
+          "translit": "ghusl",
+          "fr": "lavage intégral : prescrit pour l’impureté majeure"
+        },
+        {
+          "ar": "Ḥayḍ",
+          "translit": "ḥayḍ",
+          "fr": "menstrues : écoulement habituel, sans accouchement ni maladie"
+        },
+        {
+          "ar": "Nifās",
+          "translit": "nifās",
+          "fr": "lochies : écoulement après l’accouchement"
+        },
+        {
+          "ar": "Ḥachfa",
+          "translit": "ḥachfa",
+          "fr": "le gland"
+        },
+        {
+          "ar": "Pavillon",
+          "translit": "",
+          "fr": "de l’oreille : sa face et son côté"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le matn d’al-Akhḍarī et l’exégèse du manuel (école mālikite) font foi."
+    },
+    "11373": {
+      "auteur": "IA-3, vague W117 (14/12/2026)",
+      "resume": "Leçon 6 : le ghusl (suite) — mérites : tasmiya, laver la souillure puis le sexe en formulant l’intention, membres des ablutions une fois, haut du corps, tripler la tête, droite, parcimonie. L’oubli : la partie omise est lavée dès la souvenance, « fût-ce après un mois », et les prières refaites ; si elle est différée après souvenance, le lavage est nul ; elle coïncide avec les membres des ablutions → cela suffit. Le junub : ni entrée en mosquée, ni récitation du Coran — sauf un verset pour chercher protection ; celui qui ne supporte pas l’eau froide prépare l’instrument de chauffe avant l’union, sauf pollution nocturne.",
+      "notes": [
+        {
+          "cible": "tamhid",
+          "note": "Les mérites « par lesquels nous en saisissons davantage la beauté et la perfection » du ghusl — la même pédagogie que pour le wuḍūʾ (leçon 3) : au-delà du valide, le parfait."
+        },
+        {
+          "cible": "s’empresse de le laver dès quʾil s’en souvient",
+          "note": "La règle d’oubli du ghusl est PLUS STRICTE que celle du wuḍūʾ (leçon 2) : pas de gradation rapproché/prolongé — le membre omis se lave dès la souvenance « fût-ce après un mois », toutes les prières antérieures sont refaites, et la différation après souvenance rend le lavage NUL. À comparer en classe avec la leçon 2 : deux adorations voisines, deux régimes de réparation."
+        },
+        {
+          "cible": "se trouve parmi les membres des ablutions",
+          "note": "La clause de facilité : la partie oubliée qui coïncide avec le lavage des membres des ablutions « cela lui suffit » — la Loi ne demande pas un acte redondant quand l’eau a déjà atteint l’endroit."
+        },
+        {
+          "cible": "ni de réciter le Coran",
+          "note": "La gradation des interdits : le junub ne peut ni entrer en mosquée ni réciter — plus contraignant que le simple absence de wuḍūʾ de la leçon 4 (toucher seulement) ; exception : un verset pour le taʿawwud (chercher protection). Le cas de l’eau froide : préparer l’instrument de chauffe AVANT l’union — l’ordre des choses protège la pureté ; pollution nocturne → rien n’est imposé."
+        }
+      ],
+      "points": [
+        "Mérites du ghusl : souillure puis sexe avec intention, membres une fois, haut du corps, tête triplée.",
+        "Oubli : lavage dès souvenance (fût-ce un mois) + refaire les prières.",
+        "Différé après souvenance → lavage nul ; coïncidence avec ablutions → suffit.",
+        "Junub : mosquée et récitation interdites — sauf verset de protection.",
+        "Eau froide insupportable → préparer l’instrument avant l’union."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "Chiqq",
+          "translit": "chiqq",
+          "fr": "le côté, la moitié"
+        },
+        {
+          "ar": "Junub",
+          "translit": "junub",
+          "fr": "celui que l’impureté majeure a atteint"
+        },
+        {
+          "ar": "Ta’awwud",
+          "translit": "ta’awwud",
+          "fr": "chercher protection et se prémunir"
+        },
+        {
+          "ar": "Āla",
+          "translit": "āla",
+          "fr": "ce avec quoi on chauffe l’eau"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le matn d’al-Akhḍarī et l’exégèse du manuel (école mālikite) font foi."
+    },
+    "11374": {
+      "auteur": "IA-3, vague W117 (14/12/2026)",
+      "resume": "Leçon 7 : le tayammum — causes : le voyageur hors désobéissance et le malade, pour une prière obligatoire ou surérogatoire ; le résident sain pour les obligatoires s’il craint la fin du temps — jamais pour nawāfil, vendredi ou funéraire, sauf si celle-ci s’impose personnellement. Huit obligations : niyya, ṣaʿīd, visage, mains aux poignets, première frappe, fawr, entrée du temps, enchaînement avec la prière. Ṣaʿīd : terre, brique, pierre, neige, boue humide — non plâtre cuit, natte, bois, herbe ; dispense au malade pour le mur. Sunan : renouveler le ṣaʿīd pour les mains, essuyer entre poignets et coudes, ordre ; mérites : tasmiya, droite, face externe.",
+      "notes": [
+        {
+          "cible": "tamhid",
+          "note": "L’objectif le plus profond de la leçon : « prendre conscience de la miséricorde et de la facilité qui président à la législation de l’ablution sèche ». L’âme du croyant « ne peut se détacher » de l’adoration — le tayammum lui garantit de ne jamais en être séparée."
+        },
+        {
+          "cible": "le voyageur — hors désobissance — peut y recourir",
+          "note": "Les quatre situations, à tenir ensemble : voyageur (hors désobéissance) et malade — pour toute prière ; résident sain — pour les obligatoires seulement, si le temps menace ; et trois exclusions (nawāfil, vendredi, funéraire) avec la nuance de la funéraire « s’impose personnellement » (taʿayyanat). La dispense a des causes, pas des prétextes."
+        },
+        {
+          "cible": "la pierre, la neige, la boue humide",
+          "note": "La double liste du ṣaʿīd : positive (terre, brique, pierre, neige, boue humide — khakhkhāḍ) et négative (plâtre cuit jiṣṣ, natte, bois, herbe). Et la clause humaine : dispense au malade pour le mur de pierre ou de brique « s’il ne trouve personne pour lui apporter autre chose » (munāwil) — la règle regarde la situation réelle du croyant."
+        },
+        {
+          "cible": "l’entrée du temps [de la prière] et l’enchaînement de la prière avec elle",
+          "note": "Huit obligations contre sept pour le wuḍūʾ — les deux propres au tayammum disent sa nature : il est lié au TEMPS (entrée du temps) et à l’USAGE (enchaîner la prière avec lui). Une dispense qui s’utilise dans son cadre, pas au-delà — préparation directe de la leçon 8."
+        }
+      ],
+      "points": [
+        "Quatre situations de recours — deux exclusions — une nuance (funéraire).",
+        "Huit obligations ; deux propres au tayammum (temps, enchaînement).",
+        "Ṣaʿīd : liste positive vs négative ; dispense du mur pour le malade.",
+        "Sunan : renouveler le ṣaʿīd, entre poignets/coudes, ordre.",
+        "Mérites : tasmiya, droite, face externe d’abord."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "Ta’ayyanat",
+          "translit": "ta’ayyanat",
+          "fr": "s’impose personnellement : obligation individuelle"
+        },
+        {
+          "ar": "Ṣaʿīd",
+          "translit": "ṣaʿīd",
+          "fr": "surface de la terre, qu’elle soit de terre ou d’autre chose"
+        },
+        {
+          "ar": "Khakhkhāḍ",
+          "translit": "khakhkhāḍ",
+          "fr": "la boue imbibée d’eau"
+        },
+        {
+          "ar": "Jiṣṣ",
+          "translit": "jiṣṣ",
+          "fr": "plâtre : ce dont on blanchit les maisons"
+        },
+        {
+          "ar": "Munāwil",
+          "translit": "munāwil",
+          "fr": "un aide qui lui présente l’eau"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le matn d’al-Akhḍarī et l’exégèse du manuel (école mālikite) font foi."
+    },
+    "11378": {
+      "auteur": "IA-3, vague W117 (14/12/2026)",
+      "resume": "Leçon 8 : annulateurs et usage du tayammum — ses annulateurs sont ceux des ablutions, plus trois propres : la longueur de séparation (perte de contiguïté), la disparition de la dispense (eau trouvée avant la prière, le temps restant suffisant pour une rakʿa ou plus), la souvenance de l’eau proche ou dans les bagages en prière. Une seule prière obligatoire par tayammum ; fait pour une obligatoire → nawāfil, muṣḥaf, ṭawāf, récitation permises si intention, enchaînement, temps non écoulé ; fait pour une surérogatoire → tout sauf l’obligatoire ; après ʿishāʾ → chafʿ et witr sans délai ; pour une impureté majeure → l’intention est nécessaire.",
+      "notes": [
+        {
+          "cible": "tamhid",
+          "note": "La méthode comparée du matn : ablutions et tayammum « ont en commun les annulateurs » mais « divergent sur la quantité d’adoration » — le tableau commun/divergent est la meilleure grammaire de cette leçon."
+        },
+        {
+          "cible": "La disparition de la dispense autorisant l’ablution sèche",
+          "note": "Les annulateurs propres, tous liés à la CAUSE de la dispense : la séparation trop longue ; l’eau retrouvée avant la prière — avec la condition mesurée « le temps restant suffisant pour une rakʿa ou plus après les ablutions » ; la souvenance de l’eau proche ou dans les bagages pendant la prière. Le tayammum meurt quand sa raison meurt."
+        },
+        {
+          "cible": "Deux prières obligatoires ne sont pas accomplies avec une seule ablution sèche",
+          "note": "La règle de rigueur dans la dispense : une seule obligatoire par tayammum (contre plusieurs prières avec un wuḍūʾ). La cascade des permissions après l’obligatoire — nawāfil, muṣḥaf, ṭawāf, récitation — tient sous trois conditions : intention, enchaînement avec la prière, temps non écoulé."
+        },
+        {
+          "cible": "se lève ensuite pour le chaf’ et le witr sans délai",
+          "note": "Les cas particuliers qui affinent la règle : après ʿishāʾ en tayammum, chafʿ et witr « sans délai » — la contiguïté protégée ; et le tayammum pour une impureté majeure exige nécessairement l’intention — car il tient lieu d’un ghusl, pas d’un simple wuḍūʾ."
+        }
+      ],
+      "points": [
+        "Annulateurs : ceux des ablutions + séparation, dispense disparue, eau souvenue.",
+        "Une seule prière obligatoire par tayammum.",
+        "Cascade de permissions sous trois conditions.",
+        "Surérogatoire → tout sauf l’obligatoire.",
+        "ʿishāʾ → chafʿ/witr sans délai ; janāba → intention."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "Nawāfil",
+          "translit": "nawāfil",
+          "fr": "les prières non obligatoires"
+        },
+        {
+          "ar": "Tilāwa",
+          "translit": "tilāwa",
+          "fr": "la récitation"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le matn d’al-Akhḍarī et l’exégèse du manuel (école mālikite) font foi."
+    },
+    "11379": {
+      "auteur": "IA-3, vague W117 (14/12/2026)",
+      "resume": "Leçon 9 : les menstrues — trois états de femmes : débutante (maximum quinze jours), habituée (son habitude prévaut ; prolongation → trois jours ajoutés, sans dépasser quinze), enceinte (quinze jours après trois mois, vingt après six). Sang intermittent → regrouper jusqu’à compléter l’habitude. Interdits : prière, jeûne, ṭawāf, muṣḥaf, mosquée ; le jeûne se rattrape, non la prière ; récitation permise ; l’époux s’abstient jusqu’au lavage intégral.",
+      "notes": [
+        {
+          "cible": "tamhid",
+          "note": "Le dessein posé d’emblée : les menstrues, « mise à l’épreuve de la pureté de la matrice, en préservation des lignages » — et des règles qui « attestent la facilité de l’islam, sa tolérance et l’attention quʾil porte à la condition de la femme ». La leçon enseigne le fiqh ET sa finalité."
+        },
+        {
+          "cible": "pour l’habituelle, c’est son habitude qui prévaut",
+          "note": "La norme personnalisée : l’analyse le dit nettement — pas de limite MINIMALE, et la maximale varie selon les trois états. L’habitude (ʿāda) prévaut ; en cas de prolongation, trois jours de marge (tastaẓhar) sans dépasser quinze ; le sang intermittent se règle par le regroupement (talaffiq) — additionner ses jours jusqu’à compléter l’habitude."
+        },
+        {
+          "cible": "elle doit rattraper le jeûne mais non la prière",
+          "note": "La règle la plus célèbre de la leçon, et la plus pédagogique : le jeûne SE RATTRAPE, la prière NON — « afin de la soulager et d’écarter d’elle toute gêne ». À noter aussi la nuance fine : toucher le muṣḥaf interdit, mais « sa récitation est permise » — la parole du Coran reste ouverte à la femme en menstrues."
+        }
+      ],
+      "points": [
+        "Trois états : débutante (15 j max), habituée (habitude +3, max 15), enceinte (15 puis 20 j).",
+        "Pas de minimum ; talaffiq pour le sang intermittent.",
+        "Cinq interdits : prière, jeûne, ṭawāf, muṣḥaf, mosquée.",
+        "Jeûne rattrapé, prière non ; récitation permise.",
+        "Époux : abstention jusqu’au ghusl."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "Talaffiqat",
+          "translit": "talaffiqat",
+          "fr": "elle regroupe : additionne ses jours jusqu’à compléter l’habitude"
+        },
+        {
+          "ar": "Tastaẓhar",
+          "translit": "tastaẓhar",
+          "fr": "elle prend une marge : ajoute trois jours à son habitude"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le matn d’al-Akhḍarī et l’exégèse du manuel (école mālikite) font foi."
+    },
+    "11380": {
+      "auteur": "IA-3, vague W117 (14/12/2026)",
+      "resume": "Leçon 10 : les lochies — assimilées aux menstrues dans leurs empêchements ; durée maximale de soixante jours. Sang cessé fût-ce le jour même de l’accouchement → ghusl et prière ; retour du sang : si quinze jours ou plus se sont écoulés, le second écoulement est des menstrues ; sinon il est joint au premier et compte pour des lochies.",
+      "notes": [
+        {
+          "cible": "tamhid",
+          "note": "« La Loi islamique est tout entière miséricorde, édifiée sur la facilité et la considération des situations des gens » — la leçon ferme le bloc ṭahāra de la femme en rappelant que ces règles existent « pour la soulager et écarter d’elle toute gêne »."
+        },
+        {
+          "cible": "leur durée maximale est de soixante jours",
+          "note": "La mesure des lochies : pas de minimum, soixante jours de maximum. Et la porte de sortie dès le premier jour : sang cessé « fût-ce le jour même de l’accouchement » → ghusl, prière — et son époux peut la rejoindre (développé par l’analyse). La Loi ne prolonge pas l’état au-delà du réel."
+        },
+        {
+          "cible": "le second écoulement est [traité comme] des menstrues",
+          "note": "La frontière nifās/ḥayḍ, posée par l’intervalle : quinze jours ou plus entre les deux écoulements → le second est des menstrues (règles du ḥayḍ) ; moins de quinze → « il est joint au premier » et compte pour des lochies. Une règle d’horloge simple pour une situation délicate."
+        }
+      ],
+      "points": [
+        "Lochies : mêmes empêchements que les menstrues.",
+        "Soixante jours de maximum — pas de minimum.",
+        "Cessation → ghusl et prière, même le jour de l’accouchement.",
+        "Retour après ≥ 15 jours → menstrues ; < 15 → joint aux lochies."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "",
+          "translit": "",
+          "fr": "« le sang lui revient » : il revient après avoir cessé"
+        },
+        {
+          "ar": "",
+          "translit": "",
+          "fr": "« il est joint » : réuni au premier écoulement, compté parmi les lochies"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le matn d’al-Akhḍarī et l’exégèse du manuel (école mālikite) font foi."
+    },
+    "11381": {
+      "auteur": "IA-3, vague W117 (14/12/2026)",
+      "resume": "Leçon 11 : les temps des prières — ẓuhr : du zénith à la fin de la qāma ; aṣr : de la qāma au jaunissement ; nécessité jusqu’au coucher. Maghrib : la largeur de l’accomplissement ; ʿichāʾ : du crépuscule au premier tiers ; nécessité jusqu’à l’aurore ; ṣubḥ : de l’aurore à la pleine clarté ; nécessité jusqu’au lever ; au-delà, le rattrapage. Différer jusqu’à la fin du temps → péché immense, sauf oubli ou sommeil. Cinq fenêtres où la surérogatoire est blâmable — avec l’exception du wird de celui qui s’est endormi.",
+      "notes": [
+        {
+          "cible": "tamhid",
+          "note": "Le duo conceptuel de la leçon : adāʾ — l’accomplissement à temps — et qaḍāʾ — le rattrapage. Objectif éducatif assumé : « s’approprier la valeur du temps dans la vie » — le temps légal (waqt) est « la période fixée par la Loi pour l’adoration »."
+        },
+        {
+          "cible": "va du zénith du soleil à la fin de la qāma",
+          "note": "La grille solaire complète, avec son vocabulaire technique à maîtriser (glossaire) : qāma — l’ombre égale à la personne ; iṣfirār — égale deux fois ; chafaq — la rougeur du couchant ; isfār supérieur — l’aube où l’on distingue son voisin d’assis. Chaque prière a un temps de PRÉFÉRENCE et un temps de NÉCESSITÉ ; la maghrib se mesure à la largeur de son accomplissement."
+        },
+        {
+          "cible": "encourt un péché immense, sauf s’il l’a oubliée ou était endormi",
+          "note": "La gravité graduée : le retard VOULU est un péché immense ; l’oubli et le sommeil sont des excuses que la Loi reconnaît — elles préparent les règles de rattrapage des leçons suivantes. Le temps de la prière n’est pas une suggestion."
+        },
+        {
+          "cible": "ni lorsque l’",
+          "note": "Les cinq fenêtres blâmables, en miroir des temps de préférence : après ṣubḥ jusqu’à l’élévation du soleil, après aṣr jusqu’au maghrib, après l’aurore, à la prise de place de l’imām du vendredi, après le vendredi jusqu’à sortir. Une exception pleine de sens : le wird — la récitation de constance — de celui qui s’est endormi : la Loi protège l’habitude vertueuse."
+        }
+      ],
+      "points": [
+        "Adāʾ vs qaḍāʾ — la valeur du temps.",
+        "Préférence et nécessité pour chaque prière ; vocabulaire solaire précis.",
+        "Retard voulu : péché immense ; oubli et sommeil : excuses.",
+        "Cinq fenêtres où la surérogatoire est blâmable.",
+        "L’exception du wird de l’endormi."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "Qāma",
+          "translit": "qāma",
+          "fr": "l’ombre devenue égale à la personne"
+        },
+        {
+          "ar": "Iṣfirār",
+          "translit": "iṣfirār",
+          "fr": "jaunissement : l’ombre égale à elle deux fois"
+        },
+        {
+          "ar": "Chafaq",
+          "translit": "chafaq",
+          "fr": "la rougeur du côté du couchant après le coucher"
+        },
+        {
+          "ar": "Iṣfār supérieur",
+          "translit": "",
+          "fr": "l’aube où l’on distingue son voisin d’assis"
+        },
+        {
+          "ar": "Wird",
+          "translit": "wird",
+          "fr": "les surérogatoires de constance"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le matn d’al-Akhḍarī et l’exégèse du manuel (école mālikite) font foi."
+    },
+    "11382": {
+      "auteur": "IA-3, vague W117 (14/12/2026)",
+      "resume": "Leçon 12 : les conditions de la prière — purification de l’impureté rituelle et de la souillure (corps, vêtement, lieu), couverture de la nudité, orientation vers la qibla, abstention de parler et d’actes multiples. ʿAwra de l’homme : nombril-genou ; de la femme : tout sauf visage et mains. Le vêtement souillé sans autre ni eau, avec crainte de la fin du temps → prier avec sa souillure ; différer faute de purification est une désobéissance ; sans vêtement → prier nu ; erreur de qibla → refaire dans le temps ; la fāʾita et la surérogatoire ne se répètent pas.",
+      "notes": [
+        {
+          "cible": "tamhid",
+          "note": "La prière comme « entretien intime entre la créature et son Créateur » — les conditions sont ce qui rend « l’entretien limpide ». Le matn liste six conditions ; l’analyse les répartit en conditions de validité et d’accomplissement."
+        },
+        {
+          "cible": "l’abstention de parler et l’abstention des actes multiples",
+          "note": "Les six conditions, dont les deux dernières sont des ABSTENTIONS : silence et unité d’acte — la prière est un espace protégé. La ʿawra définie pour chacun : nombril-genou pour l’homme, tout sauf visage et mains pour la femme ; et la précision vestimentaire du temps : le pantalon blâmable, « sauf si l’on porte quelque chose par-dessus ». Le fiqh de l’école parle au costume de son époque."
+        },
+        {
+          "cible": "prie avec sa souillure",
+          "note": "L’équilibre des deux clauses opposées : quand tout manque — autre vêtement, eau, vêtement de rechange — et que le temps menace, on prie AVEC la souillure ; mais « il n’est pas licite de différer la prière faute de purification — quiconque le fait désobéit à son Seigneur». Ne pas prier sale quand on peut se purifier ; ne pas sauter la prière quand on ne peut pas : la facilité n’est pas le laisser-aller."
+        },
+        {
+          "cible": "prie nu",
+          "note": "Les cas limites menés jusqu’au bout : sans aucun vêtement → prier nu ; erreur sur la qibla → refaire DANS le temps ; toute répétition dans le temps est un mérite — mais la fāʾita (temps écoulé, glossaire) et la surérogatoire ne se répètent pas."
+        }
+      ],
+      "points": [
+        "Six conditions — dont deux abstentions (parole, actes multiples).",
+        "ʿAwra : homme (nombril-genou), femme (sauf visage et mains).",
+        "Pantalon blâmable sauf par-dessus.",
+        "Vêtement souillé sans remède et temps menaçant → prier quand même.",
+        "Nu si rien ; qibla erronée → refaire dans le temps."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "Ḥadath",
+          "translit": "ḥadath",
+          "fr": "l’urine, les selles et le vent"
+        },
+        {
+          "ar": "Khabath",
+          "translit": "khabath",
+          "fr": "la souillure (najāsa)"
+        },
+        {
+          "ar": "Fāʾita",
+          "translit": "fāʾita",
+          "fr": "la prière dont le temps s’est écoulé"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le matn d’al-Akhḍarī et l’exégèse du manuel (école mālikite) font foi."
+    },
+    "11392": {
+      "auteur": "IA-3, vague W117 (14/12/2026)",
+      "resume": "Leçon 13 : obligations et sunan de la prière — quatorze obligations : intention de la prière déterminée accompagnant le takbīr d’iḥrām, station debout pour le prononcer, Fātiḥa debout, inclinaison et redressement, prosternation sur le front et relèvement, aplomb, immobilité (ṭumaʾnīna), ordre, salutation finale avec son assise. Sunan : iqāma, sourate après la Fātiḥa, récitation discrète ou sonore selon le cas, « Dieu entend celui qui Le loue », takbīrs suivant le premier, deux attestations assises, Fātiḥa avant la sourate, salutations suivantes du maʾmūm, prière sur le Prophète ﷺ, sept membres de prosternation, écran (sutra).",
+      "notes": [
+        {
+          "cible": "tamhid",
+          "note": "« Le pilier de la religion, le capital des pieux » — celui qui la préserve obtient « lumière, preuve et salut au Jour du jugement ». La leçon la plus structurante du livre : l’anatomie complète de la prière."
+        },
+        {
+          "cible": "l’intention de la prière déterminée, le takbīr d’entrée en sacralisation",
+          "note": "Les quatorze obligations dénombrées par l’analyse — la règle-clé étant que « la condition de l’intention est qu’elle accompagne le takbīr d’entrée » (muqāranatuhā : la concomitance). Le duo niyya-takbīr ouvre la prière : l’intention ne se détache jamais du premier acte."
+        },
+        {
+          "cible": "la récitation discrète là où elle se fait discrète",
+          "note": "Le régime vocal est codifié : discret là où il le faut, sonore là où il le faut — le matn donne les moments, les leçons voisines les longueurs. Et l’écran (sutra) est réglé jusqu’aux dimensions : « l’épaisseur d’une lance, la longueur d’une coudée, pur, fixe et non perturbateur » — pour celui qui prie seul comme pour le maʾmūm."
+        }
+      ],
+      "points": [
+        "Quatorze obligations — ossature de la prière.",
+        "L’intention accompagne le takbīr (concomitance).",
+        "Sunan : iqāma, sourate, discrète/sonore, takbīrs, attestations, sept membres.",
+        "La sutra codifiée — dimensions et qualités."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "Iʿtidāl",
+          "translit": "iʿtidāl",
+          "fr": "le redressement, la station droite"
+        },
+        {
+          "ar": "Ṭumaʾnīna",
+          "translit": "ṭumaʾnīna",
+          "fr": "l’immobilité des membres, la stabilisation des articulations"
+        },
+        {
+          "ar": "Muqāranatuhā",
+          "translit": "muqāranatuhā",
+          "fr": "l’accompagner — la concomitance de l’intention et du takbīr"
+        },
+        {
+          "ar": "Rumḥ",
+          "translit": "rumḥ",
+          "fr": "bâton à pointe de fer, employé à la guerre et à la chasse"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le matn d’al-Akhḍarī et l’exégèse du manuel (école mālikite) font foi."
+    },
+    "11393": {
+      "auteur": "IA-3, vague W117 (14/12/2026)",
+      "resume": "Leçon 14 : mérites et blâmables de la prière — élévation des mains à l’entrée, « Notre Seigneur, à Toi la louange », āmīn après la Fātiḥa (l’imām ne le dit qu’en récitation discrète), tasbīḥ dans l’inclinaison, invocation dans la prosternation, récitation longue au ṣubḥ puis au ẓuhr, abrégée à l’aṣr et au maghrib, moyenne au ʿichāʾ, première sourate plus longue, qunūt discret de la deuxième rakʿa du ṣubḥ, invocation après la deuxième attestation, salam à droite, index. Blâmables : détour du visage, yeux fermés, basmala et protection dans l’obligatoire, un seul pied, jambes serrées, objet en bouche, perturbations, pensée mondaine.",
+      "notes": [
+        {
+          "cible": "tamhid",
+          "note": "La hiérarchie en trois étages, résumée par le tamhid : obligations = ossature, sunan = complément, mérites = « beauté » et présence du cœur. Et le blâmable y trouve sa définition : ce qui « inconvenant à la station de l’entretien intime ». Ce n’est pas une liste d’interdits abstraits : c’est l’étiquette d’une audience."
+        },
+        {
+          "cible": "après la Fātiḥa pour celui qui prie seul",
+          "note": "Le fiqh règle jusqu’aux syllabes : l’āmīn pour le prieur seul et le maʾmūm, mais l’imām « ne le dit que dans la récitation discrète ». La modulation des longueurs par prière est un programme musical : ṣubḥ long, ẓuhr à sa suite, aṣr et maghrib courts, ʿichāʾ moyenne ; première sourate plus longue que la seconde."
+        },
+        {
+          "cible": "se tenir sur un seul pied sauf si la station debout se prolonge",
+          "note": "Le blâmable a ses exceptions raisonnables : la station sur un pied est blâmable — « sauf si la station debout se prolonge ». Détour du visage (iltifāt de la joue ou du cou), yeux fermés, basmala et taʾawwudh réservés à la surérogatoire, objets et pensées du monde : tout ce qui rompt la présence du cœur à l’audience."
+        }
+      ],
+      "points": [
+        "Mérites : mains élevées, āmīn réglé par rôle, qunūt du ṣubḥ.",
+        "Le programme des longueurs : ṣubḥ long, aṣr/maghrib courts.",
+        "Formes connues des postures ; index mouvant à l’attestation.",
+        "Blâmables : détour, yeux fermés, un pied, perturbations.",
+        "L’exception du pied unique — station prolongée."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "Iltifāt",
+          "translit": "iltifāt",
+          "fr": "détour du visage : de la joue ou du cou"
+        },
+        {
+          "ar": "Ta’awwudh",
+          "translit": "ta’awwudh",
+          "fr": "formule de protection : « Je cherche protection auprès de Dieu contre Satan le lapidé »"
+        },
+        {
+          "ar": "Ta’mīn",
+          "translit": "ta’mīn",
+          "fr": "dire « Āmīn »"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le matn d’al-Akhḍarī et l’exégèse du manuel (école mālikite) font foi."
+    },
+    "11394": {
+      "auteur": "IA-3, vague W117 (14/12/2026)",
+      "resume": "Leçon 15 : bienfaits et états de la prière — elle possède « une lumière immense dont les cœurs de ceux qui prient s’illuminent », obtenue des seuls recueillis : vider le cœur du monde, se sentir surveillé par son Maître. Sept états ordonnés : quatre obligatoires (debout sans appui, debout avec appui, assis sans appui, assis avec appui — l’ordre est obligatoire : l’incapable qui prie dans un état inférieur à sa capacité obtient une prière nulle), trois recommandés (côté droit, côté gauche, dos — leur transposition n’annule pas). L’appui qui annule est celui dont la suppression fait tomber. Surérogatoire : le capable debout peut prier assis — moitié de récompense.",
+      "notes": [
+        {
+          "cible": "tamhid",
+          "note": "La prière « le plus immense des piliers après les deux attestations » — avec la tenue de « l’homme bien élevé, sachant que son Seigneur l’observe ». La leçon déplace le regard du geste vers le fruit."
+        },
+        {
+          "cible": "vide ton cœur du monde et de ce quʾil contient",
+          "note": "La préparation intérieure avant le geste extérieur : vider le cœur, s’occuper de « la surveillance de ton Maître pour la face Duquel tu pries ». La lumière est conditionnée au recueillement — « seuls les recueillis l’obtiennent » — et le recueillement, dit le matn, détourne « de la turpitude et du blâmable » : la prière agit sur la vie entière, pas seulement sur ses minutes."
+        },
+        {
+          "cible": "l’ordre entre ces quatre est obligatoire",
+          "note": "Les sept états, une leçon de droit des incapables : quatre obligatoires en ordre strict — prier dans un état inférieur à sa capacité rend la prière NULLE ; trois recommandés (droit, gauche, dos) où la transposition n’annule pas. La règle de l’appui : n’annule que si sa suppression fait tomber — sinon simple blâmable."
+        },
+        {
+          "cible": "il a la moitié de la récompense de celui qui prie debout",
+          "note": "La surérogatoire, plus souple : le capable debout peut prier assis et en tire « la moitié de la récompense » — la Loi mesure la récompense à la capacité. Mais l’intention initiale lie : entamée avec l’intention d’être debout, elle ne s’assoit plus."
+        }
+      ],
+      "points": [
+        "La lumière de la prière — réservée aux recueillis.",
+        "Vider le cœur du monde avant d’entrer.",
+        "Sept états : quatre obligatoires ordonnés, trois recommandés soupçons.",
+        "Appui qui annule = celui qui fait tomber.",
+        "Surérogatoire assise : moitié de récompense ; l’intention initiale lie."
+      ],
+      "vocabulaire": [],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le matn d’al-Akhḍarī et l’exégèse du manuel (école mālikite) font foi."
+    },
+    "11395": {
+      "auteur": "IA-3, vague W117 (14/12/2026)",
+      "resume": "Leçon 16 : le rattrapage — obligatoire pour les prières « qui demeurent à sa charge », il n’est pas licite de les négliger ; celui qui rattrape chaque jour les prières de cinq jours n’est pas négligent. Le mode suit l’origine : résidence en résidence, voyage en voyage. L’ordre est obligatoire en état de mémoire ; le petit nombre — quatre prières ou moins — se rattrape avant la prière présente, même si son temps s’achève. Le débiteur : pas de ḍuḥā ni de qiyyām de Ramaḍān ; permis : chafʿ et witr, fajr, les deux fêtes, éclipses, prière pour la pluie ; oubli du nombre → prier un nombre tel qu’aucun doute ne subsiste.",
+      "notes": [
+        {
+          "cible": "tamhid",
+          "note": "Le hadith d’Anas ibn Mālik (Ṣaḥīḥ Muslim, cité par le manuel) : « quʾil l’accomplisse lorsqu’il s’en souvient », appuyé sur Ṭā-Hā 14 — « Et accomplis la prière pour Mon souvenir ». La porte du pardon est ouverte : l’objectif de la leçon est « prendre conscience du pardon de Dieu et de Sa facilité »."
+        },
+        {
+          "cible": "si elles étaient des prières de résidence, il les rattrape en résidence",
+          "note": "La forme suit le manquement : prières de résidence (ḥaḍariyya) rattrapées en résidence, prières de voyage (safariyya) en voyage — « qu’au moment du rattrapage il soit en résidence ou en voyage ». Le rattrapage reprend la prière telle qu’elle lui a fait défaut."
+        },
+        {
+          "cible": "le petit nombre est de quatre prières ou moins",
+          "note": "La règle du petit nombre, avec sa limite assumée : quatre prières ou moins se rattrapent AVANT la prière présente — « même si le temps de celle-ci s’achève ». L’ordre est obligatoire « en état de mémoire » ; et pour l’oubli du nombre, la règle devient précaution : prier un nombre « tel qu’aucun doute ne subsiste » — la même logique que la leçon 18."
+        },
+        {
+          "cible": "ne prie pas surérogatoirement",
+          "note": "Le débiteur de prières n’a pas accès aux nawāfil volontaires (ḍuḥā, qiyyām de Ramaḍān) — la dette d’abord ; la liste fermée des exceptions (chafʿ et witr, fajr, deux fêtes, éclipses, istisqāʾ) montre que même dans la dette, certains rites restent réservés. Et le groupe reste permis « si leurs prières concordent » — la communauté n’exclut pas le débiteur."
+        }
+      ],
+      "points": [
+        "Rattrapage obligatoire — la négligence illicite ; cinq jours de charge sans négligence.",
+        "Mode du rattrapage = mode d’origine (résidence/voyage).",
+        "Ordre obligatoire en mémoire ; petit nombre ≤ 4 avant la présente.",
+        "Nawāfil interdits au débiteur — liste fermée d’exceptions.",
+        "Oubli du nombre → un nombre sans doute."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "Dhimma",
+          "translit": "dhimma",
+          "fr": "la capacité à ce que des obligations s’établissent à sa charge"
+        },
+        {
+          "ar": "Ḥaḍariyya",
+          "translit": "ḥaḍariyya",
+          "fr": "prière de résidence"
+        },
+        {
+          "ar": "Safariyya",
+          "translit": "safariyya",
+          "fr": "prière de voyage"
+        },
+        {
+          "ar": "Khusūf",
+          "translit": "khusūf",
+          "fr": "la perte de la lumière du soleil ou de la lune, totale ou partielle"
+        },
+        {
+          "ar": "Istisqāʾ",
+          "translit": "istisqāʾ",
+          "fr": "la requête de l’arrosage (la pluie)"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le matn d’al-Akhḍarī et l’exégèse du manuel (école mālikite) font foi."
+    },
+    "11396": {
+      "auteur": "IA-3, vague W117 (14/12/2026)",
+      "resume": "Leçon 17 : la prosternation de distraction — sunna. Retranchement → deux prosternations AVANT la salutation, avec attestation supplémentaire ; ajout → deux APRÈS, suivies d’une attestation et d’une nouvelle salutation ; retranché et ajouté → avant. Prosternation antérieure oubliée jusqu’au salam : accomplit si proche, annulée si prolongée ou sortie — la prière annulée avec elle si elle reposait sur trois sunan ou plus. Postérieure oubliée → fût-ce après un an. Obligation retranchée → la prosternation n’en tient pas lieu ; mérites → rien. Sunna unique → pas de prosternation, sauf discrétion et sonorité.",
+      "notes": [
+        {
+          "cible": "tamhid",
+          "note": "Le hadith fondateur cité par le manuel (Muslim) : le Prophète ﷺ pria cinq rakʿa et dit : « Je ne suis qu’un homme comme vous : j’oublie comme vous oubliez » — puis se prosterna. La leçon enseigne l’humanité du Prophète ﷺ et la porte de réparation ouverte à tout prieur."
+        },
+        {
+          "cible": "Pour le retranchement : deux prosternations avant la salutation",
+          "note": "L’architecture de la réparation, à tabuler en classe : retranchement → AVANT la salutation (après les deux attestations, plus une attestation) ; ajout → APRÈS (attestation et salutation nouvelles) ; les deux réunis → avant. Une symétrie simple au-dessus d’une casuistique fine."
+        },
+        {
+          "cible": "la prière est annulée avec elle si elle reposait sur trois sunan ou plus",
+          "note": "Le seuil qui donne leur poids juridique aux sunan : prosternation antérieure oubliée et prolongée → annulée, et la prière tombe AVEC elle si trois sunan ou plus reposaient dessus. Inversement la sunna unique n’entraîne rien — « hormis la discrétion et la sonorité » : discret dans une prière sonore → avant ; sonore dans une discrète → après. La hiérarchie sunan/obligations/mérites devient opérationnelle."
+        },
+        {
+          "cible": "la prosternation n’en tient pas lieu",
+          "note": "La proportionnalité de la réparation : l’obligation retranchée ne se répare PAS par la prosternation (la prière se refait) ; les mérites retranchés n’entraînent rien ; la postérieure oubliée s’accomplit « fût-ce après un an ». À chaque degré sa réponse."
+        }
+      ],
+      "points": [
+        "Prosternation de distraction : une sunna.",
+        "Retranchement → avant ; ajout → après ; les deux → avant.",
+        "Antérieure oubliée : proche → faire ; prolongée → annulée (seuil trois sunan).",
+        "Postérieure oubliée → fût-ce après un an.",
+        "Obligation → refaire ; mérite → rien ; sunna unique → rien (sauf voix)."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "Sahw",
+          "translit": "sahw",
+          "fr": "la distraction, l’inadvertance"
+        },
+        {
+          "ar": "",
+          "translit": "",
+          "fr": "« n’en tient pas lieu » : la prosternation ne suffit pas au retranchement d’une obligation"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le matn d’al-Akhḍarī et l’exégèse du manuel (école mālikite) font foi."
+    },
+    "11397": {
+      "auteur": "IA-3, vague W117 (14/12/2026)",
+      "resume": "Leçon 18 : la prosternation postérieure (suite) — parler par distraction, saluer au terme de deux rakʿa, ajouter une rakʿa ou deux → deux prosternations après la salutation ; ajouter l’équivalent de la prière → annulation. Le doute : « le doute quant au retranchement vaut sa certitude » — celui qui doute d’une rakʿa ou d’une prosternation l’accomplit et se prosterne après ; doute de la salutation → saluer si proche, sans prosternation ; prolongé → nulle. L’obsédé du doute (muwaswis) délaisse l’obsession et se prosterne après la salutation.",
+      "notes": [
+        {
+          "cible": "tamhid",
+          "note": "Le cadre spirituel : la prosternation répare « l’imperfection du doute, de l’obsession et de la distraction » — « pour déconcerter Satan, l’obsesseur égareur de l’esprit hors de la présence dans la prière ». La règle technique est une arme spirituelle."
+        },
+        {
+          "cible": "le doute quant au retranchement vaut sa certitude",
+          "note": "LE principe du doute en prière : ce dont on doute se fait — rakʿa ou prosternation douteuse → accomplir, puis prosterner après. La même logique que le « nombre tel qu’aucun doute ne subsiste » de la leçon 16. Et l’exception humanitaire : le muwaswis (glossaire — avec fatha du second wāw) fait l’inverse : il délaisse l’obsession, n’accomplit pas, et se prosterne — la Loi désarme l’obsession au lieu de la alimenter."
+        },
+        {
+          "cible": "celui qui a ajouté dans la prière l’équivalent de celle-ci l’annule",
+          "note": "Le seuil d’annulation de l’ajout : une rakʿa ou deux → prosternation après ; l’équivalent de la prière entière → annulation. L’analyse précise pour la parole : distraction → valable ; parole multipliée ou délibérée → annulée. Intention et mesure dessinent la frontière."
+        }
+      ],
+      "points": [
+        "Trois causes de prosternation postérieure : parole, salut à deux rakʿa, ajout.",
+        "Ajout équivalent à la prière → annulation.",
+        "Doute → ce dont on doute se fait ; doute de salutation → saluer si proche.",
+        "Muwaswis → délaisse l’obsession, prosternation après."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "Chakk",
+          "translit": "chakk",
+          "fr": "le doute : l’hésitation entre deux termes égaux"
+        },
+        {
+          "ar": "Muwaswis",
+          "translit": "muwaswis",
+          "fr": "avec fatha du second wāw : l’atteint de l’obsession du doute"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le matn d’al-Akhḍarī et l’exégèse du manuel (école mālikite) font foi."
+    },
+    "11401": {
+      "auteur": "IA-3, vague W117 (14/12/2026)",
+      "resume": "Leçon 19 : ce qui n’exige pas de prosternation — qunūt récité avec sonorité → rien (le délibéré est blâmable) ; sourate ajoutée aux deux dernières rakʿa → rien ; prière sur le Prophète ﷺ en l’entendant nommer → rien, distrait ou délibérant ; deux sourates en une rakʿa, passage d’une sourate à l’autre, inclinaison avant achèvement, signe de la main ou de la tête → rien ; Fātiḥa répétée par distraction → prosternation après ; délibérée → annulation. Discrétion/sonorité : souvenance après la courbure → pas de retour ; avant l’inclinaison → recommencer — sourate seule sans prosternation, Fātiḥa avec prosternation après.",
+      "notes": [
+        {
+          "cible": "tamhid",
+          "note": "L’oubli fait partie « des dispositions dont Dieu a doté l’homme » — la leçon classe ce qui se répare et ce qui ne demande aucune réparation : « prendre conscience de la facilité et de la tolérance de l’islam, qui lève la faute et la gêne de celui qui est distrait »."
+        },
+        {
+          "cible": "et prie sur lui n’a rien à faire",
+          "note": "La spontanéité honorée : entendre nommer le Prophète ﷺ en prière et prier sur lui « n’a rien à faire, quʾil fût distrait ou délibérant, debout ou assis ». La Loi ne sanctionne pas l’amour du Prophète ﷺ qui jaillit même dans la prière — le seul ajout délibéré  Innocent."
+        },
+        {
+          "cible": "il se prosterne pour l’omission de la sonorité avant la salutation, et pour l’omission de la discrétion après",
+          "note": "La table finale de la voix, à lire comme une grille : rang (Fātiḥa / sourate seule) × moment (avant / après l’inclinaison) × défaut (sonore / discret). La souvenance après s’être courbé → pas de retour ; avant → recommencer. La casuistique est fine mais parfaitement ordonnée — le complément direct des leçons 17-18."
+        }
+      ],
+      "points": [
+        "Rien pour : qunūt sonore (délibéré blâmable), sourate en plus, prière sur ﷺ.",
+        "Rien pour : deux sourates, changement de sourate, signes de la main ou de la tête.",
+        "Fātiḥa répétée : distraction → après ; délibérée → annulation.",
+        "Souvenance après la courbure → pas de retour.",
+        "La grille voix × rang × moment."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "Qunūt",
+          "translit": "qunūt",
+          "fr": "l’invocation de la dernière rakʿa de l’aube, après la sourate"
+        },
+        {
+          "ar": "Jahr",
+          "translit": "jahr",
+          "fr": "élever la voix"
+        },
+        {
+          "ar": "Sirr",
+          "translit": "sirr",
+          "fr": "de sarrahu bi-l-ḥadīth : lui parler à l’oreille — la discrétion"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le matn d’al-Akhḍarī et l’exégèse du manuel (école mālikite) font foi."
+    },
+    "11402": {
+      "auteur": "IA-3, vague W117 (14/12/2026)",
+      "resume": "Leçon 20 : ce qui est proscrit — le rire annule la prière, distrait ou délibérant : « ne rit dans sa prière qu’un étourdi badin ». Le sourire n’oblige à rien ; les pleurs du recueilli sont pardonnés ; l’écoute brève d’un parleur → rien. Levé de deux rakʿa avant la première assise : souvenance avant de quitter le sol (mains et genoux) → revenir s’asseoir sans prosternation ; sol quitté → poursuivre et prosterner avant ; retour après s’être tenu debout → prière valable et prosternation après.",
+      "notes": [
+        {
+          "cible": "tamhid",
+          "note": "La prière n’est « que des mouvements à accomplir ou des paroles à prononcer » pour ceux qui la réduisent — elle est « un lien entre le serviteur et son Seigneur », et rien n’y interfère de ce qui trouble « la pureté de sa limpidité ». Le rire est le cas d’école de cette exigence."
+        },
+        {
+          "cible": "ne rit dans sa prière qu’un étourdi badin",
+          "note": "La gradation émotionnelle du matn : le rire — dents avec son, qahqaha — annule, avec ce verdict moral du matn ; le sourire — dents sans son — n’oblige à rien ; les pleurs du recueilli sont PARDONNÉS. Et le portrait opposé au rieur : le croyant qui détache son cœur du monde « jusqu’à rendre présent en son cœur la majesté », que « son cœur frémisse » — « telle est la prière des pieux »."
+        },
+        {
+          "cible": "s’il s’en souvient avant de quitter le sol avec ses mains et ses genoux",
+          "note": "La règle du sol, définie physiquement : le point de non-retour est le décollage des mains et des genoux — avant → revenir s’asseoir SANS prosternation ; après → poursuivre et prosterner avant la salutation ; retour fait après s’être tenu debout → prière valable et prosternation après. La continuité de l’acte est protégée sans humilier l’oubli."
+        }
+      ],
+      "points": [
+        "Rire → annulation ; « qu’un étourdi badin ».",
+        "Sourire → rien ; pleurs du recueilli → pardonnés.",
+        "Écoute brève d’un parleur → rien.",
+        "Le sol comme point de non-retour (mains et genoux).",
+        "Retour après debout → valable + prosternation après."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "Rire",
+          "translit": "",
+          "fr": "les dents avec un son — aussi qahqaha, le rire aux éclats"
+        },
+        {
+          "ar": "Sourire",
+          "translit": "",
+          "fr": "l’apparition des dents sans son"
+        },
+        {
+          "ar": "Tarhab",
+          "translit": "tarhab",
+          "fr": "de rahiba yarhabu : craindre"
+        },
+        {
+          "ar": "Tamādā",
+          "translit": "tamādā",
+          "fr": "« il poursuit » : persévérer en quelque chose"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le matn d’al-Akhḍarī et l’exégèse du manuel (école mālikite) font foi."
+    },
+    "11403": {
+      "auteur": "IA-3, vague W117 (14/12/2026)",
+      "resume": "Leçon 21 : ce qui est proscrit (suite) — souffler par distraction → prosternation après, délibérément → nulle ; l’éternuant en prière ne loue pas Dieu, ne répond pas, ne souhaite rien — s’il a loué, rien ne lui incombe ; bâiller → main sur la bouche, salive dans le vêtement sans lettres ; regard détourné par distraction → rien, délibéré → blâmable, dos à la qibla → interrompre ; soie ou or, vol, regard interdit → « il désobéit, mais sa prière est valable ». Erreur sur un mot non coranique → prosternation après ; mot coranique → rien, sauf prononciation changée ou sens corrompu. Somnolé → rien ; sommeil profond → refaire prière et ablutions.",
+      "notes": [
+        {
+          "cible": "tamhid",
+          "note": "Deux sources de maladresse explorées : les gestes du quotidien qui s’invitent en prière, et les sunan de la vie ordinaire — « souhaiter la miséricorde à l’éternuant (tashmīt) » — qu’on croit devoir tenir en prière. La leçon enseigne le YUSR : la souplesse qui distingue les lieux de la vie."
+        },
+        {
+          "cible": "ne s’occupe pas d’en louer Dieu",
+          "note": "L’éternuement entièrement suspendu : ni louange, ni tashmīt, ni réponse — la prière ferme même les bonnes paroles hors de leur lieu ; mais « s’il a néanmoins loué Dieu, rien ne lui incombe ». Le bâilleur, lui, couvre sa bouche de la main et rejette sa salive « dans son vêtement, sans proférer de lettres »."
+        },
+        {
+          "cible": "il désobéit, mais sa prière est valable",
+          "note": "La règle la plus formatrice de la leçon : prié vêtu de soie ou d’or, ayant dérobé ou porté un regard interdit — il désobéit, ET sa prière est valable. La validité juridique et la moralité de l’acte sont séparées : la faute demeure, la prière n’annule pas l’injustice. À ne pas confondre avec « la prière efface la faute » — le matn ne dit pas cela."
+        },
+        {
+          "cible": "si son sommeil a été profond, il refait la prière et les ablutions",
+          "note": "Le seuil du sommeil, repris du lexique de la leçon 23 : la somnolence (naʾasa) n’exige rien ; le sommeil profond — celui qui annule les ablutions — impose de refaire prière ET ablutions. La même précision sur la récitation : erreur sur mot non coranique → prosternation après ; mot coranique → rien, sauf prononciation changée ou sens corrompu."
+        }
+      ],
+      "points": [
+        "Souffler : distraction → après ; délibéré → nulle.",
+        "Éternuement en prière → silence complet ; loué quand même → rien.",
+        "Regard : distraction → rien ; délibéré → blâmable ; dos à la qibla → interrompre.",
+        "Soie, or, vol, regard interdit → désobéissance MAIS prière valable.",
+        "Somnolence → rien ; sommeil profond → refaire les deux."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "Sadda fāhu",
+          "translit": "",
+          "fr": "« il appliqua sa main sur sa bouche »"
+        },
+        {
+          "ar": "Tashmīt",
+          "translit": "tashmīt",
+          "fr": "dire à l’éternuant « Que Dieu te fasse miséricorde »"
+        },
+        {
+          "ar": "Tasāwub",
+          "translit": "tasāwub",
+          "fr": "bâillement : ouverture de la bouche sans intention, le sommeil qui gagne"
+        },
+        {
+          "ar": "Nafth",
+          "translit": "nafth",
+          "fr": "rejeter la salive hors de la bouche"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le matn d’al-Akhḍarī et l’exégèse du manuel (école mālikite) font foi."
+    },
+    "11404": {
+      "auteur": "IA-3, vague W117 (14/12/2026)",
+      "resume": "Leçon 22 : ce qui est toléré — le gémissement du malade et le raclement de gorge par nécessité sont tolérés (pour se faire comprendre : répréhensible sans annuler) ; répondre « Gloire à Dieu » à qui appelle → blâmable mais valable. Arrêt en récitation sans souffle → délaisser le verset et continuer, sinon s’incliner ; pas regarder un muṣḥaf — sauf la Fātiḥa, à achever impérativement (un verset délaissé → prosternation avant ; davantage → nulle). Souffler le verset à autre que l’imām → annule ; à l’imām → s’il attend le souffle ou risque de corrompre le sens. Pensée égarée brièvement → récompense diminuée sans annulation. Passant repoussé, prosternation sur le côté du front ou les replis du turban, vomissement → rien ne lui incombe.",
+      "notes": [
+        {
+          "cible": "tamhid",
+          "note": "La contrainte entre dans la prière avec l’homme : « celui qui prie peut se trouver contraint d’accomplir ce qui compte, en soi, comme étranger aux actes de la prière ». La leçon mesure ce qui reste toléré — l’indulgence (objective 3 : « la souplesse quʾil témoigne aux gens »)."
+        },
+        {
+          "cible": "sauf s’il en est à la Fātiḥa",
+          "note": "L’exception qui révèle la hiérarchie : ne pas regarder le muṣḥaf placé devant soi — « sauf s’il en est à la Fātiḥa, quʾil faut impérativement achever ». Un verset délaissé → prosternation avant ; davantage → nulle : la Fātiḥa est un pilier, la sourate qui suit une sunna."
+        },
+        {
+          "cible": "sauf si celui-ci en attend le souffle",
+          "note": "Le talqīn codifié par le rang : souffler le verset à un autre que l’imām annule SA prière ; à l’imām, seulement s’il en attend le souffle ou « s’il est sur le point de corrompre le sens ». On ne secourt pas par esprit de concours : on protège le texte."
+        },
+        {
+          "cible": "voit la récompense de sa prière diminuer sans qu’elle soit annulée",
+          "note": "La gradation spirituelle : la pensée égarée brièvement vers le monde → récompense diminuée, prière intacte — le pendant juridique du blâmable de la leçon 14. Et la tolérance des corps : passant repoussé, prosternation sur le côté du front ou « un ou deux replis de son turban », vomissement et reflux — « rien ne lui incombe »."
+        }
+      ],
+      "points": [
+        "Gémissement et raclement tolérés ; se faire comprendre → répréhensible.",
+        "« Gloire à Dieu » en réponse → blâmable, prière valable.",
+        "Arrêt en récitation → délaisser, continuer, sinon s’incliner.",
+        "Muṣḥaf interdit — sauf la Fātiḥa impérative.",
+        "Talqīn : à l’imām seulement, s’il l’attend ou pour le sens."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "Anīn",
+          "translit": "anīn",
+          "fr": "gémissement : le son de la douleur ou de la maladie"
+        },
+        {
+          "ar": "Tanāḥnuḥ",
+          "translit": "tanāḥnuḥ",
+          "fr": "raclement : le son qui se répercute dans la poitrine"
+        },
+        {
+          "ar": "Fataḥa ʿalayhi",
+          "translit": "",
+          "fr": "« lui ouvrir » : transmettre ce qui lui a échappé du Coran"
+        },
+        {
+          "ar": "Shiqq al-jabha",
+          "translit": "",
+          "fr": "le côté du front"
+        },
+        {
+          "ar": "Qals",
+          "translit": "qals",
+          "fr": "ce qui monte du ventre à la bouche — le reflux"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le matn d’al-Akhḍarī et l’exégèse du manuel (école mālikite) font foi."
+    },
+    "11405": {
+      "auteur": "IA-3, vague W117 (14/12/2026)",
+      "resume": "Leçon 23 : l’oubli du maʾmūm — il est porté par l’imām, « sauf s’il porte sur une diminution d’un pilier obligatoire ». Oubli, somnolence ou être serré empêché de l’inclinaison hors première rakʿa : espère rejoindre avant le relèvement de la seconde prosternation → s’incliner et rejoindre ; sinon délaisser, suivre, refaire une rakʿa après la salutation de l’imām — refaite → pas de prosternation, sauf doute sur l’inclinaison ou les prosternations. Scorpion ou serpent tué → rien, sauf geste prolongé ou dos tourné → interrompre. Doute witr/seconde du shafʿ → compter la seconde du shafʿ, prosterner après, puis witr ; parole entre les deux → rien (délibérée → blâmable, rien).",
+      "notes": [
+        {
+          "cible": "tamhid",
+          "note": "Après les règles de l’imām, celles du fidèle dirigé — avec l’objectif de « méditer la faveur de Dieu envers Ses serviteurs et Son écartement du mal loin d’eux » : le scorpion et le serpent y apportent la prétexte du cas."
+        },
+        {
+          "cible": "sauf s’il porte sur une diminution",
+          "note": "La répartition des responsabilités : l’oubli du maʾmūm est porté par l’imām — l’essentiel SAUF le pilier obligatoire (farīḍa), dont chacun reste comptable. Le rang n’absorbe pas tout."
+        },
+        {
+          "cible": "avant quʾil ne se relève de la seconde prosternation",
+          "note": "La règle du rattrapage interne, gouvernée par l’espérance : rejoindre l’imām avant le relèvement de la seconde prosternation → s’incliner et suivre ; sinon délaisser le rukūʾ, suivre, et refaire une rakʿa après la salutation. La rakʿa refaite est réparée sans prosternation — « sauf s’il doutait de l’inclinaison ou des prosternations »."
+        },
+        {
+          "cible": "Celui qu’un scorpion ou un serpent a atteint et qui l’a tué",
+          "note": "L’écartement du mal sans briser la prière : tuer → rien ne lui incombe ; geste prolongé ou dos tourné à la qibla → interrompre. Et le doute witr/shafʿ réglé par précaution : compter la seconde du shafʿ, prosterner après la salutation, puis accomplir le witr — la parole entre les deux → rien, délibérée → blâmable mais rien."
+        }
+      ],
+      "points": [
+        "L’oubli du maʾmūm porté par l’imām — sauf la farīḍa.",
+        "Rejoindre avant le relèvement → s’incliner ; sinon délaisser + refaire une rakʿa.",
+        "Rakʿa refaite → sans prosternation, sauf doute.",
+        "Scorpion/serpent → rien ; prolongé ou dos tourné → interrompre.",
+        "Doute witr/shafʿ → seconde du shafʿ, puis witr."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "Na’asa",
+          "translit": "na’asa",
+          "fr": "somnoler : le relâchement qui approche du sommeil"
+        },
+        {
+          "ar": "Zūḥima",
+          "translit": "zūḥima",
+          "fr": "être à l’étroit : serré au point de manquer un pilier"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le matn d’al-Akhḍarī et l’exégèse du manuel (école mālikite) font foi."
+    },
+    "11406": {
+      "auteur": "IA-3, vague W117 (14/12/2026)",
+      "resume": "Leçon 24 : le masbūq — rejoint l’imām avec moins d’une rakʿa → il ne se prosterne pas avec lui, ni antérieurement ni postérieurement (s’il s’y joint, sa prière est nulle). Rakʿa complète ou davantage → il suit pour l’antérieure, diffère la postérieure jusqu’à achever sa prière, puis se prosterne après sa salutation — avec l’imām délibérément → nulle ; par distraction → après la salutation. Oubli après la salutation de l’imām → il en est « comme celui qui prie seul » ; une postérieure du fait de l’imām et une antérieure de son fait → l’antérieure lui suffit.",
+      "notes": [
+        {
+          "cible": "tamhid",
+          "note": "Le portrait du masbūq : « le croyant véridique est avide du bien » — mais l’occupation l’a privé du début. L’islam institue la réparation « afin que leur peine ne soit pas perdue en pure perte » : le fiqh protège la volonté d’adorer, pas seulement l’acte."
+        },
+        {
+          "cible": "il ne se prosterne pas avec lui",
+          "note": "Le seuil de la rakʿa gouverne la participation : moins d’une rakʿa → aucune prosternation avec l’imām — s’y joindre annule la prière ; une rakʿa complète ou plus → suivre pour l’antérieure, différer la postérieure jusqu’après sa propre salutation. La participation au sahw est graduée comme la participation à la prière."
+        },
+        {
+          "cible": "il en est comme celui qui prie seul",
+          "note": "La sortie du rang : l’oubli survenu APRÈS la salutation de l’imām retourne le masbūq au régime du prieur seul — le rang s’achève avec la prière commune. Et la clause de commodité : une postérieure héritée de l’imām + une antérieure de son fait → « l’antérieure lui suffit » (ajzāhu — cela l’en dispense)."
+        }
+      ],
+      "points": [
+        "Moins d’une rakʿa → pas de prosternations (jointes → nulle).",
+        "Une rakʿa ou plus → antérieure avec l’imām, postérieure après.",
+        "Avec l’imām : délibérée → nulle ; distraction → après.",
+        "Oubli après la salutation → régime du prieur seul.",
+        "Cumul → l’antérieure suffit."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "Masbūq",
+          "translit": "masbūq",
+          "fr": "celui que l’imām a devancé, d’une rakʿa ou davantage"
+        },
+        {
+          "ar": "Ajzāhu",
+          "translit": "ajzāhu",
+          "fr": "« cela lui a suffi » : l’en dispense"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le matn d’al-Akhḍarī et l’exégèse du manuel (école mālikite) font foi."
+    },
+    "11407": {
+      "auteur": "IA-3, vague W117 (14/12/2026)",
+      "resume": "Leçon 25 : la réparation d’un pilier délaissé — rukūʾ oublié, souvenance dans la prosternation → revenir debout (recommandé : reprendre un peu de récitation puis s’incliner), prosternation après la salutation. Prosternation oubliée, souvenance après être relevé → revenir s’asseoir et l’accomplir (déjà assis avant de se lever → ne pas refaire l’assise) ; les deux oubliées → s’abattre sans s’asseoir. Souvenance après l’inclinaison de la rakʿa suivante → poursuivre : annuler la rakʿa de l’oubli, en ajouter une à sa place en bâtissant sur ce qui reste ; prosternation avant la salutation si des deux premières souvenue après la troisième, sinon après. Saluer en doutant de l’achèvement → prière nulle.",
+      "notes": [
+        {
+          "cible": "tamhid",
+          "note": "Le fil conducteur, posé d’emblée : la prosternation de l’oubli répare les défauts, mais « il demeure des actes qui, s’ils sont délaissés, ne se réparent pas par la prosternation » — les piliers (rukn) se RÉCUPÈRENT. La leçon enseigne le comment."
+        },
+        {
+          "cible": "s’en souvient dans la prosternation revient debout",
+          "note": "La récupération physique, acte par acte : l’inclinaison oubliée → revenir debout — recommandé de reprendre « un peu de la récitation, puis de s’incliner » ; la prosternation oubliée → revenir s’asseoir et l’accomplir (déjà assis avant de se lever → pas de refaire l’assise) ; les deux → s’abattre « sans s’asseoir » (kharra sājidan). Le corps reprend l’ordre rompu ; la prosternation suit toujours après la salutation."
+        },
+        {
+          "cible": "il annule la rakʿa de l’oubli et ajoute une rakʿa à sa place en bâtissant sur ce qui reste",
+          "note": "Le seuil du retour : souvenance après l’inclinaison de la rakʿa suivante → on ne revient PLUS : la rakʿa de l’oubli est annulée, une rakʿa est ajoutée à sa place, et l’on bâtit sur ce qui reste. La prosternation est avant la salutation si la rakʿa était des deux premières souvenue après la troisième — sinon après : « car la sourate et la position assise ne sont pas perdues ». Et la clôture : saluer en doutant de l’achèvement → prière nulle — cohérente avec le traitement du doute de la leçon 18."
+        }
+      ],
+      "points": [
+        "Les piliers se récupèrent — la prosternation ne les remplace pas.",
+        "Rukūʾ → revenir debout (+ récitation)  ; prosternation → s’asseoir.",
+        "Les deux → s’abattre sans s’asseoir ; prosternation après.",
+        "Seuil : après l’inclinaison suivante → annuler, ajouter, bâtir.",
+        "Salam en doute de l’achèvement → nulle."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "Kharra sājidan",
+          "translit": "",
+          "fr": "« il s’abattit prosterné » : se jeter face contre terre"
+        },
+        {
+          "ar": "Tamādā ʿalā al-shayʾ",
+          "translit": "",
+          "fr": "persévérer en quelque chose"
+        },
+        {
+          "ar": "ʾAqada al-rakʿa",
+          "translit": "",
+          "fr": "« achever la rakʿa » : se relever de son inclinaison"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le matn d’al-Akhḍarī et l’exégèse du manuel (école mālikite) font foi."
+    },
+    "11408": {
+      "auteur": "IA-3, vague W117 (14/12/2026)",
+      "resume": "Leçon 26 : l’oubli dans le rattrapage et la surérogatoire — le rattrapage se répare « comme l’oubli dans la prière accomplie en son temps » ; la surérogatoire comme l’obligatoire, SAUF en six questions : la Fātiḥa, la sourate, la voix basse et haute, l’addition d’une rakʿa, l’oubli prolongé de piliers. Fātiḥa oubliée en surérogatoire, souvenue après l’inclinaison → poursuivre + prosternation AVANT (l’obligatoire : annuler, ajouter, poursuivre) ; sourate ou voix → poursuite sans prosternation. Troisième rakʿa levée : avant l’achèvement de l’inclinaison → revenir + après ; achevée → poursuivre, ajouter la quatrième, avant. Pilier prolongé après le salam → pas de refait. Interruption ou rakʿa délaissées délibérément → refait toujours ; soupir sans lettres → rien.",
+      "notes": [
+        {
+          "cible": "tamhid",
+          "note": "La distinction posée par le tamhid : les règles de l’oubli varient « entre le rattrapage et l’accomplissement en son temps, et entre la prière obligatoire et la surérogatoire » — objectif final : observer la prière EN SON TEMPS, « l’accomplir, non la rattraper »."
+        },
+        {
+          "cible": "et l’oubli dans la surérogatoire est comme l’oubli dans l’obligatoire, sauf en six questions",
+          "note": "La règle générale et ses six exceptions, énumérées d’un trait : Fātiḥa, sourate, récitation basse/haute, addition d’une rakʿa, oubli prolongé de piliers. Le meilleur moment de la leçon : un tableau comparatif obligatoire/surérogatoire — chaque exception montre la surérogatoire traitée avec plus de souplesse."
+        },
+        {
+          "cible": "poursuit sa prière et se prosterne avant la salutation",
+          "note": "L’exemple-école : la Fātiḥa oubliée dans la surérogatoire → poursuivre et prosterner AVANT — « au contraire de l’obligatoire, où il annule cette rakʿa, en ajoute une autre et poursuit ». Même logique pour la troisième rakʿa levée : achevée → poursuivre et ajouter la quatrième. Et la clause du prolongé : pilier oublié après le salam → « il n’a pas à la refaire » — l’obligatoire, elle, se refait toujours."
+        },
+        {
+          "cible": "Celui qui a soupiré dans sa prière n’a rien à faire",
+          "note": "Le critère de la parole tranche tout : le soupir (tanahhada — laisser échapper son souffle sous la douleur) ne demande rien « sauf s’il a proféré des lettres » — le même seuil que la parole de la leçon 18. Et la règle sans exception : interruption ou rakʿa/prosternation délaissées DELIBÉRÉMENT → « la refait toujours » — la délibération enlève l’excuse."
+        }
+      ],
+      "points": [
+        "Rattrapage = temps ; surérogatoire = obligatoire sauf six questions.",
+        "Fātiḥa en surérogatoire → avant (l’obligatoire → annuler et ajouter).",
+        "Sourate et voix oubliées → poursuite sans prosternation.",
+        "Troisième rakʿa : avant l’achèvement → revenir ; achevée → poursuivre.",
+        "Soupir → rien sans lettres ; délibéré → refait toujours."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "Abadan",
+          "translit": "abadan",
+          "fr": "toujours, à jamais"
+        },
+        {
+          "ar": "Tanahhada",
+          "translit": "tanahhada",
+          "fr": "soupirer : laisser échapper son souffle, sous la douleur ou la tristesse"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le matn d’al-Akhḍarī et l’exégèse du manuel (école mālikite) font foi."
+    },
+    "11410": {
+      "auteur": "IA-3, vague W117 (14/12/2026)",
+      "resume": "Leçon 28 : le maʾmūm derrière l’imām oubliieux (suite) — troisième prosternation ajoutée → lui dire le tasbīh et ne pas se prosterner avec lui ; cinquième rakʿa levée → suivre celui qui a la certitude du motif ou doute, s’asseoir celui qui a certitude de l’addition ; le premier assis et le second levé → nulle. Imām saluant avant l’achèvement → le tasbīh des suiveurs ; s’il les croit → il achève et se prosterne après ; s’il doute → deux témoins loyaux, la parole leur est permise ; certitude → il agit selon elle — sauf gens nombreux derrière lui : « il abandonne sa certitude et revient à eux ».",
+      "notes": [
+        {
+          "cible": "tamhid",
+          "note": "Le suivi de l’imām « compte parmi les piliers de la prière » — mais l’imām lui-même peut être pris par l’oubli, par addition ou par omission. La leçon règle la conduite du groupe derrière un imām défaillant."
+        },
+        {
+          "cible": "dis-lui le tasbīh et ne te prosterne pas avec lui",
+          "note": "Le tact de la Loi : corriger l’imām par le tasbīh — la glorification comme signal, pas comme cri — et ne PAS suivre l’addition certaine ; se prosterner avec lui rend la prière nulle (l’écho direct du masbūq de la leçon 24). Le rappel répare sans humilier."
+        },
+        {
+          "cible": "que le suive celui qui a la certitude de son motif, ou qui en doute",
+          "note": "La certitude et le doute ordonnent la conduite du rang : cinquième rakʿa levée → suit celui qui a la certitude du motif OU doute ; s’assoit celui qui a la certitude de l’addition ; le premier assis pendant que le second se lève → sa prière est nulle. Le miroir exact de « le doute quant au retranchement vaut sa certitude » de la leçon 18."
+        },
+        {
+          "cible": "il abandonne alors sa certitude et revient à eux",
+          "note": "La leçon sociale de la fin : l’imām salué trop tôt — croit ses suiveurs → il achève et se prosterne après ; doute → deux témoins loyaux (ʿadlayn, duel de ʿadl — glossaire) ; certitude → il suit son avis — SAUF si les gens sont nombreux derrière lui : « il abandonne sa certitude et revient à eux ». La certitude individuelle cède au consensus du groupe — le fiqh mālikite règle aussi la vie communautaire."
+        }
+      ],
+      "points": [
+        "Troisième prosternation → tasbīh, ne pas suivre.",
+        "Cinquième rakʿa → suivre selon motif et doute ; l’écart assis/levé → nulle.",
+        "Salam anticipé → tasbīh des suiveurs.",
+        "Doute de l’imām → deux témoins loyaux.",
+        "Foule nombreuse → la certitude cède au groupe."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "Tayaqqana",
+          "translit": "tayaqqana",
+          "fr": "acquérir la certitude, savoir à coup sûr"
+        },
+        {
+          "ar": "ʿadlayn",
+          "translit": "ʿadlayn",
+          "fr": "duel de ʿadl : qui évite les péchés majeurs et se garde des mineurs"
+        },
+        {
+          "ar": "Kamāl",
+          "translit": "kamāl",
+          "fr": "l’achèvement de la prière, son accomplissement complet"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le matn d’al-Akhḍarī et l’exégèse du manuel (école mālikite) font foi."
+    },
+    "11409": {
+      "auteur": "IA-3, vague W117 (14/12/2026)",
+      "resume": "Leçon 27 : le maʾmūm derrière l’imām oubliieux — quand l’imām oublie par omission ou par addition, le maʾmūm lui dit le tasbīh. Imām levé de deux rakʿa → tasbīh ; s’il a quitté le sol → le suivre ; s’il s’est assis dans la troisième → se lever, ne pas s’asseoir avec lui. Prosterné d’une seule prosternation en délaissant la seconde → tasbīh et ne pas se lever avec lui — sauf crainte qu’il achève son inclinaison → le suivre, puis ne plus s’asseoir avec lui (ni deuxième ni quatrième) ; à son salam, ajouter une rakʿa en remplacement de l’annulée, en bâtissant, et prosterner avant la salutation. En groupe → désigner l’un de vous qui achèvera la prière avec vous.",
+      "notes": [
+        {
+          "cible": "tamhid",
+          "note": "Les règles de l’oubli « comptent au nombre des choses nécessaires à la validité de la prière » — car elles aboutissent à « la réparation de la prière dans laquelle un défaut s’est glissé ». L’oubli survient aussi à l’imām : la question devient  — faut-il le suivre ?"
+        },
+        {
+          "cible": "lui dit le tasbīh",
+          "note": "Le tasbīh (sabbaba — dire « Subḥāna-llāh » à l’imām, glossaire) est le rappel unique, muet et respectueux, pour les DEUX défauts : omission et addition. L’analyse précise la suite : l’imām « achève alors sa prière et se prosterne selon quʾil s’agit d’une addition ou d’une omission » — le rappel ne casse rien, il répare."
+        },
+        {
+          "cible": "s’il a quitté le sol, suis-le",
+          "note": "La règle du sol, identique à celle de la leçon 20 — avec sa raison profonde, dite par l’analyse : « on ne revient pas d’un obligatoire vers une sunna ». Debout (l’obligatoire suit le rang) → le maʾmūm suit ; l’imām assis dans la troisième → le maʾmūm SE LEVE et ne s’assoit pas avec lui — le rang s’ouvre à son tour."
+        },
+        {
+          "cible": "sauf si tu crains quʾil n’achève son inclinaison",
+          "note": "La nuance du suivi, arbitrée par l’anticipation : prosternation unique → tasbīh SANS se lever avec lui — « sauf si tu crains quʾil n’achève son inclinaison » : le suivre alors, puis ne plus s’asseoir avec lui ni dans la deuxième ni dans la quatrième ; à son salam : ajouter une rakʿa en remplacement de celle qu’on a annulée, « en bâtissant », et prosterner AVANT la salutation. La continuité du rang l’emporte sur la prosternation des règles."
+        },
+        {
+          "cible": "de désigner l’un de vous qui achèvera la prière avec vous",
+          "note": "La clause de groupe qui ferme la leçon : face à un imām qui a perdu le fil, « le meilleur pour vous est de désigner l’un de vous qui achèvera la prière avec vous » — un imām de secours élu sur place. La préparation directe de la leçon suivante : la foule nombreuse derrière l’imām salué trop tôt (leçon 28)."
+        }
+      ],
+      "points": [
+        "Tasbīh pour l’omission ET l’addition de l’imām.",
+        "Levé de deux rakʿa → tasbīh ; sol quitté → le suivre (obligatoire > sunna).",
+        "Assis dans la troisième → se lever, ne pas s’asseoir avec lui.",
+        "Prosternation unique → tasbīh ; crainte → suivre, rakʿa ajoutée en bâtissant.",
+        "En groupe → désigner un imām de secours."
+      ],
+      "vocabulaire": [
+        {
+          "ar": "Sabbaba",
+          "translit": "sabbaba",
+          "fr": "dire à l’imām « Subḥāna-llāh » (Gloire à Dieu) — le tasbīh"
+        },
+        {
+          "ar": "ʾAqada",
+          "translit": "ʾaqada",
+          "fr": "achever son inclinaison : s’en relever droit debout"
+        },
+        {
+          "ar": "Alghaytahā",
+          "translit": "",
+          "fr": "« tu l’as annulée » : invalidée et non comptée"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le matn d’al-Akhḍarī et l’exégèse du manuel (école mālikite) font foi."
+    },
+    "11412": {
+      "auteur": "IA-3, tour W135 (15/12/2026)",
+      "resume": "Personnalités citées (aʿlām) — l’index des figures du livre de fiqh de 4ᵉ année primaire, tiré du Mukhtaṣar d’al-Akhḍarī avec son commentaire (la leçon consigne « d’al-Ābī al-Azharī »). La page ouvre par les Compagnons : « 1. Abū Dharr al-Ghifārī : c’est Jundab ibn Junāda ibn Sufyān ibn ʿUbayd, des Banū Ghifār, des Kināna ibn Khuzayma ; il compte parmi les grands Compagnons »   — et se clôt par la notice du commentateur : « l Mukhtaṣar de Khalīl selon l’école de Mālik, imām de la Demeure de la Révélation, Hidāyat al-muta’abbid al-sālik, et le commentaire du Mukhtaṣar du savant al-Akhḍarī ; il vivait encore, dit-on, en 1332 H. »  .",
+      "notes": [
+        {
+          "cible": "du Mukhtaṣar d’ al-Akhḍarī avec le commentaire d’ al-Ābī al-Azharī",
+          "note": "La source du livre consignée   : « livre de fiqh du Mukhtaṣar d’al-Akhḍarī AVEC LE COMMENTAIRE d’al-Ābī al-Azharī »   — le matn est le Mukhtaṣar d’al-Akhḍarī (le petit abrégé mālikite des primaire)    ; l’index rattache aussi le commentateur à la chaîne Khalīl  ."
+        },
+        {
+          "cible": "Abū (أَبُو) Dharr al-Ghifārī : c’est Jundab ibn Junāda",
+          "note": "La première notice   : « 1. ABŪ DHARR AL-GHIFĀRĪ : c’est Jundab ibn Junāda ibn Sufyān ibn ʿUbayd, des Banū Ghifār, des Kināna ibn Khuzayma »   — chaque notice donne lignage, nisba et rang    : l’index enseigne la prosopographie  ."
+        },
+        {
+          "cible": "il vivait encore, dit-on, en 1332 H.",
+          "note": "La clôture — le commentateur   : « [le savant auteur du commentaire du Mukhtaṣar]… IL VIVAIT ENCORE, DIT-ON, EN 1332 H. »   — « dit-on »   : la notice consigne la date comme tradition rapportée, pas comme certaine  . Artéfact OCR : le titre de page rend « aʾ lām (لَام) »   — translittération dégradée du mot aʿlām  ."
+        }
+      ],
+      "points": [
+        "L’index des aʿlām — Compagnons d’abord, savants ensuite.",
+        "Le matn — le Mukhtaṣar d’al-Akhḍarī, 4ᵉ année primaire.",
+        "Le commentateur — rattaché à Khalīl, vivant en 1332 H.",
+        "« Dit-on » — les dates consignées comme traditions."
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    }
+  }
+}

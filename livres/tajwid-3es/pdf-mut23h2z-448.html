@@ -38,6 +38,7 @@
 <style>.bascule-lang{display:flex;gap:8px;margin:18px 0 0}.bascule-lang button{font:inherit;padding:7px 18px;border-radius:99px;border:1px solid var(--ligne-2,#d8cfb4);background:transparent;cursor:pointer}.bascule-lang button.actif{background:var(--olive-f,#5b6a2c);color:#f2ecd9;border-color:var(--olive-f,#5b6a2c)}.contenu-ar{direction:rtl;text-align:right;line-height:1.9;font-size:1.06rem}.contenu-ar ul{padding-right:1.6em;padding-left:0}.contenu-ar h1,.contenu-ar h2,.contenu-ar h3,.contenu-ar h4{text-align:right}</style>
 <script>(function(){var bs=document.querySelectorAll(".bascule-lang button");if(!bs.length)return;var fr=document.querySelector(".lang-fr"),ar=document.querySelector(".lang-ar");bs.forEach(function(b){b.addEventListener("click",function(){bs.forEach(function(x){x.classList.toggle("actif",x===b);x.setAttribute("aria-pressed",x===b?"true":"false")});var a=b.dataset.lang==="ar";fr.hidden=a;ar.hidden=!a;});});})();</script>
 <article class="contenu lang-fr">
+<aside class="essentiel-comm"><span class="puce" aria-hidden="true">✦</span><div class="texte"><strong>L’essentiel</strong><p>Principe de Warsh sur les alif attachées à la yāʾ (bay 147) : il incline « ce celles qui comportent la rāʾ — dans les verbes comme dans les noms ». Exclues d’emblée : les attachées à la wāw, l’alif du double marqueur et l’alif du duel. Critère du commentateur : la yāʾ au duel ou à l’attachement du passé prouve l’origine (ṣafwān / salwān ; « il a suffi / tu as suffi »). Bay 148 : quatre converties (raʾā, tuḥrā, tattarā, ishtarā) et trois d’appoint du féminin (bushrā, tattarā, an-Naṣārā) ; raʾā reçoit « l’imāla en raison d’une inclinaison voisine » (ad-Dānī, ash-Shāṭibī). Deux lieux de désaccord, dont a-raʾaykum : atténuation (voie d’al-Azraz) ou ouverture.</p></div><span class="compte">4 notes</span></aside>
 <h1>L’imāla des mots à yāʾ et de leurs semblables dépourvus de rāʾ</h1>
 <p>Leçon 2 du manuel de tajwīr de la troisième année du cycle secondaire, sur le poème <em>ad-Durar al-lawāmiʿ</em> (numérotation des bays confirmée au croisement ash-Shāmila adh-dhahabiyya 25300, 262 bays).Elle pose le principe de l’inclinaison chez Warsh pour les alif attachées à la yāʾ, ses exemples nominés et ses deux lieux de désaccord.</p>
 <h2>Le principe: ce que Warsh incline parmi les attachées à la yāʾ</h2>
@@ -58,6 +59,82 @@ Du matn (bays 147-149):
 Note de croisement: ash-Shāmila adh-dhahabiyya lit أُرِيكَهُمْ au bay 149; le commentaire vise le mot أَرَأَيْكُمْ — variante consignée.Du commentaire (an-Nujūm aṭ-Ṭawāliʿ, pp. 91-94):
 <blockquote><p>« والخلف عنه في أرأيكم أي الخلاف عن ورش ثابت في أرأيكم فله فيها وجهان: التقليل كسائر ذوات الراء وهو المشهور من طريق الأزرق، والفتح وهو رواية أكثر المصريين... والوجهان في الشاطبية ونص عليهما ابن شريح ورجح التقليل، وقطع الداني في التيسير وابن غلبون، وكل الوجهين مقروء به والمقدم التقليل »</p></blockquote>
 </article>
+<style>
+/* — Bandeau « L'essentiel », notes ancrées (motif Tufte),
+     cartes typées au padding uniforme, fin coulée sans onglet. — */
+.essentiel-comm{display:flex;flex-wrap:wrap;gap:.7rem;align-items:flex-start;
+  background:linear-gradient(135deg,#eef1e4,#fbfaf4);border:1px solid #cdd8b6;
+  border-left:5px solid var(--olive-f,#5b6a2c);border-radius:10px;
+  padding:.85rem 1rem;margin:1rem 0}
+.essentiel-comm .puce{font-size:1.25rem;line-height:1;color:var(--olive-f,#5b6a2c)}
+.essentiel-comm .texte{flex:1 1 24ch;min-width:0}
+.essentiel-comm .texte strong{color:var(--olive-f,#5b6a2c)}
+.essentiel-comm .texte p{margin:.15rem 0;font-size:.97rem}
+.essentiel-comm .compte{font-size:.76rem;font-weight:700;color:var(--olive-f,#5b6a2c);
+  background:#fff;border:1px solid #cdd8b6;border-radius:999px;
+  padding:.15rem .7rem;white-space:nowrap}
+.ancre-comm{white-space:nowrap}
+.ancre-comm>input{position:absolute;opacity:0;pointer-events:none}
+.ancre-comm .num{display:inline-flex;align-items:center;justify-content:center;
+  min-width:1.15em;height:1.15em;margin:0 .15em;border-radius:50%;
+  background:#f7edd4;color:#8a6300;border:1px solid #d8b96a;
+  font-size:.72em;font-weight:800;vertical-align:super;cursor:pointer}
+.ancre-comm>input:checked~.num{background:#8a6300;color:#fff}
+.ancre-comm>input:focus-visible~.num{outline:2px solid #8a6300;outline-offset:2px}
+.ancre-comm .note{display:none;white-space:normal}
+/* Carte de note : même padding sur les quatre côtés, quel que soit le type. */
+.carte-note{display:block;background:#fff;border:1px solid #e3dccb;border-radius:10px;
+  padding:.8rem .95rem;box-shadow:0 1px 3px rgba(60,50,30,.08)}
+.carte-note .type{font-size:.72rem;font-weight:800;letter-spacing:.03em;
+  display:inline-flex;align-items:center;gap:.3rem;padding:.18rem .6rem;
+  border-radius:999px;margin:0 0 .5rem}
+.carte-note .num-note{font-size:.72rem;font-weight:800;color:#9a917f;margin-right:.4rem}
+.t-def{background:#e7ebf3;color:#3f4d6b}
+.t-regle{background:#eef1e4;color:#5b6a2c}
+.t-debat{background:#f7e6dd;color:#9c4523}
+.t-attention{background:#fbeaea;color:#a33333}
+.t-methode{background:#eef4ee;color:#3f7a46}
+.t-langue{background:#f7edd4;color:#8a6300}
+.carte-note .note-txt{display:block}
+@media (max-width:1059px){
+  .ancre-comm>input:checked~.note{display:block;margin:.5rem 0}
+  .ancre-comm>input:checked~.note .carte-note{border-left:4px solid #8a6300}
+}
+@media (min-width:1060px){
+  article.avec-notes{padding-right:21rem}
+  article.avec-notes :is(p,h1,h2,h3,h4,h5,h6,li,blockquote){position:relative}
+  .ancre-comm>input:checked~.note{display:block;position:absolute;z-index:2;
+    left:calc(100% + 1.2rem);width:calc(21rem - 2.4rem);
+    font-size:.84rem;line-height:1.55}
+}
+/* Fin du commentaire, coulée dans la page (R839 : sans onglet). */
+.comm-fin{margin:1.6rem 0 0;display:grid;gap:1rem}
+.comm-fin h3{font-size:.85rem;text-transform:uppercase;
+  letter-spacing:.05em;color:#7a7261;margin:.2rem 0 .5rem}
+.comm-retenir{background:#f2ede2;border:1px solid #e3dccb;border-radius:10px;
+  padding:1rem 1.2rem}
+.comm-points{list-style:none;margin:0;padding:0}
+.comm-points li{display:flex;gap:.5rem;align-items:baseline;margin:.3rem 0}
+.comm-points li::before{content:"✓";color:var(--olive-f,#5b6a2c);font-weight:800;flex:none}
+.comm-notes-libres{display:grid;gap:.6rem;margin:.8rem 0}
+.comm-explication p{margin:.4rem 0}
+.comm-vocab{width:100%;border-collapse:collapse;font-size:.92rem;margin:.4rem 0}
+.comm-vocab td{border-top:1px dashed #e3dccb;padding:.4rem .5rem;vertical-align:top}
+.comm-v-ar{white-space:nowrap}
+.comm-avert{background:#fbeaea;border:1px solid #ecc8c8;border-radius:8px;
+  padding:.6rem .8rem;font-size:.92rem}
+@media (max-width:640px){
+  .comm-vocab{display:block;overflow-x:auto}
+}
+</style>
+<div class="comm-fin" id="commentaire">
+<div class="comm-retenir"><h3>À retenir — 4 points</h3>
+<ul class="comm-points"><li><span>Warsh incline les attachées à la yāʾ qui comportent la rāʾ — bay 147.</span></li><li><span>Exclues : attachées à la wāw, alif du double marqueur, alif du duel.</span></li><li><span>Bay 148 : quatre converties + trois d’appoint du féminin.</span></li><li><span>A-raʾaykum — atténuation (al-Azraz) ou ouverture : deux conduites transmises.</span></li></ul></div>
+<div class="comm-notes-libres"><span class="carte-note"><span class="num-note">1</span><span class="type t-regle">⚖️ Règle / position</span><span class="note-txt">La leçon pose le principe avant les listes  : « c e que Warsh incline parmi les attachées à la yāʾ — celles qui comportent la rāʾ » (bay 147)  . « Attachées à la yāʾ » vise tout alif terminal appuyé sur une yāʾ — racine ou « lettre d’appoint de féminisation »  . Les exclusions d’emblée (wāw, double marqueur, duel) cadrent le chapitre  .</span></span><span class="carte-note"><span class="num-note">2</span><span class="type t-def">📖 Contenu</span><span class="note-txt">Le bay 148 énumère sept exemples  : « quatre alif converties de la yāʾ (raʾā, tuḥrā, tattarā, ishtarā) — trois lettres d’appoint du féminin (bushrā, tattarā, an-Naṣārā) »  . Pour raʾā, « une troisième cause s’y ajoute : l’imāla en raison d’une inclinaison voisine — mention exprès d’ad-Dānī et d’ash-Shāṭibī »  . L’alif d’appoint s’incline « par ressemblance avec l’alif convertie »   — elle « revient à la yāʾ au duel et à l’adjonction de la tāʾ ».</span></span><span class="carte-note"><span class="num-note">3</span><span class="type t-def">📖 Contenu</span><span class="note-txt">Le critère de reconnaissance sépare les deux familles  : « si la yāʾ apparaît au duel ou à l’attachement du passé, l’alif vient d’elle ; si la wāw apparaît, il en vient »  . Exemples du commentateur  : ṣafwān / salwān   ; les paires verbales « il a suffi / tu as suffi », « il a échappé / tu as échappé »   — la morphologie tranche l’origine de l’alif, donc le statut  .</span></span><span class="carte-note"><span class="num-note">4</span><span class="type t-def">📖 Contenu</span><span class="note-txt">Les deux lieux de désaccord clôturent la leçon  . Premier lieu  : a-raʾaykum — « les deux conduites y sont établies »   : l’atténuation « comme pour tout le chapitre de la rāʾ — voie la plus répandue d’al-Azraz »  , et l’ouverture, « transmise p[ar] »  . Le glossaire du manuel conserve les noms des voies   : apprendre le cas, c’est apprendre qui l’a transmis.</span></span></div>
+<h3>Vocabulaire</h3>
+<table class="comm-vocab"><tbody><tr><td class="comm-v-ar" dir="rtl" lang="ar">ياء التأنيث</td><td class="comm-v-tr">yāʾ at-taʾnīth</td><td class="comm-v-fr">la yāʾ d’appoint du féminin : son alif s’incline par ressemblance</td></tr><tr><td class="comm-v-ar" dir="rtl" lang="ar">القلب</td><td class="comm-v-tr">al-qalb</td><td class="comm-v-fr">la conversion : l’alif venue d’une yāʾ mue</td></tr><tr><td class="comm-v-ar" dir="rtl" lang="ar">الحذاء</td><td class="comm-v-tr">al-ḥudhāʾ</td><td class="comm-v-fr">…</td></tr></tbody></table>
+<p class="comm-avert">Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi.</p>
+</div>
 <nav class="pn" aria-label="Navigation entre les leçons"><a class="pn-prec" href="pdf-mut23h2z-447.html" rel="prev"><span class="pn-l">Précédent</span><span class="pn-t">← Leçon 1</span></a><a class="pn-sommaire" href="index.html">Sommaire du livre</a><a class="pn-suiv" href="pdf-mut23h2z-449.html" rel="next"><span class="pn-l">Suivant</span><span class="pn-t">→ Leçon 3</span></a></nav>
 </main>
 <footer class="pied"><div class="interieur">

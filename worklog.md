@@ -18809,3 +18809,4 @@ Stage Summary:
 - DECOMPTE APRES AUDIT : 64 livres · défauts durs restants : 0 placeholder actif · 3 citations corrigées · 2 consignées (fiqh-2es) · tafsir-tanawi-3 à repasser (97) · sira-3es à pdfOnly-iser puis transcrire (19) · backlog compositions 137 leçons (6 livres, conformes protocole).
 - SUIVANT : (1) borner + pdfOnly-iser sira-3es ; (2) repasse OCR tafsir-tanawi-3 ; (3) hadith-tanawi-2 L7 (bornage R829 pp.46-, scan local scans/hadith-2-thanawi_text.pdf survécu) — rien n'attend l'utilisateur pour (3).
 - trace 1a278c2566e8a73d
+- [ia1] W135 sync local→GitHub : 26 fichiers commentaires ajoutés (948 entrées, 0 doublon) — total 945/1887 ; les fichiers partagés restent aux versions distantes R838+ (plus riches : champ tr, ancrage uniformisé) ; trace w135-sync-945-sur-1887

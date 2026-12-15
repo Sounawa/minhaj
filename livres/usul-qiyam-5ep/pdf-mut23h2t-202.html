@@ -37,7 +37,8 @@
 <div class="bascule-lang" role="tablist"><button type="button" class="actif" data-lang="fr" aria-pressed="true">Français</button><button type="button" data-lang="ar" aria-pressed="false">العربية</button></div>
 <style>.bascule-lang{display:flex;gap:8px;margin:18px 0 0}.bascule-lang button{font:inherit;padding:7px 18px;border-radius:99px;border:1px solid var(--ligne-2,#d8cfb4);background:transparent;cursor:pointer}.bascule-lang button.actif{background:var(--olive-f,#5b6a2c);color:#f2ecd9;border-color:var(--olive-f,#5b6a2c)}.contenu-ar{direction:rtl;text-align:right;line-height:1.9;font-size:1.06rem}.contenu-ar ul{padding-right:1.6em;padding-left:0}.contenu-ar h1,.contenu-ar h2,.contenu-ar h3,.contenu-ar h4{text-align:right}</style>
 <script>(function(){var bs=document.querySelectorAll(".bascule-lang button");if(!bs.length)return;var fr=document.querySelector(".lang-fr"),ar=document.querySelector(".lang-ar");bs.forEach(function(b){b.addEventListener("click",function(){bs.forEach(function(x){x.classList.toggle("actif",x===b);x.setAttribute("aria-pressed",x===b?"true":"false")});var a=b.dataset.lang==="ar";fr.hidden=a;ar.hidden=!a;});});})();</script>
-<article class="contenu lang-fr">
+<article class="contenu lang-fr avec-notes">
+<aside class="essentiel-comm"><span class="puce" aria-hidden="true">✦</span><div class="texte"><strong>L’essentiel</strong><p>Les plus beaux noms de Dieu (al-asmāʾ al-ḥusnā) — le verset 180 de l’Aʿrāf : « À Dieu appartiennent les plus beaux noms : invoquez-Le par eux » ; al-Isrāʾ 110 : « invoquez Dieu ou le Tout Miséricordieux… à Lui appartiennent les plus beaux noms » ; le hadith d’al-Bukhārī : « quatre-vingt-dix-neuf noms, cent moins un : quiconque les énumère entre au Paradis » ; le glossaire : « (quiconque les) énumère  : les compte, les mémorise, croit à leur excellence et agit en conséquence» .</p></div><span class="compte">2 notes ancrées</span></aside>
 <h1>Les plus beaux noms de Dieu (al-asmāʾ al-ḥusnā)</h1>
 
 <h2>Objectifs de la leçon</h2>
@@ -50,7 +51,7 @@
 <h2>Textes de référence</h2>
 <p>1.Dieu (exalté) a dit: « À Dieu appartiennent les plus beaux noms: invoquez-Le par eux » (al-Aʿrāf: 180).
 2.Dieu (exalté) a dit: « Dis: invoquez Dieu, ou invoquez le Tout Miséricordieux: quel que soit celui que vous invoquez, à Lui appartiennent les plus beaux noms » (al-Isrāʾ: 109, conforme au muṣḥaf: al-Isrāʾ: 110).
-3.D’après Abū Hurayra (que Dieu l’agrée), le Messager de Dieu (que la paix et la bénédiction soient sur lui) a dit: « Dieu a quatre-vingt-dix-neuf noms, cent moins un: quiconque les énumère entre au Paradis » (Ṣaḥīḥ al-Bukhārī).</p>
+3.D’après Abū Hurayra (que Dieu l’agrée), le Messager de Dieu (que la paix et la bénédiction soient sur lui) a dit: « Dieu a quatre-vingt-dix-neuf noms, cent moins un: quiconque les énumère entre au Paradis » (Ṣaḥīḥ al-Bukhārī).<label class="ancre-comm"><input type="checkbox" aria-label="Ouvrir le commentaire au passage ciblé"><span class="num" aria-hidden="true">✦</span><span class="note"><span class="carte-note"><span class="type t-def">📖 Contenu</span><span class="note-txt">Le sens du « ÉNUMÉRER », donné par le glossaire de la leçon  : « les COMPTE, les mémorise, CROIT à leur excellence supérieure et AGIT en conséquence »  : quatre gestes — compter, mémoriser, croire, agir ; l’entrée au Paradis se mérite par le nom VIVI, pas par la liste récitée.</span></span></span></label><label class="ancre-comm"><input type="checkbox" aria-label="Ouvrir le commentaire au passage ciblé"><span class="num" aria-hidden="true">✦</span><span class="note"><span class="carte-note"><span class="type t-def">📖 Contenu</span><span class="note-txt">Une note de conformité remarquable  : la leçon cite l’al-Isrāʾ « 109 » puis rectifie « conforme au muṣḥaf »  : 110  ; le livre enseigne donc aussi la rigueur des références  : vérifier chaque verset SUR LE MUṢḤAF, même quand la source écrite dit autre chose ; l’élève apprend à douter de la numérotation, jamais du Texte.</span></span></span></label></p>
 <h2>Préparation de la pensée</h2>
 <p><strong>Explication:</strong> — <strong>al-ḥasan</strong>: parvenu à l’extrême de la beauté. — <strong>« invoquez-Le par eux »</strong>: demandez-Lui par Ses noms. — <strong>« quiconque les énumère »</strong>: les compte, les mémorise, croit à leur excellence supérieure et agit en conséquence.</p>
 <p><strong>Extraction des contenus:</strong> Je tire des textes le nombre des plus beaux noms de Dieu, leur mérite et la récompense de qui les énumère.</p>
@@ -167,6 +168,119 @@
 <p>1. أَبْحَثُ عَنْ مَفْهُومِ غَلُوِّ الْهِمَّةِ، وَمَظَاهِرِهِ.
 2. أَبْحَثُ عَنِ نَمَاذِجَ يُقْتَدَى بِهَا فِي عَلُوِّ الْهِمَّةِ.</p>
 </article>
+<style>
+/* — Bandeau « L'essentiel », notes ancrées (motif Tufte),
+     cartes typées au padding uniforme, fin coulée sans onglet. — */
+.essentiel-comm{display:flex;flex-wrap:wrap;gap:.7rem;align-items:flex-start;
+  background:linear-gradient(135deg,#eef1e4,#fbfaf4);border:1px solid #cdd8b6;
+  border-left:5px solid var(--olive-f,#5b6a2c);border-radius:10px;
+  padding:.85rem 1rem;margin:1rem 0}
+.essentiel-comm .puce{font-size:1.25rem;line-height:1;color:var(--olive-f,#5b6a2c)}
+.essentiel-comm .texte{flex:1 1 24ch;min-width:0}
+.essentiel-comm .texte strong{color:var(--olive-f,#5b6a2c)}
+.essentiel-comm .texte p{margin:.15rem 0;font-size:.97rem}
+.essentiel-comm .compte{font-size:.76rem;font-weight:700;color:var(--olive-f,#5b6a2c);
+  background:#fff;border:1px solid #cdd8b6;border-radius:999px;
+  padding:.15rem .7rem;white-space:nowrap}
+.ancre-comm{white-space:nowrap}
+.ancre-comm>input{position:absolute;opacity:0;pointer-events:none}
+.ancre-comm .num{display:inline-flex;align-items:center;justify-content:center;
+  min-width:1.15em;height:1.15em;margin:0 .15em;border-radius:50%;
+  background:#f7edd4;color:#8a6300;border:1px solid #d8b96a;
+  font-size:.72em;font-weight:800;vertical-align:super;cursor:pointer}
+.ancre-comm>input:checked~.num{background:#8a6300;color:#fff}
+.ancre-comm>input:focus-visible~.num{outline:2px solid #8a6300;outline-offset:2px}
+.ancre-comm .note{display:none;white-space:normal}
+/* Carte de note : même padding sur les quatre côtés, quel que soit le type. */
+.carte-note{display:block;background:#fff;border:1px solid #e3dccb;border-radius:10px;
+  padding:.8rem .95rem;box-shadow:0 1px 3px rgba(60,50,30,.08)}
+.carte-note .type{font-size:.72rem;font-weight:800;letter-spacing:.03em;
+  display:inline-flex;align-items:center;gap:.3rem;padding:.18rem .6rem;
+  border-radius:999px;margin:0 0 .5rem}
+.carte-note .num-note{font-size:.72rem;font-weight:800;color:#9a917f;margin-right:.4rem}
+.t-def{background:#e7ebf3;color:#3f4d6b}
+.t-regle{background:#eef1e4;color:#5b6a2c}
+.t-debat{background:#f7e6dd;color:#9c4523}
+.t-attention{background:#fbeaea;color:#a33333}
+.t-methode{background:#eef4ee;color:#3f7a46}
+.t-langue{background:#f7edd4;color:#8a6300}
+.carte-note .note-txt{display:block}
+@media (max-width:1059px){
+  .ancre-comm>input:checked~.note{display:block;margin:.5rem 0}
+  .ancre-comm>input:checked~.note .carte-note{border-left:4px solid #8a6300}
+}
+@media (min-width:1060px){
+  article.avec-notes{padding-right:21rem}
+  article.avec-notes :is(p,h1,h2,h3,h4,h5,h6,li,blockquote){position:relative}
+  .ancre-comm>input:checked~.note{display:block;position:absolute;z-index:2;
+    left:calc(100% + 1.2rem);width:calc(21rem - 2.4rem);
+    font-size:.84rem;line-height:1.55}
+}
+/* Fin du commentaire, coulée dans la page (R839 : sans onglet). */
+.comm-fin{margin:1.6rem 0 0;display:grid;gap:1rem}
+.comm-fin h3{font-size:.85rem;text-transform:uppercase;
+  letter-spacing:.05em;color:#7a7261;margin:.2rem 0 .5rem}
+.comm-retenir{background:#f2ede2;border:1px solid #e3dccb;border-radius:10px;
+  padding:1rem 1.2rem}
+.comm-points{list-style:none;margin:0;padding:0}
+.comm-points li{display:flex;gap:.5rem;align-items:baseline;margin:.3rem 0}
+.comm-points li::before{content:"✓";color:var(--olive-f,#5b6a2c);font-weight:800;flex:none}
+.comm-notes-libres{display:grid;gap:.6rem;margin:.8rem 0}
+.comm-explication p{margin:.4rem 0}
+.comm-vocab{width:100%;border-collapse:collapse;font-size:.92rem;margin:.4rem 0}
+.comm-vocab td{border-top:1px dashed #e3dccb;padding:.4rem .5rem;vertical-align:top}
+.comm-v-ar{white-space:nowrap}
+.comm-avert{background:#fbeaea;border:1px solid #ecc8c8;border-radius:8px;
+  padding:.6rem .8rem;font-size:.92rem}
+@media (max-width:640px){
+  .comm-vocab{display:block;overflow-x:auto}
+}
+</style>
+<div class="comm-fin" id="commentaire">
+<div class="comm-retenir"><h3>À retenir — 4 points</h3>
+<ul class="comm-points"><li><span>7 :180 — « À Dieu appartiennent les plus beaux noms ».</span></li><li><span>Al-Isrāʾ 110 (conformité muṣḥaf — N.d.T. signalée).</span></li><li><span>Quatre-vingt-dix-neuf noms — cent moins un (Bukhārī).</span></li><li><span>Énumérer : compter, mémoriser, croire, agir.</span></li></ul></div>
+<h3>Vocabulaire</h3>
+<table class="comm-vocab"><tbody><tr><td class="comm-v-ar" dir="rtl" lang="ar">al-asmāʾ al-ḥusnā</td><td class="comm-v-tr"></td><td class="comm-v-fr">les plus beaux noms de Dieu — par lesquels l’invoquer</td></tr><tr><td class="comm-v-ar" dir="rtl" lang="ar">al-ḥasan</td><td class="comm-v-tr">al-ḥasan</td><td class="comm-v-fr">parvenu à l’extrême de la beauté</td></tr></tbody></table>
+<p class="comm-avert">Ce commentaire est un guide de lecture ; la leçon est une reconstruction conforme à l’armature pédagogique officielle de la matière (réserves consignées en tête de leçon) ; le muṣḥaf et les hadiths canoniques cités font foi.</p>
+</div>
+<script>
+/* Notes pédagogiques en marge : ouvertes par défaut sur grand écran (le ✦
+   les replie), empilées sans collision — pliables sur tous les écrans. */
+(function(){
+  var notes = Array.prototype.slice.call(document.querySelectorAll('.ancre-comm .note'));
+  var large = matchMedia('(min-width:1060px)');
+  function ouvertes(){
+    return notes.filter(function(n){
+      var inp = n.parentElement.querySelector('input');
+      return inp && inp.checked && n.offsetParent && n.getBoundingClientRect().height > 0;
+    });
+  }
+  function disposer(){
+    var pile = ouvertes();
+    pile.forEach(function(n){ n.style.top = ''; });
+    var precBas = -Infinity;
+    pile.forEach(function(n){
+      var hautParent = n.offsetParent.getBoundingClientRect().top;
+      var r = n.getBoundingClientRect();
+      var vaut = Math.max(r.top, precBas + 12);
+      n.style.top = Math.round(vaut - hautParent) + 'px';
+      precBas = vaut + n.getBoundingClientRect().height;
+    });
+  }
+  function init(){
+    if (large.matches)
+      document.querySelectorAll('.ancre-comm > input').forEach(function(i){ i.checked = true; });
+    disposer();
+  }
+  init();
+  addEventListener('load', disposer);
+  addEventListener('resize', function(){ if (large.matches) disposer(); });
+  document.addEventListener('toggle', function(ev){
+    if (ev.target && ev.target.tagName === 'DETAILS' && ev.target.open && large.matches)
+      requestAnimationFrame(disposer);
+  }, true);
+})();
+</script>
 <nav class="pn" aria-label="Navigation entre les leçons"><a class="pn-prec" href="pdf-mut23h2t-201.html" rel="prev"><span class="pn-l">Précédent</span><span class="pn-t">← Leçon 2</span></a><a class="pn-sommaire" href="index.html">Sommaire du livre</a><a class="pn-suiv" href="pdf-mut23h2t-203.html" rel="next"><span class="pn-l">Suivant</span><span class="pn-t">→ Leçon 4</span></a></nav>
 </main>
 <footer class="pied"><div class="interieur">
