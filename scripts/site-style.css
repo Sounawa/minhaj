@@ -920,8 +920,8 @@ body{
   background-image:
     radial-gradient(1100px 520px at 8% -6%,rgba(217,180,92,.14),transparent 62%),
     radial-gradient(900px 480px at 96% 2%,rgba(122,106,44,.10),transparent 60%),
-    radial-gradient(760px 520px at 2% 46%,rgba(217,180,92,.07),transparent 62%),
-    radial-gradient(760px 520px at 98% 58%,rgba(122,106,44,.06),transparent 62%),
+    radial-gradient(760px 520px at 2% 46%,rgba(217,180,92,.05),transparent 62%),
+    radial-gradient(760px 520px at 98% 58%,rgba(122,106,44,.045),transparent 62%),
     radial-gradient(1400px 780px at 50% 118%,rgba(140,110,45,.11),transparent 65%),
     var(--motif-fond),
     var(--grain);
@@ -1224,6 +1224,12 @@ details.niveau>summary.niveau-tete:hover{background:linear-gradient(90deg,rgba(2
       (.livre-tête et .contenu) ;
    5. frise étoilée cousue au bord du .bandeau (404, ancien lecteur).
    Aucune couleur de texte modifiée — QA audit-couleur-Z94.py inchangé.
+   Z2-103 — intensité ADOUCIE (mandat : « je te laisse choisir si tu dois
+   l'adoucir ou l'atténuer » — choix : adoucir) : colonnades .40→.26 +
+   filet d'or .30→.18 + 34→30 px, halos d'alcôve or .50→.32/.34, lueurs
+   latérales .07/.06→.05/.045 ; le filigrane zellige du fond (.075) et la
+   frise des bandeaux (.85) restent intacts — l'habillage demeure, il
+   murmure au lieu d'appuyer.
    ============================================================== */
 
 /* — 0. nouvel outillage : le zellige du fond (tuile ample, whisper) — */
@@ -1233,17 +1239,17 @@ details.niveau>summary.niveau-tete:hover{background:linear-gradient(90deg,rgba(2
 
 /* — 2. colonnades latérales : marges de manuscrit (≥1200px, fixes) — */
 @media (min-width:1200px){
-  body::before,body::after{content:"";position:fixed;top:0;bottom:0;width:34px;z-index:0;pointer-events:none;
-    background-image:var(--motif-or);background-size:64px 64px;opacity:.4;
+  body::before,body::after{content:"";position:fixed;top:0;bottom:0;width:30px;z-index:0;pointer-events:none;
+    background-image:var(--motif-or);background-size:64px 64px;opacity:.26;
     -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 140px,#000 calc(100% - 140px),transparent 100%);
     mask-image:linear-gradient(180deg,transparent 0,#000 140px,#000 calc(100% - 140px),transparent 100%)}
-  body::before{left:0;border-inline-end:1px solid rgba(185,138,46,.30)}
-  body::after{right:0;border-inline-start:1px solid rgba(185,138,46,.30)}
+  body::before{left:0;border-inline-end:1px solid rgba(185,138,46,.18)}
+  body::after{right:0;border-inline-start:1px solid rgba(185,138,46,.18)}
 }
 
 /* — 3. aura d'alcôve derrière les deux grands bandeaux de lecture — */
-.livre-tete{box-shadow:0 6px 22px -14px rgba(90,70,30,.45),0 24px 64px -32px rgba(185,138,46,.5)}
-.contenu{box-shadow:0 22px 44px -28px rgba(70,50,15,.55),0 28px 84px -36px rgba(185,138,46,.5)}
+.livre-tete{box-shadow:0 6px 22px -14px rgba(90,70,30,.42),0 24px 64px -32px rgba(185,138,46,.32)}
+.contenu{box-shadow:0 22px 44px -28px rgba(70,50,15,.45),0 28px 84px -36px rgba(185,138,46,.34)}
 
 /* — 4. le bandeau (404, ancien lecteur) reçoit la frise signature — */
 .bandeau::after{content:"";display:block;height:9px;margin-top:7px;

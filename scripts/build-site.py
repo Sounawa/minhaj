@@ -1451,9 +1451,11 @@ def html_niveau_tete(nfr, nar, badge, compte):
 
 def html_niveau_accordeon(nid, nfr, nar, badge, bs, rel, ouvert=False):
     """Sous-onglet rétractable d'un niveau scolaire : <details class="niveau">
-    imbriqué dans le <details class="cycle"> de sa série. Refermé par défaut
-    (sauf le premier niveau du premier cycle, ouvert pour montrer la
-    marchandise — audit Z2-96) ; les cartes restent dans le DOM (accessibilité,
+    imbriqué dans le <details class="cycle"> de sa série. Toujours refermé
+    par défaut — Z2-103 : l'ouverture par défaut du premier cycle primaire et
+    de son premier niveau (audit Z2-96, « montrer la marchandise ») est
+    retirée sur mandat utilisateur (« pourquoi par défaut le premier onglet
+    primaire est ouvert ? ») ; les cartes restent dans le DOM (accessibilité,
     recherche navigateur, impression via JS)."""
     compte = f'{len(bs)} manuel{"s" if len(bs) > 1 else ""}'
     return (f'<details class="niveau" id="niveau-{esc(nid)}" data-niveau="{esc(nid)}"'
@@ -2559,9 +2561,9 @@ def page_accueil(livres, programme, date_fr, fragments_recherche):
         niveaux_html = []
         for j, (nid, nfr, nar, badge, bs) in enumerate(sec['niveaux']):
             niveaux_html.append(html_niveau_accordeon(
-                nid, nfr, nar, badge, bs, '', ouvert=(i == 1 and j == 0)))
+                nid, nfr, nar, badge, bs, ''))
         sections_html.append(
-            f'<details class="cycle" id="cycle-{esc(sec["id"])}" data-cycle="{esc(sec["id"])}" style="{style_cycle(sec)}"{" open" if i == 1 else ""}>\n'
+            f'<details class="cycle" id="cycle-{esc(sec["id"])}" data-cycle="{esc(sec["id"])}" style="{style_cycle(sec)}">\n'
             + html_cycle_bande(sec, indice=i) + '\n'
             + '<div class="cycle-corps">\n' + '\n'.join(niveaux_html) + '\n</div>\n</details>')
 
@@ -3187,7 +3189,7 @@ def page_hors_ligne(livres, programme, css_texte, recherche_js, date_fr, polices
                 + '</details>')
 
         bibli_html.append(
-            f'<details class="cycle" id="cycle-{esc(sec["id"])}" data-cycle="{esc(sec["id"])}" style="{style_cycle(sec)}"{" open" if i == 1 else ""}>\n'
+            f'<details class="cycle" id="cycle-{esc(sec["id"])}" data-cycle="{esc(sec["id"])}" style="{style_cycle(sec)}">\n'
             + html_cycle_bande(sec, indice=i) + '\n'
             + '<div class="cycle-corps">\n' + '\n'.join(niveaux_cartes) + '\n</div>\n</details>')
 
