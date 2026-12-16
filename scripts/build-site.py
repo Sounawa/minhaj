@@ -687,7 +687,79 @@ article.avec-notes :is(p,h1,h2,h3,h4,h5,h6,li,blockquote){position:relative}
 @media (max-width:640px){
   .comm-vocab{display:block;overflow-x:auto}
 }
+
 /* ==============================================================
+   Z2-103 — édition de prestige : le contenu savant quitte le
+   pavé de texte. Les 10 classes structurelles du corpus (repérées
+   par inventaire JSON) reçoivent un habillage d'édition ; le corps
+   courant passe en justification française avec lettrines.
+   ============================================================== */
+
+/* — 1. le texte fondateur (matn-box, 367 leçons) : cadre de
+      manuscrit cousu d'or, zellige filigrané, médaillon centré — */
+.matn-box{position:relative;background:var(--carte-2);border:1px solid var(--ligne-2);
+  border-radius:12px;padding:1.9em 1.8em 1.5em;margin:1.9em 0;
+  box-shadow:0 8px 22px -16px rgba(90,70,30,.5)}
+.matn-box::before{content:"";position:absolute;inset:7px;border:1px solid rgba(169,130,31,.45);
+  border-radius:8px;pointer-events:none}
+.matn-box::after{content:"";position:absolute;inset:0;border-radius:inherit;background:var(--motif-or);
+  background-size:84px 84px;opacity:.05;pointer-events:none}
+.matn-box > *{position:relative;z-index:1}
+.matn-label{display:table;margin:-2.9rem auto .9rem;background:var(--or-f);color:#fffdf6;
+  font-size:.66rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;
+  padding:.32rem 1.05rem;border-radius:999px;box-shadow:0 0 0 3px var(--carte);
+  position:relative;z-index:2}
+
+/* — 2. tables d'érudition (matn-table, 212) : filets fins, rythme pair — */
+.matn-table{width:100%;border-collapse:collapse;margin:1.4em 0;background:var(--carte);
+  border:1px solid var(--ligne-2);font-size:.95rem}
+.matn-table td{border:1px solid var(--ligne);padding:.55em .8em;vertical-align:top;
+  line-height:1.7}
+.matn-table tr:nth-child(odd) td{background:var(--carte-2)}
+
+/* — 3. fiche savante d'en-tête (lesson-meta, 143) — */
+.lesson-meta{display:grid;grid-template-columns:auto 1fr;gap:.3em .9em;margin:1.5em 0;
+  padding:1em 1.2em;background:var(--carte-2);border:1px solid var(--ligne);
+  border-radius:10px;border-inline-start:4px solid var(--or);font-size:.94rem}
+.lesson-meta dt{font-weight:800;color:var(--olive-f)}
+.lesson-meta dd{margin:0;color:var(--encre-2);min-width:0}
+
+/* — 4. pastille du numéro de leçon (lesson-badge, 66) — */
+.lesson-badge{display:table;margin:.2em 0 1.1em;font-size:.72rem;font-weight:800;
+  letter-spacing:.12em;text-transform:uppercase;color:var(--or-f);
+  border:1px solid var(--or);border-radius:999px;padding:.25rem .95rem;background:var(--carte)}
+
+/* — 5. appareil savant : notes du traducteur, réponses, apparatus du matn — */
+.ndt{font-size:.9rem;color:var(--gris);border-inline-start:3px solid var(--ligne-2);
+  padding-inline-start:.9em;font-style:italic}
+.answer{background:#eef1e0;border:1px solid #d6dcc0;border-radius:10px;
+  padding:.8em 1em;margin:1.2em 0;color:#3c4818}
+.answer::before{content:"Réponse — ";font-weight:800;letter-spacing:.04em}
+.matn-note,.matn-translation,.citation-note{font-size:.92rem;color:var(--encre-2)}
+.matn-translation{font-style:italic}
+.citation-note{color:var(--gris);font-size:.86rem}
+.lexique{list-style:none;padding:0;margin:1.2em 0;border-top:1px solid var(--ligne)}
+.lexique li{padding:.5em 0;border-bottom:1px dashed var(--ligne)}
+.matn{font-size:1.04rem}
+
+/* — 6. lettrine d'édition (posée au rendu par poser_lettrines) — */
+.lettrine{float:left;font-size:2.9em;line-height:.82;padding:.06em .14em 0 0;
+  color:var(--or-f);font-weight:600}
+
+/* — 7. justification française : corps courant en bandes droites,
+      césure, retrait des paragraphes de suite — */
+.contenu p{text-align:justify;hyphens:auto;-webkit-hyphens:auto;line-height:1.75}
+.contenu p + p{text-indent:1.55em}
+
+/* — 8. intertitres : la rosette remplace le losange ; frise au-dessus
+      de la fin du commentaire (bord de reliure) — */
+.contenu h2::before{content:"";inset-inline-start:2px;top:.42em;width:15px;height:15px;
+  background:var(--rosette) center/contain no-repeat;transform:none;opacity:.8}
+.contenu h2{padding-inline-start:28px}
+.comm-fin::after{content:"";position:absolute;top:-1.45rem;inset-inline:0;height:14px;
+  background:var(--frise) repeat-x 0 0/auto 14px;opacity:.8;pointer-events:none}
+
+/\* =+
    Z2-96 — refonte graphique du milieu (audit direction artistique)
    Un seul thème : jour permanent. Hiérarchie cycle → niveau → carte.
    ============================================================== */
@@ -1692,6 +1764,40 @@ def _notes_utiles(comm):
     """Notes exploitables d’un commentaire ({cible, note, type})."""
     return [n for n in (comm.get('notes') or [])
             if isinstance(n, dict) and str(n.get('note') or '').strip()]
+
+
+_LATIN = r'[A-Za-z\u00C0-\u024F\u1E00-\u1EFF]'
+_RE_GLUE = re.compile(r'(' + _LATIN + r')\.([A-Z\u00C0-\u00DE\u0100-\u024F\u1E00-\u1EFF])')
+_RE_PONCT = re.compile(r'(' + _LATIN + r')([;:])(?!/)')
+
+
+def poser_espaces_phrases(html):
+    """Z2-103 v2, espaces de phrase (rendu seulement, sources intouchées) :
+    a. phrases collées par la chaîne de traduction — « mot.Mot » →
+       « mot. Mot » (20 746 occurrences relevées dans le corpus ; les
+       abréviations b., H., cf., p. suivies d'une capitale y gagnent
+       elles aussi l'espace réglementaire) ;
+    b. ponctuation double collée — « mot; » « mot: » → espace fine
+       insécable avant, espace après (garde-fous : lettre latine
+       avant, jamais un chiffre — horaires 12:30 et ratios 3:1
+       intouchés —, jamais « // » — URL intouchées ; l'écriture
+       arabe, hors classe latine, n'est jamais altérée)."""
+    html = _RE_GLUE.sub(lambda m: f'{m.group(1)}. {m.group(2)}', html)
+    html = _RE_PONCT.sub(lambda m: f'{m.group(1)}\u202f{m.group(2)} ', html)
+    return html
+
+
+_RE_LETTRINE = re.compile(r'(</h2>\s*<p[^>]*>)\s*([A-Za-zÀ-ÖØ-öø-ÿŒœ])')
+
+
+def poser_lettrines(html):
+    """Z2-103, lettrines d'édition : la première lettre du premier
+    paragraphe qui suit un intertitre h2 devient une lettrine flottante
+    (span .lettrine, or, 2,9 lignes). Posée au rendu seulement — le
+    htmlFr source n'est jamais altéré. Les paragraphes commençant par
+    une citation «, une initiale non latine ou une balise restent
+    intouchés."""
+    return _RE_LETTRINE.sub(lambda m: f'{m.group(1)}<span class="lettrine">{m.group(2)}</span>', html)
 
 
 def carte_note_html(note, num=None):
@@ -2903,11 +3009,15 @@ def page_lecon(livre, lecon, prec, suiv, programme_ar, date_fr):
             'x.setAttribute("aria-pressed",x===b?"true":"false")});'
             'var a=b.dataset.lang==="ar";fr.hidden=a;ar.hidden=!a;});});})();</script>'
         )
+        html_fr = poser_espaces_phrases(html_fr)
+        html_fr = poser_lettrines(html_fr)
         article = (f'{bascule}\n<article class="contenu lang-fr'
                    f'{" avec-notes" if ancrees else ""}">\n{html_fr}\n</article>\n'
                    f'<article class="contenu contenu-ar lang-ar" dir="rtl" lang="ar" hidden>'
                    f'\n{html_ar}\n</article>')
     else:
+        html_fr = poser_espaces_phrases(html_fr)
+        html_fr = poser_lettrines(html_fr)
         article = f'<article class="contenu{" avec-notes" if ancrees else ""}">\n{html_fr}\n</article>'
     if MODE_COMM == 'commentaire' and bloc_comm:
         corps_centre = bloc_comm

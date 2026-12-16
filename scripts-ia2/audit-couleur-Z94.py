@@ -134,6 +134,9 @@ P = [
     ('comm avertissement',          '#7c3a12', '#f6e3d8', 'petit'),
     ('vocab en-têtes',              '#6b5d43', '#faf3e1', 'petit'),
     ('vocab translittération',      '#614f38', '#fffcf3', 'petit'),
+    ('fiche savante dt (Z2-103)',   '#3c4818', '#faf3e1', 'petit'),
+    ('encadré réponse (Z2-103)',    '#3c4818', '#eef1e0', 'petit'),
+    ('médaillon matn (Z2-103)',     '#fffdf6', '#8a651c', 'petit'),
 ]
 # paires par cycle : titre/méta/arabe/compte sur voile ; médaille et nav ouverte
 for nom, voile, coul, prof in VOILES:
