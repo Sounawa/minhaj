@@ -1259,3 +1259,100 @@ details.niveau>summary.niveau-tete:hover{background:linear-gradient(90deg,rgba(2
 @media print{
   body::before,body::after{display:none}
 }
+
+/* ==============================================================
+   Z2-105 — « MISE EN PAGE DES LEÇONS » (mandat utilisateur :
+   « la mise en page des leçons est nul de chez nul … fais un
+   truc premium, augmente ton niveau »). La structure éditoriale
+   est posée AU RENDU par miser_en_page (scripts/build-site.py) :
+   intertitres de rubriques, listes d'énumération, cartes de
+   textes du Muwaṭṭaʾ, citations longues en bloc, numéros de
+   matn chiffrés, notes de production repliées. Le htmlFr des
+   sources n'est jamais altéré. Style calé sur le niveau de la
+   première partie (accueil) : or vieilli, diamants, respirations.
+   ============================================================== */
+
+/* — 1. intertitres de rubrique (posés au rendu) : même grammaire
+      que les h2 des sources, accent renforcé — */
+.contenu h2.rubrique{margin-top:2.4em}
+.contenu h2.rubrique::before{width:11px;height:11px}
+.contenu h3.rubrique{margin-top:1.9em;color:#35420f;font-size:1.06rem;
+  letter-spacing:.02em}
+.contenu h3.rubrique::before{content:"";position:absolute;inset-inline-start:2px;
+  top:.5em;width:7px;height:7px;background:var(--or);transform:rotate(45deg);opacity:.8}
+.contenu h3.rubrique{position:relative;padding-inline-start:22px}
+
+/* — 2. liste d'énumération posée au rendu : numéros d'origine
+      conservés, suspendus en marge sur filet d'or — */
+.contenu ol.enum{list-style:none;margin:1.15em 0;padding:0;counter-reset:none}
+.contenu ol.enum li{position:relative;margin:1.05em 0;padding-inline-start:2.35em;
+  text-indent:-2.35em}
+.contenu ol.enum li .marque-enum{display:inline-block;width:2.35em;
+  color:var(--or-f);font-weight:700;font-variant-numeric:lining-nums;
+  text-indent:0;letter-spacing:.02em}
+.contenu ol.enum li::before{content:"";position:absolute;inset-inline-start:.55em;
+  top:.78em;width:5px;height:5px;background:var(--or);transform:rotate(45deg);
+  opacity:0} /* (réservé — les marqueurs d'origine font office de puce) */
+.contenu .enum-prelude{margin-bottom:.35em}
+
+/* les enfants posés au rendu ne doivent pas hériter de la suspension
+   du <li> (un inline-block est un conteneur de bloc : text-indent
+   s'applique à sa première ligne et décale le jeton sur le texte) — */
+.contenu ol.enum :is(.num-mutun, .citat, .matn-item, .suite-matn,
+  .enum-prelude){text-indent:0}
+
+/* — 3. cartes de textes du Muwaṭṭaʾ (suites « ; M#### ») :
+      alcôve parcheminée, filet d'or latéral, respiration — */
+.contenu .suite-matn{margin:1.2em 0;display:flex;flex-direction:column;gap:.95em}
+.contenu .matn-item{position:relative;margin:0;padding:.95em 1.15em;
+  background:var(--carte-2);border:1px solid var(--ligne);
+  border-inline-start:3px solid var(--or);border-radius:10px;
+  box-shadow:0 8px 22px -16px rgba(90,70,30,.35)}
+.contenu .matn-item::after{content:"";position:absolute;inset:5px;
+  border:1px solid rgba(185,138,46,.16);border-radius:6px;pointer-events:none}
+.contenu .matn-item > *{position:relative;z-index:1}
+
+/* — 4. numéros de matn chiffrés : jetons d'or — */
+.contenu .num-mutun{display:inline-block;font-size:.74em;font-weight:700;
+  letter-spacing:.05em;color:var(--or-f);border:1px solid var(--or-haut);
+  border-radius:99px;background:var(--or-p);padding:.1em .66em;
+  vertical-align:.14em;margin-inline-end:.42em;white-space:nowrap}
+
+/* — 5. citations longues en bloc : le texte fondateur quitte le
+      courant du paragraphe — */
+.contenu .citat{display:block;margin:.9em 0;padding:.75em 1.05em .75em 1.2em;
+  background:rgba(240,223,174,.30);border-inline-start:3px solid var(--or);
+  border-radius:8px;font-style:italic;color:var(--encre);
+  box-shadow:inset 0 0 0 1px rgba(185,138,46,.12)}
+.contenu .citat span[dir="rtl"]{font-style:normal}
+.contenu-ar .citat{border-inline-start:none;border-inline-end:3px solid var(--or)}
+
+/* — 6. notes de production : repliées, discrètes, hors flux de
+      lecture (le visiteur lit la leçon, pas la fabrication) — */
+details.note-production{clear:both;margin:2.6em 0 0;border:1px dashed var(--ligne-2);
+  border-radius:12px;background:rgba(250,243,225,.55)}
+details.note-production summary{cursor:pointer;list-style:none;padding:.72em 1.15em;
+  font-size:.82rem;letter-spacing:.07em;color:var(--encre-2);text-transform:uppercase}
+details.note-production summary::-webkit-details-marker{display:none}
+details.note-production summary::before{content:"✦";color:var(--or-f);
+  margin-inline-end:.6em;font-size:.9em}
+details.note-production summary:hover{color:var(--olive-f)}
+details.note-production[open] summary{border-bottom:1px dashed var(--ligne-2)}
+details.note-production .note-corps{padding:.55em 1.3em 1.1em;
+  font-size:.86rem;line-height:1.78;color:var(--encre-2)}
+details.note-production .note-corps p{margin:.7em 0}
+details.note-production .note-corps .num-mutun{font-size:.8em}
+
+/* — 7. mobile : respirations conservées, suspensions réduites — */
+@media (max-width:640px){
+  .contenu ol.enum li{padding-inline-start:1.9em;text-indent:-1.9em}
+  .contenu ol.enum li .marque-enum{width:1.9em}
+  .contenu .matn-item{padding:.8em .95em}
+  details.note-production .note-corps{padding:.5em 1em .9em}
+}
+
+/* — 8. impression : les blocs posés au rendu s'impriment ouverts — */
+@media print{
+  details.note-production{border-color:var(--ligne);background:none}
+  .contenu .matn-item,.contenu .citat{box-shadow:none}
+}

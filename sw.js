@@ -14,7 +14,7 @@
  * Le nom de cache est versionné : une nouvelle version du sw.js purge les
  * anciennes entrées à l'activation.
  */
-const CACHE = 'minhaj-v7';
+const CACHE = 'minhaj-v8';
 const PRECACHE = [
   './',
   'assets/style.css',

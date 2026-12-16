@@ -1802,6 +1802,398 @@ def poser_lettrines(html):
     return _RE_LETTRINE.sub(lambda m: f'{m.group(1)}<span class="lettrine">{m.group(2)}</span>', html)
 
 
+# ---------------------------------------------------------------------------
+# Z2-105 — « mise en page des leçons » : structure éditoriale posée au rendu.
+# Mandat utilisateur : « la mise en page des leçons est nul de chez nul …
+# fais un truc premium, augmente ton niveau ». Le htmlFr / htmlAr des sources
+# n'est JAMAIS altéré ; la structure est reconstruite au rendu à partir des
+# conventions d'écriture du corpus :
+#   · <p><strong>Rubrique :</strong> suite…  → intertitre h2/h3 + paragraphes ;
+#   · énumérations « 1) … ; 2) … » posées en un seul pavé → liste .enum ;
+#   · suites de textes « ; M#### (…) : … » → cartes .matn-item ;
+#   · citations « … » longues → bloc .citat ; numéros M#### → .num-mutun ;
+#   · chapeaux de production (source/scans/OCR, réserves) → bloc <details>
+#     replié en fin d'article — plus aucun jargon de fabrication en tête,
+#     et les méta/OG descriptions commencent par la leçon elle-même.
+# Intégrité : le texte plan de chaque bloc est comparé avant/après. Zéro
+# suppression de contenu — les marqueurs « N) » sont conservés (enveloppés) ;
+# la seule soustraction tolérée est le deux-points final d'une rubrique
+# absorbé par l'intertitre (typographie d'édition, comptabilisé au rapport).
+# Toute autre divergence lève une erreur de build.
+# ---------------------------------------------------------------------------
+
+_Z105 = {'rubriques': 0, 'deux_points': 0, 'listes': 0, 'items_enum': 0,
+         'cartes_matn': 0, 'citations': 0, 'numeros': 0, 'notes_prod': 0}
+
+_CONTENEURS_Z105 = {'div', 'table', 'ul', 'ol', 'dl', 'blockquote', 'details',
+                    'section', 'aside', 'figure', 'li', 'td', 'th', 'pre', 'tr',
+                    'thead', 'tbody'}
+_VOID_Z105 = {'br', 'img', 'hr', 'meta', 'link', 'input', 'source', 'wbr', 'col'}
+_RE_TAG_Z105 = re.compile(r'<(/?)([a-zA-Z][a-zA-Z0-9]*)[^>]*?(/?)>')
+_RE_COURUN_Z105 = re.compile(r'<[^>]+>|[^<]+')
+_RE_LABEL_Z105 = re.compile(r'^<strong>([^<]{2,180}?)</strong>(.*)$', re.S | re.I)
+_RE_COLON_FIN_Z105 = re.compile(r'[\s\u202f\u00a0]*:$')
+_RE_NOTE_PROD_FR = ('Texte transcrit du manuel', 'Réserves de transcription')
+
+
+def _blocs_p_racine(html):
+    """Spans (début, fin) des <p> de premier niveau — hors conteneurs.
+    La mise en page ne touche jamais le contenu imbriqué (matn-box,
+    intro-arabe, bandeaux, tables, cartes de notes…)."""
+    resultats, profondeur, p_ouvert = [], 0, None
+    for m in _RE_TAG_Z105.finditer(html):
+        fermante, balise, autonome = m.group(1), m.group(2).lower(), m.group(3)
+        if balise != 'p' and balise not in _CONTENEURS_Z105:
+            continue
+        if autonome:
+            continue
+        if fermante:
+            if balise == 'p':
+                if p_ouvert is not None and profondeur == 0:
+                    resultats.append((p_ouvert, m.end()))
+                    p_ouvert = None
+            elif profondeur > 0:
+                profondeur -= 1
+        else:
+            if balise == 'p':
+                if p_ouvert is None and profondeur == 0:
+                    p_ouvert = m.start()
+            else:
+                if p_ouvert is not None:
+                    p_ouvert = None          # <p> contenant un bloc : on n'y touche pas
+                profondeur += 1
+    return resultats
+
+
+def _carte_texte_z105(frag):
+    """(texte plan concaténé, segments hors balises) — pour poser des balises
+    à des positions texte sans jamais scindre une balise."""
+    texte, segments, curseur = [], [], 0
+    for m in _RE_COURUN_Z105.finditer(frag):
+        if m.group(0)[0] == '<':
+            continue
+        debut = curseur
+        texte.append(m.group(0))
+        curseur += len(m.group(0))
+        segments.append((debut, curseur, m.start(), m.end()))
+    return ''.join(texte), segments
+
+
+def _texte_plan_z105(frag):
+    """Texte plan compacté — l'invariant d'intégrité du transformateur."""
+    return re.sub(r'\s+', ' ', html_mod.unescape(re.sub(r'<[^>]+>', '', frag))).strip()
+
+
+def _pos_html(segments, pos_texte):
+    """Position html d'un offset texte. Aux frontières de segments (pos ==
+    fin d'un run), la position appartient au run SUIVANT — renvoyer sa borne
+    html d'entrée (après les balises), jamais la sortie du run précédent
+    (avant les balises) : c'est ce qui éparpillait les jetons à cheval sur
+    deux cartes."""
+    for dt, ft, dh, _fh in segments:
+        if dt <= pos_texte < ft:
+            return dh + (pos_texte - dt)
+    for dt, ft, _dh, fh in reversed(segments):
+        if pos_texte == ft:
+            return fh
+    return None
+
+
+def _html_equilibre(frag):
+    """Vrai si toutes les balises du fragment sont fermées (garde-fou des
+    découpes : un fragment déséquilibré fait renoncer la transformation)."""
+    pile = []
+    for m in _RE_TAG_Z105.finditer(frag):
+        fermante, balise, autonome = m.group(1), m.group(2).lower(), m.group(3)
+        if autonome or balise in _VOID_Z105:
+            continue
+        if fermante:
+            if not pile or pile[-1] != balise:
+                return False
+            pile.pop()
+        else:
+            pile.append(balise)
+    return not pile
+
+
+def _genre_note_prod(texte):
+    """Reconnaissance des chapeaux de fabrication (jamais du contenu du livre)."""
+    for prefixe in _RE_NOTE_PROD_FR:
+        if texte.startswith(prefixe):
+            return 'fr'
+    t = texte.lstrip()
+    if t.startswith('\u0627\u0644\u0646\u0635') and 'منقول' in t[:40]:
+        return 'ar'
+    return None
+
+
+def _extraire_notes_production(html):
+    """Chapeaux de production retirés du flux de lecture, repliés dans un
+    bloc <details> en fin d'article. Texte intégralement conservé."""
+    sortis = []
+    for debut, fin in _blocs_p_racine(html):
+        bloc = html[debut:fin]
+        t = _texte_plan_z105(bloc)
+        if _genre_note_prod(t):
+            sortis.append((debut, fin, bloc))
+    if not sortis:
+        return html, ''
+    for debut, fin, _bloc in reversed(sortis):
+        html = html[:debut] + html[fin:]
+    corps = '\n'.join(b for _d, _f, b in reversed(sortis))
+    resume = ('ملاحظات النقل — المصدر والمنهج والتحفظات'
+              if any(_genre_note_prod(_texte_plan_z105(b)) == 'ar' for _d, _f, b in sortis)
+              else 'Notes de transcription — source, méthode et réserves')
+    _Z105['notes_prod'] += len(sortis)
+    bloc_details = (f'<details class="note-production"><summary>{resume}</summary>'
+                    f'<div class="note-corps">{corps}</div></details>')
+    return html, bloc_details
+
+
+def _convertir_label(inner):
+    """<p><strong>Rubrique :</strong> suite</p> → (intertitre html, reste html).
+    h3 si la rubrique est numérotée (« 1.Sa définition »), h2 sinon. Le
+    deux-points final — seul caractère soustrait — est comptabilisé."""
+    m = _RE_LABEL_Z105.match(inner)
+    if not m:
+        return None
+    label, rest = m.group(1), m.group(2)
+    label_txt = _texte_plan_z105(label)
+    if not (3 <= len(label_txt) <= 180):
+        return None
+    colon_interieur = bool(_RE_COLON_FIN_Z105.search(label))
+    colon_exterieur = not colon_interieur and bool(re.match(r'^[\s\u202f\u00a0]*:', rest))
+    if not (colon_interieur or colon_exterieur):
+        return None
+    if colon_interieur:
+        label_propre = _RE_COLON_FIN_Z105.sub('', label)
+        # l'espacement après le strong est conservé tel quel — le
+        # réassemblage doit être exact au blanc près (invariant du plan)
+    else:
+        label_propre = label
+        rest = re.sub(r'^[\s\u202f\u00a0]*:', '', rest, count=1)
+    niveau = 'h3' if re.match(r'^\d', label_txt) else 'h2'
+    intertitre = f'<{niveau} class="rubrique">{label_propre}</{niveau}>'
+    _Z105['rubriques'] += 1
+    _Z105['deux_points'] += 1
+    return intertitre, rest
+
+
+_RE_FRONT_ENUM_Z105 = re.compile(r'(?:^|[;.:]\s*)\s*(\d{1,2}\))(\s+)')
+
+def _decouper_enum(inner):
+    """Énumération « 1) … ; 2) … » en un seul pavé → (préambule, liste html).
+    Les marqueurs « N) » sont CONSERVÉS (enveloppés .marque-enum) — zéro
+    suppression de texte. Renonce au moindre déséquilibre de balises ou de
+    guillemets."""
+    texte, segments = _carte_texte_z105(inner)
+    if len(texte) < 350:
+        return None
+    marques = []
+    for m in _RE_FRONT_ENUM_Z105.finditer(texte):
+        d, f, c = m.start(1), m.end(1), m.end(2)
+        # Garde-fou anti-faux positif : un marqueur d'énumération ne s'ouvre
+        # jamais dans une parenthèse restée ouverte (références de versets
+        # « (33: 23) », sigles, parenthèses du savant…).
+        ouvrante = texte.rfind('(', 0, d)
+        if ouvrante != -1 and texte.find(')', ouvrante, d) == -1:
+            continue
+        marques.append((d, f, c))
+    if len(marques) < 2:
+        return None
+    pos = [(_pos_html(segments, d), _pos_html(segments, f), _pos_html(segments, c))
+           for d, f, c in marques]
+    if any(p is None for triple in pos for p in triple):
+        return None
+    items = []
+    for i, (_dm, _fm, cm) in enumerate(pos):
+        fin = pos[i + 1][0] if i + 1 < len(pos) else len(inner)
+        corps = inner[cm:fin]
+        t = _texte_plan_z105(corps)
+        if len(t) < 30 or t.count('«') != t.count('»') or not _html_equilibre(corps):
+            return None
+        items.append((inner[pos[i][0]:pos[i][1]], corps))
+    prelude = inner[:pos[0][0]]
+    if prelude.strip():
+        t = _texte_plan_z105(prelude)
+        if t.count('«') != t.count('»') or not _html_equilibre(prelude):
+            return None
+    else:
+        prelude = ''
+    liste = '<ol class="enum">' + ''.join(
+        f'<li><span class="marque-enum">{marque}</span> {corps}</li>'
+        for marque, corps in items) + '</ol>'
+    _Z105['listes'] += 1
+    _Z105['items_enum'] += len(items)
+    if prelude:
+        return f'<p class="enum-prelude">{prelude}</p>' + liste
+    return liste
+
+
+_RE_FRONT_MATN_Z105 = re.compile(r'[;]\s*(?=M\s?\d{4}\b)')
+
+def _decouper_matn(inner):
+    """Suite de textes « ; M#### (…) : … » en un seul pavé → cartes .matn-item.
+    Le texte est intégralement conservé ; les numéros seront chiffrés (.num-mutun)
+    par _poser_numeros."""
+    texte, segments = _carte_texte_z105(inner)
+    if len(texte) < 600:
+        return None
+    frontieres = [_pos_html(segments, m.end()) for m in _RE_FRONT_MATN_Z105.finditer(texte)]
+    if not frontieres or any(p is None for p in frontieres):
+        return None
+    morceaux = []
+    bornes = [0] + frontieres + [len(inner)]
+    for i in range(len(bornes) - 1):
+        morceau = inner[bornes[i]:bornes[i + 1]]
+        t = _texte_plan_z105(morceau)
+        if len(t) < 30 or t.count('«') != t.count('»') or not _html_equilibre(morceau):
+            return None
+        morceaux.append(morceau)
+    if len(morceaux) < 2:
+        return None
+    _Z105['cartes_matn'] += len(morceaux)
+    return ('<div class="suite-matn">'
+            + ''.join(f'<p class="matn-item">{m}</p>' for m in morceaux)
+            + '</div>')
+
+
+_RE_NUMEROS_Z105 = re.compile(r'\bM\s?(\d{4})\b')
+
+def _poser_numeros(frag):
+    """M#### → <span class="num-mutun">M####</span> (texte inchangé)."""
+    if not _RE_NUMEROS_Z105.search(frag):
+        return frag
+    texte, segments = _carte_texte_z105(frag)
+    if not _RE_NUMEROS_Z105.search(texte):
+        return frag
+    sorties, dernier_html = [], 0
+    for m in _RE_NUMEROS_Z105.finditer(texte):
+        p = _pos_html(segments, m.start())
+        q = _pos_html(segments, m.end())
+        if p is None or q is None:
+            continue
+        sorties.append(frag[dernier_html:p])
+        sorties.append(f'<span class="num-mutun">{frag[p:q]}</span>')
+        dernier_html = q
+    sorties.append(frag[dernier_html:])
+    sorti = ''.join(sorties)
+    # auto-contrôle : chaque jeton posé contient exactement son numéro
+    for m in re.finditer(r'<span class="num-mutun">([^<]*)</span>', sorti):
+        if not re.fullmatch(r'M\s?\d{4}', m.group(1)):
+            raise AssertionError(f'Z2-105 jeton éparpillé : « {m.group(1)[:40]} »')
+    _Z105['numeros'] += len(re.findall(r'<span class="num-mutun">', sorti))
+    return sorti
+
+
+def _enrober_citations(frag):
+    """Citations « … » longues (≥ 240 caractères, externes uniquement) →
+    bloc .citat — guillemets et texte conservés, seule une enveloppe s'ajoute."""
+    texte, segments = _carte_texte_z105(frag)
+    if texte.count('«') == 0 or texte.count('«') != texte.count('»'):
+        return frag
+    paires, pile = [], []
+    for m in re.finditer('«|»', texte):
+        if m.group(0) == '«':
+            pile.append(m.start())
+        else:
+            if not pile:
+                return frag
+            paires.append((pile.pop(), m.end()))
+    if pile:
+        return frag
+    externes = [(d, f) for d, f in paires
+                if not any(d2 < d and f < f2 for d2, f2 in paires)]
+    cibles = [(d, f) for d, f in externes
+              if f - d >= 240 and (f - d) <= .85 * len(texte)]
+    if not cibles:
+        return frag
+    for d, f in sorted(cibles, reverse=True):
+        pd = _pos_html(segments, d)
+        pf = _pos_html(segments, f)
+        if pd is None or pf is None:
+            return frag
+        essai = frag[:pf] + '</span>' + frag[pf:]
+        essai = essai[:pd] + '<span class="citat">' + essai[pd:]
+        if not _html_equilibre(essai):
+            return frag          # l'enveloppe croiserais une balise bloc : on renonce
+        frag = essai
+    _Z105['citations'] += len(cibles)
+    return frag
+
+
+def _traiter_paragraphe(bloc, arabe=False):
+    """Transformations d'un <p> racine : rubrique, énumération, suite de
+    textes, citations, numéros. Renvoie le html de remplacement ou None."""
+    m = re.match(r'<p([^>]*)>(.*)</p>\s*$', bloc, re.S | re.I)
+    if not m:
+        return None
+    inner0 = m.group(2)
+    if not _texte_plan_z105(inner0):
+        return None
+    intertitre = ''
+    inner = inner0
+    if not arabe:
+        conv = _convertir_label(inner)
+        if conv:
+            intertitre, inner = conv
+    sortie = None
+    if not arabe and inner:
+        sortie = _decouper_enum(inner)
+    if sortie is None and not arabe and inner:
+        sortie = _decouper_matn(inner)
+    if sortie is None:
+        corps = _enrober_citations(_poser_numeros(inner)) if inner else ''
+        sortie = f'<p{m.group(1)}>{corps}</p>' if corps else ''
+    else:
+        sortie = _enrober_citations(_poser_numeros(sortie))
+    # jonction intertitre/contenu : l'espace unique de la jonction (les blancs
+    # multiples se compactent de toute façon au niveau du plan) — l'intérieur
+    # des blocs (items, cartes) reste réassemblé exactement, sans blanc ajouté
+    html = (intertitre + ' ' + sortie) if (intertitre and sortie) else (sortie or intertitre)
+    # — intégrité : le texte plan ne change pas, sauf le deux-points de
+    #   rubrique absorbé par l'intertitre (seule soustraction autorisée) —
+    avant = _texte_plan_z105(inner0)
+    apres = _texte_plan_z105(html)
+    if avant != apres:
+        if not intertitre:
+            raise AssertionError(
+                f'Z2-105 intégrité du texte perdue : « {avant[:60]}… » != « {apres[:60]}… »')
+        i = avant.find(':', len(_texte_plan_z105(
+            re.search(r'<(h[23])[^>]*>(.*?)</\1>', intertitre, re.S).group(2))))
+        if i == -1 or re.sub(r'\s+', ' ', avant[:i] + avant[i + 1:]).strip() != apres:
+            raise AssertionError(
+                f'Z2-105 soustraction hors deux-points de rubrique : « {avant[:60]}… »')
+    return html if html != bloc else None
+
+
+def miser_en_page(html, arabe=False):
+    """Z2-105 — pose la structure éditoriale au rendu. Sources intouchées ;
+    chapeaux de production repliés ; rien n'est jamais supprimé du texte."""
+    if not html or '<p' not in html.lower():
+        return html
+    html, bloc_notes = _extraire_notes_production(html)
+    for debut, fin in reversed(_blocs_p_racine(html)):
+        bloc = html[debut:fin]
+        remplace = _traiter_paragraphe(bloc, arabe)
+        if remplace:
+            html = html[:debut] + remplace + html[fin:]
+    if bloc_notes:
+        html = html + '\n' + bloc_notes
+    return html
+
+
+def description_lecon(html_fr):
+    """160 premiers caractères de la leçon réelle — les chapeaux de production
+    (source/scans/OCR) n'entrent jamais dans les méta-descriptions ni OG."""
+    for debut, fin in _blocs_p_racine(html_fr):
+        t = _texte_plan_z105(html_fr[debut:fin])
+        if _genre_note_prod(t):
+            continue
+        return t[:160].strip()
+    return ''
+
+
 def carte_note_html(note, num=None):
     """Carte de note typée — bulle au padding uniforme des quatre côtés."""
     texte = str(note.get('note') or '').strip()
@@ -2957,7 +3349,7 @@ def html_pn(prec, suiv, url_sommaire):
 
 def page_lecon(livre, lecon, prec, suiv, programme_ar, date_fr):
     titre_page = f"Leçon {lecon['num']} — {livre['titleFr']} | Minhaj"
-    description = texte_plain(lecon['htmlFr'])[:160].strip()
+    description = description_lecon(lecon['htmlFr'])
     fil_niveau = (f'<a href="../../index.html#niveau-{esc(livre["niveauId"])}">{esc(livre["niveauFr"])}</a><span class="sep">›</span>'
                   if livre['niveauId'] else '')
     fil = (f'<nav class="fil"><a href="../../index.html">Accueil</a><span class="sep">›</span>'
@@ -2990,6 +3382,7 @@ def page_lecon(livre, lecon, prec, suiv, programme_ar, date_fr):
         bloc_comm = ''
     html_ar = uniformiser_lettres((lecon.get('htmlAr') or '').strip())
     if html_ar:
+        html_ar = miser_en_page(html_ar, arabe=True)   # Z2-105 — notes de production repliées
         if '<h1' not in html_ar.lower():
             html_ar = f'<h1>{esc(lecon["titleAr"])}</h1>\n{html_ar}'
         bascule = (
@@ -3011,6 +3404,7 @@ def page_lecon(livre, lecon, prec, suiv, programme_ar, date_fr):
             'x.setAttribute("aria-pressed",x===b?"true":"false")});'
             'var a=b.dataset.lang==="ar";fr.hidden=a;ar.hidden=!a;});});})();</script>'
         )
+        html_fr = miser_en_page(html_fr)          # Z2-105 — structure éditoriale posée au rendu
         html_fr = poser_espaces_phrases(html_fr)
         html_fr = poser_lettrines(html_fr)
         article = (f'{bascule}\n<article class="contenu lang-fr'
@@ -3018,6 +3412,7 @@ def page_lecon(livre, lecon, prec, suiv, programme_ar, date_fr):
                    f'<article class="contenu contenu-ar lang-ar" dir="rtl" lang="ar" hidden>'
                    f'\n{html_ar}\n</article>')
     else:
+        html_fr = miser_en_page(html_fr)          # Z2-105 — structure éditoriale posée au rendu
         html_fr = poser_espaces_phrases(html_fr)
         html_fr = poser_lettrines(html_fr)
         article = f'<article class="contenu{" avec-notes" if ancrees else ""}">\n{html_fr}\n</article>'
@@ -3059,6 +3454,7 @@ def page_introduction(livre, suiv, programme_ar, date_fr):
     it = livre['intro']
     if it['htmlFr']:
         contenu = enrober_fdqa(it['htmlFr'])
+        contenu = miser_en_page(contenu)          # Z2-105 — structure éditoriale posée au rendu
     else:
         contenu = f'<div class="intro-arabe" dir="rtl" lang="ar">\n{uniformiser_lettres(it["htmlAr"])}\n</div>'
     # Titre h1 garanti sur chaque page d'introduction (accessibilité / hiérarchie)
@@ -3702,6 +4098,13 @@ def main():
                      if l['ok'] and len(re.findall(r'<h1[\s>]', l['htmlFr'], re.I)) != 1)
     print(f'structure des titres : {n_sans_h2} leçons sans intertitre h2 (chantier éditorial '
           f'P1 — zones IA-2/IA-3) · {n_multi_h1} leçons avec 0 ou 2 h1 (garde-h1 au rendu)')
+    if any(_Z105.values()):
+        print(f'mise en page posée au rendu (Z2-105) : {_Z105["rubriques"]} intertitres posés '
+              f'({_Z105["deux_points"]} deux-points absorbés), {_Z105["listes"]} listes '
+              f'd\u2019énumération ({_Z105["items_enum"]} items), {_Z105["cartes_matn"]} cartes '
+              f'de textes, {_Z105["citations"]} citations en bloc, {_Z105["numeros"]} numéros '
+              f'de matn chiffrés, {_Z105["notes_prod"]} notes de production repliées — '
+              f'sources intouchées, intégrité du texte plan contrôlée bloc à bloc')
     # ---- gardes-fou qualité (audit automatique) : artefacts de transcription
     #      qui ne doivent jamais paraître dans une page publiée.
     _motif_incertitude = re.compile(r'\[[\u202f\u00a0 \t]*\?[\u202f\u00a0 \t]*\]')
