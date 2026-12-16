@@ -559,3 +559,15 @@ Stage Summary:
 - NOTE INTÉGRITÉ : aucun entry Z2-96→Z2-100 dans ce worklog (sessions précédentes documentées par messages de commit seulement, mécanisme connu de perte de session) — la chaîne Z2-96 (refonte milieu) → Z2-97 (retrait bandes sombres) → Z2-98 (zellige leitmotiv) → Z2-99 (écrin doré) → Z2-100 (portes de la bibliothèque) reste documentée dans les messages de commit git.
 - DÉCOMPTE : inchangé — 64 livres · 1887/1887 leçons transcrites · 1950/1950 documents savants · 205 commentaires. hadith-tanawi-2 : 19 « compositions de travail » toujours sans plages de pages imprimées (attend le PDF de l'utilisateur, cf. Z2-89).
 - trace 1a27e0c05f700385-z2-101-habillage-fond
+
+
+## Z2-102 (IA-2) — 2026-12-16 — Vérification « d'autres documents mal faits » (mandat utilisateur) : 3 notes de production internes retirées du texte public de L5/L6 (hadith-tanawi-2) — reste du corpus 100 % propre
+
+- MANDAT (« IL Y A PEUT ETRE D AUTRES DOCUMENTS QUI NE SONT PAS FAIT CORRECTEMENT TU DOIS VRAIMENT VERIFIER ») : balayage complet des 64 books JSON (champs html + htmlFr, 1950 documents) sur 6 marqueurs internes (A-REMPLACER, cf. Z2-, compteur compositions, balise*, IA-4 remplacée, trace 1a2…) + regex `pose R\d+ au gabarit R\d+`. Résultat : UN SEUL livre touché — hadith-tanawi-2 L5/L6 (les poses R845/R850/R851 postérieures au nettoyage Z2-86/Z2-91 n'avaient pas subi les deux passes) ; tout le reste du corpus est propre. Faux positif écarté : taqtit-tanawi-1 L13 (« balise » = commentaire littéraire sur la structure du document).
+- TROIS RETRAITS CHIRURGICAUX (scripts-ia2/nettoyage-notes-Z2-102.py, remplacements littéraux exacts sans resérialisation JSON) :
+  1. L5 chapeau : « , pose R845 au gabarit R816 » (numéros de livre de comptes internes — la provenance reste complète : PDF, éd. 2018, ISBN, pp. 34-39, marqueurs « area ») ;
+  2. L5 réserves de transcription : clause terminale « ; balise A-REMPLACER retirée (19 → 18). » (journal de production, mentionnait une balise de placeholder — c'est elle que le grep A-REMPLACER détectait : ce n'était PAS un placeholder actif, le html 12235 ch et le htmlFr 14658 ch sont les poses complètes R850) ;
+  3. L6 chapeau « , pose R851 au gabarit R816 » + clause terminale des réserves « ; composition IA-4 remplacée par la transcription intégrale (restait sans plage de pages imprimées, cf. Z2-89) — compteur compositions 18 → 17. ».
+- TYPOGRAPHIE : les deux htmlFr n'avaient pas subi la passe espaces fines (Z2-91 antérieure aux poses) — autofix-soft-Z91.py réexécuté (2 champs corrigés) ; qa_corpus.py : 0 document avec défaut, 0 défaut dur sur les 1950 documents.
+- VÉRIFICATIONS : build local vert 2016 pages ; pages rendues pdf-hadtan2-5/6 (racine + site/) : 0 marqueur interne ; chapeau rendu contrôlé au navigateur (« pages imprimées 34-39 ; les passages incertains… ») ; JSON valide 28 leçons.
+- trace 1a27e0c05f700385-z2-102-notes-internes
