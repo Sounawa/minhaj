@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Audit couleur WCAG 2.1 du site Minhaj — v7 (Z98 « appareil de
-commentaire » : ancres numérotées, cartes en marge, vocabulaire, avertissement
-— chaque paire nouvelle du bloc Z98 vérifiée ; v6 Z2-99 « écrin doré »).
+"""Audit couleur WCAG 2.1 du site Minhaj — v8 (Z2-100 « portes de la
+bibliothèque » : plaque dorée gravée de l'effectif + calligraphie arabe or
+des têtes de cycle ; v7 Z98 « appareil de commentaire »).
 Depuis Z2-96/Z2-97 le site n'a plus qu'UNE palette (parchemin, aucun chrome
 sombre : le mode nuit a été supprimé en Z2-96, les bandes sombres en Z2-97).
 Lit les valeurs réelles de scripts/site-style.css et calcule le ratio de
@@ -142,6 +142,9 @@ for nom, voile, coul, prof in VOILES:
         (f'cycle {nom} : méta',     '#6b5d43', voile, 'petit'),
         (f'cycle {nom} : arabe',    prof, voile, 'grand'),
         (f'cycle {nom} : compte',   prof, '#fffcf3', 'petit'),
+        (f'cycle {nom} : plaque effectif (or-p)', prof, '#f0dfae', 'petit'),
+        (f'cycle {nom} : arabe or (stop clair)', '#9c7619', voile, 'grand'),
+        (f'cycle {nom} : arabe or (stop sombre)', '#6b4f10', voile, 'grand'),
         (f'cycle {nom} : médaille', '#ffffff', coul, 'grand'),
     ]
 # nav cycle active : pilule pleine --nav-coul, pire cas = couleur la plus claire
@@ -149,7 +152,7 @@ nav_claire = max([c for _, _, c, _ in VOILES], key=luminance)
 P.append(('nav cycle active', '#f6efdb', nav_claire, 'petit'))
 
 echecs, sous_obj = [], []
-print('===== PARCHEMIN CONTINU — APPAREIL DE COMMENTAIRE (v7, Z98) =====')
+print('===== PORTES DE LA BIBLIOTHÈQUE SUR PARCHEMIN CONTINU (v8, Z2-100) =====')
 for lib, fg, bg, taille in P:
     fg = hexalpha(fg, bg)
     r = ratio(fg, bg)

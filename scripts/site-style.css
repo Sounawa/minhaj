@@ -987,3 +987,147 @@ main .heros h1 .arabe{color:#7a5a14;background:var(--or-titre);-webkit-backgroun
   main .heros::after{width:32px;height:32px;top:10px}
   .stats{box-shadow:0 1px 0 rgba(255,255,255,.7) inset,0 0 0 3px rgba(217,180,92,.13),0 12px 26px -20px rgba(120,90,30,.4)}
 }
+/* ==============================================================
+   Z2-100 — « PORTES DE LA BIBLIOTHÈQUE » : la sélection de série
+   (cycle-nav + têtes de cycle + sous-onglets niveau) est montée
+   au niveau du héros « alcôve d'or ». Mandat utilisateur : « la
+   première partie du site est excellente, la seconde est nulle ».
+   Point de vue : trois portes illuminées d'une bibliothèque de
+   manuscrits — cadre de manuscrit cousu d'or, médaille frappée
+   agrandie, plaque dorée gravée pour l'effectif, registre des
+   niveaux cerclé d'or, envol de la porte au survol. Uniquement
+   des dégradés, ombres et variables existantes (--cycle*,
+   --motif-or) : aucun nouveau data-URI, aucune couleur de texte
+   modifiée (QA : audit-couleur-Z94.py v7).
+   ============================================================== */
+
+/* — 1. barre d'onglets : pilules plus assurées, liseré d'or au survol — */
+.cycle-nav a{padding:7px 17px;font-size:.92rem;box-shadow:0 1px 0 rgba(255,255,255,.65) inset}
+.cycle-nav a:hover{box-shadow:0 1px 0 rgba(255,255,255,.65) inset,0 0 0 1.5px rgba(217,180,92,.35)}
+
+/* — 2. la porte : alcôve profonde (lueurs radiales) + zellige ample — */
+details.cycle{margin:40px 0 12px}
+.cycle-tete{padding:24px 26px;
+  background-image:
+    linear-gradient(90deg,transparent 6px,rgba(185,138,46,.55) 6px,rgba(185,138,46,.55) 7px,transparent 7px),
+    radial-gradient(560px 170px at 10% -20%,rgba(217,180,92,.22),transparent 70%),
+    radial-gradient(520px 190px at 100% 130%,rgba(122,106,44,.10),transparent 66%),
+    linear-gradient(122deg,var(--cycle-voile,#f3ead8),var(--carte-2) 88%)}
+.cycle-tete::before{opacity:.62;background-size:112px 112px}
+/* cadre de manuscrit cousu d'or — miroir du panneau de lecture (.contenu) */
+.cycle-tete::after{content:"";position:absolute;inset:7px;border:1px solid rgba(185,138,46,.45);
+  border-radius:12px;pointer-events:none}
+details.cycle[open]>summary.cycle-tete::after{border-radius:12px 12px 0 0}
+/* porte fermée : frise étoilée au bord inférieur — signature du héros et du pied */
+details.cycle:not([open])>.cycle-tete{
+  background-image:
+    linear-gradient(90deg,transparent 6px,rgba(185,138,46,.55) 6px,rgba(185,138,46,.55) 7px,transparent 7px),
+    var(--frise),
+    radial-gradient(560px 170px at 10% -20%,rgba(217,180,92,.22),transparent 70%),
+    radial-gradient(520px 190px at 100% 130%,rgba(122,106,44,.10),transparent 66%),
+    linear-gradient(122deg,var(--cycle-voile,#f3ead8),var(--carte-2) 88%);
+  background-repeat:no-repeat,repeat-x,no-repeat,no-repeat,no-repeat;
+  background-position:0 0,0 calc(100% - 12px),0 0,0 0,0 0;
+  background-size:auto,auto 10px,auto,auto,auto}
+
+/* — 3. envol de la porte fermée : translation + lueur d'or — */
+details.cycle>summary.cycle-tete{transition:filter .16s ease,box-shadow .16s ease,transform .16s ease}
+details.cycle>summary.cycle-tete:hover{
+  background-image:
+    linear-gradient(90deg,transparent 6px,rgba(185,138,46,.7) 6px,rgba(185,138,46,.7) 7px,transparent 7px),
+    var(--frise),
+    radial-gradient(560px 170px at 10% -20%,rgba(217,180,92,.26),transparent 70%),
+    radial-gradient(520px 190px at 100% 130%,rgba(122,106,44,.12),transparent 66%),
+    linear-gradient(122deg,var(--cycle-voile,#f3ead8),var(--carte) 88%);
+  background-repeat:no-repeat,repeat-x,no-repeat,no-repeat,no-repeat;
+  background-position:0 0,0 calc(100% - 12px),0 0,0 0,0 0;
+  background-size:auto,auto 10px,auto,auto,auto;
+  box-shadow:0 22px 38px -24px rgba(70,50,15,.55),0 0 0 1.5px rgba(185,138,46,.4);
+  transform:translateY(-3px)}
+details.cycle[open]>summary.cycle-tete:hover{transform:none;box-shadow:none;
+  background-image:
+    linear-gradient(90deg,transparent 6px,rgba(185,138,46,.55) 6px,rgba(185,138,46,.55) 7px,transparent 7px),
+    radial-gradient(560px 170px at 10% -20%,rgba(217,180,92,.26),transparent 70%),
+    radial-gradient(520px 190px at 100% 130%,rgba(122,106,44,.12),transparent 66%),
+    linear-gradient(122deg,var(--cycle-voile,#f3ead8),var(--carte) 88%);
+  background-repeat:no-repeat,no-repeat,no-repeat,no-repeat;
+  background-position:0 0,0 0,0 0,0 0;
+  background-size:auto,auto,auto,auto}
+
+/* — 4. médaille frappée agrandie (double cerclage or + éclat) — */
+.cycle-medaille{width:64px;height:64px;font-size:1.7rem;
+  background-image:linear-gradient(145deg,rgba(255,255,255,.22),transparent 42%);
+  transition:transform .18s ease,box-shadow .18s ease;
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.30),inset 0 0 0 3.5px rgba(90,62,15,.38),
+    0 0 0 5px rgba(185,138,46,.38),0 0 0 6.5px rgba(185,138,46,.14),0 10px 20px -8px rgba(90,60,10,.55)}
+details.cycle>summary.cycle-tete:hover .cycle-medaille{transform:scale(1.05);
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.34),inset 0 0 0 3.5px rgba(90,62,15,.42),
+    0 0 0 5px rgba(185,138,46,.55),0 0 0 6.5px rgba(185,138,46,.2),0 12px 22px -8px rgba(90,60,10,.6)}
+
+/* — 5. titres : échelle typographique du héros, diamant frappé,
+      calligraphie arabe en or dégradé (écho du héros, stops ≥ 3:1) — */
+.cycle-titres h2{font-size:1.58rem;letter-spacing:.012em}
+.cycle-titres h2::before{box-shadow:0 0 0 2.5px rgba(185,138,46,.38)}
+.cycle-titres .cycle-meta{font-size:.88rem;margin-top:4px}
+.cycle-ar{font-size:2.12rem;color:#7a5a14;background:var(--or-titre);
+  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+
+/* — 6. effectif : plaque dorée gravée (recette de la plaque du héros) — */
+.cycle-compte{padding:7px 16px;font-weight:700;font-variant-numeric:tabular-nums;
+  border-color:rgba(185,138,46,.62);background:linear-gradient(180deg,#fffdf6,#f0dfae);
+  box-shadow:0 1px 0 rgba(255,255,255,.85) inset,0 0 0 3px rgba(217,180,92,.16),0 5px 12px -6px rgba(120,90,30,.45)}
+
+/* — 7. chevron : anneau d'or au survol — */
+.cycle-chev{transition:transform .24s ease,background .15s ease,box-shadow .15s ease,border-color .15s ease}
+details.cycle>summary.cycle-tete:hover .cycle-chev{box-shadow:0 0 0 2.5px rgba(217,180,92,.35)}
+
+/* — 8. corps de cycle : couture plus chaude, même voile — */
+.cycle-corps{border-color:#cdb787;background:rgba(255,252,243,.55)}
+
+/* — 9. registre des niveaux : lignes cerclées d'or, survol en gradin — */
+details.niveau{border-color:#cdb787;box-shadow:0 10px 24px -20px rgba(70,50,15,.4)}
+details.niveau[open]{box-shadow:0 14px 30px -22px rgba(70,50,15,.5),0 0 0 1px rgba(185,138,46,.18)}
+.niveau-badge{box-shadow:0 0 0 2px rgba(217,180,92,.42),0 6px 14px -7px rgba(50,32,8,.7),inset 0 1px 0 rgba(255,255,255,.24)}
+details.niveau>summary.niveau-tete:hover{background:linear-gradient(90deg,rgba(240,223,174,.34),rgba(240,223,174,.08) 58%,transparent)}
+.niveau-filet{background:linear-gradient(90deg,rgba(185,138,46,.55),transparent)}
+.niveau-n{border-color:rgba(185,138,46,.5);background:rgba(240,223,174,.3);font-weight:700}
+
+/* — 10. mobile : la porte se resserre sans perdre ses ornements ;
+      rangée 1 = médaille + titres + chevron, rangée 2 = calligraphie
+      d'or, rangée 3 = plaque gravée — le chevron n'est plus orphelin — */
+@media (max-width:760px){
+  .cycle-medaille{width:54px;height:54px;font-size:1.5rem}
+  .cycle-titres h2{font-size:1.36rem;padding-inline-start:18px}
+  .cycle-titres h2::before{width:8px;height:8px;top:.52em}
+  .cycle-tete{padding:16px 18px;gap:10px 14px}
+  .cycle-tete::after{inset:5px}
+  .cycle-nav a{padding:6px 14px;font-size:.88rem}
+  .cycle-titres{min-width:0;flex:1}
+  .cycle-ar{order:5;flex-basis:100%;white-space:normal;font-size:1.72rem;margin-top:2px}
+  .cycle-compte{order:6;margin-inline-start:auto;margin-top:2px}
+  /* registre des niveaux : rangée 1 = badge + libellés (l'arabe respire
+     sur toute la largeur), rangée 2 = effectif + chevron alignés à droite */
+  .niveau-filet{display:none}
+  details.niveau>summary.niveau-tete{flex-wrap:wrap;gap:6px 12px;padding:12px 14px}
+  .niveau-badge{min-width:44px;height:44px;font-size:1.08rem}
+  .niveau-lib{flex:1 1 calc(100% - 100px)}
+  .niveau-lib .niveau-ar{font-size:1.16rem;line-height:1.8}
+  .niveau-n{margin-inline-start:auto;font-size:.7rem;padding:3px 10px}
+}
+
+/* — 10 bis. très petits écrans : la calligraphie et la plaque gravée
+      sont restaurées — chaque porte gagne des rangées dédiées, la
+      dissimulation d'origine (Z2-96) n'a plus lieu d'être — */
+@media (max-width:420px){
+  .cycle-ar{display:block}
+  .cycle-compte{display:block}
+}
+
+/* — 11. entrée en cascade des trois portes (une seule fois, au chargement) — */
+@media (prefers-reduced-motion:no-preference){
+  details.cycle{opacity:0;transform:translateY(14px);
+    animation:surgit .6s cubic-bezier(.22,.8,.36,1) forwards}
+  details.cycle:nth-of-type(1){animation-delay:.28s}
+  details.cycle:nth-of-type(2){animation-delay:.42s}
+  details.cycle:nth-of-type(3){animation-delay:.56s}
+}
