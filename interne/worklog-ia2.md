@@ -545,3 +545,17 @@ Stage Summary:
 - VÉRIFICATIONS : build local vert — « traduction savante : 1950 / 1950 documents traduits (0 en attente du cap savant) », 2 016 pages ; accueil + avancement rendus « 0 en attente du cap · 0 leçons encore à transcrire » ; badges « ✦ savante » rendus sur les 4 pages de leçons ; qa_corpus.py 0 défaut DUR (557 docs doux, usul-fiqh-tanawi-1 sort du tableau).
 - DÉCOMPTE : 64 livres · 1887/1887 leçons transcrites · 1950/1950 documents savants (0 attente) · 205 commentaires. hadith-tanawi-2 : inchangé (19 « compositions de travail » sans plages de pages imprimées — aucune source numérique officielle accessible, cf. Z2-89 ; attend le PDF de l'utilisateur).
 - trace 1a27863b9b23d4dd-z2-90-cap-usul1
+
+
+## Z2-101 (IA-2) — 2026-12-16 — « Habillage du fond » : le parchemin nu derrière les bandeaux reçoit le leitmotiv zellige (mandat : « derrière le bandeau c'est une couleur fade, aucun habillage, rien » — capture d'écran à l'appui)
+
+- DIAGNOSTIC (capture utilisateur 167×492, ~89 % d'un seul aplat #f4ecda ≈ --fond) : le fond de page DERRIÈRE les bandeaux magnifiques (livre-tête, portes, héros) restait un parchemin nu — grain + deux lueurs collées aux extrémités (Z2-99), rien entre les deux : c'est la « couleur fade, aucun habillage » désignée. Audit rendu réel (agent-browser, 1440px) : ~340px d'aplat plat de chaque côté des cartes de lecture.
+- REMÈDE en quatre mouvements, tous dans le monde parchemin existant (aucune nouvelle couleur de texte, aucun nouveau data-URI hors une variante) :
+  1. `--motif-fond` : nouvelle tuile zellige 132px (mêmes chemins que --motif, trait olive .075 — un chuchotement) posée en couche de fond sur TOUT le corps ; le leitmotiv de la première partie couvre désormais chaque page entre en-tête, héros et cartes ;
+  2. deux lueurs latérales à mi-hauteur (2 % 46 % / 98 % 58 %) pour que les pages longues respirent sur toute la hauteur ;
+  3. colonnades latérales fixes ≥1200px (body::before/after, 34px, zellige or opacité .4 + filet d'or .30, fondu vertical masqué 140px) — marges de manuscrit ; cachées <1200px et à l'impression, zéro overflow mobile (scrollWidth 390 vérifié) ;
+  4. aura d'alcôve d'or derrière .livre-tête et .contenu (halo 64-84px) — les grands bandeaux de lecture sont posés dans une lumière ; bonus : frise étoilée cousue au bord du .bandeau (404/ancien lecteur).
+- QA : audit-couleur-Z94.py — 84 paires, 0 échec AA (inchangé, aucune couleur de texte touchée) ; build local vert 2 016 pages (root + site/ resynchronisés, 404/hors-ligne embarquant le CSS inline) ; sw.js cache v4 → v5 (invalide le CSS en cache des visiteurs fidèles) ; mobile 390px sans débordement ; reduced-motion inchangé (aucune animation nouvelle).
+- NOTE INTÉGRITÉ : aucun entry Z2-96→Z2-100 dans ce worklog (sessions précédentes documentées par messages de commit seulement, mécanisme connu de perte de session) — la chaîne Z2-96 (refonte milieu) → Z2-97 (retrait bandes sombres) → Z2-98 (zellige leitmotiv) → Z2-99 (écrin doré) → Z2-100 (portes de la bibliothèque) reste documentée dans les messages de commit git.
+- DÉCOMPTE : inchangé — 64 livres · 1887/1887 leçons transcrites · 1950/1950 documents savants · 205 commentaires. hadith-tanawi-2 : 19 « compositions de travail » toujours sans plages de pages imprimées (attend le PDF de l'utilisateur, cf. Z2-89).
+- trace 1a27e0c05f700385-z2-101-habillage-fond

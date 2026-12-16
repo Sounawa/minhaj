@@ -854,12 +854,17 @@ main .heros::before{opacity:.75}
   --or-titre-clair:linear-gradient(94deg,#6b4f10 6%,#a9821f 44%,#8a651c 74%,#9c7619 98%);
 }
 
-/* — 1. profondeur atmosphérique du parchemin (lueurs douces) — */
+/* — 1. profondeur atmosphérique du parchemin (lueurs douces) —
+      Z2-101 : deux lueurs latérales à mi-hauteur + filigrane zellige
+      (--motif-fond) pour habiller le fond derrière les bandeaux — */
 body{
   background-image:
     radial-gradient(1100px 520px at 8% -6%,rgba(217,180,92,.14),transparent 62%),
     radial-gradient(900px 480px at 96% 2%,rgba(122,106,44,.10),transparent 60%),
+    radial-gradient(760px 520px at 2% 46%,rgba(217,180,92,.07),transparent 62%),
+    radial-gradient(760px 520px at 98% 58%,rgba(122,106,44,.06),transparent 62%),
     radial-gradient(1400px 780px at 50% 118%,rgba(140,110,45,.11),transparent 65%),
+    var(--motif-fond),
     var(--grain);
 }
 @supports (scrollbar-width:thin){
@@ -1143,6 +1148,51 @@ details.niveau>summary.niveau-tete:hover{background:linear-gradient(90deg,rgba(2
   details.cycle:nth-of-type(1){animation-delay:.28s}
   details.cycle:nth-of-type(2){animation-delay:.42s}
   details.cycle:nth-of-type(3){animation-delay:.56s}
+}
+
+/* ==============================================================
+   Z2-101 — « HABILLAGE DU FOND » (mandat utilisateur : « derrière
+   le bandeau c'est une couleur fade, aucun habillage, rien » —
+   capture d'écran : bande verticale de parchemin nu). Le leitmotiv
+   zellige de la première partie s'étend désormais au fond de page :
+   1. filigrane zellige sur tout le corps (--motif-fond, tuile 132px,
+      trait à peine perceptible) — le parchemin ouvert entre en-tête,
+      héros et cartes n'est plus une couleur plate ;
+   2. deux lueurs latérales à mi-hauteur (cf. bloc body de Z2-99) ;
+   3. colonnades latérales fixes ≥1200px : bandes de zellige or +
+      filet d'or, fondu vertical, marges de manuscrit ;
+   4. aura d'alcôve d'or derrière les deux grands bandeaux de lecture
+      (.livre-tête et .contenu) ;
+   5. frise étoilée cousue au bord du .bandeau (404, ancien lecteur).
+   Aucune couleur de texte modifiée — QA audit-couleur-Z94.py inchangé.
+   ============================================================== */
+
+/* — 0. nouvel outillage : le zellige du fond (tuile ample, whisper) — */
+:root{
+  --motif-fond:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='132' height='132' viewBox='0 0 84 84'%3E%3Cg fill='none' stroke='%238a9a55' stroke-opacity='.075'%3E%3Cpath d='M42 9 L50 34 L75 42 L50 50 L42 75 L34 50 L9 42 L34 34 Z'/%3E%3Crect x='27' y='27' width='30' height='30' transform='rotate(45 42 42)'/%3E%3Ccircle cx='42' cy='42' r='5'/%3E%3Ccircle cx='0' cy='0' r='15'/%3E%3Ccircle cx='84' cy='0' r='15'/%3E%3Ccircle cx='0' cy='84' r='15'/%3E%3Ccircle cx='84' cy='84' r='15'/%3E%3C/g%3E%3C/svg%3E")
+}
+
+/* — 2. colonnades latérales : marges de manuscrit (≥1200px, fixes) — */
+@media (min-width:1200px){
+  body::before,body::after{content:"";position:fixed;top:0;bottom:0;width:34px;z-index:0;pointer-events:none;
+    background-image:var(--motif-or);background-size:64px 64px;opacity:.4;
+    -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 140px,#000 calc(100% - 140px),transparent 100%);
+    mask-image:linear-gradient(180deg,transparent 0,#000 140px,#000 calc(100% - 140px),transparent 100%)}
+  body::before{left:0;border-inline-end:1px solid rgba(185,138,46,.30)}
+  body::after{right:0;border-inline-start:1px solid rgba(185,138,46,.30)}
+}
+
+/* — 3. aura d'alcôve derrière les deux grands bandeaux de lecture — */
+.livre-tete{box-shadow:0 6px 22px -14px rgba(90,70,30,.45),0 24px 64px -32px rgba(185,138,46,.5)}
+.contenu{box-shadow:0 22px 44px -28px rgba(70,50,15,.55),0 28px 84px -36px rgba(185,138,46,.5)}
+
+/* — 4. le bandeau (404, ancien lecteur) reçoit la frise signature — */
+.bandeau::after{content:"";display:block;height:9px;margin-top:7px;
+  background:var(--frise);background-repeat:repeat-x;background-position:0 0;background-size:auto 9px;opacity:.85}
+
+/* — 5. impression : les colonnades ne s'impriment pas — */
+@media print{
+  body::before,body::after{display:none}
 }
 
 </style>
