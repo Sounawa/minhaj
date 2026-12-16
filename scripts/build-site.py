@@ -1784,8 +1784,20 @@ def poser_espaces_phrases(html):
        avant, jamais un chiffre — horaires 12:30 et ratios 3:1
        intouchés —, jamais « // » — URL intouchées ; l'écriture
        arabe, hors classe latine, n'est jamais altérée)."""
+    # R854 — les entités HTML (« &nbsp; » : 56 par page et plus) contiennent
+    # un « ; » que _RE_PONCT prenait pour une ponctuation de phrase — d'où les
+    # « a dit ; : » et « purification ; ? » visibles dans tout le corpus.
+    # Les entités sont mises sous placeholder le temps des deux substitutions,
+    # puis restituées à l'identique.
+    entites = {}
+    def _protege(m):
+        entites[len(entites)] = m.group(0)
+        return f'\x00{len(entites) - 1}\x00'
+    html = re.sub(r'&[A-Za-z][A-Za-z0-9]*;|&#\d+;', _protege, html)
     html = _RE_GLUE.sub(lambda m: f'{m.group(1)}. {m.group(2)}', html)
     html = _RE_PONCT.sub(lambda m: f'{m.group(1)}\u202f{m.group(2)} ', html)
+    for _i, _e in entites.items():
+        html = html.replace(f'\x00{_i}\x00', _e)
     return html
 
 
@@ -2344,114 +2356,9 @@ def ancrer_notes(html_fr, comm):
     return ''.join(morceaux), restantes
 
 
-CSS_COMM = """<style>
-/* ============================================================
-   Z98 — Appareil de commentaire refondu (audit mise en page).
-   Géométrie : la mesure de lecture des leçons commentées = celle
-   des leçons simples (656px) ; le rail 20rem est un débord du
-   contenu, jamais une soustraction au texte. Notes fermées par
-   défaut (✦→1,2,3 numérotées en compteur CSS), cartes reliées à
-   leur ancre par la même numérotation. Registre typographique
-   d'édition savante : petites capitales, pas d'emoji.
-   ============================================================ */
-.essentiel-comm{display:flex;flex-wrap:wrap;gap:.8rem;align-items:flex-start;
-  background:linear-gradient(135deg,var(--carte-2),var(--carte));border:1px solid var(--ligne);
-  border-inline-start:5px solid var(--olive);border-radius:10px;
-  padding:.9rem 1rem;margin:1.2rem 0}
-.essentiel-comm .puce{font-size:1.3rem;line-height:1;color:var(--olive-f)}
-.essentiel-comm .texte{flex:1 1 24ch}
-.essentiel-comm .texte strong{color:var(--olive-f);display:block;margin-bottom:.1rem}
-.essentiel-comm .texte p{margin:.2rem 0;font-size:.98rem}
-.essentiel-comm .compte{font-size:.75rem;font-weight:700;color:var(--olive-f);
-  background:var(--carte);border:1px solid var(--ligne);border-radius:999px;
-  padding:.15rem .7rem;white-space:nowrap;align-self:center}
-
-/* — ancre numérotée dans le texte + note pliable — */
-article.avec-notes{counter-reset:note-com}
-.contenu :is(h1,h2,h3,h4,p,blockquote,ul,ol,li){position:relative}
-article.avec-notes :is(p,h1,h2,h3,h4,h5,h6,li,blockquote){position:relative}
-.ancre-comm{white-space:nowrap;cursor:pointer;counter-increment:note-com}
-.ancre-comm > input{position:absolute;opacity:0;pointer-events:none}
-.ancre-comm .num{display:inline-flex;align-items:center;justify-content:center;
-  min-width:1.3em;height:1.3em;margin:0 .18em;border-radius:50%;
-  background:var(--or-p);color:#7a5a17;border:1px solid var(--or);
-  font-size:.72em;font-weight:800;vertical-align:super}
-.ancre-comm .num::before{content:counter(note-com)}
-.ancre-comm > input:checked ~ .num{background:var(--or-f);color:#fffdf6;border-color:var(--or-f)}
-.ancre-comm > input:focus-visible ~ .num{outline:2px solid var(--or);outline-offset:2px}
-.ancre-comm .note{display:none;white-space:normal}
-@media (max-width:1059px){
-  .ancre-comm > input:checked ~ .note{display:block;margin:.5rem 0}
-  .ancre-comm > input:checked ~ .note .carte-note{border-inline-start:4px solid var(--or)}
-}
-@media (min-width:1060px){
-  main.lecture.avec-notes{max-width:1240px}
-  .contenu.avec-notes{max-width:1080px;--marge-comm:20rem;padding-inline-end:var(--marge-comm)}
-  .ancre-comm > input:checked ~ .note{display:block;position:absolute;z-index:2;
-    inset-inline-start:calc(100% + 1.4rem);width:calc(var(--marge-comm) - 2.2rem);
-    font-size:.84rem;line-height:1.55}
-}
-
-/* — carte de note typée : pastille numérotée + étiquette en petites caps — */
-.carte-note{display:block;background:var(--carte);border:1px solid var(--ligne);
-  border-radius:10px;padding:.8rem .95rem;box-shadow:0 1px 3px rgba(60,50,30,.08)}
-.ancre-comm .note .carte-note::before{content:counter(note-com);
-  display:inline-flex;align-items:center;justify-content:center;
-  min-width:1.55em;height:1.55em;margin-inline-end:.5rem;border-radius:50%;
-  background:var(--or-f);color:#fffdf6;font-size:.82rem;font-weight:800;
-  vertical-align:middle}
-.carte-note .type{font-size:.68rem;font-weight:800;letter-spacing:.07em;
-  text-transform:uppercase;
-  display:inline-flex;align-items:center;gap:.3rem;padding:.2rem .6rem;
-  border-radius:999px;margin:0 0 .5rem;vertical-align:middle}
-.t-def{background:#e7ebf3;color:#3f4d6b}
-.t-regle{background:#eef1e4;color:#3c4818}
-.t-debat{background:#f7e6dd;color:#8c4212}
-.t-attention{background:#fbeaea;color:#a33a3a}
-.t-methode{background:#eef4ee;color:#3f7a46}
-.t-langue{background:var(--or-p);color:#7a5a17}
-.carte-note .note-txt{display:block;margin:0;line-height:1.55}
-.carte-note .num-note{display:inline-block;font-size:.75rem;font-weight:800;
-  color:var(--or-f);margin-inline-end:.4rem}
-
-/* — bloc de fin : à retenir, notes libres, explication, vocabulaire —
-   séparé du texte par un filet à accent doré, comme une fin de
-   chapitre d'édition savante. */
-.commentaire{margin:1.6rem 0 0}
-.comm-fin{margin:2.4rem 0 0;display:grid;gap:1.2rem;position:relative;
-  border-top:1px solid var(--ligne-2);padding-top:1.4rem}
-.comm-fin::before{content:"";position:absolute;top:-2px;inset-inline-start:0;
-  width:104px;height:3px;border-radius:2px;background:var(--or)}
-.comm-fin h3{margin:0 0 .4rem;font-size:.78rem;text-transform:uppercase;
-  letter-spacing:.09em;color:var(--olive-f);font-weight:800}
-.comm-retenir{background:var(--carte-2);border:1px solid var(--ligne);
-  border-inline-start:4px solid var(--olive);border-radius:10px;
-  padding:1rem 1.2rem;margin:0}
-.comm-retenir ul{list-style:none;margin:0;padding:0}
-.comm-retenir li{display:flex;gap:.5rem;align-items:baseline;margin:.4rem 0;font-size:.97rem}
-.comm-retenir li::before{content:"✓";color:var(--olive);font-weight:800;flex:none}
-.comm-retenir li > span{min-width:0}
-.comm-notes-libres{display:flex;flex-direction:column;gap:12px;margin:.2rem 0}
-.comm-explication{margin:.2rem 0}
-.comm-explication p{margin:.5em 0;line-height:1.8}
-.comm-vocab{width:100%;border-collapse:collapse;margin:.6rem 0;
-  background:var(--carte);border:1px solid var(--ligne)}
-.comm-vocab th{background:var(--carte-2);font-size:.68rem;text-transform:uppercase;
-  letter-spacing:.08em;color:var(--gris);text-align:start;padding:.55rem .8rem;
-  border-bottom:1px solid var(--ligne-2)}
-.comm-vocab td{border-top:1px dashed var(--ligne);padding:.5rem .8rem;vertical-align:top}
-.comm-vocab tbody tr:first-child td{border-top:0}
-.comm-v-ar{font-family:var(--naskh);font-size:1.08rem;white-space:nowrap;color:var(--encre)}
-.comm-v-tr{color:var(--encre-2);font-style:italic;white-space:nowrap}
-.comm-avert{background:#f6e3d8;border:1px solid #e4c4ae;border-radius:10px;
-  padding:.7rem .9rem;font-size:.9rem;color:#7c3a12;margin:0}
-.comm-sig{font-size:.75rem;color:var(--gris);border-top:1px dashed var(--ligne);
-  padding-top:.5rem;margin:1rem 0 0}
-.comm-sig .comm-ar{margin-inline-start:.4rem}
-@media (max-width:640px){
-  .comm-vocab{display:block;overflow-x:auto}
-}
-</style>"""
+CSS_COMM = ''  # R854 : la copie inline Z98 (qui écrasait la feuille externe
+# après coup dans la cascade) est retirée — tous les styles de l'appareil
+# de commentaire vivent dans scripts/site-style.css, source unique.
 
 
 def bandeau_essentiel_html(comm, n_notes, n_ancrees):
@@ -3363,6 +3270,44 @@ def page_lecon(livre, lecon, prec, suiv, programme_ar, date_fr):
     puce_ia = (f'<span class="puce-trad auto" title="Agent de traduction — auteur de la traduction '
                f'de cette leçon">Par {esc(lecon.get("ia", "IA-1"))}</span>')
     etat = f'<p class="trad-etat">{puce_trad} {puce_ia}</p>'
+    # R854 — « page de titre » d'édition : médaillon numéroté, livre/niveau
+    # en petites capitales, puis la rangée d'état (traduction + langue).
+    # La mise en page de la leçon commence par une vraie page de titre,
+    # plus aucun badge administratif éparpillé au-dessus de la carte.
+    lf_niveau = ''
+    if livre['niveauId'] and (livre['niveauFr'] or '').strip().lower() not in (livre['titleFr'] or '').strip().lower():
+        lf_niveau = f'<span class="lf-niveau">{esc(livre["niveauFr"])}</span>'
+    bascule_front = ''
+    if (lecon.get('htmlAr') or '').strip():
+        bascule_front = ('<div class="bascule-lang" role="tablist">'
+            '<button type="button" class="actif" data-lang="fr" aria-pressed="true">Français</button>'
+            '<button type="button" data-lang="ar" aria-pressed="false">العربية</button></div>\n'
+            '<style>.bascule-lang{display:flex;flex-wrap:wrap;gap:8px;margin:0;justify-content:center}'
+            '.bascule-lang button{font:inherit;font-size:.86rem;padding:5px 17px;border-radius:99px;'
+            'border:1px solid var(--ligne-2,#d8cfb4);background:rgba(255,252,243,.6);cursor:pointer;'
+            'color:var(--encre-2,#614f38)}'
+            '.bascule-lang button:hover{border-color:var(--or,#b98a2e);color:var(--encre,#2b2113)}'
+            '.bascule-lang button.actif{background:var(--olive-f,#3c4818);color:#f2ecd9;'
+            'border-color:var(--olive-f,#3c4818)}'
+            '.contenu-ar{direction:rtl;text-align:right;line-height:1.9;font-size:1.06rem}'
+            '.contenu-ar ul{padding-right:1.6em;padding-left:0}'
+            '.contenu-ar h1,.contenu-ar h2,.contenu-ar h3,.contenu-ar h4{text-align:right}</style>\n'
+            '<script>(function(){function init(){'
+            'var bs=document.querySelectorAll(".bascule-lang button");if(!bs.length)return;'
+            'var fr=document.querySelector(".lang-fr"),ar=document.querySelector(".lang-ar");'
+            'if(!fr||!ar)return;'
+            'bs.forEach(function(b){b.addEventListener("click",function(){'
+            'bs.forEach(function(x){x.classList.toggle("actif",x===b);'
+            'x.setAttribute("aria-pressed",x===b?"true":"false")});'
+            'var a=b.dataset.lang==="ar";fr.hidden=a;ar.hidden=!a;});});}'
+            'if(document.readyState!=="loading")init();'
+            'else document.addEventListener("DOMContentLoaded",init);})();</script>')
+    front = f"""<section class="lecon-front">
+<p class="lf-medaille" aria-hidden="true"><span>{esc(str(lecon['num']))}</span></p>
+<p class="lf-lecon">Leçon {esc(str(lecon['num']))}</p>
+<p class="lf-livre">{enrober_fdqa(esc(livre['titleFr']))}{lf_niveau}</p>
+<div class="lf-meta">{etat}{bascule_front}</div>
+</section>"""
     # Mission « leçon + commentaire » : le commentaire s'ajoute SOUS la leçon
     # (mode les-deux, défaut), est masqué (mode lecon) ou remplace la leçon
     # quand il existe (mode commentaire — repli sur la leçon sinon).
@@ -3385,29 +3330,10 @@ def page_lecon(livre, lecon, prec, suiv, programme_ar, date_fr):
         html_ar = miser_en_page(html_ar, arabe=True)   # Z2-105 — notes de production repliées
         if '<h1' not in html_ar.lower():
             html_ar = f'<h1>{esc(lecon["titleAr"])}</h1>\n{html_ar}'
-        bascule = (
-            '<div class="bascule-lang" role="tablist">'
-            '<button type="button" class="actif" data-lang="fr" aria-pressed="true">Français</button>'
-            '<button type="button" data-lang="ar" aria-pressed="false">العربية</button></div>\n'
-            '<style>.bascule-lang{display:flex;gap:8px;margin:18px 0 0}'
-            '.bascule-lang button{font:inherit;padding:7px 18px;border-radius:99px;'
-            'border:1px solid var(--ligne-2,#d8cfb4);background:transparent;cursor:pointer}'
-            '.bascule-lang button.actif{background:var(--olive-f,#5b6a2c);color:#f2ecd9;'
-            'border-color:var(--olive-f,#5b6a2c)}'
-            '.contenu-ar{direction:rtl;text-align:right;line-height:1.9;font-size:1.06rem}'
-            '.contenu-ar ul{padding-right:1.6em;padding-left:0}'
-            '.contenu-ar h1,.contenu-ar h2,.contenu-ar h3,.contenu-ar h4{text-align:right}</style>\n'
-            '<script>(function(){var bs=document.querySelectorAll(".bascule-lang button");if(!bs.length)return;'
-            'var fr=document.querySelector(".lang-fr"),ar=document.querySelector(".lang-ar");'
-            'bs.forEach(function(b){b.addEventListener("click",function(){'
-            'bs.forEach(function(x){x.classList.toggle("actif",x===b);'
-            'x.setAttribute("aria-pressed",x===b?"true":"false")});'
-            'var a=b.dataset.lang==="ar";fr.hidden=a;ar.hidden=!a;});});})();</script>'
-        )
         html_fr = miser_en_page(html_fr)          # Z2-105 — structure éditoriale posée au rendu
         html_fr = poser_espaces_phrases(html_fr)
         html_fr = poser_lettrines(html_fr)
-        article = (f'{bascule}\n<article class="contenu lang-fr'
+        article = (f'<article class="contenu lang-fr'
                    f'{" avec-notes" if ancrees else ""}">\n{html_fr}\n</article>\n'
                    f'<article class="contenu contenu-ar lang-ar" dir="rtl" lang="ar" hidden>'
                    f'\n{html_ar}\n</article>')
@@ -3424,7 +3350,7 @@ def page_lecon(livre, lecon, prec, suiv, programme_ar, date_fr):
         corps_centre = article
     corps = f"""<main class="lecture{" avec-notes" if ancrees else ""}">
 {fil}
-{etat}
+{front}
 {corps_centre}
 {html_pn(prec, suiv, 'index.html')}
 </main>"""
