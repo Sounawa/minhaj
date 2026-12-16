@@ -582,14 +582,16 @@ details.lecon .contenu::before,details.lecon .contenu::after{display:none}
 }
 
 /* ============================================================
-   Commentaire pédagogique v2 — bandeau « L’essentiel », notes
-   ancrées ✦ pliables (motif Tufte-CSS : label + case à cocher +
-   note en marge), cartes typées, à retenir en checklist.
-   Le marquage s’ajoute au rendu : le htmlFr source n’est jamais
-   modifié. Bulles au padding uniforme des quatre côtés.
+   Z98 — Appareil de commentaire refondu (audit mise en page).
+   Géométrie : la mesure de lecture des leçons commentées = celle
+   des leçons simples (656px) ; le rail 20rem est un débord du
+   contenu, jamais une soustraction au texte. Notes fermées par
+   défaut (✦→1,2,3 numérotées en compteur CSS), cartes reliées à
+   leur ancre par la même numérotation. Registre typographique
+   d'édition savante : petites capitales, pas d'emoji.
    ============================================================ */
 .essentiel-comm{display:flex;flex-wrap:wrap;gap:.8rem;align-items:flex-start;
-  background:linear-gradient(135deg,#eef1e4,#fbfaf4);border:1px solid #cdd8b6;
+  background:linear-gradient(135deg,var(--carte-2),var(--carte));border:1px solid var(--ligne);
   border-inline-start:5px solid var(--olive);border-radius:10px;
   padding:.9rem 1rem;margin:1.2rem 0}
 .essentiel-comm .puce{font-size:1.3rem;line-height:1;color:var(--olive-f)}
@@ -597,18 +599,21 @@ details.lecon .contenu::before,details.lecon .contenu::after{display:none}
 .essentiel-comm .texte strong{color:var(--olive-f);display:block;margin-bottom:.1rem}
 .essentiel-comm .texte p{margin:.2rem 0;font-size:.98rem}
 .essentiel-comm .compte{font-size:.75rem;font-weight:700;color:var(--olive-f);
-  background:var(--carte);border:1px solid #cdd8b6;border-radius:999px;
+  background:var(--carte);border:1px solid var(--ligne);border-radius:999px;
   padding:.15rem .7rem;white-space:nowrap;align-self:center}
 
-/* — ancre ✦ dans le texte + note pliable — */
+/* — ancre numérotée dans le texte + note pliable — */
+article.avec-notes{counter-reset:note-com}
 .contenu :is(h1,h2,h3,h4,p,blockquote,ul,ol,li){position:relative}
-.ancre-comm{white-space:nowrap;cursor:pointer}
+article.avec-notes :is(p,h1,h2,h3,h4,h5,h6,li,blockquote){position:relative}
+.ancre-comm{white-space:nowrap;cursor:pointer;counter-increment:note-com}
 .ancre-comm > input{position:absolute;opacity:0;pointer-events:none}
 .ancre-comm .num{display:inline-flex;align-items:center;justify-content:center;
-  min-width:1.15em;height:1.15em;margin:0 .15em;border-radius:50%;
+  min-width:1.3em;height:1.3em;margin:0 .18em;border-radius:50%;
   background:var(--or-p);color:#7a5a17;border:1px solid var(--or);
   font-size:.72em;font-weight:800;vertical-align:super}
-.ancre-comm > input:checked ~ .num{background:var(--or-f);color:#fffdf6}
+.ancre-comm .num::before{content:counter(note-com)}
+.ancre-comm > input:checked ~ .num{background:var(--or-f);color:#fffdf6;border-color:var(--or-f)}
 .ancre-comm > input:focus-visible ~ .num{outline:2px solid var(--or);outline-offset:2px}
 .ancre-comm .note{display:none;white-space:normal}
 @media (max-width:1059px){
@@ -616,18 +621,25 @@ details.lecon .contenu::before,details.lecon .contenu::after{display:none}
   .ancre-comm > input:checked ~ .note .carte-note{border-inline-start:4px solid var(--or)}
 }
 @media (min-width:1060px){
-  .contenu.avec-notes{--marge-comm:20rem;padding-inline-end:var(--marge-comm)}
+  main.lecture.avec-notes{max-width:1240px}
+  .contenu.avec-notes{max-width:1080px;--marge-comm:20rem;padding-inline-end:var(--marge-comm)}
   .ancre-comm > input:checked ~ .note{display:block;position:absolute;z-index:2;
-    inset-inline-start:calc(100% + 1.4rem);width:calc(var(--marge-comm) - 2.6rem);
+    inset-inline-start:calc(100% + 1.4rem);width:calc(var(--marge-comm) - 2.2rem);
     font-size:.84rem;line-height:1.55}
 }
 
-/* — carte de note typée : padding uniforme, rythme constant — */
+/* — carte de note typée : pastille numérotée + étiquette en petites caps — */
 .carte-note{display:block;background:var(--carte);border:1px solid var(--ligne);
   border-radius:10px;padding:.8rem .95rem;box-shadow:0 1px 3px rgba(60,50,30,.08)}
-.carte-note .type{font-size:.7rem;font-weight:800;letter-spacing:.03em;
-  display:inline-flex;align-items:center;gap:.3rem;padding:.18rem .6rem;
-  border-radius:999px;margin:0 0 .5rem}
+.ancre-comm .note .carte-note::before{content:counter(note-com);
+  display:inline-flex;align-items:center;justify-content:center;
+  min-width:1.55em;height:1.55em;margin-inline-end:.5rem;border-radius:50%;
+  background:var(--or-f);color:#fffdf6;font-size:.82rem;font-weight:800;
+  vertical-align:middle}
+.carte-note .type{font-size:.68rem;font-weight:800;letter-spacing:.07em;
+  text-transform:uppercase;
+  display:inline-flex;align-items:center;gap:.3rem;padding:.2rem .6rem;
+  border-radius:999px;margin:0 0 .5rem;vertical-align:middle}
 .t-def{background:#e7ebf3;color:#3f4d6b}
 .t-regle{background:#eef1e4;color:#3c4818}
 .t-debat{background:#f7e6dd;color:#8c4212}
@@ -638,26 +650,43 @@ details.lecon .contenu::before,details.lecon .contenu::after{display:none}
 .carte-note .num-note{display:inline-block;font-size:.75rem;font-weight:800;
   color:var(--or-f);margin-inline-end:.4rem}
 
-/* — bloc de fin : à retenir, notes libres, explication, vocabulaire — */
+/* — bloc de fin : à retenir, notes libres, explication, vocabulaire —
+   séparé du texte par un filet à accent doré, comme une fin de
+   chapitre d'édition savante. */
 .commentaire{margin:1.6rem 0 0}
-.comm-retenir{background:var(--carte);border:1px solid var(--ligne);border-radius:10px;
-  padding:.8rem 1rem;margin:.9rem 0}
-.comm-retenir h3{margin:0 0 .4rem;font-size:.8rem;text-transform:uppercase;
-  letter-spacing:.05em;color:var(--gris)}
+.comm-fin{margin:2.4rem 0 0;display:grid;gap:1.2rem;position:relative;
+  border-top:1px solid var(--ligne-2);padding-top:1.4rem}
+.comm-fin::before{content:"";position:absolute;top:-2px;inset-inline-start:0;
+  width:104px;height:3px;border-radius:2px;background:var(--or)}
+.comm-fin h3{margin:0 0 .4rem;font-size:.78rem;text-transform:uppercase;
+  letter-spacing:.09em;color:var(--olive-f);font-weight:800}
+.comm-retenir{background:var(--carte-2);border:1px solid var(--ligne);
+  border-inline-start:4px solid var(--olive);border-radius:10px;
+  padding:1rem 1.2rem;margin:0}
 .comm-retenir ul{list-style:none;margin:0;padding:0}
-.comm-retenir li{display:flex;gap:.5rem;align-items:baseline;margin:.35rem 0;font-size:.95rem}
+.comm-retenir li{display:flex;gap:.5rem;align-items:baseline;margin:.4rem 0;font-size:.97rem}
 .comm-retenir li::before{content:"✓";color:var(--olive);font-weight:800;flex:none}
 .comm-retenir li > span{min-width:0}
-.comm-notes-libres{display:flex;flex-direction:column;gap:12px;margin:.9rem 0}
-.comm-explication{margin:.9rem 0}
+.comm-notes-libres{display:flex;flex-direction:column;gap:12px;margin:.2rem 0}
+.comm-explication{margin:.2rem 0}
 .comm-explication p{margin:.5em 0;line-height:1.8}
-.comm-vocab{width:100%;border-collapse:collapse;margin:.6rem 0}
-.comm-vocab td{border-top:1px solid var(--ligne);padding:.4rem .5rem;vertical-align:top}
-.comm-v-ar{font-family:var(--naskh);font-size:1.08rem;white-space:nowrap}
-.comm-avert{color:var(--terracotta-f);font-size:.92rem;margin:.8rem 0}
+.comm-vocab{width:100%;border-collapse:collapse;margin:.6rem 0;
+  background:var(--carte);border:1px solid var(--ligne)}
+.comm-vocab th{background:var(--carte-2);font-size:.68rem;text-transform:uppercase;
+  letter-spacing:.08em;color:var(--gris);text-align:start;padding:.55rem .8rem;
+  border-bottom:1px solid var(--ligne-2)}
+.comm-vocab td{border-top:1px dashed var(--ligne);padding:.5rem .8rem;vertical-align:top}
+.comm-vocab tbody tr:first-child td{border-top:0}
+.comm-v-ar{font-family:var(--naskh);font-size:1.08rem;white-space:nowrap;color:var(--encre)}
+.comm-v-tr{color:var(--encre-2);font-style:italic;white-space:nowrap}
+.comm-avert{background:#f6e3d8;border:1px solid #e4c4ae;border-radius:10px;
+  padding:.7rem .9rem;font-size:.9rem;color:#7c3a12;margin:0}
 .comm-sig{font-size:.75rem;color:var(--gris);border-top:1px dashed var(--ligne);
   padding-top:.5rem;margin:1rem 0 0}
 .comm-sig .comm-ar{margin-inline-start:.4rem}
+@media (max-width:640px){
+  .comm-vocab{display:block;overflow-x:auto}
+}
 /* ==============================================================
    Z2-96 — refonte graphique du milieu (audit direction artistique)
    Un seul thème : jour permanent. Hiérarchie cycle → niveau → carte.
@@ -1623,12 +1652,12 @@ def texte_commentaire_index(comm):
 
 # Types de notes pédagogiques : libellé + classe CSS de la pastille.
 TYPES_NOTE = {
-    'def': ('📖 Contenu', 't-def'),
-    'regle': ('⚖️ Règle / position', 't-regle'),
-    'debat': ('⚖️ Débat d’école', 't-debat'),
-    'attention': ('⚠️ Piège / attention', 't-attention'),
-    'methode': ('🧭 Méthode de travail', 't-methode'),
-    'langue': ('💡 Langue / approfondissement', 't-langue'),
+    'def': ('Contenu', 't-def'),
+    'regle': ('Règle / position', 't-regle'),
+    'debat': ('Débat d’école', 't-debat'),
+    'attention': ('Piège / attention', 't-attention'),
+    'methode': ('Méthode de travail', 't-methode'),
+    'langue': ('Langue / approfondissement', 't-langue'),
 }
 _MOTS_TYPE = (
     ('debat', ('débat', 'selon les avis', 'les écoles', 'diverg', 'contrariété',
@@ -1685,7 +1714,7 @@ def marqueur_note_html(note):
         return ''
     return ('<label class="ancre-comm"><input type="checkbox" '
             'aria-label="Ouvrir le commentaire au passage ciblé">'
-            '<span class="num" aria-hidden="true">✦</span>'
+            '<span class="num" aria-hidden="true"></span>'
             f'<span class="note"><span class="carte-note">{carte}</span></span></label>')
 
 
@@ -1816,69 +1845,109 @@ def ancrer_notes(html_fr, comm):
 
 
 CSS_COMM = """<style>
-/* — Bandeau « L'essentiel », notes ancrées (motif Tufte),
-     cartes typées au padding uniforme, fin coulée sans onglet. — */
-.essentiel-comm{display:flex;flex-wrap:wrap;gap:.7rem;align-items:flex-start;
-  background:linear-gradient(135deg,#eef1e4,#fbfaf4);border:1px solid #cdd8b6;
-  border-left:5px solid var(--olive-f,#5b6a2c);border-radius:10px;
-  padding:.85rem 1rem;margin:1rem 0}
-.essentiel-comm .puce{font-size:1.25rem;line-height:1;color:var(--olive-f,#5b6a2c)}
-.essentiel-comm .texte{flex:1 1 24ch;min-width:0}
-.essentiel-comm .texte strong{color:var(--olive-f,#5b6a2c)}
-.essentiel-comm .texte p{margin:.15rem 0;font-size:.97rem}
-.essentiel-comm .compte{font-size:.76rem;font-weight:700;color:var(--olive-f,#5b6a2c);
-  background:#fff;border:1px solid #cdd8b6;border-radius:999px;
-  padding:.15rem .7rem;white-space:nowrap}
-.ancre-comm{white-space:nowrap}
-.ancre-comm>input{position:absolute;opacity:0;pointer-events:none}
+/* ============================================================
+   Z98 — Appareil de commentaire refondu (audit mise en page).
+   Géométrie : la mesure de lecture des leçons commentées = celle
+   des leçons simples (656px) ; le rail 20rem est un débord du
+   contenu, jamais une soustraction au texte. Notes fermées par
+   défaut (✦→1,2,3 numérotées en compteur CSS), cartes reliées à
+   leur ancre par la même numérotation. Registre typographique
+   d'édition savante : petites capitales, pas d'emoji.
+   ============================================================ */
+.essentiel-comm{display:flex;flex-wrap:wrap;gap:.8rem;align-items:flex-start;
+  background:linear-gradient(135deg,var(--carte-2),var(--carte));border:1px solid var(--ligne);
+  border-inline-start:5px solid var(--olive);border-radius:10px;
+  padding:.9rem 1rem;margin:1.2rem 0}
+.essentiel-comm .puce{font-size:1.3rem;line-height:1;color:var(--olive-f)}
+.essentiel-comm .texte{flex:1 1 24ch}
+.essentiel-comm .texte strong{color:var(--olive-f);display:block;margin-bottom:.1rem}
+.essentiel-comm .texte p{margin:.2rem 0;font-size:.98rem}
+.essentiel-comm .compte{font-size:.75rem;font-weight:700;color:var(--olive-f);
+  background:var(--carte);border:1px solid var(--ligne);border-radius:999px;
+  padding:.15rem .7rem;white-space:nowrap;align-self:center}
+
+/* — ancre numérotée dans le texte + note pliable — */
+article.avec-notes{counter-reset:note-com}
+.contenu :is(h1,h2,h3,h4,p,blockquote,ul,ol,li){position:relative}
+article.avec-notes :is(p,h1,h2,h3,h4,h5,h6,li,blockquote){position:relative}
+.ancre-comm{white-space:nowrap;cursor:pointer;counter-increment:note-com}
+.ancre-comm > input{position:absolute;opacity:0;pointer-events:none}
 .ancre-comm .num{display:inline-flex;align-items:center;justify-content:center;
-  min-width:1.15em;height:1.15em;margin:0 .15em;border-radius:50%;
-  background:#f7edd4;color:#8a6300;border:1px solid #d8b96a;
-  font-size:.72em;font-weight:800;vertical-align:super;cursor:pointer}
-.ancre-comm>input:checked~.num{background:#8a6300;color:#fff}
-.ancre-comm>input:focus-visible~.num{outline:2px solid #8a6300;outline-offset:2px}
+  min-width:1.3em;height:1.3em;margin:0 .18em;border-radius:50%;
+  background:var(--or-p);color:#7a5a17;border:1px solid var(--or);
+  font-size:.72em;font-weight:800;vertical-align:super}
+.ancre-comm .num::before{content:counter(note-com)}
+.ancre-comm > input:checked ~ .num{background:var(--or-f);color:#fffdf6;border-color:var(--or-f)}
+.ancre-comm > input:focus-visible ~ .num{outline:2px solid var(--or);outline-offset:2px}
 .ancre-comm .note{display:none;white-space:normal}
-/* Carte de note : même padding sur les quatre côtés, quel que soit le type. */
-.carte-note{display:block;background:#fff;border:1px solid #e3dccb;border-radius:10px;
-  padding:.8rem .95rem;box-shadow:0 1px 3px rgba(60,50,30,.08)}
-.carte-note .type{font-size:.72rem;font-weight:800;letter-spacing:.03em;
-  display:inline-flex;align-items:center;gap:.3rem;padding:.18rem .6rem;
-  border-radius:999px;margin:0 0 .5rem}
-.carte-note .num-note{font-size:.72rem;font-weight:800;color:#9a917f;margin-right:.4rem}
-.t-def{background:#e7ebf3;color:#3f4d6b}
-.t-regle{background:#eef1e4;color:#5b6a2c}
-.t-debat{background:#f7e6dd;color:#9c4523}
-.t-attention{background:#fbeaea;color:#a33333}
-.t-methode{background:#eef4ee;color:#3f7a46}
-.t-langue{background:#f7edd4;color:#8a6300}
-.carte-note .note-txt{display:block}
 @media (max-width:1059px){
-  .ancre-comm>input:checked~.note{display:block;margin:.5rem 0}
-  .ancre-comm>input:checked~.note .carte-note{border-left:4px solid #8a6300}
+  .ancre-comm > input:checked ~ .note{display:block;margin:.5rem 0}
+  .ancre-comm > input:checked ~ .note .carte-note{border-inline-start:4px solid var(--or)}
 }
 @media (min-width:1060px){
-  article.avec-notes{padding-right:21rem}
-  article.avec-notes :is(p,h1,h2,h3,h4,h5,h6,li,blockquote){position:relative}
-  .ancre-comm>input:checked~.note{display:block;position:absolute;z-index:2;
-    left:calc(100% + 1.2rem);width:calc(21rem - 2.4rem);
+  main.lecture.avec-notes{max-width:1240px}
+  .contenu.avec-notes{max-width:1080px;--marge-comm:20rem;padding-inline-end:var(--marge-comm)}
+  .ancre-comm > input:checked ~ .note{display:block;position:absolute;z-index:2;
+    inset-inline-start:calc(100% + 1.4rem);width:calc(var(--marge-comm) - 2.2rem);
     font-size:.84rem;line-height:1.55}
 }
-/* Fin du commentaire, coulée dans la page (R839 : sans onglet). */
-.comm-fin{margin:1.6rem 0 0;display:grid;gap:1rem}
-.comm-fin h3{font-size:.85rem;text-transform:uppercase;
-  letter-spacing:.05em;color:#7a7261;margin:.2rem 0 .5rem}
-.comm-retenir{background:#f2ede2;border:1px solid #e3dccb;border-radius:10px;
-  padding:1rem 1.2rem}
-.comm-points{list-style:none;margin:0;padding:0}
-.comm-points li{display:flex;gap:.5rem;align-items:baseline;margin:.3rem 0}
-.comm-points li::before{content:"✓";color:var(--olive-f,#5b6a2c);font-weight:800;flex:none}
-.comm-notes-libres{display:grid;gap:.6rem;margin:.8rem 0}
-.comm-explication p{margin:.4rem 0}
-.comm-vocab{width:100%;border-collapse:collapse;font-size:.92rem;margin:.4rem 0}
-.comm-vocab td{border-top:1px dashed #e3dccb;padding:.4rem .5rem;vertical-align:top}
-.comm-v-ar{white-space:nowrap}
-.comm-avert{background:#fbeaea;border:1px solid #ecc8c8;border-radius:8px;
-  padding:.6rem .8rem;font-size:.92rem}
+
+/* — carte de note typée : pastille numérotée + étiquette en petites caps — */
+.carte-note{display:block;background:var(--carte);border:1px solid var(--ligne);
+  border-radius:10px;padding:.8rem .95rem;box-shadow:0 1px 3px rgba(60,50,30,.08)}
+.ancre-comm .note .carte-note::before{content:counter(note-com);
+  display:inline-flex;align-items:center;justify-content:center;
+  min-width:1.55em;height:1.55em;margin-inline-end:.5rem;border-radius:50%;
+  background:var(--or-f);color:#fffdf6;font-size:.82rem;font-weight:800;
+  vertical-align:middle}
+.carte-note .type{font-size:.68rem;font-weight:800;letter-spacing:.07em;
+  text-transform:uppercase;
+  display:inline-flex;align-items:center;gap:.3rem;padding:.2rem .6rem;
+  border-radius:999px;margin:0 0 .5rem;vertical-align:middle}
+.t-def{background:#e7ebf3;color:#3f4d6b}
+.t-regle{background:#eef1e4;color:#3c4818}
+.t-debat{background:#f7e6dd;color:#8c4212}
+.t-attention{background:#fbeaea;color:#a33a3a}
+.t-methode{background:#eef4ee;color:#3f7a46}
+.t-langue{background:var(--or-p);color:#7a5a17}
+.carte-note .note-txt{display:block;margin:0;line-height:1.55}
+.carte-note .num-note{display:inline-block;font-size:.75rem;font-weight:800;
+  color:var(--or-f);margin-inline-end:.4rem}
+
+/* — bloc de fin : à retenir, notes libres, explication, vocabulaire —
+   séparé du texte par un filet à accent doré, comme une fin de
+   chapitre d'édition savante. */
+.commentaire{margin:1.6rem 0 0}
+.comm-fin{margin:2.4rem 0 0;display:grid;gap:1.2rem;position:relative;
+  border-top:1px solid var(--ligne-2);padding-top:1.4rem}
+.comm-fin::before{content:"";position:absolute;top:-2px;inset-inline-start:0;
+  width:104px;height:3px;border-radius:2px;background:var(--or)}
+.comm-fin h3{margin:0 0 .4rem;font-size:.78rem;text-transform:uppercase;
+  letter-spacing:.09em;color:var(--olive-f);font-weight:800}
+.comm-retenir{background:var(--carte-2);border:1px solid var(--ligne);
+  border-inline-start:4px solid var(--olive);border-radius:10px;
+  padding:1rem 1.2rem;margin:0}
+.comm-retenir ul{list-style:none;margin:0;padding:0}
+.comm-retenir li{display:flex;gap:.5rem;align-items:baseline;margin:.4rem 0;font-size:.97rem}
+.comm-retenir li::before{content:"✓";color:var(--olive);font-weight:800;flex:none}
+.comm-retenir li > span{min-width:0}
+.comm-notes-libres{display:flex;flex-direction:column;gap:12px;margin:.2rem 0}
+.comm-explication{margin:.2rem 0}
+.comm-explication p{margin:.5em 0;line-height:1.8}
+.comm-vocab{width:100%;border-collapse:collapse;margin:.6rem 0;
+  background:var(--carte);border:1px solid var(--ligne)}
+.comm-vocab th{background:var(--carte-2);font-size:.68rem;text-transform:uppercase;
+  letter-spacing:.08em;color:var(--gris);text-align:start;padding:.55rem .8rem;
+  border-bottom:1px solid var(--ligne-2)}
+.comm-vocab td{border-top:1px dashed var(--ligne);padding:.5rem .8rem;vertical-align:top}
+.comm-vocab tbody tr:first-child td{border-top:0}
+.comm-v-ar{font-family:var(--naskh);font-size:1.08rem;white-space:nowrap;color:var(--encre)}
+.comm-v-tr{color:var(--encre-2);font-style:italic;white-space:nowrap}
+.comm-avert{background:#f6e3d8;border:1px solid #e4c4ae;border-radius:10px;
+  padding:.7rem .9rem;font-size:.9rem;color:#7c3a12;margin:0}
+.comm-sig{font-size:.75rem;color:var(--gris);border-top:1px dashed var(--ligne);
+  padding-top:.5rem;margin:1rem 0 0}
+.comm-sig .comm-ar{margin-inline-start:.4rem}
 @media (max-width:640px){
   .comm-vocab{display:block;overflow-x:auto}
 }
@@ -1929,14 +1998,40 @@ def section_commentaire_html(comm, notes_libres=()):
         parties.append(f'<div class="comm-explication">{corps}</div>')
     vocab = [v for v in (comm.get('vocabulaire') or [])
              if isinstance(v, dict) and (str(v.get('ar') or '').strip() or str(v.get('fr') or '').strip())]
-    if vocab:
-        lignes = ''.join(
-            f'<tr><td class="comm-v-ar" dir="rtl" lang="ar">{esc(str(v.get("ar") or ""))}</td>'
-            f'<td class="comm-v-tr">{enrober_fdqa(esc(str(v.get("translit") or "")))}</td>'
-            f'<td class="comm-v-fr">{enrober_fdqa(balise_ar(esc(str(v.get("fr") or ""))))}</td></tr>'
-            for v in vocab)
-        parties.append('<h3>Vocabulaire</h3>\n'
-                       f'<table class="comm-vocab"><tbody>{lignes}</tbody></table>')
+    # Z98 : la colonne arabe n'existe que si au moins un terme est en
+    # écriture arabe ; un terme latin (fréquent : 43 % des cellules)
+    # rejoint la colonne translittération — plus de colonne « arabe »
+    # remplie de latin ni de colonne redondante.
+    _ar_re = re.compile(r'[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]')
+    _lignes, _has_ar = [], False
+    for v in vocab:
+        ar_s = str(v.get('ar') or '').strip()
+        tr_s = str(v.get('translit') or '').strip()
+        fr_s = str(v.get('fr') or '').strip()
+        if _ar_re.search(ar_s):
+            _has_ar = True
+            _lignes.append((ar_s, tr_s, fr_s))
+        else:
+            _lignes.append(('', tr_s or ar_s, fr_s))
+    if _lignes:
+        if _has_ar:
+            tete = ('<thead><tr><th scope="col">Terme</th>'
+                    '<th scope="col">Translittération</th>'
+                    '<th scope="col">Sens</th></tr></thead>')
+            corps_v = ''.join(
+                f'<tr><td class="comm-v-ar" dir="rtl" lang="ar">{esc(ar)}</td>'
+                f'<td class="comm-v-tr">{enrober_fdqa(esc(tr))}</td>'
+                f'<td class="comm-v-fr">{enrober_fdqa(balise_ar(esc(fr)))}</td></tr>'
+                for ar, tr, fr in _lignes)
+        else:
+            tete = ('<thead><tr><th scope="col">Terme</th>'
+                    '<th scope="col">Sens</th></tr></thead>')
+            corps_v = ''.join(
+                f'<tr><td class="comm-v-tr">{enrober_fdqa(esc(tr))}</td>'
+                f'<td class="comm-v-fr">{enrober_fdqa(balise_ar(esc(fr)))}</td></tr>'
+                for _, tr, fr in _lignes)
+        parties.append(f'<h3>Vocabulaire</h3>\n'
+                       f'<table class="comm-vocab">{tete}<tbody>{corps_v}</tbody></table>')
     avert = str(comm.get('avertissement') or '').strip()
     if avert:
         parties.append(f'<p class="comm-avert">{enrober_fdqa(balise_ar(esc(avert)))}</p>')
@@ -1953,8 +2048,10 @@ SCRIPT_NOTES_MARGE = """<script>
 /* Notes pédagogiques en marge : ouvertes par défaut sur grand écran (le ✦
    les replie), empilées sans collision — pliables sur tous les écrans. */
 (function(){
+  /* Z98 : notes fermées par défaut sur tous les écrans ; le lecteur ouvre
+     la note qu'il veut (✦ numéroté), les cartes ouvertes s'empilent sans
+     collision dans la marge. */
   var notes = Array.prototype.slice.call(document.querySelectorAll('.ancre-comm .note'));
-  var large = matchMedia('(min-width:1060px)');
   function ouvertes(){
     return notes.filter(function(n){
       var inp = n.parentElement.querySelector('input');
@@ -1962,9 +2059,8 @@ SCRIPT_NOTES_MARGE = """<script>
     });
   }
   function disposer(){
-    var pile = ouvertes();
-    pile.forEach(function(n){ n.style.top = ''; });
-    var precBas = -Infinity;
+    notes.forEach(function(n){ n.style.top = ''; });
+    var pile = ouvertes(), precBas = -Infinity;
     pile.forEach(function(n){
       var hautParent = n.offsetParent.getBoundingClientRect().top;
       var r = n.getBoundingClientRect();
@@ -1973,16 +2069,16 @@ SCRIPT_NOTES_MARGE = """<script>
       precBas = vaut + n.getBoundingClientRect().height;
     });
   }
-  function init(){
-    if (large.matches)
-      document.querySelectorAll('.ancre-comm > input').forEach(function(i){ i.checked = true; });
-    disposer();
-  }
-  init();
+  disposer();
   addEventListener('load', disposer);
-  addEventListener('resize', function(){ if (large.matches) disposer(); });
+  addEventListener('resize', disposer);
+  document.addEventListener('change', function(ev){
+    var t = ev.target;
+    if (t && t.parentElement && t.parentElement.classList.contains('ancre-comm'))
+      requestAnimationFrame(disposer);
+  }, true);
   document.addEventListener('toggle', function(ev){
-    if (ev.target && ev.target.tagName === 'DETAILS' && ev.target.open && large.matches)
+    if (ev.target && ev.target.tagName === 'DETAILS' && ev.target.open)
       requestAnimationFrame(disposer);
   }, true);
 })();
@@ -2819,7 +2915,7 @@ def page_lecon(livre, lecon, prec, suiv, programme_ar, date_fr):
         corps_centre = article + '\n' + bloc_comm
     else:
         corps_centre = article
-    corps = f"""<main class="lecture">
+    corps = f"""<main class="lecture{" avec-notes" if ancrees else ""}">
 {fil}
 {etat}
 {corps_centre}
@@ -2874,7 +2970,7 @@ def page_introduction(livre, suiv, programme_ar, date_fr):
     else:
         corps_centre = (f'<article class="contenu{" avec-notes" if ancrees else ""}">\n{contenu}\n</article>'
                         + (('\n' + bloc_comm) if bloc_comm else ''))
-    corps = f"""<main class="lecture">
+    corps = f"""<main class="lecture{" avec-notes" if ancrees else ""}">
 {fil}
 {corps_centre}
 {html_pn(None, suiv, 'index.html')}

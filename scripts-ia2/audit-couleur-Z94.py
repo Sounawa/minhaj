@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Audit couleur WCAG 2.1 du site Minhaj — v6 (Z2-99 « écrin doré » :
-les titres de couverture passent en or dégradé, chaque stop vérifié).
+"""Audit couleur WCAG 2.1 du site Minhaj — v7 (Z98 « appareil de
+commentaire » : ancres numérotées, cartes en marge, vocabulaire, avertissement
+— chaque paire nouvelle du bloc Z98 vérifiée ; v6 Z2-99 « écrin doré »).
 Depuis Z2-96/Z2-97 le site n'a plus qu'UNE palette (parchemin, aucun chrome
 sombre : le mode nuit a été supprimé en Z2-96, les bandes sombres en Z2-97).
 Lit les valeurs réelles de scripts/site-style.css et calcule le ratio de
@@ -118,6 +119,21 @@ P = [
     ('pied liens',                  '#9c4a12', '#f3e9d2', 'petit'),
     ('bandeau 404 texte',           '#5c5218', '#f2e7cf', 'petit'),
     ('bandeau 404 lien',            '#9c4a12', '#f2e7cf', 'petit'),
+    # ---- appareil de commentaire (Z98) ----
+    ('badge ancre numérotée',       '#7a5a17', '#f0dfae', 'petit'),
+    ('badge ancre ouverte',         '#fffdf6', '#8a651c', 'petit'),
+    ('pastille carte (chiffre)',    '#fffdf6', '#8a651c', 'petit'),
+    ('texte carte en marge',        '#2b2113', '#fffcf3', 'petit'),
+    ('étiquette carte (contenu)',   '#3f4d6b', '#e7ebf3', 'petit'),
+    ('étiquette carte (règle)',     '#3c4818', '#eef1e4', 'petit'),
+    ('étiquette carte (débat)',     '#8c4212', '#f7e6dd', 'petit'),
+    ('étiquette carte (piège)',     '#a33a3a', '#fbeaea', 'petit'),
+    ('étiquette carte (méthode)',   '#3f7a46', '#eef4ee', 'petit'),
+    ('étiquette carte (langue)',    '#7a5a17', '#f0dfae', 'petit'),
+    ('essentiel résumé',            '#2b2113', '#faf3e1', 'petit'),
+    ('comm avertissement',          '#7c3a12', '#f6e3d8', 'petit'),
+    ('vocab en-têtes',              '#6b5d43', '#faf3e1', 'petit'),
+    ('vocab translittération',      '#614f38', '#fffcf3', 'petit'),
 ]
 # paires par cycle : titre/méta/arabe/compte sur voile ; médaille et nav ouverte
 for nom, voile, coul, prof in VOILES:
@@ -133,7 +149,7 @@ nav_claire = max([c for _, _, c, _ in VOILES], key=luminance)
 P.append(('nav cycle active', '#f6efdb', nav_claire, 'petit'))
 
 echecs, sous_obj = [], []
-print('===== ÉCRIN DORÉ SUR PARCHEMIN CONTINU (v6, Z2-99) =====')
+print('===== PARCHEMIN CONTINU — APPAREIL DE COMMENTAIRE (v7, Z98) =====')
 for lib, fg, bg, taille in P:
     fg = hexalpha(fg, bg)
     r = ratio(fg, bg)
