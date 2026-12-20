@@ -1,9 +1,9 @@
 {
   "livre": "hadith-tanawi-1",
-  "noteLivre": "Le livre d’al-Ḥadīth — première année de l’enseignement secondaire traditionnel (le Muwaṭṭaʾ de l’imām Mālik avec le commentaire az-Zarqānī, livre d’az-Zawāj) : les leçons parcourent le livre du mariage du Muwaṭṭaʾ — les fiançailles, la dot, les formes du mariage et leurs interdits — avec le commentaire d’az-Zarqānī.",
+  "noteLivre": "Le livre d’al-Ḥadīth, première année de l’enseignement secondaire traditionnel (le Muwaṭṭaʾ de l’imām Mālik avec le commentaire az-Zarqānī, livre d’az-Zawāj) : les leçons parcourent le livre du mariage du Muwaṭṭaʾ, les fiançailles, la dot, les formes du mariage et leurs interdits, avec le commentaire d’az-Zarqānī.",
   "commentaires": {
     "12925": {
-      "auteur": "IA-2, tour C1 (10/12/2026) — refonte organique",
+      "auteur": "IA-2, tour C1 (10/12/2026), refonte organique",
       "resume": "Fiançailles sur fiançailles : l’interdit ne frappe que la demande conclue par entente et consentement ; sans accord, la porte reste ouverte.",
       "notes": [
         {
@@ -12,11 +12,11 @@
         },
         {
           "cible": "Le type d’engagement qui interdit l’engagement",
-          "note": "Mālik conditionne l’interdit à un double fait : la femme s’est tournée vers le prétendant et ils se sont accordés (dot stipulée ou entente connue). Le cas de Fāṭima bint Qays — trois prétendants sans désaveu — prouve la borne inverse : tant qu’il n’y a pas consentement, se succéder n’est pas interdit. L’addition d’Ibn Jurayj ajoute la sortie : retrait du premier ou sa permission."
+          "note": "Mālik conditionne l’interdit à un double fait : la femme s’est tournée vers le prétendant et ils se sont accordés (dot stipulée ou entente connue). Le cas de Fāṭima bint Qays, trois prétendants sans désaveu, prouve la borne inverse : tant qu’il n’y a pas consentement, se succéder n’est pas interdit. L’addition d’Ibn Jurayj ajoute la sortie : retrait du premier ou sa permission."
         },
         {
           "cible": "porte de corruption",
-          "note": "La justification est fonctionnelle, pas formelle : interdire toute demande ultérieure fermerait le mariage à toute femme déjà sollicitée sans suite. L’interdit est donc calibré sur l’entente réelle, non sur la seule antériorité de la demande — c’est ce calibrage qui protège l’accès au mariage."
+          "note": "La justification est fonctionnelle, pas formelle : interdire toute demande ultérieure fermerait le mariage à toute femme déjà sollicitée sans suite. L’interdit est donc calibré sur l’entente réelle, non sur la seule antériorité de la demande, c’est ce calibrage qui protège l’accès au mariage."
         }
       ],
       "points": [
@@ -62,7 +62,7 @@
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "12934": {
-      "auteur": "IA-2, tour C1 (10/12/2026) — refonte organique",
+      "auteur": "IA-2, tour C1 (10/12/2026), refonte organique",
       "resume": "Quatre interdits matrimoniaux (shighār, union forcée de la veuve, mariage secret, union en ʿidda) : chaque texte du Muwaṭṭaʾ arme un statut distinct.",
       "notes": [
         {
@@ -127,16 +127,16 @@
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "12936": {
-      "auteur": "IA-2, tour C1 (10/12/2026) — refonte organique",
+      "auteur": "IA-2, tour C1 (10/12/2026), refonte organique",
       "resume": "Le mariage temporaire (mutʿa), interdit le jour de Khaybar, est dissous avant comme après consommation ; les réponses aux tenants s’appuient sur l’abrogation et l’accord tardif.",
       "notes": [
         {
           "cible": "Māzarī",
-          "note": "La réfutation est méthodique : les hadiths invoqués sont abrogés, le verset se rapporte au mariage perpétuel, la lecture d’Ibn Masʿūd n’est pas mutawātira — le Coran ne s’établit pas par récits isolés —, et le désaccord des Compagnons n’a duré que jusqu’à la fin du califat d’ʿUmar, l’accord s’étant établi après. Chaque argument reçoit sa réponse propre, non une négation globale."
+          "note": "La réfutation est méthodique : les hadiths invoqués sont abrogés, le verset se rapporte au mariage perpétuel, la lecture d’Ibn Masʿūd n’est pas mutawātira, le Coran ne s’établit pas par récits isolés, et le désaccord des Compagnons n’a duré que jusqu’à la fin du califat d’ʿUmar, l’accord s’étant établi après. Chaque argument reçoit sa réponse propre, non une négation globale."
         },
         {
           "cible": "traînant sa cape",
-          "note": "La scène du n° 1702 — ʿUmar sort alarmé, traînant sa cape, menaçant de lapidation — est la preuve vivante que l’interdit était connu et public sous son califat. Elle sert l’argument de l’accord post-ʿUmar : après lui, plus de désaccord admis sur la licéité."
+          "note": "La scène du n° 1702, ʿUmar sort alarmé, traînant sa cape, menaçant de lapidation, est la preuve vivante que l’interdit était connu et public sous son califat. Elle sert l’argument de l’accord post-ʿUmar : après lui, plus de désaccord admis sur la licéité."
         },
         {
           "cible": "durée déterminée",
@@ -192,20 +192,20 @@
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "12957": {
-      "auteur": "IA-2, tour C1 (10/12/2026) — refonte organique",
+      "auteur": "IA-2, tour C1 (10/12/2026), refonte organique",
       "resume": "Le walīma est recommandé, non obligatoire ; sa mesure suit la condition de l’homme, et la réponse obligatoire ne vise que le convive désigné.",
       "notes": [
         {
           "cible": "désobéissance",
-          "note": "À l’argument tiré de « qui ne se rend pas a désobéi », al-Māzarī répond que la désobéissance porte sur l’abandon de la réponse, non du banquet ; la parabole du salut (l’initiative recommandée, la réponse obligatoire) fait passer l’obligation du festin à l’invitation reçue. Renverser ce rapport obligerait à tenir le walīma pour obligatoire — ce que la leçon refuse."
+          "note": "À l’argument tiré de « qui ne se rend pas a désobéi », al-Māzarī répond que la désobéissance porte sur l’abandon de la réponse, non du banquet ; la parabole du salut (l’initiative recommandée, la réponse obligatoire) fait passer l’obligation du festin à l’invitation reçue. Renverser ce rapport obligerait à tenir le walīma pour obligatoire, ce que la leçon refuse."
         },
         {
           "cible": "« ne serait-ce qu’avec une brebis »",
-          "note": "ʿIyāḍ lit le « ne serait-ce que » comme réductif et non exclusif : la brebis est le moindre pour l’homme aisé, sur le mode de l’exhortation, non une délimitation rendant invalide tout ce qui est moindre. Le hadith 1712 — banquet du Prophète ﷺ sans pain ni viande — parachève : aucune limite n’est conditionnée, viande, dattes ou sawīq réalisent le walīma."
+          "note": "ʿIyāḍ lit le « ne serait-ce que » comme réductif et non exclusif : la brebis est le moindre pour l’homme aisé, sur le mode de l’exhortation, non une délimitation rendant invalide tout ce qui est moindre. Le hadith 1712, banquet du Prophète ﷺ sans pain ni viande, parachève : aucune limite n’est conditionnée, viande, dattes ou sawīq réalisent le walīma."
         },
         {
           "cible": "la réponse est obligatoire",
-          "note": "L’obligation de répondre est conditionnée à la désignation : expressément, ou implicitement par écrit ou messager fiable (« invite untel », « les gens de telle fonction » — dénombrables) ; « invite qui tu rencontreras » ou « les savants » sans borne rendent la désignation indénombrable et la réponse non obligatoire. La leçon arme ici une règle de décomptabilité."
+          "note": "L’obligation de répondre est conditionnée à la désignation : expressément, ou implicitement par écrit ou messager fiable (« invite untel », « les gens de telle fonction », dénombrables) ; « invite qui tu rencontreras » ou « les savants » sans borne rendent la désignation indénombrable et la réponse non obligatoire. La leçon arme ici une règle de décomptabilité."
         }
       ],
       "points": [
@@ -257,16 +257,16 @@
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "12959": {
-      "auteur": "IA-2, tour C1 (10/12/2026) — refonte organique",
+      "auteur": "IA-2, tour C1 (10/12/2026), refonte organique",
       "resume": "Le triple divorce d’une formule est un divorce d’invention ; al-batta coupe toute attache, et son effet varie selon que le mariage a été consommé.",
       "notes": [
         {
           "cible": "s’est embrouillé à soi-même",
-          "note": "La sentence d’Ibn Masʿūd devant les huit répudiations est un principe de responsabilisation : Allah a exposé le divorce commandé, celui qui comporte le retour ; qui s’embrouille lui-même subit son embrouillement. La dureté (obligation des trois) se justifie doublement : quand la preuve oscille, l’interdiction domine ; et qui contrevient à l’allègement mérite la dureté — visée sociale de cohésion familiale."
+          "note": "La sentence d’Ibn Masʿūd devant les huit répudiations est un principe de responsabilisation : Allah a exposé le divorce commandé, celui qui comporte le retour ; qui s’embrouille lui-même subit son embrouillement. La dureté (obligation des trois) se justifie doublement : quand la preuve oscille, l’interdiction domine ; et qui contrevient à l’allègement mérite la dureté, visée sociale de cohésion familiale."
         },
         {
           "cible": "la portée de la rupture",
-          "note": "La batta est la coupure de toute l’attache : ʿUmar b. ʿAbd al-ʿAzīz tranche que, dût le divorce atteindre mille, la batta ne laisserait rien. Abān b. ʿUthmān la comptait pour une ; le dire retenu — avec ʿAlī, az-Zuhrī et Mālik — est qu’après consommation elle vaut trois. Le cas de ʿĀʾicha rapporté en preuve clôt la divergence sur la femme consommée."
+          "note": "La batta est la coupure de toute l’attache : ʿUmar b. ʿAbd al-ʿAzīz tranche que, dût le divorce atteindre mille, la batta ne laisserait rien. Abān b. ʿUthmān la comptait pour une ; le dire retenu, avec ʿAlī, az-Zuhrī et Mālik, est qu’après consommation elle vaut trois. Le cas de ʿĀʾicha rapporté en preuve clôt la divergence sur la femme consommée."
         },
         {
           "cible": "Code de la famille",
@@ -275,7 +275,7 @@
       ],
       "points": [
         "Le divorce est la levée de l’attache du mariage ; sa sagesse est de sortir d’une vie devenue impraticable",
-        "Le triple divorce d’une seule formule est bidʿī, interdit par consensus",
+        "Le triple divorce d’une seule formule est bid’ī, interdit par consensus",
         "Selon le dire des juristes s’appuyant sur Ibn Masʿūd, les trois incombent à qui s’embrouille lui-même",
         "La batta coupe toute attache ; après consommation, elle vaut trois selon Mālik",
         "La répétition double du divorce rend la femme interdite avant un autre mariage selon Ibn ʿArafa",
@@ -291,8 +291,8 @@
         {
           "ar": "البدعي",
           "fr": "le divorce d’invention, contraire au mode commandé",
-          "tr": "al-bidʿī",
-          "translit": "al-bidʿī"
+          "tr": "al-bid’ī",
+          "translit": "al-bid’ī"
         },
         {
           "ar": "البتة",
@@ -322,7 +322,7 @@
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "12966": {
-      "auteur": "IA-2, tour C2 (10/12/2026) — refonte organique",
+      "auteur": "IA-2, tour C2 (10/12/2026), refonte organique",
       "resume": "Les formules de divorce se lisent par l’intention avérée ou par le statut lexical : trois pour la consommée, crédit de son dire pour la non-consommée.",
       "notes": [
         {
@@ -331,11 +331,11 @@
         },
         {
           "cible": "la délaissée ( al-khalīya )",
-          "note": "Mālik tranche la divergence sur les trois formules khalīya/bariyya/bāʾina selon l’état de la femme : consommée, elles valent trois et rien d’autre ne les produit ; non consommée, on fait crédit de son dire après serment quant au nombre visé. Le texte refuse donc de traiter les mots seuls comme droit autonome — c’est l’effet déjà attaché au lien qui calibre la formule."
+          "note": "Mālik tranche la divergence sur les trois formules khalīya/bariyya/bāʾina selon l’état de la femme : consommée, elles valent trois et rien d’autre ne les produit ; non consommée, on fait crédit de son dire après serment quant au nombre visé. Le texte refuse donc de traiter les mots seuls comme droit autonome, c’est l’effet déjà attaché au lien qui calibre la formule."
         },
         {
           "cible": "retient l’écriture et le geste",
-          "note": "Al-Bājī justifie que le divorce puisse tomber aussi bien par écrit : le discours est un sens qui tient par soi-même, l’écriture en est une manifestation comme la voix. Le monothéiste muet qui écrit sa parole sert d’analogie — le jugement lui est rendu par là. La leçon en tire que taquiner l’écrit n’est pas une échappatoire."
+          "note": "Al-Bājī justifie que le divorce puisse tomber aussi bien par écrit : le discours est un sens qui tient par soi-même, l’écriture en est une manifestation comme la voix. Le monothéiste muet qui écrit sa parole sert d’analogie, le jugement lui est rendu par là. La leçon en tire que taquiner l’écrit n’est pas une échappatoire."
         }
       ],
       "points": [
@@ -349,25 +349,25 @@
       "vocabulaire": [
         {
           "ar": "حَبْلُكِ عَلَى غَارِبِكِ",
-          "fr": "ta corde est sur ta pente — formule allusive de séparation",
+          "fr": "ta corde est sur ta pente, formule allusive de séparation",
           "tr": "ḥabluki ʿalā ghāribiki",
           "translit": "ḥabluki ʿalā ghāribuki"
         },
         {
           "ar": "خَلِيَّة",
-          "fr": "délaissée — formule de divorce selon le statut de la femme",
+          "fr": "délaissée, formule de divorce selon le statut de la femme",
           "tr": "khalīya",
           "translit": "khaliyya"
         },
         {
           "ar": "بَرِيَّة",
-          "fr": "libérée — formule synonyme de dissolution",
+          "fr": "libérée, formule synonyme de dissolution",
           "tr": "bariyya",
           "translit": "bariyya"
         },
         {
           "ar": "بَائِنَة",
-          "fr": "dissociante — qui coupe le lien conjugal",
+          "fr": "dissociante, qui coupe le lien conjugal",
           "tr": "bāʾina",
           "translit": "bāʾina"
         },
@@ -387,16 +387,16 @@
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "12967": {
-      "auteur": "IA-2, tour C2 (10/12/2026) — refonte organique",
+      "auteur": "IA-2, tour C2 (10/12/2026), refonte organique",
       "resume": "Le tamlīk transfère le commandement à la femme au conseil ; son décompte dépend de l’aveu du mari, et son effet diffère selon consommation et contrepartie.",
       "notes": [
         {
           "cible": "La durée du transfert",
-          "note": "Mālik borne le tamlīk au conseil où l’investiture est prononcée : la sortie des époux sans décision n’annule rien. Le cas Thaqīf — la femme répète trois fois « tu es le divorce » et le mari répond « ta bouche est pierre » — aboutit devant Marwān à un serment : l’homme n’ayant investi que de l’unique, la seconde et la troisième formules étaient sans effet. C’est ce verdict qu’al-Qāsim puis Mālik tiennent pour le plus beau entendu."
+          "note": "Mālik borne le tamlīk au conseil où l’investiture est prononcée : la sortie des époux sans décision n’annule rien. Le cas Thaqīf, la femme répète trois fois « tu es le divorce » et le mari répond « ta bouche est pierre », aboutit devant Marwān à un serment : l’homme n’ayant investi que de l’unique, la seconde et la troisième formules étaient sans effet. C’est ce verdict qu’al-Qāsim puis Mālik tiennent pour le plus beau entendu."
         },
         {
           "cible": "le transfert avec contrepartie",
-          "note": "Le tamlīk peut être nu — la femme tranche sans rien donner — ou adossé à une contrepartie proche du khulʿ. Le premier reste un divorce dont le mari garde ou perd le retour selon la formule et l’aveu ; la seconde bascule vers une compensation négociée. Confondre les deux dénature le jugement : la présence d’un bien en échange change la nature de l’acte."
+          "note": "Le tamlīk peut être nu, la femme tranche sans rien donner, ou adossé à une contrepartie proche du khulʿ. Le premier reste un divorce dont le mari garde ou perd le retour selon la formule et l’aveu ; la seconde bascule vers une compensation négociée. Confondre les deux dénature le jugement : la présence d’un bien en échange change la nature de l’acte."
         },
         {
           "cible": "ce n’est point divorce",
@@ -404,10 +404,10 @@
         }
       ],
       "points": [
-        "Le tamlīk transfère à la femme le commandement d’elle-même — elle devient propriétaire de son attache",
+        "Le tamlīk transfère à la femme le commandement d’elle-même, elle devient propriétaire de son attache",
         "Sa durée est le conseil même ; la sortie sans décision n’annule pas l’investiture",
         "Si le mari désavoue sous serment qu’il a voulu plus d’une, on le croit et il garde son droit de retour",
-        "Le cas Thaqīf : serment obligé, seule la première formule produit effet — jugement loué par al-Qāsim et Mālik",
+        "Le cas Thaqīf : serment obligé, seule la première formule produit effet, jugement loué par al-Qāsim et Mālik",
         "Rendre l’investiture sans décision n’est point divorce",
         "Le tamlīk avec contrepartie se rapproche du khulʿ ; sans contrepartie, il reste un divorce délégué"
       ],
@@ -426,13 +426,13 @@
         },
         {
           "ar": "عِصْمَتُهَا",
-          "fr": "son attache — le lien conjugal dont elle devient maîtresse",
+          "fr": "son attache, le lien conjugal dont elle devient maîtresse",
           "tr": "ʿiṣmatuhā",
           "translit": "ʿiṣmatuhā"
         },
         {
           "ar": "بِفِيكِ الْحَجَر",
-          "fr": "ta bouche est pierre — désaveu du mari au-delà de la première formule",
+          "fr": "ta bouche est pierre, désaveu du mari au-delà de la première formule",
           "tr": "bi-fīki l-ḥajar",
           "translit": "bifīk al-ḥajar"
         },
@@ -452,16 +452,16 @@
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "12971": {
-      "auteur": "IA-2, tour C2 (10/12/2026) — refonte organique",
-      "resume": "L’īlāʾ est un vœu d’abstention ; à quatre mois accomplis, le mari est interpellé : réintégrer ou répudier — la réintégration exige le retour effectif sauf excuse reconnue.",
+      "auteur": "IA-2, tour C2 (10/12/2026), refonte organique",
+      "resume": "L’īlāʾ est un vœu d’abstention ; à quatre mois accomplis, le mari est interpellé : réintégrer ou répudier, la réintégration exige le retour effectif sauf excuse reconnue.",
       "notes": [
         {
           "cible": "quatre mois, ou moins que cela",
-          "note": "Le dire d’ʿAlī dans le Muwaṭṭaʾ résume la mécanique : aucun divorce ne tombe du vœu lui-même ; seul l’écoulement des quatre mois déclenche l’interpellation (yūqaf). Le verset coranique est lu différemment par les Kufiens (réintégration durant les quatre mois) et la majorité (après) — la leçon retient la lecture où le délai sert de borne et non de divorce automatique."
+          "note": "Le dire d’ʿAlī dans le Muwaṭṭaʾ résume la mécanique : aucun divorce ne tombe du vœu lui-même ; seul l’écoulement des quatre mois déclenche l’interpellation (yūqaf). Le verset coranique est lu différemment par les Kufiens (réintégration durant les quatre mois) et la majorité (après), la leçon retient la lecture où le délai sert de borne et non de divorce automatique."
         },
         {
           "cible": "s’il ne la touche pas jusqu’à l’expiration",
-          "note": "Revenir (fayʾ) n’est pas une déclaration : Mālik exige que le mari la touche avant l’achèvement du délai. S’il ne la touche pas, il n’a ni accès ni retour — sauf excuse de maladie, prison ou équivalent, qui rétablit son droit de reprise. La règle attache donc un acte physique mesurable à une parole, pour barrer la perpétuation du statu quo."
+          "note": "Revenir (fayʾ) n’est pas une déclaration : Mālik exige que le mari la touche avant l’achèvement du délai. S’il ne la touche pas, il n’a ni accès ni retour, sauf excuse de maladie, prison ou équivalent, qui rétablit son droit de reprise. La règle attache donc un acte physique mesurable à une parole, pour barrer la perpétuation du statu quo."
         },
         {
           "cible": "quand les quatre mois s’écoulent",
@@ -485,7 +485,7 @@
         },
         {
           "ar": "يُوقَف",
-          "fr": "il est suspendu — interpellé à choisir à l’issue du délai",
+          "fr": "il est suspendu, interpellé à choisir à l’issue du délai",
           "tr": "yūqaf",
           "translit": "yūqaf"
         },
@@ -503,7 +503,7 @@
         },
         {
           "ar": "العذر",
-          "fr": "l’excuse reconnue — maladie, prison, empêchement légitime",
+          "fr": "l’excuse reconnue, maladie, prison, empêchement légitime",
           "tr": "al-ʿudhr",
           "translit": "al-ʿudhr"
         },
@@ -517,20 +517,20 @@
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "12981": {
-      "auteur": "IA-2, tour C2 (10/12/2026) — refonte organique",
+      "auteur": "IA-2, tour C2 (10/12/2026), refonte organique",
       "resume": "Le ẓihār interdit l’approche tant que l’expiation n’est pas accomplie ; sa gradation coranique est affranchissement, puis jeûne de deux mois consécutifs, puis nourrissage.",
       "notes": [
         {
           "cible": "ne la touche point jusqu’à",
-          "note": "Mālik exige de l’homme qui se résout à garder son épouse après ẓihār l’accomplissement préalable de l’expiation ; s’il la répudie sans s’être résolu, aucune expiation ne lui incombe — l’obligation naît de la résolution, pas de la formule seule. C’est ce fil que suit le cas du n° 1752 : l’ordre d’ʿUmar de ne pas approcher avant l’expiation est réitéré après le mariage, même après divorce puis remariage."
+          "note": "Mālik exige de l’homme qui se résout à garder son épouse après ẓihār l’accomplissement préalable de l’expiation ; s’il la répudie sans s’être résolu, aucune expiation ne lui incombe, l’obligation naît de la résolution, pas de la formule seule. C’est ce fil que suit le cas du n° 1752 : l’ordre d’ʿUmar de ne pas approcher avant l’expiation est réitéré après le mariage, même après divorce puis remariage."
         },
         {
           "cible": "selon trois faces",
-          "note": "L’ordre coranique est contraignant : affranchir, sinon jeûner deux mois consécutifs, sinon nourrir soixante pauvres ; la seconde ne se substitue qu’en cas d’incapacité de la première, la troisième de la seconde. Ce n’est pas un menu mais une cascade conditionnelle — la leçon insiste sur le caractère explicite du Coran à ce sujet."
+          "note": "L’ordre coranique est contraignant : affranchir, sinon jeûner deux mois consécutifs, sinon nourrir soixante pauvres ; la seconde ne se substitue qu’en cas d’incapacité de la première, la troisième de la seconde. Ce n’est pas un menu mais une cascade conditionnelle, la leçon insiste sur le caractère explicite du Coran à ce sujet."
         },
         {
           "cible": "le jeûne de deux mois consécutifs",
-          "note": "La Mudawwana, contre ash-Shāfiʿī, soutient que l’attouchement de nuit ne rompt pas le jeûne des deux mois ; le premier dire le rompt au motif que le verset conditionne le jeûne à la délivrance du statut — cohabiter avant son achèvement signifie ne pas avoir accompli le jeûne. La divergence pèse sur ce que « consécutifs » protège : le temps ou la pureté du statut."
+          "note": "La Mudawwana, contre ash-Shāfiʿī, soutient que l’attouchement de nuit ne rompt pas le jeûne des deux mois ; le premier dire le rompt au motif que le verset conditionne le jeûne à la délivrance du statut, cohabiter avant son achèvement signifie ne pas avoir accompli le jeûne. La divergence pèse sur ce que « consécutifs » protège : le temps ou la pureté du statut."
         }
       ],
       "points": [
@@ -582,20 +582,20 @@
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "12990": {
-      "auteur": "IA-2, tour C2 (10/12/2026) — refonte organique",
+      "auteur": "IA-2, tour C2 (10/12/2026), refonte organique",
       "resume": "La dot et le ḥibāʾ se distinguent par moment et destinataire : la dot sans nomination ne se paie pas au décès avant consommation, le relâchement des rideaux l’oblige, et le ḥibāʾ suit sa stipulation.",
       "notes": [
         {
           "cible": "décédé avant la consommation",
-          "note": "L’arbitrage de Zayd ibn Thābit dans l’affaire de la fille dʿUbayd Allāh fixe le dire mālikite : quand le mari meurt sans avoir consommé ni désigné de dot, la veuve n’a pas de dot mais garde l’héritage. L’avis contraire (dot due au décès, défendu par ash-Shāfiʿī sur le hadith de Barwaʿ bint Wāshiq) est rejeté par Mālik — « on n’agit point sur cela » — : l’école refuse de retenir un texte reçu hors de ses voies."
+          "note": "L’arbitrage de Zayd ibn Thābit dans l’affaire de la fille d’Ubayd Allāh fixe le dire mālikite : quand le mari meurt sans avoir consommé ni désigné de dot, la veuve n’a pas de dot mais garde l’héritage. L’avis contraire (dot due au décès, défendu par ash-Shāfiʿī sur le hadith de Barwaʿ bint Wāshiq) est rejeté par Mālik, « on n’agit point sur cela » : l’école refuse de retenir un texte reçu hors de ses voies."
         },
         {
           "cible": "les rideaux ont été baissés",
-          "note": "Le verdict d’ʿUmar (n° 1653) pose que la dot devient obligatoire dès le relâchement des rideaux — la retraite privée des époux, même sans attouchement. Saʿīd ibn al-Musayyab précise : l’isolement de visite ne suffit pas, celui de guidage si. La règle vise l’apparence sociale du mariage autant que sa réalité charnelle."
+          "note": "Le verdict d’ʿUmar (n° 1653) pose que la dot devient obligatoire dès le relâchement des rideaux, la retraite privée des époux, même sans attouchement. Saʿīd ibn al-Musayyab précise : l’isolement de visite ne suffit pas, celui de guidage si. La règle vise l’apparence sociale du mariage autant que sa réalité charnelle."
         },
         {
           "cible": "après l’infaillibilité du mariage",
-          "note": "Le ḥibāʾ obéit à un partage temporel : stipulé ou donné avant l’accomplissement du mariage, il est à la femme si elle le veut ; donné après, il appartient au destinataire nommé — le tuteur si c’est à lui, dit Ibn al-Qāsim, comme un hommage dont il l’a honoré. Le hadith prophétique rapporté fixe l’antériorité comme critère et ajoute : l’homme le plus digne d’être honoré est celui dont il a épousé la fille ou la sœur."
+          "note": "Le ḥibāʾ obéit à un partage temporel : stipulé ou donné avant l’accomplissement du mariage, il est à la femme si elle le veut ; donné après, il appartient au destinataire nommé, le tuteur si c’est à lui, dit Ibn al-Qāsim, comme un hommage dont il l’a honoré. Le hadith prophétique rapporté fixe l’antériorité comme critère et ajoute : l’homme le plus digne d’être honoré est celui dont il a épousé la fille ou la sœur."
         }
       ],
       "points": [
@@ -621,19 +621,19 @@
         },
         {
           "ar": "أرخيت السطور",
-          "fr": "les rideaux furent relâchés — la retraite privée des époux",
+          "fr": "les rideaux furent relâchés, la retraite privée des époux",
           "tr": "irkhiyat as-suṭūr",
           "translit": "arkhat as-suṭūr"
         },
         {
           "ar": "الكرامة",
-          "fr": "ce dont on honore — synonyme de ḥibāʾ dans la leçon",
+          "fr": "ce dont on honore, synonyme de ḥibāʾ dans la leçon",
           "tr": "al-karāma",
           "translit": "al-karāma"
         },
         {
           "ar": "العصمة",
-          "fr": "l’infaillibilité du lien — l’accomplissement effectif du mariage",
+          "fr": "l’infaillibilité du lien, l’accomplissement effectif du mariage",
           "tr": "al-ʿiṣma",
           "translit": "al-ʿiṣma"
         },
@@ -647,16 +647,16 @@
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "12991": {
-      "auteur": "IA-2, tour C3 (10/12/2026) — refonte organique",
+      "auteur": "IA-2, tour C3 (10/12/2026), refonte organique",
       "resume": "La dot est un pilier du mariage ; même si le Coran tient lieu de dot selon un dire, elle est un droit d’Allah auquel on ne renonce pas.",
       "notes": [
         {
           "cible": "« Cherche, même une bague de fer »",
-          "note": "Le hadith de Sahl ibn Saʿd gradue l’insistance prophétique : le saroual est refusé car il dépouillerait l’époux, la bague de fer est acceptée s’il la trouve — le Prophète ﷺ demande une dot minimale plutôt que rien. La leçon fonde là-dessus que la dot n’est pas optionnelle : elle est rukn du mariage, droit d’Allah, et toute entente pour y renoncer est sans valeur."
+          "note": "Le hadith de Sahl ibn Saʿd gradue l’insistance prophétique : le saroual est refusé car il dépouillerait l’époux, la bague de fer est acceptée s’il la trouve, le Prophète ﷺ demande une dot minimale plutôt que rien. La leçon fonde là-dessus que la dot n’est pas optionnelle : elle est rukn du mariage, droit d’Allah, et toute entente pour y renoncer est sans valeur."
         },
         {
           "cible": "« Je me dédie (te voue) à toi »",
-          "note": "Az-Zurqānī déconstruit le dire de la femme : « je me voue à toi » ne signifie pas qu’elle se donne comme un bien, car l’épouse n’est pas possédée — c’est une formule archaïque pour « je me marie à toi sans dot ». Cette correction du sens montre la protection du statut de l’épouse contre une lecture païenne de la donation."
+          "note": "Az-Zurqānī déconstruit le dire de la femme : « je me voue à toi » ne signifie pas qu’elle se donne comme un bien, car l’épouse n’est pas possédée, c’est une formule archaïque pour « je me marie à toi sans dot ». Cette correction du sens montre la protection du statut de l’épouse contre une lecture païenne de la donation."
         },
         {
           "cible": "avec ce que tu as du Coran",
@@ -664,9 +664,9 @@
         }
       ],
       "points": [
-        "La dot est rukn du mariage — le Prophète ﷺ insisté jusqu’à la bague de fer",
+        "La dot est rukn du mariage, le Prophète ﷺ insisté jusqu’à la bague de fer",
         "Donner la dot est un devoir divin que les époux ne peuvent contourner par accord mutuel",
-        "L’épouse n’est pas un bien possédé — sa donation n’est pas abandonnement gratuit",
+        "L’épouse n’est pas un bien possédé, sa donation n’est pas abandonnement gratuit",
         "La dot peut être faite d’avantages (enseignement coranique) selon Mālik, sans restriction au seul Prophète ﷺ",
         "L’objet de la dot est d’honorer l’épouse et d’ancrer le lien dans la sincérité",
         "Un vice caché découvert après le rapport entraîne la dot entière comme dette envers le tuteur au courant"
@@ -686,7 +686,7 @@
         },
         {
           "ar": "ركن",
-          "fr": "pilier — ce sans quoi le mariage ne tient pas",
+          "fr": "pilier, ce sans quoi le mariage ne tient pas",
           "tr": "rukn",
           "translit": "rukn"
         },
@@ -712,29 +712,29 @@
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "12992": {
-      "auteur": "IA-2, tour C3 (10/12/2026) — refonte organique",
+      "auteur": "IA-2, tour C3 (10/12/2026), refonte organique",
       "resume": "Les conditions dans le mariage se trient selon leur rapport au contrat ; le mariage du muḥallil est une stratégie répudiée pour rendre licite la triplement répudiée.",
       "notes": [
         {
           "cible": "il n’y a point de devoir d’accomplir cette condition",
-          "note": "Saʿīd ibn al-Musayyab tranche pour le premier hadith : la condition de ne pas déplacer la femme de son pays est sans devoir d’accomplissement. Mālik et les siens la portent sur la recommandation, conciliant le dire de ʿUmar (« les musulmans sont à leurs conditions ») avec le caractère non requis du contrat — accomplir est noble, non obligatoire."
+          "note": "Saʿīd ibn al-Musayyab tranche pour le premier hadith : la condition de ne pas déplacer la femme de son pays est sans devoir d’accomplissement. Mālik et les siens la portent sur la recommandation, conciliant le dire de ʿUmar (« les musulmans sont à leurs conditions ») avec le caractère non requis du contrat, accomplir est noble, non obligatoire."
         },
         {
           "cible": "les conditions qui contredisent ce que le contrat requiert",
-          "note": "La leçon trie les conditions en trois : celles qui ne contredisent ni ne requièrent (pays, recommandées) ; celles qui requièrent et confirment (cohabitation, demeure — obligatoires car rappel du contrat) ; celles qui contredisent (divorce en sa main, non-héritage — nulles car détruisant l’effet divin du contrat). Ce triparti protège le « pacte solennel » (mīthāq ghalīẓ) des détournements."
+          "note": "La leçon trie les conditions en trois : celles qui ne contredisent ni ne requièrent (pays, recommandées) ; celles qui requièrent et confirment (cohabitation, demeure, obligatoires car rappel du contrat) ; celles qui contredisent (divorce en sa main, non-héritage, nulles car détruisant l’effet divin du contrat). Ce triparti protège le « pacte solennel » (mīthāq ghalīẓ) des détournements."
         },
         {
           "cible": "point licite jusqu’à",
-          "note": "Le nikāḥ al-muḥallil — marier la triplement répudiée pour la rendre licite au premier — est réprouvé : le Prophète ﷺ exige le goût réel de la ʿusayla (le coït avec le second mari). La métaphore du miel insiste sur l’expérience vécue, pas sur une formalité contractuelle. Ibn al-ʿArabī pousse plus loin : la ʿusayla est la jouissance, la dabīla est l’émission — distinguer l’entrée de la sortie du plaisir."
+          "note": "Le nikāḥ al-muḥallil, marier la triplement répudiée pour la rendre licite au premier, est réprouvé : le Prophète ﷺ exige le goût réel de la ʿusayla (le coït avec le second mari). La métaphore du miel insiste sur l’expérience vécue, pas sur une formalité contractuelle. Ibn al-ʿArabī pousse plus loin : la ʿusayla est la jouissance, la dabīla est l’émission, distinguer l’entrée de la sortie du plaisir."
         }
       ],
       "points": [
         "Trois catégories de conditions : non requises (recommandées), requises (obligatoires), contraires (nulles)",
         "La condition de ne pas sortir du pays est sans devoir mais digne d’être tenue",
         "La condition du divorce en sa main ou de l’évitement d’héritage est nulle car destructrice du contrat",
-        "Le mariage du muḥallil vise à rendre licite la triplement répudiée — il est réprouvé",
+        "Le mariage du muḥallil vise à rendre licite la triplement répudiée, il est réprouvé",
         "La licéité au premier mari exige le coït réel avec le second (goût de la ʿusayla)",
-        "L’engagement conjugal est mīthāq ghalīẓ — un pacte solennel que la Loi protège des manœuvres"
+        "L’engagement conjugal est mīthāq ghalīẓ, un pacte solennel que la Loi protège des manœuvres"
       ],
       "vocabulaire": [
         {
@@ -751,7 +751,7 @@
         },
         {
           "ar": "العسيلة",
-          "fr": "la ʿusayla — métaphore du miel pour le coït",
+          "fr": "la ʿusayla, métaphore du miel pour le coït",
           "tr": "al-ʿusayla",
           "translit": "al-ʿusayla"
         },
@@ -777,26 +777,26 @@
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "13074": {
-      "auteur": "IA-2, tour C3 (10/12/2026) — refonte organique",
+      "auteur": "IA-2, tour C3 (10/12/2026), refonte organique",
       "resume": "Le khulʿ libère l’épouse moyennant contrepartie ; la rachetante ne retourne que par un mariage nouveau, et les deux répudiations antérieures ne comptent pas au triple.",
       "notes": [
         {
-          "cible": "<p>Le dire de Ḥ<em>abība</em> bint Sahl au Messager de Dieu — paix et",
-          "note": "Le cas de Ḥabība bint Sahl fixe la voie : quand la femme offre tout ce qu’elle a reçu pour être libérée, le Prophète ﷺ ordonne au mari de prendre et de la laisser. Mālik cite le dire de ʿIkrima d’après Ibn ʿAbbās — « lui rendras-tu son jardin ? » —, qui explicite l’objet. Le khulʿ est donc un rachat validé par le consentement et l’offre, non un droit à dépouillement."
+          "cible": "<p>Le dire de <em>Ḥabība</em> bint Sahl au Messager de Dieu, paix et",
+          "note": "Le cas de Ḥabība bint Sahl fixe la voie : quand la femme offre tout ce qu’elle a reçu pour être libérée, le Prophète ﷺ ordonne au mari de prendre et de la laisser. Mālik cite le dire de ʿIkrima d’après Ibn ʿAbbās, « lui rendras-tu son jardin ? », qui explicite l’objet. Le khulʿ est donc un rachat validé par le consentement et l’offre, non un droit à dépouillement."
         },
         {
           "cible": "la quantité licite de la contrepartie",
-          "note": "La divergence sur la quantité de la contrepartie est instructive : Ṭāwūs, ʿAṭāʾ, az-Zuhrī et ʿAmr ibn Shuʿayb limitent à ce qui a été donné ; Saʿīd ibn al-Musayyab, al-Ḥasan, ash-Shaʿbī, al-Ḥakam, Ḥammād, Aḥmad, Isḥāq et Abū ʿUbayd désapprouvent même la totalité, Saʿīd ajoutant « laisser quelque chose ». La leçon ne tranche pas — elle montre une règle où l’équité prime sur la cupidité."
+          "note": "La divergence sur la quantité de la contrepartie est instructive : Ṭāwūs, ʿAṭāʾ, az-Zuhrī et ʿAmr ibn Shuʿayb limitent à ce qui a été donné ; Saʿīd ibn al-Musayyab, al-Ḥasan, ash-Shaʿbī, al-Ḥakam, Ḥammād, Aḥmad, Isḥāq et Abū ʿUbayd désapprouvent même la totalité, Saʿīd ajoutant « laisser quelque chose ». La leçon ne tranche pas, elle montre une règle où l’équité prime sur la cupidité."
         },
         {
           "cible": "au sujet de la rachetante",
-          "note": "Ibn ʿAbbās tire du verset (2:227 puis 2:228) que le rachat (2:229) n’est pas nommé « divorce » ; donc deux répudiations puis un khulʿ n’atteignent pas le triple fatidique. La mufḍiyya ne retourne avec son mari que par un mariage nouveau avec dot et consentement — et si elle n’est pas touchée après ce mariage, elle reste sur sa ʿidda première. C’est un statut hybride, ni divorce pur ni rupture administrative."
+          "note": "Ibn ʿAbbās tire du verset (2:227 puis 2:228) que le rachat (2:229) n’est pas nommé « divorce » ; donc deux répudiations puis un khulʿ n’atteignent pas le triple fatidique. La mufḍiyya ne retourne avec son mari que par un mariage nouveau avec dot et consentement, et si elle n’est pas touchée après ce mariage, elle reste sur sa ʿidda première. C’est un statut hybride, ni divorce pur ni rupture administrative."
         }
       ],
       "points": [
         "Le khulʿ est la dissolution de l’attache moyennant contrepartie versée par la femme",
         "Il est licite selon le Coran (2:229) et l’exemple de Ḥabība bint Sahl",
-        "La quantité de la contrepartie est divergée — du maximum donné au laisser quelque chose",
+        "La quantité de la contrepartie est divergée, du maximum donné au laisser quelque chose",
         "La rachetante (mufḍiyya) ne retourne que par un mariage nouveau complet",
         "Le khulʿ après deux répudiations ne compte pas au triple divorce (Ibn ʿAbbās)",
         "Si le nouveau mari la quitte avant de la toucher, elle reste sur la première ʿidda"
@@ -810,7 +810,7 @@
         },
         {
           "ar": "المفضية",
-          "fr": "la rachetante — celle qui se libère par le versement",
+          "fr": "la rachetante, celle qui se libère par le versement",
           "tr": "al-mufḍiyya",
           "translit": "al-mufḍiya"
         },
@@ -834,7 +834,7 @@
         },
         {
           "ar": "الجار",
-          "fr": "le jardin — ce que le mari avait donné et que la femme rend",
+          "fr": "le jardin, ce que le mari avait donné et que la femme rend",
           "tr": "al-jār",
           "translit": "al-jār"
         }
@@ -842,12 +842,12 @@
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "13079": {
-      "auteur": "IA-2, tour C3 (10/12/2026) — refonte organique",
+      "auteur": "IA-2, tour C3 (10/12/2026), refonte organique",
       "resume": "Le liʿān est une procédure exceptionnelle de preuve d’adultère par serments mutuels, aboutissant à l’interdiction perpétuelle des époux et à la protection de la filiation.",
       "notes": [
         {
           "cible": "la coutume des personnes qui se maudissent",
-          "note": "Le récit d’Uwaymir al-ʿAjlānī fixe la pratique : ils se maudirent mutuellement au Messager ﷺ, Uwaymir répudia trois fois avant l’ordre — et Mālik y lit la coutume établie. Ibn Shihāb rapporte : cela devint la norme. La prohibition naît du maudissement de la femme selon Mālik — et les époux ne peuvent plus jamais se réunir, vraie ou fausse accusation, ce qui distingue le liʿān du simple divorce."
+          "note": "Le récit d’Uwaymir al-ʿAjlānī fixe la pratique : ils se maudirent mutuellement au Messager ﷺ, Uwaymir répudia trois fois avant l’ordre, et Mālik y lit la coutume établie. Ibn Shihāb rapporte : cela devint la norme. La prohibition naît du maudissement de la femme selon Mālik, et les époux ne peuvent plus jamais se réunir, vraie ou fausse accusation, ce qui distingue le liʿān du simple divorce."
         },
         {
           "cible": "l’établissement de l’adultère par quatre témoins",
@@ -855,7 +855,7 @@
         },
         {
           "cible": "détesta les questions, les blâma",
-          "note": "La répulsion initiale du Prophète ﷺ devant la question dʿĀsim (« que faire d’un homme trouvant un homme avec sa femme ? ») est une leçon de bienséance : la procédure existe, mais la question même voile des scènes que la pudeur musulmane préfère couvrir. Mālik cite le cas de l’aveu d’adultère repoussé quatre fois, et le reproche « si tu l’avais couvert de ton vêtement » — l’islam préfère le voile au scandale public, même quand la preuve manque."
+          "note": "La répulsion initiale du Prophète ﷺ devant la question d’Āsim (« que faire d’un homme trouvant un homme avec sa femme ? ») est une leçon de bienséance : la procédure existe, mais la question même voile des scènes que la pudeur musulmane préfère couvrir. Mālik cite le cas de l’aveu d’adultère repoussé quatre fois, et le reproche « si tu l’avais couvert de ton vêtement », l’islam préfère le voile au scandale public, même quand la preuve manque."
         }
       ],
       "points": [
@@ -869,7 +869,7 @@
       "vocabulaire": [
         {
           "ar": "اللعان",
-          "fr": "la maudiction mutuelle — procédure de serments entre époux",
+          "fr": "la maudiction mutuelle, procédure de serments entre époux",
           "tr": "al-liʿān",
           "translit": "al-liʿān"
         },
@@ -887,7 +887,7 @@
         },
         {
           "ar": "الشهادة",
-          "fr": "le témoignage — ici remplacé par les serments",
+          "fr": "le témoignage, ici remplacé par les serments",
           "tr": "ash-shahāda",
           "translit": "ash-shahāda"
         },
@@ -899,7 +899,7 @@
         },
         {
           "ar": "الستر",
-          "fr": "le voile — l’obligation de couverture honorable",
+          "fr": "le voile, l’obligation de couverture honorable",
           "tr": "as-satr",
           "translit": "as-sitr"
         }
@@ -907,16 +907,16 @@
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "13101": {
-      "auteur": "IA-2, tour C3 (10/12/2026) — refonte organique",
+      "auteur": "IA-2, tour C3 (10/12/2026), refonte organique",
       "resume": "L’épouse d’un disparu attend quatre ans puis une ʿidda de veuve avant de se remarier ; le retour du premier mari avant remariage lui donne la priorité.",
       "notes": [
         {
           "cible": "attendra quatre ans",
-          "note": "La norme dʿUmar (4 ans + 4 mois + 10 jours) s’applique au disparu hors combat, après enquête judiciaire et délai accordé. La jauge des quatre ans est divergée — obéissance rituelle pure selon certains, durée maximale de grossesse selon d’autres — mais elle impose la paix juridique à l’épouse bloquée. ʿAlī et les Ḥanafites refusent tout délai fixe jusqu’à certitude de mort ou divorce."
+          "note": "La norme d’Umar (4 ans + 4 mois + 10 jours) s’applique au disparu hors combat, après enquête judiciaire et délai accordé. La jauge des quatre ans est divergée, obéissance rituelle pure selon certains, durée maximale de grossesse selon d’autres, mais elle impose la paix juridique à l’épouse bloquée. ʿAlī et les Ḥanafites refusent tout délai fixe jusqu’à certitude de mort ou divorce."
         },
         {
           "cible": "un disparu au combat, son épouse ne se marie jamais",
-          "note": "L’épouse du disparu au combat ne peut jamais se remarier tant que l’équivalent de vie n’est pas atteint (soixante-dix ans selon le dire le plus solide, dʿIbn ʿĀsim). La présomption de vie l’emporte ici : la disparition en guerre n’implique pas le décès comme la disparition civile. Cet écart protège la mémoire du combattant contre l’abandon rapide."
+          "note": "L’épouse du disparu au combat ne peut jamais se remarier tant que l’équivalent de vie n’est pas atteint (soixante-dix ans selon le dire le plus solide, d’Ibn ʿĀsim). La présomption de vie l’emporte ici : la disparition en guerre n’implique pas le décès comme la disparition civile. Cet écart protège la mémoire du combattant contre l’abandon rapide."
         },
         {
           "cible": "a revu son épouse alors",
@@ -934,19 +934,19 @@
       "vocabulaire": [
         {
           "ar": "المفقود",
-          "fr": "le disparu — celui dont on perd la trace sans nouvelles",
+          "fr": "le disparu, celui dont on perd la trace sans nouvelles",
           "tr": "al-mafqūd",
           "translit": "al-mafqūd"
         },
         {
           "ar": "العدة",
-          "fr": "la retraite légale — ici celle de la veuve après le délai",
+          "fr": "la retraite légale, ici celle de la veuve après le délai",
           "tr": "al-ʿidda",
           "translit": "al-ʿidda"
         },
         {
           "ar": "الفتنة",
-          "fr": "la fitna — trouble et guerre civile où les absences ne sont pas datées",
+          "fr": "la fitna, trouble et guerre civile où les absences ne sont pas datées",
           "tr": "al-fitna",
           "translit": "al-fitna"
         },
@@ -958,7 +958,7 @@
         },
         {
           "ar": "المهر",
-          "fr": "la dot — ici alternative au retour de l’épouse selon un dire",
+          "fr": "la dot, ici alternative au retour de l’épouse selon un dire",
           "tr": "al-mahr",
           "translit": "al-mahr"
         },
@@ -972,27 +972,27 @@
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "13114": {
-      "auteur": "IA-2, tour C4 (10/12/2026) — refonte organique",
+      "auteur": "IA-2, tour C4 (10/12/2026), refonte organique",
       "resume": "Divorcer pendant les menstrues est interdit : la reprise est ordonnée, et le compte des qurūʾ se lit en périodes de pureté selon ʿĀʾicha, adossé au sang de la troisième menstruation.",
       "notes": [
         {
           "cible": "ordonne-lui de la reprendre",
-          "note": "L’épisode d’Ibn ʿUmar fixe la norme : le divorce tombé en menstrues n’annule pas le lien, le Prophète ﷺ ordonne la reprise puis la retenue jusqu’à la pureté complète, menstrue, pureté — alors seulement l’homme choisit retenir ou répudier avant de toucher. Le « tel est la ʿidda par laquelle Dieu a ordonné » verrouille le calendrier légal contre le caprice du moment."
+          "note": "L’épisode d’Ibn ʿUmar fixe la norme : le divorce tombé en menstrues n’annule pas le lien, le Prophète ﷺ ordonne la reprise puis la retenue jusqu’à la pureté complète, menstrue, pureté, alors seulement l’homme choisit retenir ou répudier avant de toucher. Le « tel est la ʿidda par laquelle Dieu a ordonné » verrouille le calendrier légal contre le caprice du moment."
         },
         {
           "cible": "le dire de zayd ibn thābit porte en lui la thèse des puretés",
-          "note": "La controverse d’ʿAmra contre ʿĀʾicha tranche le sens coranique : ceux qui lisent les qurūʾ comme menstrues attendent l’expiration de la troisième ; ʿĀʾicha et la tradition médinoise les lisent comme puretés, et la libération se scelle à l’entrée du sang de la troisième menstruation. La réponse de Zayd ibn Thābit à Muʿāwiya — « elle est quitte de lui et il est quitte d’elle » — fait courir cette lecture jusqu’à l’hérédité : ni héritage ni reprise dès le sang entré. La Mudawwana (art. 136) retient trois puretés complètes."
+          "note": "La controverse d’ʿAmra contre ʿĀʾicha tranche le sens coranique : ceux qui lisent les qurūʾ comme menstrues attendent l’expiration de la troisième ; ʿĀʾicha et la tradition médinoise les lisent comme puretés, et la libération se scelle à l’entrée du sang de la troisième menstruation. La réponse de Zayd ibn Thābit à Muʿāwiya, « elle est quitte de lui et il est quitte d’elle », fait courir cette lecture jusqu’à l’hérédité : ni héritage ni reprise dès le sang entré. La Mudawwana (art. 136) retient trois puretés complètes."
         },
         {
           "cible": "sagesse de l’interdiction",
-          "note": "Le préambule nomme deux sagesse : l’état psychologique de l’épouse en menstrues rend la parole de l’homme exposée à n’être que l’écho d’une fatigue ; et l’allègement de la retraite — divorcer en menstrues ferait attendre la pureté pour commencer le compte. L’interdit est donc protection de la décision autant que du temps de la femme."
+          "note": "Le préambule nomme deux sagesse : l’état psychologique de l’épouse en menstrues rend la parole de l’homme exposée à n’être que l’écho d’une fatigue ; et l’allègement de la retraite, divorcer en menstrues ferait attendre la pureté pour commencer le compte. L’interdit est donc protection de la décision autant que du temps de la femme."
         }
       ],
       "points": [
         "Le divorce en menstrues est interdit ; la reprise est ordonnée, puis la retenue jusqu’à la pureté complète",
         "Les trois manières légales : pureté, absence de rapport dans cette pureté, une seule répudiation",
         "Les qurūʾ sont les périodes de pureté selon ʿĀʾicha et la tradition médinoise",
-        "La femme est libérée à l’entrée du sang de la troisième menstruation — ni héritage ni reprise après",
+        "La femme est libérée à l’entrée du sang de la troisième menstruation, ni héritage ni reprise après",
         "Le divorce en menstrues allongerait injustement le compte de la ʿidda",
         "La Mudawwana retient le compte en trois puretés complètes (art. 136)"
       ],
@@ -1005,7 +1005,7 @@
         },
         {
           "ar": "الأقراء",
-          "fr": "les qurūʾ — lus ici comme les périodes de pureté",
+          "fr": "les qurūʾ, lus ici comme les périodes de pureté",
           "tr": "al-aqrāʾ",
           "translit": "al-aqrāʾ"
         },
@@ -1023,7 +1023,7 @@
         },
         {
           "ar": "بانَتْ",
-          "fr": "elle est séparée — le lien conjugal et héréditaire est rompu",
+          "fr": "elle est séparée, le lien conjugal et héréditaire est rompu",
           "tr": "bānat",
           "translit": "bānat"
         },
@@ -1037,20 +1037,20 @@
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "13115": {
-      "auteur": "IA-2, tour C4 (10/12/2026) — refonte organique",
+      "auteur": "IA-2, tour C4 (10/12/2026), refonte organique",
       "resume": "La répudiée révocable a demeure et pension comme l’épouse ; la définitive a la demeure seule chez Mālik, la pension étant liée à la maîtrise dont elle est sortie.",
       "notes": [
         {
           "cible": "lorsque marwān objecta par le hadith de fatima bint qays",
-          "note": "L’envoi d’ʿĀʾicha à Marwān (« crains Allah et renvoie la femme à sa maison ») tranche l’affaire de la fille dʿAbd ar-Raḥmān ibn al-Ḥakam : la répudiée définitive demeure dans sa demeure de retraite. La pointe de Marwān (« ne t’est-il pas parvenu le cas de Fāṭima bint Qays ? ») et la réplique d’ʿĀʾicha (« il ne te nuit point de ne point mentionner Fāṭima ») montrent que le cas prophétique de Fāṭima n’abroge pas la règle — ʿĀʾicha en conteste la généralisation."
+          "note": "L’envoi d’ʿĀʾicha à Marwān (« crains Allah et renvoie la femme à sa maison ») tranche l’affaire de la fille d’Abd ar-Raḥmān ibn al-Ḥakam : la répudiée définitive demeure dans sa demeure de retraite. La pointe de Marwān (« ne t’est-il pas parvenu le cas de Fāṭima bint Qays ? ») et la réplique d’ʿĀʾicha (« il ne te nuit point de ne point mentionner Fāṭima ») montrent que le cas prophétique de Fāṭima n’abroge pas la règle, ʿĀʾicha en conteste la généralisation."
         },
         {
-          "cible": "— et cette demeure était le chemin d’ʿ<em>Abdallāh</em> ibn ʿUmar vers la <em>mosqu</em>ée",
-          "note": "Ibn ʿUmar, ayant répudié une femme dans la demeure de Ḥafṣa sur son chemin de mosquée, prend la voie des derrières de maisons plutôt que de demander passage — par pudeur devant elle, jusqu’à la reprise. Le geste dessine ce que la ʿidda révocable exige : la femme reste logée, honorée, et l’homme se déplace lui-même plutôt que d’entamer son inviolabilité d’attente."
+          "cible": "et cette demeure était le chemin d’<em>ʿAbdallāh</em> ibn ʿUmar vers la mosquée",
+          "note": "Ibn ʿUmar, ayant répudié une femme dans la demeure de Ḥafṣa sur son chemin de mosquée, prend la voie des derrières de maisons plutôt que de demander passage, par pudeur devant elle, jusqu’à la reprise. Le geste dessine ce que la ʿidda révocable exige : la femme reste logée, honorée, et l’homme se déplace lui-même plutôt que d’entamer son inviolabilité d’attente."
         },
         {
           "cible": "la cause de la pension est la maîtrise",
-          "note": "La réponse mālikite aux Ḥanafites est une analogie avec différence : la pension se fonde sur la maîtrise (tamkīn) dont la répudiée définitive est sortie, la demeure sur la retenue (ḥabs) qui demeure. Et le dire dʿUmar (« nous ne laisserons pas le Livre et la Sunna pour la parole d’une femme ») est écarté non par orgueil mais par précaution légale face à un récit isolé susceptible d’oubli — les Mālikites répondent que la prudence ne transforme pas l’implicite du Livre."
+          "note": "La réponse mālikite aux Ḥanafites est une analogie avec différence : la pension se fonde sur la maîtrise (tamkīn) dont la répudiée définitive est sortie, la demeure sur la retenue (ḥabs) qui demeure. Et le dire d’Umar (« nous ne laisserons pas le Livre et la Sunna pour la parole d’une femme ») est écarté non par orgueil mais par précaution légale face à un récit isolé susceptible d’oubli, les Mālikites répondent que la prudence ne transforme pas l’implicite du Livre."
         }
       ],
       "points": [
@@ -1102,12 +1102,12 @@
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "13117": {
-      "auteur": "IA-2, tour C4 (10/12/2026) — refonte organique",
-      "resume": "Celle qui ne menstrue pas compte neuf mois puis trois ; la mustaḍāḍa une année ; la dissolution par l’islam diffère du divorce — elle ne compte pas au triple.",
+      "auteur": "IA-2, tour C4 (10/12/2026), refonte organique",
+      "resume": "Celle qui ne menstrue pas compte neuf mois puis trois ; la mustaḍāḍa une année ; la dissolution par l’islam diffère du divorce, elle ne compte pas au triple.",
       "notes": [
         {
           "cible": "neuf mois puis trois",
-          "note": "La règle dʿUmar puis de Mālik pour la femme dont les menstrues se sont levées : neuf mois d’attente — durée ordinaire de la grossesse pour lever le doute —, puis trois mois comme la désespérée. Mālik précise les reprises : toute menstrue survenue avant la fin des trois mois recommence le cycle à neuf mois. Le dispositif est une istibrāʾ (purification de la certitude), non un simple chrono."
+          "note": "La règle d’Umar puis de Mālik pour la femme dont les menstrues se sont levées : neuf mois d’attente, durée ordinaire de la grossesse pour lever le doute, puis trois mois comme la désespérée. Mālik précise les reprises : toute menstrue survenue avant la fin des trois mois recommence le cycle à neuf mois. Le dispositif est une istibrāʾ (purification de la certitude), non un simple chrono."
         },
         {
           "cible": "sur la murtāba et la mustaḍāḍa",
@@ -1115,7 +1115,7 @@
         },
         {
           "cible": "cela n’est point compté un divorce",
-          "note": "L’exploitation (n° 1848) règle l’interconversion : la femme convertie dont le mari demeure incrédule voit son lien suspendu à la ʿidda ; s’il se convertit avant l’expiration, il est le plus en droit d’elle ; sinon la séparation s’accomplit par la seule différence de religion, « non comptée un divorce ». Conséquence précise : le mari qui l’épouse ensuite ne la prend pas comme triplement répudiée — la cause divine n’encourt pas la barrière du ṭalāq."
+          "note": "L’exploitation (n° 1848) règle l’interconversion : la femme convertie dont le mari demeure incrédule voit son lien suspendu à la ʿidda ; s’il se convertit avant l’expiration, il est le plus en droit d’elle ; sinon la séparation s’accomplit par la seule différence de religion, « non comptée un divorce ». Conséquence précise : le mari qui l’épouse ensuite ne la prend pas comme triplement répudiée, la cause divine n’encourt pas la barrière du ṭalāq."
         }
       ],
       "points": [
@@ -1123,7 +1123,7 @@
         "La désespérée par l’âge et la jeune sans menstrues comptent trois mois (attestation coranique)",
         "Celle dont les menstrues se sont levées attend neuf mois puis compte trois",
         "La mustaḍāḍa au sang continu compte une année",
-        "La reprise du mari pendant le compte éteint le compte — nouvelle répudiation, nouveau compte",
+        "La reprise du mari pendant le compte éteint le compte, nouvelle répudiation, nouveau compte",
         "La dissolution par différence de religion n’est pas un divorce et ne compte pas au triple"
       ],
       "vocabulaire": [
@@ -1135,7 +1135,7 @@
         },
         {
           "ar": "المرتابة",
-          "fr": "celle qui doute que le défunt l’ait touchée — ʿidda combinée",
+          "fr": "celle qui doute que le défunt l’ait touchée, ʿidda combinée",
           "tr": "al-murtāba",
           "translit": "al-murtāba"
         },
@@ -1147,7 +1147,7 @@
         },
         {
           "ar": "الاستبراء",
-          "fr": "la purification de la certitude — vérification de la vacuité du sein",
+          "fr": "la purification de la certitude, vérification de la vacuité du sein",
           "tr": "al-istibrāʾ",
           "translit": "al-istibrāʾ"
         },
@@ -1167,12 +1167,12 @@
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "13121": {
-      "auteur": "IA-2, tour C4 (10/12/2026) — refonte organique",
+      "auteur": "IA-2, tour C4 (10/12/2026), refonte organique",
       "resume": "L’arbitrage des deux familles peut séparer ou réunir ; le divorce suspendu au mariage ne produit rien sans nommage précis ; le défaut d’impuissance ouvre un délai d’un an puis la séparation.",
       "notes": [
         {
           "cible": "à eux la séparation et le rassemblement",
-          "note": "Le dire dʿAlī met la séparation et le rassemblement dans la même main des deux arbitres — Mālik le tient pour « la meilleure chose entendue des gens de la science ». Conséquence mālikite : les arbitres peuvent prononcer la séparation sans mandat préalable des époux, et le juge homologue même contre sa propre lecture. L’arbitrage n’est pas conciliation décorative mais pouvoir de trancher."
+          "note": "Le dire d’Alī met la séparation et le rassemblement dans la même main des deux arbitres, Mālik le tient pour « la meilleure chose entendue des gens de la science ». Conséquence mālikite : les arbitres peuvent prononcer la séparation sans mandat préalable des époux, et le juge homologue même contre sa propre lecture. L’arbitrage n’est pas conciliation décorative mais pouvoir de trancher."
         },
         {
           "cible": "toute femme que j’épouse est répudiée",
@@ -1186,7 +1186,7 @@
       "points": [
         "L’arbitrage s’institue quand la mésentente s’aggrave au point que nul ne sait qui a tort",
         "Les deux arbitres viennent des deux familles, et la réconciliation exige leur volonté sincère",
-        "Les arbitres mālikites peuvent séparer sans mandat — le juge homologue leur accord",
+        "Les arbitres mālikites peuvent séparer sans mandat, le juge homologue leur accord",
         "Le divorce suspendu sans nommage précis (tribu, femme) est sans effet",
         "L’impuissance ouvre un délai d’un an du jour de la saisie de l’autorité, puis la séparation",
         "L’empêchement survenu après la consommation n’ouvre ni délai ni séparation selon Mālik"
@@ -1232,20 +1232,20 @@
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "13122": {
-      "auteur": "IA-2, tour C4 (10/12/2026) — refonte organique",
+      "auteur": "IA-2, tour C4 (10/12/2026), refonte organique",
       "resume": "La Loi a brisé l’usage jāhilite du divorce illimité : deux répudiations puis séparation définitive ; le divorce du contraint et de l’ivre plein ne valent pas, et l’incapacité de pension sépare.",
       "notes": [
         {
           "cible": "les gens prirent le divorce comme une nouveauté à partir de ce jour",
-          "note": "Le récit dʿUrwah donne l’arrière-plan de la révélation : sous la jāhiliyya, l’homme répudiait et reprenant sans nombre, jurait de ne plus reprendre à la fin de la ʿidda — la femme restant ni mariée ni libérée. Le verset des limites (al-Baqara 227) clôt ce jeu : « les gens prirent le divorce comme une nouveauté à partir de ce jour ». La règle des deux répudiations est donc un affranchissement, non une restriction."
+          "note": "Le récit d’Urwah donne l’arrière-plan de la révélation : sous la jāhiliyya, l’homme répudiait et reprenant sans nombre, jurait de ne plus reprendre à la fin de la ʿidda, la femme restant ni mariée ni libérée. Le verset des limites (al-Baqara 227) clôt ce jeu : « les gens prirent le divorce comme une nouveauté à partir de ce jour ». La règle des deux répudiations est donc un affranchissement, non une restriction."
         },
         {
           "cible": "sous contrainte, en colère",
-          "note": "Le hadith d’ʿĀʾicha « nul divorce ni affranchissement en ighlāq » fonde le dire de Mālik, Shāfiʿī et la plupart : le divorce du contraint ne tombe pas. La tentation de lire l’ighlāq comme la colère est réfutée : le divorce tombe généralement en colère, et dire le contraire ouvrirait la porte à tout déni. Seul le « courroux total » (al-ghaḍab al-muṭbiq) qui ôte conscience est admis par la Mudawwana (art. 90) — la colère ordinaire divorce."
+          "note": "Le hadith d’ʿĀʾicha « nul divorce ni affranchissement en ighlāq » fonde le dire de Mālik, Shāfiʿī et la plupart : le divorce du contraint ne tombe pas. La tentation de lire l’ighlāq comme la colère est réfutée : le divorce tombe généralement en colère, et dire le contraire ouvrirait la porte à tout déni. Seul le « courroux total » (al-ghaḍab al-muṭbiq) qui ôte conscience est admis par la Mudawwana (art. 90), la colère ordinaire divorce."
         },
         {
           "cible": "incapable de subvenir aux besoins",
-          "note": "Saʿīd ibn al-Musayyab et Sulaymān ibn Yasār, repris par Mālik et les quatre écoles, divisent : le divorce de l’ivre tombe par dureté (solidarité des effets aux causes), sauf l’ivresse pleine qui ôte le discernement — c’est elle que la Mudawwana vise dans le refus de « l’ivre plein ». Et l’incapacité de subvenir aux besoins fonde la séparation : Saʿīd le pose, Mālik l’atteste comme la doctrine des savants de son pays — la pension n’est pas un ornement mais un pilier dont l’absence défait le lien."
+          "note": "Saʿīd ibn al-Musayyab et Sulaymān ibn Yasār, repris par Mālik et les quatre écoles, divisent : le divorce de l’ivre tombe par dureté (solidarité des effets aux causes), sauf l’ivresse pleine qui ôte le discernement, c’est elle que la Mudawwana vise dans le refus de « l’ivre plein ». Et l’incapacité de subvenir aux besoins fonde la séparation : Saʿīd le pose, Mālik l’atteste comme la doctrine des savants de son pays, la pension n’est pas un ornement mais un pilier dont l’absence défait le lien."
         }
       ],
       "points": [
@@ -1297,8 +1297,8 @@
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "13124": {
-      "auteur": "IA-2, tour C5 (10/12/2026) — refonte organique",
-      "resume": "La veuve non enceinte compte quatre mois et dix jours ; l’enceinte est libérée par la mise au monde, fût-elle antérieure à l’enterrement — la demeure s’impose sans égard à la propriété.",
+      "auteur": "IA-2, tour C5 (10/12/2026), refonte organique",
+      "resume": "La veuve non enceinte compte quatre mois et dix jours ; l’enceinte est libérée par la mise au monde, fût-elle antérieure à l’enterrement, la demeure s’impose sans égard à la propriété.",
       "notes": [
         {
           "cible": "lorsqu’elle met au monde sa grossesse",
@@ -1306,11 +1306,11 @@
         },
         {
           "cible": "fait du hadith une parole de la dernière",
-          "note": "La leçon relève que le hadith de Subayʿa — « tu es libre, épouse qui tu voudras » — est postérieur au pèlerinage de l’adieu, donc inabrogeable par une parole ultérieure. Mālik le porte par des voies multiples (n° 1865, 1867, 1868) et conclut : « c’est l’ordre sur lequel les gens de science ne cessent d’être chez nous ». Subayʿa connaissait déjà la règle : la doctrine vivait dans les femmes avant d’être confirmée."
+          "note": "La leçon relève que le hadith de Subayʿa, « tu es libre, épouse qui tu voudras », est postérieur au pèlerinage de l’adieu, donc inabrogeable par une parole ultérieure. Mālik le porte par des voies multiples (n° 1865, 1867, 1868) et conclut : « c’est l’ordre sur lequel les gens de science ne cessent d’être chez nous ». Subayʿa connaissait déjà la règle : la doctrine vivait dans les femmes avant d’être confirmée."
         },
         {
           "cible": "sur la demeure de la veuve",
-          "note": "Le hadith d’al-Furayʿa fonde la règle : la veuve achève sa retraite dans « la maison qu’elle habitait » — à elle ou à son époux, disent les juristes —, « jusqu’à ce que le Livre atteigne son terme », le Livre étant le terme de 2:234. Le refus opposé à al-Furayʿa sans demeure ni pension de rester chez les Banū Khudra, tranché par ʿUthmān, fixe l’exception : la règle suppose une femme établie, et l’exception devient précédent califal."
+          "note": "Le hadith d’al-Furayʿa fonde la règle : la veuve achève sa retraite dans « la maison qu’elle habitait », à elle ou à son époux, disent les juristes, « jusqu’à ce que le Livre atteigne son terme », le Livre étant le terme de 2:234. Le refus opposé à al-Furayʿa sans demeure ni pension de rester chez les Banū Khudra, tranché par ʿUthmān, fixe l’exception : la règle suppose une femme établie, et l’exception devient précédent califal."
         }
       ],
       "points": [
@@ -1330,7 +1330,7 @@
         },
         {
           "ar": "أربعة أشهر وعشرا",
-          "fr": "quatre mois et dix jours — le terme coranique de la viduité",
+          "fr": "quatre mois et dix jours, le terme coranique de la viduité",
           "tr": "arbaʿat ashhur wa-ʿashran",
           "translit": "arbaʿa ashhur waʿashranā"
         },
@@ -1342,13 +1342,13 @@
         },
         {
           "ar": "الإحداد",
-          "fr": "le deuil — trois nuits pour tout mort, quatre mois et dix pour l’époux",
+          "fr": "le deuil, trois nuits pour tout mort, quatre mois et dix pour l’époux",
           "tr": "al-iḥdād",
           "translit": "al-iḥdād"
         },
         {
           "ar": "النفاس",
-          "fr": "les lochies — la purification qui suit l’accouchement",
+          "fr": "les lochies, la purification qui suit l’accouchement",
           "tr": "an-nifās",
           "translit": "an-nufās"
         },
@@ -1367,23 +1367,23 @@
       "notes": [
         {
           "cible": "Le hadith d’Ibn Muhayriẓ auprès d’Abū Saʿīd al-Khudrī (Muwaṭṭaʾ, n° 1879)",
-          "note": "C’est la pièce maîtresse : les compagnons hésitent — l’isolement leur paraît « meurtre caché » (al-waʾd al-khafī), fuite du destin — et le Prophète ﷺ répond « aucun mal à ce que vous ne le fassiez pas ». La réponse conjoint deux lectures relevées par al-Māzirī : l’abstention n’est pas obligation, ou bien la surabondance n’est pas nuisance."
+          "note": "C’est la pièce maîtresse : les compagnons hésitent, l’isolement leur paraît « meurtre caché » (al-waʾd al-khafī), fuite du destin, et le Prophète ﷺ répond « aucun mal à ce que vous ne le fassiez pas ». La réponse conjoint deux lectures relevées par al-Māzirī : l’abstention n’est pas obligation, ou bien la surabondance n’est pas nuisance."
         },
         {
           "cible": "Le trace d’Ibn ʿAbbās et de sa servante (Muwaṭṭaʾ, n° 1884)",
           "note": "La pudeur de la servante qui avoue « je le fais » montre que la pratique existait en silence : le hadith lève l’ambiguïté sans l’ordonner. Servir la pédagogie du recueil : un jugement se prouve par la pratique reconnue, non par la seule permission."
         },
         {
-          "cible": "Le support du Ṣaḥīḥ — « nous pratiquions l’isolement et le Coran était révélé »",
+          "cible": "Le support du Ṣaḥīḥ, « nous pratiquions l’isolement et le Coran était révélé »",
           "note": "La leçon cite al-Bukhārī et Muslim pour montrer que l’isolement a coexisté avec la révélation : l’argument temporel ferme la porte à qui voudrait y voir une licence provisoire. C’est le tamhīd qui l’articule avec le hadith fondateur."
         },
         {
           "cible": "<em>al-Ghazālī</em> a mentionné d’autres causes et motivations parmi <em>lesquelles</em> : préserver la beauté",
-          "note": "La leçon distingue les causes légales (craindre la grossesse qui affaiblit, la maladie qui s’aggrave) des motivations relevées par al-Ghazālī (préserver la beauté, alléger la charge des enfants) : les premières fondent la licéité, les secondes l’expliquent sans la fonder — ne pas confondre les deux plans au contrôle."
+          "note": "La leçon distingue les causes légales (craindre la grossesse qui affaiblit, la maladie qui s’aggrave) des motivations relevées par al-Ghazālī (préserver la beauté, alléger la charge des enfants) : les premières fondent la licéité, les secondes l’expliquent sans la fonder, ne pas confondre les deux plans au contrôle."
         },
         {
           "cible": "<p><p><span>“ Et ne tuez pas vos enfants par crainte de la pauvreté.",
-          "note": "L’isolement par crainte de la pauvreté est repoussé par le verset « ne tuez pas vos enfants par crainte de la pauvreté » (al-Isrāʾ 31) : la pourvoyance appartient à Dieu. La leçon sépare ainsi la cause légitime de la motivation repoussée — c’est la ligne d’examen de l’évaluation."
+          "note": "L’isolement par crainte de la pauvreté est repoussé par le verset « ne tuez pas vos enfants par crainte de la pauvreté » (al-Isrāʾ 31) : la pourvoyance appartient à Dieu. La leçon sépare ainsi la cause légitime de la motivation repoussée, c’est la ligne d’examen de l’évaluation."
         }
       ],
       "points": [
@@ -1395,11 +1395,11 @@
     },
     "13136": {
       "auteur": "IA-1, tour R824 (11/12/2026)",
-      "resume": "Le deuil (al-iḥdād) de la viduve : sens lexical, passage du deuil de l’ignorance au deuil légal, règles des quatre mois et dix — l’interdit porte sur la parure, non sur la vie.",
+      "resume": "Le deuil (al-iḥdād) de la viduve : sens lexical, passage du deuil de l’ignorance au deuil légal, règles des quatre mois et dix, l’interdit porte sur la parure, non sur la vie.",
       "notes": [
         {
           "cible": "Ibn <em>Baṭṭāl</em> dit : le Législateur a permis à la femme de porter",
-          "note": "Iḥdād vient de l’empêchement : la femme se retient des joys et des parures pour l’époux défunt. La racine éclaire les règles qui suivent — tout le chapitre est une précision de ce que la langue a déjà borné."
+          "note": "Iḥdād vient de l’empêchement : la femme se retient des joys et des parures pour l’époux défunt. La racine éclaire les règles qui suivent, tout le chapitre est une précision de ce que la langue a déjà borné."
         },
         {
           "cible": "Le deuil entre l’ignorance et l’islam",
@@ -1407,21 +1407,21 @@
         },
         {
           "cible": "La bouse (al-baʿra) et la nushra dans l’explication lexicale",
-          "note": "Ces deux termes sont des vestiges du deuil ancien : la première — excrement durci dont on se frottait —, la seconde — incantation qui « dénoue » (yanshuru) la maladie. Les connaître évite d’y voir des pratiques légales : la leçon les cite pour les écarter."
+          "note": "Ces deux termes sont des vestiges du deuil ancien : la première, excrement durci dont on se frottait, la seconde, incantation qui « dénoue » (yanshuru) la maladie. Les connaître évite d’y voir des pratiques légales : la leçon les cite pour les écarter."
         },
         {
-          "cible": "La règle des manifestations — « l’interdit du deuil porte sur la parure seule, point sur la vie »",
-          "note": "Formule-clef de l’analyse : la viduve s’abstient de parfum, bijoux, teinture, vêtements d’apparat ; elle sort de jour par besoin, de nuit par nécessité ; le kohl contraint est permis. Ce calibrage — la parure, non la vie — est la réponse attendue au contrôle."
+          "cible": "La règle des manifestations, « l’interdit du deuil porte sur la parure seule, point sur la vie »",
+          "note": "Formule-clef de l’analyse : la viduve s’abstient de parfum, bijoux, teinture, vêtements d’apparat ; elle sort de jour par besoin, de nuit par nécessité ; le kohl contraint est permis. Ce calibrage, la parure, non la vie, est la réponse attendue au contrôle."
         },
         {
-          "cible": "l’ordre pé<em>dagogique</em> du site gouverne la série : ce document est le vingt-troisième",
-          "note": "L’ordre pédagogique du site intercale la leçon de l’isolement entre la viduité et celle-ci : lire le badge « leçon 24/31 » sans y voir une erreur de numérotation du manuel — deux séries d’origine coexistent dans le scan."
+          "cible": "l’ordre pédagogique du site gouverne la série : ce document est le vingt-troisième",
+          "note": "L’ordre pédagogique du site intercale la leçon de l’isolement entre la viduité et celle-ci : lire le badge « leçon 24/31 » sans y voir une erreur de numérotation du manuel, deux séries d’origine coexistent dans le scan."
         }
       ],
       "points": [
         "Iḥdād = l’empêchement : la viduve s’abstient des parures et des joys, quatre mois et dix jours.",
         "Le deuil islamique borne et purifie le deuil jāhilite : un an devient quatre mois et dix, les pratiques impures cèdent.",
-        "L’interdit touche la parure — parfum, bijoux, teinture, vêtements d’apparat — jamais la vie licite.",
+        "L’interdit touche la parure, parfum, bijoux, teinture, vêtements d’apparat, jamais la vie licite.",
         "Le kohl contraint et la sortie par nécessité restent permis : la règle sait faire place à la contrainte."
       ]
     },
@@ -1430,111 +1430,111 @@
       "resume": "Suite des illicites de l’allaitement : le nombre des tétées d’après le dire d’ʿĀʾisha (dix puis cinq), le renvoi des savants au ẓāhir du verset des prohibées, et les deux jugements qui découlent de l’allaitement prohibé.",
       "notes": [
         {
-          "cible": "Le dire d’ʿĀʾisha — dix tétées abrogées par cinq (Muwaṭṭaʾ n° 1918)",
-          "note": "La leçon lit « le Messager ﷺ trépassa tandis qu’elles étaient de ce qui se lit du Coran » comme la mention d’un Coran abrogé : les dix furent une lecture coranique, puis cinq — puis le verset des prohibées vint sans compte. C’est la pièce qui rend le débat sur le nombre intelligible."
+          "cible": "Le dire d’ʿĀʾisha, dix tétées abrogées par cinq (Muwaṭṭaʾ n° 1918)",
+          "note": "La leçon lit « le Messager ﷺ trépassa tandis qu’elles étaient de ce qui se lit du Coran » comme la mention d’un Coran abrogé : les dix furent une lecture coranique, puis cinq, puis le verset des prohibées vint sans compte. C’est la pièce qui rend le débat sur le nombre intelligible."
         },
         {
           "cible": "savants : quand des savants, des imams des cités, des héros des traditionnistes",
-          "note": "La règle d’or citée : quand traditionnistes et imams rapportent un hadith sans l’agir, une cause existe — abrogation ou opposant. On revient au ẓāhir du Coran, et l’empêcheur avance devant le permetteur, car il est le plus prudent. Voilà pourquoi la majorité ne retient ni dix ni cinq comme compte probant."
+          "note": "La règle d’or citée : quand traditionnistes et imams rapportent un hadith sans l’agir, une cause existe, abrogation ou opposant. On revient au ẓāhir du Coran, et l’empêcheur avance devant le permetteur, car il est le plus prudent. Voilà pourquoi la majorité ne retient ni dix ni cinq comme compte probant."
         },
         {
-          "cible": "Le premier jugement — la prohibition du mariage par l’allaitement",
+          "cible": "Le premier jugement, la prohibition du mariage par l’allaitement",
           "note": "La mère de lait vaut la mère engendrante, la sœur de lait la sœur de filiation : le verset d’an-Nisāʾ (4:23) proclame la prohibition sans compter. La leçon fonde là l’égalité des deux filiations en prohibé."
         },
         {
-          "cible": "La sagesse — l’allaitement crée une « parenté » que l’intimité a nourrie",
-          "note": "La leçon invoque al-Baqara (2:233) pour la durée ordinaire et la préférence du lait maternel : la prohibition protège l’enfant nourri comme un enfant né. La prudence première est levée ensuite par l’absence de préjudice observé — c’est le mouvement de toute la section."
+          "cible": "La sagesse, l’allaitement crée une « parenté » que l’intimité a nourrie",
+          "note": "La leçon invoque al-Baqara (2:233) pour la durée ordinaire et la préférence du lait maternel : la prohibition protège l’enfant nourri comme un enfant né. La prudence première est levée ensuite par l’absence de préjudice observé, c’est le mouvement de toute la section."
         }
       ],
       "points": [
         "ʿĀʾisha rapporte dix tétées abrogées en cinq : le débat du nombre naît de ce dire, la majorité n’en retient aucun compte probant.",
-        "Le silence des savants sur un hadith connu signale abrogation ou opposant — l’empêcheur avance.",
+        "Le silence des savants sur un hadith connu signale abrogation ou opposant, l’empêcheur avance.",
         "L’allaitement prohibe ce que la filiation prohibe : mères et sœurs de lait aux rangs du sang (an-Nisāʾ 4:23).",
-        "La sagesse : protéger l’enfant nourri — le verset d’al-Baqara fixe deux années complètes comme durée ordinaire."
+        "La sagesse : protéger l’enfant nourri, le verset d’al-Baqara fixe deux années complètes comme durée ordinaire."
       ]
     },
     "13624": {
       "auteur": "IA-1, tour R824 (11/12/2026)",
-      "resume": "Définition et jugement de l’allaitement prohibant, puis ses quatre conditions — lait né d’un mariage valide, arrivée au gosier, allaitement dans les deux années, la tétée unique — et ce que le verset des prohibées couvre déjà.",
+      "resume": "Définition et jugement de l’allaitement prohibant, puis ses quatre conditions, lait né d’un mariage valide, arrivée au gosier, allaitement dans les deux années, la tétée unique, et ce que le verset des prohibées couvre déjà.",
       "notes": [
         {
           "cible": ": la succion ou la boisson, en deçà des deux années, du lait",
           "note": "La succion ou la boisson, en deçà des deux années, du lait d’une femme : chaque borne de la définition annonce une condition de l’analyse. La leçon enseigne à tirer les règles d’une définition bien faite."
         },
         {
-          "cible": "La première condition — un lait né d’un mariage valide",
-          "note": "Le lait proclame la parenté par le mariage qui le porte : le cas du lait sans grossesse est renvoyé aux livres des branches, et la leçon tient la règle du lait né d’une grossesse de mariage valide — borne du manuel, non fermeture du débat."
+          "cible": "La première condition, un lait né d’un mariage valide",
+          "note": "Le lait proclame la parenté par le mariage qui le porte : le cas du lait sans grossesse est renvoyé aux livres des branches, et la leçon tient la règle du lait né d’une grossesse de mariage valide, borne du manuel, non fermeture du débat."
         },
         {
-          "cible": "La seconde condition — l’arrivée du lait au gosier",
-          "note": "Effectivement ou par doute — la précaution prohibe en cas de doute : la leçon distingue la condition selon la majorité de son extension prudentielle par certains. C’est l’exemple type du passage du ḥukm à l’iḥtiyāṭ."
+          "cible": "La seconde condition, l’arrivée du lait au gosier",
+          "note": "Effectivement ou par doute, la précaution prohibe en cas de doute : la leçon distingue la condition selon la majorité de son extension prudentielle par certains. C’est l’exemple type du passage du ḥukm à l’iḥtiyāṭ."
         },
         {
-          "cible": "La quatrième condition — le peu et l’abondant, la tétée unique",
-          "note": "La leçon tranche : le peu comme l’abondant prohibe dès lors que la condition est remplie — la tétée unique compte, contre les lectures qui l’écartent. Le hadith retenu comme texte en la prohibition prime la lecture énumératrice du Livre : la Sunna comble ce que l’énumération ne nomme point."
+          "cible": "La quatrième condition, le peu et l’abondant, la tétée unique",
+          "note": "La leçon tranche : le peu comme l’abondant prohibe dès lors que la condition est remplie, la tétée unique compte, contre les lectures qui l’écartent. Le hadith retenu comme texte en la prohibition prime la lecture énumératrice du Livre : la Sunna comble ce que l’énumération ne nomme point."
         },
         {
           "cible": "La clôture sur an-Nisāʾ (4:23) et les exceptions couvertes par le sang",
-          "note": "Les exceptions listées sont celles que le sang a déjà couvertes au premier degré : l’allaitement n’y ajoute rien — « le prohibé ne se double point ». La note du traducteur précise que le verset est cité selon le cache coranique, vérifié avant rédaction."
+          "note": "Les exceptions listées sont celles que le sang a déjà couvertes au premier degré : l’allaitement n’y ajoute rien, « le prohibé ne se double point ». La note du traducteur précise que le verset est cité selon le cache coranique, vérifié avant rédaction."
         }
       ],
       "points": [
         "Allaitement prohibant = succion ou boisson du lait d’une femme en deçà des deux années.",
-        "Quatre conditions : lait né d’un mariage valide, arrivée au gosier, allaitement dans les deux années, le peu comme l’abondant — la tétée unique compte.",
+        "Quatre conditions : lait né d’un mariage valide, arrivée au gosier, allaitement dans les deux années, le peu comme l’abondant, la tétée unique compte.",
         "La Sunna comble l’énumération du Livre : la mention du verset est énumératrice, non limitative.",
         "Les prohibés de sang couverts par le verset ne se doublent point par le lait."
       ]
     },
     "13625": {
       "auteur": "IA-1, tour R824 (11/12/2026)",
-      "resume": "La compensation (mutʿa) de la répudiée : concept coranique, statut avant et après la consommation, montant et sagesse — consoler la souffrance de la séparation, droit des bienfaiteurs.",
+      "resume": "La compensation (mutʿa) de la répudiée : concept coranique, statut avant et après la consommation, montant et sagesse, consoler la souffrance de la séparation, droit des bienfaiteurs.",
       "notes": [
         {
-          "cible": "Le concept — ce que le mari donne pour compenser la souffrance",
-          "note": "La leçon ancre la compensation dans le verset d’al-Baqara (2:234) — « il n’est pas de blâme contre vous pour ce qu’elles feront de leurs personnes selon les mœurs » : l’ordre y est susceptible de wājib ou de recommandé — tout le chapitre du statut naît de cette ambiguïté du phrasé coranique."
+          "cible": "Le concept, ce que le mari donne pour compenser la souffrance",
+          "note": "La leçon ancre la compensation dans le verset d’al-Baqara (2:234), « il n’est pas de blâme contre vous pour ce qu’elles feront de leurs personnes selon les mœurs » : l’ordre y est susceptible de wājib ou de recommandé, tout le chapitre du statut naît de cette ambiguïté du phrasé coranique."
         },
         {
           "cible": "Le statut avant la consommation",
-          "note": "Abū Ḥanīfa obligé la compensation pour celle qu’on répudie avant consommation sans dot fixée ; le dire d’Ibn ʿUmar exclut de la compensation celle répudiée avant consommation avec dot fixée — sa part est la moitié de la dot — et par l’exclusion on déduit : celle sans dot fixée vaut celle consommée. La leçon enseigne à raisonner par exclusion."
+          "note": "Abū Ḥanīfa obligé la compensation pour celle qu’on répudie avant consommation sans dot fixée ; le dire d’Ibn ʿUmar exclut de la compensation celle répudiée avant consommation avec dot fixée, sa part est la moitié de la dot, et par l’exclusion on déduit : celle sans dot fixée vaut celle consommée. La leçon enseigne à raisonner par exclusion."
         },
         {
           "cible": "La position de Mālik sur le montant",
-          "note": "La compensation se règle sur la mutʿa du divorce : selon le rapport retenu, celle qui a été consommée reçoit selon ce qui convient à son rang — la mesure suit la situation de l’épouse, non un tarif abstrait. Le montant n’est donc jamais détaché de la personne."
+          "note": "La compensation se règle sur la mutʿa du divorce : selon le rapport retenu, celle qui a été consommée reçoit selon ce qui convient à son rang, la mesure suit la situation de l’épouse, non un tarif abstrait. Le montant n’est donc jamais détaché de la personne."
         },
         {
           "cible": "comme il n’y a pas de compensation pour celle qui choisit le divorce",
-          "note": "La compensation console la souffrance de la séparation : c’est pourquoi celle qui choisit le divorce pour un prétexte sans dommage — ou dont le mari est bon — n’y a pas droit ; et l’institution est un ordre des deux époux par sens, non du seul mari. La sagesse éclaire les bornes du montant au lieu d’ajouter des règles."
+          "note": "La compensation console la souffrance de la séparation : c’est pourquoi celle qui choisit le divorce pour un prétexte sans dommage, ou dont le mari est bon, n’y a pas droit ; et l’institution est un ordre des deux époux par sens, non du seul mari. La sagesse éclaire les bornes du montant au lieu d’ajouter des règles."
         }
       ],
       "points": [
         "La mutʿa compense la souffrance de la répudiée ; l’ordre coranique (al-Baqara 2:234) oscille entre wājib et recommandé.",
         "Avant consommation : compensation obligée sans dot fixée ; avec dot fixée, la moitié de la dot et pas de compensation.",
-        "Le montant suit le rang de l’épouse et la situation — pas de tarif détaché de la personne.",
+        "Le montant suit le rang de l’épouse et la situation, pas de tarif détaché de la personne.",
         "Pas de compensation pour celle qui choisit la séparation sans dommage : la sagesse borne le droit."
       ]
     },
     "13649": {
       "auteur": "IA-1, tour R824 (11/12/2026)",
-      "resume": "Les illicites du mariage : le rassemblement entre la femme et sa tante dans une seule attache, le principe d’interdiction de la mère ou de la fille par le mariage, et le débat — le zinā rend-il illicite le licite ?",
+      "resume": "Les illicites du mariage : le rassemblement entre la femme et sa tante dans une seule attache, le principe d’interdiction de la mère ou de la fille par le mariage, et le débat, le zinā rend-il illicite le licite ?",
       "notes": [
         {
-          "cible": "Le hadith du rassemblement — « on ne rassemble point entre la femme et sa tante paternelle… »",
-          "note": "L’interdit frappe le rassemblement dans une seule attache : épouser les deux ensemble annule les deux mariages — aucune n’est plus digne de subsister — ; les épouser successivement annule la seconde, car le rassemblement s’est réalisé par elle. Le trace d’Abū Hurayra déploie la règle aux deux côtés de chaque paire."
+          "cible": "Le hadith du rassemblement, « on ne rassemble point entre la femme et sa tante paternelle… »",
+          "note": "L’interdit frappe le rassemblement dans une seule attache : épouser les deux ensemble annule les deux mariages, aucune n’est plus digne de subsister ; les épouser successivement annule la seconde, car le rassemblement s’est réalisé par elle. Le trace d’Abū Hurayra déploie la règle aux deux côtés de chaque paire."
         },
         {
           "cible": "La sagesse de l’interdiction du rassemblement",
-          "note": "Le respect du lien de parenté : la tante tient, envers sa nièce, le rang de la mère — la réunir à la nièce sous la même autorité manque à ce rang. La leçon relie la règle à sa raison plutôt qu’à une liste de cas."
+          "note": "Le respect du lien de parenté : la tante tient, envers sa nièce, le rang de la mère, la réunir à la nièce sous la même autorité manque à ce rang. La leçon relie la règle à sa raison plutôt qu’à une liste de cas."
         },
         {
-          "cible": "Le principe — la mère ou la fille par le mariage",
-          "note": "Épouser la mère rend illicite sa fille ; épouser la fille rend illicite sa mère — la leçon en déroule le fil sur an-Nisāʾ (4:23) et distingue les clauses qui portent condition (les belles-filles — la consommation) de celles qui n’en portent point (les mères des femmes)."
+          "cible": "Le principe, la mère ou la fille par le mariage",
+          "note": "Épouser la mère rend illicite sa fille ; épouser la fille rend illicite sa mère, la leçon en déroule le fil sur an-Nisāʾ (4:23) et distingue les clauses qui portent condition (les belles-filles, la consommation) de celles qui n’en portent point (les mères des femmes)."
         },
         {
-          "cible": "Le dire de Zayd ibn Thābit — « la condition n’est que dans les rabāʾib »",
-          "note": "La mère est « ambiguë » : point de condition en elle. La règle uṣūliyya citée — « les conditions grammaticales sont des causes légales » — fait de la non-consommation une cause qui rend licite le mariage avec la fille : le phrasé du verset porte le jugement."
+          "cible": "Le dire de Zayd ibn Thābit, « la condition n’est que dans les rabāʾib »",
+          "note": "La mère est « ambiguë » : point de condition en elle. La règle uṣūliyya citée, « les conditions grammaticales sont des causes légales », fait de la non-consommation une cause qui rend licite le mariage avec la fille : le phrasé du verset porte le jugement."
         },
         {
-          "cible": "Le débat — le zinā rend-il illicite le licite ?",
+          "cible": "Le débat, le zinā rend-il illicite le licite ?",
           "note": "La leçon met face à face les deux écoles du débat sans le trancher au-delà du manuel : la réponse du recueil reste celle des textes cités. La note du traducteur annonce la leçon à venir sur la wilāya et son régime dans la législation marocaine."
         }
       ],
@@ -1548,83 +1548,83 @@
     },
     "13740": {
       "auteur": "IA-1, tour R824 (11/12/2026)",
-      "resume": "Le divorce avant la consommation — le triple divorce n’oblige pas, un seul suffit — et le divorce du malade : l’héritage établi contre le dessein du divorçant, nature de la maladie et jugement de la répudiée.",
+      "resume": "Le divorce avant la consommation, le triple divorce n’oblige pas, un seul suffit, et le divorce du malade : l’héritage établi contre le dessein du divorçant, nature de la maladie et jugement de la répudiée.",
       "notes": [
         {
           "cible": "Le jugement du triple divorce avant la consommation",
-          "note": "Le dire du Muwaṭṭaʾ (n° 1801) : « s’il l’a dissous avant de la toucher, elle va comme la vierge : l’un la dissout, et les trois la rendent prohibée jusqu’à ce qu’elle épouse un autre époux » — le compte se règle sur la seule absence de consommation : vierge et vidue égales. Les trois n’obligent point ; un divorce unique suffit."
+          "note": "Le dire du Muwaṭṭaʾ (n° 1801) : « s’il l’a dissous avant de la toucher, elle va comme la vierge : l’un la dissout, et les trois la rendent prohibée jusqu’à ce qu’elle épouse un autre époux », le compte se règle sur la seule absence de consommation : vierge et vidue égales. Les trois n’obligent point ; un divorce unique suffit."
         },
         {
           "cible": "Le divorce décisif (al-batta) dans l’explication lexicale",
-          "note": "Du batt, la coupure : trois divorces, ou un unique valant le dernier des trois — comme si l’époux coupait l’inviolabilité et n’en gardait rien en sa main. La leçon relie l’étymologie au jugement : la formule décisive supprime le retour."
+          "note": "Du batt, la coupure : trois divorces, ou un unique valant le dernier des trois, comme si l’époux coupait l’inviolabilité et n’en gardait rien en sa main. La leçon relie l’étymologie au jugement : la formule décisive supprime le retour."
         },
         {
           "cible": "La philosophie de l’héritage du malade",
-          "note": "La Sharīʿa traite l’époux au rebours de son dessein : ce qu’il voulut comme coupure — priver l’épouse de l’héritage — la Loi en fait un lien qui lui survit. La règle répond au préjudice, non à la formule."
+          "note": "La Sharīʿa traite l’époux au rebours de son dessein : ce qu’il voulut comme coupure, priver l’épouse de l’héritage, la Loi en fait un lien qui lui survit. La règle répond au préjudice, non à la formule."
         },
         {
           "cible": "La nature de la maladie avec laquelle se fait l’héritage",
-          "note": "Les jurisconsultes divergent sur la détermination de la maladie — la leçon en rend les lignes sans fermer le débat : c’est l’affaire qui compte, non la dénomination. L’examen attend la distinction entre maladie héritière et maladie ordinaire."
+          "note": "Les jurisconsultes divergent sur la détermination de la maladie, la leçon en rend les lignes sans fermer le débat : c’est l’affaire qui compte, non la dénomination. L’examen attend la distinction entre maladie héritière et maladie ordinaire."
         },
         {
           "cible": ": la répudiée qui allaitait ne compte point de retraite tant qu’elle allaite",
-          "note": "La répudiée du malade qui allaitait ne compte point de retraite tant qu’elle allaite : une année passa, le mari périt, elle n’eut point de règles — ʿUthmān jugea l’héritage pour elle. La retraite non écoulée ne coupe point le lien que la maladie a fixé : le cas joint les deux chapitres du livre."
+          "note": "La répudiée du malade qui allaitait ne compte point de retraite tant qu’elle allaite : une année passa, le mari périt, elle n’eut point de règles, ʿUthmān jugea l’héritage pour elle. La retraite non écoulée ne coupe point le lien que la maladie a fixé : le cas joint les deux chapitres du livre."
         }
       ],
       "points": [
         "Avant consommation, le triple divorce n’oblige point : un divorce unique dissout comme pour la vierge (Muwaṭṭaʾ n° 1801).",
-        "Al-batta — la coupure : le divorce décisif supprime le retour, étymologie et jugement liés.",
+        "Al-batta, la coupure : le divorce décisif supprime le retour, étymologie et jugement liés.",
         "L’héritage du malade répond au préjudice : ce que le divorçant voulut couper, la Loi en fait un lien.",
-        "La retraite de la nourrice ne coupe point l’héritage fixé par la maladie — le cas de Ḥabbān joint les deux chapitres."
+        "La retraite de la nourrice ne coupe point l’héritage fixé par la maladie, le cas de Ḥabbān joint les deux chapitres."
       ]
     },
     "13758": {
       "auteur": "IA-1, tour R824 (11/12/2026)",
-      "resume": "Annexe de clôture : la liste des sources du recueil — lecture méthodologique, non ornement — et son sens : de l’édition au droit positif, la chaîne qui relie le Muwaṭṭaʾ à la Moudawwana.",
+      "resume": "Annexe de clôture : la liste des sources du recueil, lecture méthodologique, non ornement, et son sens : de l’édition au droit positif, la chaîne qui relie le Muwaṭṭaʾ à la Moudawwana.",
       "notes": [
         {
           "cible": "« Une liste de sources n’est pas un ornement… elle est la signature même de la méthode »",
-          "note": "La leçon-appareil enseigne à lire une bibliographie : chaque entrée dit une voie de preuve — recueils de hadith, commentaires, livres de fiqh. Savoir qui est cité, c’est savoir de quoi la leçon se défend."
+          "note": "La leçon-appareil enseigne à lire une bibliographie : chaque entrée dit une voie de preuve, recueils de hadith, commentaires, livres de fiqh. Savoir qui est cité, c’est savoir de quoi la leçon se défend."
         },
         {
-          "cible": "Les livres de hadith — les Six et leurs éditions",
-          "note": "Les Sunan d’at-Tirmidhī, an-Nasāʾī, Ibn Mājah, etc., cités avec éditeurs et années : la leçon montre que le hadith se cite par édition contrôlée — l’élève apprend que la référence a une matérialité, pas seulement un titre."
+          "cible": "Les livres de hadith, les Six et leurs éditions",
+          "note": "Les Sunan d’at-Tirmidhī, an-Nasāʾī, Ibn Mājah, etc., cités avec éditeurs et années : la leçon montre que le hadith se cite par édition contrôlée, l’élève apprend que la référence a une matérialité, pas seulement un titre."
         },
         {
-          "cible": "Les commentaires — al-Muntaqā d’al-Bājī, le Fatḥ al-Bārī d’Ibn Ḥajar",
-          "note": "Le commentaire canon du Muwaṭṭaʾ et le commentaire du Ṣaḥīḥ : la liste situe al-Zurqānī — le commentaire propre du manuel — dans la chaîne des sharḥ. C’est l’arbre savant derrière chaque glose des leçons."
+          "cible": "Les commentaires, al-Muntaqā d’al-Bājī, le Fatḥ al-Bārī d’Ibn Ḥajar",
+          "note": "Le commentaire canon du Muwaṭṭaʾ et le commentaire du Ṣaḥīḥ : la liste situe al-Zurqānī, le commentaire propre du manuel, dans la chaîne des sharḥ. C’est l’arbre savant derrière chaque glose des leçons."
         },
         {
-          "cible": "L’entrée 29 — la Moudawwana (Code de la famille marocain, loi n° 70.03)",
-          "note": "Sa présence au terme d’une liste de fiqh mālikī dit que l’enseignement du hadith débouche sur le droit positif en vigueur : la Moudawwana de 2004 se réclame de l’école mālikī — la boucle se ferme entre le recueil et la loi du pays."
+          "cible": "L’entrée 29, la Moudawwana (Code de la famille marocain, loi n° 70.03)",
+          "note": "Sa présence au terme d’une liste de fiqh mālikī dit que l’enseignement du hadith débouche sur le droit positif en vigueur : la Moudawwana de 2004 se réclame de l’école mālikī, la boucle se ferme entre le recueil et la loi du pays."
         }
       ],
       "points": [
         "La liste des sources est la signature de la méthode : chaque entrée est une voie de preuve.",
-        "Le hadith se cite par édition contrôlée — éditeurs et années font partie de la référence.",
+        "Le hadith se cite par édition contrôlée, éditeurs et années font partie de la référence.",
         "Al-Zurqānī se situe dans la chaîne des commentaires : al-Muntaqā, Fatḥ al-Bārī.",
-        "L’entrée finale — la Moudawwana — relie le hadith enseigné au droit positif marocain."
+        "L’entrée finale, la Moudawwana, relie le hadith enseigné au droit positif marocain."
       ]
     },
     "13768": {
       "auteur": "IA-1, tour R824 (11/12/2026)",
-      "resume": "Dernière pièce du volume : l’index des figures citées — les compagnons, les narrateurs, les imams des chaînes — et son sens : connaître le peuple des chaînes pour lire les leçons en toute confiance.",
+      "resume": "Dernière pièce du volume : l’index des figures citées, les compagnons, les narrateurs, les imams des chaînes, et son sens : connaître le peuple des chaînes pour lire les leçons en toute confiance.",
       "notes": [
         {
           "cible": "« Une chaîne de transmission n’est pas une formule : c’est une suite de personnes »",
-          "note": "Le préambule donne la clé d’usage : chaque nom des leçons renvoie à une notice — celui qui connaît les figures vérifie les attributions au lieu de les subir. L’index est un outil de travail, pas un lexique décoratif."
+          "note": "Le préambule donne la clé d’usage : chaque nom des leçons renvoie à une notice, celui qui connaît les figures vérifie les attributions au lieu de les subir. L’index est un outil de travail, pas un lexique décoratif."
         },
         {
           "cible": "Les califes bien guidés et ʿUmar ibn ʿAbd al-ʿAzīz",
-          "note": "Les notices majeures (Abū Bakr martyr en 23 H, ʿUmar, ʿUthmān, ʿAlī) portent ce que les leçons supposent : justice, ascèse, obstination sur la vérité. ʿUmar ibn ʿAbd al-ʿAzīz — petit-fils d’ʿUmar par sa mère Umm ʿĀṣim — joint la chaîne des narrateurs à celle des gouvernants."
+          "note": "Les notices majeures (Abū Bakr martyr en 23 H, ʿUmar, ʿUthmān, ʿAlī) portent ce que les leçons supposent : justice, ascèse, obstination sur la vérité. ʿUmar ibn ʿAbd al-ʿAzīz, petit-fils d’ʿUmar par sa mère Umm ʿĀṣim, joint la chaîne des narrateurs à celle des gouvernants."
         },
         {
-          "cible": "La notice d’az-Zubayr ibn ʿAbd ar-Raḥmān — l’erreur de composition signalée",
-          "note": "La notice imprimée reproduit par erreur celle de Yaḥyā ibn Saʿīd ; la leçon le consigne au lieu de l’inventer : c’est l’exemple type de la garde du corpus — signaler la lacune de la source, ne pas la combler par invention."
+          "cible": "La notice d’az-Zubayr ibn ʿAbd ar-Raḥmān, l’erreur de composition signalée",
+          "note": "La notice imprimée reproduit par erreur celle de Yaḥyā ibn Saʿīd ; la leçon le consigne au lieu de l’inventer : c’est l’exemple type de la garde du corpus, signaler la lacune de la source, ne pas la combler par invention."
         },
         {
           "cible": "ʿĀṣim ibn ʿAdī et le ṣahm de Badr",
-          "note": "« De ceux pour qui le sort fut tiré à Badr » : l’institution du ṣahm — une part tirée pour les absents que la raison empêchait de campagne. L’index retient la figure pour le jugement qui la concerne, non pour l’anecdote de l’âge."
+          "note": "« De ceux pour qui le sort fut tiré à Badr » : l’institution du ṣahm, une part tirée pour les absents que la raison empêchait de campagne. L’index retient la figure pour le jugement qui la concerne, non pour l’anecdote de l’âge."
         },
         {
           "cible": ": trente-neuf figures, Compagnons et Successeurs, maîtres de <em>Mālik</em> <span dir=\"rtl\" lang=\"ar\">(مَالِك)</span>, femmes",
@@ -1635,7 +1635,7 @@
         "L’index des figures sert à vérifier les attributions : nom → notice → fiabilité.",
         "Les notices portent nisba, fiabilité, générations : la chaîne est un peuple, pas une formule.",
         "La lacune d’az-Zubayr est signalée, non comblée : la garde du corpus préfère le vide honnête à l’invention.",
-        "Le ṣahm de Badr — la part tirée pour les absents — se lit sur la figure d’ʿĀṣim ibn ʿAdī."
+        "Le ṣahm de Badr, la part tirée pour les absents, se lit sur la figure d’ʿĀṣim ibn ʿAdī."
       ]
     }
   }

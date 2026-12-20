@@ -2,90 +2,90 @@
   "commentaires": {
     "15857": {
       "auteur": "IA-3, tour W135 (15/12/2026)",
-      "resume": "Le texte (matn) des successions dans le Mukhtaṣar de Khalīl — le chapitre des successions (Kitāb al-farāʾiḍ) du Mukhtaṣar « de l’illustre Sīdī Khalīl »  avec le commentaire d’al-Kharshī, 2ᵉ année secondaire traditionnelle. Le matn ouvre par l’ordre des prélèvements : « on prélève de la succession du défunt TOUT DROIT RÉEL attaché à une chose déterminée, comme l’objet gagé…, PUIS LES FRAIS de sa mise en terre selon l’usage convenable ; puis ses dettes sont acquitt ées ; puis ses legs testamentaires [prélevés] sur le tiers du reliquat ; puis le reliquat revient à son héritier »   — puis les titulaires de la moitié  . Clôture : le cas de l’enfant du ventre  — « multiplie le congruent par vingt-quatre : à l’époux neuf, à la mère quatre, et le reste est suspendu ; S’IL APPARAÎT QU’IL EST VIVANT, à l’époux trois et au père huit ; s’il est mort… à la sœur neuf et à la mère deux »  .",
+      "resume": "Le texte (matn) des successions dans le Mukhtaṣar de Khalīl, le chapitre des successions (Kitāb al-farāʾiḍ) du Mukhtaṣar « de l’illustre Sīdī Khalīl »  avec le commentaire d’al-Kharshī, 2ᵉ année secondaire traditionnelle. Le matn ouvre par l’ordre des prélèvements : « on prélève de la succession du défunt TOUT DROIT RÉEL attaché à une chose déterminée, comme l’objet gagé…, PUIS LES FRAIS de sa mise en terre selon l’usage convenable ; puis ses dettes sont acquitt ées ; puis ses legs testamentaires [prélevés] sur le tiers du reliquat ; puis le reliquat revient à son héritier », puis les titulaires de la moitié  . Clôture : le cas de l’enfant du ventre, « multiplie le congruent par vingt-quatre : à l’époux neuf, à la mère quatre, et le reste est suspendu ; S’IL APPARAÎT QU’IL EST VIVANT, à l’époux trois et au père huit ; s’il est mort… à la sœur neuf et à la mère deux »  .",
       "notes": [
         {
           "cible": "tout droit réel attaché à une chose déterminée",
-          "note": "Le premier prélèvement   : « TOUT DROIT RÉEL ATTACHÉ À UNE CHOSE DÉTERMINÉE, comme l’objet gagé… »   — la succession ne revient pas d’abord aux héritiers    : elle purge d’abord les droits réels  ."
+          "note": "Le premier prélèvement   : « TOUT DROIT RÉEL ATTACHÉ À UNE CHOSE DÉTERMINÉE, comme l’objet gagé… », la succession ne revient pas d’abord aux héritiers    : elle purge d’abord les droits réels  ."
         },
         {
           "cible": "puis ses dettes sont acquitt ées",
-          "note": "L’ordre légal complet   : droit réel → « FRAIS DE SA MISE EN TERRE selon l’usage convenable »   → « PUIS SES DETTES »   → « LEGS TESTAMENTAIRES [prélevés] SUR LE TIERS du reliquat »   → « puis le reliquat revient à son héritier »   — quatre prélèvements avant le partage  . Artéfact OCR : « acquitt ées »   — espace parasite consigné tel quel  ."
+          "note": "L’ordre légal complet   : droit réel → « FRAIS DE SA MISE EN TERRE selon l’usage convenable »   → « PUIS SES DETTES »   → « LEGS TESTAMENTAIRES [prélevés] SUR LE TIERS du reliquat »   → « puis le reliquat revient à son héritier », quatre prélèvements avant le partage  . Artéfact OCR : « acquitt ées », espace parasite consigné tel quel  ."
         },
         {
           "cible": "S’il apparaît quʾil est vivant",
-          "note": "L’enfant du ventre en clôture   : « multiplie le congruent par vingt-quatre … et le reste EST SUSPENDU ; S’IL APPARAÎT QU’IL EST VIVANT, à l’époux trois et au père huit ; s’il est mort… à la sœur neuf et à la mère deux »   — la part du janīn suspend toute la répartition    : le calcul est prêt pour deux issues  ."
+          "note": "L’enfant du ventre en clôture   : « multiplie le congruent par vingt-quatre … et le reste EST SUSPENDU ; S’IL APPARAÎT QU’IL EST VIVANT, à l’époux trois et au père huit ; s’il est mort… à la sœur neuf et à la mère deux », la part du janīn suspend toute la répartition    : le calcul est prêt pour deux issues  ."
         }
       ],
       "points": [
-        "Le matn du Kitāb al-farāʾiḍ — Khalīl + al-Kharshī.",
-        "L’ordre des prélèvements — droit réel, funérailles, dettes, legs.",
-        "Le legs — sur le tiers du reliquat.",
-        "Le janīn — le reste suspendu, deux issues calculées."
+        "Le matn du Kitāb al-farāʾiḍ, Khalīl + al-Kharshī.",
+        "L’ordre des prélèvements, droit réel, funérailles, dettes, legs.",
+        "Le legs, sur le tiers du reliquat.",
+        "Le janīn, le reste suspendu, deux issues calculées."
       ],
       "vocabulaire": [
         {
           "ar": "المتن",
           "translit": "al-matn",
-          "fr": "le texte de base — ici le chapitre de Khalīl"
+          "fr": "le texte de base, ici le chapitre de Khalīl"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "15858": {
       "auteur": "IA-3, tour W135 (15/12/2026)",
-      "resume": "Les principes de la science des successions (farāʾiḍ) — la première leçon du cours. Objectifs : « Connaître les principes de la science des successions »   — « Distinguer les farāʾiḍ, l’héritage et la masse successorale »   — « Apprécier le mérite et les finalités de la science des successions »  . Préambule : la science « se compose de droit et de calcul, elle a fait l’objet de traités et d’un enseignement autonomes »  . Préparation   : « les conditions, les causes et les empêchements de l’héritage »   — « je les apprends par cœur du manẓūma d’al-Rasmūkī »  .",
+      "resume": "Les principes de la science des successions (farāʾiḍ), la première leçon du cours. Objectifs : « Connaître les principes de la science des successions », « Distinguer les farāʾiḍ, l’héritage et la masse successorale », « Apprécier le mérite et les finalités de la science des successions »  . Préambule : la science « se compose de droit et de calcul, elle a fait l’objet de traités et d’un enseignement autonomes »  . Préparation   : « les conditions, les causes et les empêchements de l’héritage », « je les apprends par cœur du manẓūma d’al-Rasmūkī »  .",
       "notes": [
         {
           "cible": "elle se compose de droit et de calcul",
-          "note": "La nature double de la science   : « l se compose DE DROIT ET DE CALCUL, elle a fait l’objet de traités et d’un enseignement autonomes »   — la ʿilm al-farāʾiḍ est une discipline à part    : droit (fiqh) et arithmétique (ḥisāb)  ."
+          "note": "La nature double de la science   : « l se compose DE DROIT ET DE CALCUL, elle a fait l’objet de traités et d’un enseignement autonomes », la ʿilm al-farāʾiḍ est une discipline à part    : droit (fiqh) et arithmétique (ḥisāb)  ."
         },
         {
           "cible": "Distinguer les farā ʾ iḍ , l’héritage et la masse successorale",
-          "note": "La triade du cours   : « DISTINGUER LES FARĀʾIḌ, l’héritage et la masse successorale »   — trois notions à séparer  »   : les quotités prescrites, le droit d’hériter, le patrimoine partagé  ."
+          "note": "La triade du cours   : « DISTINGUER LES FARĀʾIḌ, l’héritage et la masse successorale », trois notions à séparer  »   : les quotités prescrites, le droit d’hériter, le patrimoine partagé  ."
         },
         {
           "cible": "apprends par cœur du manẓūma (مَنْظُومَة) d’ al-Rasmūkī",
-          "note": "La mémorisation poétique   : « je détermine les empêchements… JE LES APPRENDS PAR CŒUR DU MANẒŪMA d’al-Rasmūkī »   — le manuel use d’une urjūza didactique pour les listes    ; « al-Rasmūkī »   — le poète des successions consigné tel que le texte le nomme  ."
+          "note": "La mémorisation poétique   : « je détermine les empêchements… JE LES APPRENDS PAR CŒUR DU MANẒŪMA d’al-Rasmūkī », le manuel use d’une urjūza didactique pour les listes    ; « al-Rasmūkī », le poète des successions consigné tel que le texte le nomme  ."
         }
       ],
       "points": [
-        "Les principes — droit ET calcul, discipline autonome.",
-        "La triade — farāʾiḍ, héritage, masse successorale.",
-        "Le mérite et les finalités — à apprécier.",
-        "Al-Rasmūkī — la manẓūma à apprendre par cœur."
+        "Les principes, droit ET calcul, discipline autonome.",
+        "La triade, farāʾiḍ, héritage, masse successorale.",
+        "Le mérite et les finalités, à apprécier.",
+        "Al-Rasmūkī, la manẓūma à apprendre par cœur."
       ],
       "vocabulaire": [
         {
           "ar": "الفرائض",
           "translit": "al-farāʾiḍ",
-          "fr": "les successions — les quotités prescrites"
+          "fr": "les successions, les quotités prescrites"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "15867": {
       "auteur": "IA-3, tour W135 (15/12/2026)",
-      "resume": "Piliers, conditions, causes et empêchements de l’héritage — la deuxième leçon. Objectifs : « Connaître les piliers, les causes et les empêchements de l’héritage »   — « Distinguer celui qui n’hérite pas de celui qui est empêché d’hériter »   — « Apprécier les finalités légales dans la détermination des causes et des empêchements »  . Préambule : « l’héritage ne peut avoir lieu que si ses piliers, ses conditions et ses causes sont réalisés et que ses empêchements sont écartés »  . Préparation   : « L’énumération ordonnée des droits attachés à la masse successorale, appuyée sur le manẓūma d’al-Rasmūkī »   — « La détermination de la quotité du legs prélevable sur la masse, avec preuve à l’appui »  .",
+      "resume": "Piliers, conditions, causes et empêchements de l’héritage, la deuxième leçon. Objectifs : « Connaître les piliers, les causes et les empêchements de l’héritage », « Distinguer celui qui n’hérite pas de celui qui est empêché d’hériter », « Apprécier les finalités légales dans la détermination des causes et des empêchements »  . Préambule : « l’héritage ne peut avoir lieu que si ses piliers, ses conditions et ses causes sont réalisés et que ses empêchements sont écartés »  . Préparation   : « L’énumération ordonnée des droits attachés à la masse successorale, appuyée sur le manẓūma d’al-Rasmūkī », « La détermination de la quotité du legs prélevable sur la masse, avec preuve à l’appui »  .",
       "notes": [
         {
           "cible": "l’héritage ne peut avoir lieu que si ses piliers",
-          "note": "La règle d’ouverture   : « L’HÉRITAGE NE PEUT AVOIR LIEU QUE SI ses piliers, ses conditions et ses causes sont réalisés et que ses EMPÊCHEMENTS sont écartés »   — la leçon ordonne les rangs juridiques    : arkān, shurūṭ, asbāb, mawāniʿ  ."
+          "note": "La règle d’ouverture   : « L’HÉRITAGE NE PEUT AVOIR LIEU QUE SI ses piliers, ses conditions et ses causes sont réalisés et que ses EMPÊCHEMENTS sont écartés », la leçon ordonne les rangs juridiques    : arkān, shurūṭ, asbāb, mawāniʿ  ."
         },
         {
           "cible": "celui qui n’hérite pas de celui qui est empêché d’hériter",
-          "note": "La distinction exigée   : « Distinguer CELUI QUI N’HÉRITE PAS de celui QUI EST EMPÊCHÉ d’hériter »   — non-héritier de droit contre héritier empêché    : deux situations, deux causes  ."
+          "note": "La distinction exigée   : « Distinguer CELUI QUI N’HÉRITE PAS de celui QUI EST EMPÊCHÉ d’hériter », non-héritier de droit contre héritier empêché    : deux situations, deux causes  ."
         },
         {
           "cible": "La détermination de la quotité du legs prélevable sur la masse",
-          "note": "La préparation du legs   : « LA DÉTERMINATION DE LA QUOTITÉ du legs prélevable sur la masse, AVEC PREUVE à l’appui »   — le tiers du matn    (leçon 15857) sera prouvé   ; et « l’énumération ordonnée des droits… appuyée sur le manẓūma d’al-Rasmūkī »   — la leçon 3 est préparée  ."
+          "note": "La préparation du legs   : « LA DÉTERMINATION DE LA QUOTITÉ du legs prélevable sur la masse, AVEC PREUVE à l’appui », le tiers du matn    (leçon 15857) sera prouvé   ; et « l’énumération ordonnée des droits… appuyée sur le manẓūma d’al-Rasmūkī », la leçon 3 est préparée  ."
         }
       ],
       "points": [
-        "Arkān, shurūṭ, asbāb — et mawāniʿ écartés.",
-        "Non-héritier contre empêché — la distinction.",
-        "Les finalités légales — à apprécier.",
-        "La quotité du legs — avec preuve, préparée."
+        "Arkān, shurūṭ, asbāb, et mawāniʿ écartés.",
+        "Non-héritier contre empêché, la distinction.",
+        "Les finalités légales, à apprécier.",
+        "La quotité du legs, avec preuve, préparée."
       ],
       "vocabulaire": [
         {
@@ -98,26 +98,26 @@
     },
     "15871": {
       "auteur": "IA-3, tour W135 (15/12/2026)",
-      "resume": "Les droits rattachés à la masse successorale — la troisième leçon. Objectifs : « Connaître les droits rattachés à la masse successorale et leur ordre légal »   — « Apprécier leur ordre légal et celui qui, parmi eux, prime en cas de concours »   — « Apprécier les finalités légales dans la pondération entre les droits des héritiers et ceux d’autrui »  . Préambule : « la Loi a ordonné une série de droits dans la succession avant sa répartition entre les héritiers… les dettes existant dans la succession du défunt, auxquelles elle a donné priorité »  . Préparation   : « l’énumération des héritiers qui prennent la moitié, avec preuves légales à l’appui »   — « ls cas d’héritage de la fille, de la fille du fils, de la sœur germaine, de la sœur consanguine et de l’époux »  .",
+      "resume": "Les droits rattachés à la masse successorale, la troisième leçon. Objectifs : « Connaître les droits rattachés à la masse successorale et leur ordre légal », « Apprécier leur ordre légal et celui qui, parmi eux, prime en cas de concours », « Apprécier les finalités légales dans la pondération entre les droits des héritiers et ceux d’autrui »  . Préambule : « la Loi a ordonné une série de droits dans la succession avant sa répartition entre les héritiers… les dettes existant dans la succession du défunt, auxquelles elle a donné priorité »  . Préparation   : « l’énumération des héritiers qui prennent la moitié, avec preuves légales à l’appui », « ls cas d’héritage de la fille, de la fille du fils, de la sœur germaine, de la sœur consanguine et de l’époux »  .",
       "notes": [
         {
           "cible": "la Loi a ordonné une série de droits dans la succession avant sa répartition",
-          "note": "Le principe de la leçon   : « LA LOI A ORDONNÉ UNE SÉRIE DE DROITS dans la succession AVANT SA RÉPARTITION entre les héritiers »   — les droits d’autrui avant ceux des héritiers    : la masse se purge d’abord  ."
+          "note": "Le principe de la leçon   : « LA LOI A ORDONNÉ UNE SÉRIE DE DROITS dans la succession AVANT SA RÉPARTITION entre les héritiers », les droits d’autrui avant ceux des héritiers    : la masse se purge d’abord  ."
         },
         {
           "cible": "auxquelles elle a donné priorité",
-          "note": "Le concours des droits   : « ls dettes existant dans la succession du défunt, AUXQUELLES ELLE A DONNÉ PRIORITÉ »   — « celui qui, parmi eux, prime en cas de concours »   — la leçon hiérarchise    : le concours est prévu par la règle  ."
+          "note": "Le concours des droits   : « ls dettes existant dans la succession du défunt, AUXQUELLES ELLE A DONNÉ PRIORITÉ », « celui qui, parmi eux, prime en cas de concours », la leçon hiérarchise    : le concours est prévu par la règle  ."
         },
         {
           "cible": "de la fille, de la fille du fils, de la sœur germaine",
-          "note": "La transition vers les asḥāb al-furūḍ   : « L’ÉNUMÉRATION DES HÉRITIERS QUI PRENNENT LA MOITIÉ, avec preuves légales à l’appui … Les cas d’héritage DE LA FILLE, de la fille du fils, DE LA SŒUR GERMAINE, de la sœur consanguine et de l’époux »   — la leçon 4 est préparée  ."
+          "note": "La transition vers les asḥāb al-furūḍ   : « L’ÉNUMÉRATION DES HÉRITIERS QUI PRENNENT LA MOITIÉ, avec preuves légales à l’appui … Les cas d’héritage DE LA FILLE, de la fille du fils, DE LA SŒUR GERMAINE, de la sœur consanguine et de l’époux », la leçon 4 est préparée  ."
         }
       ],
       "points": [
-        "La série de droits — avant la répartition.",
-        "Les dettes — prioritaires, le concours prévu.",
-        "La pondération — héritiers contre autrui.",
-        "Les titulaires de la moitié — préparés avec preuves."
+        "La série de droits, avant la répartition.",
+        "Les dettes, prioritaires, le concours prévu.",
+        "La pondération, héritiers contre autrui.",
+        "Les titulaires de la moitié, préparés avec preuves."
       ],
       "vocabulaire": [
         {
@@ -130,90 +130,90 @@
     },
     "16062": {
       "auteur": "IA-3, tour W135 (15/12/2026)",
-      "resume": "Les ayants droit aux deux tiers — la cinquième leçon. Objectifs : « Connaître les héritiers qui reçoivent les deux tiers, et la cause de leur droit »   — « Mettre en évidence les statuts légaux relatifs à l’héritage des ayants droit aux deux tiers »  . Préambule : « la fille, la fille du fils, et la sœur — germaine ou paternelle — reçoivent chacune, en cas de solitude, la moitié ; mais CE STATUT DIFFÈRE lorsque se multiplient »  . Clôture : les applications  (« un frère germain et deux sœurs paternelles »  ). Préparation   : « l’héritage de la fille du fils et de la sœur paternelle par taʿṣīb »  .",
+      "resume": "Les ayants droit aux deux tiers, la cinquième leçon. Objectifs : « Connaître les héritiers qui reçoivent les deux tiers, et la cause de leur droit », « Mettre en évidence les statuts légaux relatifs à l’héritage des ayants droit aux deux tiers »  . Préambule : « la fille, la fille du fils, et la sœur, germaine ou paternelle, reçoivent chacune, en cas de solitude, la moitié ; mais CE STATUT DIFFÈRE lorsque se multiplient »  . Clôture : les applications  (« un frère germain et deux sœurs paternelles »  ). Préparation   : « l’héritage de la fille du fils et de la sœur paternelle par taʿṣīb »  .",
       "notes": [
         {
-          "cible": "la fille, la fille du fils, et la sœur — germaine ou paternelle — reçoivent chacune",
-          "note": "La reprise de la leçon précédente   : « l a été établi précédemment que LA FILLE, la fille du fils, et la sœur — GERMAINE OU PATERNELLE — reçoivent chacune, en cas de solitude, la moitié »   — la leçon 4 est rappelée    : la moitié devient deux tiers au pluriel  ."
+          "cible": "la fille, la fille du fils, et la sœur, germaine ou paternelle, reçoivent chacune",
+          "note": "La reprise de la leçon précédente   : « l a été établi précédemment que LA FILLE, la fille du fils, et la sœur, GERMAINE OU PATERNELLE, reçoivent chacune, en cas de solitude, la moitié », la leçon 4 est rappelée    : la moitié devient deux tiers au pluriel  ."
         },
         {
           "cible": "ce statut diffère lorsque se multiplient",
-          "note": "La règle du pluriel   : « CE STATUT DIFFÈRE LORSQUE SE MULTIPLIER les filles, ou les filles du fils, ou les sœurs germanes ou paternelles »   — la solitude contre la multiplicité    : le farḍ baisse à la moitié du tiers  ."
+          "note": "La règle du pluriel   : « CE STATUT DIFFÈRE LORSQUE SE MULTIPLIER les filles, ou les filles du fils, ou les sœurs germanes ou paternelles », la solitude contre la multiplicité    : le farḍ baisse à la moitié du tiers  ."
         },
         {
           "cible": "un frère germain et deux sœurs paternelles",
-          "note": "Les applications finales   : « 4. Un homme est décédé en laissant : UN FRÈRE GERMAIN ET DEUX SŒURS PATERNELLES »   — quatre cas résolus    ; et la préparation : « l’héritage de la fille du fils et de la sœur paternelle par taʿṣīb »   — la leçon 6 est préparée  ."
+          "note": "Les applications finales   : « 4. Un homme est décédé en laissant : UN FRÈRE GERMAIN ET DEUX SŒURS PATERNELLES », quatre cas résolus    ; et la préparation : « l’héritage de la fille du fils et de la sœur paternelle par taʿṣīb », la leçon 6 est préparée  ."
         }
       ],
       "points": [
-        "Les deux tiers — filles, filles du fils, sœurs au pluriel.",
-        "La solitude contre la multiplicité — le statut diffère.",
-        "Quatre applications — dont frère + deux sœurs paternelles.",
-        "Le taʿṣīb — préparé pour la leçon 6."
+        "Les deux tiers, filles, filles du fils, sœurs au pluriel.",
+        "La solitude contre la multiplicité, le statut diffère.",
+        "Quatre applications, dont frère + deux sœurs paternelles.",
+        "Le taʿṣīb, préparé pour la leçon 6."
       ],
       "vocabulaire": [
         {
           "ar": "الثلثين",
           "translit": "ath-thuluthān",
-          "fr": "les deux tiers — la part des héritières au pluriel"
+          "fr": "les deux tiers, la part des héritières au pluriel"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "16063": {
       "auteur": "IA-3, tour W135 (15/12/2026)",
-      "resume": "L’héritage de la fille du fils et de la sœur paternelle par taʿṣīb — la sixième leçon. Objectifs : « Connaître les cas d’héritage… par taʿṣīb »   — « Mettre en évidence QUAND LE FILS DU FILS REND LA FILLE DU FILS SUCCESSIBLE par taʿṣīb »   — « Saisir les visées de la Loi dans l’héritage de la fille du fils et de la sœur paternelle »  . Préambule : « l reçoivent LES DEUX TIERS à titre de part fixe (farḍ) en cas de plu[sieurs] »  . Préparation   : « Je révise les six premières leçons ; et je coopère avec mes camarades de classe »   — les activités  .",
+      "resume": "L’héritage de la fille du fils et de la sœur paternelle par taʿṣīb, la sixième leçon. Objectifs : « Connaître les cas d’héritage… par taʿṣīb », « Mettre en évidence QUAND LE FILS DU FILS REND LA FILLE DU FILS SUCCESSIBLE par taʿṣīb », « Saisir les visées de la Loi dans l’héritage de la fille du fils et de la sœur paternelle »  . Préambule : « l reçoivent LES DEUX TIERS à titre de part fixe (farḍ) en cas de plu[sieurs] »  . Préparation   : « Je révise les six premières leçons ; et je coopère avec mes camarades de classe », les activités  .",
       "notes": [
         {
           "cible": "quand le fils du fils rend la fille du fils successible par taʿṣ īb",
-          "note": "La règle du mascūkh   : « QUAND LE FILS DU FILS REND LA FILLE DU FILS SUCCESSIBLE par taʿṣīb »   — la présence du mâle élevant  »   : la femelle passe du farḍ au taʿṣīb  ."
+          "note": "La règle du mascūkh   : « QUAND LE FILS DU FILS REND LA FILLE DU FILS SUCCESSIBLE par taʿṣīb », la présence du mâle élevant  »   : la femelle passe du farḍ au taʿṣīb  ."
         },
         {
           "cible": "les deux tiers à titre de part fixe ( farḍ )",
-          "note": "Le point de départ   : « [l’]héritage de la fille du fils et de la sœur paternelle par taʿṣīb »   — « ls savons déjà qu’elle reçoivent LES DEUX TIERS À TITRE DE PART FIXE (farḍ) en cas de plu[sieurs] »   — la leçon 5 rappelée    : le farḍ d’abord, le taʿṣīb ensuite  ."
+          "note": "Le point de départ   : « [l’]héritage de la fille du fils et de la sœur paternelle par taʿṣīb », « ls savons déjà qu’elle reçoivent LES DEUX TIERS À TITRE DE PART FIXE (farḍ) en cas de plu[sieurs] », la leçon 5 rappelée    : le farḍ d’abord, le taʿṣīb ensuite  ."
         },
         {
           "cible": "Je révise les six premières leçons",
-          "note": "La révision coopérative   : « JE RÉVISE LES SIX PREMIÈRES LEÇONS, et JE COOPÈRE avec mes camarades de classe … Nous répondons aux questions des première et deuxième activités … Nous résolvons les questions de la troisième activité »   — le manuel organise le travail de groupe  ."
+          "note": "La révision coopérative   : « JE RÉVISE LES SIX PREMIÈRES LEÇONS, et JE COOPÈRE avec mes camarades de classe … Nous répondons aux questions des première et deuxième activités … Nous résolvons les questions de la troisième activité », le manuel organise le travail de groupe  ."
         }
       ],
       "points": [
         "Le taʿṣīb de la fille du fils et de la sœur paternelle.",
-        "Le mascūkh — le fils du fils rend successible.",
-        "Du farḍ au taʿṣīb — les visées de la Loi.",
-        "La révision coopérative — six leçons, trois activités."
+        "Le mascūkh, le fils du fils rend successible.",
+        "Du farḍ au taʿṣīb, les visées de la Loi.",
+        "La révision coopérative, six leçons, trois activités."
       ],
       "vocabulaire": [
         {
           "ar": "التعصيب",
           "translit": "at-taʿṣīb",
-          "fr": "l’héritage en tant que réServer — l’agnation"
+          "fr": "l’héritage en tant que réServer, l’agnation"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "16082": {
       "auteur": "IA-3, tour W135 (15/12/2026)",
-      "resume": "Les ayants droit au tiers — la leçon neuf. Objectifs : « Connaître les héritiers qui reçoivent le tiers »   — « Mettre en évidence LES DEUX CAS où la mère reçoit LE TIERS DU RESTE »   — « Illustrer les visées de la Loi dans l’héritage de la mère et des frères utérins »  . Préambule : la mère « est de ceux qui ne sont JAMAIS EMPÊCHÉS d’hériter PAR EMPÊCHEMENT-ABOLITION »   — « l peut en être DÉTOURNÉE VERS LE SIXIÈME par empêchement-réduct[eur] »  . Préparation   : « ls cas des frères utérins ; les cas de la grand-mère ; je résume les empêchements des ayants droit au sixième »  .",
+      "resume": "Les ayants droit au tiers, la leçon neuf. Objectifs : « Connaître les héritiers qui reçoivent le tiers », « Mettre en évidence LES DEUX CAS où la mère reçoit LE TIERS DU RESTE », « Illustrer les visées de la Loi dans l’héritage de la mère et des frères utérins »  . Préambule : la mère « est de ceux qui ne sont JAMAIS EMPÊCHÉS d’hériter PAR EMPÊCHEMENT-ABOLITION », « l peut en être DÉTOURNÉE VERS LE SIXIÈME par empêchement-réduct[eur] »  . Préparation   : « ls cas des frères utérins ; les cas de la grand-mère ; je résume les empêchements des ayants droit au sixième »  .",
       "notes": [
         {
           "cible": "les deux cas où la mère reçoit le tiers du reste",
-          "note": "Le tiers du reste   : « LES DEUX CAS où la mère reçoit LE TIERS DU RESTE »   — le thuluth al-baqīya    : en présence de frères utérins la part de la mère passe du tiers de la masse au tiers du reliquat  ."
+          "note": "Le tiers du reste   : « LES DEUX CAS où la mère reçoit LE TIERS DU RESTE », le thuluth al-baqīya    : en présence de frères utérins la part de la mère passe du tiers de la masse au tiers du reliquat  ."
         },
         {
           "cible": "jamais empêchés d’hériter par empêchement-abolition",
-          "note": "La mère inabolissable   : « l parmi les héritiers par parenté figure la mère, qui est de ceux qui ne sont JAMAIS EMPÊCHÉS d’hériter PAR EMPÊCHEMENT-ABOLITION »   — « son héritage diffère selon les cas »   — deux noms d’empêchement consignés    : l’abolition (hajr) contre la réduction  ."
+          "note": "La mère inabolissable   : « l parmi les héritiers par parenté figure la mère, qui est de ceux qui ne sont JAMAIS EMPÊCHÉS d’hériter PAR EMPÊCHEMENT-ABOLITION », « son héritage diffère selon les cas », deux noms d’empêchement consignés    : l’abolition (hajr) contre la réduction  ."
         },
         {
           "cible": "Les cas de la grand-mère",
-          "note": "La préparation   : « 1. Les cas des frères utérins ; 2. LES CAS DE LA GRAND-MÈRE ; 3. Je résume les empêchements des ayants droit au sixième »   — « un homme est décédé en laissant : une mère, un père et trois frères utérins »   — la leçon 10 est préparée  ."
+          "note": "La préparation   : « 1. Les cas des frères utérins ; 2. LES CAS DE LA GRAND-MÈRE ; 3. Je résume les empêchements des ayants droit au sixième », « un homme est décédé en laissant : une mère, un père et trois frères utérins », la leçon 10 est préparée  ."
         }
       ],
       "points": [
-        "Le tiers — et le tiers du reste (deux cas).",
-        "La mère — jamais abolie, parfois réduite au sixième.",
-        "Les frères utérins — l’induction du tiers du reste.",
-        "La grand-mère — préparée pour la leçon 10."
+        "Le tiers, et le tiers du reste (deux cas).",
+        "La mère, jamais abolie, parfois réduite au sixième.",
+        "Les frères utérins, l’induction du tiers du reste.",
+        "La grand-mère, préparée pour la leçon 10."
       ],
       "vocabulaire": [
         {
@@ -226,58 +226,58 @@
     },
     "16087": {
       "auteur": "IA-3, tour W135 (15/12/2026)",
-      "resume": "Les ayants droit au sixième — la leçon dix. Objectifs : « Connaître les héritiers qui reçoivent le sixième »   — « Saisir quand les ayants droit au sixième le reçoivent, et qui les empêche »   — « Illustrer les visées de la Loi dans l’héritage des ayants droit au sixième »  . Préambule : « Dieu Très-Haut a légiféré LE SIXIÈME DE LA SUCCESSION pour certains héritiers, EN CONSIDÉRATION DU DEGRÉ de leur proximité du défunt, en présence de qui est plus en droit qu’eux »  . Préparation   : « ls cas où le père concourt avec le grand-père »   — « Quand le partage égal est-il plus avantageux pour le grand-père »  .",
+      "resume": "Les ayants droit au sixième, la leçon dix. Objectifs : « Connaître les héritiers qui reçoivent le sixième », « Saisir quand les ayants droit au sixième le reçoivent, et qui les empêche », « Illustrer les visées de la Loi dans l’héritage des ayants droit au sixième »  . Préambule : « Dieu Très-Haut a légiféré LE SIXIÈME DE LA SUCCESSION pour certains héritiers, EN CONSIDÉRATION DU DEGRÉ de leur proximité du défunt, en présence de qui est plus en droit qu’eux »  . Préparation   : « ls cas où le père concourt avec le grand-père », « Quand le partage égal est-il plus avantageux pour le grand-père »  .",
       "notes": [
         {
           "cible": "le sixième de la succession pour certains héritiers",
-          "note": "La part légiférée   : « DIEU TRÈS-HAUT A LÉGIFÉRÉ LE SIXIÈME DE LA SUCCESSION POUR CERTAINS HÉRITIERS »   — « certains des ayants droit au sixième ne sont jamais[…] »   — le sixième est la part la plus fractions  ."
+          "note": "La part légiférée   : « DIEU TRÈS-HAUT A LÉGIFÉRÉ LE SIXIÈME DE LA SUCCESSION POUR CERTAINS HÉRITIERS », « certains des ayants droit au sixième ne sont jamais[…] », le sixième est la part la plus fractions  ."
         },
         {
           "cible": "en considération du degré de leur proximité du défunt",
-          "note": "La sagesse de la part   : « EN CONSIDÉRATION DU DEGRÉ de leur proximité du défunt, en présence de qui est plus en droit qu’eux »   — le sixième récompense la parenté proche    en présence de plus proche  ."
+          "note": "La sagesse de la part   : « EN CONSIDÉRATION DU DEGRÉ de leur proximité du défunt, en présence de qui est plus en droit qu’eux », le sixième récompense la parenté proche    en présence de plus proche  ."
         },
         {
           "cible": "le père concourt avec le grand-père",
-          "note": "La transition vers le grand-père   : « Je détermine les cas où LE PÈRE CONCOURT AVEC LE GRAND-PÈRE »   — « l’héritage du grand-père en présence de frères germanes ou paternels, sans ayants droit à part fixe … QUAND LE PARTAGE ÉGAL EST-IL PLUS AVANTAGEUX POUR LE GRAND-PÈRE »   — la leçon 11 est préparée par ses trois questions  ."
+          "note": "La transition vers le grand-père   : « Je détermine les cas où LE PÈRE CONCOURT AVEC LE GRAND-PÈRE », « l’héritage du grand-père en présence de frères germanes ou paternels, sans ayants droit à part fixe … QUAND LE PARTAGE ÉGAL EST-IL PLUS AVANTAGEUX POUR LE GRAND-PÈRE », la leçon 11 est préparée par ses trois questions  ."
         }
       ],
       "points": [
-        "Le sixième — la part des présents aux plus proches.",
-        "Qui reçoit, qui empêche — saisir les cas.",
-        "Les visées de la Loi — le degré de proximité.",
-        "Le grand-père — concurrence avec le père, préparée."
+        "Le sixième, la part des présents aux plus proches.",
+        "Qui reçoit, qui empêche, saisir les cas.",
+        "Les visées de la Loi, le degré de proximité.",
+        "Le grand-père, concurrence avec le père, préparée."
       ],
       "vocabulaire": [
         {
           "ar": "السدس",
           "translit": "as-sudus",
-          "fr": "le sixième — la plus petite part fixe"
+          "fr": "le sixième, la plus petite part fixe"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "16088": {
       "auteur": "IA-3, tour W135 (15/12/2026)",
-      "resume": "Les cas d’héritage du grand-père (1) — la onzième leçon. Objectifs : « Connaître le cas de l’héritage du grand-père : LE TIERS OU LA MUQĀSAMA (le partage égalitaire) »   — « Mettre en évidence QUAND LE TIERS OU LA MUQĀSAMA EST LE MEILLEUR pour le grand-père »  . Préambule : « l grand-père a, dans la succession, maints états, au point qu’ils sont DEMEURÉS CÉLÈBRES PAR LEUR DIFFICULTÉ, tant ils sont nombreux et variés »  . Préparation   : « l sens visé par la muʿāda (LA RESTITUTION DU CALCUL), et ses cas … La manière de procéder dans les cas de la muʿāda »  .",
+      "resume": "Les cas d’héritage du grand-père (1), la onzième leçon. Objectifs : « Connaître le cas de l’héritage du grand-père : LE TIERS OU LA MUQĀSAMA (le partage égalitaire) », « Mettre en évidence QUAND LE TIERS OU LA MUQĀSAMA EST LE MEILLEUR pour le grand-père »  . Préambule : « l grand-père a, dans la succession, maints états, au point qu’ils sont DEMEURÉS CÉLÈBRES PAR LEUR DIFFICULTÉ, tant ils sont nombreux et variés »  . Préparation   : « l sens visé par la muʿāda (LA RESTITUTION DU CALCUL), et ses cas … La manière de procéder dans les cas de la muʿāda »  .",
       "notes": [
         {
           "cible": "le tiers ou la muqāsama (le partage égalitaire)",
-          "note": "L’alternative du grand-père   : « LE TIERS OU LA MUQĀSAMA (LE PARTAGE ÉGALITAIRE) »   — deux solutions jurisprudentielles    : le farḍ du tiers contre le partage avec les frères  ."
+          "note": "L’alternative du grand-père   : « LE TIERS OU LA MUQĀSAMA (LE PARTAGE ÉGALITAIRE) », deux solutions jurisprudentielles    : le farḍ du tiers contre le partage avec les frères  ."
         },
         {
           "cible": "demeurés célèbres par leur difficulté",
-          "note": "La réputation du chapitre   : « l grand-père a… maints états, au point qu’ils sont DEMEURÉS CÉLÈBRES PAR LEUR DIFFICULTÉ, tant ils sont nombreux et variés »   — « Pour aiguiser[…] »   — le manuel avoue la difficulté pour mieux la décomposer  . Applications : « un grand-père, un frère et deux sœurs germanes »  ."
+          "note": "La réputation du chapitre   : « l grand-père a… maints états, au point qu’ils sont DEMEURÉS CÉLÈBRES PAR LEUR DIFFICULTÉ, tant ils sont nombreux et variés », « Pour aiguiser[…] », le manuel avoue la difficulté pour mieux la décomposer  . Applications : « un grand-père, un frère et deux sœurs germanes »  ."
         },
         {
           "cible": "la muʿ āda (la restitution du calcul)",
-          "note": "La préparation   : « 1. LE SENS VISÉ PAR LA MUʿĀDA (LA RESTITUTION DU CALCUL), et ses cas ; 2. La manière de procéder dans les cas de la muʿāda »   — la muʿāda est définie entre parenthèses dans le manuel même    : « la restitution du calcul »  ."
+          "note": "La préparation   : « 1. LE SENS VISÉ PAR LA MUʿĀDA (LA RESTITUTION DU CALCUL), et ses cas ; 2. La manière de procéder dans les cas de la muʿāda », la muʿāda est définie entre parenthèses dans le manuel même    : « la restitution du calcul »  ."
         }
       ],
       "points": [
-        "Le grand-père — tiers ou muqāsama.",
-        "Les états célèbres par leur difficulté — assumés par la leçon.",
-        "Le meilleur choix — quand tiers, quand partage.",
-        "La muʿāda — la restitution du calcul, préparée."
+        "Le grand-père, tiers ou muqāsama.",
+        "Les états célèbres par leur difficulté, assumés par la leçon.",
+        "Le meilleur choix, quand tiers, quand partage.",
+        "La muʿāda, la restitution du calcul, préparée."
       ],
       "vocabulaire": [
         {
@@ -290,90 +290,90 @@
     },
     "16111": {
       "auteur": "IA-3, tour W135 (15/12/2026)",
-      "resume": "Activités de renforcement et de consolidation des acquis — la quatorzième leçon. Objectifs : « Consolider mes acquis de connaissances dans les questions étudiées »   — « APPROFONDIR MES COMPÉTENCES JURISPRUDENTIELLES ET PRATIQUES dans les questions de l’héritage par part fixe (farḍ) »   — « Assimiler les règles dégagées »  . Première activité : le verset de la kalāla « [VERSET REPRODUIT EN IMAGE DANS LE MANUEL : \" Et si un homme, ou une femme, vient à décéder en état de déshérence (kalāla)… \" »  . Préparation   : « J’accomplis LA QUESTION DE SOCIÉTÉ (al-mushtaraka), et je la commente en exposant la raison de sa singularité »  .",
+      "resume": "Activités de renforcement et de consolidation des acquis, la quatorzième leçon. Objectifs : « Consolider mes acquis de connaissances dans les questions étudiées », « APPROFONDIR MES COMPÉTENCES JURISPRUDENTIELLES ET PRATIQUES dans les questions de l’héritage par part fixe (farḍ) », « Assimiler les règles dégagées »  . Première activité : le verset de la kalāla « [VERSET REPRODUIT EN IMAGE DANS LE MANUEL : \" Et si un homme, ou une femme, vient à décéder en état de déshérence (kalāla)… \" »  . Préparation   : « J’accomplis LA QUESTION DE SOCIÉTÉ (al-mushtaraka), et je la commente en exposant la raison de sa singularité »  .",
       "notes": [
         {
           "cible": "verset reproduit en image dans le manuel",
-          "note": "Le verset en image   : « [VERSET REPRODUIT EN IMAGE DANS LE MANUEL : \" Et si un homme, ou une femme, vient à décéder en état de déshérence (kalāla)…\" »   — le verset coranique de la kalāla n’est PAS translittéré dans le manuel    : la consignation le déclare image  ."
+          "note": "Le verset en image   : « [VERSET REPRODUIT EN IMAGE DANS LE MANUEL : \" Et si un homme, ou une femme, vient à décéder en état de déshérence (kalāla)…\" », le verset coranique de la kalāla n’est PAS translittéré dans le manuel    : la consignation le déclare image  ."
         },
         {
           "cible": "la question de société ( al-mushtaraka )",
-          "note": "La mushtaraka préparée   : « J’ACCOMPLIS LA QUESTION DE SOCIÉTÉ (al-mushtaraka), et je la commente EN EXPOSANT LA RAISON DE SA SINGULARITÉ »   — la \"question sociale\"    : le cas singulier dont la raison est demandée  ."
+          "note": "La mushtaraka préparée   : « J’ACCOMPLIS LA QUESTION DE SOCIÉTÉ (al-mushtaraka), et je la commente EN EXPOSANT LA RAISON DE SA SINGULARITÉ », la \"question sociale\"    : le cas singulier dont la raison est demandée  ."
         },
         {
           "cible": "les sortes du taʿṣ īb et leurs espèces à un schéma approprié",
-          "note": "Le schéma demandé   : « Je rapporte LES SORTES DU TAʿṢĪB et leurs espèces À UN SCHÉMA APPROPRIÉ, et je le commente »   — l’activité demande un organigramme    : la structure du taʿṣīb visualisée  ."
+          "note": "Le schéma demandé   : « Je rapporte LES SORTES DU TAʿṢĪB et leurs espèces À UN SCHÉMA APPROPRIÉ, et je le commente », l’activité demande un organigramme    : la structure du taʿṣīb visualisée  ."
         }
       ],
       "points": [
-        "Les activités — consolidation, approfondissement, assimilation.",
-        "La kalāla — le verset en image, consigné.",
-        "La mushtaraka — la raison de sa singularité.",
-        "Le schéma du taʿṣīb — à produire par l’élève."
+        "Les activités, consolidation, approfondissement, assimilation.",
+        "La kalāla, le verset en image, consigné.",
+        "La mushtaraka, la raison de sa singularité.",
+        "Le schéma du taʿṣīb, à produire par l’élève."
       ],
       "vocabulaire": [
         {
           "ar": "الكلالة",
           "translit": "al-kalāla",
-          "fr": "l’état de déshérence — sans ascendant ni descendant"
+          "fr": "l’état de déshérence, sans ascendant ni descendant"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "16113": {
       "auteur": "IA-3, tour W135 (15/12/2026)",
-      "resume": "L’héritage par taʿṣīb (1) — première partie de deux leçons ; le manuel la porte « la quinzième leçon »   — numéro que la leçon suivante (16117) porte ÉGALEMENT  : coquille du manuel, consignée. Objectifs : « Connaître le concept de taʿṣīb et ceux qui héritent par lui »   — « DISTINGUER LES RANGS DES ʿAṢABA LORSQU’ILS SONT MULTIPLES »  . Préambule : « ls héritiers… se divisent en trois classes : ceux qui héritent par part fixe seulement ; CEUX QUI HÉRITENT PAR TAʿṢĪB SEULEMENT ; et ceux qui héritent par la part fixe et le taʿṣīb ensemble »  . Préparation   : « ls états de l’héritage des frères paternels, et qui les exclut »   — « l’héritage des oncles et de leurs fils »  .",
+      "resume": "L’héritage par taʿṣīb (1), première partie de deux leçons ; le manuel la porte « la quinzième leçon », numéro que la leçon suivante (16117) porte ÉGALEMENT  : coquille du manuel, consignée. Objectifs : « Connaître le concept de taʿṣīb et ceux qui héritent par lui », « DISTINGUER LES RANGS DES ʿAṢABA LORSQU’ILS SONT MULTIPLES »  . Préambule : « ls héritiers… se divisent en trois classes : ceux qui héritent par part fixe seulement ; CEUX QUI HÉRITENT PAR TAʿṢĪB SEULEMENT ; et ceux qui héritent par la part fixe et le taʿṣīb ensemble »  . Préparation   : « ls états de l’héritage des frères paternels, et qui les exclut », « l’héritage des oncles et de leurs fils »  .",
       "notes": [
         {
           "cible": "ceux qui héritent par taʿṣ īb seulement",
-          "note": "La tripartition des héritiers   : « par part fixe seulement — CEUX QUI HÉRITENT PAR TAʿṢĪB SEULEMENT — et ceux qui héritent par la part fixe et le taʿṣīb ensemble »   — trois classes    : les asḥāb al-furūḍ, les ʿaṣaba, et le combiné  ."
+          "note": "La tripartition des héritiers   : « par part fixe seulement, CEUX QUI HÉRITENT PAR TAʿṢĪB SEULEMENT, et ceux qui héritent par la part fixe et le taʿṣīb ensemble », trois classes    : les asḥāb al-furūḍ, les ʿaṣaba, et le combiné  ."
         },
         {
           "cible": "Distinguer les rangs des ʿaṣaba lorsqu’ils sont multiples",
-          "note": "Les rangs   : « DISTINGUER LES RANGS DES ʿAṢABA LORSQU’ILS SONT MULTIPLES »   — « Saisir les règles dégagées de la priorité de certains héritiers sur d’autres »   — la hiérarchie de l’agnation    : le plus proche évince  ."
+          "note": "Les rangs   : « DISTINGUER LES RANGS DES ʿAṢABA LORSQU’ILS SONT MULTIPLES », « Saisir les règles dégagées de la priorité de certains héritiers sur d’autres », la hiérarchie de l’agnation    : le plus proche évince  ."
         },
         {
           "cible": "les états de l’héritage des frères paternels, et qui les exclut",
-          "note": "La préparation   : « 1. Je mentionne LES ÉTATS DE L’HÉRITAGE DES FRÈRES PATERNELS, et qui les exclut ; 2. Je résume les états de l’héritage DES ONCLES et de leurs fils »   — la leçon (2) est préparée par ses deux familles  ."
+          "note": "La préparation   : « 1. Je mentionne LES ÉTATS DE L’HÉRITAGE DES FRÈRES PATERNELS, et qui les exclut ; 2. Je résume les états de l’héritage DES ONCLES et de leurs fils », la leçon (2) est préparée par ses deux familles  ."
         }
       ],
       "points": [
-        "Taʿṣīb (1) — concept et successeurs par agnation.",
-        "Trois classes — farḍ seul, taʿṣīb seul, combiné.",
-        "Les rangs des ʿaṣaba — la priorité multiple.",
-        "La coquille — « quinzième leçon » portée deux fois."
+        "Taʿṣīb (1), concept et successeurs par agnation.",
+        "Trois classes, farḍ seul, taʿṣīb seul, combiné.",
+        "Les rangs des ʿaṣaba, la priorité multiple.",
+        "La coquille, « quinzième leçon » portée deux fois."
       ],
       "vocabulaire": [
         {
           "ar": "العصبة",
           "translit": "al-ʿaṣaba",
-          "fr": "les agnats — les héritiers par taʿṣīb"
+          "fr": "les agnats, les héritiers par taʿṣīb"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "16117": {
       "auteur": "IA-3, tour W135 (15/12/2026)",
-      "resume": "L’héritage par taʿṣīb (2) — deuxième partie de deux leçons ; le manuel la porte « la quinzième leçon »   comme la précédente (16113) — coquille consignée  . Objectifs : « Connaître les états de l’héritage des frères et des oncles »   — « DISTINGUER, parmi les frères et les oncles, QUI PRIME EN PLURALITÉ ET QUI EST DIFFÉRÉ »   — « Saisir la sagesse de la priorité »  . Préambule : « Parmi les héritiers par taʿṣīb figurent les frères paternels et les oncles ; leur héritage est CONDITIONNÉ PAR L’ABSENCE DES ASCENDANTS ET DES DESCENDANTS, car leur lignée est la plus faible des lignées[…] »  . Préparation   : « l retour (radd) »   — « ls parents alliés (dhawī l-arḥām) »  .",
+      "resume": "L’héritage par taʿṣīb (2), deuxième partie de deux leçons ; le manuel la porte « la quinzième leçon »   comme la précédente (16113), coquille consignée  . Objectifs : « Connaître les états de l’héritage des frères et des oncles », « DISTINGUER, parmi les frères et les oncles, QUI PRIME EN PLURALITÉ ET QUI EST DIFFÉRÉ », « Saisir la sagesse de la priorité »  . Préambule : « Parmi les héritiers par taʿṣīb figurent les frères paternels et les oncles ; leur héritage est CONDITIONNÉ PAR L’ABSENCE DES ASCENDANTS ET DES DESCENDANTS, car leur lignée est la plus faible des lignées[…] »  . Préparation   : « l retour (radd) », « ls parents alliés (dhawī l-arḥām) »  .",
       "notes": [
         {
           "cible": "conditionné par l’absence des ascendants et des descendants",
-          "note": "La condition des frères   : « les frères paternels et les oncles ; leur héritage est CONDITIONNÉ PAR L’ABSENCE DES ASCENDANTS ET DES DESCENDANTS, car leur LIGNÉE est la plus faible des lignées[…] »   — l’agnats de dernier rang    : nés quand les fils et les pères sont absents  ."
+          "note": "La condition des frères   : « les frères paternels et les oncles ; leur héritage est CONDITIONNÉ PAR L’ABSENCE DES ASCENDANTS ET DES DESCENDANTS, car leur LIGNÉE est la plus faible des lignées[…] », l’agnats de dernier rang    : nés quand les fils et les pères sont absents  ."
         },
         {
           "cible": "qui prime en pluralité et qui est différé",
-          "note": "La règle de priorité   : « DISTINGUER… QUI PRIME EN PLURALITÉ ET QUI EST DIFFÉRÉ »   — frères et oncles comparés    : la proximité du lien prime  ."
+          "note": "La règle de priorité   : « DISTINGUER… QUI PRIME EN PLURALITÉ ET QUI EST DIFFÉRÉ », frères et oncles comparés    : la proximité du lien prime  ."
         },
         {
           "cible": "le retour ( radd ) chez les spécialistes des parts",
-          "note": "La préparation   : « 1. Je fais connaître LE RETOUR (radd) CHEZ LES SPÉCIALISTES DES PARTS, et j’expose sa méthode ; 2. J’expose ce que l’on entend par LES PARENTS ALLIÉS (dhawī l-arḥām), et je mentionne la règle de leur héritage »   — la leçon suivante (le radd) est préparée  ."
+          "note": "La préparation   : « 1. Je fais connaître LE RETOUR (radd) CHEZ LES SPÉCIALISTES DES PARTS, et j’expose sa méthode ; 2. J’expose ce que l’on entend par LES PARENTS ALLIÉS (dhawī l-arḥām), et je mentionne la règle de leur héritage », la leçon suivante (le radd) est préparée  ."
         }
       ],
       "points": [
-        "Taʿṣīb (2) — frères paternels et oncles.",
-        "La condition — absence des ascendants et descendants.",
-        "Prime en pluralité — la sagesse de la priorité.",
-        "Le radd et les dhawī l-arḥām — préparés."
+        "Taʿṣīb (2), frères paternels et oncles.",
+        "La condition, absence des ascendants et descendants.",
+        "Prime en pluralité, la sagesse de la priorité.",
+        "Le radd et les dhawī l-arḥām, préparés."
       ],
       "vocabulaire": [
         {
@@ -386,26 +386,26 @@
     },
     "16135": {
       "auteur": "IA-3, tour W135 (15/12/2026)",
-      "resume": "Le retour (radd) et l’héritage des parents alliés (dhawī l-arḥām) — la dix-septième leçon. Objectifs : « Connaître la règle du retour et l’héritage des parents alliés LORSQU’IL N’Y A PAS DE ʿĀṢIB DANS LA QUESTION »   — « DISTINGUER ceux qui héritent par la part fixe et le taʿṣīb, ou par deux parts fixes, PAR VOIE DE RÉUNION OU D’ALTERNATIVE »  . Préparation   : « Les bases des questions (uṣūl al-masāʾil) et la méthode de l’établissement de la base »   — « l recensement des bases des questions dans l’héritage »  .",
+      "resume": "Le retour (radd) et l’héritage des parents alliés (dhawī l-arḥām), la dix-septième leçon. Objectifs : « Connaître la règle du retour et l’héritage des parents alliés LORSQU’IL N’Y A PAS DE ʿĀṢIB DANS LA QUESTION », « DISTINGUER ceux qui héritent par la part fixe et le taʿṣīb, ou par deux parts fixes, PAR VOIE DE RÉUNION OU D’ALTERNATIVE »  . Préparation   : « Les bases des questions (uṣūl al-masāʾil) et la méthode de l’établissement de la base », « l recensement des bases des questions dans l’héritage »  .",
       "notes": [
         {
           "cible": "lorsqu’il n’y a pas de ʿ ā ṣib dans la question",
-          "note": "La condition du radd   : « LORSQU’IL N’Y A PAS DE ʿĀṢIB DANS LA QUESTION »   — le retour n’a lieu que sans agnat    : le reliquat remonte aux partisans du farḍ  ."
+          "note": "La condition du radd   : « LORSQU’IL N’Y A PAS DE ʿĀṢIB DANS LA QUESTION », le retour n’a lieu que sans agnat    : le reliquat remonte aux partisans du farḍ  ."
         },
         {
           "cible": "par voie de réunion ou d’alternative",
-          "note": "La leçon des combinés   : « DISTINGUER ceux qui héritent par la part fixe et le taʿṣīb, ou par deux parts fixes, PAR VOIE DE RÉUNION OU D’ALTERNATIVE »   — la réunion (jamʿ) contre l’alternative    : les deux modes du cumul  ."
+          "note": "La leçon des combinés   : « DISTINGUER ceux qui héritent par la part fixe et le taʿṣīb, ou par deux parts fixes, PAR VOIE DE RÉUNION OU D’ALTERNATIVE », la réunion (jamʿ) contre l’alternative    : les deux modes du cumul  ."
         },
         {
           "cible": "Les bases des questions ( uṣ ūl al-masā",
-          "note": "La transition vers le calcul   : « 1. LES BASES DES QUESTIONS (UṢŪL AL-MASĀʾIL) et la méthode de l’établissement de la base ; 2. Le recensement des bases des questions dans l’héritage »   — et « je relis le commentaire d’al-Kharshī »   — la leçon 18 est préparée  ."
+          "note": "La transition vers le calcul   : « 1. LES BASES DES QUESTIONS (UṢŪL AL-MASĀʾIL) et la méthode de l’établissement de la base ; 2. Le recensement des bases des questions dans l’héritage », et « je relis le commentaire d’al-Kharshī », la leçon 18 est préparée  ."
         }
       ],
       "points": [
-        "Le radd — sans ʿāṣib seulement.",
-        "Les dhawī l-arḥām — leur règle en l’absence d’agnat.",
-        "Réunion ou alternative — les deux modes de cumul.",
-        "Les uṣūl al-masāʾil — préparés pour la leçon 18."
+        "Le radd, sans ʿāṣib seulement.",
+        "Les dhawī l-arḥām, leur règle en l’absence d’agnat.",
+        "Réunion ou alternative, les deux modes de cumul.",
+        "Les uṣūl al-masāʾil, préparés pour la leçon 18."
       ],
       "vocabulaire": [
         {
@@ -418,26 +418,26 @@
     },
     "16138": {
       "auteur": "IA-3, tour W135 (15/12/2026)",
-      "resume": "Les fondements de calcul des partages (uṣūl al-masāʾil) — la dix-huitième leçon. Objectifs : « Connaître les bases des questions d’héritage »   — « Saisir LA MÉTHODE D’ÉTABLISSEMENT de la base des questions d’héritage »  . Préambule : « l science de l’héritage se divise en deux parties : L’UNE TOUCHE AU VERSANT JURISPRUDENTIEL, relatif au nombre des héritiers, à leurs états, et à ce par quoi chacun d’eux hérite ; la seconde est la connaissance des règles de c[alcul] »  . Préparation   : « l’augmentation (ʿawl) chez les spécialistes des parts fixes, en exposant la raison de son nom »   — « l preuve légale de l’augmentation et sa sagesse »  .",
+      "resume": "Les fondements de calcul des partages (uṣūl al-masāʾil), la dix-huitième leçon. Objectifs : « Connaître les bases des questions d’héritage », « Saisir LA MÉTHODE D’ÉTABLISSEMENT de la base des questions d’héritage »  . Préambule : « l science de l’héritage se divise en deux parties : L’UNE TOUCHE AU VERSANT JURISPRUDENTIEL, relatif au nombre des héritiers, à leurs états, et à ce par quoi chacun d’eux hérite ; la seconde est la connaissance des règles de c[alcul] »  . Préparation   : « l’augmentation (ʿawl) chez les spécialistes des parts fixes, en exposant la raison de son nom », « l preuve légale de l’augmentation et sa sagesse »  .",
       "notes": [
         {
           "cible": "l’une touche au versant jurisprudentiel",
-          "note": "La division de la science   : « l se divise en deux parties : L’UNE TOUCHE AU VERSANT JURISPRUDENTIEL, relatif au nombre des héritiers, à leurs états, et à ce par quoi chacun d’eux hérite … la seconde est la connaissance des règles de c[alcul] »   — la même bipartition que la leçon 15858   , à présent méthodisée  ."
+          "note": "La division de la science   : « l se divise en deux parties : L’UNE TOUCHE AU VERSANT JURISPRUDENTIEL, relatif au nombre des héritiers, à leurs états, et à ce par quoi chacun d’eux hérite … la seconde est la connaissance des règles de c[alcul] », la même bipartition que la leçon 15858   , à présent méthodisée  ."
         },
         {
           "cible": "la méthode d’établissement de la base des questions d’héritage",
-          "note": "La méthode   : « SAISIR LA MÉTHODE D’ÉTABLISSEMENT de la base »   — la base (aṣl) est le dénominateur commun des parts    : l’arithmétique des farāʾiḍ entre en scène  ."
+          "note": "La méthode   : « SAISIR LA MÉTHODE D’ÉTABLISSEMENT de la base », la base (aṣl) est le dénominateur commun des parts    : l’arithmétique des farāʾiḍ entre en scène  ."
         },
         {
           "cible": "la preuve légale de l’augmentation et sa sagesse",
-          "note": "La préparation du ʿawl   : « 1. [Je recherche] l’AUGMENTATION (ʿawl) chez les spécialistes des parts fixes, EN EXPOSANT LA RAISON DE SON NOM ; 2. LA PREUVE LÉGALE de l’augmentation et sa sagesse ; 3. Je mentionne les questions où entre l’augmentation »   — la leçon suivante est préparée  ."
+          "note": "La préparation du ʿawl   : « 1. [Je recherche] l’AUGMENTATION (ʿawl) chez les spécialistes des parts fixes, EN EXPOSANT LA RAISON DE SON NOM ; 2. LA PREUVE LÉGALE de l’augmentation et sa sagesse ; 3. Je mentionne les questions où entre l’augmentation », la leçon suivante est préparée  ."
         }
       ],
       "points": [
-        "Les uṣūl al-masāʾil — la base des questions.",
-        "Deux versants — jurisprudentiel et calcul.",
-        "L’établissement de la base — la méthode.",
-        "Le ʿawl — raison du nom, preuve, sagesse."
+        "Les uṣūl al-masāʾil, la base des questions.",
+        "Deux versants, jurisprudentiel et calcul.",
+        "L’établissement de la base, la méthode.",
+        "Le ʿawl, raison du nom, preuve, sagesse."
       ],
       "vocabulaire": [
         {
@@ -450,26 +450,26 @@
     },
     "16144": {
       "auteur": "IA-3, tour W135 (15/12/2026)",
-      "resume": "La correction de la fraction brisée (2) (taṣḥīḥ al-inkisār) — deuxième partie de deux leçons, la vingt-et-unième leçon. Objectifs : « Connaître LA MÉTHODE DE CORRECTION de la fraction brisée EN TROIS PARTS, DANS LES QUESTIONS PORTÉES PAR L’AUGMENTATION (ʿawl) et dans les autres »   — « Parvenir à mettre en œuvre les règles de la fraction brisée dans la résolution des questions où les parts sont brisées »  . Préparation   : « l méthode du partage de la masse successorale »   — « l règles du partage de la masse successorale »  .",
+      "resume": "La correction de la fraction brisée (2) (taṣḥīḥ al-inkisār), deuxième partie de deux leçons, la vingt-et-unième leçon. Objectifs : « Connaître LA MÉTHODE DE CORRECTION de la fraction brisée EN TROIS PARTS, DANS LES QUESTIONS PORTÉES PAR L’AUGMENTATION (ʿawl) et dans les autres », « Parvenir à mettre en œuvre les règles de la fraction brisée dans la résolution des questions où les parts sont brisées »  . Préparation   : « l méthode du partage de la masse successorale », « l règles du partage de la masse successorale »  .",
       "notes": [
         {
           "cible": "correction de la fraction brisée en trois parts",
-          "note": "Le cas du trois   : « LA MÉTHODE DE CORRECTION de la fraction brisée EN TROIS PARTS »   — « DANS LES QUESTIONS PORTÉES PAR L’AUGMENTATION (ʿawl) et dans les autres »   — le cas où le ʿawl passe par le trois    : le ʿawl de type impair  ."
+          "note": "Le cas du trois   : « LA MÉTHODE DE CORRECTION de la fraction brisée EN TROIS PARTS », « DANS LES QUESTIONS PORTÉES PAR L’AUGMENTATION (ʿawl) et dans les autres », le cas où le ʿawl passe par le trois    : le ʿawl de type impair  ."
         },
         {
           "cible": "où les parts sont brisées",
-          "note": "L’objectif de mise en œuvre   : « Parvenir à mettre en œuvre les règles de la fraction brisée dans la résolution des questions OÙ LES PARTS SONT BRISÉES »   — l’inkisār (le fractionnement)    : la part indivisible corrigée par la correction de la base  ."
+          "note": "L’objectif de mise en œuvre   : « Parvenir à mettre en œuvre les règles de la fraction brisée dans la résolution des questions OÙ LES PARTS SONT BRISÉES », l’inkisār (le fractionnement)    : la part indivisible corrigée par la correction de la base  ."
         },
         {
           "cible": "la méthode du partage de la masse successorale",
-          "note": "La préparation   : « 1. Je recherche LA MÉTHODE DU PARTAGE de la masse successorale ; 2. Je recherche LES RÈGLES du partage de la masse successorale »   — « [un homme est décédé en laissant…] et trois frères utérins »   — la leçon de la qisma est préparée  ."
+          "note": "La préparation   : « 1. Je recherche LA MÉTHODE DU PARTAGE de la masse successorale ; 2. Je recherche LES RÈGLES du partage de la masse successorale », « [un homme est décédé en laissant…] et trois frères utérins », la leçon de la qisma est préparée  ."
         }
       ],
       "points": [
-        "Taṣḥīḥ al-inkisār (2) — la fraction brisée en trois parts.",
-        "Le ʿawl et les autres — deux familles de questions.",
-        "La mise en œuvre — résoudre où les parts sont brisées.",
-        "La qisma — méthode et règles préparées."
+        "Taṣḥīḥ al-inkisār (2), la fraction brisée en trois parts.",
+        "Le ʿawl et les autres, deux familles de questions.",
+        "La mise en œuvre, résoudre où les parts sont brisées.",
+        "La qisma, méthode et règles préparées."
       ],
       "vocabulaire": [
         {
@@ -482,26 +482,26 @@
     },
     "16183": {
       "auteur": "IA-3, tour W135 (15/12/2026)",
-      "resume": "Le legs testamentaire (waṣiyya) — la vingt-sixième leçon. Objectifs : « Connaître LE CONCEPT DU LEGS DE BIENS, sa légalité et ses piliers »   — « Discerner la méthode de correction des questions de legs »   — « Saisir les visées de l’islam dans la légalité des legs et des donations »  . Préambule : « ls donations (tabarruʾāt) COMPTENT PARMI LES PLUS IMPORTANTES PORTES DU BIEN »  . Préparation   : « Je lis LES ARTICLES (74, 75, 76 et 324) et (325, 326 et 327) du Code de la famille (Mudawwanat al-usra), et je résume les concepts et règles… AU SUJET DU DISPARU (al-mafqūd) »  .",
+      "resume": "Le legs testamentaire (waṣiyya), la vingt-sixième leçon. Objectifs : « Connaître LE CONCEPT DU LEGS DE BIENS, sa légalité et ses piliers », « Discerner la méthode de correction des questions de legs », « Saisir les visées de l’islam dans la légalité des legs et des donations »  . Préambule : « ls donations (tabarruʾāt) COMPTENT PARMI LES PLUS IMPORTANTES PORTES DU BIEN »  . Préparation   : « Je lis LES ARTICLES (74, 75, 76 et 324) et (325, 326 et 327) du Code de la famille (Mudawwanat al-usra), et je résume les concepts et règles… AU SUJET DU DISPARU (al-mafqūd) »  .",
       "notes": [
         {
           "cible": "le concept du legs de biens, sa légalité et ses piliers",
-          "note": "La waṣiyya structurée   : « Connaître LE CONCEPT DU LEGS DE BIENS, SA LÉGALITÉ et ses PILIERS »   — la leçon revient au prélèvement du matn    (le legs sur le tiers du reliquat, leçon 15857)  ."
+          "note": "La waṣiyya structurée   : « Connaître LE CONCEPT DU LEGS DE BIENS, SA LÉGALITÉ et ses PILIERS », la leçon revient au prélèvement du matn    (le legs sur le tiers du reliquat, leçon 15857)  ."
         },
         {
           "cible": "Les donations ( tabarruʾ āt ) comptent parmi les plus importantes portes du bien",
-          "note": "Le cadre large   : « LES DONATIONS (TABARRUʾĀT) COMPTENT PARMI LES PLUS IMPORTANTES PORTES DU BIEN … et parmi les plus importants domaines des donations figure le legs qu’une personne fait de quel[que chose] »   — la waṣiyya posée dans la famille des tabarruʾāt  ."
+          "note": "Le cadre large   : « LES DONATIONS (TABARRUʾĀT) COMPTENT PARMI LES PLUS IMPORTANTES PORTES DU BIEN … et parmi les plus importants domaines des donations figure le legs qu’une personne fait de quel[que chose] », la waṣiyya posée dans la famille des tabarruʾāt  ."
         },
         {
           "cible": "au sujet du disparu ( al-mafqūd )",
-          "note": "Le renvoi au droit positif   : « Je lis LES ARTICLES (74, 75, 76 et 324) et (325, 326 et 327) DU CODE DE LA FAMILLE (Mudawwanat al-usra)… AU SUJET DU DISPARU (al-mafqūd) »   — « l résume les étapes pratiques des questions du disparu »   — le fiqh croise la Moudawana    : la succession du disparu au carrefour des deux corpus  ."
+          "note": "Le renvoi au droit positif   : « Je lis LES ARTICLES (74, 75, 76 et 324) et (325, 326 et 327) DU CODE DE LA FAMILLE (Mudawwanat al-usra)… AU SUJET DU DISPARU (al-mafqūd) », « l résume les étapes pratiques des questions du disparu », le fiqh croise la Moudawana    : la succession du disparu au carrefour des deux corpus  ."
         }
       ],
       "points": [
-        "La waṣiyya — concept, légalité, piliers.",
-        "Les tabarruʾāt — les portes du bien.",
-        "La correction des questions de legs — la méthode.",
-        "La Moudawana — articles 74-76, 324-327, le mafqūd."
+        "La waṣiyya, concept, légalité, piliers.",
+        "Les tabarruʾāt, les portes du bien.",
+        "La correction des questions de legs, la méthode.",
+        "La Moudawana, articles 74-76, 324-327, le mafqūd."
       ],
       "vocabulaire": [
         {

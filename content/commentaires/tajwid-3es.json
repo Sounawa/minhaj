@@ -1,10 +1,10 @@
 {
   "livre": "tajwid-3es",
-  "noteLivre": "Le livre de tajwīd — 3ᵉ année de l’enseignement secondaire traditionnel : le poème ad-Durar al-Lawāmiʿ d’Ibn Barrī (262 bays) avec le commentaire an-Nujūm aṭ-Ṭawāliʿ d’al-Marghīnī.",
+  "noteLivre": "Le livre de tajwīd, 3ᵉ année de l’enseignement secondaire traditionnel : le poème ad-Durar al-Lawāmiʿ d’Ibn Barrī (262 bays) avec le commentaire an-Nujūm aṭ-Ṭawāliʿ d’al-Marghīnī.",
   "commentaires": {
     "pdf-mut23h2z-449": {
       "auteur": "IA-3, tour W110 (13/12/2026)",
-      "resume": "Cinq lettres aux ouvertures de sourates — rāʾ (six débuts), hāʾ (Maryam, Ṭā-Hā), yāʾ (Maryam, Yā-Sīn), ḥāʾ (les sept Ḥā-Mīm), ṭāʾ (Ṭā-Hā) — sur lesquelles les lecteurs ont divergé, ouverture ou inclinaison. Warš incline quatre d’entre elles à l’atténuation ; al-Azraq a rapporté de Warš l’imāla pure du hāʾ de Ṭā-Hā ; le ḥār de Qālūn à l’imāla pure est l’adoption maghrébine et la lecture « chez nous » ; et l’alif des noms de lettres court comme les converties du yāʾ, par fréquence de conversion.",
+      "resume": "Cinq lettres aux ouvertures de sourates, rāʾ (six débuts), hāʾ (Maryam, Ṭā-Hā), yāʾ (Maryam, Yā-Sīn), ḥāʾ (les sept Ḥā-Mīm), ṭāʾ (Ṭā-Hā), sur lesquelles les lecteurs ont divergé, ouverture ou inclinaison. Warš incline quatre d’entre elles à l’atténuation ; al-Azraq a rapporté de Warš l’imāla pure du hāʾ de Ṭā-Hā ; le ḥār de Qālūn à l’imāla pure est l’adoption maghrébine et la lecture « chez nous » ; et l’alif des noms de lettres court comme les converties du yāʾ, par fréquence de conversion.",
       "notes": [
         {
           "cible": "tamhid",
@@ -12,15 +12,15 @@
         },
         {
           "cible": "textes",
-          "note": "Le bay 156 énumère : « rāʾ, hāʾ, yāʾ, puis ḥāʾ et ṭāʾ — certains [joignent] le ḥāʾ avec le hā-yāʾ [au] fatḥ » ; le bay 157 règle ce qui n’est pas nommé : toute transmission d’inclinaison se lit à l’atténuation. Une variante de l’ash-Shāmila adh-dhahabiyya au premier hémistiche (« puis hā Ṭā et ḥā ») est consignée dans la leçon ; les bays 159-160 y sont confirmés par la même source."
+          "note": "Le bay 156 énumère : « rāʾ, hāʾ, yāʾ, puis ḥāʾ et ṭāʾ, certains [joignent] le ḥāʾ avec le hā-yāʾ [au] fatḥ » ; le bay 157 règle ce qui n’est pas nommé : toute transmission d’inclinaison se lit à l’atténuation. Une variante de l’ash-Shāmila adh-dhahabiyya au premier hémistiche (« puis hā Ṭā et ḥā ») est consignée dans la leçon ; les bays 159-160 y sont confirmés par la même source."
         },
         {
           "cible": "analyse",
-          "note": "Le ḥār est l’exemple le plus net de l’écart entre transmission et adoption. Chez Qālūn, trois conduites ont été rapportées pour ce mot : l’imāla pure — celle que cite ash-Shāṭibiyya et sur laquelle ad-Dānī s’est limité dans at-Taysīr wal-Iqtiṣād —, puis le fatḥ et le taqlīl. Une seule se récite « chez nous » : l’imāla pure, adoption des Maghrébins. Le commentaire fonde le taqlīl par l’origine du mot (hāwar : rāʾ avancée, wāw convertie en yāʾ, yāʾ effacée comme dans qāḍ et gāz) — et expose deux rangs d’opinions sur la légitimité de cette conversion : le mot entre alors dans les dhawāt al-yāʾ, ou l’alif reste d’origine."
+          "note": "Le ḥār est l’exemple le plus net de l’écart entre transmission et adoption. Chez Qālūn, trois conduites ont été rapportées pour ce mot : l’imāla pure, celle que cite ash-Shāṭibiyya et sur laquelle ad-Dānī s’est limité dans at-Taysīr wal-Iqtiṣād, puis le fatḥ et le taqlīl. Une seule se récite « chez nous » : l’imāla pure, adoption des Maghrébins. Le commentaire fonde le taqlīl par l’origine du mot (hāwar : rāʾ avancée, wāw convertie en yāʾ, yāʾ effacée comme dans qāḍ et gāz), et expose deux rangs d’opinions sur la légitimité de cette conversion : le mot entre alors dans les dhawāt al-yāʾ, ou l’alif reste d’origine."
         },
         {
           "cible": "analyse",
-          "note": "Le mot at-Tawrāt reçoit trois traitements étymologiques : arabe de wariya l-zinād (attiser le feu — la lumière qui dissipe les ténèbres de l’égarement), au poids faʿūla chez les Baṣriyya ou faʿʿūla chez certains Kūfiyya autre que Farrāʾ (tawṣiya → tawṣā) ; ou non-arabe comme al-Injīl. Selon le traitement, son alif entre dans les dhawāt al-yāʾ ou court avec l’alif du tanwīn (quatrième rang, terminale). Sur la lecture : chez Qālūn, fatḥ et taqlīl rapportés, tous deux récités dans ash-Shāṭibiyya, le fatḥ en référence ; chez Warš une seule voie — le taqlīl —, l’imāla de Qālūn y étant signalée hors voie par Ibn al-Jazarī."
+          "note": "Le mot at-Tawrāt reçoit trois traitements étymologiques : arabe de wariya l-zinād (attiser le feu, la lumière qui dissipe les ténèbres de l’égarement), au poids faʿūla chez les Baṣriyya ou faʿʿūla chez certains Kūfiyya autre que Farrāʾ (tawṣiya → tawṣā) ; ou non-arabe comme al-Injīl. Selon le traitement, son alif entre dans les dhawāt al-yāʾ ou court avec l’alif du tanwīn (quatrième rang, terminale). Sur la lecture : chez Qālūn, fatḥ et taqlīl rapportés, tous deux récités dans ash-Shāṭibiyya, le fatḥ en référence ; chez Warš une seule voie, le taqlīl, l’imāla de Qālūn y étant signalée hors voie par Ibn al-Jazarī."
         }
       ],
       "points": [
@@ -54,30 +54,30 @@
         {
           "ar": "التوراة",
           "translit": "at-Tawrāt",
-          "fr": "la Thora : son alif a un chapitre propre — étymologies discutées, fatḥ/taqlīl chez Qālūn, taqlīl chez Warš"
+          "fr": "la Thora : son alif a un chapitre propre, étymologies discutées, fatḥ/taqlīl chez Qālūn, taqlīl chez Warš"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "pdf-mut23h2z-450": {
       "auteur": "IA-3, tour W110 (13/12/2026)",
-      "resume": "Trois sièges en une leçon : les dhawāt al-yāʾ (alif terminale de racine incertaine, convertie de la wāw et tracée en yāʾ — cinq exceptions), les dhawāt al-wāw (aucune inclinaison ; origine testée par le duel et la conjugaison), et les alif placées devant une rāʾ kasrée (trois conditions ; jār et jabbārīn sont les lieux de fracture). L’imāla y est toujours bayn bayn — le couchage.",
+      "resume": "Trois sièges en une leçon : les dhawāt al-yāʾ (alif terminale de racine incertaine, convertie de la wāw et tracée en yāʾ, cinq exceptions), les dhawāt al-wāw (aucune inclinaison ; origine testée par le duel et la conjugaison), et les alif placées devant une rāʾ kasrée (trois conditions ; jār et jabbārīn sont les lieux de fracture). L’imāla y est toujours bayn bayn, le couchage.",
       "notes": [
         {
           "cible": "tamhid",
-          "note": "C’est le cœur du chapitre de l’imāla. La leçon 449 traitait les noms de lettres ; ici le chapitre généralise : ce qui est converti du yāʾ incline, ce qui est d’origine wāw ne s’incline pas, ce qui se trouve devant une kasra flexionnelle incline. Les trois conditions de la rāʾ kasrée (terminale, kasra flexionnelle, attachée à l’alif) forment l’essentiel du contrôle en examen — et les deux exceptions (jār, jabbārīn) l’essentiel du dissentiment."
+          "note": "C’est le cœur du chapitre de l’imāla. La leçon 449 traitait les noms de lettres ; ici le chapitre généralise : ce qui est converti du yāʾ incline, ce qui est d’origine wāw ne s’incline pas, ce qui se trouve devant une kasra flexionnelle incline. Les trois conditions de la rāʾ kasrée (terminale, kasra flexionnelle, attachée à l’alif) forment l’essentiel du contrôle en examen, et les deux exceptions (jār, jabbārīn) l’essentiel du dissentiment."
         },
         {
           "cible": "textes",
-          "note": "Le bay 150 porte la définition et les exceptions : « et ce qui est tracé en yāʾ, excepté — jusqu’à zakā d’entre vous, puis ilā, ʿalā, ladā » — cinq mots sans inclinaison : ḥattā, ilā, ʿalā, ladā (nom), zakā (verbe). Les bays 153-155 posent les conditions et les exemples (ad-dār, al-abrār, al-fujār ; al-kāfirīn avec kāfirīn ; jabbārīn). Les exemples du commentaire : ruʾā, ishtarā, yatawārā, al-qurā — et les alif du féminin bushrā, tattarā, an-Naṣārā, que le commentaire range parmi les dhawāt al-yāʾ."
+          "note": "Le bay 150 porte la définition et les exceptions : « et ce qui est tracé en yāʾ, excepté, jusqu’à zakā d’entre vous, puis ilā, ʿalā, ladā », cinq mots sans inclinaison : ḥattā, ilā, ʿalā, ladā (nom), zakā (verbe). Les bays 153-155 posent les conditions et les exemples (ad-dār, al-abrār, al-fujār ; al-kāfirīn avec kāfirīn ; jabbārīn). Les exemples du commentaire : ruʾā, ishtarā, yatawārā, al-qurā, et les alif du féminin bushrā, tattarā, an-Naṣārā, que le commentaire range parmi les dhawāt al-yāʾ."
         },
         {
           "cible": "analyse",
-          "note": "Ruʾā est un cas d’école : le seul mot où l’imāla se propage — de l’alif à la rāʾ qui la précède et à la fatḥa précédant la rāʾ (consigné par ad-Dānī et ash-Shāṭibī), propre à Warš lorsque rien ne suit le mot ; dans le présent (yarā), l’imāla est unanime chez la voie d’al-Azraq. Le mot sert aussi de pont : le commentateur le rattache aux mots à rāʾ déjà traités, la rāʾ n’y étant pas attachée à l’alif mais séparée par la hamza."
+          "note": "Ruʾā est un cas d’école : le seul mot où l’imāla se propage, de l’alif à la rāʾ qui la précède et à la fatḥa précédant la rāʾ (consigné par ad-Dānī et ash-Shāṭibī), propre à Warš lorsque rien ne suit le mot ; dans le présent (yarā), l’imāla est unanime chez la voie d’al-Azraq. Le mot sert aussi de pont : le commentateur le rattache aux mots à rāʾ déjà traités, la rāʾ n’y étant pas attachée à l’alif mais séparée par la hamza."
         },
         {
           "cible": "analyse",
-          "note": "Al-kāfirīn et jabbārīn. Pour le premier : l’imāla requiert la succession des deux kasra — kasra de la rāʾ (kasra de lecture) et kasra flexionnelle finale ; les homologues en -īn (aṣ-ṣābirīn, al-qādirīn, al-khāsirīn) ne s’inclinent pas, la lettre élevée (ṣād) y ayant fait échouer l’effet chez les lecteurs. Pour le second : deux occurrences dans le muṣḥaf (al-Māʾida 22 — désignée par le commentaire par l’incipit « oufou bil-ʿuqūd » — et ash-Shuʿarāʾ 130) ; al-Azraq a transmis l’atténuation, tranchée par ad-Dānī dans at-Taysīr et al-Mufradāt (libellé OCR), l’ouverture défendue par d’autres — les deux conduites se récitent, l’atténuation préférée en référence."
+          "note": "Al-kāfirīn et jabbārīn. Pour le premier : l’imāla requiert la succession des deux kasra, kasra de la rāʾ (kasra de lecture) et kasra flexionnelle finale ; les homologues en -īn (aṣ-ṣābirīn, al-qādirīn, al-khāsirīn) ne s’inclinent pas, la lettre élevée (ṣād) y ayant fait échouer l’effet chez les lecteurs. Pour le second : deux occurrences dans le muṣḥaf (al-Māʾida 22, désignée par le commentaire par l’incipit « oufou bil-ʿuqūd », et ash-Shuʿarāʾ 130) ; al-Azraq a transmis l’atténuation, tranchée par ad-Dānī dans at-Taysīr et al-Mufradāt (libellé OCR), l’ouverture défendue par d’autres, les deux conduites se récitent, l’atténuation préférée en référence."
         },
         {
           "cible": "glossaire",
@@ -85,16 +85,16 @@
         }
       ],
       "points": [
-        "Bay 150 : tout alif terminale de racine incertaine, convertie de la wāw et tracée en yāʾ, s’incline — exceptés ḥattā, ilā, ʿalā, ladā, zakā.",
+        "Bay 150 : tout alif terminale de racine incertaine, convertie de la wāw et tracée en yāʾ, s’incline, exceptés ḥattā, ilā, ʿalā, ladā, zakā.",
         "L’alif du féminin court avec les dhawāt al-yāʾ ; les dhawāt al-wāw, l’alif du tanwīn et l’alif du duel ne s’inclinent pas.",
-        "Rāʾ kasrée, trois conditions : terminale, kasra flexionnelle, attachée à l’alif — et le waqf n’empêche pas l’imāla.",
+        "Rāʾ kasrée, trois conditions : terminale, kasra flexionnelle, attachée à l’alif, et le waqf n’empêche pas l’imāla.",
         "jār et jabbārīn : les deux conduites se récitent, atténuation préférée ; al-kāfirūn (avec la wāw) : aucune inclinaison."
       ],
       "vocabulaire": [
         {
           "ar": "ذوات الواو",
           "translit": "dhawāt al-wāw",
-          "fr": "les alif dont l’origine attestée est la wāw — elles ne s’inclinent pas"
+          "fr": "les alif dont l’origine attestée est la wāw, elles ne s’inclinent pas"
         },
         {
           "ar": "رسم بالياء",
@@ -114,7 +114,7 @@
         {
           "ar": "جبارين",
           "translit": "jabbārīn",
-          "fr": "lieu de fracture : atténuation tranchée par ad-Dānī ou fatḥ — deux occurrences au muṣḥaf"
+          "fr": "lieu de fracture : atténuation tranchée par ad-Dānī ou fatḥ, deux occurrences au muṣḥaf"
         },
         {
           "ar": "الكافرين",
@@ -126,28 +126,28 @@
     },
     "pdf-mut23h2z-451": {
       "auteur": "IA-3, tour W111 (13/12/2026)",
-      "resume": "Le cas le plus fameux du chapitre : la ṭāʾ de ṭā-hā et les lettres de sa famille (ṣād, Yā-Sīn, rāʾ, hāʾ) reçoivent l’imāla chez Warš. Deux conduites sont rapportées pour la ṭāʾ — l’imāla pleine par la voie d’al-Azraq, l’intermédiaire (bayna bayna) par d’autres transmetteurs — et le poème agréé l’intermédiaire. La leçon dresse aussi l’inventaire des espèces : l’imāla pleine (al-maḥḍ) et l’imāla partielle (at-taqlīl), celle-ci pour la famille de hā-yāʾ et pour la Tawrāt.",
+      "resume": "Le cas le plus fameux du chapitre : la ṭāʾ de ṭā-hā et les lettres de sa famille (ṣād, Yā-Sīn, rāʾ, hāʾ) reçoivent l’imāla chez Warš. Deux conduites sont rapportées pour la ṭāʾ, l’imāla pleine par la voie d’al-Azraq, l’intermédiaire (bayna bayna) par d’autres transmetteurs, et le poème agréé l’intermédiaire. La leçon dresse aussi l’inventaire des espèces : l’imāla pleine (al-maḥḍ) et l’imāla partielle (at-taqlīl), celle-ci pour la famille de hā-yāʾ et pour la Tawrāt.",
       "notes": [
         {
           "cible": "tamhid",
-          "note": "Après les noms de lettres (leçon 449) et les trois sièges généraux (leçon 450), le poème revient au cas le plus fameux du chapitre : les ouvertures de sourates. La leçon fait deux gestes à la fois : régler le dossier de ṭā-hā, où deux conduites se disputent la transmission, et dresser l’inventaire des espèces d’imāla reconnues chez Warš. C’est aussi la première leçon du manuel où la doctrine pose une préférence explicite entre deux conduites rapportées — le poème prend parti, et l’élève doit savoir lequel."
+          "note": "Après les noms de lettres (leçon 449) et les trois sièges généraux (leçon 450), le poème revient au cas le plus fameux du chapitre : les ouvertures de sourates. La leçon fait deux gestes à la fois : régler le dossier de ṭā-hā, où deux conduites se disputent la transmission, et dresser l’inventaire des espèces d’imāla reconnues chez Warš. C’est aussi la première leçon du manuel où la doctrine pose une préférence explicite entre deux conduites rapportées, le poème prend parti, et l’élève doit savoir lequel."
         },
         {
           "cible": "textes",
-          "note": "Trois bays, consignés en lecture conservatrice depuis la copie archive.org du commentaire et tous balisés « lecture OCR non confirmée » : le premier rapporte l’imāla pleine à la voie d’al-Azraq (المحضا) ; le second consigne que des transmetteurs ont rapporté l’intermédiaire pour la ṭāʾ de ṭā-hā — « et cela est plus agréé » (وذاك أرضى) ; le troisième range à l’atténuation (at-taqlīl) la famille de hā-yāʾ et le mot at-Tawrāt. Le verbatim est fragile : le recroisement au commentaire an-Nujūm aṭ-Ṭawāliʿ reste à faire dès réaccessibilité du dépôt."
+          "note": "Trois bays, consignés en lecture conservatrice depuis la copie archive.org du commentaire et tous balisés « lecture OCR non confirmée » : le premier rapporte l’imāla pleine à la voie d’al-Azraq (المحضا) ; le second consigne que des transmetteurs ont rapporté l’intermédiaire pour la ṭāʾ de ṭā-hā, « et cela est plus agréé » (وذاك أرضى) ; le troisième range à l’atténuation (at-taqlīl) la famille de hā-yāʾ et le mot at-Tawrāt. Le verbatim est fragile : le recroisement au commentaire an-Nujūm aṭ-Ṭawāliʿ reste à faire dès réaccessibilité du dépôt."
         },
         {
           "cible": "analyse",
-          "note": "Le dossier de ṭā-hā prolonge la leçon maîtresse du chapitre : transmission n’est pas adoption. Deux conduites sont rapportées pour la ṭāʾ — l’imāla pleine, remontant à la voie d’al-Azraq, et l’intermédiaire (bayna bayna), rapportée par d’autres transmetteurs — et le poème prend parti : il agréé l’intermédiaire pour ṭā-hā. La règle pratique donnée par la leçon : ṭā-hā reste l’exemple nominatif de l’espèce, et l’équilibre Warš/Qālūn se joue sur l’ampleur de l’inclinaison, non sur son principe."
+          "note": "Le dossier de ṭā-hā prolonge la leçon maîtresse du chapitre : transmission n’est pas adoption. Deux conduites sont rapportées pour la ṭāʾ, l’imāla pleine, remontant à la voie d’al-Azraq, et l’intermédiaire (bayna bayna), rapportée par d’autres transmetteurs, et le poème prend parti : il agréé l’intermédiaire pour ṭā-hā. La règle pratique donnée par la leçon : ṭā-hā reste l’exemple nominatif de l’espèce, et l’équilibre Warš/Qālūn se joue sur l’ampleur de l’inclinaison, non sur son principe."
         },
         {
           "cible": "glossaire",
-          "note": "L’inventaire des espèces oppose l’imāla pleine (al-maḥḍ) à l’imāla partielle (at-taqlīl). La seconde s’applique notamment aux mots de la famille de hā-yāʾ et au dossier de la Tawrāt cité par le poème — deux dossiers déjà rencontrés à la leçon 449, où l’atténuation était l’adoption maghrébine pour le ḥār et l’unique voie de Warš pour la Tawrāt."
+          "note": "L’inventaire des espèces oppose l’imāla pleine (al-maḥḍ) à l’imāla partielle (at-taqlīl). La seconde s’applique notamment aux mots de la famille de hā-yāʾ et au dossier de la Tawrāt cité par le poème, deux dossiers déjà rencontrés à la leçon 449, où l’atténuation était l’adoption maghrébine pour le ḥār et l’unique voie de Warš pour la Tawrāt."
         }
       ],
       "points": [
         "Les ouvertures de sourates reçoivent l’imāla chez Warš : la ṭāʾ de ṭā-hā et les lettres de sa famille (ṣād, Yā-Sīn, rāʾ, hāʾ).",
-        "Deux conduites rapportées pour la ṭāʾ de ṭā-hā : l’imāla pleine (voie d’al-Azraq) et l’intermédiaire (bayna bayna) — le poème agréé l’intermédiaire.",
+        "Deux conduites rapportées pour la ṭāʾ de ṭā-hā : l’imāla pleine (voie d’al-Azraq) et l’intermédiaire (bayna bayna), le poème agréé l’intermédiaire.",
         "Deux espèces chez Warš : l’imāla pleine (al-maḥḍ) et l’imāla partielle (at-taqlīl), appliquée à la famille de hā-yāʾ et à la Tawrāt.",
         "L’équilibre Warš/Qālūn se joue sur l’ampleur de l’inclinaison, non sur son principe.",
         "Bays balisés OCR : recroisement au commentaire an-Nujūm aṭ-Ṭawāliʿ restant à faire."
@@ -183,28 +183,28 @@
     },
     "pdf-mut23h2z-452": {
       "auteur": "IA-3, tour W111 (13/12/2026)",
-      "resume": "La limite exacte du geste de Qālūn : alors que Warš incline largement, Qālūn restreint son imāla à des cas nommés, lus de façon pleine (maḥḍ) — le ḥār et les nominatifs du bay d’énumération (ṣabr, nom de Dieu, wailāt) — et lit le reste du chapitre au fatḥ. L’élève ne doit pas confondre « Warš incline » avec « tous les transmetteurs de Nāfiʿ inclinent ».",
+      "resume": "La limite exacte du geste de Qālūn : alors que Warš incline largement, Qālūn restreint son imāla à des cas nommés, lus de façon pleine (maḥḍ), le ḥār et les nominatifs du bay d’énumération (ṣabr, nom de Dieu, wailāt), et lit le reste du chapitre au fatḥ. L’élève ne doit pas confondre « Warš incline » avec « tous les transmetteurs de Nāfiʿ inclinent ».",
       "notes": [
         {
           "cible": "tamhid",
-          "note": "La leçon complète le chapitre en fixant la part de Qālūn. Après l’ampleur de Warš (leçons 449-451), le poème pose la règle opposée : chez Qālūn, l’imāla n’est pas un climat général du chapitre mais une liste — des cas nommés, lus de façon pleine — et tout le reste du chapitre retourne au fatḥ. La valeur d’examen de la leçon tient dans cette asymétrie : même principe, amplitudes différentes."
+          "note": "La leçon complète le chapitre en fixant la part de Qālūn. Après l’ampleur de Warš (leçons 449-451), le poème pose la règle opposée : chez Qālūn, l’imāla n’est pas un climat général du chapitre mais une liste, des cas nommés, lus de façon pleine, et tout le reste du chapitre retourne au fatḥ. La valeur d’examen de la leçon tient dans cette asymétrie : même principe, amplitudes différentes."
         },
         {
           "cible": "textes",
-          "note": "Trois bays, consignés en lecture conservatrice et balisés « lecture OCR non confirmée » : l’ordre de lire tout le chapitre au fatḥ (وَاقْرَأْ جَمِيعَ الْبَابِ بِالْفَتْحِ) ; le siège du ḥār — « le ḥār pour Qālūn : son imāla pleine est rapportée » (هَارٌ لِقَالُونَ فَمَحْضُهَا رُوَى) ; et le bay d’énumération des nominatifs (والصَّبْرُ وَاسْمُ اللَّهِ وَالْوَيْلَاتُ) : ṣabr, nom de Dieu, wailāt. Le verbatim est fragile à l’OCR ; la doctrine nominative se vérifie au commentaire (pp. ~102-103 du sharḥ), recroisement restant à faire."
+          "note": "Trois bays, consignés en lecture conservatrice et balisés « lecture OCR non confirmée » : l’ordre de lire tout le chapitre au fatḥ (وَاقْرَأْ جَمِيعَ الْبَابِ بِالْفَتْحِ) ; le siège du ḥār, « le ḥār pour Qālūn : son imāla pleine est rapportée » (هَارٌ لِقَالُونَ فَمَحْضُهَا رُوَى) ; et le bay d’énumération des nominatifs (والصَّبْرُ وَاسْمُ اللَّهِ وَالْوَيْلَاتُ) : ṣabr, nom de Dieu, wailāt. Le verbatim est fragile à l’OCR ; la doctrine nominative se vérifie au commentaire (pp. ~102-103 du sharḥ), recroisement restant à faire."
         },
         {
           "cible": "analyse",
-          "note": "Le ḥār est le pivot : déjà traité à la leçon 449, où l’imāla pure de Qālūn sur ce mot était l’adoption maghrébine et la lecture « chez nous ». La leçon 452 le replace dans la liste générale : ce que Qālūn incline, il l’incline de façon pleine (maḥḍ) — sans atténuation ni intermédiaire — tandis que tout ce qui n’est pas nommé retourne au fatḥ. La conduite de Qālūn est donc en miroir de celle de Warš : là où Warš couvre le chapitre par l’inclinaison (pleine ou partielle), Qālūn la réserve à un dossier nominatif clos."
+          "note": "Le ḥār est le pivot : déjà traité à la leçon 449, où l’imāla pure de Qālūn sur ce mot était l’adoption maghrébine et la lecture « chez nous ». La leçon 452 le replace dans la liste générale : ce que Qālūn incline, il l’incline de façon pleine (maḥḍ), sans atténuation ni intermédiaire, tandis que tout ce qui n’est pas nommé retourne au fatḥ. La conduite de Qālūn est donc en miroir de celle de Warš : là où Warš couvre le chapitre par l’inclinaison (pleine ou partielle), Qālūn la réserve à un dossier nominatif clos."
         },
         {
           "cible": "glossaire",
-          "note": "La règle de lecture : ne pas confondre « Warš incline » avec « tous les transmetteurs de Nāfiʿ inclinent ». Nāfiʿ a deux transmetteurs ; la voie de Warš incline largement, celle de Qālūn restreint. La leçon canonise cette exacte limite — c’est le contrôle d’examen du chapitre."
+          "note": "La règle de lecture : ne pas confondre « Warš incline » avec « tous les transmetteurs de Nāfiʿ inclinent ». Nāfiʿ a deux transmetteurs ; la voie de Warš incline largement, celle de Qālūn restreint. La leçon canonise cette exacte limite, c’est le contrôle d’examen du chapitre."
         }
       ],
       "points": [
         "Qālūn restreint l’imāla à des cas nommés, lus de façon pleine (maḥḍ) : le ḥār et les nominatifs du bay d’énumération (ṣabr, nom de Dieu, wailāt).",
-        "Tout le reste du chapitre se lit chez Qālūn au fatḥ — d’où l’ordre du premier bay.",
+        "Tout le reste du chapitre se lit chez Qālūn au fatḥ, d’où l’ordre du premier bay.",
         "Ne pas confondre « Warš incline » avec « tous les transmetteurs de Nāfiʿ inclinent » : deux voies, deux amplitudes.",
         "Bays balisés OCR : doctrine nominative à vérifier au commentaire (pp. ~102-103 du sharḥ), recroisement restant à faire."
       ],
@@ -217,7 +217,7 @@
         {
           "ar": "هار",
           "translit": "ḥār",
-          "fr": "le siège de l’imāla pleine de Qālūn — l’adoption maghrébine et la lecture « chez nous » (leçon 449)"
+          "fr": "le siège de l’imāla pleine de Qālūn, l’adoption maghrébine et la lecture « chez nous » (leçon 449)"
         },
         {
           "ar": "الصبر",
@@ -239,30 +239,30 @@
     },
     "pdf-mut23h2z-447": {
       "auteur": "IA-3, tour W132 (15/12/2026)",
-      "resume": "Ouverture du chapitre reine : définitions et espèces de l’ouverture (al-fatḥ) et de l’inclinaison (al-imāla). L’ouverture intense (shadīd) est l’enflement (at-tafkhīm) — interdite en récitation, étrangère à la langue des Arabes ; l’ouverture moyenne est celle des lecteurs qui pratiquent l’ouverture. L’imāla se divise en grande (kubrā — al-baṭḥ, al-iḍjāʿ) et petite (ṣuġrā — bayna bayn, at-taqlīl) ; elles sont « deux parlers arabo-authentiques par lesquels le Coran est descendu » : l’ouverture du parler du Hedjaz, l’inclinaison de celui de Tamīm, Asad et Qays.",
+      "resume": "Ouverture du chapitre reine : définitions et espèces de l’ouverture (al-fatḥ) et de l’inclinaison (al-imāla). L’ouverture intense (shadīd) est l’enflement (at-tafkhīm), interdite en récitation, étrangère à la langue des Arabes ; l’ouverture moyenne est celle des lecteurs qui pratiquent l’ouverture. L’imāla se divise en grande (kubrā, al-baṭḥ, al-iḍjāʿ) et petite (ṣuġrā, bayna bayn, at-taqlīl) ; elles sont « deux parlers arabo-authentiques par lesquels le Coran est descendu » : l’ouverture du parler du Hedjaz, l’inclinaison de celui de Tamīm, Asad et Qays.",
       "notes": [
         {
           "cible": "tamhid",
-          "note": "Le poème ouvre son chapitre reine par les définitions avant les règles  : mesurer avant de classer. La leçon pose trois gestes  : définir l’ouverture et l’inclinaison, séparer les espèces (intense/moyenne ; kubrā/ṣuġrā), et asseoir le statut linguistique — « deux parlers arabo-authentiques par lesquels le Coran est descendu »  . La leçon 6 avait posé l’adoption maghrébine du ḥār à l’imāla pleine   : le fondement la légitime rétroactivement  ."
+          "note": "Le poème ouvre son chapitre reine par les définitions avant les règles  : mesurer avant de classer. La leçon pose trois gestes  : définir l’ouverture et l’inclinaison, séparer les espèces (intense/moyenne ; kubrā/ṣuġrā), et asseoir le statut linguistique, « deux parlers arabo-authentiques par lesquels le Coran est descendu »  . La leçon 6 avait posé l’adoption maghrébine du ḥār à l’imāla pleine   : le fondement la légitime rétroactivement  ."
         },
         {
           "cible": "textes",
-          "note": "Les deux espèces d’imāla  : la grande « rapproche la fatḥa de la kasra et l’alif du yāʾ » — nommée aussi al-baṭḥ (aplatissement) et al-iḍjāʿ (couchage)  ; la petite se situe entre l’ouverture moyenne et la grande »  — « bayna bayn », « at-taqlīl »  . Le nom commun s’explique  : dans les deux espèces « l’alif est incurvé hors de son aplomb phonique et détourné vers le point d’articulation du yāʾ »."
+          "note": "Les deux espèces d’imāla  : la grande « rapproche la fatḥa de la kasra et l’alif du yāʾ », nommée aussi al-baṭḥ (aplatissement) et al-iḍjāʿ (couchage)  ; la petite se situe entre l’ouverture moyenne et la grande », « bayna bayn », « at-taqlīl »  . Le nom commun s’explique  : dans les deux espèces « l’alif est incurvé hors de son aplomb phonique et détourné vers le point d’articulation du yāʾ »."
         },
         {
           "cible": "analyse",
-          "note": "Le statut linguistique tranche la série  : l’ouverture et l’inclinaison sont des paroles arabes, « seuls divergent les doctes » sur la priorité  . L’enflement relève du Hedjaz » , l’inclinaison de Tamīm, Asad et Qays »  . L’interdit de l’ouverture intense s’explique par l’origine  : elle « ne fait pas partie de la langue des Arabes — ne se rencontre que chez les non-Arabes »   — le tafkhīm du fatḥ est un prêt étranger  ."
+          "note": "Le statut linguistique tranche la série  : l’ouverture et l’inclinaison sont des paroles arabes, « seuls divergent les doctes » sur la priorité  . L’enflement relève du Hedjaz » , l’inclinaison de Tamīm, Asad et Qays »  . L’interdit de l’ouverture intense s’explique par l’origine  : elle « ne fait pas partie de la langue des Arabes, ne se rencontre que chez les non-Arabes », le tafkhīm du fatḥ est un prêt étranger  ."
         },
         {
           "cible": "glossaire",
-          "note": "Le lexique du chapitre  : shadīd / mutawassiṭ pour l’ouverture   ; kubrā / ṣuġrā, baṭḥ / iḍjāʿ, bayna bayn / taqlīl pour l’inclinaison  . Un même terme peut couvrir les deux espèces (al-iḍjāʿ)   — le commentateur démarque par le contexte   : apprendre à lire un traité de tajwīd, c’est d’abord maîtriser ses synonymes."
+          "note": "Le lexique du chapitre  : shadīd / mutawassiṭ pour l’ouverture   ; kubrā / ṣuġrā, baṭḥ / iḍjāʿ, bayna bayn / taqlīl pour l’inclinaison  . Un même terme peut couvrir les deux espèces (al-iḍjāʿ), le commentateur démarque par le contexte   : apprendre à lire un traité de tajwīd, c’est d’abord maîtriser ses synonymes."
         }
       ],
       "points": [
-        "Fath intense = tafkhīm — interdit en récitation, parlé des non-Arabes.",
-        "Fath moyenne — celle des lecteurs qui pratiquent l’ouverture.",
+        "Fath intense = tafkhīm, interdit en récitation, parlé des non-Arabes.",
+        "Fath moyenne, celle des lecteurs qui pratiquent l’ouverture.",
         "Imāla kubrā (al-baṭḥ, al-iḍjāʿ) / ṣuġrā (bayna bayn, taqlīl).",
-        "Deux paroles arabes — Hedjaz contre Tamīm, Asad, Qays."
+        "Deux paroles arabes, Hedjaz contre Tamīm, Asad, Qays."
       ],
       "vocabulaire": [
         {
@@ -285,30 +285,30 @@
     },
     "pdf-mut23h2z-448": {
       "auteur": "IA-3, tour W132 (15/12/2026)",
-      "resume": "Principe de Warš sur les alif attachées à la yāʾ (bay 147) : il incline « ce celles qui comportent la rāʾ — dans les verbes comme dans les noms ». Exclues d’emblée : les attachées à la wāw, l’alif du double marqueur et l’alif du duel. Critère du commentateur : la yāʾ au duel ou à l’attachement du passé prouve l’origine (ṣafwān / salwān ; « il a suffi / tu as suffi »). Bay 148 : quatre converties (raʾā, tuḥrā, tattarā, ishtarā) et trois d’appoint du féminin (bušrā, tattarā, an-Naṣārā) ; raʾā reçoit « l’imāla en raison d’une inclinaison voisine » (ad-Dānī, ash-Shāṭibī). Deux lieux de désaccord, dont a-raʾaykum : atténuation (voie d’al-Azraz) ou ouverture.",
+      "resume": "Principe de Warš sur les alif attachées à la yāʾ (bay 147) : il incline « ce celles qui comportent la rāʾ, dans les verbes comme dans les noms ». Exclues d’emblée : les attachées à la wāw, l’alif du double marqueur et l’alif du duel. Critère du commentateur : la yāʾ au duel ou à l’attachement du passé prouve l’origine (ṣafwān / salwān ; « il a suffi / tu as suffi »). Bay 148 : quatre converties (raʾā, tuḥrā, tattarā, ishtarā) et trois d’appoint du féminin (bušrā, tattarā, an-Naṣārā) ; raʾā reçoit « l’imāla en raison d’une inclinaison voisine » (ad-Dānī, ash-Shāṭibī). Deux lieux de désaccord, dont a-raʾaykum : atténuation (voie d’al-Azraz) ou ouverture.",
       "notes": [
         {
           "cible": "tamhid",
-          "note": "La leçon pose le principe avant les listes  : « c e que Warš incline parmi les attachées à la yāʾ — celles qui comportent la rāʾ » (bay 147)  . « Attachées à la yāʾ » vise tout alif terminal appuyé sur une yāʾ — racine ou « lettre d’appoint de féminisation »  . Les exclusions d’emblée (wāw, double marqueur, duel) cadrent le chapitre  ."
+          "note": "La leçon pose le principe avant les listes  : « c e que Warš incline parmi les attachées à la yāʾ, celles qui comportent la rāʾ » (bay 147)  . « Attachées à la yāʾ » vise tout alif terminal appuyé sur une yāʾ, racine ou « lettre d’appoint de féminisation »  . Les exclusions d’emblée (wāw, double marqueur, duel) cadrent le chapitre  ."
         },
         {
           "cible": "textes",
-          "note": "Le bay 148 énumère sept exemples  : « quatre alif converties de la yāʾ (raʾā, tuḥrā, tattarā, ishtarā) — trois lettres d’appoint du féminin (bušrā, tattarā, an-Naṣārā) »  . Pour raʾā, « une troisième cause s’y ajoute : l’imāla en raison d’une inclinaison voisine — mention exprès d’ad-Dānī et d’ash-Shāṭibī »  . L’alif d’appoint s’incline « par ressemblance avec l’alif convertie »   — elle « revient à la yāʾ au duel et à l’adjonction de la tāʾ »."
+          "note": "Le bay 148 énumère sept exemples  : « quatre alif converties de la yāʾ (raʾā, tuḥrā, tattarā, ishtarā), trois lettres d’appoint du féminin (bušrā, tattarā, an-Naṣārā) »  . Pour raʾā, « une troisième cause s’y ajoute : l’imāla en raison d’une inclinaison voisine, mention exprès d’ad-Dānī et d’ash-Shāṭibī »  . L’alif d’appoint s’incline « par ressemblance avec l’alif convertie », elle « revient à la yāʾ au duel et à l’adjonction de la tāʾ »."
         },
         {
           "cible": "analyse",
-          "note": "Le critère de reconnaissance sépare les deux familles  : « si la yāʾ apparaît au duel ou à l’attachement du passé, l’alif vient d’elle ; si la wāw apparaît, il en vient »  . Exemples du commentateur  : ṣafwān / salwān   ; les paires verbales « il a suffi / tu as suffi », « il a échappé / tu as échappé »   — la morphologie tranche l’origine de l’alif, donc le statut  ."
+          "note": "Le critère de reconnaissance sépare les deux familles  : « si la yāʾ apparaît au duel ou à l’attachement du passé, l’alif vient d’elle ; si la wāw apparaît, il en vient »  . Exemples du commentateur  : ṣafwān / salwān   ; les paires verbales « il a suffi / tu as suffi », « il a échappé / tu as échappé », la morphologie tranche l’origine de l’alif, donc le statut  ."
         },
         {
           "cible": "glossaire",
-          "note": "Les deux lieux de désaccord clôturent la leçon  . Premier lieu  : a-raʾaykum — « les deux conduites y sont établies »   : l’atténuation « comme pour tout le chapitre de la rāʾ — voie la plus répandue d’al-Azraz »  , et l’ouverture, « transmise p[ar] »  . Le glossaire du manuel conserve les noms des voies   : apprendre le cas, c’est apprendre qui l’a transmis."
+          "note": "Les deux lieux de désaccord clôturent la leçon  . Premier lieu  : a-raʾaykum, « les deux conduites y sont établies »   : l’atténuation « comme pour tout le chapitre de la rāʾ, voie la plus répandue d’al-Azraz »  , et l’ouverture, « transmise p[ar] »  . Le glossaire du manuel conserve les noms des voies   : apprendre le cas, c’est apprendre qui l’a transmis."
         }
       ],
       "points": [
-        "Warš incline les attachées à la yāʾ qui comportent la rāʾ — bay 147.",
+        "Warš incline les attachées à la yāʾ qui comportent la rāʾ, bay 147.",
         "Exclues : attachées à la wāw, alif du double marqueur, alif du duel.",
         "Bay 148 : quatre converties + trois d’appoint du féminin.",
-        "A-raʾaykum — atténuation (al-Azraz) ou ouverture : deux conduites transmises."
+        "A-raʾaykum, atténuation (al-Azraz) ou ouverture : deux conduites transmises."
       ],
       "vocabulaire": [
         {
@@ -331,7 +331,7 @@
     },
     "pdf-mut23h2z-453": {
       "auteur": "IA-3, tour W132 (15/12/2026)",
-      "resume": "Règle reine du chapitre : la sukūn empêche. Quand la lettre finale du mot est quiescente à l’arrêt, « on ne l’incline pas » : l’imāla « est un geste de jonction », l’arrêt « ferme le geste ». Le poème donne deux justifications — « hamlan ʿalā l-waṣl, wa-iʿlāman ». À la jonction, « la voyelle de la suite se substitue et l’imāla s’exécute »  ; si la lettre quiescente est la tanwīn, « le dossier se complique » — règle exacte balisée en lecture conservatrice.",
+      "resume": "Règle reine du chapitre : la sukūn empêche. Quand la lettre finale du mot est quiescente à l’arrêt, « on ne l’incline pas » : l’imāla « est un geste de jonction », l’arrêt « ferme le geste ». Le poème donne deux justifications, « hamlan ʿalā l-waṣl, wa-iʿlāman ». À la jonction, « la voyelle de la suite se substitue et l’imāla s’exécute »  ; si la lettre quiescente est la tanwīn, « le dossier se complique », règle exacte balisée en lecture conservatrice.",
       "notes": [
         {
           "cible": "tamhid",
@@ -339,22 +339,22 @@
         },
         {
           "cible": "textes",
-          "note": "La règle et ses deux justifications  : « hamlan ʿalā l-waṣl — wa-iʿlāman »  . L’imāla « est un geste de jonction »   ; « l’arrêt ferme le geste »  . À la jonction « la voyelle de la suite se substitue et l’imāla s’exécute »   — à l’arrêt « la sukūn achève le mot »  . La récitation à l’arrêt porte le mot « au waqf, où l’inclinaison cesse d’être exécutée sur la fin »."
+          "note": "La règle et ses deux justifications  : « hamlan ʿalā l-waṣl, wa-iʿlāman »  . L’imāla « est un geste de jonction »   ; « l’arrêt ferme le geste »  . À la jonction « la voyelle de la suite se substitue et l’imāla s’exécute », à l’arrêt « la sukūn achève le mot »  . La récitation à l’arrêt porte le mot « au waqf, où l’inclinaison cesse d’être exécutée sur la fin »."
         },
         {
           "cible": "analyse",
-          "note": "Le cas de la tanwīn complique la règle  : « si la lettre quiescente est la tanwīn — le dossier se complique et la règle exacte reste balisée en lecture conservatrice »  . La réserve de consignation du manuel — recroisement au commentaire al-Nujūm al-Ṭawāliʿ restant à faire — s’applique ici   ; la transition vers le chapitre du rāʾ est annoncée   (« le waqf sur le rāʾ cité par le poème »)."
+          "note": "Le cas de la tanwīn complique la règle  : « si la lettre quiescente est la tanwīn, le dossier se complique et la règle exacte reste balisée en lecture conservatrice »  . La réserve de consignation du manuel, recroisement au commentaire al-Nujūm al-Ṭawāliʿ restant à faire, s’applique ici   ; la transition vers le chapitre du rāʾ est annoncée   (« le waqf sur le rāʾ cité par le poème »)."
         },
         {
           "cible": "glossaire",
-          "note": "Le lexique de la leçon  : waṣl / waqf — jonction et arrêt, les deux conditions de la règle   ; sukūn — la quiescence qui barre   ; tanwīn — la nunation dont le cas reste ouvert  . La terminologie du waqf se déplie pleinement au chapitre de l’arrêt  ."
+          "note": "Le lexique de la leçon  : waṣl / waqf, jonction et arrêt, les deux conditions de la règle   ; sukūn, la quiescence qui barre   ; tanwīn, la nunation dont le cas reste ouvert  . La terminologie du waqf se déplie pleinement au chapitre de l’arrêt  ."
         }
       ],
       "points": [
-        "La sukūn empêche — règle reine du chapitre.",
+        "La sukūn empêche, règle reine du chapitre.",
         "Deux justifications : hamlan ʿalā l-waṣl, wa-iʿlāman.",
-        "Jonction — la voyelle de la suite s’exécute ; arrêt — la sukūn achève.",
-        "La tanwīn — dossier compliqué, lecture conservatrice."
+        "Jonction, la voyelle de la suite s’exécute ; arrêt, la sukūn achève.",
+        "La tanwīn, dossier compliqué, lecture conservatrice."
       ],
       "vocabulaire": [
         {
@@ -372,30 +372,30 @@
     },
     "pdf-mut23h2z-454": {
       "auteur": "IA-3, tour W132 (15/12/2026)",
-      "resume": "Deux mots-tests qui clôturent le chapitre de l’imāla. Dhikrā ad-dār (sourate al-Aʿrāf) : « un dossier propre chez les transmetteurs » — divergence sur l’inclinaison ou le fatḥ du mot « en jonction » ; « sa place unique dans le verset a produit ce dossier ». Le nom apocopé indéterminé (al-maqṣūr al-munawwan) : « à l’arrêt la finale s’assied, à la jonction la règle nominative s’applique »   — application directe de la règle de la leçon 7.",
+      "resume": "Deux mots-tests qui clôturent le chapitre de l’imāla. Dhikrā ad-dār (sourate al-Aʿrāf) : « un dossier propre chez les transmetteurs », divergence sur l’inclinaison ou le fatḥ du mot « en jonction » ; « sa place unique dans le verset a produit ce dossier ». Le nom apocopé indéterminé (al-maqṣūr al-munawwan) : « à l’arrêt la finale s’assied, à la jonction la règle nominative s’applique », application directe de la règle de la leçon 7.",
       "notes": [
         {
           "cible": "tamhid",
-          "note": "La leçon applique la règle reine à deux cas-tests   qui clôturent le chapitre  . Méthode du manuel   : après la règle générale (leçon 7), les cas nominés qui font exception ou dossier    — la récitation s’apprend par les mots remarquables, pas seulement par la règle  ."
+          "note": "La leçon applique la règle reine à deux cas-tests   qui clôturent le chapitre  . Méthode du manuel   : après la règle générale (leçon 7), les cas nominés qui font exception ou dossier, la récitation s’apprend par les mots remarquables, pas seulement par la règle  ."
         },
         {
           "cible": "textes",
-          "note": "Le mot-test dhikrā ad-dār   (al-Aʿrāf)   : « les transmetteurs se partagent sur l’inclinaison ou le fatḥ du mot EN JONCTION »  . « Sa place unique dans le verset a produit un dossier propre chez les transmetteurs »   ; « le verdict nominatif se vérifie au commentaire »   — le poème cite le cas, le commentaire tranche la transmission  ."
+          "note": "Le mot-test dhikrā ad-dār   (al-Aʿrāf)   : « les transmetteurs se partagent sur l’inclinaison ou le fatḥ du mot EN JONCTION »  . « Sa place unique dans le verset a produit un dossier propre chez les transmetteurs »   ; « le verdict nominatif se vérifie au commentaire », le poème cite le cas, le commentaire tranche la transmission  ."
         },
         {
           "cible": "analyse",
-          "note": "Le nom apocopé indéterminé applique la règle de la leçon 7 sans exception   : « à l’arrêt la finale s’assied »  — « à la jonction la règle nominative s’applique »  . La paire dhikrā ad-dār / maqṣūr munawwan montre les deux usages de la règle    : dossier de divergence contre application simple  . Réserve : le bay du poème sur ce dernier point reste balisé en lecture conservatrice."
+          "note": "Le nom apocopé indéterminé applique la règle de la leçon 7 sans exception   : « à l’arrêt la finale s’assied », « à la jonction la règle nominative s’applique »  . La paire dhikrā ad-dār / maqṣūr munawwan montre les deux usages de la règle    : dossier de divergence contre application simple  . Réserve : le bay du poème sur ce dernier point reste balisé en lecture conservatrice."
         },
         {
           "cible": "glossaire",
-          "note": "Le lexique de clôture  : maqṣūr — l’apocopé (fini en alif)   ; munawwan — la nunation portée par la tanwīn   ; dhikrā ad-dār — littéralement « ls rappel de la demeure »  . Ces deux mots-tests reviendront aux activités pratiques (leçon 13)   — le manuel fait tourner ses dossiers en exercices  ."
+          "note": "Le lexique de clôture  : maqṣūr, l’apocopé (fini en alif)   ; munawwan, la nunation portée par la tanwīn   ; dhikrā ad-dār, littéralement « ls rappel de la demeure »  . Ces deux mots-tests reviendront aux activités pratiques (leçon 13), le manuel fait tourner ses dossiers en exercices  ."
         }
       ],
       "points": [
-        "Dhikrā ad-dār — dossier de divergence : inclinaison ou fatḥ en jonction.",
-        "La place unique dans le verset — produit le dossier.",
-        "Al-maqṣūr al-munawwan — application simple de la règle de l’arrêt.",
-        "À l’arrêt la finale s’assied — à la jonction la règle nominative."
+        "Dhikrā ad-dār, dossier de divergence : inclinaison ou fatḥ en jonction.",
+        "La place unique dans le verset, produit le dossier.",
+        "Al-maqṣūr al-munawwan, application simple de la règle de l’arrêt.",
+        "À l’arrêt la finale s’assied, à la jonction la règle nominative."
       ],
       "vocabulaire": [
         {
@@ -413,30 +413,30 @@
     },
     "pdf-mut23h2z-455": {
       "auteur": "IA-3, tour W132 (15/12/2026)",
-      "resume": "Ouverture du chapitre de l’atténuation des rāʾ : chez Warš, tout rāʾ ouvert (fatḥ) se lit mince (tarqīq) ; « le dictionnaire des cas nominés qui font le sel du chapitre — khābīr, baṣīr, al-baṣīr, as-sayr, aṭ-ṭayr et le dossier de Ḥayrāʾ ». Le rāʾ après une kasra durable (lāzima), « comme dans nāẓira, se lit mince — sauf si une lettre d’exaltation (mustaʿlā : ṣād, ḍād, ṭāʾ, ẓāʾ, ġayn, qāf, khāʾ) quiescente s’interpose, auquel cas le rāʾ se lit épais » ; cas nominés : Miṣr, al-ʿajamī, Iram — tous au tafkhīm.",
+      "resume": "Ouverture du chapitre de l’atténuation des rāʾ : chez Warš, tout rāʾ ouvert (fatḥ) se lit mince (tarqīq) ; « le dictionnaire des cas nominés qui font le sel du chapitre, khābīr, baṣīr, al-baṣīr, as-sayr, aṭ-ṭayr et le dossier de Ḥayrāʾ ». Le rāʾ après une kasra durable (lāzima), « comme dans nāẓira, se lit mince, sauf si une lettre d’exaltation (mustaʿlā : ṣād, ḍād, ṭāʾ, ẓāʾ, ġayn, qāf, khāʾ) quiescente s’interpose, auquel cas le rāʾ se lit épais » ; cas nominés : Miṣr, al-ʿajamī, Iram, tous au tafkhīm.",
       "notes": [
         {
           "cible": "tamhid",
-          "note": "Le chapitre des rāʾ s’ouvre par sa règle-maîtresse   : « le rāʾ ouvert est mince »   — l’inversion est assumée   : c’est le tarqīq qui est la règle chez Warš, et l’épaississement qui devient l’exception à commenter » . La leçon 8 clôturait l’imāla   — le poème enchaîne son second grand chapitre par la même méthode »  : règle, puis dictionnaire des cas nominés  ."
+          "note": "Le chapitre des rāʾ s’ouvre par sa règle-maîtresse   : « le rāʾ ouvert est mince », l’inversion est assumée   : c’est le tarqīq qui est la règle chez Warš, et l’épaississement qui devient l’exception à commenter » . La leçon 8 clôturait l’imāla, le poème enchaîne son second grand chapitre par la même méthode »  : règle, puis dictionnaire des cas nominés  ."
         },
         {
           "cible": "textes",
-          "note": "Le dictionnaire nominé est « le sel du chapitre »   : khābīr, baṣīr, al-baṣīr, as-sayr, aṭ-ṭayr et le dossier de Ḥayrāʾ   — « dont les seconds hémistiches restent balisés en lecture conservatrice »  . Ces mots sont les cas que l’élève doit reconnaître en récitation   — la liste fait corps avec la règle, elle n’est pas un illustration  ."
+          "note": "Le dictionnaire nominé est « le sel du chapitre »   : khābīr, baṣīr, al-baṣīr, as-sayr, aṭ-ṭayr et le dossier de Ḥayrāʾ, « dont les seconds hémistiches restent balisés en lecture conservatrice »  . Ces mots sont les cas que l’élève doit reconnaître en récitation, la liste fait corps avec la règle, elle n’est pas un illustration  ."
         },
         {
           "cible": "analyse",
-          "note": "La kasra durable (lāzima) produit le tarqīq « comme dans nāẓira »   — sauf interposition d’une lettre d’exaltation quiescente  , qui retourne le rāʾ au tafkhīm  . Les cas nominés de ce volet  : « Miṣr, l’ethnonyme désignant l’étranger (al-ʿajamī) et Iram — tous lus au tafkhīm »   — la doctrine est « consignée depuis les bays du poème » , les exceptions se vérifient au commentaire (~pp. 106-108)  ."
+          "note": "La kasra durable (lāzima) produit le tarqīq « comme dans nāẓira », sauf interposition d’une lettre d’exaltation quiescente  , qui retourne le rāʾ au tafkhīm  . Les cas nominés de ce volet  : « Miṣr, l’ethnonyme désignant l’étranger (al-ʿajamī) et Iram, tous lus au tafkhīm », la doctrine est « consignée depuis les bays du poème » , les exceptions se vérifient au commentaire (~pp. 106-108)  ."
         },
         {
           "cible": "glossaire",
-          "note": "Le lexique du chapitre   : tarqīq — la minceur du rāʾ   ; lāzima — la kasra durable, par opposition à la passagère qui viendra à la leçon 12   ; mustaʿlā — les sept lettres d’exaltation énumérées  . Le poème forme le dictionnaire et la règle en un même geste    : l’élève mémorise les mots avec le principe."
+          "note": "Le lexique du chapitre   : tarqīq, la minceur du rāʾ   ; lāzima, la kasra durable, par opposition à la passagère qui viendra à la leçon 12   ; mustaʿlā, les sept lettres d’exaltation énumérées  . Le poème forme le dictionnaire et la règle en un même geste    : l’élève mémorise les mots avec le principe."
         }
       ],
       "points": [
-        "Tout rāʾ ouvert se lit mince chez Warš — règle-maîtresse.",
-        "Kasra durable (lāzima) — tarqīq, sauf interposition de mustaʿlā.",
-        "Le dictionnaire nominé — khābīr, baṣīr, as-sayr, aṭ-ṭayr, Ḥayrāʾ.",
-        "Miṣr, al-ʿajamī, Iram — tous lus au tafkhīm."
+        "Tout rāʾ ouvert se lit mince chez Warš, règle-maîtresse.",
+        "Kasra durable (lāzima), tarqīq, sauf interposition de mustaʿlā.",
+        "Le dictionnaire nominé, khābīr, baṣīr, as-sayr, aṭ-ṭayr, Ḥayrāʾ.",
+        "Miṣr, al-ʿajamī, Iram, tous lus au tafkhīm."
       ],
       "vocabulaire": [
         {
@@ -454,30 +454,30 @@
     },
     "pdf-mut23h2z-456": {
       "auteur": "IA-3, tour W132 (15/12/2026)",
-      "resume": "Complément de la leçon 9 : « le pouvoir de la lettre d’exaltation quiescente, qui fait exception au tarqīq après kasra ». Quand un rāʾ mince candidat est « suivi ou précédé d’une lettre d’exaltation quiescente (sākin mustaʿlā), l’exaltation prime — le rāʾ se lit épais »  ; Miṣr en est le cas du bay précédent : « la qāf quiescente qui suit la kasra retourne le rāʾ au tafkhīm » . « un alif séparateur ne brise pas la contiguïté » — dossier du bay « wa-in ḥāla l-alif », hémistiches fragiles à l’OCR ; deux bays du md IA-4 non restitués.",
+      "resume": "Complément de la leçon 9 : « le pouvoir de la lettre d’exaltation quiescente, qui fait exception au tarqīq après kasra ». Quand un rāʾ mince candidat est « suivi ou précédé d’une lettre d’exaltation quiescente (sākin mustaʿlā), l’exaltation prime, le rāʾ se lit épais »  ; Miṣr en est le cas du bay précédent : « la qāf quiescente qui suit la kasra retourne le rāʾ au tafkhīm » . « un alif séparateur ne brise pas la contiguïté », dossier du bay « wa-in ḥāla l-alif », hémistiches fragiles à l’OCR ; deux bays du md IA-4 non restitués.",
       "notes": [
         {
           "cible": "tamhid",
-          "note": "La leçon complète la règle de la leçon 9 par son exception    : le « sākin mustaʿlā » retourne le rāʾ mince au tafkhīm  . Le pédagogique est explicite   : « complément de la leçon précédente »   — la paire règle/exception est la structure des deux leçons  ."
+          "note": "La leçon complète la règle de la leçon 9 par son exception    : le « sākin mustaʿlā » retourne le rāʾ mince au tafkhīm  . Le pédagogique est explicite   : « complément de la leçon précédente », la paire règle/exception est la structure des deux leçons  ."
         },
         {
           "cible": "textes",
-          "note": "Miṣr est « le cas donné au bay précédent »   : « la qāf quiescente qui suit la kasra retourne le rāʾ au tafkhīm »  . Le mot de la sourate al-Qaṣaṣ devient le mot-test du chapitre   — comme dhikrā ad-dār pour l’imāla   : chaque règle reçoit son mot nominé par lequel elle se reconnaît  ."
+          "note": "Miṣr est « le cas donné au bay précédent »   : « la qāf quiescente qui suit la kasra retourne le rāʾ au tafkhīm »  . Le mot de la sourate al-Qaṣaṣ devient le mot-test du chapitre, comme dhikrā ad-dār pour l’imāla   : chaque règle reçoit son mot nominé par lequel elle se reconnaît  ."
         },
         {
           "cible": "analyse",
-          "note": "La portée du critère : la contiguïté  . « un alif séparateur ne brise pas la contiguïté »   — le rāʾ suivi d’un alif isolé avant le mustaʿlā « entre dans la règle selon le bay balisé (« wa-in ḥāla l-alif ») »  . Les hémistiches exacts « restent fragiles à l’OCR »   — la consignation porte la règle « avec réserve »  , jamais au-delà du texte lisible  ."
+          "note": "La portée du critère : la contiguïté  . « un alif séparateur ne brise pas la contiguïté », le rāʾ suivi d’un alif isolé avant le mustaʿlā « entre dans la règle selon le bay balisé (« wa-in ḥāla l-alif ») »  . Les hémistiches exacts « restent fragiles à l’OCR », la consignation porte la règle « avec réserve »  , jamais au-delà du texte lisible  ."
         },
         {
           "cible": "glossaire",
-          "note": "Le lexique de l’exception  : sākin mustaʿlā — la lettre d’exaltation quiescente  , dont la présence prime la kasra »  ; al-alif al-fāṣila — l’alif qui « ne brise pas la contiguïté »  . La réserve   : « deux bays du md IA-4 restent non restitués à l’OCR » — le manuel dit ce qu’il sait et ce qu’il attend  ."
+          "note": "Le lexique de l’exception  : sākin mustaʿlā, la lettre d’exaltation quiescente  , dont la présence prime la kasra »  ; al-alif al-fāṣila, l’alif qui « ne brise pas la contiguïté »  . La réserve   : « deux bays du md IA-4 restent non restitués à l’OCR », le manuel dit ce qu’il sait et ce qu’il attend  ."
         }
       ],
       "points": [
-        "L’exaltation quiescente prime — exception au tarqīq après kasra.",
-        "Miṣr — la qāf quiescente retourne le rāʾ au tafkhīm.",
-        "L’alif séparateur ne brise pas la contiguïté — « wa-in ḥāla l-alif ».",
-        "Deux bays du md IA-4 — non restitués à l’OCR, réserve assumée."
+        "L’exaltation quiescente prime, exception au tarqīq après kasra.",
+        "Miṣr, la qāf quiescente retourne le rāʾ au tafkhīm.",
+        "L’alif séparateur ne brise pas la contiguïté, « wa-in ḥāla l-alif ».",
+        "Deux bays du md IA-4, non restitués à l’OCR, réserve assumée."
       ],
       "vocabulaire": [
         {
@@ -495,29 +495,29 @@
     },
     "pdf-mut23h2z-457": {
       "auteur": "IA-3, tour W132 (15/12/2026)",
-      "resume": "Le rāʾ quiescent en fin de mot : « précédé de kasra, se lit mince — la légèreté de la finale s’impose »  — accord de tous les lecteurs. « la règle se ferme dès qu’un mustaʿlā interne au mot apparaît : épaississement, « sans divergence entre les transmetteurs » — le poème « invite à laisser là le chemin de la divergence ». Le dossier de Bishr (bīshr, site balisé) : le premier rāʾ « entre dans la règle du tarqīq selon la lecture conservatrice consignée »  ; le rang du rāʾ visé se recroise au commentaire (~pp. 110-111).",
+      "resume": "Le rāʾ quiescent en fin de mot : « précédé de kasra, se lit mince, la légèreté de la finale s’impose », accord de tous les lecteurs. « la règle se ferme dès qu’un mustaʿlā interne au mot apparaît : épaississement, « sans divergence entre les transmetteurs », le poème « invite à laisser là le chemin de la divergence ». Le dossier de Bishr (bīshr, site balisé) : le premier rāʾ « entre dans la règle du tarqīq selon la lecture conservatrice consignée »  ; le rang du rāʾ visé se recroise au commentaire (~pp. 110-111).",
       "notes": [
         {
           "cible": "tamhid",
-          "note": "La leçon traite le troisième état du rāʾ »  : le quiescent en fin de mot  . Après le rāʾ ouvert (leçon 9) et le rāʾ après kasra durable avec ses exceptions (leçon 10), le poème descend au cas de l’arrêt naturel du mot   — « la légèreté de la finale s’impose »."
+          "note": "La leçon traite le troisième état du rāʾ »  : le quiescent en fin de mot  . Après le rāʾ ouvert (leçon 9) et le rāʾ après kasra durable avec ses exceptions (leçon 10), le poème descend au cas de l’arrêt naturel du mot, « la légèreté de la finale s’impose »."
         },
         {
           "cible": "textes",
-          "note": "L’accord est total sur la finale   : « Tous les lecteurs s’accordent »   — et « la règle se ferme dès qu’un mustaʿlā interne au mot apparaît : épaississement, sans divergence entre les transmetteurs »  . Le poème « invite à laisser là le chemin de la divergence »   — là où tout le monde s’accorde, le traité cesse de discuter."
+          "note": "L’accord est total sur la finale   : « Tous les lecteurs s’accordent », et « la règle se ferme dès qu’un mustaʿlā interne au mot apparaît : épaississement, sans divergence entre les transmetteurs »  . Le poème « invite à laisser là le chemin de la divergence », là où tout le monde s’accorde, le traité cesse de discuter."
         },
         {
           "cible": "analyse",
-          "note": "Le dossier de Bishr   : le poème « cite le mot nominé de ce volet (bīshr, site balisé) »   ; « le premier rāʾ y entre dans la règle du tarqīq selon la lecture conservatrice consignée »   ; « le libellé exact de l’hémistiche et le rang du rāʾ visé (premier ou second selon le dossier) se recroisent au commentaire »   — la réserve porte sur le mot, pas sur la règle  ."
+          "note": "Le dossier de Bishr   : le poème « cite le mot nominé de ce volet (bīshr, site balisé) »   ; « le premier rāʾ y entre dans la règle du tarqīq selon la lecture conservatrice consignée »   ; « le libellé exact de l’hémistiche et le rang du rāʾ visé (premier ou second selon le dossier) se recroisent au commentaire », la réserve porte sur le mot, pas sur la règle  ."
         },
         {
           "cible": "glossaire",
-          "note": "La doctrine pratique résume le chapitre en deux gestes   : « en fin de mot, la kasra commande la minceur ; l’exaltation interne commande l’épaisseur — l’élève lit les deux règles tour à tour »  . La paire de règles est le premier algorithme complet du livre  ."
+          "note": "La doctrine pratique résume le chapitre en deux gestes   : « en fin de mot, la kasra commande la minceur ; l’exaltation interne commande l’épaisseur, l’élève lit les deux règles tour à tour »  . La paire de règles est le premier algorithme complet du livre  ."
         }
       ],
       "points": [
-        "Rāʾ quiescent final après kasra — mince, accord de tous.",
-        "Mustaʿlā interne — épaississement, sans divergence.",
-        "Bīshr — le premier rāʾ au tarqīq, lecture conservatrice.",
+        "Rāʾ quiescent final après kasra, mince, accord de tous.",
+        "Mustaʿlā interne, épaississement, sans divergence.",
+        "Bīshr, le premier rāʾ au tarqīq, lecture conservatrice.",
         "L’élève lit les deux règles tour à tour."
       ],
       "vocabulaire": [
@@ -531,29 +531,29 @@
     },
     "pdf-mut23h2z-458": {
       "auteur": "IA-3, tour W132 (15/12/2026)",
-      "resume": "Clôture du chapitre des rāʾ : le rāʾ « précédé d’une kasra passagère (ʿāriḍa) ou suivi d’un yāʾ ne s’épaissit pas par simple retard de cause — le critère du retard de la cause reste balisé [segment OCR] » . « le cas de Bishr y est frappé du sceau de l’accord : sa kasra est avérée, tous les transmetteurs la reconnaissent » . À l’arrêt sur le rāʾ : « une exécution bornée (maḥṣūra) » comparée « au dossier de az-Zar »  — la fin du bay non restituée. Ligne maîtresse : « la kasra mincit, l’exaltation épaissit, l’arrêt juge »  ; le dictionnaire nominatif est « la seule clé contre les cas bâtards ».",
+      "resume": "Clôture du chapitre des rāʾ : le rāʾ « précédé d’une kasra passagère (ʿāriḍa) ou suivi d’un yāʾ ne s’épaissit pas par simple retard de cause, le critère du retard de la cause reste balisé [segment OCR] » . « le cas de Bishr y est frappé du sceau de l’accord : sa kasra est avérée, tous les transmetteurs la reconnaissent » . À l’arrêt sur le rāʾ : « une exécution bornée (maḥṣūra) » comparée « au dossier de az-Zar », la fin du bay non restituée. Ligne maîtresse : « la kasra mincit, l’exaltation épaissit, l’arrêt juge »  ; le dictionnaire nominatif est « la seule clé contre les cas bâtards ».",
       "notes": [
         {
           "cible": "tamhid",
-          "note": "La leçon clôt le chapitre par ses bifurcations fines    : kasra passagère (ʿāriḍa)  , yāʾ suivant  , puis le waqf sur le rāʾ  . Le mouvement du poème est descendant   : des grandes règles aux retards de cause, puis à l’arrêt — le chapitre se referme sur sa synthèse  ."
+          "note": "La leçon clôt le chapitre par ses bifurcations fines    : kasra passagère (ʿāriḍa)  , yāʾ suivant  , puis le waqf sur le rāʾ  . Le mouvement du poème est descendant   : des grandes règles aux retards de cause, puis à l’arrêt, le chapitre se referme sur sa synthèse  ."
         },
         {
           "cible": "textes",
-          "note": "Les fines bifurcations   : le rāʾ précédé de kasra passagère « ne s’épaissit pas par simple retard de cause »   — « le critère du retard de la cause reste balisé »  . « le cas de Bishr y est frappé du sceau de l’accord : sa kasra est avérée »   — le dossier ouvert à la leçon 11 se ferme ici par l’unanimité des transmetteurs  ."
+          "note": "Les fines bifurcations   : le rāʾ précédé de kasra passagère « ne s’épaissit pas par simple retard de cause », « le critère du retard de la cause reste balisé »  . « le cas de Bishr y est frappé du sceau de l’accord : sa kasra est avérée », le dossier ouvert à la leçon 11 se ferme ici par l’unanimité des transmetteurs  ."
         },
         {
           "cible": "analyse",
-          "note": "L’arrêt sur le rāʾ   : « la règle se referme sur une exécution bornée (maḥṣūra) que le poème compare au dossier de az-Zar »   — « le libellé exact de la fin du bay reste non restitué à l’OCR »  . La comparaison az-Zar / maḥṣūra porte la logique du waqf appliquée au rāʾ   — la doctrine d’école est consignée depuis le poème, le détail au commentaire  ."
+          "note": "L’arrêt sur le rāʾ   : « la règle se referme sur une exécution bornée (maḥṣūra) que le poème compare au dossier de az-Zar », « le libellé exact de la fin du bay reste non restitué à l’OCR »  . La comparaison az-Zar / maḥṣūra porte la logique du waqf appliquée au rāʾ, la doctrine d’école est consignée depuis le poème, le détail au commentaire  ."
         },
         {
           "cible": "glossaire",
-          "note": "La synthèse du chapitre tient en une ligne   : « la kasra mincit, l’exaltation épaissit, l’arrêt juge »   — et « le dictionnaire nominatif (khābīr, baṣīr, Miṣr, Bīshr…) est la seule clé contre les cas bâtards »  . La leçon enseigne à résumer un chapitre avant de le quitter    : la ligne maîtresse precede le chapitre des lām  ."
+          "note": "La synthèse du chapitre tient en une ligne   : « la kasra mincit, l’exaltation épaissit, l’arrêt juge », et « le dictionnaire nominatif (khābīr, baṣīr, Miṣr, Bīshr…) est la seule clé contre les cas bâtards »  . La leçon enseigne à résumer un chapitre avant de le quitter    : la ligne maîtresse precede le chapitre des lām  ."
         }
       ],
       "points": [
-        "Kasra passagère (ʿāriḍa) — pas d’épaississement par retard de cause.",
-        "Bishr — kasra avérée, sceau de l’accord de tous les transmetteurs.",
-        "L’arrêt sur le rāʾ — exécution bornée (maḥṣūra), dossier de az-Zar.",
+        "Kasra passagère (ʿāriḍa), pas d’épaississement par retard de cause.",
+        "Bishr, kasra avérée, sceau de l’accord de tous les transmetteurs.",
+        "L’arrêt sur le rāʾ, exécution bornée (maḥṣūra), dossier de az-Zar.",
         "La kasra mincit, l’exaltation épaissit, l’arrêt juge."
       ],
       "vocabulaire": [
@@ -572,30 +572,30 @@
     },
     "pdf-mut23h2z-460": {
       "auteur": "IA-3, tour W132 (15/12/2026)",
-      "resume": "Ouverture du chapitre des lām : « le lām de lafẓ al-jalāla est épais après ḍamma et fatḥa, mince après kasra — même doctrine que dans les autres lectures, règle transmise universellement et sans dispute ». L’empâtement « ne procède pas d’une induction phonétique spontanée : il est un verdict consigné, lettre par lettre ». Le dossier disputé : la lām qui suit une voyellée chez Warš — cas nominés (ṭal, faṣl) ; « le lām, lettre liquide, est par défaut mince ; l’épaisseur est l’exception que la transmission a posée ». Réserve : le second bay fragile à l’OCR.",
+      "resume": "Ouverture du chapitre des lām : « le lām de lafẓ al-jalāla est épais après ḍamma et fatḥa, mince après kasra, même doctrine que dans les autres lectures, règle transmise universellement et sans dispute ». L’empâtement « ne procède pas d’une induction phonétique spontanée : il est un verdict consigné, lettre par lettre ». Le dossier disputé : la lām qui suit une voyellée chez Warš, cas nominés (ṭal, faṣl) ; « le lām, lettre liquide, est par défaut mince ; l’épaisseur est l’exception que la transmission a posée ». Réserve : le second bay fragile à l’OCR.",
       "notes": [
         {
           "cible": "tamhid",
-          "note": "Après le chapitre des rāʾ, le poème ouvre celui des lām   — même méthode    : une règle incontestée d’abord, puis le dossier disputé  . « même doctrine que dans les autres lectures »    : l’accord universel est signalé pour distinguer ce qui suit, où la divergence revient  ."
+          "note": "Après le chapitre des rāʾ, le poème ouvre celui des lām, même méthode    : une règle incontestée d’abord, puis le dossier disputé  . « même doctrine que dans les autres lectures »    : l’accord universel est signalé pour distinguer ce qui suit, où la divergence revient  ."
         },
         {
           "cible": "textes",
-          "note": "La règle de lafẓ al-jalāla   : épais après ḍamma et fatḥa, mince après kasra  . La leçon précise la nature du geste   : « l’empâtement ne procède pas d’une induction phonétique spontanée : il est un verdict consigné, lettre par lettre »   — la transmission commande, la phonétique ne suffit pas  ."
+          "note": "La règle de lafẓ al-jalāla   : épais après ḍamma et fatḥa, mince après kasra  . La leçon précise la nature du geste   : « l’empâtement ne procède pas d’une induction phonétique spontanée : il est un verdict consigné, lettre par lettre », la transmission commande, la phonétique ne suffit pas  ."
         },
         {
           "cible": "analyse",
-          "note": "Le dossier disputé   : la lām qui suit une voyellée chez Warš « entre ou non dans l’empâtement selon la suite du mot »   — cas nominés du poème « (ṭal, faṣl)  où le débat traverse les transmetteurs »  . La doctrine d’école renverse l’intuition »  : « le lām, lettre liquide, est par défaut mince ; l’épaisseur est l’exception que la transmission a posée »."
+          "note": "Le dossier disputé   : la lām qui suit une voyellée chez Warš « entre ou non dans l’empâtement selon la suite du mot », cas nominés du poème « (ṭal, faṣl)  où le débat traverse les transmetteurs »  . La doctrine d’école renverse l’intuition »  : « le lām, lettre liquide, est par défaut mince ; l’épaisseur est l’exception que la transmission a posée »."
         },
         {
           "cible": "glossaire",
-          "note": "Le lexique du chapitre  : lafẓ al-jalāla — le nom de majesté, siège de la règle incontestée   ; la voyellée — la ḍamma et la fatḥa qui commandent l’empâtement  . La réserve du second bay (« fragile à l’OCR, recroisement au commentaire à faire »)   porte le dossier, pas la règle de base  ."
+          "note": "Le lexique du chapitre  : lafẓ al-jalāla, le nom de majesté, siège de la règle incontestée   ; la voyellée, la ḍamma et la fatḥa qui commandent l’empâtement  . La réserve du second bay (« fragile à l’OCR, recroisement au commentaire à faire »)   porte le dossier, pas la règle de base  ."
         }
       ],
       "points": [
-        "Lafẓ al-jalāla — épais après ḍamma et fatḥa, mince après kasra.",
-        "Verdict consigné lettre par lettre — non une induction phonétique.",
-        "Le dossier disputé — la lām après voyellée chez Warš (ṭal, faṣl).",
-        "Lettre liquide par défaut mince — l’épaisseur est l’exception."
+        "Lafẓ al-jalāla, épais après ḍamma et fatḥa, mince après kasra.",
+        "Verdict consigné lettre par lettre, non une induction phonétique.",
+        "Le dossier disputé, la lām après voyellée chez Warš (ṭal, faṣl).",
+        "Lettre liquide par défaut mince, l’épaisseur est l’exception."
       ],
       "vocabulaire": [
         {
@@ -613,15 +613,15 @@
     },
     "pdf-mut23h2z-461": {
       "auteur": "IA-3, tour W132 (15/12/2026)",
-      "resume": "Le revers de la règle : l’atténuation et ses sites. « Dans les têtes de versets (ruʾūs al-āy), prends le tarqīq — la position finale sécurise la lecture mince là où le doute planerait »  — doctrine « donnée comme lecture d’école, ferme ». Le lām quiescent des structures nominées (second bay balisé) rejoint le même verdict ; doctrine générale : « le lām est lettre légère par nature ; son épaisseur ne lui vient que là où une règle explicite l’a imposée (leçon 14) ». Réserve : le second bay « perdu à l’OCR ».",
+      "resume": "Le revers de la règle : l’atténuation et ses sites. « Dans les têtes de versets (ruʾūs al-āy), prends le tarqīq, la position finale sécurise la lecture mince là où le doute planerait », doctrine « donnée comme lecture d’école, ferme ». Le lām quiescent des structures nominées (second bay balisé) rejoint le même verdict ; doctrine générale : « le lām est lettre légère par nature ; son épaisseur ne lui vient que là où une règle explicite l’a imposée (leçon 14) ». Réserve : le second bay « perdu à l’OCR ».",
       "notes": [
         {
           "cible": "tamhid",
-          "note": "La leçon traite le revers de la règle de la leçon 14   : après l’empâtement, ses exceptions  . La structure des deux leçons miroir    : règle incontestée puis dossier disputé (14), tarqīq d’école puis doctrine générale   (15) — le poème équilibre ses chapitres  ."
+          "note": "La leçon traite le revers de la règle de la leçon 14   : après l’empâtement, ses exceptions  . La structure des deux leçons miroir    : règle incontestée puis dossier disputé (14), tarqīq d’école puis doctrine générale   (15), le poème équilibre ses chapitres  ."
         },
         {
           "cible": "textes",
-          "note": "Le théorème des têtes de verset  : « dans les têtes de versets (ruʾūs al-āy), prends le tarqīq »   — « la position finale sécurise la lecture mince là où le doute planerait »  . La justification est opératoire   : la position tranche là où la règle hésiterait — « la doctrine est donnée comme lecture d’école, ferme »."
+          "note": "Le théorème des têtes de verset  : « dans les têtes de versets (ruʾūs al-āy), prends le tarqīq », « la position finale sécurise la lecture mince là où le doute planerait »  . La justification est opératoire   : la position tranche là où la règle hésiterait, « la doctrine est donnée comme lecture d’école, ferme »."
         },
         {
           "cible": "analyse",
@@ -629,14 +629,14 @@
         },
         {
           "cible": "glossaire",
-          "note": "Les réserves du volet   : le second bay « perdu à l’OCR, verbatim à lever au commentaire »   — le lām quiescent des structures nominées « rejoint le même verdict »  , mais son site exact reste balisé  . La leçon ferme le chapitre des lām et prépare l’arrêt  ."
+          "note": "Les réserves du volet   : le second bay « perdu à l’OCR, verbatim à lever au commentaire », le lām quiescent des structures nominées « rejoint le même verdict »  , mais son site exact reste balisé  . La leçon ferme le chapitre des lām et prépare l’arrêt  ."
         }
       ],
       "points": [
-        "Têtes de versets (ruʾūs al-āy) — prends le tarqīq.",
-        "La position finale — sécurise là où le doute planerait.",
-        "Le lām — lettre légère par nature, l’épaisseur est explicite.",
-        "Second bay perdu à l’OCR — réserve assumée."
+        "Têtes de versets (ruʾūs al-āy), prends le tarqīq.",
+        "La position finale, sécurise là où le doute planerait.",
+        "Le lām, lettre légère par nature, l’épaisseur est explicite.",
+        "Second bay perdu à l’OCR, réserve assumée."
       ],
       "vocabulaire": [
         {
@@ -649,30 +649,30 @@
     },
     "pdf-mut23h2z-462": {
       "auteur": "IA-3, tour W132 (15/12/2026)",
-      "resume": "Ouverture du chapitre de l’arrêt : « L’arrêt (al-waqf) est l’interruption de la récitation au moins un temps, avec reprise de souffle — pendant lequel la finale du mot s’assied selon les règles du chapitre ». « le waqf ferme la voyelle finale et la reprise (al-ibtidāʾ) ouvre la suite ». Trois espèces chez Warš : « l’iskān (la sukūn franche, l’origine), le rawm (la voyelle murmurée à demi) et l’ishmām (l’inflexion des lèvres sans voix) »  ; « le rawm et l’ishmām se produisent dans le rafʿ et le jarr — et n’ont pas lieu au naṣb, où la fatḥa n’admet pas de récupération ».",
+      "resume": "Ouverture du chapitre de l’arrêt : « L’arrêt (al-waqf) est l’interruption de la récitation au moins un temps, avec reprise de souffle, pendant lequel la finale du mot s’assied selon les règles du chapitre ». « le waqf ferme la voyelle finale et la reprise (al-ibtidāʾ) ouvre la suite ». Trois espèces chez Warš : « l’iskān (la sukūn franche, l’origine), le rawm (la voyelle murmurée à demi) et l’ishmām (l’inflexion des lèvres sans voix) »  ; « le rawm et l’ishmām se produisent dans le rafʿ et le jarr, et n’ont pas lieu au naṣb, où la fatḥa n’admet pas de récupération ».",
       "notes": [
         {
           "cible": "tamhid",
-          "note": "Troisième grand chapitre du volume   : l’arrêt  . Après imāla et rāʾ/lām, le poème traite le geste qui « distingue la lecture d’office de la récitation continue »  . La leçon donne la définition « et annonce les espèces »   — le plan des trois leçons suivantes est annoncé dès l’ouverture  ."
+          "note": "Troisième grand chapitre du volume   : l’arrêt  . Après imāla et rāʾ/lām, le poème traite le geste qui « distingue la lecture d’office de la récitation continue »  . La leçon donne la définition « et annonce les espèces », le plan des trois leçons suivantes est annoncé dès l’ouverture  ."
         },
         {
           "cible": "textes",
-          "note": "La définition porte trois éléments  : l’interruption « au moins un temps », « la reprise de souffle », et la finale qui « s’assied selon les règles du chapitre »  . La paire waqf/ibtidāʾ encadre l’opération »  : « le waqf ferme la voyelle finale et la reprise (al-ibtidāʾ) ouvre la suite » — arrêter et reprendre sont un seul apprentissage  ."
+          "note": "La définition porte trois éléments  : l’interruption « au moins un temps », « la reprise de souffle », et la finale qui « s’assied selon les règles du chapitre »  . La paire waqf/ibtidāʾ encadre l’opération »  : « le waqf ferme la voyelle finale et la reprise (al-ibtidāʾ) ouvre la suite », arrêter et reprendre sont un seul apprentissage  ."
         },
         {
           "cible": "analyse",
-          "note": "Les trois espèces et leur domaine  : iskān, rawm, ishmām  . « le poème fixe le domaine »   : rawm et ishmām « se produisent dans le rafʿ et le jarr — où la voyelle disparue se récupère par geste — et n’ont pas lieu au naṣb, où la fatḥa n’admet pas de récupération »  . La logique phonétique gouverne le domaine   : on ne récupère que ce qui peut l’être » ."
+          "note": "Les trois espèces et leur domaine  : iskān, rawm, ishmām  . « le poème fixe le domaine »   : rawm et ishmām « se produisent dans le rafʿ et le jarr, où la voyelle disparue se récupère par geste, et n’ont pas lieu au naṣb, où la fatḥa n’admet pas de récupération »  . La logique phonétique gouverne le domaine   : on ne récupère que ce qui peut l’être » ."
         },
         {
           "cible": "glossaire",
-          "note": "Le lexique de l’arrêt  : iskān — la sukūn franche, « l’origine »   ; rawm — la murmurée à demi   ; ishmām — l’inflexion des lèvres   ; rafʿ, jarr, naṣb — les trois voyelles qui fixent le domaine  . Les trois leçons suivantes « traitent chaque espèce en » détail  ."
+          "note": "Le lexique de l’arrêt  : iskān, la sukūn franche, « l’origine »   ; rawm, la murmurée à demi   ; ishmām, l’inflexion des lèvres   ; rafʿ, jarr, naṣb, les trois voyelles qui fixent le domaine  . Les trois leçons suivantes « traitent chaque espèce en » détail  ."
         }
       ],
       "points": [
-        "Waqf — interruption au moins un temps, avec reprise de souffle.",
-        "Le waqf ferme, l’ibtidāʾ ouvre — une seule opération.",
-        "Trois espèces — iskān (l’origine), rawm, ishmām.",
-        "Rawm et ishmām — dans le rafʿ et le jarr, jamais au naṣb."
+        "Waqf, interruption au moins un temps, avec reprise de souffle.",
+        "Le waqf ferme, l’ibtidāʾ ouvre, une seule opération.",
+        "Trois espèces, iskān (l’origine), rawm, ishmām.",
+        "Rawm et ishmām, dans le rafʿ et le jarr, jamais au naṣb."
       ],
       "vocabulaire": [
         {
@@ -695,36 +695,36 @@
     },
     "pdf-mut23h2z-463": {
       "auteur": "IA-3, tour W132 (15/12/2026)",
-      "resume": "Première espèce traitée : l’ishmām — « la fermeture des deux lèvres sans voix qui annonce la voyelle perdue : une inflexion mitigée de la finale, entre la voyelle pleine et la sukūn complète ». La définition du poème « (iṭbāq min ghayri ṣawt) porte les deux faces du geste : l’arrondissement des lèvres et l’absence de son ». Domaine : le rafʿ et le jarr — « sa portée exclut le naṣb (pas d’ishmām pour la fatḥa chez les lecteurs) ». Doctrine : « Warš conserve l’ishmām là où il a été transmis de la voie du maître ; l’arrêt à la sukūn franche reste l’opération standard ». Réserve : premier bay fragile (deux leçons du md IA-4 se superposaient).",
+      "resume": "Première espèce traitée : l’ishmām, « la fermeture des deux lèvres sans voix qui annonce la voyelle perdue : une inflexion mitigée de la finale, entre la voyelle pleine et la sukūn complète ». La définition du poème « (iṭbāq min ghayri ṣawt) porte les deux faces du geste : l’arrondissement des lèvres et l’absence de son ». Domaine : le rafʿ et le jarr, « sa portée exclut le naṣb (pas d’ishmām pour la fatḥa chez les lecteurs) ». Doctrine : « Warš conserve l’ishmām là où il a été transmis de la voie du maître ; l’arrêt à la sukūn franche reste l’opération standard ». Réserve : premier bay fragile (deux leçons du md IA-4 se superposaient).",
       "notes": [
         {
           "cible": "tamhid",
-          "note": "Le poème traite l’ishmām avant le rawm — l’ordre des espèces n’est pas celui de leur liste  »  : le manuel suit une progression pédagogique propre » . La définition vient en tête  , comme pour le waqf lui-même   — chaque espèce reçoit sa définition, son domaine et ses limites  ."
+          "note": "Le poème traite l’ishmām avant le rawm, l’ordre des espèces n’est pas celui de leur liste  »  : le manuel suit une progression pédagogique propre » . La définition vient en tête  , comme pour le waqf lui-même, chaque espèce reçoit sa définition, son domaine et ses limites  ."
         },
         {
           "cible": "textes",
-          "note": "La définition du poème   : « (iṭbāq min ghayri ṣawt) porte les deux faces du geste : l’arrondissement des lèvres et l’absence de son »  . L’ishmām est « une inflexion mitigée de la finale — entre la voyelle pleine et la sukūn complète »   — un tiers état entre les deux  ."
+          "note": "La définition du poème   : « (iṭbāq min ghayri ṣawt) porte les deux faces du geste : l’arrondissement des lèvres et l’absence de son »  . L’ishmām est « une inflexion mitigée de la finale, entre la voyelle pleine et la sukūn complète », un tiers état entre les deux  ."
         },
         {
           "cible": "analyse",
-          "note": "Le domaine et la doctrine   : « le rafʿ et le jarr — là où la ḍamma ou la kasra disparue se récupère par le geste des lèvres »   ; « sa portée exclut le naṣb — pas d’ishmām pour la fatḥa chez les lecteurs »  . « Warš conserve l’ishmām là où il a été transmis de la voie du maître ; l’arrêt à la sukūn franche reste l’opération standard »   — la conservation suit la transmission, pas la systématique  ."
+          "note": "Le domaine et la doctrine   : « le rafʿ et le jarr, là où la ḍamma ou la kasra disparue se récupère par le geste des lèvres »   ; « sa portée exclut le naṣb, pas d’ishmām pour la fatḥa chez les lecteurs »  . « Warš conserve l’ishmām là où il a été transmis de la voie du maître ; l’arrêt à la sukūn franche reste l’opération standard », la conservation suit la transmission, pas la systématique  ."
         },
         {
           "cible": "glossaire",
-          "note": "La réserve de consignation est ici précise   : « le premier bay est fragile à l’OCR (deux leçons du md IA-4 se superposaient ici ; la consignation est réattribuée aux titres du livre) »  . Le vocabulaire   : iṭbāq — l’arrondissement   ; ishmām — le nom du geste »  ."
+          "note": "La réserve de consignation est ici précise   : « le premier bay est fragile à l’OCR (deux leçons du md IA-4 se superposaient ici ; la consignation est réattribuée aux titres du livre) »  . Le vocabulaire   : iṭbāq, l’arrondissement   ; ishmām, le nom du geste »  ."
         }
       ],
       "points": [
-        "Ishmām — fermeture des lèvres sans voix, voyelle perdue annoncée.",
-        "Iṭbāq min ghayri ṣawt — deux faces : arrondissement, absence de son.",
-        "Domaine — rafʿ et jarr ; exclut le naṣb.",
-        "Warš conserve l’ishmām transmis — la sukūn franche reste standard."
+        "Ishmām, fermeture des lèvres sans voix, voyelle perdue annoncée.",
+        "Iṭbāq min ghayri ṣawt, deux faces : arrondissement, absence de son.",
+        "Domaine, rafʿ et jarr ; exclut le naṣb.",
+        "Warš conserve l’ishmām transmis, la sukūn franche reste standard."
       ],
       "vocabulaire": [
         {
           "ar": "الاشمام",
           "translit": "al-ishmām",
-          "fr": "l’inflexion mitigée des lèvres — première espèce traitée"
+          "fr": "l’inflexion mitigée des lèvres, première espèce traitée"
         },
         {
           "ar": "الطبق",
@@ -736,30 +736,30 @@
     },
     "pdf-mut23h2z-464": {
       "auteur": "IA-3, tour W132 (15/12/2026)",
-      "resume": "Rawm, iskān et arrêt sur le hāʾ. « le rawm voit la voyelle morte à moitié prononcée — sans que le son disparaisse complètement — dans le ḍamm et le kasr » ; « la fatḥa n’admet pas de rawm (légèreté et dissimulation) »  et « l’ishmām le double par le geste des lèvres ». « le rawm est l’intermédiaire parfait entre voyelle pleine et sukūn » ; « l’iskān est l’arrêt sans mélange — exécution complète ». Le hāʾ « se lit à l’arrêt selon la voyelle de sa suite »  ; « la loi fatale du poème : aucun hāʾ ne se change en tāʾ à l’arrêt chez celui qui suit la voie reçue ».",
+      "resume": "Rawm, iskān et arrêt sur le hāʾ. « le rawm voit la voyelle morte à moitié prononcée, sans que le son disparaisse complètement, dans le ḍamm et le kasr » ; « la fatḥa n’admet pas de rawm (légèreté et dissimulation) »  et « l’ishmām le double par le geste des lèvres ». « le rawm est l’intermédiaire parfait entre voyelle pleine et sukūn » ; « l’iskān est l’arrêt sans mélange, exécution complète ». Le hāʾ « se lit à l’arrêt selon la voyelle de sa suite »  ; « la loi fatale du poème : aucun hāʾ ne se change en tāʾ à l’arrêt chez celui qui suit la voie reçue ».",
       "notes": [
         {
           "cible": "tamhid",
-          "note": "La leçon traite le rawm et l’iskān puis clôt sur le hāʾ   — la seconde espèce avant la troisième  . « les trois visages de l’arrêt se répartissent selon le site du mot »   : la leçon enseigne la répartition des gestes par site, pas par goût  . Le titre porte la graphie du muṣḥaf   — la doctrine s’y ancre » ."
+          "note": "La leçon traite le rawm et l’iskān puis clôt sur le hāʾ, la seconde espèce avant la troisième  . « les trois visages de l’arrêt se répartissent selon le site du mot »   : la leçon enseigne la répartition des gestes par site, pas par goût  . Le titre porte la graphie du muṣḥaf, la doctrine s’y ancre » ."
         },
         {
           "cible": "textes",
-          "note": "Le rawm défini   : « la voyelle morte à moitié prononcée — sans que le son disparaisse complètement » dans le ḍamm et le kasr  . « la fatḥa n’admet pas de rawm (légèreté et dissimulation) »   — « l’ishmām le double par le geste des lèvres »  . La hiérarchie des trois   : rawm « intermédiaire parfait entre voyelle pleine et sukūn » , iskān « arrêt sans mélange — exécution complète »."
+          "note": "Le rawm défini   : « la voyelle morte à moitié prononcée, sans que le son disparaisse complètement » dans le ḍamm et le kasr  . « la fatḥa n’admet pas de rawm (légèreté et dissimulation) », « l’ishmām le double par le geste des lèvres »  . La hiérarchie des trois   : rawm « intermédiaire parfait entre voyelle pleine et sukūn » , iskān « arrêt sans mélange, exécution complète »."
         },
         {
           "cible": "analyse",
-          "note": "L’arrêt sur le hāʾ   : il « se lit à l’arrêt selon la voyelle de sa suite »  . « quand il est hāʾ de féminin ou hāʾ d’état, la règle prend ses voies de recouvrement (ḍamma, kasra, ou les deux selon la graphie du muṣḥaf — d’où le titre) »  . La « loi fatale »   clôt   : « aucun hāʾ ne se change en tāʾ à l’arrêt chez celui qui suit la voie reçue » — la graphie tranche, jamais la conjugaison  ."
+          "note": "L’arrêt sur le hāʾ   : il « se lit à l’arrêt selon la voyelle de sa suite »  . « quand il est hāʾ de féminin ou hāʾ d’état, la règle prend ses voies de recouvrement (ḍamma, kasra, ou les deux selon la graphie du muṣḥaf, d’où le titre) »  . La « loi fatale »   clôt   : « aucun hāʾ ne se change en tāʾ à l’arrêt chez celui qui suit la voie reçue », la graphie tranche, jamais la conjugaison  ."
         },
         {
           "cible": "glossaire",
-          "note": "Le lexique de la leçon  : rawm — la voyelle murmurée, exécutée à l’arrêt   ; iskān — la sukūn franche   ; ḍamm et kasr — les deux seuls sièges du rawm  . La réserve finale du manuel   — recroisement au commentaire resté à faire — porte le détail du hāʾ, pas la triple hiérarchie  ."
+          "note": "Le lexique de la leçon  : rawm, la voyelle murmurée, exécutée à l’arrêt   ; iskān, la sukūn franche   ; ḍamm et kasr, les deux seuls sièges du rawm  . La réserve finale du manuel, recroisement au commentaire resté à faire, porte le détail du hāʾ, pas la triple hiérarchie  ."
         }
       ],
       "points": [
-        "Rawm — voyelle morte à moitié prononcée, dans le ḍamm et le kasr.",
-        "La fatḥa n’admet pas de rawm — l’ishmām la double des lèvres.",
-        "Rawm intermédiaire parfait ; iskān — exécution complète.",
-        "Hāʾ — se lit selon la voyelle de sa suite ; jamais changé en tāʾ à l’arrêt."
+        "Rawm, voyelle morte à moitié prononcée, dans le ḍamm et le kasr.",
+        "La fatḥa n’admet pas de rawm, l’ishmām la double des lèvres.",
+        "Rawm intermédiaire parfait ; iskān, exécution complète.",
+        "Hāʾ, se lit selon la voyelle de sa suite ; jamais changé en tāʾ à l’arrêt."
       ],
       "vocabulaire": [
         {
@@ -777,30 +777,30 @@
     },
     "pdf-mut23h2z-465": {
       "auteur": "IA-3, tour W132 (15/12/2026)",
-      "resume": "Ouverture du chapitre des yāʾ par la yāʾ de liaison (yāʾ al-iḍāfa, « le ya du locuteur »). Règle de répartition : « Qālūn assourdit certains ya du pronom selon une liste nominée — c’est le munkhaf chez lui — là où Warš les fait vivre (le choix de la subsistance du ya selon le site) ». Cas nominés du poème : « le ya de awziʿ-nī, celui de maḥyāya, puis le dossier li-yuʾminū bī ». Doctrine : « le ya de locuteur est le cas le plus disputé du chapitre — la dispute n’est jamais gratuite : chaque transmetteur marque son territoire par la présence ou l’absence du ya à la jonction, et l’arrêt clôt tout » .",
+      "resume": "Ouverture du chapitre des yāʾ par la yāʾ de liaison (yāʾ al-iḍāfa, « le ya du locuteur »). Règle de répartition : « Qālūn assourdit certains ya du pronom selon une liste nominée, c’est le munkhaf chez lui, là où Warš les fait vivre (le choix de la subsistance du ya selon le site) ». Cas nominés du poème : « le ya de awziʿ-nī, celui de maḥyāya, puis le dossier li-yuʾminū bī ». Doctrine : « le ya de locuteur est le cas le plus disputé du chapitre, la dispute n’est jamais gratuite : chaque transmetteur marque son territoire par la présence ou l’absence du ya à la jonction, et l’arrêt clôt tout » .",
       "notes": [
         {
           "cible": "tamhid",
-          "note": "Nouveau chapitre   : les yāʾ  . La première porte est la yāʾ de liaison   — le « ya relatif (yāʾ al-iḍāfa, le ya du locuteur) »  . La règle est une répartition entre transmetteurs  , pas une règle phonétique uniforme   — la méthode du poème se déplace de la règle au territoire  ."
+          "note": "Nouveau chapitre   : les yāʾ  . La première porte est la yāʾ de liaison, le « ya relatif (yāʾ al-iḍāfa, le ya du locuteur) »  . La règle est une répartition entre transmetteurs  , pas une règle phonétique uniforme, la méthode du poème se déplace de la règle au territoire  ."
         },
         {
           "cible": "textes",
-          "note": "La répartition nominée   : « Qālūn assourdit certains ya du pronom selon une liste nominée — c’est le munkhaf chez lui »   — « là où Warš les fait vivre (le choix de la subsistance du ya selon le site) »  . Le munkhaf n’est pas une absence   : c’est un traitement assourdi, propre à Qālūn  ."
+          "note": "La répartition nominée   : « Qālūn assourdit certains ya du pronom selon une liste nominée, c’est le munkhaf chez lui », « là où Warš les fait vivre (le choix de la subsistance du ya selon le site) »  . Le munkhaf n’est pas une absence   : c’est un traitement assourdi, propre à Qālūn  ."
         },
         {
           "cible": "analyse",
-          "note": "Les cas nominés donnent la liste de travail   : « le ya de awziʿ-nī, celui de maḥyāya, puis le dossier li-yuʾminū bī »  . La doctrine du chapitre   : « la dispute n’est jamais gratuite : chaque transmetteur marque son territoire par la présence ou l’absence du ya à la jonction — et l’arrêt clôt tout »  . La présence du ya est une signature  ."
+          "note": "Les cas nominés donnent la liste de travail   : « le ya de awziʿ-nī, celui de maḥyāya, puis le dossier li-yuʾminū bī »  . La doctrine du chapitre   : « la dispute n’est jamais gratuite : chaque transmetteur marque son territoire par la présence ou l’absence du ya à la jonction, et l’arrêt clôt tout »  . La présence du ya est une signature  ."
         },
         {
           "cible": "glossaire",
-          "note": "Le lexique du chapitre  : yāʾ al-iḍāfa — le ya du locuteur   ; munkhaf — l’assourdi de Qālūn   ; iḍāfa — la liaison qui appelle le ya  . La réserve   : bays balisés OCR, recroisement au commentaire al-Nujūm aṭ-Ṭawāliʿ (pp. ~122-125) resté à faire — la doctrine générale est consignée, la liste exacte reste à lever  ."
+          "note": "Le lexique du chapitre  : yāʾ al-iḍāfa, le ya du locuteur   ; munkhaf, l’assourdi de Qālūn   ; iḍāfa, la liaison qui appelle le ya  . La réserve   : bays balisés OCR, recroisement au commentaire al-Nujūm aṭ-Ṭawāliʿ (pp. ~122-125) resté à faire, la doctrine générale est consignée, la liste exacte reste à lever  ."
         }
       ],
       "points": [
-        "Yāʾ al-iḍāfa — le ya du locuteur, première porte du chapitre.",
-        "Qālūn assourdit (munkhaf) — Warš fait vivre selon le site.",
-        "Cas nominés — awziʿ-nī, maḥyāya, li-yuʾminū bī.",
-        "La présence ou l’absence du ya — marque le territoire ; l’arrêt clôt tout."
+        "Yāʾ al-iḍāfa, le ya du locuteur, première porte du chapitre.",
+        "Qālūn assourdit (munkhaf), Warš fait vivre selon le site.",
+        "Cas nominés, awziʿ-nī, maḥyāya, li-yuʾminū bī.",
+        "La présence ou l’absence du ya, marque le territoire ; l’arrêt clôt tout."
       ],
       "vocabulaire": [
         {
@@ -818,30 +818,30 @@
     },
     "pdf-mut23h2z-466": {
       "auteur": "IA-3, tour W132 (15/12/2026)",
-      "resume": "Les ya ajoutées (zawāʾid al-yāʾāt), « la marque la plus célèbre de la voie de Nāfiʿ : des ya non écrites qui s’ajoutent à la jonction dans des sites nommés un à un ». Première fournée nominative : « le ya dans le site dīn (« man attabaʿa-ki »), le ya du muhtad (al-Isrāʾ et al-Kahf), taʿallamna, ātānī, aqdūna, al-juwāra… ». Règle pratique : « ces ya n’existent qu’à la jonction ; à l’arrêt elles tombent — c’est la règle qui traverse tout le dossier ». Doctrine : « ls loi fait chanter la ligne qurrāʾienne — l’élève apprend la fournée par cœur avec ses versets d’ancrage ; la portée de l’exercice est de marquer l’accent warshī sans indice du rasm (la lettre n’est pas écrite) ».",
+      "resume": "Les ya ajoutées (zawāʾid al-yāʾāt), « la marque la plus célèbre de la voie de Nāfiʿ : des ya non écrites qui s’ajoutent à la jonction dans des sites nommés un à un ». Première fournée nominative : « le ya dans le site dīn (« man attabaʿa-ki »), le ya du muhtad (al-Isrāʾ et al-Kahf), taʿallamna, ātānī, aqdūna, al-juwāra… ». Règle pratique : « ces ya n’existent qu’à la jonction ; à l’arrêt elles tombent, c’est la règle qui traverse tout le dossier ». Doctrine : « ls loi fait chanter la ligne qurrāʾienne, l’élève apprend la fournée par cœur avec ses versets d’ancrage ; la portée de l’exercice est de marquer l’accent warshī sans indice du rasm (la lettre n’est pas écrite) ».",
       "notes": [
         {
           "cible": "tamhid",
-          "note": "Le dossier des ya ajoutées est « la marque la plus célèbre de la voie de Nāfiʿ »   — le chapitre arrive à son cœur  . « des ya non écrites qui s’ajoutent à la jonction dans des sites nommés un à un »   : l’ajout ne suit pas une règle générale, mais une énumération   — la méthode nominative du poème atteint ici son sommet  ."
+          "note": "Le dossier des ya ajoutées est « la marque la plus célèbre de la voie de Nāfiʿ », le chapitre arrive à son cœur  . « des ya non écrites qui s’ajoutent à la jonction dans des sites nommés un à un »   : l’ajout ne suit pas une règle générale, mais une énumération, la méthode nominative du poème atteint ici son sommet  ."
         },
         {
           "cible": "textes",
-          "note": "La première fournée nominative   : « le ya dans le site dīn (« man attabaʿa-ki ») »  — « le ya du muhtad (al-Isrāʾ et al-Kahf) »  — « taʿallamna, ātānī, aqdūna, al-juwāra… (liste nominative à recroiser) »  . Chaque site porte son verset   — le poème ancre chaque ya dans sa sourate  ."
+          "note": "La première fournée nominative   : « le ya dans le site dīn (« man attabaʿa-ki ») », « le ya du muhtad (al-Isrāʾ et al-Kahf) », « taʿallamna, ātānī, aqdūna, al-juwāra… (liste nominative à recroiser) »  . Chaque site porte son verset, le poème ancre chaque ya dans sa sourate  ."
         },
         {
           "cible": "analyse",
-          "note": "La règle qui traverse tout   : « ces ya n’existent qu’à la jonction ; à l’arrêt elles tombent »  . La doctrine pédagogique est explicite   : « ls loi fait chanter la ligne qurrāʾienne — l’élève apprend la fournée par cœur avec ses versets d’ancrage »  . Et la portée   : « marquer l’accent warshī sans indice du rasm (la lettre n’est pas écrite) » — l’oreille seule reconnaît  ."
+          "note": "La règle qui traverse tout   : « ces ya n’existent qu’à la jonction ; à l’arrêt elles tombent »  . La doctrine pédagogique est explicite   : « ls loi fait chanter la ligne qurrāʾienne, l’élève apprend la fournée par cœur avec ses versets d’ancrage »  . Et la portée   : « marquer l’accent warshī sans indice du rasm (la lettre n’est pas écrite) », l’oreille seule reconnaît  ."
         },
         {
           "cible": "glossaire",
-          "note": "Le lexique de la leçon  : zawāʾid — les ajoutées   ; la jonction — leur seul siège   ; le rasm — qui ne les montre pas  . La réserve   : « la liste nominale exacte se vérifie au commentaire »   — la fournée du poème est consignée, la liste complète au commentaire  ."
+          "note": "Le lexique de la leçon  : zawāʾid, les ajoutées   ; la jonction, leur seul siège   ; le rasm, qui ne les montre pas  . La réserve   : « la liste nominale exacte se vérifie au commentaire », la fournée du poème est consignée, la liste complète au commentaire  ."
         }
       ],
       "points": [
-        "Zawāʾid al-yāʾāt — la marque la plus célèbre de la voie de Nāfiʿ.",
-        "Ya non écrites — ajoutées à la jonction, sites nommés un à un.",
-        "Qu’à la jonction — à l’arrêt elles tombent.",
-        "L’accent warshī sans indice du rasm — l’oreille seule le marque."
+        "Zawāʾid al-yāʾāt, la marque la plus célèbre de la voie de Nāfiʿ.",
+        "Ya non écrites, ajoutées à la jonction, sites nommés un à un.",
+        "Qu’à la jonction, à l’arrêt elles tombent.",
+        "L’accent warshī sans indice du rasm, l’oreille seule le marque."
       ],
       "vocabulaire": [
         {
@@ -854,30 +854,30 @@
     },
     "pdf-mut23h2z-467": {
       "auteur": "IA-3, tour W132 (15/12/2026)",
-      "resume": "Clôture des ya ajoutées par « les exclusivités de chaque transmetteur ». Cas consignés : « les trois mots d’al-Fajr ; l’ajout propre de Qālūn sur un site nominé ; les deux ya de l’évocation warshie (daʿā…) , le mot yukadhdhibūna et sa compagnie, le site al-wād dans al-Fajr et al-tanādī ». Verdict : « Quand survient la jonction, on ajoute ; mais à l’arrêt le ya ajouté tombe — le poème le fixe sur le site ātānī (« waqfun fī ātānī ») ». Doctrine : « l’ensemble des ḥurūf az-ziyāda forme le lexique clos du chapitre — l’élève le tient par énumération nominale , et la dispute entre Warš et Qālūn dans ces sites est la marque de fabrique de chaque chaîne ».",
+      "resume": "Clôture des ya ajoutées par « les exclusivités de chaque transmetteur ». Cas consignés : « les trois mots d’al-Fajr ; l’ajout propre de Qālūn sur un site nominé ; les deux ya de l’évocation warshie (daʿā…) , le mot yukadhdhibūna et sa compagnie, le site al-wād dans al-Fajr et al-tanādī ». Verdict : « Quand survient la jonction, on ajoute ; mais à l’arrêt le ya ajouté tombe, le poème le fixe sur le site ātānī (« waqfun fī ātānī ») ». Doctrine : « l’ensemble des ḥurūf az-ziyāda forme le lexique clos du chapitre, l’élève le tient par énumération nominale , et la dispute entre Warš et Qālūn dans ces sites est la marque de fabrique de chaque chaîne ».",
       "notes": [
         {
           "cible": "tamhid",
-          "note": "La leçon clôt le chapitre des ya ajoutées par « les exclusivités de chaque transmetteur »  . La logique du volume »   : après la fournée commune de Nāfiʿ (leçon 19), les fournées propres — « lu plus nommé »   entre Warš et Qālūn — la liste devient une signature  ."
+          "note": "La leçon clôt le chapitre des ya ajoutées par « les exclusivités de chaque transmetteur »  . La logique du volume »   : après la fournée commune de Nāfiʿ (leçon 19), les fournées propres, « lu plus nommé »   entre Warš et Qālūn, la liste devient une signature  ."
         },
         {
           "cible": "textes",
-          "note": "Les cas consignés   : « les trois mots d’al-Fajr »   — « l’ajout propre de Qālūn sur un site nominé »   — « les deux ya de l’évocation warshie (daʿā…) »  — « le mot yukadhdhibūna et sa compagnie »  — « le site al-wād dans al-Fajr et al-tanādī »  . La nomenclature est le contenu   — chaque mot ajouté vaut une règle de chaîne  ."
+          "note": "Les cas consignés   : « les trois mots d’al-Fajr », « l’ajout propre de Qālūn sur un site nominé », « les deux ya de l’évocation warshie (daʿā…) », « le mot yukadhdhibūna et sa compagnie », « le site al-wād dans al-Fajr et al-tanādī »  . La nomenclature est le contenu, chaque mot ajouté vaut une règle de chaîne  ."
         },
         {
           "cible": "analyse",
-          "note": "Le verdict de clôture   : « Quand survient la jonction, on ajoute ; mais à l’arrêt le ya ajouté tombe »   — « le poème le fixe sur le site ātānī (« waqfun fī ātānī ») »  . La règle générale des ya ajoutées reçoit son propre mot-test    : comme dhikrā ad-dār pour l’imāla, comme Miṣr pour les rāʾ  ."
+          "note": "Le verdict de clôture   : « Quand survient la jonction, on ajoute ; mais à l’arrêt le ya ajouté tombe », « le poème le fixe sur le site ātānī (« waqfun fī ātānī ») »  . La règle générale des ya ajoutées reçoit son propre mot-test    : comme dhikrā ad-dār pour l’imāla, comme Miṣr pour les rāʾ  ."
         },
         {
           "cible": "glossaire",
-          "note": "La doctrine de clôture   : « l’ensemble des ḥurūf az-ziyāda forme le lexique clos du chapitre — l’élève le tient par énumération nominale »  . « la dispute entre Warš et Qālūn dans ces sites est la marque de fabrique de chaque chaîne »   — l’énumération n’est pas un poids  , c’est la langue maternelle de la voie  . Réserve : la liste nominale exacte balisée bay par bay  ."
+          "note": "La doctrine de clôture   : « l’ensemble des ḥurūf az-ziyāda forme le lexique clos du chapitre, l’élève le tient par énumération nominale »  . « la dispute entre Warš et Qālūn dans ces sites est la marque de fabrique de chaque chaîne », l’énumération n’est pas un poids  , c’est la langue maternelle de la voie  . Réserve : la liste nominale exacte balisée bay par bay  ."
         }
       ],
       "points": [
-        "Les exclusivités — trois mots d’al-Fajr, l’ajout de Qālūn, les deux ya warshie.",
-        "Verdict — jonction : on ajoute ; arrêt : le ya ajouté tombe.",
-        "Le mot-test du chapitre — ātānī (« waqfun fī ātānī »).",
-        "Ḥurūf az-ziyāda — lexique clos, marque de fabrique des chaînes."
+        "Les exclusivités, trois mots d’al-Fajr, l’ajout de Qālūn, les deux ya warshie.",
+        "Verdict, jonction : on ajoute ; arrêt : le ya ajouté tombe.",
+        "Le mot-test du chapitre, ātānī (« waqfun fī ātānī »).",
+        "Ḥurūf az-ziyāda, lexique clos, marque de fabrique des chaînes."
       ],
       "vocabulaire": [
         {
@@ -890,30 +890,30 @@
     },
     "pdf-mut23h2z-468": {
       "auteur": "IA-3, tour W132 (15/12/2026)",
-      "resume": "Entrée du dernier chapitre — farš al-ḥurūf al-mufrada, « le déploiement des lettres isolées, où la lecture est assise mot par mot, hors des grands chapitres ». Première fournée nominée : « huwa, hiya et lahu lus à l’iskān (ḥurūf assourdis) », puis « le dossier des mots buyūt/buʾūt et le bay de la bāʾ ». L’ikhtilās — « le saisissement furtif de la voyelle » — de la ʿayn dans niʿmā ; la suite nominative (yahdī, khāṣimūn) reçoit son verdict. Doctrine : « après les grands systèmes (imāla, rāʾ, lām, arrêt, ya), le poème rassemble le reste — les accidents de lecture qui ne font pas chapitre — dans ce recueil à mémoriser ».",
+      "resume": "Entrée du dernier chapitre, farš al-ḥurūf al-mufrada, « le déploiement des lettres isolées, où la lecture est assise mot par mot, hors des grands chapitres ». Première fournée nominée : « huwa, hiya et lahu lus à l’iskān (ḥurūf assourdis) », puis « le dossier des mots buyūt/buʾūt et le bay de la bāʾ ». L’ikhtilās, « le saisissement furtif de la voyelle », de la ʿayn dans niʿmā ; la suite nominative (yahdī, khāṣimūn) reçoit son verdict. Doctrine : « après les grands systèmes (imāla, rāʾ, lām, arrêt, ya), le poème rassemble le reste, les accidents de lecture qui ne font pas chapitre, dans ce recueil à mémoriser ».",
       "notes": [
         {
           "cible": "tamhid",
-          "note": "Le dernier chapitre change de méthode   : après cinq grands systèmes, le poème « rassemble le reste — les accidents de lecture qui ne font pas chapitre » » . Le farš est « un recueil à mémoriser » »  — l’assise mot par mot remplace la règle  . La structure du volume se termine par la liste   — le livre sait se finir  ."
+          "note": "Le dernier chapitre change de méthode   : après cinq grands systèmes, le poème « rassemble le reste, les accidents de lecture qui ne font pas chapitre » » . Le farš est « un recueil à mémoriser » », l’assise mot par mot remplace la règle  . La structure du volume se termine par la liste, le livre sait se finir  ."
         },
         {
           "cible": "textes",
-          "note": "La première fournée nominée   : « huwa, hiya et lahu lus à l’iskān (ḥurūf assourdis) »   — « le dossier des mots buyūt/buʾūt et le bay de la bāʾ »  . Puis « l’ikhtilās de la lettre ʿayn dans niʿmā »   — « le saisissement furtif de la voyelle »   — et « la suite nominative (yahdī, khāṣimūn) reçoit son verdict »  ."
+          "note": "La première fournée nominée   : « huwa, hiya et lahu lus à l’iskān (ḥurūf assourdis) », « le dossier des mots buyūt/buʾūt et le bay de la bāʾ »  . Puis « l’ikhtilās de la lettre ʿayn dans niʿmā », « le saisissement furtif de la voyelle », et « la suite nominative (yahdī, khāṣimūn) reçoit son verdict »  ."
         },
         {
           "cible": "analyse",
-          "note": "La doctrine du chapitre hiérarchise le livre   : « après les grands systèmes (imāla, rāʾ, lām, arrêt, ya) »   — la leçon fait l’inventaire de ce qui précède pour définir ce qui reste  . « les accidents de lecture qui ne font pas chapitre » »  : les cas trop singuliers pour une règle sont dits mot à mot   — la récitation est un canon aussi bien que une grammaire  ."
+          "note": "La doctrine du chapitre hiérarchise le livre   : « après les grands systèmes (imāla, rāʾ, lām, arrêt, ya) », la leçon fait l’inventaire de ce qui précède pour définir ce qui reste  . « les accidents de lecture qui ne font pas chapitre » »  : les cas trop singuliers pour une règle sont dits mot à mot, la récitation est un canon aussi bien que une grammaire  ."
         },
         {
           "cible": "glossaire",
-          "note": "Le lexique du farš  : farš — le déploiement »   ; ḥurūf assourdis — les lettres lues à l’iskān   ; ikhtilās — le saisissement furtif  . La réserve de consignation porte l’énumération complète   — le recroisement au commentaire reste à faire  ."
+          "note": "Le lexique du farš  : farš, le déploiement »   ; ḥurūf assourdis, les lettres lues à l’iskān   ; ikhtilās, le saisissement furtif  . La réserve de consignation porte l’énumération complète, le recroisement au commentaire reste à faire  ."
         }
       ],
       "points": [
-        "Farš al-ḥurūf al-mufrada — lecture assise mot par mot.",
-        "Huwa, hiya, lahu — lus à l’iskān.",
-        "Ikhtilās de la ʿayn — dans niʿmā.",
-        "Les accidents de lecture — recueil à mémoriser, hors chapitre."
+        "Farš al-ḥurūf al-mufrada, lecture assise mot par mot.",
+        "Huwa, hiya, lahu, lus à l’iskān.",
+        "Ikhtilās de la ʿayn, dans niʿmā.",
+        "Les accidents de lecture, recueil à mémoriser, hors chapitre."
       ],
       "vocabulaire": [
         {
@@ -931,30 +931,30 @@
     },
     "pdf-mut23h2z-469": {
       "auteur": "IA-3, tour W132 (15/12/2026)",
-      "resume": "Seconde leçon du farš : la morale d’atelier — « Prends l’accord, prends la divergence — là où les transmetteurs s’accordent et se divisent, le texte (le rasm) est le repère ». « La règle d’atelier du poème : « neuf lettres fixes dans le tracé ancrent la leçon (bay balisé) » ; mots nominés (bi-ḥaqq ẓilla, rabbī, muṣilāt) reçoivent leur verdict. « Les ya ajoutées des leçons 20-21 sont rangées dans leur cas concret — l’accent mis sur l’exactitude à la lettre près, parce qu’une lettre de plus est un fait d’école transmis, pas une équivalence ».",
+      "resume": "Seconde leçon du farš : la morale d’atelier, « Prends l’accord, prends la divergence, là où les transmetteurs s’accordent et se divisent, le texte (le rasm) est le repère ». « La règle d’atelier du poème : « neuf lettres fixes dans le tracé ancrent la leçon (bay balisé) » ; mots nominés (bi-ḥaqq ẓilla, rabbī, muṣilāt) reçoivent leur verdict. « Les ya ajoutées des leçons 20-21 sont rangées dans leur cas concret, l’accent mis sur l’exactitude à la lettre près, parce qu’une lettre de plus est un fait d’école transmis, pas une équivalence ».",
       "notes": [
         {
           "cible": "tamhid",
-          "note": "La « morale d’atelier » nomme la méthode du farš   : « Prends l’accord, prends la divergence »   — et le critère   : « là où les transmetteurs s’accordent et se divisent, le texte (le rasm) est le repère »  . La leçon enseigne la posture du lecteur face à la liste   — ni scepticisme, ni acceptation aveugle  ."
+          "note": "La « morale d’atelier » nomme la méthode du farš   : « Prends l’accord, prends la divergence », et le critère   : « là où les transmetteurs s’accordent et se divisent, le texte (le rasm) est le repère »  . La leçon enseigne la posture du lecteur face à la liste, ni scepticisme, ni acceptation aveugle  ."
         },
         {
           "cible": "textes",
-          "note": "La règle d’atelier   : « neuf lettres fixes dans le tracé ancrent la leçon (bay balisé) »   — puis « les mots nominés (bi-ḥaqq ẓilla, rabbī, muṣilāt) reçoivent leur verdict »  . Le tracé ancre    : la graphie du muṣḥaf porte les neuf lettres autour desquelles les verdicts s’organisent  ."
+          "note": "La règle d’atelier   : « neuf lettres fixes dans le tracé ancrent la leçon (bay balisé) », puis « les mots nominés (bi-ḥaqq ẓilla, rabbī, muṣilāt) reçoivent leur verdict »  . Le tracé ancre    : la graphie du muṣḥaf porte les neuf lettres autour desquelles les verdicts s’organisent  ."
         },
         {
           "cible": "analyse",
-          "note": "Le classement des ya ajoutées   : « les ya ajoutées des leçons 20-21 sont rangées dans leur cas concret »  . Le principe    : « l’accent mis sur l’exactitude à la lettre près, parce qu’une lettre de plus est un fait d’école transmis, pas une équivalence »   — la lettre ajoutée n’est pas une variante de prononciation  , c’est une transmission distincte  ."
+          "note": "Le classement des ya ajoutées   : « les ya ajoutées des leçons 20-21 sont rangées dans leur cas concret »  . Le principe    : « l’accent mis sur l’exactitude à la lettre près, parce qu’une lettre de plus est un fait d’école transmis, pas une équivalence », la lettre ajoutée n’est pas une variante de prononciation  , c’est une transmission distincte  ."
         },
         {
           "cible": "glossaire",
-          "note": "La leçon retourne la logique des leçons 20-21  »   : là la fournée, ici le rangement dans les cas  . La réserve   : bays balisés OCR, « recroisement au commentaire à faire »   — la doctrine d’atelier est consignée, les neuf lettres restent à lever  ."
+          "note": "La leçon retourne la logique des leçons 20-21  »   : là la fournée, ici le rangement dans les cas  . La réserve   : bays balisés OCR, « recroisement au commentaire à faire », la doctrine d’atelier est consignée, les neuf lettres restent à lever  ."
         }
       ],
       "points": [
-        "Morale d’atelier — prends l’accord, prends la divergence.",
-        "Le rasm — repère là où transmetteurs s’accordent et se divisent.",
-        "Neuf lettres fixes dans le tracé — ancrent la leçon.",
-        "Une lettre de plus — fait d’école transmis, pas une équivalence."
+        "Morale d’atelier, prends l’accord, prends la divergence.",
+        "Le rasm, repère là où transmetteurs s’accordent et se divisent.",
+        "Neuf lettres fixes dans le tracé, ancrent la leçon.",
+        "Une lettre de plus, fait d’école transmis, pas une équivalence."
       ],
       "vocabulaire": [
         {
@@ -967,30 +967,30 @@
     },
     "pdf-mut23h2z-470": {
       "auteur": "IA-3, tour W132 (15/12/2026)",
-      "resume": "Achèvement du chapitre et du poème . « Derniers verdicts nominés : le rāʾ d’at-Tawba assourdi (le bay se perd dans le scan — réserve) , le nūn de nūn taʾmanā lu à l’ikhfāʾ pour les « maîtres de l’adāʾ » — « les lettres reines du canon warshī » — et le dossier complet des mots d’an-Nisāʾ avec « l’ikhtilās général ». Le sceau : «  ici finit mon dire ; louange à Dieu pour le bienfait de Son accomplissement » (wa-hahunā ntahā kalāmī). Doctrine : « le farš ferme le livre parce qu’il a tout rangé — la lecture est désormais en règle jusqu’au dernier mot mémorisé »  ; « l’élève qui a retenu le poème a fait le tour complet de l’école de Warš ».",
+      "resume": "Achèvement du chapitre et du poème . « Derniers verdicts nominés : le rāʾ d’at-Tawba assourdi (le bay se perd dans le scan, réserve) , le nūn de nūn taʾmanā lu à l’ikhfāʾ pour les « maîtres de l’adāʾ », « les lettres reines du canon warshī », et le dossier complet des mots d’an-Nisāʾ avec « l’ikhtilās général ». Le sceau : «  ici finit mon dire ; louange à Dieu pour le bienfait de Son accomplissement » (wa-hahunā ntahā kalāmī). Doctrine : « le farš ferme le livre parce qu’il a tout rangé, la lecture est désormais en règle jusqu’au dernier mot mémorisé »  ; « l’élève qui a retenu le poème a fait le tour complet de l’école de Warš ».",
       "notes": [
         {
           "cible": "tamhid",
-          "note": "Le poème se clôt par ses derniers verdicts puis son sceau    : « wa-hahunā ntahā kalāmī — ici finit mon dire ; louange à Dieu pour le bienfait de Son accomplissement »  . La bénédiction de clôture est une déclaration d’achèvement   — le manuel la transmet comme partie du texte  ."
+          "note": "Le poème se clôt par ses derniers verdicts puis son sceau    : « wa-hahunā ntahā kalāmī, ici finit mon dire ; louange à Dieu pour le bienfait de Son accomplissement »  . La bénédiction de clôture est une déclaration d’achèvement, le manuel la transmet comme partie du texte  ."
         },
         {
           "cible": "textes",
-          "note": "Les derniers verdicts   : « le rāʾ d’at-Tawba assourdi (le bay se perd dans le scan — réserve) » »  — « le nūn de nūn taʾmanā lu à l’ikhfāʾ pour les « maîtres de l’adāʾ »   — « le dossier complet des mots d’an-Nisāʾ avec l’ikhtilās général » » . « les lettres reines du canon warshī » »  : les deux lettres portent la signature de la voie  ."
+          "note": "Les derniers verdicts   : « le rāʾ d’at-Tawba assourdi (le bay se perd dans le scan, réserve) » », « le nūn de nūn taʾmanā lu à l’ikhfāʾ pour les « maîtres de l’adāʾ », « le dossier complet des mots d’an-Nisāʾ avec l’ikhtilās général » » . « les lettres reines du canon warshī » »  : les deux lettres portent la signature de la voie  ."
         },
         {
           "cible": "analyse",
-          "note": "La doctrine du farš   : « le farš ferme le livre parce qu’il a tout rangé »   — « la lecture est désormais en règle jusqu’au dernier mot mémorisé »  . Et le verdict de l’ensemble   : « l’élève qui a retenu le poème a fait le tour complet de l’école de Warš »   — le poème est le programme  , sa mémorisation l’achève  ."
+          "note": "La doctrine du farš   : « le farš ferme le livre parce qu’il a tout rangé », « la lecture est désormais en règle jusqu’au dernier mot mémorisé »  . Et le verdict de l’ensemble   : « l’élève qui a retenu le poème a fait le tour complet de l’école de Warš », le poème est le programme  , sa mémorisation l’achève  ."
         },
         {
           "cible": "glossaire",
-          "note": "Le lexique de clôture  : ikhfāʾ — la dissimulation du nūn   ; adāʾ — l’exécution »   ; le sceau (wa-hahunā ntahā kalāmī)  . La réserve du bay perdu dans le scan    : le dernier verdict d’at-Tawba reste à lever  ."
+          "note": "Le lexique de clôture  : ikhfāʾ, la dissimulation du nūn   ; adāʾ, l’exécution »   ; le sceau (wa-hahunā ntahā kalāmī)  . La réserve du bay perdu dans le scan    : le dernier verdict d’at-Tawba reste à lever  ."
         }
       ],
       "points": [
-        "Le rāʾ d’at-Tawba assourdi — bay perdu dans le scan, réserve.",
-        "Nūn taʾmanā — lu à l’ikhfāʾ pour les maîtres de l’adāʾ.",
-        "Sceau du poème — « ici finit mon dire » (wa-hahunā ntahā kalāmī).",
-        "Le tour complet de l’école de Warš — celui qui a retenu le poème."
+        "Le rāʾ d’at-Tawba assourdi, bay perdu dans le scan, réserve.",
+        "Nūn taʾmanā, lu à l’ikhfāʾ pour les maîtres de l’adāʾ.",
+        "Sceau du poème, « ici finit mon dire » (wa-hahunā ntahā kalāmī).",
+        "Le tour complet de l’école de Warš, celui qui a retenu le poème."
       ],
       "vocabulaire": [
         {
@@ -1003,88 +1003,88 @@
     },
     "pdf-mut23h2z-471": {
       "auteur": "IA-3, tour W132 (15/12/2026)",
-      "resume": "Séance d’activités de fin de volume. « Elle fait tourner l’ensemble : fatḥ/imāla, atténuation et empâtement des rāʾ, des lām, règles de l’arrêt (iskān, rawm, ishmām), ya relative et ajoutées, lettres isolées du farš ». « Pas de matière nouvelle — la séance transforme le poème en matrice d’examen ». Réserve : « le détail des exercices appartient au fascicule officiel, indisponible au moment de la consignation : matrice d’examen à compléter après récupération des supports officiels ».",
+      "resume": "Séance d’activités de fin de volume. « Elle fait tourner l’ensemble : fatḥ/imāla, atténuation et empâtement des rāʾ, des lām, règles de l’arrêt (iskān, rawm, ishmām), ya relative et ajoutées, lettres isolées du farš ». « Pas de matière nouvelle, la séance transforme le poème en matrice d’examen ». Réserve : « le détail des exercices appartient au fascicule officiel, indisponible au moment de la consignation : matrice d’examen à compléter après récupération des supports officiels ».",
       "notes": [
         {
           "cible": "tamhid",
-          "note": "La vingt-cinquième entrée est la séance de fin de volume   — « une séance d’application, pas de matière nouvelle »  . Elle « fait tourner l’ensemble »   : la liste des chapitres reprise en un souffle   — la leçon récapitule le livre par ses titres  ."
+          "note": "La vingt-cinquième entrée est la séance de fin de volume, « une séance d’application, pas de matière nouvelle »  . Elle « fait tourner l’ensemble »   : la liste des chapitres reprise en un souffle, la leçon récapitule le livre par ses titres  ."
         },
         {
           "cible": "textes",
-          "note": "La transformation du poème en « matrice d’examen »   est le geste pédagogique final    : « chaque règle retrouve ses cas nominés »   — le dictionnaire des mots nominés devient la banque des exercices  . Le manuel enseigne à réviser par les cas, pas par les règles  ."
+          "note": "La transformation du poème en « matrice d’examen »   est le geste pédagogique final    : « chaque règle retrouve ses cas nominés », le dictionnaire des mots nominés devient la banque des exercices  . Le manuel enseigne à réviser par les cas, pas par les règles  ."
         },
         {
           "cible": "analyse",
-          "note": "La réserve de consignation est la plus explicite du volume   : « le détail des exercices appartient au fascicule officiel, indisponible au moment de la consignation »   — « matrice d’examen à compléter après récupération des supports officiels » » . La leçon consigne sa structure et déclare sa lacune  ."
+          "note": "La réserve de consignation est la plus explicite du volume   : « le détail des exercices appartient au fascicule officiel, indisponible au moment de la consignation », « matrice d’examen à compléter après récupération des supports officiels » » . La leçon consigne sa structure et déclare sa lacune  ."
         },
         {
           "cible": "glossaire",
-          "note": "La leçon cite les six chapitres en une phrase   — l’inventaire exact du volume  . Comme la leçon 13  , elle est une séance de rotation    : les deux activités pratiques encadrent le volume (milieu et fin)   — le manuel fait tourner ses dossiers deux fois  ."
+          "note": "La leçon cite les six chapitres en une phrase, l’inventaire exact du volume  . Comme la leçon 13  , elle est une séance de rotation    : les deux activités pratiques encadrent le volume (milieu et fin), le manuel fait tourner ses dossiers deux fois  ."
         }
       ],
       "points": [
-        "Séance de fin de volume — application, pas de matière nouvelle.",
-        "Elle fait tourner — imāla, rāʾ, lām, arrêt, ya, farš.",
-        "Le poème transformé — en matrice d’examen.",
-        "Le détail des exercices — au fascicule officiel, lacune déclarée."
+        "Séance de fin de volume, application, pas de matière nouvelle.",
+        "Elle fait tourner, imāla, rāʾ, lām, arrêt, ya, farš.",
+        "Le poème transformé, en matrice d’examen.",
+        "Le détail des exercices, au fascicule officiel, lacune déclarée."
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "pdf-mut23h2z-472": {
       "auteur": "IA-3, tour W132 (15/12/2026)",
-      "resume": "Dernière leçon : « la liste des vers prescrits . « Son objet n’est pas d’apprendre mais de recenser — les passages du poème ad-Durar al-lawāmiʿ que l’élève doit porter en mémoire ». « le programme est mesurable : six chapitres, six blocs de vers, couverts par les leçons précédentes du livre ». Dans l’ordre : « le chapitre du fatḥ et de l’imāla (de \" al-qawl fī l-maftūḥi wa-l-mumāl \" jusqu’à la clôture dhikrā ad-dār) » ; « le chapitre de l’atténuation des rāʾ (de \" al-qawl fī t-tarqīq li-r-rāʾāt \") »  ; « le chapitre des lām (\" al-qawl fī t-taghliẓ li-l-lāmāt \") »  ; le chapitre de l’arrêt (espèces ishmām, rawm, iskān).",
+      "resume": "Dernière leçon : « la liste des vers prescrits . « Son objet n’est pas d’apprendre mais de recenser, les passages du poème ad-Durar al-lawāmiʿ que l’élève doit porter en mémoire ». « le programme est mesurable : six chapitres, six blocs de vers, couverts par les leçons précédentes du livre ». Dans l’ordre : « le chapitre du fatḥ et de l’imāla (de \" al-qawl fī l-maftūḥi wa-l-mumāl \" jusqu’à la clôture dhikrā ad-dār) » ; « le chapitre de l’atténuation des rāʾ (de \" al-qawl fī t-tarqīq li-r-rāʾāt \") »  ; « le chapitre des lām (\" al-qawl fī t-taghliẓ li-l-lāmāt \") »  ; le chapitre de l’arrêt (espèces ishmām, rawm, iskān).",
       "notes": [
         {
           "cible": "tamhid",
-          "note": "La dernière leçon « recense, pas apprend » »   : « son objet n’est pas d’apprendre mais de recenser »  . Le programme de mémorisation est rendu mesurable   : « six chapitres, six blocs de vers — couverts par les leçons précédentes du livre » »  — la leçon est un sommaire opératoire  ."
+          "note": "La dernière leçon « recense, pas apprend » »   : « son objet n’est pas d’apprendre mais de recenser »  . Le programme de mémorisation est rendu mesurable   : « six chapitres, six blocs de vers, couverts par les leçons précédentes du livre » », la leçon est un sommaire opératoire  ."
         },
         {
           "cible": "textes",
-          "note": "Les blocs sont cités par leurs têtes »   : « al-qawl fī l-maftūḥi wa-l-mumāl »   jusqu’à « la clôture dhikrā ad-dār »   ; « al-qawl fī t-tarqīq li-r-rāʾāt »   ; « al-qawl fī t-taghliẓ li-l-lāmāt »   — « le chapitre de l’arrêt (espèces ishmām, rawm, iskān) »  . Chaque bloc porte son incipit »   — l’élève retrouve son texte par ses ouvertures  ."
+          "note": "Les blocs sont cités par leurs têtes »   : « al-qawl fī l-maftūḥi wa-l-mumāl »   jusqu’à « la clôture dhikrā ad-dār »   ; « al-qawl fī t-tarqīq li-r-rāʾāt »   ; « al-qawl fī t-taghliẓ li-l-lāmāt », « le chapitre de l’arrêt (espèces ishmām, rawm, iskān) »  . Chaque bloc porte son incipit », l’élève retrouve son texte par ses ouvertures  ."
         },
         {
           "cible": "analyse",
-          "note": "La leçon boucle la structure du volume    : les têtes de blocs citées sont les mêmes ouvertures que celles des leçons 1, 9, 14, 16   — le recensement vérifie le programme par les titres mêmes du poème  . La mémorisation prescrite est la fin du travail   — et la preuve que le poème fait corps avec le cours  ."
+          "note": "La leçon boucle la structure du volume    : les têtes de blocs citées sont les mêmes ouvertures que celles des leçons 1, 9, 14, 16, le recensement vérifie le programme par les titres mêmes du poème  . La mémorisation prescrite est la fin du travail, et la preuve que le poème fait corps avec le cours  ."
         },
         {
           "cible": "glossaire",
-          "note": "Le lexique de clôture  : prescrit — ce qui doit être porté en mémoire   ; bloc — la section continue du poème  . La réserve de consignation   : les segments exacts des blocs suivent la copie archive.org consignée — le recroisement au commentaire al-Nujūm al-Ṭawāliʿ reste à faire »  ."
+          "note": "Le lexique de clôture  : prescrit, ce qui doit être porté en mémoire   ; bloc, la section continue du poème  . La réserve de consignation   : les segments exacts des blocs suivent la copie archive.org consignée, le recroisement au commentaire al-Nujūm al-Ṭawāliʿ reste à faire »  ."
         }
       ],
       "points": [
-        "Recenser, pas apprendre — la liste des vers prescrits.",
-        "Six chapitres, six blocs — programme mesurable.",
-        "Chaque bloc cité par son incipit — de « al-qawl fī l-maftūḥi » à dhikrā ad-dār.",
-        "La mémorisation prescrite — la fin et la preuve du travail."
+        "Recenser, pas apprendre, la liste des vers prescrits.",
+        "Six chapitres, six blocs, programme mesurable.",
+        "Chaque bloc cité par son incipit, de « al-qawl fī l-maftūḥi » à dhikrā ad-dār.",
+        "La mémorisation prescrite, la fin et la preuve du travail."
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "pdf-mut23h2z-459": {
       "auteur": "IA-3, tour W132 (15/12/2026)",
-      "resume": "Treizième entrée : « une séance d’application, pas de matière nouvelle ». « Elle fait tourner ce qui a été étudié — le fatḥ et l’imāla, puis l’atténuation des rāʾ » » . « Elle n’apporte pas de vers nouveau ; elle transforme les règles d’école en exercices : reprise des cas nominés (ṭā-hā et sa famille, dhikrā ad-dār, les exceptions du chapitre des rāʾ), tri fatḥ/imāla et tarqīq/tafkhīm sur listes contrôlées, lecture dirigée de versets ». Réserve : le détail des exercices appartient au fascicule officiel.",
+      "resume": "Treizième entrée : « une séance d’application, pas de matière nouvelle ». « Elle fait tourner ce qui a été étudié, le fatḥ et l’imāla, puis l’atténuation des rāʾ » » . « Elle n’apporte pas de vers nouveau ; elle transforme les règles d’école en exercices : reprise des cas nominés (ṭā-hā et sa famille, dhikrā ad-dār, les exceptions du chapitre des rāʾ), tri fatḥ/imāla et tarqīq/tafkhīm sur listes contrôlées, lecture dirigée de versets ». Réserve : le détail des exercices appartient au fascicule officiel.",
       "notes": [
         {
           "cible": "tamhid",
-          "note": "La première des deux séances d’activités du volume encadre le milieu du livre   — après les chapitres de l’imāla (leçons 1-8) et au seuil de celui des rāʾ (leçons 9-12)  . « Elle n’apporte pas de vers nouveau »    : la leçon fait tourner, elle ne pose pas  ."
+          "note": "La première des deux séances d’activités du volume encadre le milieu du livre, après les chapitres de l’imāla (leçons 1-8) et au seuil de celui des rāʾ (leçons 9-12)  . « Elle n’apporte pas de vers nouveau »    : la leçon fait tourner, elle ne pose pas  ."
         },
         {
           "cible": "textes",
-          "note": "Les exercices nommés   : « reprise des cas nominés (ṭā-hā et sa famille, dhikrā ad-dār, les exceptions du chapitre des rāʾ) »   — « tri fatḥ/imāla et tarqīq/tafkhīm sur listes contrôlées »   — « lecture dirigée de versets »  . Les dossiers des leçons précédentes (leçon 5-6 pour ṭā-hā  , 8 pour dhikrā ad-dār  ) reviennent en exercices   — la rotation est construite  ."
+          "note": "Les exercices nommés   : « reprise des cas nominés (ṭā-hā et sa famille, dhikrā ad-dār, les exceptions du chapitre des rāʾ) », « tri fatḥ/imāla et tarqīq/tafkhīm sur listes contrôlées », « lecture dirigée de versets »  . Les dossiers des leçons précédentes (leçon 5-6 pour ṭā-hā  , 8 pour dhikrā ad-dār  ) reviennent en exercices, la rotation est construite  ."
         },
         {
           "cible": "analyse",
-          "note": "La leçon transforme les règles « d’école en exercices »   — le passage du texte à la pratique est explicité par le manuel lui-même  . La réserve de consignation   : « le détail des exercices appartient au fascicule officiel » — le manuel consigne la structure de la séance et renvoie le détail aux supports officiels  ."
+          "note": "La leçon transforme les règles « d’école en exercices », le passage du texte à la pratique est explicité par le manuel lui-même  . La réserve de consignation   : « le détail des exercices appartient au fascicule officiel », le manuel consigne la structure de la séance et renvoie le détail aux supports officiels  ."
         },
         {
           "cible": "glossaire",
-          "note": "Le lexique de la séance  : listes contrôlées — les listes où chaque mot porte son verdict   ; lecture dirigée — la verset lu sous contrôle  . La séance complète la leçon 25    : les deux activités pratiques encadrent le volume   — milieu et fin  ."
+          "note": "Le lexique de la séance  : listes contrôlées, les listes où chaque mot porte son verdict   ; lecture dirigée, la verset lu sous contrôle  . La séance complète la leçon 25    : les deux activités pratiques encadrent le volume, milieu et fin  ."
         }
       ],
       "points": [
-        "Séance d’application — pas de matière nouvelle.",
-        "Reprise des cas nominés — ṭā-hā, dhikrā ad-dār, exceptions des rāʾ.",
-        "Tri fatḥ/imāla et tarqīq/tafkhīm — sur listes contrôlées.",
-        "Le détail des exercices — au fascicule officiel, lacune déclarée."
+        "Séance d’application, pas de matière nouvelle.",
+        "Reprise des cas nominés, ṭā-hā, dhikrā ad-dār, exceptions des rāʾ.",
+        "Tri fatḥ/imāla et tarqīq/tafkhīm, sur listes contrôlées.",
+        "Le détail des exercices, au fascicule officiel, lacune déclarée."
       ],
       "vocabulaire": [
         {

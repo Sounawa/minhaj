@@ -2,40 +2,40 @@
   "commentaires": {
     "17889": {
       "auteur": "IA-3, vague W130 (14/12/2026)",
-      "resume": "Les états du hamza et les causes de son altération — « une lettre forte — douée de sonorité (jahr) et d’intensité (shidda) —, de point d’émission lointain : elle sort du fond du gosier »  ; « voici pourquoi on ne l’a pas maintenue en son état originaire — la réalisation (taḥqīq) — mais l’a modifiée en vue de son allègement »  ; le mathn d’Ibn Barrī  : « de la hamza, l’élision et la substitution … « le dire sur la réalisation et l’atténuation » — « tantôt ils l’atténuèrent, et tantôt l’élidèrent … et en transférèrent la voyelle au quiescent… et la substituèrent en pure lettre d’allongement » ; gloses : tashīl, tabdīl.",
+      "resume": "Les états du hamza et les causes de son altération, « une lettre forte, douée de sonorité (jahr) et d’intensité (shidda), de point d’émission lointain : elle sort du fond du gosier »  ; « voici pourquoi on ne l’a pas maintenue en son état originaire, la réalisation (taḥqīq), mais l’a modifiée en vue de son allègement »  ; le mathn d’Ibn Barrī  : « de la hamza, l’élision et la substitution … « le dire sur la réalisation et l’atténuation », « tantôt ils l’atténuèrent, et tantôt l’élidèrent … et en transférèrent la voyelle au quiescent… et la substituèrent en pure lettre d’allongement » ; gloses : tashīl, tabdīl.",
       "notes": [
         {
           "cible": "elle sort du fond du gosier",
-          "note": "La CAUSE de l’altération, physiologique  : la hamza — « une lettre FORTE » (jahr et shidda) — « de point d’émission LOINTAIN »  ; « la hamza, en sa prononciation, comporte difficulté et PEINE »  ; d’où le principe du livre entier  : « on ne l’a pas maintenue en son état ORIGINAIRE — la réalisation — mais l’a MODIFIÉE en vue de son ALLÈGEMENT »  ; les états annoncés par le mathn  : réalisation, atténuation, élision, transfert de voyelle, substitution."
+          "note": "La CAUSE de l’altération, physiologique  : la hamza, « une lettre FORTE » (jahr et shidda), « de point d’émission LOINTAIN »  ; « la hamza, en sa prononciation, comporte difficulté et PEINE »  ; d’où le principe du livre entier  : « on ne l’a pas maintenue en son état ORIGINAIRE, la réalisation, mais l’a MODIFIÉE en vue de son ALLÈGEMENT »  ; les états annoncés par le mathn  : réalisation, atténuation, élision, transfert de voyelle, substitution."
         },
         {
           "cible": "prononcer la hamza entre elle-même et la lettre propre à sa voyelle",
-          "note": "Le TASHĪL, défini au plus près  : « prononcer la hamza ENTRE elle-même et la LETTRE PROPRE à sa voyelle »  ; « et tel est ce que vise le tashīl, employé sans précision, chez les lecteurs »  ; la conversion (tabdīl) le suit »  : « l’explication » ; les trois objectifs de la leçon encadrent le geste  : connaître les états, les distinguer, et « m’astreindre à la véracité — éviter le mensonge »: la lecture vraie commence par nommer les états sans les confondre."
+          "note": "Le TASHĪL, défini au plus près  : « prononcer la hamza ENTRE elle-même et la LETTRE PROPRE à sa voyelle »  ; « et tel est ce que vise le tashīl, employé sans précision, chez les lecteurs »  ; la conversion (tabdīl) le suit »  : « l’explication » ; les trois objectifs de la leçon encadrent le geste  : connaître les états, les distinguer, et « m’astreindre à la véracité, éviter le mensonge »: la lecture vraie commence par nommer les états sans les confondre."
         }
       ],
       "points": [
-        "La hamza — forte, lointaine, difficile.",
+        "La hamza, forte, lointaine, difficile.",
         "Cinq états : taḥqīq, tashīl, élision, naql, tabdīl.",
-        "L’allègement — cause de toutes les modifications.",
-        "Tashīl — entre la hamza et la lettre de sa voyelle."
+        "L’allègement, cause de toutes les modifications.",
+        "Tashīl, entre la hamza et la lettre de sa voyelle."
       ],
       "vocabulaire": [
         {
           "ar": "at-taḥqīq",
           "translit": "at-taḥqīq",
-          "fr": "la réalisation — la hamza pleinement prononcée"
+          "fr": "la réalisation, la hamza pleinement prononcée"
         },
         {
           "ar": "at-tashīl",
           "translit": "at-tashīl",
-          "fr": "l’atténuation — entre hamza et lettre de voyelle"
+          "fr": "l’atténuation, entre hamza et lettre de voyelle"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le mathn d’Ibn Barrī (Durar al-Lawāmiʿ) et l’exégèse du manuel (voies de Warsh et de Qālūn) font foi."
     },
     "17893": {
       "auteur": "IA-3, vague W130 (14/12/2026)",
-      "resume": "Le statut des deux hamza en un mot — « la hamza peut venir redoublée : la RENCONTRE de deux hamzas contiguës » — de deux espèces : « en un mot, ou en deux mots »  ; le mathn : « en un mot : elle est, par là, ENTRE-DEUX »  ; « Nāfiʿ a atténué la seconde des deux hamzas en ALIF — des Égyptiens —, et affermie en son prolongement »  ; « mais, des deux ouvertes, elle fut substituée » ; gloses : ukhrā l-hamzatayn — « la deuxième des deux hamzas en un mot » , bayn bayn — « l’atténuation de la hamza entre elle et la lettre propre à sa voyelle ».",
+      "resume": "Le statut des deux hamza en un mot, « la hamza peut venir redoublée : la RENCONTRE de deux hamzas contiguës », de deux espèces : « en un mot, ou en deux mots »  ; le mathn : « en un mot : elle est, par là, ENTRE-DEUX »  ; « Nāfiʿ a atténué la seconde des deux hamzas en ALIF, des Égyptiens, et affermie en son prolongement »  ; « mais, des deux ouvertes, elle fut substituée » ; gloses : ukhrā l-hamzatayn, « la deuxième des deux hamzas en un mot » , bayn bayn, « l’atténuation de la hamza entre elle et la lettre propre à sa voyelle ».",
       "notes": [
         {
           "cible": "la rencontre de deux hamzas contiguës",
@@ -43,269 +43,269 @@
         },
         {
           "cible": "a atténué la seconde des deux hamzas",
-          "note": "La voie de Nāfiʿ, déployée par Warsh  : « a ATTÉNUÉ la seconde des deux hamzas en ALIF — des ÉGYPTIENS —, et AFFERMIE en son prolongement »  ; l’atténuation en alif de prolongement  ; « en un mot : elle est, par là, ENTRE-DEUX »   — le bayn bayn, entre la réalisation et l’élision  ; et l’exception des deux ouvertes  : « substituée »  ; Qālūn prendra son voisinage à la leçon suivante."
+          "note": "La voie de Nāfiʿ, déployée par Warsh  : « a ATTÉNUÉ la seconde des deux hamzas en ALIF, des ÉGYPTIENS, et AFFERMIE en son prolongement »  ; l’atténuation en alif de prolongement  ; « en un mot : elle est, par là, ENTRE-DEUX », le bayn bayn, entre la réalisation et l’élision  ; et l’exception des deux ouvertes  : « substituée »  ; Qālūn prendra son voisinage à la leçon suivante."
         }
       ],
       "points": [
-        "Hamza redoublée — rencontre de deux hamzas contiguës.",
-        "Deux espèces — un mot / deux mots.",
-        "Warsh — atténuation en alif de prolongement.",
-        "Entre-deux — ni réalisation ni élision.",
-        "Les deux ouvertes — substituées."
+        "Hamza redoublée, rencontre de deux hamzas contiguës.",
+        "Deux espèces, un mot / deux mots.",
+        "Warsh, atténuation en alif de prolongement.",
+        "Entre-deux, ni réalisation ni élision.",
+        "Les deux ouvertes, substituées."
       ],
       "vocabulaire": [
         {
           "ar": "bayn bayn",
           "translit": "bayn bayn",
-          "fr": "entre-deux — l’atténuation médiane"
+          "fr": "entre-deux, l’atténuation médiane"
         },
         {
           "ar": "ukhrā l-hamzatayn",
           "translit": "",
-          "fr": "la seconde des deux hamzas — celle qui change"
+          "fr": "la seconde des deux hamzas, celle qui change"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le mathn d’Ibn Barrī (Durar al-Lawāmiʿ) et l’exégèse du manuel (voies de Warsh et de Qālūn) font foi."
     },
     "17895": {
       "auteur": "IA-3, vague W130 (14/12/2026)",
-      "resume": "Les deux hamza d’un mot selon Qālūn — l’insertion (idkhāl), « ce que les lecteurs connaissent sous le nom d’insertion » , ce qui « distingue la transmission de Qālūn de celle de Warsh »  ; le mathn : « avec divergence en ʾa-ʾushhidū — AFIN DE SÉPARER »  ; « et Qālūn a prolongé ce qui fut atténué et en ʾaʾimma, pour le transfert de la voyelle »  ; « là où trois se rencontrent, il le délaisse » ; glose : madda — « interposé un ALIF entre les deux hamzas afin de les SÉPARER l’une de l’autre, en vue de l’allègement (takhfīf) »  .",
+      "resume": "Les deux hamza d’un mot selon Qālūn, l’insertion (idkhāl), « ce que les lecteurs connaissent sous le nom d’insertion » , ce qui « distingue la transmission de Qālūn de celle de Warsh »  ; le mathn : « avec divergence en ʾa-ʾushhidū, AFIN DE SÉPARER »  ; « et Qālūn a prolongé ce qui fut atténué et en ʾaʾimma, pour le transfert de la voyelle »  ; « là où trois se rencontrent, il le délaisse » ; glose : madda, « interposé un ALIF entre les deux hamzas afin de les SÉPARER l’une de l’autre, en vue de l’allègement (takhfīf) »  .",
       "notes": [
         {
           "cible": "interposé un alif entre les deux hamzas",
-          "note": "L’IDKHĀL, défini par la glose  : Qālūn « a interposé un ALIF entre les deux hamzas afin de les SÉPARER l’une de l’autre — en vue de l’ALLÈGEMENT »  ; « a prolongé ce qui fut atténué… pour le transfert de la voyelle »  ; l’exemple cité  : « ʾa-ʾushhidū »  ; l’objective 2 l’entraîne  : « m’entraîner à la lecture avec insertion »  ; et l’objective comportementale  : « veiller à la méditation (tadabbur) au cours de la psalmodie »  : la règle au service du sens."
+          "note": "L’IDKHĀL, défini par la glose  : Qālūn « a interposé un ALIF entre les deux hamzas afin de les SÉPARER l’une de l’autre, en vue de l’ALLÈGEMENT »  ; « a prolongé ce qui fut atténué… pour le transfert de la voyelle »  ; l’exemple cité  : « ʾa-ʾushhidū »  ; l’objective 2 l’entraîne  : « m’entraîner à la lecture avec insertion »  ; et l’objective comportementale  : « veiller à la méditation (tadabbur) au cours de la psalmodie »  : la règle au service du sens."
         },
         {
           "cible": "Là où trois se rencontrent, il le délaisse",
-          "note": "L’EXCEPTION de l’idkhāl  : « LÀ OÙ TROIS se rencontrent, il le DÉLaisse »  ; l’insertion a ses limites  ; la leçon pose les trois questions du seuil  : « qu’entend-on par insertion ? quelles en sont les exceptions ? et comment l’appliquer ?»  ; Qālūn et Warsh « divergent en bien des règles » — ici la divergence a un nom."
+          "note": "L’EXCEPTION de l’idkhāl  : « LÀ OÙ TROIS se rencontrent, il le DÉLaisse »  ; l’insertion a ses limites  ; la leçon pose les trois questions du seuil  : « qu’entend-on par insertion ? quelles en sont les exceptions ? et comment l’appliquer ?»  ; Qālūn et Warsh « divergent en bien des règles », ici la divergence a un nom."
         }
       ],
       "points": [
-        "Idkhāl — l’insertion, la marque de Qālūn.",
-        "Alif interposé — pour séparer et alléger.",
-        "ʾa-ʾushhidū — l’exemple à divergence.",
-        "Trois hamzas — l’insertion délaissée.",
-        "Tadabbur — la méditation dans la psalmodie."
+        "Idkhāl, l’insertion, la marque de Qālūn.",
+        "Alif interposé, pour séparer et alléger.",
+        "ʾa-ʾushhidū, l’exemple à divergence.",
+        "Trois hamzas, l’insertion délaissée.",
+        "Tadabbur, la méditation dans la psalmodie."
       ],
       "vocabulaire": [
         {
           "ar": "al-idkhāl",
           "translit": "al-idkhāl",
-          "fr": "l’insertion — l’alif de séparation chez Qālūn"
+          "fr": "l’insertion, l’alif de séparation chez Qālūn"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le mathn d’Ibn Barrī (Durar al-Lawāmiʿ) et l’exégèse du manuel (voies de Warsh et de Qālūn) font foi."
     },
     "17898": {
       "auteur": "IA-3, vague W130 (14/12/2026)",
-      "resume": "Les deux hamza fatḥés en deux mots, selon Qālūn — le scénario : un lecteur psalmodie « jā ajaluhum », avec l’élision de la première hamza ; Muḥammad interroge : « est-ce là une faute de lecture (laḥn), ou une lecture valide ? »   — réponse : « les deux hamzas ouvertes en deux mots peuvent se lire de la sorte en la transmission de Qālūn »  ; le mathn : « la première — ainsi fait Qālūn — en deux mots »  ; « et des deux ouvertes il a élidé la seconde »  ; « comme jāʾa amrunā ; et Warsh a atténué »  ; note de transcription : le verset « reproduit en image dans le manuel » est identifié en N.d.T. (Yūnus 49 ou al-Aʿrāf 34 : les deux seuls lieux du « jāʾa ajaluhum » coranique)  .",
+      "resume": "Les deux hamza fatḥés en deux mots, selon Qālūn, le scénario : un lecteur psalmodie « jā ajaluhum », avec l’élision de la première hamza ; Muḥammad interroge : « est-ce là une faute de lecture (laḥn), ou une lecture valide ? », réponse : « les deux hamzas ouvertes en deux mots peuvent se lire de la sorte en la transmission de Qālūn »  ; le mathn : « la première, ainsi fait Qālūn, en deux mots »  ; « et des deux ouvertes il a élidé la seconde »  ; « comme jāʾa amrunā ; et Warsh a atténué »  ; note de transcription : le verset « reproduit en image dans le manuel » est identifié en N.d.T. (Yūnus 49 ou al-Aʿrāf 34 : les deux seuls lieux du « jāʾa ajaluhum » coranique)  .",
       "notes": [
         {
           "cible": "est-ce là une faute de lecture",
-          "note": "Le LAḤN, jugé par le scénario  : l’élision de la première hamza — « jā AJALUHUM »  ; l’interrogation  : « faute de lecture (laḥn), ou lecture VALIDE ?»  ; la réponse fonde la règle  : valide « en la transmission de QĀLŪN »  ; la pédagogie du manuel passe par la question d’un élève  : le doute nommé est le début de la science  ; l’objective comportementale prolonge »  : « veiller à la préservation des biens publics »  ."
+          "note": "Le LAḤN, jugé par le scénario  : l’élision de la première hamza, « jā AJALUHUM »  ; l’interrogation  : « faute de lecture (laḥn), ou lecture VALIDE ?»  ; la réponse fonde la règle  : valide « en la transmission de QĀLŪN »  ; la pédagogie du manuel passe par la question d’un élève  : le doute nommé est le début de la science  ; l’objective comportementale prolonge »  : « veiller à la préservation des biens publics »  ."
         },
         {
           "cible": "jā ʾa amrunā",
-          "note": "Les EXEMPLES du mathn  : « comme JĀʾA AMRUNĀ »  ; « des deux ouvertes il a élidé la SECONDE »  ; « la première — ainsi fait QĀLŪN — en deux mots »  ; et la face Warsh  : « et Warsh a ATTÉNUÉ »  ; l’objective 1 pose le cadre  : « connaître la règle des deux hamzas ouvertes en deux mots »  ; chaque voie a son geste — élision, atténuation — et son nom."
+          "note": "Les EXEMPLES du mathn  : « comme JĀʾA AMRUNĀ »  ; « des deux ouvertes il a élidé la SECONDE »  ; « la première, ainsi fait QĀLŪN, en deux mots »  ; et la face Warsh  : « et Warsh a ATTÉNUÉ »  ; l’objective 1 pose le cadre  : « connaître la règle des deux hamzas ouvertes en deux mots »  ; chaque voie a son geste, élision, atténuation, et son nom."
         }
       ],
       "points": [
-        "Deux hamzas ouvertes en deux mots — le chapitre.",
-        "Qālūn — élision de la première, valide contre laḥn.",
-        "Warsh — atténuation.",
-        "Jāʾa ajaluhum — l’exemple scénique (Yūnus 49 / al-Aʿrāf 34)."
+        "Deux hamzas ouvertes en deux mots, le chapitre.",
+        "Qālūn, élision de la première, valide contre laḥn.",
+        "Warsh, atténuation.",
+        "Jāʾa ajaluhum, l’exemple scénique (Yūnus 49 / al-Aʿrāf 34)."
       ],
       "vocabulaire": [
         {
           "ar": "al-laḥn",
           "translit": "al-laḥn",
-          "fr": "la faute de lecture — opposée à la lecture valide"
+          "fr": "la faute de lecture, opposée à la lecture valide"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le mathn d’Ibn Barrī (Durar al-Lawāmiʿ) et l’exégèse du manuel (voies de Warsh et de Qālūn) font foi."
     },
     "17996": {
       "auteur": "IA-3, vague W130 (14/12/2026)",
-      "resume": "Les deux hamza kasrés en deux mots, selon Warsh — « les deux hamzas accordées en la brisure (kasra) — (ʾi-ʾi) — selon l’imam Warsh »  ; le mathn : « comme min as-samā ʾi ʾin — pour l’Égyptien »  ; « et ATTÉNUÉ l’ultérieure — porteuse de la brisure — ʿalā l-bighāʾi ʾin et hāʾulāʾi ʾin »  ; « et substitue en une YĀʾ de brisure légère » ; glose : al-ukhrā — « la hamza ultime, c’est-à-dire la seconde des deux »  .",
+      "resume": "Les deux hamza kasrés en deux mots, selon Warsh, « les deux hamzas accordées en la brisure (kasra), (ʾi-ʾi), selon l’imam Warsh »  ; le mathn : « comme min as-samā ʾi ʾin, pour l’Égyptien »  ; « et ATTÉNUÉ l’ultérieure, porteuse de la brisure, ʿalā l-bighāʾi ʾin et hāʾulāʾi ʾin »  ; « et substitue en une YĀʾ de brisure légère » ; glose : al-ukhrā, « la hamza ultime, c’est-à-dire la seconde des deux »  .",
       "notes": [
         {
           "cible": "as-samā ʾi ʾin",
-          "note": "L’EXEMPLE-ÉTENDARD du chapitre  : « comme MIN AS-SAMĀ ʾI ʾIN — pour l’ÉGYPTIEN »   — Warsh, le transmetteur égyptien de Nāfiʿ  ; la hamza brisée suit le samāʾ prolongé  ; les autres exemples cités »  : « ʿalā l-bighāʾi ʾin », « hāʾulāʾi ʾin »  ; l’objective 2 l’entraîne  : « l’atténuation ET la substitution de la seconde hamza des deux brisées »  ."
+          "note": "L’EXEMPLE-ÉTENDARD du chapitre  : « comme MIN AS-SAMĀ ʾI ʾIN, pour l’ÉGYPTIEN », Warsh, le transmetteur égyptien de Nāfiʿ  ; la hamza brisée suit le samāʾ prolongé  ; les autres exemples cités »  : « ʿalā l-bighāʾi ʾin », « hāʾulāʾi ʾin »  ; l’objective 2 l’entraîne  : « l’atténuation ET la substitution de la seconde hamza des deux brisées »  ."
         },
         {
           "cible": "atténue l’ultérieure",
-          "note": "La RÈGLE de Warsh sur les brisées  : « ATTÉNUER l’ULTÉRIEURE — porteuse de la BRISURE »  ; puis la substitution  : « en une YĀʾ de brisure légère »  ; la glose fixe le vocabulaire  : al-ukhrā — « la hamza ULTIME, c’est-à-dire la SECONDE des deux »  ; l’objective comportementale monte  : « la purification de mon âme (tazkiyat an-nafs) pour atteindre le degré de l’excellence (iḥsān) »  : la lettre portée jusqu’à l’âme."
+          "note": "La RÈGLE de Warsh sur les brisées  : « ATTÉNUER l’ULTÉRIEURE, porteuse de la BRISURE »  ; puis la substitution  : « en une YĀʾ de brisure légère »  ; la glose fixe le vocabulaire  : al-ukhrā, « la hamza ULTIME, c’est-à-dire la SECONDE des deux »  ; l’objective comportementale monte  : « la purification de mon âme (tazkiyat an-nafs) pour atteindre le degré de l’excellence (iḥsān) »  : la lettre portée jusqu’à l’âme."
         }
       ],
       "points": [
-        "Deuxième type — les deux brisées (ʾi-ʾi).",
-        "Warsh — atténuation de l’ultérieure, porteuse de kasra.",
-        "Substitution — en une yāʾ de brisure légère.",
-        "As-samāʾi ʾin — l’exemple pour l’Égyptien."
+        "Deuxième type, les deux brisées (ʾi-ʾi).",
+        "Warsh, atténuation de l’ultérieure, porteuse de kasra.",
+        "Substitution, en une yāʾ de brisure légère.",
+        "As-samāʾi ʾin, l’exemple pour l’Égyptien."
       ],
       "vocabulaire": [
         {
           "ar": "al-ukhrā",
           "translit": "al-ukhrā",
-          "fr": "la seconde des deux hamzas — celle qui change"
+          "fr": "la seconde des deux hamzas, celle qui change"
         },
         {
           "ar": "al-iḥsān",
           "translit": "al-iḥsān",
-          "fr": "l’excellence — le degré visé par la tazkiya"
+          "fr": "l’excellence, le degré visé par la tazkiya"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le mathn d’Ibn Barrī (Durar al-Lawāmiʿ) et l’exégèse du manuel (voies de Warsh et de Qālūn) font foi."
     },
     "18015": {
       "auteur": "IA-3, vague W130 (14/12/2026)",
-      "resume": "Les deux hamza kasrés en deux mots, selon Qālūn — le scénario : Fāṭima « ouvrit un muṣḥaf en la transmission de Qālūn » ; elle y trouva « CE POINT TRACÉ APRÈS L’ALIF DU mot as-samāʾ »   — « et elle S’EMPRESSA D’INTERROGER SA maîtresse au sujet de ce point »  ; N.d.T. : le verset en image est identifié (candidat de premier ordre : les Poètes 187 — « fa-asqiṭ ʾalaynā kisafan mina s-samāʾi ʾin » ); l’examen demande la règle de Qālūn sur les deux brisées.",
+      "resume": "Les deux hamza kasrés en deux mots, selon Qālūn, le scénario : Fāṭima « ouvrit un muṣḥaf en la transmission de Qālūn » ; elle y trouva « CE POINT TRACÉ APRÈS L’ALIF DU mot as-samāʾ », « et elle S’EMPRESSA D’INTERROGER SA maîtresse au sujet de ce point »  ; N.d.T. : le verset en image est identifié (candidat de premier ordre : les Poètes 187, « fa-asqiṭ ʾalaynā kisafan mina s-samāʾi ʾin » ); l’examen demande la règle de Qālūn sur les deux brisées.",
       "notes": [
         {
           "cible": "ce point tracé après l’alif du mot",
-          "note": "Le SIGNE graphique de Qālūn  : « un POINT TRACÉ APRÈS L’ALIF du mot as-samāʾ »   — la kasra du second lieu pointée  ; le manuel enseigne le rasm ET sa lecture  ; le N.d.T. identifie le verset en image »  : « les Poètes 187 — l’exemple même du mathn de la leçon précédente, seul lieu célèbre où as-samāʾ précède une hamza brisée »  ; la note fait foi là où la source numérique manque  ."
+          "note": "Le SIGNE graphique de Qālūn  : « un POINT TRACÉ APRÈS L’ALIF du mot as-samāʾ », la kasra du second lieu pointée  ; le manuel enseigne le rasm ET sa lecture  ; le N.d.T. identifie le verset en image »  : « les Poètes 187, l’exemple même du mathn de la leçon précédente, seul lieu célèbre où as-samāʾ précède une hamza brisée »  ; la note fait foi là où la source numérique manque  ."
         },
         {
           "cible": "s’empressa d’interroger sa maîtresse",
-          "note": "La PÉDAGOGIE du scénario  : Fāṭima « S’EMPRESSA D’INTERROGER SA maîtresse »  ; la question précède la règle — la méthode du livre entier (Muḥammad et « jā ajaluhum », Fāṭima et le point de Qālūn)  ; l’objective comportementale suit  : « l’évocation de Dieu et l’œuvre pie pour purifier mon âme »  ; demander le pourquoi d’un signe, c’est déjà adorer."
+          "note": "La PÉDAGOGIE du scénario  : Fāṭima « S’EMPRESSA D’INTERROGER SA maîtresse »  ; la question précède la règle, la méthode du livre entier (Muḥammad et « jā ajaluhum », Fāṭima et le point de Qālūn)  ; l’objective comportementale suit  : « l’évocation de Dieu et l’œuvre pie pour purifier mon âme »  ; demander le pourquoi d’un signe, c’est déjà adorer."
         }
       ],
       "points": [
-        "Qālūn — le point après l’alif, signe de la kasra.",
-        "Le scénario — Fāṭima et sa maîtresse.",
-        "Les Poètes 187 — identifié par la N.d.T.",
+        "Qālūn, le point après l’alif, signe de la kasra.",
+        "Le scénario, Fāṭima et sa maîtresse.",
+        "Les Poètes 187, identifié par la N.d.T.",
         "Règle appliquée « comme il se doit »."
       ],
       "vocabulaire": [
         {
           "ar": "al-kasra",
           "translit": "al-kasra",
-          "fr": "la brisure — voyelle du second type"
+          "fr": "la brisure, voyelle du second type"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le mathn d’Ibn Barrī (Durar al-Lawāmiʿ) et l’exégèse du manuel (voies de Warsh et de Qālūn) font foi."
     },
     "18022": {
       "auteur": "IA-3, vague W130 (14/12/2026)",
-      "resume": "Les deux hamza ḍammés en deux mots, selon Qālūn — « le troisième type » des hamzas accordées en deux mots  : « les deux fermées (ḍamma) » ; le mathn : « — Warsh ; et de Qālūn est venu L’INVERSE de cela »  ; « et il ATTÉNUÉ la seconde QUAND ELLES SONT FERMÉES en lettre d’allongement : en les brisées, et ici »  ; « et il fut dit : plutôt, notre Warsh SUBSTITUE la seconde » ; glose : mā — « particule surajoutée »  .",
+      "resume": "Les deux hamza ḍammés en deux mots, selon Qālūn, « le troisième type » des hamzas accordées en deux mots  : « les deux fermées (ḍamma) » ; le mathn : « — Warsh ; et de Qālūn est venu L’INVERSE de cela »  ; « et il ATTÉNUÉ la seconde QUAND ELLES SONT FERMÉES en lettre d’allongement : en les brisées, et ici »  ; « et il fut dit : plutôt, notre Warsh SUBSTITUE la seconde » ; glose : mā, « particule surajoutée »  .",
       "notes": [
         {
           "cible": "l’inverse de cela",
-          "note": "L’INVERSION des deux voies  : ce que Warsh fait aux brisées, « de QĀLŪN est venu L’INVERSE de cela »  ; les voies se répondent lettre par lettre — mais inversément  ; l’objective 2 l’encadre  : « distinguer entre la transmission de Warsh et celle de Qālūn en ce type »  ; et l’objective comportementale  : « répondre à Dieu et à Son Messager en toutes mes affaires »  : obéir au récit, comme obéir à la règle."
+          "note": "L’INVERSION des deux voies  : ce que Warsh fait aux brisées, « de QĀLŪN est venu L’INVERSE de cela »  ; les voies se répondent lettre par lettre, mais inversément  ; l’objective 2 l’encadre  : « distinguer entre la transmission de Warsh et celle de Qālūn en ce type »  ; et l’objective comportementale  : « répondre à Dieu et à Son Messager en toutes mes affaires »  : obéir au récit, comme obéir à la règle."
         },
         {
           "cible": "atténue la seconde quand elles sont fermées",
-          "note": "La RÈGLE des fermées  : « ATTÉNUER la SECONDE QUAND ELLES SONT FERMÉES en lettre d’ALLONGEMENT »  ; « en les brisées, et ici »   — la règle des brisées s’étend aux ḍammées  ; et la divergence rapportée  : « il fut dit : plutôt, notre WARSH substitue la seconde »  ; la glose du mā  : « particule SURAJOUTÉE — le sens est : quand les deux sont f[ermées] »  ; le poème dit avec un mot de plus ce que la règle exige exactement."
+          "note": "La RÈGLE des fermées  : « ATTÉNUER la SECONDE QUAND ELLES SONT FERMÉES en lettre d’ALLONGEMENT »  ; « en les brisées, et ici », la règle des brisées s’étend aux ḍammées  ; et la divergence rapportée  : « il fut dit : plutôt, notre WARSH substitue la seconde »  ; la glose du mā  : « particule SURAJOUTÉE, le sens est : quand les deux sont f[ermées] »  ; le poème dit avec un mot de plus ce que la règle exige exactement."
         }
       ],
       "points": [
-        "Troisième type — les deux fermées.",
-        "Qālūn — l’inverse de Warsh.",
-        "Atténuation — en lettre d’allongement, comme aux brisées.",
-        "Divergence rapportée — Warsh substituerait.",
-        "Mā — particule surajoutée, glosée."
+        "Troisième type, les deux fermées.",
+        "Qālūn, l’inverse de Warsh.",
+        "Atténuation, en lettre d’allongement, comme aux brisées.",
+        "Divergence rapportée, Warsh substituerait.",
+        "Mā, particule surajoutée, glosée."
       ],
       "vocabulaire": [
         {
           "ar": "aḍ-ḍamma",
           "translit": "aḍ-ḍamma",
-          "fr": "la fermeture — voyelle du troisième type"
+          "fr": "la fermeture, voyelle du troisième type"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le mathn d’Ibn Barrī (Durar al-Lawāmiʿ) et l’exégèse du manuel (voies de Warsh et de Qālūn) font foi."
     },
     "18023": {
       "auteur": "IA-3, vague W130 (14/12/2026)",
-      "resume": "Les deux hamza de voyelles différentes en deux mots — le scénario : Muḥammad remarqua « DEUX POINTS ÉPAIS en lieu et place de la seconde hamza » — « tantôt tracé voyellé, et tantôt tracé dépouillé de voyelle »  ; le mathn : « — alors la seconde est ATTÉNUÉE »  ; « puis, si les deux diffèrent et que la première soit ouverte — en YĀʾ et en WĀW (وَاو) ELLE EST SUBSTITUÉE »  ; « comme la yāʾ et comme la wāw ; et si jamais elle survient la divergence »  ; objective : « prendre exemple sur les caractères de notre maître Yūsuf »  .",
+      "resume": "Les deux hamza de voyelles différentes en deux mots, le scénario : Muḥammad remarqua « DEUX POINTS ÉPAIS en lieu et place de la seconde hamza », « tantôt tracé voyellé, et tantôt tracé dépouillé de voyelle »  ; le mathn : « — alors la seconde est ATTÉNUÉE »  ; « puis, si les deux diffèrent et que la première soit ouverte, en YĀʾ et en WĀW (وَاو) ELLE EST SUBSTITUÉE »  ; « comme la yāʾ et comme la wāw ; et si jamais elle survient la divergence »  ; objective : « prendre exemple sur les caractères de notre maître Yūsuf »  .",
       "notes": [
         {
           "cible": "deux points épais en lieu et place de la seconde hamza",
-          "note": "L’INTERROGATION du scénario  : « DEUX POINTS ÉPAIS en lieu et place de la seconde hamza »   — « tantôt voyellé, tantôt dépouillé de voyelle »  ; le signe graphique varie selon le lieu  ; « par quoi répond-on à son interrogation ? »   — la réponse est la règle des quatre types  ; le rasm porte la règle en ses points  ."
+          "note": "L’INTERROGATION du scénario  : « DEUX POINTS ÉPAIS en lieu et place de la seconde hamza », « tantôt voyellé, tantôt dépouillé de voyelle »  ; le signe graphique varie selon le lieu  ; « par quoi répond-on à son interrogation ? », la réponse est la règle des quatre types  ; le rasm porte la règle en ses points  ."
         },
         {
           "cible": "en wāw (وَاو) elle est substituée",
-          "note": "La RÈGLE des différentes  : « si les deux diffèrent et que la première soit OUVERTE »   — « en YĀʾ et en WĀW ELLE EST SUBSTITUÉE »  ; « comme la yāʾ et comme la wāw »  ; la substitution suit la voyelle de la première  ; et le reste du mathn  : « si jamais elle survient la divergence »  ; l’objective comportementale donne le modèle  : « prendre exemple sur les caractères de notre maître Yūsuf »   — la sérénité dans l’épreuve, comme la règle dans l’exception."
+          "note": "La RÈGLE des différentes  : « si les deux diffèrent et que la première soit OUVERTE », « en YĀʾ et en WĀW ELLE EST SUBSTITUÉE »  ; « comme la yāʾ et comme la wāw »  ; la substitution suit la voyelle de la première  ; et le reste du mathn  : « si jamais elle survient la divergence »  ; l’objective comportementale donne le modèle  : « prendre exemple sur les caractères de notre maître Yūsuf », la sérénité dans l’épreuve, comme la règle dans l’exception."
         }
       ],
       "points": [
-        "Quatrième type — voyelles différentes.",
-        "Le signe — deux points épais, voyellé ou dépouillé.",
-        "Substitution — en yāʾ et en wāw selon la première voyelle.",
-        "Le modèle de Yūsuf — les caractères pris pour exemple."
+        "Quatrième type, voyelles différentes.",
+        "Le signe, deux points épais, voyellé ou dépouillé.",
+        "Substitution, en yāʾ et en wāw selon la première voyelle.",
+        "Le modèle de Yūsuf, les caractères pris pour exemple."
       ],
       "vocabulaire": [
         {
           "ar": "an-naqṭ",
           "translit": "an-naqṭ",
-          "fr": "le point — le signe porté au lieu de la hamza"
+          "fr": "le point, le signe porté au lieu de la hamza"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le mathn d’Ibn Barrī (Durar al-Lawāmiʿ) et l’exégèse du manuel (voies de Warsh et de Qālūn) font foi."
     },
     "18119": {
       "auteur": "IA-3, vague W130 (14/12/2026)",
-      "resume": "La rencontre du hamza interrogatif et du hamza de liaison — « la règle de la RENCONTRE de la hamza interrogative avec la hamza de liaison, en les noms et en les verbes »  ; le mathn : « en un allongement, loin de la hamza interrogative »  ; « Faṣl : et substitue la hamza de liaison du lām (لَام) — pour l’absence d’ambiguïté avec la hamza de liaison »  ; « et après elle ôte la hamza de liaison du verbe »  ; objectifs : la règle en les noms , « distinguer… en les noms et en les verbes », « fortifier mon âme contre les suggestions de Satan ».",
+      "resume": "La rencontre du hamza interrogatif et du hamza de liaison, « la règle de la RENCONTRE de la hamza interrogative avec la hamza de liaison, en les noms et en les verbes »  ; le mathn : « en un allongement, loin de la hamza interrogative »  ; « Faṣl : et substitue la hamza de liaison du lām (لَام), pour l’absence d’ambiguïté avec la hamza de liaison »  ; « et après elle ôte la hamza de liaison du verbe »  ; objectifs : la règle en les noms , « distinguer… en les noms et en les verbes », « fortifier mon âme contre les suggestions de Satan ».",
       "notes": [
         {
           "cible": "la rencontre de la hamza interrogative avec la hamza de liaison",
-          "note": "Le CHAPITRE défini par la rencontre  : « la hamza interrogative avec la hamza de LIAISON »   — « en les noms et en les verbes »  ; le mathn distribue  : « en un allongement »  ; « substitue la hamza de liaison du lām — pour l’absence d’AMBIGUÏTÉ »  ; « ôté la hamza de liaison du VERBE »  ; le nom et le verbe n’ont pas la même loi  ; l’objective 2 la distingue."
+          "note": "Le CHAPITRE défini par la rencontre  : « la hamza interrogative avec la hamza de LIAISON », « en les noms et en les verbes »  ; le mathn distribue  : « en un allongement »  ; « substitue la hamza de liaison du lām, pour l’absence d’AMBIGUÏTÉ »  ; « ôté la hamza de liaison du VERBE »  ; le nom et le verbe n’ont pas la même loi  ; l’objective 2 la distingue."
         },
         {
           "cible": "fortifier mon âme contre les suggestions",
-          "note": "L’OBJECTIVE comportementale  : « FORTIFIER mon âme contre les SUGGESTIONS de Satan »  ; la hamzat al-qaṭʿ de l’interrogation est la porte du sens  ; la distinguer de la liaison, c’est  Lire sans se laisser prendre  ; la lettre garde le lecteur comme le lecteur garde la lettre."
+          "note": "L’OBJECTIVE comportementale  : « FORTIFIER mon âme contre les SUGGESTIONS de Satan »  ; la hamzat al-qaṭʿ de l’interrogation est la porte du sens  ; la distinguer de la liaison, c’est Lire sans se laisser prendre  ; la lettre garde le lecteur comme le lecteur garde la lettre."
         }
       ],
       "points": [
-        "Interrogative + liaison — nom et verbe.",
-        "Nom — allongement, loin de l’interrogative.",
-        "Lām — substitution pour lever l’ambiguïté.",
-        "Verbe — la liaison ôtée après elle."
+        "Interrogative + liaison, nom et verbe.",
+        "Nom, allongement, loin de l’interrogative.",
+        "Lām, substitution pour lever l’ambiguïté.",
+        "Verbe, la liaison ôtée après elle."
       ],
       "vocabulaire": [
         {
           "ar": "hamzat al-waṣl",
           "translit": "hamzat al-waṣl",
-          "fr": "la hamza de liaison — tombée en cours de mot"
+          "fr": "la hamza de liaison, tombée en cours de mot"
         },
         {
           "ar": "hamzat al-qaṭʿ",
           "translit": "hamzat al-qaṭʿ",
-          "fr": "la hamza de coupe — ici l’interrogative"
+          "fr": "la hamza de coupe, ici l’interrogative"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le mathn d’Ibn Barrī (Durar al-Lawāmiʿ) et l’exégèse du manuel (voies de Warsh et de Qālūn) font foi."
     },
     "18124": {
       "auteur": "IA-3, vague W130 (14/12/2026)",
-      "resume": "L’interrogation redoublée (istifhām mukarrar) — « il peut advenir au Livre de Dieu que se REDOUBLE l’interrogation dont les lecteurs divergent »  ; chez Nāfiʿ « par ses deux transmetteurs Warsh et Qālūn, se trouvent des lieux de cela, qui diffèrent en leur règle »  ; le mathn : « FAIS ALORS DU SECOND d’entre elle un ÉNONCÉ »  ; « l’interrogation, si elle se redouble — à cause de son écriture en YĀʾ en le rasm »  ; « et inverse cela en an-Naml et au-dessus d’ar-Rūm (الرُّومُ) »  ; glose : al-istifhām — « le mot de l’interrogation »  .",
+      "resume": "L’interrogation redoublée (istifhām mukarrar), « il peut advenir au Livre de Dieu que se REDOUBLE l’interrogation dont les lecteurs divergent »  ; chez Nāfiʿ « par ses deux transmetteurs Warsh et Qālūn, se trouvent des lieux de cela, qui diffèrent en leur règle »  ; le mathn : « FAIS ALORS DU SECOND d’entre elle un ÉNONCÉ »  ; « l’interrogation, si elle se redouble, à cause de son écriture en YĀʾ en le rasm »  ; « et inverse cela en an-Naml et au-dessus d’ar-Rūm (الرُّومُ) »  ; glose : al-istifhām, « le mot de l’interrogation »  .",
       "notes": [
         {
           "cible": "fais alors du second d’entre elle un énoncé",
-          "note": "La RÈGLE du redoublement  : « FAIS ALORS DU SECOND d’entre elle un ÉNONCÉ »   — la seconde interrogation se lit comme un khabar  ; « à cause de son écriture en YĀʾ en le RASM »  : la graphie justifie la lecture  ; l’objective 2 la saisit  : « chez l’imam Nāfiʿ »  ; l’interrogation devient énoncé — le sens porte la lettre."
+          "note": "La RÈGLE du redoublement  : « FAIS ALORS DU SECOND d’entre elle un ÉNONCÉ », la seconde interrogation se lit comme un khabar  ; « à cause de son écriture en YĀʾ en le RASM »  : la graphie justifie la lecture  ; l’objective 2 la saisit  : « chez l’imam Nāfiʿ »  ; l’interrogation devient énoncé, le sens porte la lettre."
         },
         {
           "cible": "et inverse cela en an-Naml",
-          "note": "Les EXCEPTIONS nommées  : « INVERSE cela en an-NAML et au-dessus d’AR-RŪM »  ; deux sourates — deux lieux où la règle se retourne  ; l’objective comportementale suit  : « incarner les valeurs de la purification de l’âme et de sa réforme »  ; connaître l’exception est une réforme du regard."
+          "note": "Les EXCEPTIONS nommées  : « INVERSE cela en an-NAML et au-dessus d’AR-RŪM »  ; deux sourates, deux lieux où la règle se retourne  ; l’objective comportementale suit  : « incarner les valeurs de la purification de l’âme et de sa réforme »  ; connaître l’exception est une réforme du regard."
         }
       ],
       "points": [
-        "Istifhām mukarrar — l’interrogation redoublée.",
-        "Le second — lu comme un énoncé.",
-        "La cause — l’écriture en yāʾ au rasm.",
-        "An-Naml et ar-Rūm — les lieux inversés."
+        "Istifhām mukarrar, l’interrogation redoublée.",
+        "Le second, lu comme un énoncé.",
+        "La cause, l’écriture en yāʾ au rasm.",
+        "An-Naml et ar-Rūm, les lieux inversés."
       ],
       "vocabulaire": [
         {
           "ar": "al-istifhām",
           "translit": "al-istifhām",
-          "fr": "l’interrogation — le mot qui interroge"
+          "fr": "l’interrogation, le mot qui interroge"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le mathn d’Ibn Barrī (Durar al-Lawāmiʿ) et l’exégèse du manuel (voies de Warsh et de Qālūn) font foi."
     },
     "18379": {
       "auteur": "IA-3, vague W130 (14/12/2026)",
-      "resume": "Applications sur le double hamza — deux activités ; la première : « J’EXPLOITE MES ACQUIS PRÉCÉDENTS et réponds aux questions »   — six questions : espèces en un mot chez Warsh et Qālūn  ; accordées en voyelle en deux mots  ; « quand la seconde… est-elle atténuée ? quand substituée en une wāw (وَاو) ? et quand en une yāʾ ?»  ; « la hamza interrogative entrée sur la hamza de liaison ouverte, celle qui accompagne l’article de définition »  ; l’interrogation redoublée  ; « le témoignage de la règle… du mathn ad-Durar al-lawāmiʾ »  ; objectif : « incarner les valeurs de la foi en l’invisible pour purifier mon âme ».",
+      "resume": "Applications sur le double hamza, deux activités ; la première : « J’EXPLOITE MES ACQUIS PRÉCÉDENTS et réponds aux questions », six questions : espèces en un mot chez Warsh et Qālūn  ; accordées en voyelle en deux mots  ; « quand la seconde… est-elle atténuée ? quand substituée en une wāw (وَاو) ? et quand en une yāʾ ?»  ; « la hamza interrogative entrée sur la hamza de liaison ouverte, celle qui accompagne l’article de définition »  ; l’interrogation redoublée  ; « le témoignage de la règle… du mathn ad-Durar al-lawāmiʾ »  ; objectif : « incarner les valeurs de la foi en l’invisible pour purifier mon âme ».",
       "notes": [
         {
           "cible": "J’exploite mes acquis précédents",
@@ -313,482 +313,482 @@
         },
         {
           "cible": "témoignage de la règle de l’interrogation redoublée",
-          "note": "La question 6, le MATHN comme témoins  : « je cite le TÉMOIGNAGE de la règle de l’interrogation redoublée du MATHN ad-Durar al-lawāmiʾ »  ; l’élève rapporte le vers du poème qui porte la règle  ; la mémoire du rasm passe par la mémoire du vers  ; l’objective comportementale en fait un acte de foi  : « la foi en l’invisible » — le verset que l’on ne voit pas mais que l’on garde."
+          "note": "La question 6, le MATHN comme témoins  : « je cite le TÉMOIGNAGE de la règle de l’interrogation redoublée du MATHN ad-Durar al-lawāmiʾ »  ; l’élève rapporte le vers du poème qui porte la règle  ; la mémoire du rasm passe par la mémoire du vers  ; l’objective comportementale en fait un acte de foi  : « la foi en l’invisible », le verset que l’on ne voit pas mais que l’on garde."
         }
       ],
       "points": [
-        "Deux activités — bilan et application.",
-        "Six questions — tout le cycle du double hamza.",
-        "Le mathn — témoin cité de la règle."
+        "Deux activités, bilan et application.",
+        "Six questions, tout le cycle du double hamza.",
+        "Le mathn, témoin cité de la règle."
       ],
       "vocabulaire": [
         {
           "ar": "ad-Durar al-lawāmiʾ",
           "translit": "",
-          "fr": "les perles brillantes — le mathn d’Ibn Barrī"
+          "fr": "les perles brillantes, le mathn d’Ibn Barrī"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le mathn d’Ibn Barrī (Durar al-Lawāmiʿ) et l’exégèse du manuel (voies de Warsh et de Qālūn) font foi."
     },
     "18381": {
       "auteur": "IA-3, vague W130 (14/12/2026)",
-      "resume": "Le hamza unique — l’altération du hamza initial — le scénario : « pourquoi l’on lit al-mūminūna, avec la WĀW (وَاو) d’allongement, et non al-muʾminūna, avec la hamza ?»   (al-Ḥujurāt 10 — identification certaine en N.d.T.) ; réponse : « c’est là une hamza simple, QUE L’IMAM WARSH SUBSTITUE EN UNE WĀW (وَاو) d’allongement »  ; objectifs : « ce que Warsh substitue du hamza simple survenant en fāʾ du mot »  ; « distinguer entre ce que Warsh substitue… et ce que substituent TOUS les lecteurs »  ; « témoigner ma disposition à respecter autrui et à veiller sur ses droits ».",
+      "resume": "Le hamza unique, l’altération du hamza initial, le scénario : « pourquoi l’on lit al-mūminūna, avec la WĀW (وَاو) d’allongement, et non al-muʾminūna, avec la hamza ?»   (al-Ḥujurāt 10, identification certaine en N.d.T.) ; réponse : « c’est là une hamza simple, QUE L’IMAM WARSH SUBSTITUE EN UNE WĀW (وَاو) d’allongement »  ; objectifs : « ce que Warsh substitue du hamza simple survenant en fāʾ du mot »  ; « distinguer entre ce que Warsh substitue… et ce que substituent TOUS les lecteurs »  ; « témoigner ma disposition à respecter autrui et à veiller sur ses droits ».",
       "notes": [
         {
           "cible": "pourquoi l’on lit al-mūminūna",
-          "note": "La QUESTION de l’élève, d’un verset connu  : « POURQUOI l’on lit al-MŪMINŪNA, avec la wāw d’allongement »  ; le N.d.T. identifie certainement al-Ḥujurāt 10 — « les croyants ne sont que frères »  ; la réponse en une phrase  : « une hamza simple » — substituée par Warsh  ; la pédagogie scénique continue  ; la question naïve porte la règle entière."
+          "note": "La QUESTION de l’élève, d’un verset connu  : « POURQUOI l’on lit al-MŪMINŪNA, avec la wāw d’allongement »  ; le N.d.T. identifie certainement al-Ḥujurāt 10, « les croyants ne sont que frères »  ; la réponse en une phrase  : « une hamza simple », substituée par Warsh  ; la pédagogie scénique continue  ; la question naïve porte la règle entière."
         },
         {
           "cible": "que l’imam Warsh substitue en une wāw",
-          "note": "La RÈGLE de Warsh, posée par la réponse  : la hamza simple initiale — « Warsh SUBSTITUE en une WĀW d’allongement »  ; et la délimitation demandée  : « distinguer entre ce que WARSH substitue… et ce que substituent TOUS les lecteurs »  ; la particularité de Warsh contre le commun  ; l’objective comportementale élargit »  : « respecter autrui et veiller sur ses droits »  : chaque voie a son droit, qu’il faut savoir laisser."
+          "note": "La RÈGLE de Warsh, posée par la réponse  : la hamza simple initiale, « Warsh SUBSTITUE en une WĀW d’allongement »  ; et la délimitation demandée  : « distinguer entre ce que WARSH substitue… et ce que substituent TOUS les lecteurs »  ; la particularité de Warsh contre le commun  ; l’objective comportementale élargit »  : « respecter autrui et veiller sur ses droits »  : chaque voie a son droit, qu’il faut savoir laisser."
         }
       ],
       "points": [
-        "Hamza simple — en tête du mot (fāʾ du mot).",
-        "Warsh — substitution en wāw d’allongement.",
-        "Al-mūminūna — le scénario d’al-Ḥujurāt 10.",
+        "Hamza simple, en tête du mot (fāʾ du mot).",
+        "Warsh, substitution en wāw d’allongement.",
+        "Al-mūminūna, le scénario d’al-Ḥujurāt 10.",
         "Particulier de Warsh vs commun des lecteurs."
       ],
       "vocabulaire": [
         {
           "ar": "al-hamza al-mufrada",
           "translit": "",
-          "fr": "la hamza simple — non redoublée"
+          "fr": "la hamza simple, non redoublée"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le mathn d’Ibn Barrī (Durar al-Lawāmiʿ) et l’exégèse du manuel (voies de Warsh et de Qālūn) font foi."
     },
     "18382": {
       "auteur": "IA-3, vague W130 (14/12/2026)",
-      "resume": "Le hamza unique en position de ʿayn ou de lām — « Warsh… lut les deux mots adh-dhiʾbu et biʾrin ainsi : adh-dhību et bīrin , SUBSTITUANT LA HAMZA QUIESCENTE EN UNE YĀʾ, elle étant l’ʿAYN du mot »  ; « et il lut an-nasīʾa ainsi : an-nasiyya, en une yāʾ REDOUBLÉE… elle étant le lām (لَام) du mot — CONTREDISANT Qālūn en cela »  ; le mathn : « pour Nāfiʿ — SAUF en le lieu de biʾs »  ; objectifs : distinguer ce que substituent Warsh et Qālūn  ; « être bon envers mes deux parents et veiller sur leurs droits ».",
+      "resume": "Le hamza unique en position de ʿayn ou de lām, « Warsh… lut les deux mots adh-dhiʾbu et biʾrin ainsi : adh-dhību et bīrin , SUBSTITUANT LA HAMZA QUIESCENTE EN UNE YĀʾ, elle étant l’ʿAYN du mot »  ; « et il lut an-nasīʾa ainsi : an-nasiyya, en une yāʾ REDOUBLÉE… elle étant le lām (لَام) du mot, CONTREDISANT Qālūn en cela »  ; le mathn : « pour Nāfiʿ, SAUF en le lieu de biʾs »  ; objectifs : distinguer ce que substituent Warsh et Qālūn  ; « être bon envers mes deux parents et veiller sur leurs droits ».",
       "notes": [
         {
           "cible": "substituant la hamza quiescente en une yā ʾ",
-          "note": "La RÈGLE des deux positions  : la hamza en ʿAYN — « adh-dhību et bīrin » par substitution en une yāʾ  ; la hamza en lām — « an-nasiyya, en une yāʾ REDOUBLÉE »  ; « contredisant Qālūn en cela »  ; l’objective 2 demande l’accord ET la divergence  : « où est leur accord ? et où leur divergence ? »  ; chaque position du mot a sa lecture  ."
+          "note": "La RÈGLE des deux positions  : la hamza en ʿAYN, « adh-dhību et bīrin » par substitution en une yāʾ  ; la hamza en lām, « an-nasiyya, en une yāʾ REDOUBLÉE »  ; « contredisant Qālūn en cela »  ; l’objective 2 demande l’accord ET la divergence  : « où est leur accord ? et où leur divergence ? »  ; chaque position du mot a sa lecture  ."
         },
         {
           "cible": "sauf en le lieu de biʾs",
-          "note": "L’EXCEPTION du mathn  : « pour Nāfiʿ — SAUF en le LIEU de biʾs »  ; le vers nomme l’exception à côté de la règle  ; l’objective comportementale s’aligne  : « être bon envers mes deux parents — veiller sur leurs droits »  ; la règle et son exception, comme le droit et sa vigilance."
+          "note": "L’EXCEPTION du mathn  : « pour Nāfiʿ, SAUF en le LIEU de biʾs »  ; le vers nomme l’exception à côté de la règle  ; l’objective comportementale s’aligne  : « être bon envers mes deux parents, veiller sur leurs droits »  ; la règle et son exception, comme le droit et sa vigilance."
         }
       ],
       "points": [
-        "Hamza en ʿayn — substitution en yāʾ (adh-dhību, bīrin).",
-        "Hamza en lām — yāʾ redoublée (an-nasiyya).",
-        "Qālūn contredit — la divergence posée.",
-        "Biʾs — l’exception nommée."
+        "Hamza en ʿayn, substitution en yāʾ (adh-dhību, bīrin).",
+        "Hamza en lām, yāʾ redoublée (an-nasiyya).",
+        "Qālūn contredit, la divergence posée.",
+        "Biʾs, l’exception nommée."
       ],
       "vocabulaire": [
         {
           "ar": "al-hamza sākina",
           "translit": "al-hamza sākina",
-          "fr": "la hamza quiescente — sans voyelle"
+          "fr": "la hamza quiescente, sans voyelle"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le mathn d’Ibn Barrī (Durar al-Lawāmiʿ) et l’exégèse du manuel (voies de Warsh et de Qālūn) font foi."
     },
     "18384": {
       "auteur": "IA-3, vague W130 (14/12/2026)",
-      "resume": "Les règles du transfert de voyelle (naql) — « la hamza est une lettre difficile… certains lecteurs l’atténuèrent, la substituèrent, l’élidèrent — et l’on TRANSFÈRE parfois sa voyelle au quiescent qui la précède »  ; le mathn : « et l’énoncé de qui le transmet, et qui le délaisse »  ; « le propos en les règles du transfert de la voyelle — AU QUIESCENT SAIN, PLACÉ AVANT, SÉPARÉ d’elle »  ; « la voyelle de la hamza, pour Warsh, SE TRANSFÈRE »  ; objectif : « la sincérité (ikhlāṣ) dans mon adoration ».",
+      "resume": "Les règles du transfert de voyelle (naql), « la hamza est une lettre difficile… certains lecteurs l’atténuèrent, la substituèrent, l’élidèrent, et l’on TRANSFÈRE parfois sa voyelle au quiescent qui la précède »  ; le mathn : « et l’énoncé de qui le transmet, et qui le délaisse »  ; « le propos en les règles du transfert de la voyelle, AU QUIESCENT SAIN, PLACÉ AVANT, SÉPARÉ d’elle »  ; « la voyelle de la hamza, pour Warsh, SE TRANSFÈRE »  ; objectif : « la sincérité (ikhlāṣ) dans mon adoration ».",
       "notes": [
         {
           "cible": "au quiescent sain, placé avant, séparé d’elle",
-          "note": "Les CONDITIONS du transfert, en trois mots  : « au QUIESCENT SAIN » — sans faiblesse  ; « PLACÉ AVANT » — le son qui précède  ; « SÉPARÉ d’elle » — ni contigu ni même mot  ; le mathn donne aussi les deux partis  : « qui le TRANSMET, et qui le DÉLaisse »  ; la règle tient dans la définition même  ."
+          "note": "Les CONDITIONS du transfert, en trois mots  : « au QUIESCENT SAIN », sans faiblesse  ; « PLACÉ AVANT », le son qui précède  ; « SÉPARÉ d’elle », ni contigu ni même mot  ; le mathn donne aussi les deux partis  : « qui le TRANSMET, et qui le DÉLaisse »  ; la règle tient dans la définition même  ."
         },
         {
           "cible": "voyelle de la hamza, pour Warsh, se transfère",
-          "note": "La MARQUE de Warsh  : « la voyelle de la hamza, POUR WARSH, SE TRANSFÈRE »  ; le quatrième geste du chapitre hamza — après atténuation, substitution, élision  ; l’objective comportementale en prend la teinte  : « la sincérité (ikhlāṣ) dans mon adoration »  : le transfert honnête d’un son à son voisin, comme l’acte voué à Dieu seul."
+          "note": "La MARQUE de Warsh  : « la voyelle de la hamza, POUR WARSH, SE TRANSFÈRE »  ; le quatrième geste du chapitre hamza, après atténuation, substitution, élision  ; l’objective comportementale en prend la teinte  : « la sincérité (ikhlāṣ) dans mon adoration »  : le transfert honnête d’un son à son voisin, comme l’acte voué à Dieu seul."
         }
       ],
       "points": [
-        "Naql — la voyelle transférée au quiescent.",
+        "Naql, la voyelle transférée au quiescent.",
         "Conditions : sain, placé avant, séparé.",
         "Deux partis : le transmettre ou le délaisser.",
-        "Warsh — la voie du transfert."
+        "Warsh, la voie du transfert."
       ],
       "vocabulaire": [
         {
           "ar": "an-naql",
           "translit": "an-naql",
-          "fr": "le transfert — de la voyelle au quiescent précédent"
+          "fr": "le transfert, de la voyelle au quiescent précédent"
         },
         {
           "ar": "al-ikhlāṣ",
           "translit": "al-ikhlāṣ",
-          "fr": "la sincérité — l’adoration pure"
+          "fr": "la sincérité, l’adoration pure"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le mathn d’Ibn Barrī (Durar al-Lawāmiʿ) et l’exégèse du manuel (voies de Warsh et de Qālūn) font foi."
     },
     "18385": {
       "auteur": "IA-3, vague W130 (14/12/2026)",
-      "resume": "Le transfert de voyelle vers le lām de l’article — le scénario : Zaynab lit « la terre » (al-ʾarḍa) « en RÉALISANT LA HAMZA du mot »  ; « sa sœur l’avertit alors de la lire par le transfert — car c’est selon la transmission de Warsh qu’elle lit »  ; la conseil  : « il est un devoir D’APPRENDRE LES RÈGLES DE LA TRANSMISSION SELON LAQUELLE on lit »  ; objectifs : le statut du transfert au lām de l’article , « le mot kitābiyah », « me porter promptement aux œuvres bonnes, saisir mes heures »  ",
+      "resume": "Le transfert de voyelle vers le lām de l’article, le scénario : Zaynab lit « la terre » (al-ʾarḍa) « en RÉALISANT LA HAMZA du mot »  ; « sa sœur l’avertit alors de la lire par le transfert, car c’est selon la transmission de Warsh qu’elle lit »  ; la conseil  : « il est un devoir D’APPRENDRE LES RÈGLES DE LA TRANSMISSION SELON LAQUELLE on lit »  ; objectifs : le statut du transfert au lām de l’article , « le mot kitābiyah », « me porter promptement aux œuvres bonnes, saisir mes heures »  ",
       "notes": [
         {
           "cible": "en réalisant la hamza du mot",
-          "note": "Le SCÉNARIO du chapitre  : Zaynab lit al-ʾarḍa « en RÉALISANT LA HAMZA »   (taḥqīq)  ; « sa sœur l’avertit alors de la lire par le TRANSFERT »   (naql)  ; deux sœurs, deux gestes, une seule transmission  ; le N.d.T. note que le verset en image n’est pas restitué par le scan   — la leçon continue sur le mot."
+          "note": "Le SCÉNARIO du chapitre  : Zaynab lit al-ʾarḍa « en RÉALISANT LA HAMZA »   (taḥqīq)  ; « sa sœur l’avertit alors de la lire par le TRANSFERT »   (naql)  ; deux sœurs, deux gestes, une seule transmission  ; le N.d.T. note que le verset en image n’est pas restitué par le scan, la leçon continue sur le mot."
         },
         {
           "cible": "d’apprendre les règles de la transmission selon laquelle",
-          "note": "La LEÇON pédagogique du scénario  : « il est un DEVOIR d’apprendre les règles de la TRANSMISSION SELON LAQUELLE on lit »  ; lire Warsh, c’est connaître Warsh  ; la règle ne s’applique pas en général — elle s’applique dans une voie nommée  ; l’objective comportementale suit la même urgence  : « me porter promptement aux œuvres bonnes, saisir mes heures »  ."
+          "note": "La LEÇON pédagogique du scénario  : « il est un DEVOIR d’apprendre les règles de la TRANSMISSION SELON LAQUELLE on lit »  ; lire Warsh, c’est connaître Warsh  ; la règle ne s’applique pas en général, elle s’applique dans une voie nommée  ; l’objective comportementale suit la même urgence  : « me porter promptement aux œuvres bonnes, saisir mes heures »  ."
         }
       ],
       "points": [
-        "Al-ʾarḍa — le scénario de la hamza réalisée.",
-        "La sœur avertit — lire par le transfert, selon Warsh.",
-        "Devoir — apprendre les règles de SA transmission.",
-        "Kitābiyah — le mot du statut."
+        "Al-ʾarḍa, le scénario de la hamza réalisée.",
+        "La sœur avertit, lire par le transfert, selon Warsh.",
+        "Devoir, apprendre les règles de SA transmission.",
+        "Kitābiyah, le mot du statut."
       ],
       "vocabulaire": [
         {
           "ar": "al-ʾarḍa",
           "translit": "al-ʾarḍa",
-          "fr": "la terre — le mot du scénario"
+          "fr": "la terre, le mot du scénario"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le mathn d’Ibn Barrī (Durar al-Lawāmiʿ) et l’exégèse du manuel (voies de Warsh et de Qālūn) font foi."
     },
     "18386": {
       "auteur": "IA-3, vague W130 (14/12/2026)",
-      "resume": "Le transfert de voyelle chez Nāfiʿ et sa justification — « Warsh s’était distingué par le transfert, sans que Qālūn y participât ; mais voici des mots EN NOMBRE COMPTÉ sur lesquels les deux transmetteurs de Nāfiʿ S’ACCORDÈRENT à transférer, sans diverger »  ; le mathn : « \" soutien \", \" maintenant \", et \" les premiers ʿ Ād \" ensemble »  ; « et ils transférèrent pour Nāfiʿ un mot transféré : leur transfert — en la connexion »  ; objectifs : « la faces de lecture établies »  ; « me parer d’humilité, éviter l’orgueil et l’injustice ».",
+      "resume": "Le transfert de voyelle chez Nāfiʿ et sa justification, « Warsh s’était distingué par le transfert, sans que Qālūn y participât ; mais voici des mots EN NOMBRE COMPTÉ sur lesquels les deux transmetteurs de Nāfiʿ S’ACCORDÈRENT à transférer, sans diverger »  ; le mathn : « \" soutien \", \" maintenant \", et \" les premiers ʿ Ād \" ensemble »  ; « et ils transférèrent pour Nāfiʿ un mot transféré : leur transfert, en la connexion »  ; objectifs : « la faces de lecture établies »  ; « me parer d’humilité, éviter l’orgueil et l’injustice ».",
       "notes": [
         {
           "cible": "en nombre compté sur lesquels les deux transmetteurs",
-          "note": "L’ACCORD des deux transmetteurs  : « des mots EN NOMBRE COMPTÉ sur lesquels Warsh et Qālūn S’ACCORDÈRENT à transférer — sans diverger en cela »  ; l’exception inverse la règle du livre   (Warsh seul, d’ordinaire)  ; l’objective 2 la nomme  : « les faces de lecture établies de Warsh et Qālūn »  ; l’accord aussi se transmet, comme la divergence."
+          "note": "L’ACCORD des deux transmetteurs  : « des mots EN NOMBRE COMPTÉ sur lesquels Warsh et Qālūn S’ACCORDÈRENT à transférer, sans diverger en cela »  ; l’exception inverse la règle du livre   (Warsh seul, d’ordinaire)  ; l’objective 2 la nomme  : « les faces de lecture établies de Warsh et Qālūn »  ; l’accord aussi se transmet, comme la divergence."
         },
         {
           "cible": "les premiers ʿ Ād",
-          "note": "Les TROIS mots comptés  : « \" soutien \", \" maintenant \", et \" les premiers ʿ Ād \" ENSEMBLE »  ; puis « un mot transféré »  : « leur transfert — en la connexion »  ; l’objective comportementale encadre la leçon  : « me parer d’humilité, éviter l’orgueil et l’injustice »  ; compter les mots, c’est ne pas étendre la règle au-delà d’elle-même — l’humilité de la science  ."
+          "note": "Les TROIS mots comptés  : « \" soutien \", \" maintenant \", et \" les premiers ʿ Ād \" ENSEMBLE »  ; puis « un mot transféré »  : « leur transfert, en la connexion »  ; l’objective comportementale encadre la leçon  : « me parer d’humilité, éviter l’orgueil et l’injustice »  ; compter les mots, c’est ne pas étendre la règle au-delà d’elle-même, l’humilité de la science  ."
         }
       ],
       "points": [
-        "Accord de Warsh et Qālūn — sur des mots comptés pour le naql.",
-        "Trois mots — soutien, maintenant, les premiers ʿĀd.",
-        "Faces de lecture établies — les deux voies.",
-        "Humilité — la règle n’est pas étendue."
+        "Accord de Warsh et Qālūn, sur des mots comptés pour le naql.",
+        "Trois mots, soutien, maintenant, les premiers ʿĀd.",
+        "Faces de lecture établies, les deux voies.",
+        "Humilité, la règle n’est pas étendue."
       ],
       "vocabulaire": [
         {
           "ar": "al-ittifāq",
           "translit": "al-ittifāq",
-          "fr": "l’accord — des deux transmetteurs de Nāfiʿ"
+          "fr": "l’accord, des deux transmetteurs de Nāfiʿ"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le mathn d’Ibn Barrī (Durar al-Lawāmiʿ) et l’exégèse du manuel (voies de Warsh et de Qālūn) font foi."
     },
     "18512": {
       "auteur": "IA-3, vague W130 (14/12/2026)",
-      "resume": "Le statut du ḏāl de « iḏ » — le scénario : après la correction de sa planche, Muḥammad « s’était trompé en le pointage du mot \" idh \" »  : « il n’avait point marqué le sukkūn du dhāl (ذَال) de \" idh \", et avait redoublé le jīm (جِيم) qui la suit ; mais son maître marqua le sukkūn sur le dhāl, retira la shadda du jīm »  ; N.d.T. : « il n’est au Coran que deux lieux du dhāl de \" idh \" devant le jīm : la Vache 2 : 125 et les Coalisés 33 : 9 »  ; objectifs : iẓhār/idghām  ; « tenir pour certain que les paroles de Dieu sont vérité et véracité ».",
+      "resume": "Le statut du ḏāl de « iḏ », le scénario : après la correction de sa planche, Muḥammad « s’était trompé en le pointage du mot \" idh \" »  : « il n’avait point marqué le sukkūn du dhāl (ذَال) de \" idh \", et avait redoublé le jīm (جِيم) qui la suit ; mais son maître marqua le sukkūn sur le dhāl, retira la shadda du jīm »  ; N.d.T. : « il n’est au Coran que deux lieux du dhāl de \" idh \" devant le jīm : la Vache 2 : 125 et les Coalisés 33 : 9 »  ; objectifs : iẓhār/idghām  ; « tenir pour certain que les paroles de Dieu sont vérité et véracité ».",
       "notes": [
         {
           "cible": "il n’avait point marqu é le sukkūn du dhāl",
-          "note": "La FAUTE de planche, corrigée — le chapitre en acte  : ne pas marquer « le sukkūn du dhāl » et « redoubler le jīm qui la suit »   = écrire l’idghām  ; le maître rétablit  : « le sukkūn sur le dhāl, retira la shadda du jīm »   = l’iẓhār  ; le pointage de la planche EST la règle du chapitre  ; l’objective comportementale élève  : « tenir pour certain que les paroles de Dieu sont vérité et véracité »  : le signe juste vaut la parole juste."
+          "note": "La FAUTE de planche, corrigée, le chapitre en acte  : ne pas marquer « le sukkūn du dhāl » et « redoubler le jīm qui la suit »   = écrire l’idghām  ; le maître rétablit  : « le sukkūn sur le dhāl, retira la shadda du jīm »   = l’iẓhār  ; le pointage de la planche EST la règle du chapitre  ; l’objective comportementale élève  : « tenir pour certain que les paroles de Dieu sont vérité et véracité »  : le signe juste vaut la parole juste."
         },
         {
           "cible": "la Vache 2 : 125 et les Coalisés",
-          "note": "L’IDENTIFICATION par la N.d.T.  : « il n’est au Coran que DEUX lieux du dhāl de \" idh \" devant le jīm »  ; le verset en image du manuel n’est pas restitué par le scan  ; la note compte les lieux et les nomme   — la Vache 2 : 125, les Coalisés 33 : 9  ; l’appareil remplace l’image par le savoir, sans inventer."
+          "note": "L’IDENTIFICATION par la N.d.T.  : « il n’est au Coran que DEUX lieux du dhāl de \" idh \" devant le jīm »  ; le verset en image du manuel n’est pas restitué par le scan  ; la note compte les lieux et les nomme, la Vache 2 : 125, les Coalisés 33 : 9  ; l’appareil remplace l’image par le savoir, sans inventer."
         }
       ],
       "points": [
-        "Iḏ devant jīm — iẓhār, deux seuls lieux.",
-        "La planche — la règle en acte.",
-        "Sukūn et shadda — les deux gestes du pointage.",
-        "Vérité et véracité — l’objective de la lettre."
+        "Iḏ devant jīm, iẓhār, deux seuls lieux.",
+        "La planche, la règle en acte.",
+        "Sukūn et shadda, les deux gestes du pointage.",
+        "Vérité et véracité, l’objective de la lettre."
       ],
       "vocabulaire": [
         {
           "ar": "al-iẓhār",
           "translit": "al-iẓhār",
-          "fr": "la manifestation — la lettre laissée claire"
+          "fr": "la manifestation, la lettre laissée claire"
         },
         {
           "ar": "al-idghām",
           "translit": "al-idghām",
-          "fr": "l’assimilation — la lettre fondue dans la suivante"
+          "fr": "l’assimilation, la lettre fondue dans la suivante"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le mathn d’Ibn Barrī (Durar al-Lawāmiʿ) et l’exégèse du manuel (voies de Warsh et de Qālūn) font foi."
     },
     "18534": {
       "auteur": "IA-3, vague W130 (14/12/2026)",
-      "resume": "Le dāl de « qad » — « qad est une des lettres de la langue arabe : les grammairiens parlent de ses sens et de sa syntaxe ; les lecteurs, de l’assimilation et de la manifestation de son dāl devant ce qui la suit »  ; « elle se MANIFESTE devant certaines lettres, S’ASSIMILE devant d’autres — et ils divergent en certains de ces lieux »  ; objectifs : les lettres accordées entre Warsh et Qālūn  ; « m’engager en la sauvegarde des droits de l’homme ».",
+      "resume": "Le dāl de « qad », « qad est une des lettres de la langue arabe : les grammairiens parlent de ses sens et de sa syntaxe ; les lecteurs, de l’assimilation et de la manifestation de son dāl devant ce qui la suit »  ; « elle se MANIFESTE devant certaines lettres, S’ASSIMILE devant d’autres, et ils divergent en certains de ces lieux »  ; objectifs : les lettres accordées entre Warsh et Qālūn  ; « m’engager en la sauvegarde des droits de l’homme ».",
       "notes": [
         {
           "cible": "les grammairiens parlent de ses sens et de sa syntaxe",
-          "note": "Le PONT des sciences  : « les GRAMMAIRIENS parlent de ses sens et de sa syntaxe »   — « les LECTEURS, de l’assimilation et de la manifestation »  ; le même mot porte deux sciences  ; la leçon 19 le reprendra pour le tāʾ du féminin  ; le tajwīd suppose la grammaire apprise — l’ordre du programme."
+          "note": "Le PONT des sciences  : « les GRAMMAIRIENS parlent de ses sens et de sa syntaxe », « les LECTEURS, de l’assimilation et de la manifestation »  ; le même mot porte deux sciences  ; la leçon 19 le reprendra pour le tāʾ du féminin  ; le tajwīd suppose la grammaire apprise, l’ordre du programme."
         },
         {
           "cible": "elle se manifeste devant certaines lettres",
-          "note": "La RÈGLE bipartite du dāl  : « se MANIFESTE devant CERTAINES lettres » — « S’ASSIMILE devant d’AUTRES »  ; « et ils divergent en CERTAINS de ces lieux »  ; l’objective comportementale ouvre sur l’éthique  : « m’engager en la sauvegarde des droits de l’homme »  ; savoir ce qui s’accorde et ce qui diverge — c’est déjà protéger un droit."
+          "note": "La RÈGLE bipartite du dāl  : « se MANIFESTE devant CERTAINES lettres », « S’ASSIMILE devant d’AUTRES »  ; « et ils divergent en CERTAINS de ces lieux »  ; l’objective comportementale ouvre sur l’éthique  : « m’engager en la sauvegarde des droits de l’homme »  ; savoir ce qui s’accorde et ce qui diverge, c’est déjà protéger un droit."
         }
       ],
       "points": [
-        "Qad — double vie : grammaire et tajwīd.",
-        "Manifestation / assimilation — selon la lettre suivante.",
-        "Accord et divergence — Warsh vs Qālūn."
+        "Qad, double vie : grammaire et tajwīd.",
+        "Manifestation / assimilation, selon la lettre suivante.",
+        "Accord et divergence, Warsh vs Qālūn."
       ],
       "vocabulaire": [
         {
           "ar": "qad",
           "translit": "qad",
-          "fr": "la particule — dont le dāl se règle"
+          "fr": "la particule, dont le dāl se règle"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le mathn d’Ibn Barrī (Durar al-Lawāmiʿ) et l’exégèse du manuel (voies de Warsh et de Qālūn) font foi."
     },
     "18537": {
       "auteur": "IA-3, vague W130 (14/12/2026)",
-      "resume": "Le tāʾ du féminin — « le tāʾ du féminin (tāʾ at-taʾnīth) S’ATTACHE au verbe passé et INDIQUE que l’agent du verbe est féminin — comme tu l’as appris en la matière de la grammaire et de la morphologie »  ; « les lecteurs y divergent ; et CE QUI NOUS IMPORTE ICI est la lecture de l’imam Nāfiʿ, par la transmission de Warsh et de Qālūn »  ; objectifs : « les lettres accordées et divergentes » , « veiller à éviter l’injustice ».",
+      "resume": "Le tāʾ du féminin, « le tāʾ du féminin (tāʾ at-taʾnīth) S’ATTACHE au verbe passé et INDIQUE que l’agent du verbe est féminin, comme tu l’as appris en la matière de la grammaire et de la morphologie »  ; « les lecteurs y divergent ; et CE QUI NOUS IMPORTE ICI est la lecture de l’imam Nāfiʿ, par la transmission de Warsh et de Qālūn »  ; objectifs : « les lettres accordées et divergentes » , « veiller à éviter l’injustice ».",
       "notes": [
         {
           "cible": "s’attache au verbe passé et indique que l’agent",
-          "note": "Le PONT grammaire → tajwīd, explicité  : le tāʾ « S’ATTACHE au verbe PASSE et INDIQUE que l’agent est féminin »   — « comme tu l’as appris en la grammaire et la morphologie »  ; la leçon de tajwīd commence par rappeler la leçon de grammaire  ; le propos change  : « son assimilation en ce qui la suit, et sa manifestation »  ; le mot connu, la règle nouvelle."
+          "note": "Le PONT grammaire → tajwīd, explicité  : le tāʾ « S’ATTACHE au verbe PASSE et INDIQUE que l’agent est féminin », « comme tu l’as appris en la grammaire et la morphologie »  ; la leçon de tajwīd commence par rappeler la leçon de grammaire  ; le propos change  : « son assimilation en ce qui la suit, et sa manifestation »  ; le mot connu, la règle nouvelle."
         },
         {
           "cible": "ce qui nous importe ici est la lecture",
-          "note": "Le CADRAGE par la voie  : « les lecteurs y divergent »   — « CE QUI NOUS IMPORTE ICI est la lecture de l’imam NĀFIʿ, par la transmission de Warsh et de Qālūn »  ; le manuel ne traite pas toutes les lectures — il éclaire la sienne  ; l’objective comportementale suit  : « veiller à éviter l’injustice »  : ne pas imputer à une voie ce qui appartient à une autre."
+          "note": "Le CADRAGE par la voie  : « les lecteurs y divergent », « CE QUI NOUS IMPORTE ICI est la lecture de l’imam NĀFIʿ, par la transmission de Warsh et de Qālūn »  ; le manuel ne traite pas toutes les lectures, il éclaire la sienne  ; l’objective comportementale suit  : « veiller à éviter l’injustice »  : ne pas imputer à une voie ce qui appartient à une autre."
         }
       ],
       "points": [
-        "Tāʾ du féminin — du verbe passé à la lecture.",
-        "Assimilation / manifestation — selon la lettre suivante.",
-        "Le cadrage — Nāfiʿ, par Warsh et Qālūn.",
-        "Éviter l’injustice — envers les voies."
+        "Tāʾ du féminin, du verbe passé à la lecture.",
+        "Assimilation / manifestation, selon la lettre suivante.",
+        "Le cadrage, Nāfiʿ, par Warsh et Qālūn.",
+        "Éviter l’injustice, envers les voies."
       ],
       "vocabulaire": [
         {
           "ar": "tāʾ at-taʾnīth",
           "translit": "tāʾ at-taʾnīth",
-          "fr": "le tāʾ du féminin — marque de l’agent féminin"
+          "fr": "le tāʾ du féminin, marque de l’agent féminin"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le mathn d’Ibn Barrī (Durar al-Lawāmiʿ) et l’exégèse du manuel (voies de Warsh et de Qālūn) font foi."
     },
     "18542": {
       "auteur": "IA-3, vague W130 (14/12/2026)",
-      "resume": "Le lām de « hal » et de « bal » — « \" hal \" et \" bal \" sont DEUX DES LETTRES DE SENS : tu as connu leurs sens en les leçons de la grammaire et de la morphologie »  ; « notre propos sur ces deux lettres en la matière du tajwīd (تَجْوِيد) est autre : la parole est ici de LA MANIFESTATION DE LEURS LĀM, en la lecture de notre imam Nāfiʿ, par ses deux transmissions de Warsh et de Qālūn »  ; objectifs : les lettres accordées , « préserver les cinq prières, et veiller à multiplier les actes surérogatoires ».",
+      "resume": "Le lām de « hal » et de « bal », « \" hal \" et \" bal \" sont DEUX DES LETTRES DE SENS : tu as connu leurs sens en les leçons de la grammaire et de la morphologie »  ; « notre propos sur ces deux lettres en la matière du tajwīd (تَجْوِيد) est autre : la parole est ici de LA MANIFESTATION DE LEURS LĀM, en la lecture de notre imam Nāfiʿ, par ses deux transmissions de Warsh et de Qālūn »  ; objectifs : les lettres accordées , « préserver les cinq prières, et veiller à multiplier les actes surérogatoires ».",
       "notes": [
         {
           "cible": "deux des lettres de sens",
-          "note": "Les PARTICULES et leur double vie  : « \" hal \" et \" bal \" — DEUX DES LETTRES DE SENS »  ; « tu as connu leurs sens en la grammaire »  ; « notre propos… en la matière du tajwīd est AUTRE »   — la manifestation de leurs lām  ; une lettre, deux sciences, un même alphabet  ; le livre relie sans le dire ses leçons."
+          "note": "Les PARTICULES et leur double vie  : « \" hal \" et \" bal \", DEUX DES LETTRES DE SENS »  ; « tu as connu leurs sens en la grammaire »  ; « notre propos… en la matière du tajwīd est AUTRE », la manifestation de leurs lām  ; une lettre, deux sciences, un même alphabet  ; le livre relie sans le dire ses leçons."
         },
         {
           "cible": "de la manifestation de leurs lām",
-          "note": "Le PROPOS du chapitre iẓhār  : « la MANIFESTATION DE LEURS LĀM — en la lecture de NĀFIʿ, par ses DEUX transmissions »  ; l’objective comportementale rythme la leçon  : « préserver les cinq prières — multiplier les actes surérogatoires »  : l’obligatoire tenu, le surérogatoire cherché — comme la règle tenue, l’exemple multiplié  ."
+          "note": "Le PROPOS du chapitre iẓhār  : « la MANIFESTATION DE LEURS LĀM, en la lecture de NĀFIʿ, par ses DEUX transmissions »  ; l’objective comportementale rythme la leçon  : « préserver les cinq prières, multiplier les actes surérogatoires »  : l’obligatoire tenu, le surérogatoire cherché, comme la règle tenue, l’exemple multiplié  ."
         }
       ],
       "points": [
-        "Hal / bal — particules de sens, lām à manifester.",
-        "Grammaire connue — tajwīd nouveau.",
-        "Cadrage — Nāfiʿ, Warsh et Qālūn.",
-        "Cinq prières — les actes multipliés."
+        "Hal / bal, particules de sens, lām à manifester.",
+        "Grammaire connue, tajwīd nouveau.",
+        "Cadrage, Nāfiʿ, Warsh et Qālūn.",
+        "Cinq prières, les actes multipliés."
       ],
       "vocabulaire": [
         {
           "ar": "ḥal / bal",
           "translit": "ḥal / bal",
-          "fr": "les deux particules — dont le lām se manifeste"
+          "fr": "les deux particules, dont le lām se manifeste"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le mathn d’Ibn Barrī (Durar al-Lawāmiʿ) et l’exégèse du manuel (voies de Warsh et de Qālūn) font foi."
     },
     "18556": {
       "auteur": "IA-3, vague W130 (14/12/2026)",
-      "resume": "L’idġām des lettres identiques et proches — le rappel : « leurs lām (لَام) SE MANIFESTENT DEVANT LES HUIT LETTRES »  ; « mais elles s’assimilent aussi devant d’autres lettres, POUR L’ENSEMBLE des lecteurs »  ; N.d.T. : la Caverne 18 : 58 — « bal lahum mawʾid » — « le lām de \" bal \" s’y assimile dans le lām du mot \" lahum \" même, selon la lettre du tamhīd »  ; objectifs : « l’assimilation obligatoire chez les lecteurs » , « louer Dieu… et persévérer en Sa gratitude, en mes paroles et mes actes ».",
+      "resume": "L’idġām des lettres identiques et proches, le rappel : « leurs lām (لَام) SE MANIFESTENT DEVANT LES HUIT LETTRES »  ; « mais elles s’assimilent aussi devant d’autres lettres, POUR L’ENSEMBLE des lecteurs »  ; N.d.T. : la Caverne 18 : 58, « bal lahum mawʾid », « le lām de \" bal \" s’y assimile dans le lām du mot \" lahum \" même, selon la lettre du tamhīd »  ; objectifs : « l’assimilation obligatoire chez les lecteurs » , « louer Dieu… et persévérer en Sa gratitude, en mes paroles et mes actes ».",
       "notes": [
         {
           "cible": "se manifestent devant les huit lettres",
-          "note": "Le RAPPEL qui ouvre le chapitre  : « leurs lām SE MANIFESTENT DEVANT LES HUIT LETTRES »   — la leçon 20 revue en une ligne  ; puis le complément  : « s’assimilent AUSSI devant d’autres lettres »  ; la même lettre, deux chapitres — manifestation ici, assimilation là  ; le livre boucle ses savoirs."
+          "note": "Le RAPPEL qui ouvre le chapitre  : « leurs lām SE MANIFESTENT DEVANT LES HUIT LETTRES », la leçon 20 revue en une ligne  ; puis le complément  : « s’assimilent AUSSI devant d’autres lettres »  ; la même lettre, deux chapitres, manifestation ici, assimilation là  ; le livre boucle ses savoirs."
         },
         {
           "cible": "pour l’ensemble des lecteurs",
-          "note": "La marque de l’OBLIGATOIRE  : « POUR L’ENSEMBLE des lecteurs »   — l’assimilation sans divergence, opposée à celle des chapitres divergents  ; l’objective 1 la nomme  : « l’assimilation OBLIGATOIRE chez les lecteurs »  ; et le N.d.T. montre l’exemple même du tamhīd  : « bal lahum — dans le lām du mot \" lahum \" MÊME »  ; la gratitude demandée en paroles et en actes encadre la règle  ."
+          "note": "La marque de l’OBLIGATOIRE  : « POUR L’ENSEMBLE des lecteurs », l’assimilation sans divergence, opposée à celle des chapitres divergents  ; l’objective 1 la nomme  : « l’assimilation OBLIGATOIRE chez les lecteurs »  ; et le N.d.T. montre l’exemple même du tamhīd  : « bal lahum, dans le lām du mot \" lahum \" MÊME »  ; la gratitude demandée en paroles et en actes encadre la règle  ."
         }
       ],
       "points": [
-        "Huit lettres — iẓhār du « bal » et « hal ».",
-        "Devant d’autres — assimilation pour tous les lecteurs.",
-        "Bal lahum — l’assimilation dans le même mot (Caverne 58).",
-        "Obligatoire — l’assimilation sans divergence."
+        "Huit lettres, iẓhār du « bal » et « hal ».",
+        "Devant d’autres, assimilation pour tous les lecteurs.",
+        "Bal lahum, l’assimilation dans le même mot (Caverne 58).",
+        "Obligatoire, l’assimilation sans divergence."
       ],
       "vocabulaire": [
         {
           "ar": "al-idghām al-muṭlaq",
           "translit": "",
-          "fr": "l’assimilation obligatoire — acceptée de tous"
+          "fr": "l’assimilation obligatoire, acceptée de tous"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le mathn d’Ibn Barrī (Durar al-Lawāmiʿ) et l’exégèse du manuel (voies de Warsh et de Qālūn) font foi."
     },
     "18626": {
       "auteur": "IA-3, vague W130 (14/12/2026)",
-      "resume": "Les exceptions à l’idġām des lettres proches — « parmi les six chapitres de l’assimilation des lettres proches et homogènes figure le chapitre des lettres dont les ARTICULATIONS SONT PROCHES — et il est le cinquième »  ; « le total des mots de ce chapitre est de DIX-SEPT, sur chacun desquels les lecteurs divergèrent — manifestation ou assimilation ; et le poète s’en tint à TREIZE »  ; objectifs : « ce que Warsh et Qālūn s’accordèrent à manifester… et ce sur quoi ils divergèrent »  ; « mettre à profit mon temps en son acquisition ».",
+      "resume": "Les exceptions à l’idġām des lettres proches, « parmi les six chapitres de l’assimilation des lettres proches et homogènes figure le chapitre des lettres dont les ARTICULATIONS SONT PROCHES, et il est le cinquième »  ; « le total des mots de ce chapitre est de DIX-SEPT, sur chacun desquels les lecteurs divergèrent, manifestation ou assimilation ; et le poète s’en tint à TREIZE »  ; objectifs : « ce que Warsh et Qālūn s’accordèrent à manifester… et ce sur quoi ils divergèrent »  ; « mettre à profit mon temps en son acquisition ».",
       "notes": [
         {
           "cible": "total des mots de ce chapitre est de dix-sept",
-          "note": "Le DÉCOMPTE assumé du chapitre  : « le total des mots… est de DIX-SEPT » — « sur CHACUN desquels les lecteurs divergèrent — manifestation ou assimilation »  ; « et le poète s’en tint à TREIZE »   — le mathn résume, la leçon déplie  ; l’écart 17/13 est dit, pas dissimulé  ; l’appareil de la science  : compter, puis lire."
+          "note": "Le DÉCOMPTE assumé du chapitre  : « le total des mots… est de DIX-SEPT », « sur CHACUN desquels les lecteurs divergèrent, manifestation ou assimilation »  ; « et le poète s’en tint à TREIZE », le mathn résume, la leçon déplie  ; l’écart 17/13 est dit, pas dissimulé  ; l’appareil de la science  : compter, puis lire."
         },
         {
           "cible": "les articulations sont proches",
-          "note": "La DÉFINITION du cinquième chapitre  : « les lettres dont les ARTICULATIONS SONT PROCHES »   — « parmi les SIX chapitres de l’assimilation des lettres proches et homogènes… il est le CINQUIÈME »  ; proches sans être identiques — le voisinage du makhraj  ; et l’objective comportementale s’adresse au temps  : « mettre à profit mon temps en son acquisition »  : dix-sept mots pour toute une vie de lecture."
+          "note": "La DÉFINITION du cinquième chapitre  : « les lettres dont les ARTICULATIONS SONT PROCHES », « parmi les SIX chapitres de l’assimilation des lettres proches et homogènes… il est le CINQUIÈME »  ; proches sans être identiques, le voisinage du makhraj  ; et l’objective comportementale s’adresse au temps  : « mettre à profit mon temps en son acquisition »  : dix-sept mots pour toute une vie de lecture."
         }
       ],
       "points": [
-        "Cinquième chapitre — les articulations proches.",
-        "Dix-sept mots — treize chez le poète.",
-        "Divergence mot à mot — iẓhār ou idghām.",
-        "Le temps mis à profit — l’objective de la science."
+        "Cinquième chapitre, les articulations proches.",
+        "Dix-sept mots, treize chez le poète.",
+        "Divergence mot à mot, iẓhār ou idghām.",
+        "Le temps mis à profit, l’objective de la science."
       ],
       "vocabulaire": [
         {
           "ar": "al-makhraj",
           "translit": "al-makhraj",
-          "fr": "le point d’articulation — le lieu de sortie"
+          "fr": "le point d’articulation, le lieu de sortie"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le mathn d’Ibn Barrī (Durar al-Lawāmiʿ) et l’exégèse du manuel (voies de Warsh et de Qālūn) font foi."
     },
     "18628": {
       "auteur": "IA-3, vague W130 (14/12/2026)",
-      "resume": "Applications sur l’iẓhār et l’idġām — première activité : « J’exploite mes acquis et je réponds aux questions »   — cinq questions : définir manifestation et assimilation  ; « je cite les cinq chapitres que j’ai étudiés, et les lettres de chacun »  ; exemples de « idh » et « qad »  ; « je distingue l’assimilation obligatoire de l’assimilation permise »  ; « j’appuie de preuves du Durar al-lawāmiʾ »  ; « éléments de correction — d’après les leçons précédentes (seizième à vingt-deuxième) : la manifestation, EN LA LANGUE : LE DÉVOILEMENT ; en la terminologie des lecteurs : séparer la première lettre… »  ; objectif : « purifier mon âme par la certitude en Dieu et le bon soupçon de Lui ».",
+      "resume": "Applications sur l’iẓhār et l’idġām, première activité : « J’exploite mes acquis et je réponds aux questions », cinq questions : définir manifestation et assimilation  ; « je cite les cinq chapitres que j’ai étudiés, et les lettres de chacun »  ; exemples de « idh » et « qad »  ; « je distingue l’assimilation obligatoire de l’assimilation permise »  ; « j’appuie de preuves du Durar al-lawāmiʾ »  ; « éléments de correction, d’après les leçons précédentes (seizième à vingt-deuxième) : la manifestation, EN LA LANGUE : LE DÉVOILEMENT ; en la terminologie des lecteurs : séparer la première lettre… »  ; objectif : « purifier mon âme par la certitude en Dieu et le bon soupçon de Lui ».",
       "notes": [
         {
           "cible": "cite les cinq chapitres que j’ai étudiés",
-          "note": "Le BILAN cyclique  : « je cite les CINQ chapitres que j’ai ÉTUDIÉS — et les lettres de chacun »  ; de « idh » au « hal/bal », le cycle est revisité en questions  ; l’évaluation s’appuie sur « les éléments de correction — d’après les leçons précédentes du livre (seizième à vingt-deuxième) »  ; la pédagogie du manuel  : répondre, puis se corriger soi-même   — la réserve de transcription signale que le schéma du qāriʿ māhir reste « à compléter par l’élève »."
+          "note": "Le BILAN cyclique  : « je cite les CINQ chapitres que j’ai ÉTUDIÉS, et les lettres de chacun »  ; de « idh » au « hal/bal », le cycle est revisité en questions  ; l’évaluation s’appuie sur « les éléments de correction, d’après les leçons précédentes du livre (seizième à vingt-deuxième) »  ; la pédagogie du manuel  : répondre, puis se corriger soi-même, la réserve de transcription signale que le schéma du qāriʿ māhir reste « à compléter par l’élève »."
         },
         {
           "cible": "en la langue : le dévoilement",
-          "note": "La DOUBLE définition, langue puis terminologie  : « la manifestation (iẓhār), EN LA LANGUE : LE DÉVOILEMENT »  ; « en la terminologie des lecteurs : séparer la première lettre… »  ; le mot technique s’enracine dans la langue  ; l’objective comportementale couronne le cycle  : « purifier mon âme par la CERTITUDE en Dieu et le bon soupçon de Lui »  ; les preuves du Durar al-lawāmiʾ appuient une certitude — pas une opinion  ."
+          "note": "La DOUBLE définition, langue puis terminologie  : « la manifestation (iẓhār), EN LA LANGUE : LE DÉVOILEMENT »  ; « en la terminologie des lecteurs : séparer la première lettre… »  ; le mot technique s’enracine dans la langue  ; l’objective comportementale couronne le cycle  : « purifier mon âme par la CERTITUDE en Dieu et le bon soupçon de Lui »  ; les preuves du Durar al-lawāmiʾ appuient une certitude, pas une opinion  ."
         }
       ],
       "points": [
-        "Deux activités — bilan et preuves.",
+        "Deux activités, bilan et preuves.",
         "Cinq chapitres cités avec leurs lettres.",
-        "Obligatoire vs permise — la distinction.",
-        "Preuves du Durar al-lawāmiʾ — le mathn témoigne.",
-        "Définition double — langue et terminologie."
+        "Obligatoire vs permise, la distinction.",
+        "Preuves du Durar al-lawāmiʾ, le mathn témoigne.",
+        "Définition double, langue et terminologie."
       ],
       "vocabulaire": [
         {
           "ar": "al-yaqīn",
           "translit": "al-yaqīn",
-          "fr": "la certitude — visée par le chapitre"
+          "fr": "la certitude, visée par le chapitre"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le mathn d’Ibn Barrī (Durar al-Lawāmiʿ) et l’exégèse du manuel (voies de Warsh et de Qālūn) font foi."
     },
     "18629": {
       "auteur": "IA-3, vague W130 (14/12/2026)",
-      "resume": "Règles du nūn quiescent et du tanwīn — iẓhār — « parmi les leçons les plus célèbres… les règles de la nūn (نُون) quiescente et du tanwīn — à travers LA ORGANISATION RÉPUTÉE \" Tuḥfat al-aṭfāl \" »  ; « nous les reprenons une fois encore — mais à travers NOTRE organisation célèbre, \" ad-Durar al-lawāmiʾ \" d’Ibn Barrī : car, PAR LA RÉPÉTITION, LES RÈGLES S’AFFERMISSENT »  ; « les règles de la nūn quiescente et du tanwīn sont l’ACHÈVEMENT des six chapitres de l’assimilation permise »  ; objectif : « m’empresser vers l’œuvre bonne, pour obtenir l’agrément de Dieu et gagner le Paradis ».",
+      "resume": "Règles du nūn quiescent et du tanwīn, iẓhār, « parmi les leçons les plus célèbres… les règles de la nūn (نُون) quiescente et du tanwīn, à travers LA ORGANISATION RÉPUTÉE \" Tuḥfat al-aṭfāl \" »  ; « nous les reprenons une fois encore, mais à travers NOTRE organisation célèbre, \" ad-Durar al-lawāmiʾ \" d’Ibn Barrī : car, PAR LA RÉPÉTITION, LES RÈGLES S’AFFERMISSENT »  ; « les règles de la nūn quiescente et du tanwīn sont l’ACHÈVEMENT des six chapitres de l’assimilation permise »  ; objectif : « m’empresser vers l’œuvre bonne, pour obtenir l’agrément de Dieu et gagner le Paradis ».",
       "notes": [
         {
           "cible": "à travers la organisation réputée",
-          "note": "Le DOUBLE texte assumé  : ces règles « les plus célèbres » ont d’abord été étudiées « à travers la organisation réputée TUḤFAT AL-AṬFĀL »  ; « nous les reprenons — MAIS à travers NOTRE organisation, ad-Durar al-lawāmiʾ d’Ibn Barrī »  ; le manuel assume la reprise par un second texte  : le programme l’une, la voie du livre l’autre  ; la transcription consigne la source telle quelle (« la organisation »  )."
+          "note": "Le DOUBLE texte assumé  : ces règles « les plus célèbres » ont d’abord été étudiées « à travers la organisation réputée TUḤFAT AL-AṬFĀL »  ; « nous les reprenons, MAIS à travers NOTRE organisation, ad-Durar al-lawāmiʾ d’Ibn Barrī »  ; le manuel assume la reprise par un second texte  : le programme l’une, la voie du livre l’autre  ; la transcription consigne la source telle quelle (« la organisation »  )."
         },
         {
           "cible": "car, par la répétition, les règles s’affermissent",
-          "note": "La PÉDAGOGIE de la répétition, dite ouvertement  : « CAR, PAR LA RÉPÉTITION, LES RÈGLES S’AFFERMISSENT »  ; le même savoir passé dans un second poème affermit le premier  ; et la place du chapitre  : « l’ACHÈVEMENT des six chapitres de l’assimilation permise »  ; l’objective comportementale, de même tempo  : « m’empresser vers l’œuvre bonne… l’agrément de Dieu et le Paradis »     — l’empressement de la lettre, comme de l’âme."
+          "note": "La PÉDAGOGIE de la répétition, dite ouvertement  : « CAR, PAR LA RÉPÉTITION, LES RÈGLES S’AFFERMISSENT »  ; le même savoir passé dans un second poème affermit le premier  ; et la place du chapitre  : « l’ACHÈVEMENT des six chapitres de l’assimilation permise »  ; l’objective comportementale, de même tempo  : « m’empresser vers l’œuvre bonne… l’agrément de Dieu et le Paradis », l’empressement de la lettre, comme de l’âme."
         }
       ],
       "points": [
-        "Nūn sākina + tanwīn — le chapitre revisité.",
-        "Tuḥfat al-aṭfāl — puis Durar al-lawāmiʾ : le double texte.",
-        "La répétition affermit — la méthode dite.",
-        "Achèvement — des six chapitres de l’assimilation permise."
+        "Nūn sākina + tanwīn, le chapitre revisité.",
+        "Tuḥfat al-aṭfāl, puis Durar al-lawāmiʾ : le double texte.",
+        "La répétition affermit, la méthode dite.",
+        "Achèvement, des six chapitres de l’assimilation permise."
       ],
       "vocabulaire": [
         {
           "ar": "at-tanwīn",
           "translit": "at-tanwīn",
-          "fr": "le nunation — la nūn portée par la voyelle"
+          "fr": "le nunation, la nūn portée par la voyelle"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le mathn d’Ibn Barrī (Durar al-Lawāmiʿ) et l’exégèse du manuel (voies de Warsh et de Qālūn) font foi."
     },
     "18631": {
       "auteur": "IA-3, vague W130 (14/12/2026)",
-      "resume": "Règles du nūn quiescent et du tanwīn — conversion et occultation — le scénario : le professeur « demanda à ses élèves de bien réciter les deux mots « sunbulat » (épi) et « mundhir » (avertisseur), et les écouta avec attention et concentration »  ; « qui fauta en leurs deux nūn (نُون) quiescentes »  — « il leur fit remarquer l’IMPORTANCE DE CONNAÎTRE LA CONVERSION ET l’OCCULTATION »  ; le mathn : « en mīm (مِيم) — et dirent : après, l’occultation »  ; « et ils les convertirent, pour la le[cture] » ; objectifs : « le reste des règles » , « l’effort en la quête de la science et la pratique du bien ».",
+      "resume": "Règles du nūn quiescent et du tanwīn, conversion et occultation, le scénario : le professeur « demanda à ses élèves de bien réciter les deux mots « sunbulat » (épi) et « mundhir » (avertisseur), et les écouta avec attention et concentration »  ; « qui fauta en leurs deux nūn (نُون) quiescentes », « il leur fit remarquer l’IMPORTANCE DE CONNAÎTRE LA CONVERSION ET l’OCCULTATION »  ; le mathn : « en mīm (مِيم), et dirent : après, l’occultation »  ; « et ils les convertirent, pour la le[cture] » ; objectifs : « le reste des règles » , « l’effort en la quête de la science et la pratique du bien ».",
       "notes": [
         {
           "cible": "sunbulat » (épi) et « mundhir »",
-          "note": "Le SCÉNARIO de l’écoute  : deux mots — « sunbulat (ÉPI) et mundhir (AVERTISSEUR) »   — récités « avec attention et concentration »  ; « qui fauta en leurs deux nūn quiescentes »  ; l’écoute corrige avant la règle  ; la double règle suit  : conversion et occultation, posées par le « reste des règles » de la nūn sākina et du tanwīn  ."
+          "note": "Le SCÉNARIO de l’écoute  : deux mots, « sunbulat (ÉPI) et mundhir (AVERTISSEUR) », récités « avec attention et concentration »  ; « qui fauta en leurs deux nūn quiescentes »  ; l’écoute corrige avant la règle  ; la double règle suit  : conversion et occultation, posées par le « reste des règles » de la nūn sākina et du tanwīn  ."
         },
         {
           "cible": "l’importance de connaître la conversion et l’occultation",
-          "note": "Les DEUX règles du chapitre  : « l’IMPORTANCE de CONNAÎTRE LA CONVERSION et l’OCCULTATION »  ; le mathn distribue  : « en mīm — et dirent : après, l’OCCULTATION »  ; « et ils les CONVERTIRENT »  ; l’objective comportementale couvre les deux  : « l’effort en la quête de la science ET la pratique du bien »  : savoir puis faire — le qalb et l’ikhfāʾ à la bouche, le bien à la main."
+          "note": "Les DEUX règles du chapitre  : « l’IMPORTANCE de CONNAÎTRE LA CONVERSION et l’OCCULTATION »  ; le mathn distribue  : « en mīm, et dirent : après, l’OCCULTATION »  ; « et ils les CONVERTIRENT »  ; l’objective comportementale couvre les deux  : « l’effort en la quête de la science ET la pratique du bien »  : savoir puis faire, le qalb et l’ikhfāʾ à la bouche, le bien à la main."
         }
       ],
       "points": [
-        "Sunbulat / mundhir — les deux mots du scénario.",
-        "Conversion — le qalb, une seule lettre.",
-        "Occultation — l’ikhfāʾ, après le mīm.",
-        "Le reste des règles — le chapitre complété."
+        "Sunbulat / mundhir, les deux mots du scénario.",
+        "Conversion, le qalb, une seule lettre.",
+        "Occultation, l’ikhfāʾ, après le mīm.",
+        "Le reste des règles, le chapitre complété."
       ],
       "vocabulaire": [
         {
           "ar": "al-qalb",
           "translit": "al-qalb",
-          "fr": "la conversion — une lettre en une autre"
+          "fr": "la conversion, une lettre en une autre"
         },
         {
           "ar": "al-ikhfāʾ",
           "translit": "al-ikhfāʾ",
-          "fr": "l’occultation — le son voilé"
+          "fr": "l’occultation, le son voilé"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le mathn d’Ibn Barrī (Durar al-Lawāmiʿ) et l’exégèse du manuel (voies de Warsh et de Qālūn) font foi."
     },
     "18634": {
       "auteur": "IA-3, vague W130 (14/12/2026)",
-      "resume": "Applications sur les règles du nūn quiescent — première activité : « J’exploite mes acquis »   — cinq questions : « je définis la conversion et l’occultation »  ; « les lettres de chacune des quatre règles »  ; l’application  ; « je cite les mots exceptés de l’assimilation »  ; « j’appuie de preuves du mathn du Durar al-lawāmiʾ la conversion et l’occultation »  ; « éléments de correction — d’après les deux leçons précédentes : la conversion (al-qalb), en la langue : le transport ; en la terminologie : faire d’une lettre une autre lettre — ELLE VIENT DEVANT UNE SEULE LETTRE, LE bāʾ »  ; « l’occultation (al-ikhfāʾ), EN LA LANGUE : LA DISSIMULATION … »  .",
+      "resume": "Applications sur les règles du nūn quiescent, première activité : « J’exploite mes acquis », cinq questions : « je définis la conversion et l’occultation »  ; « les lettres de chacune des quatre règles »  ; l’application  ; « je cite les mots exceptés de l’assimilation »  ; « j’appuie de preuves du mathn du Durar al-lawāmiʾ la conversion et l’occultation »  ; « éléments de correction, d’après les deux leçons précédentes : la conversion (al-qalb), en la langue : le transport ; en la terminologie : faire d’une lettre une autre lettre, ELLE VIENT DEVANT UNE SEULE LETTRE, LE bāʾ »  ; « l’occultation (al-ikhfāʾ), EN LA LANGUE : LA DISSIMULATION … »  .",
       "notes": [
         {
           "cible": "une seule lettre, le bā ʾ",
-          "note": "La SINGULARITÉ du qalb  : « faire d’une lettre une autre lettre » — « ELLE VIENT DEVANT UNE SEULE LETTRE, le bāʾ »  ; une seule lettre — la règle la plus simple à retenir et la plus facile à vérifier  ; les « mots exceptés de l’assimilation »   demandés en question 4  ; les preuves du mathn en question 5  : le vers porte la règle  ."
+          "note": "La SINGULARITÉ du qalb  : « faire d’une lettre une autre lettre », « ELLE VIENT DEVANT UNE SEULE LETTRE, le bāʾ »  ; une seule lettre, la règle la plus simple à retenir et la plus facile à vérifier  ; les « mots exceptés de l’assimilation »   demandés en question 4  ; les preuves du mathn en question 5  : le vers porte la règle  ."
         },
         {
           "cible": "en la langue : la dissimulation",
-          "note": "La DOUBLE définition de l’ikhfāʾ  : « EN LA LANGUE : LA DISSIMULATION »  ; puis en terminologie — « prononcer… »  ; le même procédé que pour l’iẓhār de la leçon 23  : langue d’abord, terminologie ensuite  ; l’objective comportementale relie les deux  : « remercier Dieu en mes dires et mes actes »   — le dit réglé, l’acte gratifié."
+          "note": "La DOUBLE définition de l’ikhfāʾ  : « EN LA LANGUE : LA DISSIMULATION »  ; puis en terminologie, « prononcer… »  ; le même procédé que pour l’iẓhār de la leçon 23  : langue d’abord, terminologie ensuite  ; l’objective comportementale relie les deux  : « remercier Dieu en mes dires et mes actes », le dit réglé, l’acte gratifié."
         }
       ],
       "points": [
-        "Cinq questions — les quatre règles revisitées.",
-        "Qalb — devant une seule lettre, le bāʾ.",
-        "Ikhfāʾ — la dissimulation, en langue et en terminologie.",
-        "Les mots exceptés — cités et preuvés."
+        "Cinq questions, les quatre règles revisitées.",
+        "Qalb, devant une seule lettre, le bāʾ.",
+        "Ikhfāʾ, la dissimulation, en langue et en terminologie.",
+        "Les mots exceptés, cités et preuvés."
       ],
       "vocabulaire": [
         {
           "ar": "al-bāʾ",
           "translit": "al-bāʾ",
-          "fr": "le bāʾ — l’unique lettre du qalb"
+          "fr": "le bāʾ, l’unique lettre du qalb"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le mathn d’Ibn Barrī (Durar al-Lawāmiʿ) et l’exégèse du manuel (voies de Warsh et de Qālūn) font foi."
     },
     "18635": {
       "auteur": "IA-3, vague W130 (14/12/2026)",
-      "resume": "Le mathn al-Durar al-Lawāmiʿ d’Ibn Barrī — la clôture du livre : « la récitation et l’apprentissage PAR CŒUR : LE TEXTE DE LA LANGUE SUIT LE TEXTE ARABE Verset à verset, dans les mêmes termes où les vingt-six leçons précédentes du livre l’ont établi et expliqué »  ; « du chapitre de la hamza à la fin du chapitre de la manifestation et de l’assimilation de la hamza, l’élision et la substitution »   — le mathn entier, verset par verset, arabe et français  .",
+      "resume": "Le mathn al-Durar al-Lawāmiʿ d’Ibn Barrī, la clôture du livre : « la récitation et l’apprentissage PAR CŒUR : LE TEXTE DE LA LANGUE SUIT LE TEXTE ARABE Verset à verset, dans les mêmes termes où les vingt-six leçons précédentes du livre l’ont établi et expliqué »  ; « du chapitre de la hamza à la fin du chapitre de la manifestation et de l’assimilation de la hamza, l’élision et la substitution », le mathn entier, verset par verset, arabe et français  .",
       "notes": [
         {
           "cible": "le texte de la langue suit le texte arabe verset à verset",
-          "note": "La CLÔTURE bilingue  : « le texte de la LANGUE SUIT le texte ARABE verset à verset »   — dans « les mêmes termes où les vingt-six leçons précédentes du livre l’ont ÉTABLI et EXPLIQUÉ »  ; chaque vers déjà expliqué revient avec sa traduction  ; le livre se referme sur ce qu’il a ouvert  : « du chapitre de la hamza à la fin du chapitre de la manifestation et de l’assimilation de la hamza, l’élision et la substitution »   — l’arc entier du programme."
+          "note": "La CLÔTURE bilingue  : « le texte de la LANGUE SUIT le texte ARABE verset à verset », dans « les mêmes termes où les vingt-six leçons précédentes du livre l’ont ÉTABLI et EXPLIQUÉ »  ; chaque vers déjà expliqué revient avec sa traduction  ; le livre se referme sur ce qu’il a ouvert  : « du chapitre de la hamza à la fin du chapitre de la manifestation et de l’assimilation de la hamza, l’élision et la substitution », l’arc entier du programme."
         },
         {
           "cible": "l’apprentissage par cœur",
-          "note": "La FINALITÉ du livre  : « la récitation et l’APPRENTISSAGE PAR CŒUR »  ; le poème mémorisé est la somme des vingt-six leçons  ; la tradition du rasm passe par un texte porté en soi  ; l’élève qui récite ad-Durar al-lawāmiʾ porte avec lui les voies de Warsh et de Qālūn   — et l’arc du commentaire de cette édition s’achève comme son exorde l’avait posé  : la lettre gardée, de génération en génération."
+          "note": "La FINALITÉ du livre  : « la récitation et l’APPRENTISSAGE PAR CŒUR »  ; le poème mémorisé est la somme des vingt-six leçons  ; la tradition du rasm passe par un texte porté en soi  ; l’élève qui récite ad-Durar al-lawāmiʾ porte avec lui les voies de Warsh et de Qālūn, et l’arc du commentaire de cette édition s’achève comme son exorde l’avait posé  : la lettre gardée, de génération en génération."
         }
       ],
       "points": [
-        "Le mathn entier — arabe et français.",
-        "Verset à verset — dans les termes des vingt-six leçons.",
-        "Par cœur — la finalité de la clôture.",
-        "L’arc du livre — de la hamza à l’idghām."
+        "Le mathn entier, arabe et français.",
+        "Verset à verset, dans les termes des vingt-six leçons.",
+        "Par cœur, la finalité de la clôture.",
+        "L’arc du livre, de la hamza à l’idghām."
       ],
       "vocabulaire": [
         {
           "ar": "al-ḥifẓ",
           "translit": "al-ḥifẓ",
-          "fr": "la mémorisation — le texte porté en soi"
+          "fr": "la mémorisation, le texte porté en soi"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le mathn d’Ibn Barrī (Durar al-Lawāmiʿ) et l’exégèse du manuel (voies de Warsh et de Qālūn) font foi."

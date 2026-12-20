@@ -3,84 +3,84 @@
   "commentaires": {
     "pdf-mut23h30-500": {
       "auteur": "IA-1, tour R825c (11/12/2026)",
-      "resume": "L’ouverture du manuel de tawqīt : la manẓūma ʿUmdat ahl ath-thabt de l’astronome al-ʿIlmī pose le double registre des méthodes — rapprochement contre vérification et certitude — avant la technique des tables.",
+      "resume": "L’ouverture du manuel de tawqīt : la manẓūma ʿUmdat ahl ath-thabt de l’astronome al-ʿIlmī pose le double registre des méthodes, rapprochement contre vérification et certitude, avant la technique des tables.",
       "notes": [
         {
-          "cible": "Le double registre — « les méthodes sont nombreuses et les modes variés »",
-          "note": "Le livre en fait un double registre puis un arbre récapitulatif : les méthodes se partagent entre ce qui tient du rapprochement et ce qui donne la vérification et la certitude — la leçon enseigne à classer chaque méthode avant de la calculer."
+          "cible": "Le double registre, « les méthodes sont nombreuses et les modes variés »",
+          "note": "Le livre en fait un double registre puis un arbre récapitulatif : les méthodes se partagent entre ce qui tient du rapprochement et ce qui donne la vérification et la certitude, la leçon enseigne à classer chaque méthode avant de la calculer."
         },
         {
           "cible": "<p>Le livre ouvre son commentaire par deux gloses de mots de la <em>manẓūma</em>",
-          "note": "La manẓūma didactique de l’astronome Muḥammad al-ʿIlmī, glossée par son propre commentaire Ḥall al-ʿuqda : l’auteur commente lui-même son poème — la structure source + charḥ propre guide toute la série."
+          "note": "La manẓūma didactique de l’astronome Muḥammad al-ʿIlmī, glossée par son propre commentaire Ḥall al-ʿuqda : l’auteur commente lui-même son poème, la structure source + charḥ propre guide toute la série."
         },
         {
           "cible": "l’opération d’extraction de racine dans les travaux de calcul liés aux tables logarithmiques",
-          "note": "L’iʿdād répète son bandeau : les étapes de l’extraction de racine dans les travaux de calcul liés aux tables logarithmiques, ce à quoi multiplication et division aboutissent dans le calcul du logarithme — les deux questions dessinent la leçon 2."
+          "note": "L’iʿdād répète son bandeau : les étapes de l’extraction de racine dans les travaux de calcul liés aux tables logarithmiques, ce à quoi multiplication et division aboutissent dans le calcul du logarithme, les deux questions dessinent la leçon 2."
         }
       ],
       "points": [
-        "Deux registres de méthodes : rapprochement / vérification et certitude — classer avant de calculer.",
+        "Deux registres de méthodes : rapprochement / vérification et certitude, classer avant de calculer.",
         "L’auteur commente sa propre manẓūma : Ḥall al-ʿuqda porte la glose.",
         "Le but du tawqīt : connaître les horaires des prières et l’azimut de la Qibla."
       ]
     },
     "pdf-mut23h30-501": {
       "auteur": "IA-1, tour R825c (11/12/2026)",
-      "resume": "Les opérations arithmétiques sur les tables logarithmiques : l’extraction de racine posée pas à pas — la caractéristique négative donne la fraction décimale — et l’exemple appliqué du sinus de l’arc 30°.",
+      "resume": "Les opérations arithmétiques sur les tables logarithmiques : l’extraction de racine posée pas à pas, la caractéristique négative donne la fraction décimale, et l’exemple appliqué du sinus de l’arc 30°.",
       "notes": [
         {
-          "cible": "L’exemple de la racine — 0,0834 → 0,2888",
-          "note": "La leçon déroule le calcul : la caractéristique étant une unité négative, le nombre est une fraction décimale jointe à la virgule — 0,2888 — donc la racine du nombre 0,0834 est 0,2888 : la règle du signe de la caractéristique se lit sur l’exemple."
+          "cible": "L’exemple de la racine, 0,0834 → 0,2888",
+          "note": "La leçon déroule le calcul : la caractéristique étant une unité négative, le nombre est une fraction décimale jointe à la virgule, 0,2888, donc la racine du nombre 0,0834 est 0,2888 : la règle du signe de la caractéristique se lit sur l’exemple."
         },
         {
-          "cible": "L’exemple appliqué de la seconde partie — le sinus de l’arc 30°",
-          "note": "L’imprimé porte « tu cherches la racine du sinus de l’arc 30° » : la leçon joint l’arithmétique des logarithmes à la matière du tawqīt — la racine du sinus sert les calculs d’horaires."
+          "cible": "L’exemple appliqué de la seconde partie, le sinus de l’arc 30°",
+          "note": "L’imprimé porte « tu cherches la racine du sinus de l’arc 30° » : la leçon joint l’arithmétique des logarithmes à la matière du tawqīt, la racine du sinus sert les calculs d’horaires."
         },
         {
-          "cible": "L’extraction des contenus — baīnī et logarithme quinaire",
-          "note": "L’istikhlāṣ demande : définir le baīnī (la caractéristique) et le logarithme quinaire à cinq décimales, expliquer la manière de manier la première puis la seconde partie, comparer les deux parties — la grille d’examen de la leçon est posée par elle-même."
+          "cible": "L’extraction des contenus, baīnī et logarithme quinaire",
+          "note": "L’istikhlāṣ demande : définir le baīnī (la caractéristique) et le logarithme quinaire à cinq décimales, expliquer la manière de manier la première puis la seconde partie, comparer les deux parties, la grille d’examen de la leçon est posée par elle-même."
         }
       ],
       "points": [
         "Caractéristique négative → fraction décimale : la règle du signe se lit sur 0,0834 → 0,2888.",
-        "L’exemple appliqué joint le logarithme au sinus d’arc — la matière du tawqīt entre dans le calcul.",
-        "Première et seconde parties des tables : manier puis comparer — la méthode de travail."
+        "L’exemple appliqué joint le logarithme au sinus d’arc, la matière du tawqīt entre dans le calcul.",
+        "Première et seconde parties des tables : manier puis comparer, la méthode de travail."
       ]
     },
     "pdf-mut23h30-502": {
       "auteur": "IA-1, tour R825c (11/12/2026)",
-      "resume": "L’usage des logarithmes : la lecture de la table par la rencontre de la longueur et de la largeur — 3104 lu par (310) et (4) donnant 192 — et la fonction du nombre baīnī annoncée pour la leçon suivante.",
+      "resume": "L’usage des logarithmes : la lecture de la table par la rencontre de la longueur et de la largeur, 3104 lu par (310) et (4) donnant 192, et la fonction du nombre baīnī annoncée pour la leçon suivante.",
       "notes": [
         {
-          "cible": "La lecture de la table — « ce que la longueur et la largeur se rencontrent »",
-          "note": "La leçon pose la règle de lecture : on entre avec (310) dans les nombres posés à la gauche des pages, avec le chiffre restant (4) au haut ou au bas de la table, on prend ce que la longueur et la largeur se rencontrent à l’intérieur — (192), avec le nombre baīnī : la table se manie par croisement."
+          "cible": "La lecture de la table, « ce que la longueur et la largeur se rencontrent »",
+          "note": "La leçon pose la règle de lecture : on entre avec (310) dans les nombres posés à la gauche des pages, avec le chiffre restant (4) au haut ou au bas de la table, on prend ce que la longueur et la largeur se rencontrent à l’intérieur, (192), avec le nombre baīnī : la table se manie par croisement."
         },
         {
-          "cible": "La préparation — la fonction du nombre baīnī",
-          "note": "L’iʿdād demande : extraire de la manẓūma la fonction du nombre baīnī et sa nature, la manière de tenir compte du nombre baīnī, la règle de son traitement — la leçon 3 est déjà dessinée par les questions."
+          "cible": "La préparation, la fonction du nombre baīnī",
+          "note": "L’iʿdād demande : extraire de la manẓūma la fonction du nombre baīnī et sa nature, la manière de tenir compte du nombre baīnī, la règle de son traitement, la leçon 3 est déjà dessinée par les questions."
         }
       ],
       "points": [
         "La table se lit par croisement : nombre à la gauche, chiffre restant au haut ou au bas.",
-        "La mantisse se complète par le baīnī — la fonction du nombre caractéristique annoncée.",
+        "La mantisse se complète par le baīnī, la fonction du nombre caractéristique annoncée.",
         "Le logarithme sert la multiplication et la division des calculs d’horaires."
       ]
     },
     "pdf-mut23h30-503": {
       "auteur": "IA-1, tour R825c (11/12/2026)",
-      "resume": "Le nombre exprimé en toutes lettres (ʿadad bayānī) : la table du baīnī — zéro pour les unités, un pour les dizaines, deux pour les centaines — la règle de son usage avant le passage aux sinus.",
+      "resume": "Le nombre exprimé en toutes lettres (ʿadad bayānī) : la table du baīnī, zéro pour les unités, un pour les dizaines, deux pour les centaines, la règle de son usage avant le passage aux sinus.",
       "notes": [
         {
-          "cible": "La table du baīnī — la progression par puissances de dix",
-          "note": "La leçon pose la table : le baīnī de 0,47712 est zéro ; de 1,47712 est un ; de 2,47712 est deux ; de 3,47712 est trois — si le nombre est des unités, des dizaines, des centaines, des milliers : la caractéristique compte les ordres de grandeur."
+          "cible": "La table du baīnī, la progression par puissances de dix",
+          "note": "La leçon pose la table : le baīnī de 0,47712 est zéro ; de 1,47712 est un ; de 2,47712 est deux ; de 3,47712 est trois, si le nombre est des unités, des dizaines, des centaines, des milliers : la caractéristique compte les ordres de grandeur."
         },
         {
           "cible": "La règle de l’usage du baīnī",
-          "note": "Le baīnī se tient à part de la mantisse : on l’ajoute ou on le retranche selon l’opération — la leçon donne la règle de traitement qui gouverne toute la suite des calculs."
+          "note": "Le baīnī se tient à part de la mantisse : on l’ajoute ou on le retranche selon l’opération, la leçon donne la règle de traitement qui gouverne toute la suite des calculs."
         },
         {
-          "cible": "La préparation — les sinus direct et inversé",
-          "note": "L’iʿdād annonce : la définition du sinus direct (mabsūṭ) et inversé (mankūs), la règle de leur connaissance, la règle de l’extraction de l’arc à partir du sinus — la matière trigonométrique ouvre à la leçon suivante."
+          "cible": "La préparation, les sinus direct et inversé",
+          "note": "L’iʿdād annonce : la définition du sinus direct (mabsūṭ) et inversé (mankūs), la règle de leur connaissance, la règle de l’extraction de l’arc à partir du sinus, la matière trigonométrique ouvre à la leçon suivante."
         }
       ],
       "points": [
@@ -91,25 +91,25 @@
     },
     "pdf-mut23h30-504": {
       "auteur": "IA-1, tour R825c (11/12/2026)",
-      "resume": "Le sinus direct (mabsūṭ) et inversé (mankūs) d’un arc et sa réciproque : la règle de conversion des degrés en minutes et secondes — « le zéro ne nuit pas » — et l’extraction de l’arc à partir du sinus.",
+      "resume": "Le sinus direct (mabsūṭ) et inversé (mankūs) d’un arc et sa réciproque : la règle de conversion des degrés en minutes et secondes, « le zéro ne nuit pas », et l’extraction de l’arc à partir du sinus.",
       "notes": [
         {
-          "cible": "La conversion des degrés — « six » au lieu de « soixante »",
-          "note": "Le Nāẓim a exprimé « six » au lieu de « soixante » parce que le zéro ne nuit pas : puis tu composes ce qui reste, tu décales la dernière multiplication et tu la nommes minutes, et ainsi de suite pour les secondes — la règle de décalage expliquée par le texte même du poème."
+          "cible": "La conversion des degrés, « six » au lieu de « soixante »",
+          "note": "Le Nāẓim a exprimé « six » au lieu de « soixante » parce que le zéro ne nuit pas : puis tu composes ce qui reste, tu décales la dernière multiplication et tu la nommes minutes, et ainsi de suite pour les secondes, la règle de décalage expliquée par le texte même du poème."
         },
         {
-          "cible": "La réciproque — l’arc extrait du sinus",
-          "note": "La leçon couvre les deux voies : du qaws au sinus, du sinus au qaws — la réciproque de la table double son usage pour les calculs d’horaires."
+          "cible": "La réciproque, l’arc extrait du sinus",
+          "note": "La leçon couvre les deux voies : du qaws au sinus, du sinus au qaws, la réciproque de la table double son usage pour les calculs d’horaires."
         },
         {
           "cible": "règle :</strong> « Si tu veux extraire le <em>qaws</em> inconnu du jayb mabsūṭ",
-          "note": "L’iʿdād annonce : la définition de l’ombre directe (ẓill mabsūṭ) et inversée (mankūs), la règle de leur extraction à partir du qaws, la réciproque — la série trigonométrique s’enchîne par ses propres questions."
+          "note": "L’iʿdād annonce : la définition de l’ombre directe (ẓill mabsūṭ) et inversée (mankūs), la règle de leur extraction à partir du qaws, la réciproque, la série trigonométrique s’enchîne par ses propres questions."
         }
       ],
       "points": [
         "Le zéro ne nuit pas : « six » tient lieu de « soixante » dans la règle de décalage.",
         "Deux voies symétriques : du qaws au sinus, du sinus au qaws.",
-        "Le sinus se pose en degrés, minutes, secondes — le décalage à chaque étage."
+        "Le sinus se pose en degrés, minutes, secondes, le décalage à chaque étage."
       ]
     },
     "pdf-mut23h30-505": {
@@ -117,44 +117,44 @@
       "resume": "L’ombre (tangente) directe et inversée d’un arc et sa réciproque : les six fragments du matn cités en gras, le vocabulaire des rangs des tables (ad-dafātiq) rattaché au baīnī, et les exemples appliqués d’extraction.",
       "notes": [
         {
-          "cible": "Le vocabulaire des rangs — ad-dafātiq",
-          "note": "Le mot ad-dafātiq — « les rangs des tables » — rattache la leçon au vocabulaire du nombre baīnī de la quatrième leçon : la leçon enseigne la continuité du lexique technique entre les chapitres."
+          "cible": "Le vocabulaire des rangs, ad-dafātiq",
+          "note": "Le mot ad-dafātiq, « les rangs des tables », rattache la leçon au vocabulaire du nombre baīnī de la quatrième leçon : la leçon enseigne la continuité du lexique technique entre les chapitres."
         },
         {
           "cible": "Les six fragments cités en gras",
-          "note": "Les six fragments cités en gras dans la prose sont consignés tels qu’imprimés : la garde du texte accompagne la matière — les fragments du matn portent la règle de l’extraction de l’ombre pour le qaws posé, directe ou inversée."
+          "note": "Les six fragments cités en gras dans la prose sont consignés tels qu’imprimés : la garde du texte accompagne la matière, les fragments du matn portent la règle de l’extraction de l’ombre pour le qaws posé, directe ou inversée."
         },
         {
-          "cible": "La clôture du bloc — les activités des leçons 1 à 6",
-          "note": "La préparation invite : « je révise mes leçons précédentes et je coopère avec mes amis pour réaliser les activités de valorisation et de consolidation » — le bloc d’activités suivant du livre couvre les leçons 1 à 6."
+          "cible": "La clôture du bloc, les activités des leçons 1 à 6",
+          "note": "La préparation invite : « je révise mes leçons précédentes et je coopère avec mes amis pour réaliser les activités de valorisation et de consolidation », le bloc d’activités suivant du livre couvre les leçons 1 à 6."
         }
       ],
       "points": [
         "Ẓill = la tangente : directe et inversée, avec sa réciproque.",
-        "Ad-dafātiq — les rangs des tables : le lexique du baīnî se prolonge.",
-        "Les fragments du matn consignés tels qu’imprimés — la règle portée par le texte."
+        "Ad-dafātiq, les rangs des tables : le lexique du baīnî se prolonge.",
+        "Les fragments du matn consignés tels qu’imprimés, la règle portée par le texte."
       ]
     },
     "pdf-mut23h30-506": {
       "auteur": "IA-1, tour R825c (11/12/2026)",
-      "resume": "Le bloc d’activités des leçons 1 à 6 : hors de la manẓūma, trois activités — lecture, tables et atelier du cercle aux points هـ et ي — qui consolident l’arithmétique des logarithmes et la trigonométrie posées.",
+      "resume": "Le bloc d’activités des leçons 1 à 6 : hors de la manẓūma, trois activités, lecture, tables et atelier du cercle aux points هـ et ي, qui consolident l’arithmétique des logarithmes et la trigonométrie posées.",
       "notes": [
         {
           "cible": "Activités de valorisation et de consolidation des acquis",
-          "note": "La leçon l’annonce elle-même : ce slot n’est pas un chapitre de la manẓūma ʿUmdat ahl ath-thabt — c’est le bloc pédagogique du manuel scolaire — la structure du livre scolaire et celle de la source sont distinguées."
+          "note": "La leçon l’annonce elle-même : ce slot n’est pas un chapitre de la manẓūma ʿUmdat ahl ath-thabt, c’est le bloc pédagogique du manuel scolaire, la structure du livre scolaire et celle de la source sont distinguées."
         },
         {
           "cible": "point <span dir=\"rtl\" lang=\"ar\">هـ</span> est posé sur la circonférence dans le quart supérieur",
           "note": "L’atelier pose le cercle au diamètre horizontal ب-د, un point هـ sur la circonférence dans le quart supérieur droit, le rayon طهـ prolongé au-delà du centre jusqu’au point ي dans le quart inférieur gauche : la figure enseigne la lecture géométrique des sinus et des ombres."
         },
         {
-          "cible": "La fermeture du bloc — la préparation de la reprise",
-          "note": "Le bloc se referme en préparant la leçon « le calcul du degré du soleil et sa distance à l’équinoxe le plus proche » qui commence à la page suivante de l’imprimé — la progression du manuel scolaire va par blocs."
+          "cible": "La fermeture du bloc, la préparation de la reprise",
+          "note": "Le bloc se referme en préparant la leçon « le calcul du degré du soleil et sa distance à l’équinoxe le plus proche » qui commence à la page suivante de l’imprimé, la progression du manuel scolaire va par blocs."
         }
       ],
       "points": [
         "Le bloc d’activités est hors manẓūma : la distinction source / pédagogie assumée.",
-        "Trois activités : lecture, tables, atelier du cercle — consolidation des leçons 1-6.",
+        "Trois activités : lecture, tables, atelier du cercle, consolidation des leçons 1-6.",
         "L’atelier du cercle figure la géométrie des sinus et des ombres."
       ]
     },
@@ -163,16 +163,16 @@
       "resume": "Le calcul du degré du soleil et de sa distance à l’équinoxe le plus proche : le tableau des mois agricoles et leurs noms consigné tel quel, à trois lignes et douze colonnes, lu de droite à gauche.",
       "notes": [
         {
-          "cible": "Le tableau des mois agricoles — جدول الشهور الفلاحية وأسموسها",
-          "note": "Le titre est consigné tel qu’imprimé avec une réserve de consignation — lection naturelle أسماءها « et leurs noms » : la leçon documente la variante au lieu de la corriger."
+          "cible": "Le tableau des mois agricoles, جدول الشهور الفلاحية وأسموسها",
+          "note": "Le titre est consigné tel qu’imprimé avec une réserve de consignation, lection naturelle أسماءها « et leurs noms » : la leçon documente la variante au lieu de la corriger."
         },
         {
-          "cible": "La lecture du tableau — trois lignes, douze colonnes",
-          "note": "Le tableau, à trois lignes et douze colonnes, consigné tel quel — l’ordre de lecture du livre étant de droite à gauche, posé ici gauche-à-droite — donne pour chaque mois milādī le degré du soleil : la convention d’affichage est déclarée."
+          "cible": "La lecture du tableau, trois lignes, douze colonnes",
+          "note": "Le tableau, à trois lignes et douze colonnes, consigné tel quel, l’ordre de lecture du livre étant de droite à gauche, posé ici gauche-à-droite, donne pour chaque mois milādī le degré du soleil : la convention d’affichage est déclarée."
         },
         {
           "cible": "Le chaînon vers la déclinaison",
-          "note": "La leçon se referme sur le chaînon qui relie le calendrier au calcul des heures : le degré du soleil et sa distance à l’équinoxe sont connus, l’inclinaison partielle qui en découle sera extraite au prochain chapitre — la série des calculs d’horaires s’enchîne."
+          "note": "La leçon se referme sur le chaînon qui relie le calendrier au calcul des heures : le degré du soleil et sa distance à l’équinoxe sont connus, l’inclinaison partielle qui en découle sera extraite au prochain chapitre, la série des calculs d’horaires s’enchîne."
         }
       ],
       "points": [
@@ -183,25 +183,25 @@
     },
     "pdf-mut23h30-508": {
       "auteur": "IA-1, tour R838 (12/12/2026)",
-      "resume": "La neuvième leçon transforme la donnée préparée en leçon 8 en grandeur céleste : le sinus de la plus grande déclinaison, multiplié par le sinus de la distance du degré à l’équinoxe le plus proche, rend la déclinaison partielle du jour ; puis le manuel dote l’élève du lieu — latitude, longitude, et les trois tableaux de soixante-treize villes du calendrier hégirien marocain.",
+      "resume": "La neuvième leçon transforme la donnée préparée en leçon 8 en grandeur céleste : le sinus de la plus grande déclinaison, multiplié par le sinus de la distance du degré à l’équinoxe le plus proche, rend la déclinaison partielle du jour ; puis le manuel dote l’élève du lieu, latitude, longitude, et les trois tableaux de soixante-treize villes du calendrier hégirien marocain.",
       "points": [
-        "Le mayl se partage en deux étages : déclinaison première et seconde ; la première se repartage en partielle (celle du jour) et totale — classer les divisions du terme avant d’appliquer la formule.",
+        "Le mayl se partage en deux étages : déclinaison première et seconde ; la première se repartage en partielle (celle du jour) et totale, classer les divisions du terme avant d’appliquer la formule.",
         "La règle chantée par deux vers : valeur sinus du mayl aʿẓam × valeur sinus de la distance du degré, retranchement du rayon des tables, retour à l’arc.",
-        "Le modèle de Rabat au 15 fibrayir : 12°51′ sudique — la donnée exacte que les leçons d’horaires réutilisent.",
+        "Le modèle de Rabat au 15 fibrayir : 12°51′ sudique, la donnée exacte que les leçons d’horaires réutilisent.",
         "Latitude (ʿarḍ) et longitude (ṭūl) définies, figurées, puis consignées pour soixante-treize villes : savoir où est le lieu est la seconde condition de tout calcul d’heure."
       ],
       "notes": [
         {
           "cible": "objectifs",
-          "note": "Les trois objectifs dessinent l’architecture de la leçon : reconnaître le mayl et ses divisions (le vocabulaire), s’entraîner sur la règle d’extraction du mayl partiel (la technique), distinguer cercles de latitude et lignes de longitude (le lieu). L’élève doit apprendre à ne pas confondre les étages du terme — première contre seconde, partielle contre totale — avant de manipuler la formule : la division du concept précède la division du travail."
+          "note": "Les trois objectifs dessinent l’architecture de la leçon : reconnaître le mayl et ses divisions (le vocabulaire), s’entraîner sur la règle d’extraction du mayl partiel (la technique), distinguer cercles de latitude et lignes de longitude (le lieu). L’élève doit apprendre à ne pas confondre les étages du terme, première contre seconde, partielle contre totale, avant de manipuler la formule : la division du concept précède la division du travail."
         },
         {
           "cible": "analyse",
-          "note": "La règle ne calcule pas un angle directement : elle travaille en valeurs sinus, multiplie, puis retranche le rayon des tables et revient à l’arc — c’est le mode logarithmique préparé depuis la leçon 2. Le retour à l’arc exige de choisir le bon quadrant selon la distance à l’équinoxe : c’est là que la leçon 8 (distance du degré à l’équinoxe le plus proche) rend le calcul sûr. L’application à Rabat fixe la donnée du dossier filé : 12°51′ sudique au 15 fibrayir."
+          "note": "La règle ne calcule pas un angle directement : elle travaille en valeurs sinus, multiplie, puis retranche le rayon des tables et revient à l’arc, c’est le mode logarithmique préparé depuis la leçon 2. Le retour à l’arc exige de choisir le bon quadrant selon la distance à l’équinoxe : c’est là que la leçon 8 (distance du degré à l’équinoxe le plus proche) rend le calcul sûr. L’application à Rabat fixe la donnée du dossier filé : 12°51′ sudique au 15 fibrayir."
         },
         {
           "cible": "istithmar",
-          "note": "L’exploitation ouvre sur la citation d’Ibn Khaldūn sur la place de cette science dans les métiers, puis donne un tableau où deux degrés sont choisis et deux colonnes laissées vides — dont le 19°06′ du Cancer : l’élève rejoue la règle complète (sinus du mayl aʿẓam × sinus de la distance, retranchement du rayon, retour à l’arc) sur un degré qu’on n’a pas travaillé pour lui. La formule n’est possédée que si elle produit une valeur nouvelle."
+          "note": "L’exploitation ouvre sur la citation d’Ibn Khaldūn sur la place de cette science dans les métiers, puis donne un tableau où deux degrés sont choisis et deux colonnes laissées vides, dont le 19°06′ du Cancer : l’élève rejoue la règle complète (sinus du mayl aʿẓam × sinus de la distance, retranchement du rayon, retour à l’arc) sur un degré qu’on n’a pas travaillé pour lui. La formule n’est possédée que si elle produit une valeur nouvelle."
         }
       ],
       "vocabulaire": [
@@ -229,25 +229,25 @@
     },
     "pdf-mut23h30-509": {
       "auteur": "IA-1, tour R838 (12/12/2026)",
-      "resume": "La dixième leçon tire du couple déclinaison-latitude les deux premières grandeurs de hauteur : la ġāya, l’arc culminant de l’astre au « foie du ciel », et l’aṣl muṭlaq, la verticale posée sur elle — par l’addition tabulaire des complétements : valeur sinus du tamām de la déclinaison sommée à la valeur sinus du tamām de la latitude.",
+      "resume": "La dixième leçon tire du couple déclinaison-latitude les deux premières grandeurs de hauteur : la ġāya, l’arc culminant de l’astre au « foie du ciel », et l’aṣl muṭlaq, la verticale posée sur elle, par l’addition tabulaire des complétements : valeur sinus du tamām de la déclinaison sommée à la valeur sinus du tamām de la latitude.",
       "points": [
-        "La ġāya : la hauteur extrême de l’astre au passage du méridien — trois états selon l’accord ou la contrariété de l’inclinaison et de la latitude.",
+        "La ġāya : la hauteur extrême de l’astre au passage du méridien, trois états selon l’accord ou la contrariété de l’inclinaison et de la latitude.",
         "La branche de contrariété travaillée chez Rabat : complétement de la latitude − déclinaison partielle (55°59′ − 12°51′ = 43°08′).",
-        "L’aṣl muṭlaq : la ligne verticale dressée sur la ġāya — chez Rabat, 48°29′09″ en unités sexagésimales du rayon soixante.",
-        "La règle du vers est une addition de valeurs sinus dans les tables — le pendant additif de la multiplication de la leçon 9."
+        "L’aṣl muṭlaq : la ligne verticale dressée sur la ġāya, chez Rabat, 48°29′09″ en unités sexagésimales du rayon soixante.",
+        "La règle du vers est une addition de valeurs sinus dans les tables, le pendant additif de la multiplication de la leçon 9."
       ],
       "notes": [
         {
           "cible": "glossaire",
-          "note": "Les gloses du vers définissent جَيْبِ تَمَامِ المِيْلِ — la valeur sinus du complétement de la déclinaison partielle — avant tout usage : l’ordre du vers (l’aṣl muṭlaq d’abord, la ġāya ensuite dans le titre) inverse l’ordre du concept, où la ġāya se définit et se figure la première. L’élève apprend que le poème donne la règle opératoire, l’analyse remet chaque grandeur à sa définition — les deux lectures ne se remplacent pas."
+          "note": "Les gloses du vers définissent جَيْبِ تَمَامِ المِيْلِ, la valeur sinus du complétement de la déclinaison partielle, avant tout usage : l’ordre du vers (l’aṣl muṭlaq d’abord, la ġāya ensuite dans le titre) inverse l’ordre du concept, où la ġāya se définit et se figure la première. L’élève apprend que le poème donne la règle opératoire, l’analyse remet chaque grandeur à sa définition, les deux lectures ne se remplacent pas."
         },
         {
           "cible": "analyse",
-          "note": "Les trois états de la ġāya dépendent du rapport entre l’inclinaison du soleil et la latitude du lieu : quand elles concordent, la ġāya est la somme ; quand elles contrarient (latitude nordique, déclinaison sudique comme chez Rabat), elle est la différence — le complétement de la latitude diminué de l’inclinaison partielle (55°59′ − 12°51′ = 43°08′). Classer le cas avant de calculer : la même formule ne vaut pas pour les deux branches."
+          "note": "Les trois états de la ġāya dépendent du rapport entre l’inclinaison du soleil et la latitude du lieu : quand elles concordent, la ġāya est la somme ; quand elles contrarient (latitude nordique, déclinaison sudique comme chez Rabat), elle est la différence, le complétement de la latitude diminué de l’inclinaison partielle (55°59′ − 12°51′ = 43°08′). Classer le cas avant de calculer : la même formule ne vaut pas pour les deux branches."
         },
         {
           "cible": "istithmar",
-          "note": "L’exploitation cite al-ʿIlmī lui-même, puis rejoue la branche de contrariété sur un autre modèle (54°24′ − 19°56′ = 34°28′) et refait l’aṣl muṭlaq par la somme des complétements : l’élève répète la chaîne complète — état, ġāya, verticale — sur un second lieu, celle-là même qu’il rendra dans le dossier de la tâche filée depuis la leçon 8."
+          "note": "L’exploitation cite al-ʿIlmī lui-même, puis rejoue la branche de contrariété sur un autre modèle (54°24′ − 19°56′ = 34°28′) et refait l’aṣl muṭlaq par la somme des complétements : l’élève répète la chaîne complète, état, ġāya, verticale, sur un second lieu, celle-là même qu’il rendra dans le dossier de la tâche filée depuis la leçon 8."
         }
       ],
       "vocabulaire": [
