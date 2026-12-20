@@ -281,7 +281,7 @@ a.chip-lien:hover{text-decoration:none;border-color:var(--or);color:var(--or-f)}
 .lecons li:last-child{border-bottom:0}
 .lecons li a,.lecons .ligne-lecon{display:flex;gap:15px;align-items:flex-start;padding:13px 20px}
 .lecons li a:hover{background:var(--carte-2);text-decoration:none}
-.badge{flex:none;min-width:34px;height:34px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:var(--fond-2);border:1px solid var(--ligne-2);color:var(--encre-2);font-size:.84rem;font-variant-numeric:tabular-nums;font-weight:700;margin-top:3px}
+.badge{flex:none;min-width:34px;height:34px;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;background:var(--fond-2);border:1px solid var(--ligne-2);color:var(--encre-2);font-size:.84rem;font-variant-numeric:tabular-nums;font-weight:700;margin-top:3px}
 .lecons .fait .badge{background:linear-gradient(150deg,var(--olive),var(--olive-f));border-color:var(--olive-f);color:#f6f2df}
 .lecons .intro-l .badge{background:linear-gradient(150deg,#c39a3b,#8a651c);border-color:#8a651c;color:#fffdf6;font-size:.85rem}
 .libelles{display:flex;flex-direction:column;gap:1px;min-width:0;flex:1}
@@ -566,7 +566,7 @@ article.avec-notes :is(p,h1,h2,h3,h4,h5,h6,li,blockquote){position:relative}
 .ancre-comm{white-space:nowrap;cursor:pointer;counter-increment:note-com}
 .ancre-comm > input{position:absolute;opacity:0;pointer-events:none}
 .ancre-comm .num{display:inline-flex;align-items:center;justify-content:center;
-  min-width:1.3em;height:1.3em;margin:0 .18em;border-radius:50%;
+  min-width:1.3em;height:1.3em;margin:0 .18em;border-radius:999px;
   background:var(--or-p);color:#7a5a17;border:1px solid var(--or);
   font-size:.72em;font-weight:800;vertical-align:super}
 .ancre-comm .num::before{content:counter(note-com)}
@@ -590,7 +590,7 @@ article.avec-notes :is(p,h1,h2,h3,h4,h5,h6,li,blockquote){position:relative}
   border-radius:10px;padding:.8rem .95rem;box-shadow:0 1px 3px rgba(60,50,30,.08)}
 .ancre-comm .note .carte-note::before{content:counter(note-com);
   display:inline-flex;align-items:center;justify-content:center;
-  min-width:1.55em;height:1.55em;margin-inline-end:.5rem;border-radius:50%;
+  min-width:1.55em;height:1.55em;margin-inline-end:.5rem;border-radius:999px;
   background:var(--or-f);color:#fffdf6;font-size:.82rem;font-weight:800;
   vertical-align:middle}
 .carte-note .type{font-size:.68rem;font-weight:800;letter-spacing:.07em;
