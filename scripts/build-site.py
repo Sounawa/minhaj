@@ -2388,7 +2388,7 @@ def section_commentaire_html(comm, notes_libres=()):
     points = [str(p).strip() for p in (comm.get('points') or []) if str(p).strip()]
     if points:
         items = ''.join(f'<li><span>{enrober_fdqa(balise_ar(esc(p)))}</span></li>' for p in points)
-        parties.append(f'<div class="comm-retenir"><h3>À retenir — {len(points)} '
+        parties.append(f'<div class="comm-retenir"><h3>À retenir : {len(points)} '
                        f'{"point" if len(points) == 1 else "points"}</h3>\n'
                        f'<ul class="comm-points">{items}</ul></div>')
     notes_libres = [(num, n) for num, n in notes_libres if n]
