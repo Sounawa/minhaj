@@ -1,0 +1,9521 @@
+{
+ "dup_spans": 146,
+ "em_merges": 120,
+ "maida": 1,
+ "fix_ar": [
+  {
+   "loc": "faraid-tanawi-2/L2",
+   "ph": "al-Sharrāṭ",
+   "old": "شرائط",
+   "new": "الشَّرَّاط"
+  },
+  {
+   "loc": "faraid-tanawi-2/L12",
+   "ph": "al-Sharrāṭ",
+   "old": "شرائط",
+   "new": "الشَّرَّاط"
+  },
+  {
+   "loc": "faraid-tanawi-2/L12",
+   "ph": "al-Lubbāb",
+   "old": "الباب",
+   "new": "اللُّبَّاب"
+  },
+  {
+   "loc": "faraid-tanawi-2/L14",
+   "ph": "al-Lubbāb",
+   "old": "الباب",
+   "new": "اللُّبَّاب"
+  },
+  {
+   "loc": "faraid-tanawi-2/L16",
+   "ph": "al-Rassāʾ",
+   "old": "رَسَا",
+   "new": "الرَّسَّاء"
+  },
+  {
+   "loc": "faraid-tanawi-2/L17",
+   "ph": "al-Sharrāṭ",
+   "old": "شرائط",
+   "new": "الشَّرَّاط"
+  },
+  {
+   "loc": "faraid-tanawi-3/L1",
+   "ph": "llāhu",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "faraid-tanawi-3/L1",
+   "ph": "dāʾira",
+   "old": "دار",
+   "new": "دَائِرَة"
+  },
+  {
+   "loc": "faraid-tanawi-3/L2",
+   "ph": "dāʾira",
+   "old": "دار",
+   "new": "دَائِرَة"
+  },
+  {
+   "loc": "faraid-tanawi-3/L3",
+   "ph": "llāhu",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "faraid-tanawi-3/L3",
+   "ph": "rijālan",
+   "old": "رجاء",
+   "new": "رِجَالًا"
+  },
+  {
+   "loc": "faraid-tanawi-3/L8",
+   "ph": "Fāris",
+   "old": "الفار",
+   "new": "فَارِس"
+  },
+  {
+   "loc": "faraid-tanawi-3/L8",
+   "ph": "An-Nisāʾ",
+   "old": "أَنْسَى",
+   "new": "النِّسَاء"
+  },
+  {
+   "loc": "faraid-tanawi-3/L9",
+   "ph": "An-Nisāʾ",
+   "old": "أَنْسَى",
+   "new": "النِّسَاء"
+  },
+  {
+   "loc": "faraid-tanawi-3/L10",
+   "ph": "ar-ruʾūs",
+   "old": "رأوا",
+   "new": "الرُّؤُوس"
+  },
+  {
+   "loc": "faraid-tanawi-3/L19",
+   "ph": "an-Najāh",
+   "old": "نجاح",
+   "new": "النَّجَاح"
+  },
+  {
+   "loc": "faraid-tanawi-3/L19",
+   "ph": "al-Lubbāb",
+   "old": "الباب",
+   "new": "اللُّبَّاب"
+  },
+  {
+   "loc": "fiqh-1es/L5",
+   "ph": "Rabīʾa",
+   "old": "رَبِّي",
+   "new": "رَبِيعَة"
+  },
+  {
+   "loc": "fiqh-1es/L5",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "fiqh-1es/L9",
+   "ph": "al-Albānī",
+   "old": "البائني",
+   "new": "الأَلْبَانِي"
+  },
+  {
+   "loc": "fiqh-1es/L10",
+   "ph": "al-Albānī",
+   "old": "البائني",
+   "new": "الأَلْبَانِي"
+  },
+  {
+   "loc": "fiqh-1es/L12",
+   "ph": "Rabīʾa",
+   "old": "رَبِّي",
+   "new": "رَبِيعَة"
+  },
+  {
+   "loc": "fiqh-1es/L12",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "fiqh-1es/L17",
+   "ph": "al-Qaʿnabī",
+   "old": "نَبِيّ",
+   "new": "القَعْنَبِي"
+  },
+  {
+   "loc": "fiqh-1es/L19",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "fiqh-1es/L28",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "fiqh-1es/L29",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "fiqh-2es/L29",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "fiqh-2es/L29",
+   "ph": "al-Rassāʾ",
+   "old": "رَسَا",
+   "new": "الرَّسَّاء"
+  },
+  {
+   "loc": "fiqh-5ep/L9",
+   "ph": "Fāris",
+   "old": "الفار",
+   "new": "فَارِس"
+  },
+  {
+   "loc": "fiqh-6ep/L11",
+   "ph": "Rabīʾa",
+   "old": "رَبِّي",
+   "new": "رَبِيعَة"
+  },
+  {
+   "loc": "fiqh-6ep/L23",
+   "ph": "Al-Māʾida",
+   "old": "المادة",
+   "new": "المَائِدَة"
+  },
+  {
+   "loc": "fiqh-6ep/L25",
+   "ph": "al-Baqīʾ",
+   "old": "بقيا",
+   "new": "البَاقِي"
+  },
+  {
+   "loc": "fiqh-tanawi-1/L29",
+   "ph": "llāhu",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "fiqh-tanawi-1/L30",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "fiqh-tanawi-2/L18",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "fiqh-tanawi-2/L19",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L12",
+   "ph": "Fāris",
+   "old": "الفار",
+   "new": "فَارِس"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L14",
+   "ph": "Fāris",
+   "old": "الفار",
+   "new": "فَارِس"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L15",
+   "ph": "Fāris",
+   "old": "الفار",
+   "new": "فَارِس"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L25",
+   "ph": "Fāris",
+   "old": "الفار",
+   "new": "فَارِس"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L26",
+   "ph": "An-Nisāʾ",
+   "old": "أَنْسَى",
+   "new": "النِّسَاء"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L31",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L32",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "hadith-1ep/L3",
+   "ph": "li-Llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "hadith-1ep/L3",
+   "ph": "llāhu",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "hadith-1ep/L9",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "hadith-1ep/L30",
+   "ph": "al-Baqīʾ",
+   "old": "بقيا",
+   "new": "البَاقِي"
+  },
+  {
+   "loc": "hadith-1es/L3",
+   "ph": "al-Qaʿnabī",
+   "old": "نَبِيّ",
+   "new": "القَعْنَبِي"
+  },
+  {
+   "loc": "hadith-1es/L27",
+   "ph": "al-Shifāʾ",
+   "old": "الشفا",
+   "new": "الشَّفَاء"
+  },
+  {
+   "loc": "hadith-2es/L1",
+   "ph": "riḍāʾ",
+   "old": "الرضا",
+   "new": "الرِّضَاء"
+  },
+  {
+   "loc": "hadith-2es/L2",
+   "ph": "riḍāʾ",
+   "old": "الرضا",
+   "new": "الرِّضَاء"
+  },
+  {
+   "loc": "hadith-2es/L4",
+   "ph": "aṣ-ṣalāh",
+   "old": "الصلاح",
+   "new": "الصَّلَاة"
+  },
+  {
+   "loc": "hadith-2es/L6",
+   "ph": "aṣ-ṣalāh",
+   "old": "الصلاح",
+   "new": "الصَّلَاة"
+  },
+  {
+   "loc": "hadith-2es/L8",
+   "ph": "llāhu",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "hadith-2es/L9",
+   "ph": "llāhu",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "hadith-2es/L14",
+   "ph": "li-llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "hadith-2es/L14",
+   "ph": "wa-innā",
+   "old": "وناء",
+   "new": "وَإِنَّ"
+  },
+  {
+   "loc": "hadith-2es/L15",
+   "ph": "Fāris",
+   "old": "الفار",
+   "new": "فَارِس"
+  },
+  {
+   "loc": "hadith-2es/L18",
+   "ph": "Rabīʾa",
+   "old": "رَبِّي",
+   "new": "رَبِيعَة"
+  },
+  {
+   "loc": "hadith-2es/L21",
+   "ph": "llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "hadith-2es/L22",
+   "ph": "ar-ruʾūs",
+   "old": "رأوا",
+   "new": "الرُّؤُوس"
+  },
+  {
+   "loc": "hadith-2es/L23",
+   "ph": "ṣāma",
+   "old": "الصائم",
+   "new": "صَامَ"
+  },
+  {
+   "loc": "hadith-2es/L23",
+   "ph": "llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "hadith-2es/L24",
+   "ph": "llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "hadith-2es/L24",
+   "ph": "li-llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "hadith-2es/L24",
+   "ph": "ṣāma",
+   "old": "الصائم",
+   "new": "صَامَ"
+  },
+  {
+   "loc": "hadith-2es/L25",
+   "ph": "ṣāma",
+   "old": "الصائم",
+   "new": "صَامَ"
+  },
+  {
+   "loc": "hadith-2es/L26",
+   "ph": "llāhu",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "hadith-2es/L26",
+   "ph": "llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "hadith-2es/L26",
+   "ph": "llāha",
+   "old": "الهَيْئَة",
+   "new": "الله"
+  },
+  {
+   "loc": "hadith-2es/L27",
+   "ph": "llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "hadith-2es/L27",
+   "ph": "llāhu",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "hadith-2es/L27",
+   "ph": "ṣāma",
+   "old": "الصائم",
+   "new": "صَامَ"
+  },
+  {
+   "loc": "hadith-2es/L28",
+   "ph": "llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "hadith-2es/L28",
+   "ph": "lahū",
+   "old": "الهواء",
+   "new": "لَهُ"
+  },
+  {
+   "loc": "hadith-2es/L30",
+   "ph": "as-Sādis",
+   "old": "السَّائِدِ",
+   "new": "السَّادِسِ"
+  },
+  {
+   "loc": "hadith-3es/L3",
+   "ph": "llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "hadith-3es/L11",
+   "ph": "llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "hadith-3es/L12",
+   "ph": "hāʾulāʾi",
+   "old": "حالا",
+   "new": "هَؤُلَاءِ"
+  },
+  {
+   "loc": "hadith-3es/L12",
+   "ph": "aṣ-ṣalāh",
+   "old": "الصلاح",
+   "new": "الصَّلَاة"
+  },
+  {
+   "loc": "hadith-3es/L13",
+   "ph": "Rabīʾa",
+   "old": "رَبِّي",
+   "new": "رَبِيعَة"
+  },
+  {
+   "loc": "hadith-3es/L13",
+   "ph": "llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "hadith-3es/L13",
+   "ph": "llāhu",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "hadith-3es/L14",
+   "ph": "aṣ-ṣalāh",
+   "old": "الصلاح",
+   "new": "الصَّلَاة"
+  },
+  {
+   "loc": "hadith-3es/L14",
+   "ph": "llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "hadith-3es/L15",
+   "ph": "llāha",
+   "old": "الهَيْئَة",
+   "new": "الله"
+  },
+  {
+   "loc": "hadith-3es/L15",
+   "ph": "llāhu",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "hadith-3es/L16",
+   "ph": "dād",
+   "old": "دَاؤُدُ",
+   "new": "ض"
+  },
+  {
+   "loc": "hadith-3es/L17",
+   "ph": "Māʾida",
+   "old": "مادة",
+   "new": "مَائِدَة"
+  },
+  {
+   "loc": "hadith-3es/L17",
+   "ph": "llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "hadith-3es/L17",
+   "ph": "llāha",
+   "old": "الهَيْئَة",
+   "new": "الله"
+  },
+  {
+   "loc": "hadith-3es/L17",
+   "ph": "llāhu",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "hadith-3es/L17",
+   "ph": "dād",
+   "old": "دَاؤُدُ",
+   "new": "ض"
+  },
+  {
+   "loc": "hadith-3es/L18",
+   "ph": "Rabīʾa",
+   "old": "رَبِّي",
+   "new": "رَبِيعَة"
+  },
+  {
+   "loc": "hadith-3es/L18",
+   "ph": "llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "hadith-3es/L18",
+   "ph": "lahū",
+   "old": "الهواء",
+   "new": "لَهُ"
+  },
+  {
+   "loc": "hadith-3es/L18",
+   "ph": "jamīʾan",
+   "old": "أُلْجِمَ",
+   "new": "جَمِيعًا"
+  },
+  {
+   "loc": "hadith-3es/L19",
+   "ph": "llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "hadith-3es/L19",
+   "ph": "llāha",
+   "old": "الهَيْئَة",
+   "new": "الله"
+  },
+  {
+   "loc": "hadith-3es/L19",
+   "ph": "llāhu",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "hadith-3es/L20",
+   "ph": "dād",
+   "old": "دَاؤُدُ",
+   "new": "ض"
+  },
+  {
+   "loc": "hadith-3es/L20",
+   "ph": "llāhu",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "hadith-3es/L24",
+   "ph": "aṣ-ṣalāh",
+   "old": "الصلاح",
+   "new": "الصَّلَاة"
+  },
+  {
+   "loc": "hadith-5ep/L13",
+   "ph": "al-Baqīʾ",
+   "old": "بقيا",
+   "new": "البَاقِي"
+  },
+  {
+   "loc": "hadith-6ep/L1",
+   "ph": "llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "hadith-tanawi-1/L11",
+   "ph": "An-Nisāʾ",
+   "old": "أَنْسَى",
+   "new": "النِّسَاء"
+  },
+  {
+   "loc": "hadith-tanawi-1/L24",
+   "ph": "riḍāʾ",
+   "old": "الرضا",
+   "new": "الرِّضَاء"
+  },
+  {
+   "loc": "mantiq-tanawi-1/L1",
+   "ph": "al-Nafīs",
+   "old": "نفي",
+   "new": "النَّفِيس"
+  },
+  {
+   "loc": "mantiq-tanawi-1/L4",
+   "ph": "dād",
+   "old": "دَاؤُدُ",
+   "new": "ض"
+  },
+  {
+   "loc": "mantiq-tanawi-1/L17",
+   "ph": "al-Nafīs",
+   "old": "نفي",
+   "new": "النَّفِيس"
+  },
+  {
+   "loc": "mantiq-tanawi-1/L27",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "mantiq-tanawi-1/L27",
+   "ph": "al-Nafīs",
+   "old": "نفي",
+   "new": "النَّفِيس"
+  },
+  {
+   "loc": "mantiq-tanawi-1/L27",
+   "ph": "ʿAlāʾ",
+   "old": "على",
+   "new": "عَلَاء"
+  },
+  {
+   "loc": "mantiq-tanawi-1/L27",
+   "ph": "al-Majālis",
+   "old": "مجال",
+   "new": "المَجَالِس"
+  },
+  {
+   "loc": "mantiq-tanawi-1/L28",
+   "ph": "ʿAlāʾ",
+   "old": "على",
+   "new": "عَلَاء"
+  },
+  {
+   "loc": "mantiq-tanawi-1/L28",
+   "ph": "al-Nafīs",
+   "old": "نفي",
+   "new": "النَّفِيس"
+  },
+  {
+   "loc": "mantiq-tanawi-1/L28",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "qiraat-tanawi-1/L15",
+   "ph": "ūna",
+   "old": "أُولَات",
+   "new": "يَدْعُونَ",
+   "force": true
+  },
+  {
+   "loc": "qiraat-tanawi-1/L16",
+   "ph": "llāhu",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "qiraat-tanawi-1/L16",
+   "ph": "llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "qiraat-tanawi-1/L19",
+   "ph": "llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "qiraat-tanawi-1/L20",
+   "ph": "llāhu",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "qiraat-tanawi-1/L20",
+   "ph": "llāha",
+   "old": "الهَيْئَة",
+   "new": "الله"
+  },
+  {
+   "loc": "qiraat-tanawi-1/L21",
+   "ph": "llāhu",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "qiraat-tanawi-1/L21",
+   "ph": "llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "qiraat-tanawi-1/L21",
+   "ph": "dād",
+   "old": "دَاؤُدُ",
+   "new": "ض"
+  },
+  {
+   "loc": "qiraat-tanawi-1/L22",
+   "ph": "Lahū",
+   "old": "الهواء",
+   "new": "لَهُ"
+  },
+  {
+   "loc": "qiraat-tanawi-1/L22",
+   "ph": "llāhu",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "qiraat-tanawi-1/L22",
+   "ph": "lahū",
+   "old": "الهواء",
+   "new": "لَهُ"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L1",
+   "ph": "l-ʿAlāʾ",
+   "old": "على",
+   "new": "العَلَاء"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L1",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L2",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L3",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L4",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L5",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L6",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L7",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L7",
+   "ph": "arāʾ",
+   "old": "أَرَى",
+   "new": "الشُّعَرَاء",
+   "force": true
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L7",
+   "ph": "llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L7",
+   "ph": "llāhu",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L7",
+   "ph": "lahū",
+   "old": "الهواء",
+   "new": "لَهُ"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L8",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L9",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L9",
+   "ph": "dād",
+   "old": "دَاؤُدُ",
+   "new": "ض"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L10",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L10",
+   "ph": "dād",
+   "old": "دَاؤُدُ",
+   "new": "ض"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L11",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L11",
+   "ph": "llāha",
+   "old": "الهَيْئَة",
+   "new": "الله"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L11",
+   "ph": "llāhu",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L11",
+   "ph": "arāʾ",
+   "old": "أَرَى",
+   "new": "الشُّعَرَاء",
+   "force": true
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L11",
+   "ph": "aṣ-ṣalāh",
+   "old": "الصلاح",
+   "new": "الصَّلَاة"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L12",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L12",
+   "ph": "wa-innā",
+   "old": "وناء",
+   "new": "وَإِنَّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L12",
+   "ph": "llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L12",
+   "ph": "hāʾulāʾi",
+   "old": "حالا",
+   "new": "هَؤُلَاءِ"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L12",
+   "ph": "dād",
+   "old": "دَاؤُدُ",
+   "new": "ض"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L13",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L13",
+   "ph": "ūna",
+   "old": "أُولَات",
+   "new": "يَدْعُونَ",
+   "force": true
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L13",
+   "ph": "lahū",
+   "old": "الهواء",
+   "new": "لَهُ"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L13",
+   "ph": "hāʾulāʾi",
+   "old": "حالا",
+   "new": "هَؤُلَاءِ"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L13",
+   "ph": "llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L13",
+   "ph": "dād",
+   "old": "دَاؤُدُ",
+   "new": "ض"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L14",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L14",
+   "ph": "arāʾ",
+   "old": "أَرَى",
+   "new": "الشُّعَرَاء",
+   "force": true
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L15",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L15",
+   "ph": "dād",
+   "old": "دَاؤُدُ",
+   "new": "ض"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L15",
+   "ph": "llāha",
+   "old": "الهَيْئَة",
+   "new": "الله"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L15",
+   "ph": "jamīʾan",
+   "old": "أُلْجِمَ",
+   "new": "جَمِيعًا"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L15",
+   "ph": "ūna",
+   "old": "أُولَات",
+   "new": "يَدْعُونَ",
+   "force": true
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L15",
+   "ph": "aṣ-ṣalāh",
+   "old": "الصلاح",
+   "new": "الصَّلَاة"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L15",
+   "ph": "llāhu",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L16",
+   "ph": "dād",
+   "old": "دَاؤُدُ",
+   "new": "ض"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L16",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L16",
+   "ph": "ūna",
+   "old": "أُولَات",
+   "new": "يَدْعُونَ",
+   "force": true
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L16",
+   "ph": "llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L16",
+   "ph": "llāha",
+   "old": "الهَيْئَة",
+   "new": "الله"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L16",
+   "ph": "Māʾida",
+   "old": "مادة",
+   "new": "مَائِدَة"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L17",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L17",
+   "ph": "as-sādis",
+   "old": "السَّائِدِ",
+   "new": "السَّادِسِ"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L17",
+   "ph": "ūna",
+   "old": "أُولَات",
+   "new": "يَدْعُونَ",
+   "force": true
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L17",
+   "ph": "balāʾ",
+   "old": "بلا",
+   "new": "بَلَاء"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L17",
+   "ph": "llāha",
+   "old": "الهَيْئَة",
+   "new": "الله"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L17",
+   "ph": "arāʾ",
+   "old": "أَرَى",
+   "new": "الشُّعَرَاء",
+   "force": true
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L17",
+   "ph": "dād",
+   "old": "دَاؤُدُ",
+   "new": "ض"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L18",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L18",
+   "ph": "llāha",
+   "old": "الهَيْئَة",
+   "new": "الله"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L18",
+   "ph": "māʾan",
+   "old": "ما",
+   "new": "مَاءً"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L18",
+   "ph": "llāhu",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L18",
+   "ph": "arāʾ",
+   "old": "أَرَى",
+   "new": "الشُّعَرَاء",
+   "force": true
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L18",
+   "ph": "llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L18",
+   "ph": "hāʾulāʾi",
+   "old": "حالا",
+   "new": "هَؤُلَاءِ"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L18",
+   "ph": "dād",
+   "old": "دَاؤُدُ",
+   "new": "ض"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L19",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L19",
+   "ph": "ūna",
+   "old": "أُولَات",
+   "new": "يَدْعُونَ",
+   "force": true
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L19",
+   "ph": "arāʾ",
+   "old": "أَرَى",
+   "new": "الشُّعَرَاء",
+   "force": true
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L19",
+   "ph": "māʾida",
+   "old": "مادة",
+   "new": "مَائِدَة"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L19",
+   "ph": "dād",
+   "old": "دَاؤُدُ",
+   "new": "ض"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L20",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L20",
+   "ph": "dād",
+   "old": "دَاؤُدُ",
+   "new": "ض"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L20",
+   "ph": "māʾida",
+   "old": "مادة",
+   "new": "مَائِدَة"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L21",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L21",
+   "ph": "lahū",
+   "old": "الهواء",
+   "new": "لَهُ"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L21",
+   "ph": "dād",
+   "old": "دَاؤُدُ",
+   "new": "ض"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L22",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L22",
+   "ph": "llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L22",
+   "ph": "li-llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L22",
+   "ph": "dād",
+   "old": "دَاؤُدُ",
+   "new": "ض"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L23",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L23",
+   "ph": "llāha",
+   "old": "الهَيْئَة",
+   "new": "الله"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L23",
+   "ph": "llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L23",
+   "ph": "llāhu",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L24",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L24",
+   "ph": "hāʾulāʾi",
+   "old": "حالا",
+   "new": "هَؤُلَاءِ"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L24",
+   "ph": "llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L24",
+   "ph": "llāhu",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L24",
+   "ph": "balāʾ",
+   "old": "بلا",
+   "new": "بَلَاء"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L25",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L25",
+   "ph": "dād",
+   "old": "دَاؤُدُ",
+   "new": "ض"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L25",
+   "ph": "llāha",
+   "old": "الهَيْئَة",
+   "new": "الله"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L25",
+   "ph": "llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L25",
+   "ph": "llāhu",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L26",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L26",
+   "ph": "llāhu",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L26",
+   "ph": "llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L26",
+   "ph": "li-llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L26",
+   "ph": "llāha",
+   "old": "الهَيْئَة",
+   "new": "الله"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L26",
+   "ph": "dād",
+   "old": "دَاؤُدُ",
+   "new": "ض"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L27",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L27",
+   "ph": "dād",
+   "old": "دَاؤُدُ",
+   "new": "ض"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L27",
+   "ph": "as-sādis",
+   "old": "السَّائِدِ",
+   "new": "السَّادِسِ"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L27",
+   "ph": "llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L27",
+   "ph": "llāhu",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L28",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L28",
+   "ph": "balāʾ",
+   "old": "بلا",
+   "new": "بَلَاء"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L29",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L29",
+   "ph": "l-ʿAlāʾ",
+   "old": "على",
+   "new": "العَلَاء"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L29",
+   "ph": "as-Sādis",
+   "old": "السَّائِدِ",
+   "new": "السَّادِسِ"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L29",
+   "ph": "balāʾ",
+   "old": "بلا",
+   "new": "بَلَاء"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L1",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L1",
+   "ph": "al-Sassī",
+   "old": "السيئ",
+   "new": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L1",
+   "ph": "arāʾ",
+   "old": "أَرَى",
+   "new": "الشُّعَرَاء",
+   "force": true
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L2",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L2",
+   "ph": "al-Sassī",
+   "old": "السيئ",
+   "new": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L3",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L3",
+   "ph": "al-Sassī",
+   "old": "السيئ",
+   "new": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L3",
+   "ph": "arāʾ",
+   "old": "أَرَى",
+   "new": "الشُّعَرَاء",
+   "force": true
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L4",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L4",
+   "ph": "al-Sassī",
+   "old": "السيئ",
+   "new": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L5",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L5",
+   "ph": "al-Sassī",
+   "old": "السيئ",
+   "new": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L6",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L6",
+   "ph": "al-Sassī",
+   "old": "السيئ",
+   "new": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L7",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L7",
+   "ph": "al-Sassī",
+   "old": "السيئ",
+   "new": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L8",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L8",
+   "ph": "al-Sassī",
+   "old": "السيئ",
+   "new": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L9",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L9",
+   "ph": "al-Sassī",
+   "old": "السيئ",
+   "new": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L10",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L10",
+   "ph": "al-Sassī",
+   "old": "السيئ",
+   "new": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L11",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L11",
+   "ph": "al-Sassī",
+   "old": "السيئ",
+   "new": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L12",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L12",
+   "ph": "al-Sassī",
+   "old": "السيئ",
+   "new": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L13",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L13",
+   "ph": "al-Sassī",
+   "old": "السيئ",
+   "new": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L14",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L14",
+   "ph": "al-Sassī",
+   "old": "السيئ",
+   "new": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L15",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L15",
+   "ph": "al-Sassī",
+   "old": "السيئ",
+   "new": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L16",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L16",
+   "ph": "al-Sassī",
+   "old": "السيئ",
+   "new": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L17",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L17",
+   "ph": "al-Sassī",
+   "old": "السيئ",
+   "new": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L18",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L18",
+   "ph": "al-Sassī",
+   "old": "السيئ",
+   "new": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L19",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L19",
+   "ph": "al-Sassī",
+   "old": "السيئ",
+   "new": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L20",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L20",
+   "ph": "al-Sassī",
+   "old": "السيئ",
+   "new": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L21",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L21",
+   "ph": "al-Sassī",
+   "old": "السيئ",
+   "new": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L22",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L22",
+   "ph": "al-Sassī",
+   "old": "السيئ",
+   "new": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L23",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L23",
+   "ph": "al-Sassī",
+   "old": "السيئ",
+   "new": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L24",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L24",
+   "ph": "al-Sassī",
+   "old": "السيئ",
+   "new": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L25",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L25",
+   "ph": "al-Sassī",
+   "old": "السيئ",
+   "new": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L26",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L26",
+   "ph": "al-Sassī",
+   "old": "السيئ",
+   "new": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L27",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L27",
+   "ph": "al-Sassī",
+   "old": "السيئ",
+   "new": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L28",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L28",
+   "ph": "al-Sassī",
+   "old": "السيئ",
+   "new": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L29",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L29",
+   "ph": "al-Sassī",
+   "old": "السيئ",
+   "new": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L30",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L31",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "sira-1es/L1",
+   "ph": "al-Chifāʾ",
+   "old": "الشفا",
+   "new": "الشَّفَاء"
+  },
+  {
+   "loc": "sira-1es/L3",
+   "ph": "al-Asqaʿ",
+   "old": "اسْقِ",
+   "new": "الأَسْقَع"
+  },
+  {
+   "loc": "sira-1es/L3",
+   "ph": "al-Chifāʾ",
+   "old": "الشفا",
+   "new": "الشَّفَاء"
+  },
+  {
+   "loc": "sira-1es/L7",
+   "ph": "Al-Chifāʾ",
+   "old": "الشفا",
+   "new": "الشَّفَاء"
+  },
+  {
+   "loc": "sira-1es/L13",
+   "ph": "al-Chifāʾ",
+   "old": "الشفا",
+   "new": "الشَّفَاء"
+  },
+  {
+   "loc": "sira-1es/L15",
+   "ph": "al-Chifāʾ",
+   "old": "الشفا",
+   "new": "الشَّفَاء"
+  },
+  {
+   "loc": "sira-1es/L16",
+   "ph": "balāʾ",
+   "old": "بلا",
+   "new": "بَلَاء"
+  },
+  {
+   "loc": "sira-1es/L22",
+   "ph": "Al-Chifāʾ",
+   "old": "الشفا",
+   "new": "الشَّفَاء"
+  },
+  {
+   "loc": "sira-1es/L24",
+   "ph": "al-Chifāʾ",
+   "old": "الشفا",
+   "new": "الشَّفَاء"
+  },
+  {
+   "loc": "sira-1es/L25",
+   "ph": "al-Chifāʾ",
+   "old": "الشفا",
+   "new": "الشَّفَاء"
+  },
+  {
+   "loc": "sira-1es/L28",
+   "ph": "al-Chifāʾ",
+   "old": "الشفا",
+   "new": "الشَّفَاء"
+  },
+  {
+   "loc": "sira-1es/L29",
+   "ph": "al-Chifāʾ",
+   "old": "الشفا",
+   "new": "الشَّفَاء"
+  },
+  {
+   "loc": "sira-2es/L9",
+   "ph": "al-Shifāʾ",
+   "old": "الشفا",
+   "new": "الشَّفَاء"
+  },
+  {
+   "loc": "sira-2es/L28",
+   "ph": "al-Shifāʾ",
+   "old": "الشفا",
+   "new": "الشَّفَاء"
+  },
+  {
+   "loc": "sira-3es/L2",
+   "ph": "li-Llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "sira-3es/L2",
+   "ph": "wa-innā",
+   "old": "وناء",
+   "new": "وَإِنَّ"
+  },
+  {
+   "loc": "tafsir-1ep/L10",
+   "ph": "arāʾ",
+   "old": "أَرَى",
+   "new": "الشُّعَرَاء",
+   "force": true
+  },
+  {
+   "loc": "tafsir-1ep/L25",
+   "ph": "ūna",
+   "old": "أُولَات",
+   "new": "يَدْعُونَ",
+   "force": true
+  },
+  {
+   "loc": "tafsir-1es/L6",
+   "ph": "llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "tafsir-1es/L7",
+   "ph": "llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "tafsir-2es/L13",
+   "ph": "llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "tafsir-2es/L18",
+   "ph": "khalāʾif",
+   "old": "خلاف",
+   "new": "خَلَائِف"
+  },
+  {
+   "loc": "tafsir-2es/L19",
+   "ph": "khalāʾif",
+   "old": "خلاف",
+   "new": "خَلَائِف"
+  },
+  {
+   "loc": "tafsir-2es/L21",
+   "ph": "llāhu",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "tafsir-2es/L26",
+   "ph": "llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "tafsir-2es/L33",
+   "ph": "al-majālis",
+   "old": "مجال",
+   "new": "المَجَالِس"
+  },
+  {
+   "loc": "tafsir-2es/L34",
+   "ph": "al-Chifāʾ",
+   "old": "الشفا",
+   "new": "الشَّفَاء"
+  },
+  {
+   "loc": "tafsir-2es/L36",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "tafsir-2es/L36",
+   "ph": "al-Shifāʾ",
+   "old": "الشفا",
+   "new": "الشَّفَاء"
+  },
+  {
+   "loc": "tafsir-2es/L37",
+   "ph": "Fāris",
+   "old": "الفار",
+   "new": "فَارِس"
+  },
+  {
+   "loc": "tafsir-2es/L37",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "tafsir-2es/L37",
+   "ph": "al-Shifāʾ",
+   "old": "الشفا",
+   "new": "الشَّفَاء"
+  },
+  {
+   "loc": "tafsir-3es/L33",
+   "ph": "l-albāb",
+   "old": "الباب",
+   "new": "الأَلْبَاب"
+  },
+  {
+   "loc": "tafsir-5ep/L17",
+   "ph": "Fāris",
+   "old": "الفار",
+   "new": "فَارِس"
+  },
+  {
+   "loc": "tafsir-5ep/L27",
+   "ph": "arāʾ",
+   "old": "أَرَى",
+   "new": "الشُّعَرَاء",
+   "force": true
+  },
+  {
+   "loc": "tafsir-5ep/L43",
+   "ph": "māʾida",
+   "old": "مادة",
+   "new": "مَائِدَة"
+  },
+  {
+   "loc": "tafsir-5ep/L46",
+   "ph": "ūna",
+   "old": "أُولَات",
+   "new": "يَدْعُونَ",
+   "force": true
+  },
+  {
+   "loc": "tafsir-5ep/L57",
+   "ph": "jamīʾan",
+   "old": "أُلْجِمَ",
+   "new": "جَمِيعًا"
+  },
+  {
+   "loc": "tafsir-5ep/L59",
+   "ph": "llāha",
+   "old": "الهَيْئَة",
+   "new": "الله"
+  },
+  {
+   "loc": "tafsir-5ep/L59",
+   "ph": "li-llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "tafsir-5ep/L60",
+   "ph": "al-majālis",
+   "old": "مجال",
+   "new": "المَجَالِس"
+  },
+  {
+   "loc": "tafsir-5ep/L61",
+   "ph": "as-Sādis",
+   "old": "السَّائِدِ",
+   "new": "السَّادِسِ"
+  },
+  {
+   "loc": "tafsir-5ep/L61",
+   "ph": "Fāris",
+   "old": "الفار",
+   "new": "فَارِس"
+  },
+  {
+   "loc": "tafsir-5ep/L61",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "tafsir-5ep/L67",
+   "ph": "arāʾ",
+   "old": "أَرَى",
+   "new": "الشُّعَرَاء",
+   "force": true
+  },
+  {
+   "loc": "tafsir-5ep/L69",
+   "ph": "lahū",
+   "old": "الهواء",
+   "new": "لَهُ"
+  },
+  {
+   "loc": "tafsir-5ep/L72",
+   "ph": "dād",
+   "old": "دَاؤُدُ",
+   "new": "ض"
+  },
+  {
+   "loc": "tafsir-5ep/L73",
+   "ph": "dād",
+   "old": "دَاؤُدُ",
+   "new": "ض"
+  },
+  {
+   "loc": "tafsir-5ep/L77",
+   "ph": "dād",
+   "old": "دَاؤُدُ",
+   "new": "ض"
+  },
+  {
+   "loc": "tafsir-5ep/L78",
+   "ph": "dād",
+   "old": "دَاؤُدُ",
+   "new": "ض"
+  },
+  {
+   "loc": "tafsir-5ep/L79",
+   "ph": "dād",
+   "old": "دَاؤُدُ",
+   "new": "ض"
+  },
+  {
+   "loc": "tafsir-5ep/L80",
+   "ph": "dād",
+   "old": "دَاؤُدُ",
+   "new": "ض"
+  },
+  {
+   "loc": "tafsir-5ep/L81",
+   "ph": "dād",
+   "old": "دَاؤُدُ",
+   "new": "ض"
+  },
+  {
+   "loc": "tafsir-5ep/L82",
+   "ph": "dād",
+   "old": "دَاؤُدُ",
+   "new": "ض"
+  },
+  {
+   "loc": "tafsir-5ep/L83",
+   "ph": "dād",
+   "old": "دَاؤُدُ",
+   "new": "ض"
+  },
+  {
+   "loc": "tafsir-5ep/L84",
+   "ph": "dād",
+   "old": "دَاؤُدُ",
+   "new": "ض"
+  },
+  {
+   "loc": "tafsir-5ep/L85",
+   "ph": "dād",
+   "old": "دَاؤُدُ",
+   "new": "ض"
+  },
+  {
+   "loc": "tafsir-5ep/L85",
+   "ph": "arāʾ",
+   "old": "أَرَى",
+   "new": "الشُّعَرَاء",
+   "force": true
+  },
+  {
+   "loc": "tafsir-5ep/L86",
+   "ph": "dād",
+   "old": "دَاؤُدُ",
+   "new": "ض"
+  },
+  {
+   "loc": "tafsir-5ep/L87",
+   "ph": "dād",
+   "old": "دَاؤُدُ",
+   "new": "ض"
+  },
+  {
+   "loc": "tafsir-5ep/L90",
+   "ph": "an-Najāh",
+   "old": "نجاح",
+   "new": "النَّجَاح"
+  },
+  {
+   "loc": "tafsir-5ep/L96",
+   "ph": "llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "tafsir-5ep/L101",
+   "ph": "khalāʾif",
+   "old": "خلاف",
+   "new": "خَلَائِف"
+  },
+  {
+   "loc": "tafsir-5ep/L102",
+   "ph": "khalāʾif",
+   "old": "خلاف",
+   "new": "خَلَائِف"
+  },
+  {
+   "loc": "tafsir-5ep/L104",
+   "ph": "llāhu",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "tafsir-5ep/L109",
+   "ph": "llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "tafsir-5ep/L116",
+   "ph": "al-majālis",
+   "old": "مجال",
+   "new": "المَجَالِس"
+  },
+  {
+   "loc": "tafsir-5ep/L117",
+   "ph": "al-Chifāʾ",
+   "old": "الشفا",
+   "new": "الشَّفَاء"
+  },
+  {
+   "loc": "tafsir-5ep/L119",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "tafsir-5ep/L119",
+   "ph": "al-Shifāʾ",
+   "old": "الشفا",
+   "new": "الشَّفَاء"
+  },
+  {
+   "loc": "tafsir-5ep/L120",
+   "ph": "Fāris",
+   "old": "الفار",
+   "new": "فَارِس"
+  },
+  {
+   "loc": "tafsir-5ep/L120",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "tafsir-5ep/L120",
+   "ph": "al-Shifāʾ",
+   "old": "الشفا",
+   "new": "الشَّفَاء"
+  },
+  {
+   "loc": "tafsir-6ep/L4",
+   "ph": "llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "tafsir-6ep/L8",
+   "ph": "llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "tafsir-6ep/L15",
+   "ph": "Rabīʾa",
+   "old": "رَبِّي",
+   "new": "رَبِيعَة"
+  },
+  {
+   "loc": "tafsir-6ep/L23",
+   "ph": "Rabīʾa",
+   "old": "رَبِّي",
+   "new": "رَبِيعَة"
+  },
+  {
+   "loc": "tafsir-6ep/L30",
+   "ph": "Fāris",
+   "old": "الفار",
+   "new": "فَارِس"
+  },
+  {
+   "loc": "tafsir-tanawi-1/L31",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "tafsir-tanawi-2/L9",
+   "ph": "ūna",
+   "old": "أُولَات",
+   "new": "يَدْعُونَ",
+   "force": true
+  },
+  {
+   "loc": "tafsir-tanawi-2/L13",
+   "ph": "Māʾida",
+   "old": "مادة",
+   "new": "مَائِدَة"
+  },
+  {
+   "loc": "tafsir-tanawi-2/L20",
+   "ph": "Fāris",
+   "old": "الفار",
+   "new": "فَارِس"
+  },
+  {
+   "loc": "tafsir-tanawi-2/L20",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "tajwid-2es/L4",
+   "ph": "llāhu",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "tajwid-2es/L5",
+   "ph": "hāʾulāʾi",
+   "old": "حالا",
+   "new": "هَؤُلَاءِ"
+  },
+  {
+   "loc": "tajwid-2es/L27",
+   "ph": "hāʾulāʾi",
+   "old": "حالا",
+   "new": "هَؤُلَاءِ"
+  },
+  {
+   "loc": "tajwid-5ep/L9",
+   "ph": "llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L2",
+   "ph": "dāʾira",
+   "old": "دار",
+   "new": "دَائِرَة"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L2",
+   "ph": "llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L3",
+   "ph": "llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L3",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L5",
+   "ph": "llāhu",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L5",
+   "ph": "llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L5",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L7",
+   "ph": "as-sādis",
+   "old": "السَّائِدِ",
+   "new": "السَّادِسِ"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L11",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L14",
+   "ph": "llāhu",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L15",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L16",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L17",
+   "ph": "as-sādis",
+   "old": "السَّائِدِ",
+   "new": "السَّادِسِ"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L18",
+   "ph": "wa-l-anwāʾ",
+   "old": "وَنَوَى",
+   "new": "وَالأَنْوَاء"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L20",
+   "ph": "l-albāb",
+   "old": "الباب",
+   "new": "الأَلْبَاب"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L23",
+   "ph": "wa-l-anwāʾ",
+   "old": "وَنَوَى",
+   "new": "وَالأَنْوَاء"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L23",
+   "ph": "llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L24",
+   "ph": "l-albāb",
+   "old": "الباب",
+   "new": "الأَلْبَاب"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L24",
+   "ph": "llāha",
+   "old": "الهَيْئَة",
+   "new": "الله"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L26",
+   "ph": "rijālan",
+   "old": "رجاء",
+   "new": "رِجَالًا"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L26",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L27",
+   "ph": "as-sādis",
+   "old": "السَّائِدِ",
+   "new": "السَّادِسِ"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L27",
+   "ph": "wa-l-anwāʾ",
+   "old": "وَنَوَى",
+   "new": "وَالأَنْوَاء"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L27",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L27",
+   "ph": "llāhu",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L27",
+   "ph": "as-Sādis",
+   "old": "السَّائِدِ",
+   "new": "السَّادِسِ"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L27",
+   "ph": "llāha",
+   "old": "الهَيْئَة",
+   "new": "الله"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L27",
+   "ph": "māʾan",
+   "old": "ما",
+   "new": "مَاءً"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L27",
+   "ph": "l-albāb",
+   "old": "الباب",
+   "new": "الأَلْبَاب"
+  },
+  {
+   "loc": "taqtit-tanawi-2/L20",
+   "ph": "dāʾir",
+   "old": "دار",
+   "new": "دَائِر"
+  },
+  {
+   "loc": "taqtit-tanawi-2/L22",
+   "ph": "dāʾir",
+   "old": "دار",
+   "new": "دَائِر"
+  },
+  {
+   "loc": "taqtit-tanawi-2/L26",
+   "ph": "dāʾir",
+   "old": "دار",
+   "new": "دَائِر"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-1/L3",
+   "ph": "Rabīʾa",
+   "old": "رَبِّي",
+   "new": "رَبِيعَة"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-1/L6",
+   "ph": "aṣ-ṣalāh",
+   "old": "الصلاح",
+   "new": "الصَّلَاة"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-1/L11",
+   "ph": "aṣ-ṣalāh",
+   "old": "الصلاح",
+   "new": "الصَّلَاة"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-1/L12",
+   "ph": "aṣ-ṣalāh",
+   "old": "الصلاح",
+   "new": "الصَّلَاة"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-1/L22",
+   "ph": "li-llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-1/L23",
+   "ph": "llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-1/L26",
+   "ph": "ṣāma",
+   "old": "الصائم",
+   "new": "صَامَ"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-1/L27",
+   "ph": "llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-1/L28",
+   "ph": "llāhu",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-1/L28",
+   "ph": "llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-1/L30",
+   "ph": "ʿAlāʾ",
+   "old": "على",
+   "new": "عَلَاء"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-1/L30",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-1/L30",
+   "ph": "an-najāh",
+   "old": "نجاح",
+   "new": "النَّجَاح"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-2/L1",
+   "ph": "li-llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-2/L2",
+   "ph": "Fāris",
+   "old": "الفار",
+   "new": "فَارِس"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-2/L3",
+   "ph": "Fāris",
+   "old": "الفار",
+   "new": "فَارِس"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-2/L4",
+   "ph": "Fāris",
+   "old": "الفار",
+   "new": "فَارِس"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-2/L5",
+   "ph": "Fāris",
+   "old": "الفار",
+   "new": "فَارِس"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-2/L6",
+   "ph": "llāhu",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-2/L6",
+   "ph": "Fāris",
+   "old": "الفار",
+   "new": "فَارِس"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-2/L6",
+   "ph": "ʿAlāʾ",
+   "old": "على",
+   "new": "عَلَاء"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-2/L8",
+   "ph": "Fāris",
+   "old": "الفار",
+   "new": "فَارِس"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-2/L9",
+   "ph": "Fāris",
+   "old": "الفار",
+   "new": "فَارِس"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-2/L10",
+   "ph": "Fāris",
+   "old": "الفار",
+   "new": "فَارِس"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-2/L12",
+   "ph": "Fāris",
+   "old": "الفار",
+   "new": "فَارِس"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-2/L14",
+   "ph": "Fāris",
+   "old": "الفار",
+   "new": "فَارِس"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-2/L15",
+   "ph": "Fāris",
+   "old": "الفار",
+   "new": "فَارِس"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-2/L16",
+   "ph": "Fāris",
+   "old": "الفار",
+   "new": "فَارِس"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-2/L16",
+   "ph": "dād",
+   "old": "دَاؤُدُ",
+   "new": "ض"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-2/L17",
+   "ph": "Fāris",
+   "old": "الفار",
+   "new": "فَارِس"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-2/L19",
+   "ph": "Fāris",
+   "old": "الفار",
+   "new": "فَارِس"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-2/L20",
+   "ph": "li-llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-2/L21",
+   "ph": "Fāris",
+   "old": "الفار",
+   "new": "فَارِس"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-2/L22",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-2/L22",
+   "ph": "al-Asqaʿ",
+   "old": "اسْقِ",
+   "new": "الأَسْقَع"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-2/L23",
+   "ph": "Fāris",
+   "old": "الفار",
+   "new": "فَارِس"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-2/L27",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "ulum-quran-2es/L12",
+   "ph": "Fāris",
+   "old": "الفار",
+   "new": "فَارِس"
+  },
+  {
+   "loc": "ulum-quran-2es/L20",
+   "ph": "ʿAlāʾ",
+   "old": "على",
+   "new": "عَلَاء"
+  },
+  {
+   "loc": "ulum-quran-2es/L28",
+   "ph": "l-ʿAlāʾ",
+   "old": "على",
+   "new": "العَلَاء"
+  },
+  {
+   "loc": "ulum-quran-3es/L11",
+   "ph": "al-Chifāʾ",
+   "old": "الشفا",
+   "new": "الشَّفَاء"
+  },
+  {
+   "loc": "ulum-quran-3es/L13",
+   "ph": "al-Chifāʾ",
+   "old": "الشفا",
+   "new": "الشَّفَاء"
+  },
+  {
+   "loc": "ulum-quran-3es/L15",
+   "ph": "Fāris",
+   "old": "الفار",
+   "new": "فَارِس"
+  },
+  {
+   "loc": "ulum-quran-3es/L22",
+   "ph": "al-Asqaʿ",
+   "old": "اسْقِ",
+   "new": "الأَسْقَع"
+  },
+  {
+   "loc": "ulum-quran-3es/L24",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "ulum-quran-3es/L28",
+   "ph": "Al-Chifāʾ",
+   "old": "الشفا",
+   "new": "الشَّفَاء"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L3",
+   "ph": "llāhu",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L3",
+   "ph": "māʾan",
+   "old": "ما",
+   "new": "مَاءً"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L5",
+   "ph": "llāhu",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L6",
+   "ph": "llāhu",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L7",
+   "ph": "rijālan",
+   "old": "رجاء",
+   "new": "رِجَالًا"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L7",
+   "ph": "llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L8",
+   "ph": "llāha",
+   "old": "الهَيْئَة",
+   "new": "الله"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L9",
+   "ph": "llāhu",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L9",
+   "ph": "llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L9",
+   "ph": "Al-Māʾida",
+   "old": "المادة",
+   "new": "المَائِدَة"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L10",
+   "ph": "llāhu",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L10",
+   "ph": "llāha",
+   "old": "الهَيْئَة",
+   "new": "الله"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L10",
+   "ph": "llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L10",
+   "ph": "An-Nisāʾ",
+   "old": "أَنْسَى",
+   "new": "النِّسَاء"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L11",
+   "ph": "llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L11",
+   "ph": "An-Nisāʾ",
+   "old": "أَنْسَى",
+   "new": "النِّسَاء"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L11",
+   "ph": "Al-Māʾida",
+   "old": "المادة",
+   "new": "المَائِدَة"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L12",
+   "ph": "llāhu",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L12",
+   "ph": "māʾan",
+   "old": "ما",
+   "new": "مَاءً"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L12",
+   "ph": "An-Nisāʾ",
+   "old": "أَنْسَى",
+   "new": "النِّسَاء"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L14",
+   "ph": "wa-innā",
+   "old": "وناء",
+   "new": "وَإِنَّ"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L14",
+   "ph": "Al-Māʾida",
+   "old": "المادة",
+   "new": "المَائِدَة"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L14",
+   "ph": "Māʾida",
+   "old": "مادة",
+   "new": "مَائِدَة"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L15",
+   "ph": "llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L15",
+   "ph": "llāha",
+   "old": "الهَيْئَة",
+   "new": "الله"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L17",
+   "ph": "llāhi",
+   "old": "لَاحَ",
+   "new": "الله"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L17",
+   "ph": "llāha",
+   "old": "الهَيْئَة",
+   "new": "الله"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L17",
+   "ph": "Māʾida",
+   "old": "مادة",
+   "new": "مَائِدَة"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L18",
+   "ph": "llāha",
+   "old": "الهَيْئَة",
+   "new": "الله"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L29",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L30",
+   "ph": "Fāris",
+   "old": "الفار",
+   "new": "فَارِس"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L30",
+   "ph": "Idrīs",
+   "old": "أَدْرِي",
+   "new": "إِدْرِيس"
+  }
+ ],
+ "fix_ph": [
+  {
+   "loc": "faraid-tanawi-2/L4",
+   "old": "al-Tāwīl",
+   "new": "al-Taʾwīl",
+   "ar": "التأويل"
+  },
+  {
+   "loc": "faraid-tanawi-2/L17",
+   "old": "al-Tāwīl",
+   "new": "al-Taʾwīl",
+   "ar": "التأويل"
+  },
+  {
+   "loc": "faraid-tanawi-3/L19",
+   "old": "an-Najāh",
+   "new": "an-Najāḥ",
+   "ar": "النَّجَاح"
+  },
+  {
+   "loc": "faraid-tanawi-3/L19",
+   "old": "Sahnūn",
+   "new": "Saḥnūn",
+   "ar": "سحنون"
+  },
+  {
+   "loc": "fiqh-1ep/L26",
+   "old": "tasbīh",
+   "new": "tasbīḥ",
+   "ar": "تَسْبِيح"
+  },
+  {
+   "loc": "fiqh-1ep/L27",
+   "old": "tasbīh",
+   "new": "tasbīḥ",
+   "ar": "تَسْبِيح"
+  },
+  {
+   "loc": "fiqh-1ep/L27",
+   "old": "tasbīh",
+   "new": "tasbīḥ",
+   "ar": "تَسْبِيح"
+  },
+  {
+   "loc": "fiqh-1ep/L28",
+   "old": "tasbīh",
+   "new": "tasbīḥ",
+   "ar": "تَسْبِيح"
+  },
+  {
+   "loc": "fiqh-1ep/L28",
+   "old": "tasbīh",
+   "new": "tasbīḥ",
+   "ar": "تَسْبِيح"
+  },
+  {
+   "loc": "fiqh-1ep/L30",
+   "old": "ʿAṭā",
+   "new": "ʿAṭāʾ",
+   "ar": "عَطَاء"
+  },
+  {
+   "loc": "fiqh-1ep/L30",
+   "old": "ʿAṭā",
+   "new": "ʿAṭāʾ",
+   "ar": "عَطَاء"
+  },
+  {
+   "loc": "fiqh-1ep/L30",
+   "old": "al-Najāh",
+   "new": "al-Najāḥ",
+   "ar": "النَّجَاح"
+  },
+  {
+   "loc": "fiqh-1es/L5",
+   "old": "Rabīʾa",
+   "new": "Rabīʿa",
+   "ar": "رَبِيعَة"
+  },
+  {
+   "loc": "fiqh-1es/L12",
+   "old": "Rabīʾa",
+   "new": "Rabīʿa",
+   "ar": "رَبِيعَة"
+  },
+  {
+   "loc": "fiqh-1es/L29",
+   "old": "ʿAṭā",
+   "new": "ʿAṭāʾ",
+   "ar": "عَطَاء"
+  },
+  {
+   "loc": "fiqh-5ep/L7",
+   "old": "tasbīh",
+   "new": "tasbīḥ",
+   "ar": "تَسْبِيح"
+  },
+  {
+   "loc": "fiqh-5ep/L9",
+   "old": "rabīʾ",
+   "new": "rabīʿ",
+   "ar": "رَبِيع"
+  },
+  {
+   "loc": "fiqh-5ep/L10",
+   "old": "ʿAṭā",
+   "new": "ʿAṭāʾ",
+   "ar": "عَطَاء"
+  },
+  {
+   "loc": "fiqh-6ep/L11",
+   "old": "Rabīʾa",
+   "new": "Rabīʿa",
+   "ar": "رَبِيعَة"
+  },
+  {
+   "loc": "fiqh-6ep/L25",
+   "old": "al-Baqīʾ",
+   "new": "al-Bāqī",
+   "ar": "البَاقِي"
+  },
+  {
+   "loc": "fiqh-6ep/L30",
+   "old": "ʿAṭā",
+   "new": "ʿAṭāʾ",
+   "ar": "عَطَاء"
+  },
+  {
+   "loc": "fiqh-tanawi-1/L7",
+   "old": "Sahnūn",
+   "new": "Saḥnūn",
+   "ar": "سحنون"
+  },
+  {
+   "loc": "fiqh-tanawi-1/L17",
+   "old": "Sahnūn",
+   "new": "Saḥnūn",
+   "ar": "سحنون"
+  },
+  {
+   "loc": "fiqh-tanawi-2/L2",
+   "old": "rabīʾ",
+   "new": "rabīʿ",
+   "ar": "رَبِيع"
+  },
+  {
+   "loc": "fiqh-tanawi-2/L19",
+   "old": "al-najāh",
+   "new": "al-Najāḥ",
+   "ar": "نجاح"
+  },
+  {
+   "loc": "fiqh-tanawi-2/L20",
+   "old": "Diʿāma",
+   "new": "Daʿāʾim",
+   "ar": "دعائم"
+  },
+  {
+   "loc": "fiqh-tanawi-2/L21",
+   "old": "al-najāh",
+   "new": "al-Najāḥ",
+   "ar": "نجاح"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L6",
+   "old": "at-taʾbīm",
+   "new": "at-taʿlīm",
+   "ar": "التَّعْلِيم"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L8",
+   "old": "Hāchiya",
+   "new": "Ḥāchiya",
+   "ar": "حاشية"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L9",
+   "old": "Hāchiya",
+   "new": "Ḥāchiya",
+   "ar": "حاشية"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L9",
+   "old": "hadīth",
+   "new": "ḥadīth",
+   "ar": "حَدِيث"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L10",
+   "old": "Hāchiya",
+   "new": "Ḥāchiya",
+   "ar": "حاشية"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L10",
+   "old": "hadīth",
+   "new": "ḥadīth",
+   "ar": "حَدِيث"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L11",
+   "old": "Hāchiya",
+   "new": "Ḥāchiya",
+   "ar": "حاشية"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L11",
+   "old": "Sahnūn",
+   "new": "Saḥnūn",
+   "ar": "سحنون"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L12",
+   "old": "Hāchiya",
+   "new": "Ḥāchiya",
+   "ar": "حاشية"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L12",
+   "old": "hadīth",
+   "new": "ḥadīth",
+   "ar": "حَدِيث"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L13",
+   "old": "Hāchiya",
+   "new": "Ḥāchiya",
+   "ar": "حاشية"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L14",
+   "old": "Hāchiya",
+   "new": "Ḥāchiya",
+   "ar": "حاشية"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L14",
+   "old": "at-taʾbīm",
+   "new": "at-taʿlīm",
+   "ar": "التَّعْلِيم"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L14",
+   "old": "hadīth",
+   "new": "ḥadīth",
+   "ar": "حَدِيث"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L15",
+   "old": "Hāchiya",
+   "new": "Ḥāchiya",
+   "ar": "حاشية"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L15",
+   "old": "hadīth",
+   "new": "ḥadīth",
+   "ar": "حَدِيث"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L15",
+   "old": "at-taʾbīm",
+   "new": "at-taʿlīm",
+   "ar": "التَّعْلِيم"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L16",
+   "old": "Hāchiya",
+   "new": "Ḥāchiya",
+   "ar": "حاشية"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L16",
+   "old": "at-taʾbīm",
+   "new": "at-taʿlīm",
+   "ar": "التَّعْلِيم"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L17",
+   "old": "Hāchiya",
+   "new": "Ḥāchiya",
+   "ar": "حاشية"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L17",
+   "old": "at-taʾbīm",
+   "new": "at-taʿlīm",
+   "ar": "التَّعْلِيم"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L18",
+   "old": "Hāchiya",
+   "new": "Ḥāchiya",
+   "ar": "حاشية"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L18",
+   "old": "at-taʾbīm",
+   "new": "at-taʿlīm",
+   "ar": "التَّعْلِيم"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L19",
+   "old": "Hāchiya",
+   "new": "Ḥāchiya",
+   "ar": "حاشية"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L19",
+   "old": "hadīth",
+   "new": "ḥadīth",
+   "ar": "حَدِيث"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L19",
+   "old": "at-taʾbīm",
+   "new": "at-taʿlīm",
+   "ar": "التَّعْلِيم"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L20",
+   "old": "Hāchiya",
+   "new": "Ḥāchiya",
+   "ar": "حاشية"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L20",
+   "old": "at-taʾbīm",
+   "new": "at-taʿlīm",
+   "ar": "التَّعْلِيم"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L20",
+   "old": "hadīth",
+   "new": "ḥadīth",
+   "ar": "حَدِيث"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L21",
+   "old": "Hāchiya",
+   "new": "Ḥāchiya",
+   "ar": "حاشية"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L21",
+   "old": "at-taʾbīm",
+   "new": "at-taʿlīm",
+   "ar": "التَّعْلِيم"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L22",
+   "old": "Hāchiya",
+   "new": "Ḥāchiya",
+   "ar": "حاشية"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L22",
+   "old": "at-taʾbīm",
+   "new": "at-taʿlīm",
+   "ar": "التَّعْلِيم"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L23",
+   "old": "Hāchiya",
+   "new": "Ḥāchiya",
+   "ar": "حاشية"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L23",
+   "old": "at-taʾbīm",
+   "new": "at-taʿlīm",
+   "ar": "التَّعْلِيم"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L24",
+   "old": "Hāchiya",
+   "new": "Ḥāchiya",
+   "ar": "حاشية"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L24",
+   "old": "at-taʾbīm",
+   "new": "at-taʿlīm",
+   "ar": "التَّعْلِيم"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L25",
+   "old": "Hāchiya",
+   "new": "Ḥāchiya",
+   "ar": "حاشية"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L25",
+   "old": "hadīth",
+   "new": "ḥadīth",
+   "ar": "حَدِيث"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L25",
+   "old": "at-taʾbīm",
+   "new": "at-taʿlīm",
+   "ar": "التَّعْلِيم"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L26",
+   "old": "Hāchiya",
+   "new": "Ḥāchiya",
+   "ar": "حاشية"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L27",
+   "old": "Hāchiya",
+   "new": "Ḥāchiya",
+   "ar": "حاشية"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L28",
+   "old": "Hāchiya",
+   "new": "Ḥāchiya",
+   "ar": "حاشية"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L28",
+   "old": "Sahnūn",
+   "new": "Saḥnūn",
+   "ar": "سحنون"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L29",
+   "old": "Hāchiya",
+   "new": "Ḥāchiya",
+   "ar": "حاشية"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L30",
+   "old": "Hāchiya",
+   "new": "Ḥāchiya",
+   "ar": "حاشية"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L31",
+   "old": "hāchiya",
+   "new": "ḥāchiya",
+   "ar": "حاشية"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L32",
+   "old": "hāchiya",
+   "new": "ḥāchiya",
+   "ar": "حاشية"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L32",
+   "old": "Hāchiya",
+   "new": "Ḥāchiya",
+   "ar": "حاشية"
+  },
+  {
+   "loc": "hadith-1ep/L30",
+   "old": "al-Baqīʾ",
+   "new": "al-Bāqī",
+   "ar": "البَاقِي"
+  },
+  {
+   "loc": "hadith-1es/L15",
+   "old": "Sahnūn",
+   "new": "Saḥnūn",
+   "ar": "سحنون"
+  },
+  {
+   "loc": "hadith-1es/L30",
+   "old": "ʿAṭā",
+   "new": "ʿAṭāʾ",
+   "ar": "عَطَاء"
+  },
+  {
+   "loc": "hadith-1es/L30",
+   "old": "al-Raʿūf",
+   "new": "al-Raʾūf",
+   "ar": "الرَّءُوف"
+  },
+  {
+   "loc": "hadith-2es/L12",
+   "old": "sāʾatin",
+   "new": "sāʿatin",
+   "ar": "سَاعَةٍ"
+  },
+  {
+   "loc": "hadith-2es/L16",
+   "old": "badā",
+   "new": "badaʾa",
+   "ar": "بدأ"
+  },
+  {
+   "loc": "hadith-2es/L18",
+   "old": "Rabīʾa",
+   "new": "Rabīʿa",
+   "ar": "رَبِيعَة"
+  },
+  {
+   "loc": "hadith-2es/L28",
+   "old": "sāʾatin",
+   "new": "sāʿatin",
+   "ar": "سَاعَةٍ"
+  },
+  {
+   "loc": "hadith-2es/L30",
+   "old": "ʿAṭā",
+   "new": "ʿAṭāʾ",
+   "ar": "عَطَاء"
+  },
+  {
+   "loc": "hadith-3es/L12",
+   "old": "Gāhiliyya",
+   "new": "Ǧāhiliyya",
+   "ar": "الجاهلية"
+  },
+  {
+   "loc": "hadith-3es/L13",
+   "old": "Rabīʾa",
+   "new": "Rabīʿa",
+   "ar": "رَبِيعَة"
+  },
+  {
+   "loc": "hadith-3es/L18",
+   "old": "Rabīʾa",
+   "new": "Rabīʿa",
+   "ar": "رَبِيعَة"
+  },
+  {
+   "loc": "hadith-3es/L18",
+   "old": "jamīʾan",
+   "new": "jamīʿan",
+   "ar": "جَمِيعًا"
+  },
+  {
+   "loc": "hadith-5ep/L13",
+   "old": "al-Baqīʾ",
+   "new": "al-Bāqī",
+   "ar": "البَاقِي"
+  },
+  {
+   "loc": "hadith-tanawi-1/L14",
+   "old": "Sahnūn",
+   "new": "Saḥnūn",
+   "ar": "سحنون"
+  },
+  {
+   "loc": "hadith-tanawi-1/L29",
+   "old": "ʿAṭā",
+   "new": "ʿAṭāʾ",
+   "ar": "عَطَاء"
+  },
+  {
+   "loc": "qiraat-tanawi-1/L6",
+   "old": "al-Qaʿqāʾ",
+   "new": "al-Qaʿqāʿ",
+   "ar": "القَعْقَاع"
+  },
+  {
+   "loc": "qiraat-tanawi-1/L8",
+   "old": "samā",
+   "new": "samāʾ",
+   "ar": "السماء"
+  },
+  {
+   "loc": "qiraat-tanawi-1/L9",
+   "old": "samā",
+   "new": "samāʾ",
+   "ar": "السماء"
+  },
+  {
+   "loc": "qiraat-tanawi-1/L15",
+   "old": "samā",
+   "new": "samāʾ",
+   "ar": "السماء"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L7",
+   "old": "at-taʾbīm",
+   "new": "at-taʿlīm",
+   "ar": "التَّعْلِيم"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L8",
+   "old": "hadīth",
+   "new": "ḥadīth",
+   "ar": "حَدِيث"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L9",
+   "old": "matāʾ",
+   "new": "matā",
+   "ar": "متى"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L9",
+   "old": "hadīth",
+   "new": "ḥadīth",
+   "ar": "حَدِيث"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L10",
+   "old": "bi-l-yā",
+   "new": "bi-l-yāʾ",
+   "ar": "بِالْيَاءِ"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L10",
+   "old": "hadīth",
+   "new": "ḥadīth",
+   "ar": "حَدِيث"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L12",
+   "old": "matāʾ",
+   "new": "matā",
+   "ar": "متى"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L12",
+   "old": "hadīth",
+   "new": "ḥadīth",
+   "ar": "حَدِيث"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L13",
+   "old": "bi-l-yā",
+   "new": "bi-l-yāʾ",
+   "ar": "بِالْيَاءِ"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L13",
+   "old": "matāʾ",
+   "new": "matā",
+   "ar": "متى"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L13",
+   "old": "hadīth",
+   "new": "ḥadīth",
+   "ar": "حَدِيث"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L15",
+   "old": "badā",
+   "new": "badaʾa",
+   "ar": "بدأ"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L15",
+   "old": "jamīʾan",
+   "new": "jamīʿan",
+   "ar": "جَمِيعًا"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L21",
+   "old": "yātī",
+   "new": "yaʾtī",
+   "ar": "يأتي"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L21",
+   "old": "bi-l-yā",
+   "new": "bi-l-yāʾ",
+   "ar": "بِالْيَاءِ"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L23",
+   "old": "ankālan",
+   "new": "al-inkāʾa",
+   "ar": "الْإِنْكَاءَ"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L25",
+   "old": "bi-l-yā",
+   "new": "bi-l-yāʾ",
+   "ar": "بِالْيَاءِ"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L25",
+   "old": "yātī",
+   "new": "yaʾtī",
+   "ar": "يأتي"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L1",
+   "old": "al-Sassī",
+   "new": "al-Masārī",
+   "ar": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L2",
+   "old": "al-Sassī",
+   "new": "al-Masārī",
+   "ar": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L3",
+   "old": "al-Sassī",
+   "new": "al-Masārī",
+   "ar": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L4",
+   "old": "al-Sassī",
+   "new": "al-Masārī",
+   "ar": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L5",
+   "old": "al-Sassī",
+   "new": "al-Masārī",
+   "ar": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L6",
+   "old": "al-Sassī",
+   "new": "al-Masārī",
+   "ar": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L7",
+   "old": "al-Sassī",
+   "new": "al-Masārī",
+   "ar": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L8",
+   "old": "al-Sassī",
+   "new": "al-Masārī",
+   "ar": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L9",
+   "old": "al-Sassī",
+   "new": "al-Masārī",
+   "ar": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L10",
+   "old": "al-Sassī",
+   "new": "al-Masārī",
+   "ar": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L11",
+   "old": "al-Sassī",
+   "new": "al-Masārī",
+   "ar": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L12",
+   "old": "al-Sassī",
+   "new": "al-Masārī",
+   "ar": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L13",
+   "old": "al-Sassī",
+   "new": "al-Masārī",
+   "ar": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L14",
+   "old": "al-Sassī",
+   "new": "al-Masārī",
+   "ar": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L15",
+   "old": "al-Sassī",
+   "new": "al-Masārī",
+   "ar": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L16",
+   "old": "al-Sassī",
+   "new": "al-Masārī",
+   "ar": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L17",
+   "old": "al-Sassī",
+   "new": "al-Masārī",
+   "ar": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L18",
+   "old": "al-Sassī",
+   "new": "al-Masārī",
+   "ar": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L19",
+   "old": "al-Sassī",
+   "new": "al-Masārī",
+   "ar": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L19",
+   "old": "badā",
+   "new": "badaʾa",
+   "ar": "بدأ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L20",
+   "old": "al-Sassī",
+   "new": "al-Masārī",
+   "ar": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L21",
+   "old": "al-Sassī",
+   "new": "al-Masārī",
+   "ar": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L22",
+   "old": "al-Sassī",
+   "new": "al-Masārī",
+   "ar": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L23",
+   "old": "al-Sassī",
+   "new": "al-Masārī",
+   "ar": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L24",
+   "old": "al-Sassī",
+   "new": "al-Masārī",
+   "ar": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L25",
+   "old": "al-Sassī",
+   "new": "al-Masārī",
+   "ar": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L26",
+   "old": "al-Sassī",
+   "new": "al-Masārī",
+   "ar": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L27",
+   "old": "al-Sassī",
+   "new": "al-Masārī",
+   "ar": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L28",
+   "old": "al-Sassī",
+   "new": "al-Masārī",
+   "ar": "المَسَارِيّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L29",
+   "old": "al-Sassī",
+   "new": "al-Masārī",
+   "ar": "المَسَارِيّ"
+  },
+  {
+   "loc": "sira-1es/L3",
+   "old": "rabīʾ",
+   "new": "rabīʿ",
+   "ar": "رَبِيع"
+  },
+  {
+   "loc": "sira-1es/L28",
+   "old": "al-Qurʿān",
+   "new": "al-Qurʾān",
+   "ar": "القُرْآن"
+  },
+  {
+   "loc": "sira-2es/L28",
+   "old": "ʿAṭā",
+   "new": "ʿAṭāʾ",
+   "ar": "عَطَاء"
+  },
+  {
+   "loc": "tafsir-1ep/L26",
+   "old": "rabīʾ",
+   "new": "rabīʿ",
+   "ar": "رَبِيع"
+  },
+  {
+   "loc": "tafsir-1ep/L29",
+   "old": "al-Najāh",
+   "new": "al-Najāḥ",
+   "ar": "النَّجَاح"
+  },
+  {
+   "loc": "tafsir-1es/L2",
+   "old": "al-Qurʿān",
+   "new": "al-Qurʾān",
+   "ar": "القُرْآن"
+  },
+  {
+   "loc": "tafsir-1es/L5",
+   "old": "al-Qurʿān",
+   "new": "al-Qurʾān",
+   "ar": "القُرْآن"
+  },
+  {
+   "loc": "tafsir-1es/L7",
+   "old": "al-Qurʿān",
+   "new": "al-Qurʾān",
+   "ar": "القُرْآن"
+  },
+  {
+   "loc": "tafsir-1es/L9",
+   "old": "al-Qurʿān",
+   "new": "al-Qurʾān",
+   "ar": "القُرْآن"
+  },
+  {
+   "loc": "tafsir-1es/L10",
+   "old": "al-Qurʿān",
+   "new": "al-Qurʾān",
+   "ar": "القُرْآن"
+  },
+  {
+   "loc": "tafsir-1es/L14",
+   "old": "al-Qurʿān",
+   "new": "al-Qurʾān",
+   "ar": "القُرْآن"
+  },
+  {
+   "loc": "tafsir-1es/L16",
+   "old": "al-Qaʿqāʾ",
+   "new": "al-Qaʿqāʿ",
+   "ar": "القَعْقَاع"
+  },
+  {
+   "loc": "tafsir-1es/L16",
+   "old": "al-Qurʿān",
+   "new": "al-Qurʾān",
+   "ar": "القُرْآن"
+  },
+  {
+   "loc": "tafsir-1es/L20",
+   "old": "al-Qurʿān",
+   "new": "al-Qurʾān",
+   "ar": "القُرْآن"
+  },
+  {
+   "loc": "tafsir-1es/L29",
+   "old": "al-Qurʿān",
+   "new": "al-Qurʾān",
+   "ar": "القُرْآن"
+  },
+  {
+   "loc": "tafsir-2es/L28",
+   "old": "al-qifāʾ",
+   "new": "al-qafā",
+   "ar": "الْقَفَا"
+  },
+  {
+   "loc": "tafsir-2es/L36",
+   "old": "al-Raʿūf",
+   "new": "al-Raʾūf",
+   "ar": "الرَّءُوف"
+  },
+  {
+   "loc": "tafsir-2es/L37",
+   "old": "al-Najāh",
+   "new": "al-Najāḥ",
+   "ar": "النَّجَاح"
+  },
+  {
+   "loc": "tafsir-3es/L4",
+   "old": "al-Qurʿān",
+   "new": "al-Qurʾān",
+   "ar": "القُرْآن"
+  },
+  {
+   "loc": "tafsir-3es/L6",
+   "old": "bahīra",
+   "new": "baḥīra",
+   "ar": "البحيرة"
+  },
+  {
+   "loc": "tafsir-3es/L7",
+   "old": "bahīra",
+   "new": "baḥīra",
+   "ar": "البحيرة"
+  },
+  {
+   "loc": "tafsir-3es/L19",
+   "old": "bahīra",
+   "new": "baḥīra",
+   "ar": "البحيرة"
+  },
+  {
+   "loc": "tafsir-3es/L31",
+   "old": "al-Qurʿān",
+   "new": "al-Qurʾān",
+   "ar": "القُرْآن"
+  },
+  {
+   "loc": "tafsir-5ep/L16",
+   "old": "Diʿāma",
+   "new": "Daʿāʾim",
+   "ar": "دعائم"
+  },
+  {
+   "loc": "tafsir-5ep/L17",
+   "old": "al-Najāh",
+   "new": "al-Najāḥ",
+   "ar": "النَّجَاح"
+  },
+  {
+   "loc": "tafsir-5ep/L17",
+   "old": "ʿAṭā",
+   "new": "ʿAṭāʾ",
+   "ar": "عَطَاء"
+  },
+  {
+   "loc": "tafsir-5ep/L32",
+   "old": "rabīʾ",
+   "new": "rabīʿ",
+   "ar": "رَبِيع"
+  },
+  {
+   "loc": "tafsir-5ep/L36",
+   "old": "Abdullāh",
+   "new": "ʿAbdullāh",
+   "ar": "عَبْدُاللَّه"
+  },
+  {
+   "loc": "tafsir-5ep/L40",
+   "old": "Gāhiliyya",
+   "new": "Ǧāhiliyya",
+   "ar": "الجاهلية"
+  },
+  {
+   "loc": "tafsir-5ep/L41",
+   "old": "al-qifāʾ",
+   "new": "al-qafā",
+   "ar": "الْقَفَا"
+  },
+  {
+   "loc": "tafsir-5ep/L57",
+   "old": "jamīʾan",
+   "new": "jamīʿan",
+   "ar": "جَمِيعًا"
+  },
+  {
+   "loc": "tafsir-5ep/L71",
+   "old": "hadīth",
+   "new": "ḥadīth",
+   "ar": "حَدِيث"
+  },
+  {
+   "loc": "tafsir-5ep/L90",
+   "old": "ʿAṭā",
+   "new": "ʿAṭāʾ",
+   "ar": "عَطَاء"
+  },
+  {
+   "loc": "tafsir-5ep/L90",
+   "old": "an-Najāh",
+   "new": "an-Najāḥ",
+   "ar": "النَّجَاح"
+  },
+  {
+   "loc": "tafsir-5ep/L111",
+   "old": "al-qifāʾ",
+   "new": "al-qafā",
+   "ar": "الْقَفَا"
+  },
+  {
+   "loc": "tafsir-5ep/L119",
+   "old": "al-Raʿūf",
+   "new": "al-Raʾūf",
+   "ar": "الرَّءُوف"
+  },
+  {
+   "loc": "tafsir-5ep/L120",
+   "old": "al-Najāh",
+   "new": "al-Najāḥ",
+   "ar": "النَّجَاح"
+  },
+  {
+   "loc": "tafsir-5ep/L121",
+   "old": "bahīra",
+   "new": "baḥīra",
+   "ar": "البحيرة"
+  },
+  {
+   "loc": "tafsir-6ep/L6",
+   "old": "ankālan",
+   "new": "al-inkāʾa",
+   "ar": "الْإِنْكَاءَ"
+  },
+  {
+   "loc": "tafsir-6ep/L7",
+   "old": "ankālan",
+   "new": "al-inkāʾa",
+   "ar": "الْإِنْكَاءَ"
+  },
+  {
+   "loc": "tafsir-6ep/L15",
+   "old": "Rabīʾa",
+   "new": "Rabīʿa",
+   "ar": "رَبِيعَة"
+  },
+  {
+   "loc": "tafsir-6ep/L15",
+   "old": "Abdullāh",
+   "new": "ʿAbdullāh",
+   "ar": "عَبْدُاللَّه"
+  },
+  {
+   "loc": "tafsir-6ep/L23",
+   "old": "Rabīʾa",
+   "new": "Rabīʿa",
+   "ar": "رَبِيعَة"
+  },
+  {
+   "loc": "tafsir-6ep/L29",
+   "old": "Abdullāh",
+   "new": "ʿAbdullāh",
+   "ar": "عَبْدُاللَّه"
+  },
+  {
+   "loc": "tafsir-6ep/L29",
+   "old": "al-Raʿūf",
+   "new": "al-Raʾūf",
+   "ar": "الرَّءُوف"
+  },
+  {
+   "loc": "tafsir-tanawi-1/L27",
+   "old": "Gāhiliyya",
+   "new": "Ǧāhiliyya",
+   "ar": "الجاهلية"
+  },
+  {
+   "loc": "tafsir-tanawi-1/L30",
+   "old": "Diʿāma",
+   "new": "Daʿāʾim",
+   "ar": "دعائم"
+  },
+  {
+   "loc": "tafsir-tanawi-1/L30",
+   "old": "al-Raʿūf",
+   "new": "al-Raʾūf",
+   "ar": "الرَّءُوف"
+  },
+  {
+   "loc": "tafsir-tanawi-2/L19",
+   "old": "al-Raʿūf",
+   "new": "al-Raʾūf",
+   "ar": "الرَّءُوف"
+  },
+  {
+   "loc": "tafsir-tanawi-2/L19",
+   "old": "Diʿāma",
+   "new": "Daʿāʾim",
+   "ar": "دعائم"
+  },
+  {
+   "loc": "tajwid-2es/L12",
+   "old": "yātī",
+   "new": "yaʾtī",
+   "ar": "يأتي"
+  },
+  {
+   "loc": "tajwid-2es/L25",
+   "old": "ankālan",
+   "new": "al-inkāʾa",
+   "ar": "الْإِنْكَاءَ"
+  },
+  {
+   "loc": "tajwid-5ep/L9",
+   "old": "Diʿāma",
+   "new": "Daʿāʾim",
+   "ar": "دعائم"
+  },
+  {
+   "loc": "tajwid-5ep/L13",
+   "old": "al-Qaʿqāʾ",
+   "new": "al-Qaʿqāʿ",
+   "ar": "القَعْقَاع"
+  },
+  {
+   "loc": "tajwid-5ep/L15",
+   "old": "al-Qaʿqāʾ",
+   "new": "al-Qaʿqāʿ",
+   "ar": "القَعْقَاع"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L1",
+   "old": "hadīth",
+   "new": "ḥadīth",
+   "ar": "حَدِيث"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L2",
+   "old": "ithnā",
+   "new": "ithnāʾ",
+   "ar": "أثناء"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L2",
+   "old": "rabīʾ",
+   "new": "rabīʿ",
+   "ar": "رَبِيع"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L5",
+   "old": "ithnā",
+   "new": "ithnāʾ",
+   "ar": "أثناء"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L5",
+   "old": "rabīʾ",
+   "new": "rabīʿ",
+   "ar": "رَبِيع"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L8",
+   "old": "rabīʾ",
+   "new": "rabīʿ",
+   "ar": "رَبِيع"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L8",
+   "old": "al-haqʿa",
+   "new": "al-ḥaqʿa",
+   "ar": "الحَقْعَة"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L8",
+   "old": "Al-haqʿa",
+   "new": "Al-ḥaqʿa",
+   "ar": "حَقْعَة"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L9",
+   "old": "rabīʾ",
+   "new": "rabīʿ",
+   "ar": "رَبِيع"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L9",
+   "old": "ithnā",
+   "new": "ithnāʾ",
+   "ar": "أثناء"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L12",
+   "old": "rabīʾ",
+   "new": "rabīʿ",
+   "ar": "رَبِيع"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L13",
+   "old": "rabīʾ",
+   "new": "rabīʿ",
+   "ar": "رَبِيع"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L15",
+   "old": "rabīʾ",
+   "new": "rabīʿ",
+   "ar": "رَبِيع"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L17",
+   "old": "al-haqʿa",
+   "new": "al-ḥaqʿa",
+   "ar": "الحَقْعَة"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L20",
+   "old": "hāchiya",
+   "new": "ḥāchiya",
+   "ar": "حاشية"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L21",
+   "old": "al-haqʿa",
+   "new": "al-ḥaqʿa",
+   "ar": "الحَقْعَة"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L21",
+   "old": "sāʾatin",
+   "new": "sāʿatin",
+   "ar": "سَاعَةٍ"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L21",
+   "old": "hāchiya",
+   "new": "ḥāchiya",
+   "ar": "حاشية"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-1/L3",
+   "old": "Rabīʾa",
+   "new": "Rabīʿa",
+   "ar": "رَبِيعَة"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-1/L30",
+   "old": "ʿAṭā",
+   "new": "ʿAṭāʾ",
+   "ar": "عَطَاء"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-1/L30",
+   "old": "an-najāh",
+   "new": "an-Najāḥ",
+   "ar": "النَّجَاح"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-2/L6",
+   "old": "hadīth",
+   "new": "ḥadīth",
+   "ar": "حَدِيث"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-2/L17",
+   "old": "HADĪTh",
+   "new": "Ḥadīth",
+   "ar": "حَدِيث"
+  },
+  {
+   "loc": "ulum-quran-2es/L5",
+   "old": "Diʿāma",
+   "new": "Daʿāʾim",
+   "ar": "دعائم"
+  },
+  {
+   "loc": "ulum-quran-2es/L28",
+   "old": "ʿAṭā",
+   "new": "ʿAṭāʾ",
+   "ar": "عَطَاء"
+  },
+  {
+   "loc": "ulum-quran-3es/L16",
+   "old": "al-Qaʿqāʾ",
+   "new": "al-Qaʿqāʿ",
+   "ar": "القَعْقَاع"
+  },
+  {
+   "loc": "ulum-quran-3es/L23",
+   "old": "al-Qaʿqāʾ",
+   "new": "al-Qaʿqāʿ",
+   "ar": "القَعْقَاع"
+  },
+  {
+   "loc": "ulum-quran-3es/L24",
+   "old": "al-Qaʿqāʾ",
+   "new": "al-Qaʿqāʿ",
+   "ar": "القَعْقَاع"
+  },
+  {
+   "loc": "ulum-quran-3es/L28",
+   "old": "al-Najāh",
+   "new": "al-Najāḥ",
+   "ar": "النَّجَاح"
+  },
+  {
+   "loc": "ulum-quran-3es/L28",
+   "old": "al-Raʿūf",
+   "new": "al-Raʾūf",
+   "ar": "الرَّءُوف"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L17",
+   "old": "matāʾan",
+   "new": "matā",
+   "ar": "متى"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L18",
+   "old": "matāʾan",
+   "new": "matā",
+   "ar": "متى"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L19",
+   "old": "matāʾan",
+   "new": "matā",
+   "ar": "متى"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L30",
+   "old": "al-Raʿūf",
+   "new": "al-Raʾūf",
+   "ar": "الرَّءُوف"
+  }
+ ],
+ "inserts": [
+  {
+   "loc": "faraid-tanawi-2/L7",
+   "term": "gharrawān",
+   "ar": "غَرَّان"
+  },
+  {
+   "loc": "faraid-tanawi-2/L8",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "faraid-tanawi-2/L13",
+   "term": "ʿuṣūba",
+   "ar": "عَصُوبَة"
+  },
+  {
+   "loc": "faraid-tanawi-2/L14",
+   "term": "La majorité (al-jumhūr) a dit",
+   "ar": "الجُمْهُور"
+  },
+  {
+   "loc": "faraid-tanawi-3/L1",
+   "term": "taṣīya",
+   "ar": "تَصِيَة"
+  },
+  {
+   "loc": "faraid-tanawi-3/L2",
+   "term": "taṣīya",
+   "ar": "تَصِيَة"
+  },
+  {
+   "loc": "faraid-tanawi-3/L3",
+   "term": "abūhunna",
+   "ar": "أَبُوهُنَّ"
+  },
+  {
+   "loc": "faraid-tanawi-3/L3",
+   "term": "umm",
+   "ar": "أم القرى"
+  },
+  {
+   "loc": "faraid-tanawi-3/L3",
+   "term": "radd",
+   "ar": "الرَّدّ"
+  },
+  {
+   "loc": "faraid-tanawi-3/L4",
+   "term": "taʿṣīl",
+   "ar": "تَعْصِيل"
+  },
+  {
+   "loc": "faraid-tanawi-3/L4",
+   "term": "radd",
+   "ar": "الرَّدّ"
+  },
+  {
+   "loc": "faraid-tanawi-3/L5",
+   "term": "taṣīya",
+   "ar": "تَصِيَة"
+  },
+  {
+   "loc": "faraid-tanawi-3/L5",
+   "term": "radd",
+   "ar": "الرَّدّ"
+  },
+  {
+   "loc": "faraid-tanawi-3/L8",
+   "term": "al-Mukhtaṣar al-fiqhī",
+   "ar": "المختصر الفقهي"
+  },
+  {
+   "loc": "faraid-tanawi-3/L8",
+   "term": "n’as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "faraid-tanawi-3/L10",
+   "term": "yataḍarrar",
+   "ar": "يَتَضَرَّر"
+  },
+  {
+   "loc": "faraid-tanawi-3/L10",
+   "term": "bi-iqrāri-hi",
+   "ar": "بِإِقْرَارِهِ"
+  },
+  {
+   "loc": "faraid-tanawi-3/L10",
+   "term": "bi-l-anṣāf",
+   "ar": "بِالأَنْصَاف"
+  },
+  {
+   "loc": "faraid-tanawi-3/L10",
+   "term": "joumʿāt",
+   "ar": "جُمَعَات"
+  },
+  {
+   "loc": "faraid-tanawi-3/L10",
+   "term": "Mukhtaṣar",
+   "ar": "مختصر"
+  },
+  {
+   "loc": "faraid-tanawi-3/L12",
+   "term": "taʿsīb",
+   "ar": "تَعْصِيب"
+  },
+  {
+   "loc": "faraid-tanawi-3/L13",
+   "term": "fa-qtaḍā",
+   "ar": "فَاقْتَضَى"
+  },
+  {
+   "loc": "faraid-tanawi-3/L13",
+   "term": "muqāṣama",
+   "ar": "مُقَاصَمَة"
+  },
+  {
+   "loc": "faraid-tanawi-3/L13",
+   "term": "mināsakha",
+   "ar": "مِنَاسَخَة"
+  },
+  {
+   "loc": "faraid-tanawi-3/L14",
+   "term": "manāsakha",
+   "ar": "مَنَاسَخَة"
+  },
+  {
+   "loc": "faraid-tanawi-3/L16",
+   "term": "taʿīl",
+   "ar": "تَعْيِيل"
+  },
+  {
+   "loc": "faraid-tanawi-3/L16",
+   "term": "mā",
+   "ar": "مَا"
+  },
+  {
+   "loc": "faraid-tanawi-3/L16",
+   "term": "Mudawwana",
+   "ar": "المدونة الكبرى"
+  },
+  {
+   "loc": "faraid-tanawi-3/L17",
+   "term": "al-munāsakha",
+   "ar": "المُنَاسَخَة"
+  },
+  {
+   "loc": "faraid-tanawi-3/L18",
+   "term": "Gharrawān",
+   "ar": "غَرَّان"
+  },
+  {
+   "loc": "faraid-tanawi-3/L19",
+   "term": "maṣādir al-maḥāḍir wa-l-marājiʿ",
+   "ar": "المصادر"
+  },
+  {
+   "loc": "fikr-islami-tanawi-1/L12",
+   "term": "ʿadl",
+   "ar": "عدل"
+  },
+  {
+   "loc": "fikr-islami-tanawi-1/L25",
+   "term": "Jawharat",
+   "ar": "جوهرة التوحيد"
+  },
+  {
+   "loc": "fikr-islami-tanawi-3/L4",
+   "term": "fiqh",
+   "ar": "فِقْه"
+  },
+  {
+   "loc": "fikr-islami-tanawi-3/L11",
+   "term": "Iḥyāʾ",
+   "ar": "إِحْيَاء"
+  },
+  {
+   "loc": "fiqh-1ep/L3",
+   "term": "sunan",
+   "ar": "السنن الكبرى"
+  },
+  {
+   "loc": "fiqh-1ep/L7",
+   "term": "sunan",
+   "ar": "السنن الكبرى"
+  },
+  {
+   "loc": "fiqh-1ep/L17",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "fiqh-1ep/L17",
+   "term": "sunan",
+   "ar": "السنن الكبرى"
+  },
+  {
+   "loc": "fiqh-1ep/L21",
+   "term": "sunan",
+   "ar": "السنن الكبرى"
+  },
+  {
+   "loc": "fiqh-1ep/L27",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "fiqh-1es/intro",
+   "term": "maʿīn dīdāktīqī",
+   "ar": "المعين"
+  },
+  {
+   "loc": "fiqh-1es/intro",
+   "term": "mutūn ʿatīqa",
+   "ar": "المُتُون"
+  },
+  {
+   "loc": "fiqh-1es/L1",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "fiqh-1es/L2",
+   "term": "ṣiddīqīn",
+   "ar": "والصديقين",
+   "src": "html"
+  },
+  {
+   "loc": "fiqh-1es/L3",
+   "term": "mārn",
+   "ar": "مارنه",
+   "src": "html"
+  },
+  {
+   "loc": "fiqh-1es/L5",
+   "term": "mā yuqālu fī l-rukūʿ wa-l-sujūd",
+   "ar": "مَا"
+  },
+  {
+   "loc": "fiqh-1es/L5",
+   "term": "ṣifat al-wuḍūʾ wa-kamālu-hu",
+   "ar": "صفة غسل الجنابة"
+  },
+  {
+   "loc": "fiqh-1es/L8",
+   "term": "ibrād",
+   "ar": "الإبراد",
+   "src": "html"
+  },
+  {
+   "loc": "fiqh-1es/L9",
+   "term": "Allāhumma rabbanā wa-laka l-ḥamd",
+   "ar": "اللَّهُمَّ"
+  },
+  {
+   "loc": "fiqh-1es/L10",
+   "term": "subḥāna rabbiya l-ʿaẓīm wa-bi-ḥamdihi",
+   "ar": "سبحانه"
+  },
+  {
+   "loc": "fiqh-1es/L10",
+   "term": "samiʿa Allāhu li-man ḥamidah",
+   "ar": "السَّمِيع"
+  },
+  {
+   "loc": "fiqh-1es/L10",
+   "term": "Allāhumma rabbanā wa-laka l-ḥamd",
+   "ar": "اللَّهُمَّ"
+  },
+  {
+   "loc": "fiqh-1es/L11",
+   "term": "ṣalāwāt",
+   "ar": "الصلوات",
+   "src": "html"
+  },
+  {
+   "loc": "fiqh-1es/L17",
+   "term": "rakḍ",
+   "ar": "وركضها",
+   "src": "html"
+  },
+  {
+   "loc": "fiqh-1es/L20",
+   "term": "istiṭān",
+   "ar": "الاستيطان",
+   "src": "html"
+  },
+  {
+   "loc": "fiqh-1es/L23",
+   "term": "ghāsūl",
+   "ar": "فغاسول",
+   "src": "html"
+  },
+  {
+   "loc": "fiqh-1es/L26",
+   "term": "yuṣbiḥu… thumma yaṣūmu",
+   "ar": "ثم شرَّدَ وقرَّ"
+  },
+  {
+   "loc": "fiqh-1es/L26",
+   "term": "fa-man",
+   "ar": "فَمَنْ شَاءَ"
+  },
+  {
+   "loc": "fiqh-1es/L27",
+   "term": "Mudawwana",
+   "ar": "المدونة الكبرى"
+  },
+  {
+   "loc": "fiqh-1es/L27",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "fiqh-1es/L27",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "fiqh-1es/L30",
+   "term": "maʿīn dīdāktīqī",
+   "ar": "المعين"
+  },
+  {
+   "loc": "fiqh-1es/L30",
+   "term": "mutūn ʿatīqa",
+   "ar": "المُتُون"
+  },
+  {
+   "loc": "fiqh-2es/L1",
+   "term": "sāʾī",
+   "ar": "سَائِي"
+  },
+  {
+   "loc": "fiqh-2es/L1",
+   "term": "ʿatharī",
+   "ar": "عَثَرِي"
+  },
+  {
+   "loc": "fiqh-2es/L1",
+   "term": "nadḥ",
+   "ar": "نَضْح"
+  },
+  {
+   "loc": "fiqh-2es/L1",
+   "term": "al-Baqara",
+   "ar": "البَقَرَة"
+  },
+  {
+   "loc": "fiqh-2es/L1",
+   "term": "at-Tawba",
+   "ar": "التَّوْبَة"
+  },
+  {
+   "loc": "fiqh-2es/L1",
+   "term": "ūqiya",
+   "ar": "ووقاية",
+   "src": "html"
+  },
+  {
+   "loc": "fiqh-2es/L3",
+   "term": "Kifāyat al-ṭālib al-rabbānī",
+   "ar": "كِفَايَة الطَّالِب الرَّبَّانِي"
+  },
+  {
+   "loc": "fiqh-2es/L3",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "fiqh-2es/L5",
+   "term": "khaliṭān",
+   "ar": "خليطين",
+   "src": "html"
+  },
+  {
+   "loc": "fiqh-2es/L5",
+   "term": "rubāʾī",
+   "ar": "الربائي",
+   "src": "html"
+  },
+  {
+   "loc": "fiqh-2es/L6",
+   "term": "zakāt ar-ruʾūs",
+   "ar": "زَكَاة"
+  },
+  {
+   "loc": "fiqh-2es/L6",
+   "term": "al-Baqara",
+   "ar": "البَقَرَة"
+  },
+  {
+   "loc": "fiqh-2es/L7",
+   "term": "labbayka Allāhumma labbayka",
+   "ar": "اللَّهُمَّ"
+  },
+  {
+   "loc": "fiqh-2es/L7",
+   "term": "lā yataʿaddāwna",
+   "ar": "لَا"
+  },
+  {
+   "loc": "fiqh-2es/L7",
+   "term": "qiblat ad-duʿāʾ",
+   "ar": "الدَّعَاءُ"
+  },
+  {
+   "loc": "fiqh-2es/L7",
+   "term": "aṭ-ṭarīq as-sābila",
+   "ar": "طريق"
+  },
+  {
+   "loc": "fiqh-2es/L7",
+   "term": "n’as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "fiqh-2es/L8",
+   "term": "al-arkān al-aʿẓam",
+   "ar": "أركان"
+  },
+  {
+   "loc": "fiqh-2es/L8",
+   "term": "dhū-l-ḥijja",
+   "ar": "ذُو الحِجَّة"
+  },
+  {
+   "loc": "fiqh-2es/L8",
+   "term": "n’as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "fiqh-2es/L9",
+   "term": "qubay al-iḥrām",
+   "ar": "الْإِحْرَامِ"
+  },
+  {
+   "loc": "fiqh-2es/L9",
+   "term": "an-nayn as-sāʾil",
+   "ar": "سؤال"
+  },
+  {
+   "loc": "fiqh-2es/L9",
+   "term": "qaḍ ḥajjahu",
+   "ar": "قد أفلح"
+  },
+  {
+   "loc": "fiqh-2es/L9",
+   "term": "al-Baqara",
+   "ar": "البَقَرَة"
+  },
+  {
+   "loc": "fiqh-2es/L10",
+   "term": "bi-l-ḥajj waḥdah",
+   "ar": "بِالْحَجِّ"
+  },
+  {
+   "loc": "fiqh-2es/L10",
+   "term": "qurbā al-ḥaram",
+   "ar": "القربى"
+  },
+  {
+   "loc": "fiqh-2es/L10",
+   "term": "ʿalā jihat al-wujūb",
+   "ar": "على"
+  },
+  {
+   "loc": "fiqh-2es/L10",
+   "term": "mā staysara",
+   "ar": "مَا"
+  },
+  {
+   "loc": "fiqh-2es/L11",
+   "term": "bi-mā dākhila asrī",
+   "ar": "بما"
+  },
+  {
+   "loc": "fiqh-2es/L11",
+   "term": "faḍl aḍ-ḍāḥīya fī aḍ-ḍāḥīya",
+   "ar": "فضل"
+  },
+  {
+   "loc": "fiqh-2es/L11",
+   "term": "wa-qabla",
+   "ar": "وَقَبْلَ يَقُولَ الْوَاوُ غصْنٌ"
+  },
+  {
+   "loc": "fiqh-2es/L11",
+   "term": "flā baʾs",
+   "ar": "فلا يزوِّجُها"
+  },
+  {
+   "loc": "fiqh-2es/L11",
+   "term": "ḥukm al-aḍḥīya wa-mā yujzā fīhā min al-anʿām",
+   "ar": "حكم"
+  },
+  {
+   "loc": "fiqh-2es/L11",
+   "term": "waqt aḍ-ḍuḥā",
+   "ar": "الضُّحَى"
+  },
+  {
+   "loc": "fiqh-2es/L11",
+   "term": "fuḍūl aḍ-ḍaʾn",
+   "ar": "فُضُولُ"
+  },
+  {
+   "loc": "fiqh-2es/L12",
+   "term": "lā takhluw ʿibāda min al-ʿibādāt",
+   "ar": "لَا"
+  },
+  {
+   "loc": "fiqh-2es/L12",
+   "term": "wamā ādāb dhbah šayʾ minhā",
+   "ar": "وما"
+  },
+  {
+   "loc": "fiqh-2es/L12",
+   "term": "nafs al-ḥukm",
+   "ar": "حكم"
+  },
+  {
+   "loc": "fiqh-2es/L12",
+   "term": "ḥukm bayʿ šayʾ min al-aḍḥīya wa-tawālīhā",
+   "ar": "حكم"
+  },
+  {
+   "loc": "fiqh-2es/L12",
+   "term": "al-Baqara",
+   "ar": "البَقَرَة"
+  },
+  {
+   "loc": "fiqh-2es/L12",
+   "term": "an-nāṭiḥa",
+   "ar": "النطيحة",
+   "src": "html"
+  },
+  {
+   "loc": "fiqh-2es/L12",
+   "term": "yastaṣbaḥ",
+   "ar": "يستصبح",
+   "src": "html"
+  },
+  {
+   "loc": "fiqh-2es/L13",
+   "term": "naḥr",
+   "ar": "النَّحْرِ"
+  },
+  {
+   "loc": "fiqh-2es/L14",
+   "term": "lā baʾs",
+   "ar": "لَا"
+  },
+  {
+   "loc": "fiqh-2es/L14",
+   "term": "mā adrkh",
+   "ar": "مَا"
+  },
+  {
+   "loc": "fiqh-2es/L14",
+   "term": "ʿadam at-taqrbīṭ",
+   "ar": "عدم"
+  },
+  {
+   "loc": "fiqh-2es/L14",
+   "term": "ḥukm ṭaʿām ahl al-kitāb waṣ-ṣayd",
+   "ar": "حكم"
+  },
+  {
+   "loc": "fiqh-2es/L15",
+   "term": "flā kfār ʿlyh",
+   "ar": "فلا يزوِّجُها"
+  },
+  {
+   "loc": "fiqh-2es/L15",
+   "term": "ilā an yšāʾ Allāh",
+   "ar": "إلى"
+  },
+  {
+   "loc": "fiqh-2es/L15",
+   "term": "hw Allāh ʿz wjL",
+   "ar": "اللَّه"
+  },
+  {
+   "loc": "fiqh-2es/L15",
+   "term": "hādhā hw l-šḥūr",
+   "ar": "هَذَا"
+  },
+  {
+   "loc": "fiqh-2es/L16",
+   "term": "ilā fy zwrth",
+   "ar": "إلى"
+  },
+  {
+   "loc": "fiqh-2es/L16",
+   "term": "inā tḥrm ʿlyh",
+   "ar": "أَنَا"
+  },
+  {
+   "loc": "fiqh-2es/L16",
+   "term": "wn idhā kān ṣrwra",
+   "ar": "إذا"
+  },
+  {
+   "loc": "fiqh-2es/L16",
+   "term": "li-llāh ʿalayya",
+   "ar": "لَاحَ"
+  },
+  {
+   "loc": "fiqh-2es/L16",
+   "term": "fīhā ltbsyīr ʿlā lklf wl-rq fīh",
+   "ar": "فيها"
+  },
+  {
+   "loc": "fiqh-2es/L16",
+   "term": "wyštṛṭ fīh l-īslām",
+   "ar": "فيه"
+  },
+  {
+   "loc": "fiqh-2es/L16",
+   "term": "amā ḥkm lwfāʾ b-ln-dhr",
+   "ar": "أما"
+  },
+  {
+   "loc": "fiqh-2es/L16",
+   "term": "k-aš-šārib",
+   "ar": "كشراب",
+   "src": "html"
+  },
+  {
+   "loc": "fiqh-2es/L16",
+   "term": "fʿlyā",
+   "ar": "فعلي",
+   "src": "html"
+  },
+  {
+   "loc": "fiqh-2es/L16",
+   "term": "wlmdīna",
+   "ar": "والمدينة",
+   "src": "html"
+  },
+  {
+   "loc": "fiqh-2es/L16",
+   "term": "wwājbtāh",
+   "ar": "وواجباته",
+   "src": "html"
+  },
+  {
+   "loc": "fiqh-2es/L17",
+   "term": "fq mafhūm az-zwrāj",
+   "ar": "مفهوم"
+  },
+  {
+   "loc": "fiqh-2es/L17",
+   "term": "k-lrrjl mn ʿšīrth",
+   "ar": "من العصبةِ"
+  },
+  {
+   "loc": "fiqh-2es/L17",
+   "term": "wa-lā yajib ʿind ad-dukūl",
+   "ar": "ولا"
+  },
+  {
+   "loc": "fiqh-2es/L17",
+   "term": "ṣḥyḥ lbkhāry ktāb nkāḥ bāb: mn lm ystṭʿ lbāʾa fyṣm",
+   "ar": "صحيح البخاري"
+  },
+  {
+   "loc": "fiqh-2es/L17",
+   "term": "al-Nisāʾ 23",
+   "ar": "النساء"
+  },
+  {
+   "loc": "fiqh-2es/L17",
+   "term": "wqd jāʾ fy m-dwna l-asra",
+   "ar": "جاء"
+  },
+  {
+   "loc": "fiqh-2es/L17",
+   "term": "qāl ābn ʿāṣm fy t-ḥqtʾh",
+   "ar": "قال"
+  },
+  {
+   "loc": "fiqh-2es/L17",
+   "term": "yā mʿšr lšbāb",
+   "ar": "يَا بِلاَ يَا"
+  },
+  {
+   "loc": "fiqh-2es/L17",
+   "term": "wlʿšra",
+   "ar": "والعشرة",
+   "src": "html"
+  },
+  {
+   "loc": "fiqh-2es/L18",
+   "term": "lā tnqyd bzmn mʿyn",
+   "ar": "لَا"
+  },
+  {
+   "loc": "fiqh-2es/L18",
+   "term": "ʿAbdallāh b. ʿUmar",
+   "ar": "عَبْد الله"
+  },
+  {
+   "loc": "fiqh-2es/L18",
+   "term": "flā bās fy tzrwjʾh īnmā mrʾh thānya",
+   "ar": "فلا يزوِّجُها"
+  },
+  {
+   "loc": "fiqh-2es/L19",
+   "term": "mā yuʿtarr mn r-rḍāʿ",
+   "ar": "مَا"
+  },
+  {
+   "loc": "fiqh-2es/L19",
+   "term": "b-mzllqa lām mn nnsb",
+   "ar": "لَام"
+  },
+  {
+   "loc": "fiqh-2es/L19",
+   "term": "kān aw ktyrā",
+   "ar": "كان"
+  },
+  {
+   "loc": "fiqh-2es/L19",
+   "term": "flā t-ḥl lh bnt zwr lmrā-a ldhī ār-ḍāʿtʾh mn ghyrʾhā",
+   "ar": "فلا يزوِّجُها"
+  },
+  {
+   "loc": "fiqh-2es/L19",
+   "term": "lā ytrādā",
+   "ar": "لَا"
+  },
+  {
+   "loc": "fiqh-2es/L19",
+   "term": "ṭflyān",
+   "ar": "طفلين",
+   "src": "html"
+  },
+  {
+   "loc": "fiqh-2es/L20",
+   "term": "Sunan",
+   "ar": "السنن الكبرى"
+  },
+  {
+   "loc": "fiqh-2es/L21",
+   "term": "fiqh",
+   "ar": "فِقْه"
+  },
+  {
+   "loc": "fiqh-2es/L24",
+   "term": "l’īlāʾ",
+   "ar": "الإيلاء"
+  },
+  {
+   "loc": "fiqh-2es/L27",
+   "term": "fiqh",
+   "ar": "فِقْه"
+  },
+  {
+   "loc": "fiqh-2es/L27",
+   "term": "n’as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "fiqh-2es/L28",
+   "term": "fiqh",
+   "ar": "فِقْه"
+  },
+  {
+   "loc": "fiqh-2es/L29",
+   "term": "al-Durr al-thamīn fī sharḥ manẓūmat Ibn ʿĀshir",
+   "ar": "الدر الثمين"
+  },
+  {
+   "loc": "fiqh-2es/L29",
+   "term": "Tuḥfat al-ḥukkām fī nukat al-ʿuqūd wa-l-aḥkām",
+   "ar": "تُحْفَة"
+  },
+  {
+   "loc": "fiqh-3es/L1",
+   "term": "al-Baqara",
+   "ar": "البَقَرَة"
+  },
+  {
+   "loc": "fiqh-3es/L5",
+   "term": "Mudawwana",
+   "ar": "المدونة الكبرى"
+  },
+  {
+   "loc": "fiqh-3es/L6",
+   "term": "al-Baqara",
+   "ar": "البَقَرَة"
+  },
+  {
+   "loc": "fiqh-3es/L8",
+   "term": "a) L’association plénière (mufāwaḍa)",
+   "ar": "المفاوضة"
+  },
+  {
+   "loc": "fiqh-3es/L8",
+   "term": "a) La muḍāraba",
+   "ar": "الْمُضَارَبَةِ"
+  },
+  {
+   "loc": "fiqh-3es/L10",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "fiqh-3es/L11",
+   "term": "Jābir ibn ʿAbd Allāh",
+   "ar": "جَابِر"
+  },
+  {
+   "loc": "fiqh-3es/L11",
+   "term": "waqf",
+   "ar": "وَقْف"
+  },
+  {
+   "loc": "fiqh-3es/L12",
+   "term": "waqf",
+   "ar": "وَقْف"
+  },
+  {
+   "loc": "fiqh-3es/L12",
+   "term": "insolvable (iflās)",
+   "ar": "إفلاس"
+  },
+  {
+   "loc": "fiqh-3es/L13",
+   "term": "Irshād as-sālik ilā ashraf al-masālik",
+   "ar": "الإِرْشَاد"
+  },
+  {
+   "loc": "fiqh-3es/L14",
+   "term": "Le Résumé de fiqh",
+   "ar": "فِقْه"
+  },
+  {
+   "loc": "fiqh-3es/L14",
+   "term": "Mudawwana",
+   "ar": "المدونة الكبرى"
+  },
+  {
+   "loc": "fiqh-3es/L14",
+   "term": "Ath-Thamar ad-Dānī",
+   "ar": "الداني"
+  },
+  {
+   "loc": "fiqh-3es/L15",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "fiqh-3es/L17",
+   "term": "al-Kāfī fī fiqh ahl al-Madīna",
+   "ar": "الكافي"
+  },
+  {
+   "loc": "fiqh-3es/L17",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "fiqh-3es/L18",
+   "term": "al-Muqaddimāt al-mumahhidāt",
+   "ar": "المقدمات"
+  },
+  {
+   "loc": "fiqh-3es/L18",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "fiqh-3es/L19",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "fiqh-3es/L19",
+   "term": "n’as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "fiqh-3es/L20",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "fiqh-3es/L21",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "fiqh-3es/L22",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "fiqh-3es/L23",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "fiqh-3es/L24",
+   "term": "thumma in aṭlaqā aṭ-ṣarf wa in b-nawʿ fa-mufāwaḍa",
+   "ar": "ثم شرَّدَ وقرَّ"
+  },
+  {
+   "loc": "fiqh-3es/L24",
+   "term": "wa lā yufsiduhā infirād aḥadihimā bi-shayʾ",
+   "ar": "لَا"
+  },
+  {
+   "loc": "fiqh-3es/L24",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "fiqh-3es/L24",
+   "term": "Mudawwana",
+   "ar": "المدونة الكبرى"
+  },
+  {
+   "loc": "fiqh-3es/L25",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "fiqh-3es/L26",
+   "term": "wa-shtri lī wa-lak: fa-wakāla",
+   "ar": "فَلاَ يَسْتَبِينُ لِي"
+  },
+  {
+   "loc": "fiqh-3es/L27",
+   "term": "wa-luzimahu mā yaqbaluhu ṣāḥibuhu",
+   "ar": "مَا"
+  },
+  {
+   "loc": "fiqh-3es/L27",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "fiqh-3es/L28",
+   "term": "ḥamal ʿannī wa-atḥamal ʿannak",
+   "ar": "حمل"
+  },
+  {
+   "loc": "fiqh-3es/L28",
+   "term": "Mudawwana",
+   "ar": "المدونة الكبرى"
+  },
+  {
+   "loc": "fiqh-5ep/L1",
+   "term": "maṣḥ",
+   "ar": "المسح"
+  },
+  {
+   "loc": "fiqh-5ep/L3",
+   "term": "sunan",
+   "ar": "السنن الكبرى"
+  },
+  {
+   "loc": "fiqh-5ep/L3",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "fiqh-5ep/L4",
+   "term": "sunan",
+   "ar": "السنن الكبرى"
+  },
+  {
+   "loc": "fiqh-5ep/L5",
+   "term": "sunan",
+   "ar": "السنن الكبرى"
+  },
+  {
+   "loc": "fiqh-5ep/L6",
+   "term": "Al-Ajhūrī",
+   "ar": "الْأَجْهُورِيُّ"
+  },
+  {
+   "loc": "fiqh-5ep/L6",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "fiqh-5ep/L7",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "fiqh-6ep/L1",
+   "term": "sāʾī",
+   "ar": "سَائِي"
+  },
+  {
+   "loc": "fiqh-6ep/L2",
+   "term": "ʿatharī",
+   "ar": "عَثَرِي"
+  },
+  {
+   "loc": "fiqh-6ep/L4",
+   "term": "bint makhaḍ",
+   "ar": "بِنْتُ مَخَاضٍ"
+  },
+  {
+   "loc": "fiqh-6ep/L10",
+   "term": "ʿaqd al-ʾazm",
+   "ar": "عقد"
+  },
+  {
+   "loc": "fiqh-6ep/L16",
+   "term": "labbayka Allāhumma labbayk",
+   "ar": "اللَّهُمَّ"
+  },
+  {
+   "loc": "fiqh-6ep/L17",
+   "term": "sunan",
+   "ar": "السنن الكبرى"
+  },
+  {
+   "loc": "fiqh-6ep/L17",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "fiqh-6ep/L21",
+   "term": "taḥallul aṣghar",
+   "ar": "تحل"
+  },
+  {
+   "loc": "fiqh-6ep/L25",
+   "term": "sunan",
+   "ar": "السنن الكبرى"
+  },
+  {
+   "loc": "fiqh-6ep/L25",
+   "term": "l’as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "fiqh-6ep/L27",
+   "term": "al-Kahf",
+   "ar": "الكَهْف"
+  },
+  {
+   "loc": "fiqh-6ep/L29",
+   "term": "Musnad",
+   "ar": "المسند الصحيح"
+  },
+  {
+   "loc": "fiqh-6ep/L30",
+   "term": "Al-Tanbīh ʿalā madhāhib al-tanbīh",
+   "ar": "التَّنْبِيه"
+  },
+  {
+   "loc": "fiqh-tanawi-1/intro",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "fiqh-tanawi-1/L2",
+   "term": "mufaḍwāḍ",
+   "ar": "مفضوضا",
+   "src": "html"
+  },
+  {
+   "loc": "fiqh-tanawi-1/L4",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "fiqh-tanawi-1/L5",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "fiqh-tanawi-1/L6",
+   "term": "at-Tawba",
+   "ar": "التَّوْبَة"
+  },
+  {
+   "loc": "fiqh-tanawi-1/L7",
+   "term": "Mudawwana",
+   "ar": "المدونة الكبرى"
+  },
+  {
+   "loc": "fiqh-tanawi-1/L7",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "fiqh-tanawi-1/L8",
+   "term": "ṣarf",
+   "ar": "صَرْف"
+  },
+  {
+   "loc": "fiqh-tanawi-1/L8",
+   "term": "li-ʿaynihā",
+   "ar": "لعينه",
+   "src": "html"
+  },
+  {
+   "loc": "fiqh-tanawi-1/L9",
+   "term": "ad-dars at-tāsiʿ",
+   "ar": "التاسع"
+  },
+  {
+   "loc": "fiqh-tanawi-1/L9",
+   "term": "ʿawāliq",
+   "ar": "العوالق",
+   "src": "html"
+  },
+  {
+   "loc": "fiqh-tanawi-1/L9",
+   "term": "ṣayārifa",
+   "ar": "كالصيارفة",
+   "src": "html"
+  },
+  {
+   "loc": "fiqh-tanawi-1/L10",
+   "term": "al-ʿāda ka-sh-sharṭ",
+   "ar": "عادة"
+  },
+  {
+   "loc": "fiqh-tanawi-1/L10",
+   "term": "Mudawwana",
+   "ar": "المدونة الكبرى"
+  },
+  {
+   "loc": "fiqh-tanawi-1/L10",
+   "term": "istanṣaḥahā",
+   "ar": "استنصحه",
+   "src": "html"
+  },
+  {
+   "loc": "fiqh-tanawi-1/L10",
+   "term": "ṣafāqatahā",
+   "ar": "صفاقتها",
+   "src": "html"
+  },
+  {
+   "loc": "fiqh-tanawi-1/L10",
+   "term": "amīd",
+   "ar": "تمـهـيـد",
+   "src": "html"
+  },
+  {
+   "loc": "fiqh-tanawi-1/L11",
+   "term": "ad-dars al-ḥādī ʿashar (11)",
+   "ar": "الحادي"
+  },
+  {
+   "loc": "fiqh-tanawi-1/L11",
+   "term": "qarwīsh",
+   "ar": "كالقرويش",
+   "src": "html"
+  },
+  {
+   "loc": "fiqh-tanawi-1/L12",
+   "term": "ad-dars ath-thānī ʿashar (12)",
+   "ar": "الثاني"
+  },
+  {
+   "loc": "fiqh-tanawi-1/L12",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "fiqh-tanawi-1/L13",
+   "term": "ad-dars ath-thālith ʿashar (13)",
+   "ar": "الثالث"
+  },
+  {
+   "loc": "fiqh-tanawi-1/L15",
+   "term": "lā",
+   "ar": "لَا"
+  },
+  {
+   "loc": "fiqh-tanawi-1/L15",
+   "term": "al-ḥukm li-l-ghālib",
+   "ar": "حكم"
+  },
+  {
+   "loc": "fiqh-tanawi-1/L17",
+   "term": "muttafaq ʿalā fasādi-hi",
+   "ar": "متفق عليه"
+  },
+  {
+   "loc": "fiqh-tanawi-1/L17",
+   "term": "Mudawwana",
+   "ar": "المدونة الكبرى"
+  },
+  {
+   "loc": "fiqh-tanawi-1/L17",
+   "term": "lā maqlūʿan",
+   "ar": "لَا"
+  },
+  {
+   "loc": "fiqh-tanawi-1/L17",
+   "term": "bayʿ al-ājāl",
+   "ar": "بيع"
+  },
+  {
+   "loc": "fiqh-tanawi-1/L18",
+   "term": "bayʿ al-ājāl",
+   "ar": "بيع"
+  },
+  {
+   "loc": "fiqh-tanawi-1/L18",
+   "term": "ar-raḍāʿa wa-l-jawda",
+   "ar": "الرضاع"
+  },
+  {
+   "loc": "fiqh-tanawi-1/L19",
+   "term": "bayʿ al-ājāl",
+   "ar": "بيع"
+  },
+  {
+   "loc": "fiqh-tanawi-1/L19",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "fiqh-tanawi-1/L20",
+   "term": "lī",
+   "ar": "فَلاَ يَسْتَبِينُ لِي"
+  },
+  {
+   "loc": "fiqh-tanawi-1/L21",
+   "term": "bighayrihi, kānat",
+   "ar": "كانت"
+  },
+  {
+   "loc": "fiqh-tanawi-1/L22",
+   "term": "Mudawwana",
+   "ar": "المدونة الكبرى"
+  },
+  {
+   "loc": "fiqh-tanawi-1/L22",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "fiqh-tanawi-1/L23",
+   "term": "fī-mā lā yughāb ʿalayhi",
+   "ar": "فيما"
+  },
+  {
+   "loc": "fiqh-tanawi-1/L23",
+   "term": "mimmā lā yughāb ʿalayhi",
+   "ar": "مِمَّا"
+  },
+  {
+   "loc": "fiqh-tanawi-1/L24",
+   "term": "ghun fāḥish",
+   "ar": "الفاحش"
+  },
+  {
+   "loc": "fiqh-tanawi-1/L25",
+   "term": "radd",
+   "ar": "الرَّدّ"
+  },
+  {
+   "loc": "fiqh-tanawi-1/L25",
+   "term": "ʿajaf",
+   "ar": "كعجف",
+   "src": "html"
+  },
+  {
+   "loc": "fiqh-tanawi-1/L26",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "fiqh-tanawi-1/L26",
+   "term": "ʿajaf",
+   "ar": "العجف",
+   "src": "html"
+  },
+  {
+   "loc": "fiqh-tanawi-1/L27",
+   "term": "wa-in kānā mushtarikayn",
+   "ar": "كانا"
+  },
+  {
+   "loc": "fiqh-tanawi-1/L27",
+   "term": "aqbaḍtuhu",
+   "ar": "وأقبضته",
+   "src": "html"
+  },
+  {
+   "loc": "fiqh-tanawi-1/L29",
+   "term": "al-Mumahhid fī l-fiqh",
+   "ar": "فِي"
+  },
+  {
+   "loc": "fiqh-tanawi-1/L29",
+   "term": "Risāla muʿaẓẓama",
+   "ar": "الرسالة"
+  },
+  {
+   "loc": "fiqh-tanawi-1/L30",
+   "term": "fihrist al-maṣādir wa-l-marājiʿ",
+   "ar": "المصادر"
+  },
+  {
+   "loc": "fiqh-tanawi-2/intro",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "fiqh-tanawi-2/L1",
+   "term": "ilayhi",
+   "ar": "إِلَيْهِ المَصِيرُ"
+  },
+  {
+   "loc": "fiqh-tanawi-2/L1",
+   "term": "Mudawwana",
+   "ar": "المدونة الكبرى"
+  },
+  {
+   "loc": "fiqh-tanawi-2/L2",
+   "term": "ilayhi",
+   "ar": "إِلَيْهِ المَصِيرُ"
+  },
+  {
+   "loc": "fiqh-tanawi-2/L3",
+   "term": "Mudawwana",
+   "ar": "المدونة الكبرى"
+  },
+  {
+   "loc": "fiqh-tanawi-2/L4",
+   "term": "al-muslim ilayhi",
+   "ar": "إِلَيْهِ المَصِيرُ"
+  },
+  {
+   "loc": "fiqh-tanawi-2/L4",
+   "term": "Mudawwana",
+   "ar": "المدونة الكبرى"
+  },
+  {
+   "loc": "fiqh-tanawi-2/L6",
+   "term": "jazāʾiz",
+   "ar": "وجزائز",
+   "src": "html"
+  },
+  {
+   "loc": "fiqh-tanawi-2/L7",
+   "term": "aʿqār",
+   "ar": "العقار",
+   "src": "html"
+  },
+  {
+   "loc": "fiqh-tanawi-2/L8",
+   "term": "al-muslim ilayhi",
+   "ar": "إِلَيْهِ المَصِيرُ"
+  },
+  {
+   "loc": "fiqh-tanawi-2/L12",
+   "term": "Mudawwana",
+   "ar": "المدونة الكبرى"
+  },
+  {
+   "loc": "fiqh-tanawi-2/L12",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "fiqh-tanawi-2/L14",
+   "term": "Mudawwana",
+   "ar": "المدونة الكبرى"
+  },
+  {
+   "loc": "fiqh-tanawi-2/L17",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L6",
+   "term": "juzʾ as-sahm",
+   "ar": "جزاء"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L6",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L7",
+   "term": "fa-in talifa naṣīb ghāʾib ʿuzila la-hu fa-min-hu",
+   "ar": "نصيب"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L7",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L8",
+   "term": "Hāchiya",
+   "ar": "حاشية"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L9",
+   "term": "az-zum ʿaqd al-qarḍ bi-l-qawl",
+   "ar": "عقد"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L9",
+   "term": "lā qīma la-hu wa-lā yumkin tachyīʿu-hu",
+   "ar": "لَا"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L9",
+   "term": "lam",
+   "ar": "لَمْ يُقْرَبْهَا"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L10",
+   "term": "al-manāfiʿ tatabbaʿ an-nafaqa",
+   "ar": "المنافع"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L12",
+   "term": "ṣallā Allāhu ʿalay-hi wa-sallama",
+   "ar": "صلى"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L13",
+   "term": "al-ghālib ka-l-muḥaqqaq",
+   "ar": "غالب"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L13",
+   "term": "al-maʿrūf ʿurfan ka-l-machrūṭ charṭan",
+   "ar": "المعروف"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L13",
+   "term": "ad-dars al-ʿāchir",
+   "ar": "عاشر"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L13",
+   "term": "ʾadam ilghfāʾ zāʾid",
+   "ar": "عدم"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L13",
+   "term": "bayʿ bi-l-qīma",
+   "ar": "بيع"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L13",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L14",
+   "term": "naẓar wa-sawād",
+   "ar": "النَّظَر"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L14",
+   "term": "faʿīl bi-maʿnā fāʾil",
+   "ar": "فعيل"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L15",
+   "term": "ṣallā Allāhu ʿalay-hi wa-sallama",
+   "ar": "صلى"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L16",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L18",
+   "term": "Mudawwana",
+   "ar": "المدونة الكبرى"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L19",
+   "term": "ṭaʿām min bayʿ",
+   "ar": "الطعام"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L19",
+   "term": "ghayba inqiṭāʾ",
+   "ar": "انقطاع"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L19",
+   "term": "hadīth",
+   "ar": "حَدِيث"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L20",
+   "term": "Ijmāʾ",
+   "ar": "الإجماع"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L20",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L21",
+   "term": "Mudawwana",
+   "ar": "المدونة الكبرى"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L21",
+   "term": "n’as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L22",
+   "term": "qāla al-muṣannif raḥima-hu llāh raḥima-hu llāh",
+   "ar": "قال"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L23",
+   "term": "majlis al-ḥukm",
+   "ar": "حكم"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L23",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L23",
+   "term": "Mudawwana",
+   "ar": "المدونة الكبرى"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L24",
+   "term": "ad-dars al-ʿichrūn",
+   "ar": "العشرون"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L25",
+   "term": "ad-dars ath-thānī wa-l-ʿichrūn",
+   "ar": "الثاني"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L25",
+   "term": "bāligh rāchid",
+   "ar": "البالغ"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L25",
+   "term": "ṣarf",
+   "ar": "صَرْف"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L25",
+   "term": "Aṭ-Ṭaybī",
+   "ar": "الطيبي",
+   "src": "html"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L26",
+   "term": "wa-in abā l-ākhar",
+   "ar": "أبا"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L26",
+   "term": "lā tağūlu yaduhu fī ğamīʾihā",
+   "ar": "لَا"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L26",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L26",
+   "term": "Mudawwana",
+   "ar": "المدونة الكبرى"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L26",
+   "term": "f-w-ḍ",
+   "ar": "فاوضة",
+   "src": "html"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L27",
+   "term": "mubarriz fī l-ʿadāla",
+   "ar": "فِي"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L27",
+   "term": "ad-dars ar-rābiʿ wa-l-ʿichrūn",
+   "ar": "الرابع"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L27",
+   "term": "mullāṭaf",
+   "ar": "وملاطفه",
+   "src": "html"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L28",
+   "term": "ad-dars al-khāmis wa-l-ʿichrūn",
+   "ar": "الخَامِس"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L28",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L29",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L30",
+   "term": "ad-dars as-sābiʿ wa-l-ʿichrūn",
+   "ar": "السابع"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L30",
+   "term": "Mudawwana",
+   "ar": "المدونة الكبرى"
+  },
+  {
+   "loc": "fiqh-tanawi-3/L31",
+   "term": "fihrist al-maṣādir wa-l-marāğiʿ",
+   "ar": "المصادر"
+  },
+  {
+   "loc": "hadith-1ep/intro",
+   "term": "Riyāḍ",
+   "ar": "رياض"
+  },
+  {
+   "loc": "hadith-1ep/L4",
+   "term": "al-Kahf",
+   "ar": "الكَهْف"
+  },
+  {
+   "loc": "hadith-1ep/L5",
+   "term": "ruqyā",
+   "ar": "رُقْيَة"
+  },
+  {
+   "loc": "hadith-1ep/L7",
+   "term": "l’as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "hadith-1ep/L14",
+   "term": "dhakarahumu llāhu fīman ʿindahu",
+   "ar": "الله"
+  },
+  {
+   "loc": "hadith-1ep/L14",
+   "term": "al-bayt al-kharib",
+   "ar": "البيت العتيق"
+  },
+  {
+   "loc": "hadith-1ep/L15",
+   "term": "Kanz al-’ummāl fī sunan al-aqwāl wa-l-af’āl",
+   "ar": "كنز الراغبين"
+  },
+  {
+   "loc": "hadith-1ep/L16",
+   "term": "Mustadrak",
+   "ar": "المستدرك على الصحيحين"
+  },
+  {
+   "loc": "hadith-1ep/L19",
+   "term": "al-Kahf",
+   "ar": "الكَهْف"
+  },
+  {
+   "loc": "hadith-1ep/L21",
+   "term": "fa-ballaghahu kamā sami’ahu",
+   "ar": "كما"
+  },
+  {
+   "loc": "hadith-1es/intro",
+   "term": "Muwaṭṭaʾ de l’imam Mālik",
+   "ar": "الْمُوَطَّأ"
+  },
+  {
+   "loc": "hadith-1es/intro",
+   "term": "fiqh",
+   "ar": "فِقْه"
+  },
+  {
+   "loc": "hadith-1es/intro",
+   "term": "ijtihādāt",
+   "ar": "والاجتهادات",
+   "src": "html"
+  },
+  {
+   "loc": "hadith-1es/L2",
+   "term": "al-ṭuhūr li-l-wuḍūʾ",
+   "ar": "الطهور"
+  },
+  {
+   "loc": "hadith-1es/L4",
+   "term": "faḍl al-wuḍūʾ wa-l-istitāba",
+   "ar": "فضل"
+  },
+  {
+   "loc": "hadith-1es/L4",
+   "term": "l’istinjā’",
+   "ar": "الاستنجاء"
+  },
+  {
+   "loc": "hadith-1es/L5",
+   "term": "ẓāhir al-madhhab",
+   "ar": "ظاهر"
+  },
+  {
+   "loc": "hadith-1es/L5",
+   "term": "al-Muraysīʿ",
+   "ar": "المريسيع",
+   "src": "html"
+  },
+  {
+   "loc": "hadith-1es/L12",
+   "term": "fa-ajlasahu fī ḥajarihi",
+   "ar": "فِي"
+  },
+  {
+   "loc": "hadith-1es/L13",
+   "term": "nāqūs",
+   "ar": "الناقوس",
+   "src": "html"
+  },
+  {
+   "loc": "hadith-1es/L16",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "hadith-1es/L19",
+   "term": "samiʿa Llāhu li-man ḥamidahu",
+   "ar": "السَّمِيع"
+  },
+  {
+   "loc": "hadith-1es/L23",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "hadith-1es/L24",
+   "term": "Sabbiḥ isma rabbika l-aʿlā",
+   "ar": "سَبَّحَ"
+  },
+  {
+   "loc": "hadith-1es/L26",
+   "term": "mā jāʾa fī ṣalāt al-layl wa-l-witr wa-l-fajr",
+   "ar": "مَا"
+  },
+  {
+   "loc": "hadith-1es/L27",
+   "term": "At-Tirmidhī",
+   "ar": "الترمذي"
+  },
+  {
+   "loc": "hadith-1es/L29",
+   "term": "tarājim al-ṣaḥāba, raḍiya Llāhu ʾanhum",
+   "ar": "تراجم"
+  },
+  {
+   "loc": "hadith-1es/L30",
+   "term": "lāʿiḥat al-maṣādir wa-l-marājiʿ",
+   "ar": "لائحة"
+  },
+  {
+   "loc": "hadith-1es/L31",
+   "term": "maʿmūm",
+   "ar": "مَأْمُوم"
+  },
+  {
+   "loc": "hadith-2es/L3",
+   "term": "lā",
+   "ar": "لَا"
+  },
+  {
+   "loc": "hadith-2es/L4",
+   "term": "qadā",
+   "ar": "قضى صلاته"
+  },
+  {
+   "loc": "hadith-2es/L4",
+   "term": "lam",
+   "ar": "لَمْ يُقْرَبْهَا"
+  },
+  {
+   "loc": "hadith-2es/L5",
+   "term": "yawm",
+   "ar": "في يوم"
+  },
+  {
+   "loc": "hadith-2es/L5",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "hadith-2es/L12",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "hadith-2es/L15",
+   "term": "L’année de l’acquisition (ḥawl al-fāʾida) :",
+   "ar": "حول"
+  },
+  {
+   "loc": "hadith-2es/L15",
+   "term": "at-Tawba",
+   "ar": "التَّوْبَة"
+  },
+  {
+   "loc": "hadith-2es/L16",
+   "term": "maʿdan",
+   "ar": "مُعْهِدًا"
+  },
+  {
+   "loc": "hadith-2es/L17",
+   "term": "kanz",
+   "ar": "كنز الراغبين"
+  },
+  {
+   "loc": "hadith-2es/L23",
+   "term": "an-Nābigha",
+   "ar": "النَّابِغَة"
+  },
+  {
+   "loc": "hadith-2es/L23",
+   "term": "fa-huwa",
+   "ar": "فهو يحرم"
+  },
+  {
+   "loc": "hadith-2es/L27",
+   "term": "an-Nābigha",
+   "ar": "النَّابِغَة"
+  },
+  {
+   "loc": "hadith-2es/L27",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "hadith-3es/L2",
+   "term": "lā",
+   "ar": "لَا"
+  },
+  {
+   "loc": "hadith-3es/L11",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "hadith-3es/L16",
+   "term": "li-muta’ajjilin ḥattā tazūla ach-chams",
+   "ar": "حتى"
+  },
+  {
+   "loc": "hadith-3es/L17",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "hadith-3es/L18",
+   "term": "fa-huwa",
+   "ar": "فهو يحرم"
+  },
+  {
+   "loc": "hadith-3es/L20",
+   "term": "fa-awtar fīh",
+   "ar": "فيه"
+  },
+  {
+   "loc": "hadith-3es/L20",
+   "term": "taʾkhīr al-ḥalāq",
+   "ar": "تأخير"
+  },
+  {
+   "loc": "hadith-3es/L21",
+   "term": "al-qadr",
+   "ar": "الْقَدْرُ"
+  },
+  {
+   "loc": "hadith-3es/L21",
+   "term": "lam",
+   "ar": "لَمْ يُقْرَبْهَا"
+  },
+  {
+   "loc": "hadith-3es/L22",
+   "term": "ka-mā law anfarad bi-qatlih",
+   "ar": "كَمَا يَقُولُونَ"
+  },
+  {
+   "loc": "hadith-3es/L23",
+   "term": "innī qad kuntu tajaḥḥaztu li-l-ḥaǧǧ, fa-’tiriḍ lī",
+   "ar": "إِنِّي"
+  },
+  {
+   "loc": "hadith-3es/L23",
+   "term": "matā yaqṭaʾ at-talbiya",
+   "ar": "متى"
+  },
+  {
+   "loc": "hadith-3es/L23",
+   "term": "kāna yaṣnaʿ dhālik",
+   "ar": "كان"
+  },
+  {
+   "loc": "hadith-3es/L23",
+   "term": "fiqh",
+   "ar": "فِقْه"
+  },
+  {
+   "loc": "hadith-3es/L23",
+   "term": "li-barakati ramaḍān",
+   "ar": "رَمَضَان"
+  },
+  {
+   "loc": "hadith-3es/L24",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "hadith-3es/L25",
+   "term": "al-baqara",
+   "ar": "البَقَرَة"
+  },
+  {
+   "loc": "hadith-3es/L25",
+   "term": "l’imām",
+   "ar": "إِمَام"
+  },
+  {
+   "loc": "hadith-3es/L26",
+   "term": "aḥkām aḍ-ḍabīḥa",
+   "ar": "أحكام"
+  },
+  {
+   "loc": "hadith-3es/L27",
+   "term": "Mustadrak",
+   "ar": "المستدرك على الصحيحين"
+  },
+  {
+   "loc": "hadith-3es/L28",
+   "term": "ḥukm aʾkli kulli ḏī nābin mina as-sibāʿ",
+   "ar": "حكم"
+  },
+  {
+   "loc": "hadith-3es/L29",
+   "term": "fiqh",
+   "ar": "فِقْه"
+  },
+  {
+   "loc": "hadith-5ep/intro",
+   "term": "Le commentaire (sharḥ):",
+   "ar": "شَرْح"
+  },
+  {
+   "loc": "hadith-5ep/L1",
+   "term": "Iḥkām al-aḥkām fī l-ḥadīth",
+   "ar": "أحكام"
+  },
+  {
+   "loc": "hadith-5ep/L1",
+   "term": "al-Iqtirāḥ fī ʿulūm al-ḥadīth",
+   "ar": "اقتراح"
+  },
+  {
+   "loc": "hadith-5ep/L2",
+   "term": "ṭalaʿa ʾalaynā",
+   "ar": "طلع"
+  },
+  {
+   "loc": "hadith-5ep/L3",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "hadith-5ep/L3",
+   "term": "al-Baqara",
+   "ar": "البَقَرَة"
+  },
+  {
+   "loc": "hadith-5ep/L4",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "hadith-5ep/L4",
+   "term": "al-Baqara",
+   "ar": "البَقَرَة"
+  },
+  {
+   "loc": "hadith-5ep/L5",
+   "term": "al-Baqara",
+   "ar": "البَقَرَة"
+  },
+  {
+   "loc": "hadith-5ep/L7",
+   "term": "al-Bayyina",
+   "ar": "البَيِّنَة"
+  },
+  {
+   "loc": "hadith-5ep/L8",
+   "term": "al-’alīm al-ḫabīr",
+   "ar": "عليم"
+  },
+  {
+   "loc": "hadith-5ep/L9",
+   "term": "aṣl ṣaḥīḥ",
+   "ar": "الأصل"
+  },
+  {
+   "loc": "hadith-5ep/L9",
+   "term": "qāʿida ʿāmma",
+   "ar": "قاعدة"
+  },
+  {
+   "loc": "hadith-5ep/L9",
+   "term": "al-Bayyina",
+   "ar": "البَيِّنَة"
+  },
+  {
+   "loc": "hadith-5ep/L10",
+   "term": "al-Baqara",
+   "ar": "البَقَرَة"
+  },
+  {
+   "loc": "hadith-5ep/L11",
+   "term": "At-Tirmiḏī",
+   "ar": "الترمذي"
+  },
+  {
+   "loc": "hadith-5ep/L13",
+   "term": "al-Baqara",
+   "ar": "البَقَرَة"
+  },
+  {
+   "loc": "hadith-5ep/L15",
+   "term": "al-Baqara",
+   "ar": "البَقَرَة"
+  },
+  {
+   "loc": "hadith-5ep/L16",
+   "term": "al-ḥarām al-bayyin",
+   "ar": "حرام"
+  },
+  {
+   "loc": "hadith-5ep/L28",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "hadith-6ep/L6",
+   "term": "Wābiṣa b. Maʿbad",
+   "ar": "وَابِصَةَ"
+  },
+  {
+   "loc": "hadith-6ep/L10",
+   "term": "al-Baqara",
+   "ar": "البَقَرَة"
+  },
+  {
+   "loc": "hadith-6ep/L14",
+   "term": "Umm Salama",
+   "ar": "أم القرى"
+  },
+  {
+   "loc": "hadith-tanawi-1/intro",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "hadith-tanawi-1/L1",
+   "term": "bint",
+   "ar": "بِنْتُ مَخَاضٍ"
+  },
+  {
+   "loc": "hadith-tanawi-1/L2",
+   "term": "mukhfāq",
+   "ar": "مخافق",
+   "src": "html"
+  },
+  {
+   "loc": "hadith-tanawi-1/L4",
+   "term": "labisa ʿalā nafsihi labsan",
+   "ar": "على"
+  },
+  {
+   "loc": "hadith-tanawi-1/L5",
+   "term": "labisa ʿalā nafsihi labsan",
+   "ar": "على"
+  },
+  {
+   "loc": "hadith-tanawi-1/L5",
+   "term": "n’as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "hadith-tanawi-1/L6",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "hadith-tanawi-1/L6",
+   "term": "Umm",
+   "ar": "أم القرى"
+  },
+  {
+   "loc": "hadith-tanawi-1/L6",
+   "term": "mughliẓa",
+   "ar": "مغلظة",
+   "src": "html"
+  },
+  {
+   "loc": "hadith-tanawi-1/L7",
+   "term": "ṭalāq al-mumallaka",
+   "ar": "الطلاق"
+  },
+  {
+   "loc": "hadith-tanawi-1/L8",
+   "term": "fa-ālaitu",
+   "ar": "فآليت",
+   "src": "html"
+  },
+  {
+   "loc": "hadith-tanawi-1/L9",
+   "term": "ṭalāq al-mumallaka",
+   "ar": "الطلاق"
+  },
+  {
+   "loc": "hadith-tanawi-1/L11",
+   "term": "Az-Zurqānī",
+   "ar": "الزَّرْقَانِيّ"
+  },
+  {
+   "loc": "hadith-tanawi-1/L11",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "hadith-tanawi-1/L12",
+   "term": "ar-raghba fī al-ladhdha",
+   "ar": "فِي"
+  },
+  {
+   "loc": "hadith-tanawi-1/L13",
+   "term": "dhāt al-aqrāʾ",
+   "ar": "ذات"
+  },
+  {
+   "loc": "hadith-tanawi-1/L13",
+   "term": "hunna libās lakum wa-antum libās lahunna",
+   "ar": "اللباس"
+  },
+  {
+   "loc": "hadith-tanawi-1/L14",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "hadith-tanawi-1/L15",
+   "term": "Mudawwana",
+   "ar": "المدونة الكبرى"
+  },
+  {
+   "loc": "hadith-tanawi-1/L16",
+   "term": "ṭalāqa wāḥida",
+   "ar": "الطلاق"
+  },
+  {
+   "loc": "hadith-tanawi-1/L16",
+   "term": "waḍʾ al-ḥaml",
+   "ar": "وضع"
+  },
+  {
+   "loc": "hadith-tanawi-1/L16",
+   "term": "al-intiqāl min ḥāl ilā ḥāl",
+   "ar": "الانْتِقَال"
+  },
+  {
+   "loc": "hadith-tanawi-1/L16",
+   "term": "Mudawwana",
+   "ar": "المدونة الكبرى"
+  },
+  {
+   "loc": "hadith-tanawi-1/L16",
+   "term": "taghliẓ",
+   "ar": "تغليظا",
+   "src": "html"
+  },
+  {
+   "loc": "hadith-tanawi-1/L17",
+   "term": "ghayr maḥfūẓ",
+   "ar": "المحفوظ"
+  },
+  {
+   "loc": "hadith-tanawi-1/L17",
+   "term": "n’as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "hadith-tanawi-1/L18",
+   "term": "muḥayyira",
+   "ar": "المتحيرة",
+   "src": "html"
+  },
+  {
+   "loc": "hadith-tanawi-1/L18",
+   "term": "talfīq",
+   "ar": "التلفيق",
+   "src": "html"
+  },
+  {
+   "loc": "hadith-tanawi-1/L19",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "hadith-tanawi-1/L21",
+   "term": "waḍʾ al-ḥaml",
+   "ar": "وضع"
+  },
+  {
+   "loc": "hadith-tanawi-1/L21",
+   "term": "d’Umm",
+   "ar": "أم القرى"
+  },
+  {
+   "loc": "hadith-tanawi-1/L24",
+   "term": "mā yuḥram min ar-riḍāʾ",
+   "ar": "مَا"
+  },
+  {
+   "loc": "hadith-tanawi-1/L25",
+   "term": "mā yuḥram min ar-riḍāʾ",
+   "ar": "مَا"
+  },
+  {
+   "loc": "hadith-tanawi-1/L27",
+   "term": "al-fiṭra al-bashariyya",
+   "ar": "الْفِطْرِ"
+  },
+  {
+   "loc": "hadith-tanawi-2/L4",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "hadith-tanawi-2/L5",
+   "term": "kabīs",
+   "ar": "كَابِس"
+  },
+  {
+   "loc": "hadith-tanawi-2/L8",
+   "term": "ʿilla",
+   "ar": "على"
+  },
+  {
+   "loc": "hadith-tanawi-2/L10",
+   "term": "ʿAbdallāh",
+   "ar": "عَبْد الله"
+  },
+  {
+   "loc": "hadith-tanawi-2/L10",
+   "term": "Sunan",
+   "ar": "السنن الكبرى"
+  },
+  {
+   "loc": "hadith-tanawi-2/L15",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "hadith-tanawi-2/L18",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "hadith-tanawi-2/L19",
+   "term": "l’as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "hadith-tanawi-2/L21",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "hadith-tanawi-2/L23",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "hadith-tanawi-2/L24",
+   "term": "l’as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "hadith-tanawi-3/L1",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "hadith-tanawi-3/L4",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "hadith-tanawi-3/L9",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "hadith-tanawi-3/L19",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "hadith-tanawi-3/L19",
+   "term": "l’as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "hadith-tanawi-3/L25",
+   "term": "n’as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "mantiq-tanawi-1/L2",
+   "term": "Matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "mantiq-tanawi-1/L3",
+   "term": "Matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "mantiq-tanawi-1/L4",
+   "term": "Matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "mantiq-tanawi-1/L5",
+   "term": "Matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "mantiq-tanawi-1/L6",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "mantiq-tanawi-1/L8",
+   "term": "Matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "mantiq-tanawi-1/L9",
+   "term": "Matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "mantiq-tanawi-1/L10",
+   "term": "mudāf",
+   "ar": "مضاف"
+  },
+  {
+   "loc": "mantiq-tanawi-1/L11",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "mantiq-tanawi-1/L12",
+   "term": "Matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "mantiq-tanawi-1/L14",
+   "term": "Matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "mantiq-tanawi-1/L17",
+   "term": "al-matlūb",
+   "ar": "المطلوب"
+  },
+  {
+   "loc": "mantiq-tanawi-1/L18",
+   "term": "kulluhunnā",
+   "ar": "وكلهن",
+   "src": "html"
+  },
+  {
+   "loc": "mantiq-tanawi-1/L19",
+   "term": "al-Qarafī",
+   "ar": "القرافي",
+   "src": "html"
+  },
+  {
+   "loc": "mantiq-tanawi-1/L20",
+   "term": "baʿd",
+   "ar": "بعد"
+  },
+  {
+   "loc": "mantiq-tanawi-1/L24",
+   "term": "al-Qarafī",
+   "ar": "القرافي",
+   "src": "html"
+  },
+  {
+   "loc": "mantiq-tanawi-1/L25",
+   "term": "khabar",
+   "ar": "خبر الواحد"
+  },
+  {
+   "loc": "mantiq-tanawi-1/L26",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "mantiq-tanawi-1/L27",
+   "term": "Banṭiyyūs",
+   "ar": "بنطيوس",
+   "src": "html"
+  },
+  {
+   "loc": "qiraat-tanawi-1/L2",
+   "term": "fī",
+   "ar": "فِي"
+  },
+  {
+   "loc": "qiraat-tanawi-1/L3",
+   "term": "āl",
+   "ar": "آل"
+  },
+  {
+   "loc": "qiraat-tanawi-1/L6",
+   "term": "al-Qaʿqāʾ",
+   "ar": "القعقاع",
+   "src": "html"
+  },
+  {
+   "loc": "qiraat-tanawi-1/L9",
+   "term": "samā",
+   "ar": "السماء"
+  },
+  {
+   "loc": "qiraat-tanawi-1/L9",
+   "term": "ramz ḥarfī",
+   "ar": "حَرْفَيِ"
+  },
+  {
+   "loc": "qiraat-tanawi-1/L10",
+   "term": "naʿam ḍumma ḥarrik wa-ksiri ḍ-ḍamma athqalā",
+   "ar": "النعم"
+  },
+  {
+   "loc": "qiraat-tanawi-1/L10",
+   "term": "wa-ghayru ūlī bi-n-naṣbi ṣāḥibuhu kalā",
+   "ar": "أُولِي"
+  },
+  {
+   "loc": "qiraat-tanawi-1/L10",
+   "term": "muṭṭarid maʿkūs",
+   "ar": "الـمطرد"
+  },
+  {
+   "loc": "qiraat-tanawi-1/L11",
+   "term": "ṣuḥba, ṣiḥāb, ʿamma, samā, ḥaqq, nafar, ḥirmī, ḥiṣn",
+   "ar": "صحبة"
+  },
+  {
+   "loc": "qiraat-tanawi-1/L14",
+   "term": "mā",
+   "ar": "مَا"
+  },
+  {
+   "loc": "qiraat-tanawi-1/L14",
+   "term": "muẓallil",
+   "ar": "والمظل",
+   "src": "html"
+  },
+  {
+   "loc": "qiraat-tanawi-1/L16",
+   "term": "at-Tawba",
+   "ar": "التَّوْبَة"
+  },
+  {
+   "loc": "qiraat-tanawi-1/L17",
+   "term": "Fātiḥat al-Kitāb",
+   "ar": "الفاتحة"
+  },
+  {
+   "loc": "qiraat-tanawi-1/L18",
+   "term": "mutajānisayn",
+   "ar": "المتجانسين",
+   "src": "html"
+  },
+  {
+   "loc": "qiraat-tanawi-3/intro",
+   "term": "Sirāj al-qāriʾ al-mubtadī wa-tadhkār al-muqriʾ al-muntahī",
+   "ar": "سراج"
+  },
+  {
+   "loc": "qiraat-tanawi-3/L2",
+   "term": "mustaʿlā",
+   "ar": "مُسْتَعْلَى"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L1",
+   "term": "Bahjat an-naẓar wa-l-ʿiyān fī ḥall ʿUmdat al-Bayān",
+   "ar": "بَهْجَة النَّظَر وَالعِيَان"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L1",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L5",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L6",
+   "term": "hādhā l-qur’āna",
+   "ar": "هَذَا"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L6",
+   "term": "lawlā nuzzila hādhā l-qur’ānu",
+   "ar": "لَوْلَا"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L6",
+   "term": "kadhā muṭarrafun naḥwa naʿā",
+   "ar": "كَذَا"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L6",
+   "term": "illā raʾā min dhāka bi-l-yā maʿa min wa-mā",
+   "ar": "إلى"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L6",
+   "term": "mā",
+   "ar": "مَا"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L6",
+   "term": "ad-dars al-khāmis",
+   "ar": "الخَامِس"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L6",
+   "term": "maʿa ’āāmantum-’āālihatunā",
+   "ar": "مَعًا"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L6",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L7",
+   "term": "thumma idbar",
+   "ar": "ثم شرَّدَ وقرَّ"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L7",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L8",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L11",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L12",
+   "term": "lā",
+   "ar": "لَا"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L13",
+   "term": "qul",
+   "ar": "قُلْ نَعَـمْ"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L14",
+   "term": "muḥtaraẓāt",
+   "ar": "محترزات"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L14",
+   "term": "lā",
+   "ar": "لَا"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L14",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L14",
+   "term": "fa-huwa",
+   "ar": "فهو يحرم"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L17",
+   "term": "At-Taḥlīl",
+   "ar": "الْتَحْلِيل"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L17",
+   "term": "At-Taqwīm",
+   "ar": "التَّقْوِيم"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L18",
+   "term": "At-Taḥlīl",
+   "ar": "الْتَحْلِيل"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L18",
+   "term": "At-Taqwīm",
+   "ar": "التَّقْوِيم"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L19",
+   "term": "mā hādhā siḥrun muftarā",
+   "ar": "مَا"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L19",
+   "term": "at-Taḥlīl",
+   "ar": "الْتَحْلِيل"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L19",
+   "term": "at-Taqwīm",
+   "ar": "التَّقْوِيم"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L20",
+   "term": "wa-qul rabbi aʿūdhu bika min hamazāti ch-chayāṭīn",
+   "ar": "أَعُوذُ"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L20",
+   "term": "dhālika jazāʾu ẓ-ẓālimīn",
+   "ar": "ذالــكــا"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L20",
+   "term": "famā jazāʾuhū ʾin kuntum kādhibīn",
+   "ar": "فما"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L20",
+   "term": "mā jazāʾu man ʿarāda bi-’ahlika sūʾan",
+   "ar": "مَا"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L20",
+   "term": "innamā jazāʾu llādhīna yuḥāribūna llāha wa-rasūlahū",
+   "ar": "إنما"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L20",
+   "term": "Kachf al-ʿamā wa-r-rayn ʿan nāẓiray muṣḥaf dhī n-nūrayn",
+   "ar": "كَشْفُ الْغَمَامِ"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L20",
+   "term": "at-Taḥlīl",
+   "ar": "الْتَحْلِيل"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L20",
+   "term": "at-Taqwīm",
+   "ar": "التَّقْوِيم"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L21",
+   "term": "fa-man",
+   "ar": "فَمَنْ شَاءَ"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L23",
+   "term": "muṭarrafa",
+   "ar": "الْمُطَرَّفِ"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L25",
+   "term": "qul",
+   "ar": "قُلْ نَعَـمْ"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L28",
+   "term": "Durar al-lāmiʿ",
+   "ar": "الدُّرَر اللَّوَامِع"
+  },
+  {
+   "loc": "rasm-wa-dabt-4ep/L28",
+   "term": "Aqīla",
+   "ar": "وقيل",
+   "src": "html"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/intro",
+   "term": "ʿUmdat al-bayān fī ḥukm al-marsūm min al-Qurʾān",
+   "ar": "عمدة البيان"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L1",
+   "term": "lā tantajū",
+   "ar": "لَا"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L2",
+   "term": "al-Kahf",
+   "ar": "الكَهْف"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L3",
+   "term": "lā tantajū",
+   "ar": "لَا"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L4",
+   "term": "al-Kahf",
+   "ar": "الكَهْف"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L7",
+   "term": "maʿ ḥanf hāwiyahi",
+   "ar": "مَعْ حَذْفِ جَاءَنَا"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L7",
+   "term": "al-Baqara",
+   "ar": "البَقَرَة"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L9",
+   "term": "al-Baqara",
+   "ar": "البَقَرَة"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L12",
+   "term": "āl ’Imrān",
+   "ar": "آل"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L13",
+   "term": "kamā salaf",
+   "ar": "كما"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L13",
+   "term": "ǧamʿ salīm",
+   "ar": "جمع"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L16",
+   "term": "kayfa šakarūn",
+   "ar": "كَيْفَ أَتَى"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L16",
+   "term": "muṭlaq šuhdīn",
+   "ar": "مطلق"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L16",
+   "term": "āl ’Imrān",
+   "ar": "آل"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L17",
+   "term": "al-’Ankabūt",
+   "ar": "العنكبوت"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L17",
+   "term": "ʾinnī muhāǧirun ʾilā rabbī",
+   "ar": "إِنِّي"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L17",
+   "term": "āl ’Imrān",
+   "ar": "آل"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L17",
+   "term": "al-Qamar",
+   "ar": "القَمَر"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L18",
+   "term": "al-Qamar",
+   "ar": "القَمَر"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L19",
+   "term": "at-Tawba",
+   "ar": "التَّوْبَة"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L19",
+   "term": "lā faṣṣ",
+   "ar": "لَا"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L20",
+   "term": "al-Mutaffifīn",
+   "ar": "الْمُطَفِّفِينَ"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L21",
+   "term": "al-ḥākim al-muṭlaq",
+   "ar": "الحاكم"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L22",
+   "term": "lā taqṣuṣ ruʾyāk",
+   "ar": "لَا"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L23",
+   "term": "ṣād, ṣ",
+   "ar": "الصاد"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L24",
+   "term": "al-Baqara",
+   "ar": "البَقَرَة"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L25",
+   "term": "al-Kahf",
+   "ar": "الكَهْف"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L25",
+   "term": "al-Qamar",
+   "ar": "القَمَر"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L25",
+   "term": "ʾilā d-dāʿī",
+   "ar": "إلى"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L25",
+   "term": "at-Tawba",
+   "ar": "التَّوْبَة"
+  },
+  {
+   "loc": "rasm-wa-dabt-5ep/L27",
+   "term": "ḥattā ta-šhadūn",
+   "ar": "حتى"
+  },
+  {
+   "loc": "rasm-wa-dabt-6ep/intro",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "rasm-wa-dabt-6ep/L20",
+   "term": "mā",
+   "ar": "مَا"
+  },
+  {
+   "loc": "sira-1es/L10",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "sira-1es/L15",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "sira-1es/L16",
+   "term": "Umm",
+   "ar": "أم القرى"
+  },
+  {
+   "loc": "sira-1es/L20",
+   "term": "fī",
+   "ar": "فِي"
+  },
+  {
+   "loc": "sira-1es/L23",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "sira-2es/L1",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "sira-2es/L10",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "sira-2es/L10",
+   "term": "ʿarīsh",
+   "ar": "العريش",
+   "src": "html"
+  },
+  {
+   "loc": "sira-2es/L23",
+   "term": "Fuṣṣilat",
+   "ar": "فُصِّلَت"
+  },
+  {
+   "loc": "sira-2es/L27",
+   "term": "Yālīl",
+   "ar": "ياليل",
+   "src": "html"
+  },
+  {
+   "loc": "sira-3es/intro",
+   "term": "Umm",
+   "ar": "أم القرى"
+  },
+  {
+   "loc": "sira-3es/L17",
+   "term": "Bukhārī",
+   "ar": "الْبُخَارِيّ"
+  },
+  {
+   "loc": "sira-3es/L21",
+   "term": "Bukhārī",
+   "ar": "الْبُخَارِيّ"
+  },
+  {
+   "loc": "tafsir-1ep/L1",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tafsir-1ep/L8",
+   "term": "n’as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tafsir-1ep/L18",
+   "term": "Lam",
+   "ar": "لَمْ يُقْرَبْهَا"
+  },
+  {
+   "loc": "tafsir-1ep/L21",
+   "term": "mā al-qāriʾa",
+   "ar": "مَا"
+  },
+  {
+   "loc": "tafsir-1ep/L22",
+   "term": "ṣabr",
+   "ar": "الصبر"
+  },
+  {
+   "loc": "tafsir-1ep/L24",
+   "term": "yadu’u al-yatīm",
+   "ar": "اليتيم"
+  },
+  {
+   "loc": "tafsir-1ep/L25",
+   "term": "māʾūn",
+   "ar": "الماعون"
+  },
+  {
+   "loc": "tafsir-1es/L4",
+   "term": "n’as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tafsir-1es/L5",
+   "term": "n’as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tafsir-1es/L10",
+   "term": "yawm",
+   "ar": "في يوم"
+  },
+  {
+   "loc": "tafsir-1es/L12",
+   "term": "bal",
+   "ar": "بَلْ رَانَ"
+  },
+  {
+   "loc": "tafsir-1es/L19",
+   "term": "Umm",
+   "ar": "أم القرى"
+  },
+  {
+   "loc": "tafsir-1es/L26",
+   "term": "Bi-l-ḥaqq",
+   "ar": "بالحق"
+  },
+  {
+   "loc": "tafsir-1es/L28",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tafsir-1es/L29",
+   "term": "n’as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tafsir-2es/L1",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tafsir-2es/L2",
+   "term": "mā",
+   "ar": "مَا"
+  },
+  {
+   "loc": "tafsir-2es/L7",
+   "term": "lā",
+   "ar": "لَا"
+  },
+  {
+   "loc": "tafsir-2es/L8",
+   "term": "mā",
+   "ar": "مَا"
+  },
+  {
+   "loc": "tafsir-2es/L9",
+   "term": "An-Nasafī",
+   "ar": "النسفي"
+  },
+  {
+   "loc": "tafsir-2es/L9",
+   "term": "mā",
+   "ar": "مَا"
+  },
+  {
+   "loc": "tafsir-2es/L12",
+   "term": "istitrād",
+   "ar": "اسْتِتْرَاد"
+  },
+  {
+   "loc": "tafsir-2es/L13",
+   "term": "wiẓr",
+   "ar": "وِزْرٌ"
+  },
+  {
+   "loc": "tafsir-2es/L14",
+   "term": "lā",
+   "ar": "لَا"
+  },
+  {
+   "loc": "tafsir-2es/L14",
+   "term": "n’as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tafsir-2es/L16",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tafsir-2es/L18",
+   "term": "Ṣaḥīḥ de Muslim",
+   "ar": "صحيح"
+  },
+  {
+   "loc": "tafsir-2es/L23",
+   "term": "mā",
+   "ar": "مَا"
+  },
+  {
+   "loc": "tafsir-2es/L27",
+   "term": "lā",
+   "ar": "لَا"
+  },
+  {
+   "loc": "tafsir-2es/L27",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tafsir-2es/L28",
+   "term": "raḥbāniyya",
+   "ar": "رَهْبَانِيَّةً"
+  },
+  {
+   "loc": "tafsir-2es/L30",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tafsir-3es/L3",
+   "term": "sunan",
+   "ar": "السنن الكبرى"
+  },
+  {
+   "loc": "tafsir-3es/L7",
+   "term": "ḥartha l-ākhirah",
+   "ar": "الْحَرْثِ"
+  },
+  {
+   "loc": "tafsir-3es/L8",
+   "term": "dāḥiḍah",
+   "ar": "دَاحِضَة"
+  },
+  {
+   "loc": "tafsir-3es/L8",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tafsir-3es/L9",
+   "term": "al-Baḥr al-Madīd fī tafsīr al-Qurʾān al-Majīd",
+   "ar": "البحر"
+  },
+  {
+   "loc": "tafsir-3es/L9",
+   "term": "dāḥiḍah",
+   "ar": "دَاحِضَة"
+  },
+  {
+   "loc": "tafsir-3es/L9",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tafsir-3es/L17",
+   "term": "al-Baḥr al-Madīd fī tafsīr al-Qurʾān al-Majīd",
+   "ar": "البحر"
+  },
+  {
+   "loc": "tafsir-3es/L17",
+   "term": "dāḥiḍah",
+   "ar": "دَاحِضَة"
+  },
+  {
+   "loc": "tafsir-3es/L17",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tafsir-3es/L18",
+   "term": "dāḥiḍah",
+   "ar": "دَاحِضَة"
+  },
+  {
+   "loc": "tafsir-3es/L18",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tafsir-3es/L19",
+   "term": "ḥartha l-ākhirah",
+   "ar": "الْحَرْثِ"
+  },
+  {
+   "loc": "tafsir-3es/L20",
+   "term": "āl",
+   "ar": "آل"
+  },
+  {
+   "loc": "tafsir-3es/L26",
+   "term": "Lā maradda lahu",
+   "ar": "لَا"
+  },
+  {
+   "loc": "tafsir-3es/L27",
+   "term": "fiqh",
+   "ar": "فِقْه"
+  },
+  {
+   "loc": "tafsir-3es/L29",
+   "term": "n’as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tafsir-3es/L31",
+   "term": "Wa-ʿtamirū",
+   "ar": "وائتمروا"
+  },
+  {
+   "loc": "tafsir-3es/L33",
+   "term": "qad",
+   "ar": "قد أفلح"
+  },
+  {
+   "loc": "tafsir-3es/L36",
+   "term": "Baʿḍ azwājihi",
+   "ar": "بعض"
+  },
+  {
+   "loc": "tafsir-3es/L36",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tafsir-5ep/L14",
+   "term": "mā",
+   "ar": "مَا"
+  },
+  {
+   "loc": "tafsir-5ep/L18",
+   "term": "mā",
+   "ar": "مَا"
+  },
+  {
+   "loc": "tafsir-5ep/L22",
+   "term": "Al-nāziʾāt",
+   "ar": "النازعات"
+  },
+  {
+   "loc": "tafsir-5ep/L24",
+   "term": "qad",
+   "ar": "قد أفلح"
+  },
+  {
+   "loc": "tafsir-5ep/L31",
+   "term": "lā",
+   "ar": "لَا"
+  },
+  {
+   "loc": "tafsir-5ep/L34",
+   "term": "mā",
+   "ar": "مَا"
+  },
+  {
+   "loc": "tafsir-5ep/L39",
+   "term": "lā",
+   "ar": "لَا"
+  },
+  {
+   "loc": "tafsir-5ep/L41",
+   "term": "n’as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tafsir-5ep/L43",
+   "term": "Ach-Chāṭibī",
+   "ar": "الشاطبي"
+  },
+  {
+   "loc": "tafsir-5ep/L45",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tafsir-5ep/L47",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tafsir-5ep/L50",
+   "term": "At-Ṭabarī",
+   "ar": "الطبري"
+  },
+  {
+   "loc": "tafsir-5ep/L50",
+   "term": "Az-Zajjāj",
+   "ar": "الزجاج"
+  },
+  {
+   "loc": "tafsir-5ep/L51",
+   "term": "d’al-Wāqi’a",
+   "ar": "الواقع"
+  },
+  {
+   "loc": "tafsir-5ep/L53",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tafsir-5ep/L54",
+   "term": "l’as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tafsir-5ep/L61",
+   "term": "al-Kahf",
+   "ar": "الكَهْف"
+  },
+  {
+   "loc": "tafsir-5ep/L63",
+   "term": "Ṭā-hā",
+   "ar": "طه"
+  },
+  {
+   "loc": "tafsir-5ep/L63",
+   "term": "Az-Zajjāj",
+   "ar": "الزجاج"
+  },
+  {
+   "loc": "tafsir-5ep/L68",
+   "term": "lā",
+   "ar": "لَا"
+  },
+  {
+   "loc": "tafsir-5ep/L69",
+   "term": "Lā",
+   "ar": "لَا"
+  },
+  {
+   "loc": "tafsir-5ep/L69",
+   "term": "mā",
+   "ar": "مَا"
+  },
+  {
+   "loc": "tafsir-5ep/L69",
+   "term": "Wa-man",
+   "ar": "ومن فيهن"
+  },
+  {
+   "loc": "tafsir-5ep/L70",
+   "term": "Ṭā-hā",
+   "ar": "طه"
+  },
+  {
+   "loc": "tafsir-5ep/L70",
+   "term": "Khuzāʾa",
+   "ar": "خزاعة"
+  },
+  {
+   "loc": "tafsir-5ep/L80",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tafsir-5ep/L81",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tafsir-5ep/L82",
+   "term": "n’as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tafsir-5ep/L91",
+   "term": "mā",
+   "ar": "مَا"
+  },
+  {
+   "loc": "tafsir-5ep/L92",
+   "term": "An-Nasafī",
+   "ar": "النسفي"
+  },
+  {
+   "loc": "tafsir-5ep/L92",
+   "term": "mā",
+   "ar": "مَا"
+  },
+  {
+   "loc": "tafsir-5ep/L95",
+   "term": "istitrād",
+   "ar": "اسْتِتْرَاد"
+  },
+  {
+   "loc": "tafsir-5ep/L96",
+   "term": "wiẓr",
+   "ar": "وِزْرٌ"
+  },
+  {
+   "loc": "tafsir-5ep/L97",
+   "term": "lā",
+   "ar": "لَا"
+  },
+  {
+   "loc": "tafsir-5ep/L97",
+   "term": "n’as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tafsir-5ep/L99",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tafsir-5ep/L101",
+   "term": "Ṣaḥīḥ de Muslim",
+   "ar": "صحيح"
+  },
+  {
+   "loc": "tafsir-5ep/L106",
+   "term": "mā",
+   "ar": "مَا"
+  },
+  {
+   "loc": "tafsir-5ep/L110",
+   "term": "lā",
+   "ar": "لَا"
+  },
+  {
+   "loc": "tafsir-5ep/L110",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tafsir-5ep/L111",
+   "term": "raḥbāniyya",
+   "ar": "رَهْبَانِيَّةً"
+  },
+  {
+   "loc": "tafsir-5ep/L113",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tafsir-6ep/L2",
+   "term": "raṣadan",
+   "ar": "رَصَدًا"
+  },
+  {
+   "loc": "tafsir-6ep/L3",
+   "term": "Fuṣṣilat",
+   "ar": "فُصِّلَت"
+  },
+  {
+   "loc": "tafsir-6ep/L4",
+   "term": "raṣadan",
+   "ar": "رَصَدًا"
+  },
+  {
+   "loc": "tafsir-6ep/L5",
+   "term": "raṣadan",
+   "ar": "رَصَدًا"
+  },
+  {
+   "loc": "tafsir-6ep/L6",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tafsir-6ep/L8",
+   "term": "yā",
+   "ar": "يَا بِلاَ يَا"
+  },
+  {
+   "loc": "tafsir-6ep/L8",
+   "term": "lā",
+   "ar": "لَا"
+  },
+  {
+   "loc": "tafsir-6ep/L10",
+   "term": "thumma",
+   "ar": "ثم شرَّدَ وقرَّ"
+  },
+  {
+   "loc": "tafsir-6ep/L10",
+   "term": "kayfa",
+   "ar": "كَيْفَ أَتَى"
+  },
+  {
+   "loc": "tafsir-6ep/L11",
+   "term": "n’as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tafsir-6ep/L14",
+   "term": "mā",
+   "ar": "مَا"
+  },
+  {
+   "loc": "tafsir-6ep/L15",
+   "term": "lā",
+   "ar": "لَا"
+  },
+  {
+   "loc": "tafsir-6ep/L25",
+   "term": "an-Nabaʾ",
+   "ar": "النبأ"
+  },
+  {
+   "loc": "tafsir-6ep/L28",
+   "term": "ar-Raʾd",
+   "ar": "الرعد"
+  },
+  {
+   "loc": "tafsir-tanawi-1/L3",
+   "term": "ṭarīq qaṣd",
+   "ar": "طريق"
+  },
+  {
+   "loc": "tafsir-tanawi-1/L3",
+   "term": "al-difʾ",
+   "ar": "الدفء",
+   "src": "html"
+  },
+  {
+   "loc": "tafsir-tanawi-1/L5",
+   "term": "lam",
+   "ar": "لَمْ يُقْرَبْهَا"
+  },
+  {
+   "loc": "tafsir-tanawi-1/L6",
+   "term": "fī",
+   "ar": "فِي"
+  },
+  {
+   "loc": "tafsir-tanawi-1/L8",
+   "term": "fī",
+   "ar": "فِي"
+  },
+  {
+   "loc": "tafsir-tanawi-1/L9",
+   "term": "fī",
+   "ar": "فِي"
+  },
+  {
+   "loc": "tafsir-tanawi-1/L12",
+   "term": "fī taqallubihim",
+   "ar": "فِي"
+  },
+  {
+   "loc": "tafsir-tanawi-1/L12",
+   "term": "ʿalā takhawwuf",
+   "ar": "على"
+  },
+  {
+   "loc": "tafsir-tanawi-1/L12",
+   "term": "Qārūn",
+   "ar": "بقارون",
+   "src": "html"
+  },
+  {
+   "loc": "tafsir-tanawi-1/L12",
+   "term": "aaḍ-Ḍaḥḥāk",
+   "ar": "الضحاك",
+   "src": "html"
+  },
+  {
+   "loc": "tafsir-tanawi-1/L14",
+   "term": "Wa-awbārahā",
+   "ar": "وأوبارها",
+   "src": "html"
+  },
+  {
+   "loc": "tafsir-tanawi-1/L15",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tafsir-tanawi-1/L16",
+   "term": "farrāṭ",
+   "ar": "والفارط",
+   "src": "html"
+  },
+  {
+   "loc": "tafsir-tanawi-1/L18",
+   "term": "jibāḥ",
+   "ar": "الأجباح",
+   "src": "html"
+  },
+  {
+   "loc": "tafsir-tanawi-1/L18",
+   "term": "jabaḥ",
+   "ar": "الأجباح",
+   "src": "html"
+  },
+  {
+   "loc": "tafsir-tanawi-1/L20",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tafsir-tanawi-1/L21",
+   "term": "bi-l-iḥsān",
+   "ar": "بالحسنى",
+   "src": "html"
+  },
+  {
+   "loc": "tafsir-tanawi-1/L22",
+   "term": "yā",
+   "ar": "يَا بِلاَ يَا"
+  },
+  {
+   "loc": "tafsir-tanawi-1/L24",
+   "term": "AN-NAQQĀCh",
+   "ar": "نقاش"
+  },
+  {
+   "loc": "tafsir-tanawi-1/L24",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tafsir-tanawi-1/L25",
+   "term": "innamā yaftarī l-kad̲h̲ba",
+   "ar": "إنما"
+  },
+  {
+   "loc": "tafsir-tanawi-1/L27",
+   "term": "wa-mā uhilla li-ghayri llāhi bihi",
+   "ar": "وما"
+  },
+  {
+   "loc": "tafsir-tanawi-1/L27",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tafsir-tanawi-1/L30",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tafsir-tanawi-2/L3",
+   "term": "mafHūm al-khiṭāb",
+   "ar": "مفهوم"
+  },
+  {
+   "loc": "tafsir-tanawi-2/L4",
+   "term": "ḥattā yablugha ashuddahu",
+   "ar": "حتى"
+  },
+  {
+   "loc": "tafsir-tanawi-2/L4",
+   "term": "kullu ulāʿika",
+   "ar": "أُولَئِك"
+  },
+  {
+   "loc": "tafsir-tanawi-2/L4",
+   "term": "n’as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tafsir-tanawi-2/L4",
+   "term": "an-Naḍḍār",
+   "ar": "النضر",
+   "src": "html"
+  },
+  {
+   "loc": "tafsir-tanawi-2/L5",
+   "term": "n’as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tafsir-tanawi-2/L6",
+   "term": "fī",
+   "ar": "فِي"
+  },
+  {
+   "loc": "tafsir-tanawi-2/L6",
+   "term": "qul",
+   "ar": "قُلْ نَعَـمْ"
+  },
+  {
+   "loc": "tafsir-tanawi-2/L6",
+   "term": "farḍ al-muḥāl",
+   "ar": "فَرْض"
+  },
+  {
+   "loc": "tafsir-tanawi-2/L6",
+   "term": "maʿnā majāzī",
+   "ar": "معنى"
+  },
+  {
+   "loc": "tafsir-tanawi-2/L7",
+   "term": "wa-idhā qaraʿta l-Qurʾān",
+   "ar": "وذا"
+  },
+  {
+   "loc": "tafsir-tanawi-2/L7",
+   "term": "maṣdar mawʿūl",
+   "ar": "مصدر"
+  },
+  {
+   "loc": "tafsir-tanawi-2/L7",
+   "term": "fa-lā yastaṭīʿūna sabīlā",
+   "ar": "فلا"
+  },
+  {
+   "loc": "tafsir-tanawi-2/L8",
+   "term": "inna l-shayṭāna yanzaghu baynahum",
+   "ar": "الشيطان"
+  },
+  {
+   "loc": "tafsir-tanawi-2/L8",
+   "term": "wa-mā arsalnāka ʾalayhim wakīlā",
+   "ar": "وما"
+  },
+  {
+   "loc": "tafsir-tanawi-2/L8",
+   "term": "wa-la-qad faḍḍalnā baʿḍa l-nabiyyīna ʿalā baʿḍ",
+   "ar": "ولقد صرفنا"
+  },
+  {
+   "loc": "tafsir-tanawi-2/L8",
+   "term": "al-ʿaql wa-sinādat al-naẓar",
+   "ar": "العقل"
+  },
+  {
+   "loc": "tafsir-tanawi-2/L10",
+   "term": "idh",
+   "ar": "إِذ ظَّلَمُواْ"
+  },
+  {
+   "loc": "tafsir-tanawi-2/L10",
+   "term": "illā Iblīs",
+   "ar": "إلى"
+  },
+  {
+   "loc": "tafsir-tanawi-2/L10",
+   "term": "istithnāʾ muqaṭṭaʿ",
+   "ar": "الاستثناء"
+  },
+  {
+   "loc": "tafsir-tanawi-2/L10",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tafsir-tanawi-2/L11",
+   "term": "tuzjā",
+   "ar": "تزجى",
+   "src": "html"
+  },
+  {
+   "loc": "tafsir-tanawi-2/L12",
+   "term": "thawb karīm",
+   "ar": "الكريم"
+  },
+  {
+   "loc": "tafsir-tanawi-2/L12",
+   "term": "wa-man kāna fī hādhihī aʿmā",
+   "ar": "ومن فيهن"
+  },
+  {
+   "loc": "tafsir-tanawi-2/L13",
+   "term": "ḍiʿfa l-ḥayāti wa-ḍiʿfa l-mamāt",
+   "ar": "ضعف"
+  },
+  {
+   "loc": "tafsir-tanawi-2/L13",
+   "term": "hamma",
+   "ar": "هَمَّ"
+  },
+  {
+   "loc": "tafsir-tanawi-2/L14",
+   "term": "dulūk al-shams",
+   "ar": "الدلوك"
+  },
+  {
+   "loc": "tafsir-tanawi-2/L14",
+   "term": "li-dulūki l-shams",
+   "ar": "لِدُلُوكِ"
+  },
+  {
+   "loc": "tafsir-tanawi-2/L14",
+   "term": "wa-qurʾāna l-fajr",
+   "ar": "والقرآن"
+  },
+  {
+   "loc": "tafsir-tanawi-2/L15",
+   "term": "naʿā bi-jānibihi",
+   "ar": "نعى"
+  },
+  {
+   "loc": "tafsir-tanawi-2/L17",
+   "term": "al-arḍi",
+   "ar": "الأرض"
+  },
+  {
+   "loc": "tafsir-tanawi-2/L17",
+   "term": "qabīlā",
+   "ar": "قَبِيلًا"
+  },
+  {
+   "loc": "tafsir-tanawi-2/L17",
+   "term": "ruqyā",
+   "ar": "رُقْيَة"
+  },
+  {
+   "loc": "tafsir-tanawi-2/L17",
+   "term": "fī l-samāʾi",
+   "ar": "فِي"
+  },
+  {
+   "loc": "tafsir-tanawi-2/L17",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tafsir-tanawi-2/L18",
+   "term": "fa-abā",
+   "ar": "فَبَا"
+  },
+  {
+   "loc": "tafsir-tanawi-2/L18",
+   "term": "al-infāq",
+   "ar": "الإنفاق"
+  },
+  {
+   "loc": "tafsir-tanawi-3/intro",
+   "term": "iʿjāz bayānī",
+   "ar": "إعجاز القرآن"
+  },
+  {
+   "loc": "tafsir-tanawi-3/L1",
+   "term": "al-Kahf",
+   "ar": "الكَهْف"
+  },
+  {
+   "loc": "tafsir-tanawi-3/L2",
+   "term": "al-Kahf",
+   "ar": "الكَهْف"
+  },
+  {
+   "loc": "tafsir-tanawi-3/L3",
+   "term": "al-Kahf",
+   "ar": "الكَهْف"
+  },
+  {
+   "loc": "tafsir-tanawi-3/L4",
+   "term": "al-Kahf",
+   "ar": "الكَهْف"
+  },
+  {
+   "loc": "tafsir-tanawi-3/L5",
+   "term": "al-Kahf",
+   "ar": "الكَهْف"
+  },
+  {
+   "loc": "tafsir-tanawi-3/L6",
+   "term": "al-Kahf",
+   "ar": "الكَهْف"
+  },
+  {
+   "loc": "tafsir-tanawi-3/L7",
+   "term": "al-Kahf",
+   "ar": "الكَهْف"
+  },
+  {
+   "loc": "tafsir-tanawi-3/L7",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tafsir-tanawi-3/L8",
+   "term": "al-Kahf",
+   "ar": "الكَهْف"
+  },
+  {
+   "loc": "tafsir-tanawi-3/L8",
+   "term": "n’as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tafsir-tanawi-3/L9",
+   "term": "al-Kahf",
+   "ar": "الكَهْف"
+  },
+  {
+   "loc": "tafsir-tanawi-3/L10",
+   "term": "al-Kahf",
+   "ar": "الكَهْف"
+  },
+  {
+   "loc": "tafsir-tanawi-3/L11",
+   "term": "al-Kahf",
+   "ar": "الكَهْف"
+  },
+  {
+   "loc": "tafsir-tanawi-3/L12",
+   "term": "al-Kahf",
+   "ar": "الكَهْف"
+  },
+  {
+   "loc": "tafsir-tanawi-3/L13",
+   "term": "al-Kahf",
+   "ar": "الكَهْف"
+  },
+  {
+   "loc": "tafsir-tanawi-3/L14",
+   "term": "al-Kahf",
+   "ar": "الكَهْف"
+  },
+  {
+   "loc": "tafsir-tanawi-3/L15",
+   "term": "al-Kahf",
+   "ar": "الكَهْف"
+  },
+  {
+   "loc": "tafsir-tanawi-3/L15",
+   "term": "al-Baqara",
+   "ar": "البَقَرَة"
+  },
+  {
+   "loc": "tafsir-tanawi-3/L16",
+   "term": "al-Kahf",
+   "ar": "الكَهْف"
+  },
+  {
+   "loc": "tafsir-tanawi-3/L17",
+   "term": "al-Kahf",
+   "ar": "الكَهْف"
+  },
+  {
+   "loc": "tafsir-tanawi-3/L18",
+   "term": "al-Kahf",
+   "ar": "الكَهْف"
+  },
+  {
+   "loc": "tafsir-tanawi-3/L19",
+   "term": "al-Kahf",
+   "ar": "الكَهْف"
+  },
+  {
+   "loc": "tafsir-tanawi-3/L19",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tafsir-tanawi-3/L20",
+   "term": "al-Kahf",
+   "ar": "الكَهْف"
+  },
+  {
+   "loc": "tafsir-tanawi-3/L20",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tafsir-tanawi-3/L21",
+   "term": "al-Kahf",
+   "ar": "الكَهْف"
+  },
+  {
+   "loc": "tafsir-tanawi-3/L21",
+   "term": "n’as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tafsir-tanawi-3/L22",
+   "term": "al-Kahf",
+   "ar": "الكَهْف"
+  },
+  {
+   "loc": "tafsir-tanawi-3/L22",
+   "term": "Umm",
+   "ar": "أم القرى"
+  },
+  {
+   "loc": "tafsir-tanawi-3/L23",
+   "term": "al-Kahf",
+   "ar": "الكَهْف"
+  },
+  {
+   "loc": "tafsir-tanawi-3/L24",
+   "term": "al-Kahf",
+   "ar": "الكَهْف"
+  },
+  {
+   "loc": "tafsir-tanawi-3/L24",
+   "term": "l’as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tafsir-tanawi-3/L25",
+   "term": "al-Kahf",
+   "ar": "الكَهْف"
+  },
+  {
+   "loc": "tafsir-tanawi-3/L26",
+   "term": "al-Kahf",
+   "ar": "الكَهْف"
+  },
+  {
+   "loc": "tafsir-tanawi-3/L27",
+   "term": "al-Kahf",
+   "ar": "الكَهْف"
+  },
+  {
+   "loc": "tafsir-tanawi-3/L27",
+   "term": "n’as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tafsir-tanawi-3/L29",
+   "term": "Dīwān al-imām al-Shāfiʿī",
+   "ar": "ديوان"
+  },
+  {
+   "loc": "tajwid-2es/L1",
+   "term": "L’atténuation (tashīl)",
+   "ar": "التَّسْهِيل"
+  },
+  {
+   "loc": "tajwid-2es/L2",
+   "term": "La seconde des deux hamzas (ukhrā l-hamzatayn)",
+   "ar": "أخرى"
+  },
+  {
+   "loc": "tajwid-2es/L8",
+   "term": "shuhadāʾa ʾidh",
+   "ar": "الشهداء"
+  },
+  {
+   "loc": "tajwid-2es/L9",
+   "term": "khabar",
+   "ar": "خبر الواحد"
+  },
+  {
+   "loc": "tajwid-2es/L10",
+   "term": "lafẓ al-istifhām",
+   "ar": "لفظ"
+  },
+  {
+   "loc": "tajwid-2es/L10",
+   "term": "a-ʾinnakum li-taʾtūna l-fāḥishata",
+   "ar": "أنكم"
+  },
+  {
+   "loc": "tajwid-2es/L10",
+   "term": "ṣāliḥ muṣliḥ",
+   "ar": "صَالِح"
+  },
+  {
+   "loc": "tajwid-2es/L11",
+   "term": "mathn ad-Durar al-lawāmiʿ",
+   "ar": "الدرر اللوامع"
+  },
+  {
+   "loc": "tajwid-2es/L12",
+   "term": "Valide est la transcription (ṣaḥīḥ an-naql)",
+   "ar": "صحيح"
+  },
+  {
+   "loc": "tajwid-2es/L14",
+   "term": "qālat ʾulāhum",
+   "ar": "قالت"
+  },
+  {
+   "loc": "tajwid-2es/L15",
+   "term": "musḥaf",
+   "ar": "مُصْحَف"
+  },
+  {
+   "loc": "tajwid-2es/L15",
+   "term": "Inbāʾ ar-ruwāt",
+   "ar": "أنباء"
+  },
+  {
+   "loc": "tajwid-2es/L15",
+   "term": "Duwal al-Islām",
+   "ar": "الإسلام"
+  },
+  {
+   "loc": "tajwid-2es/L16",
+   "term": "Durar",
+   "ar": "الدُّرَر اللَّوَامِع"
+  },
+  {
+   "loc": "tajwid-2es/L16",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tajwid-2es/L17",
+   "term": "idh kānū, idh qāla, idh nādā",
+   "ar": "إِذ ظَّلَمُواْ"
+  },
+  {
+   "loc": "tajwid-2es/L19",
+   "term": "ḥurrimat ẓuhūruhā",
+   "ar": "حرمة"
+  },
+  {
+   "loc": "tajwid-2es/L19",
+   "term": "illā mā ḥamalat ẓuhūruhumā",
+   "ar": "إلى"
+  },
+  {
+   "loc": "tajwid-2es/L19",
+   "term": "kānat ẓālima",
+   "ar": "كانت"
+  },
+  {
+   "loc": "tajwid-2es/L21",
+   "term": "b. L’identité (at-tamāthul).",
+   "ar": "التماثل"
+  },
+  {
+   "loc": "tajwid-2es/L21",
+   "term": "la-qad tāba",
+   "ar": "تاب"
+  },
+  {
+   "loc": "tajwid-2es/L22",
+   "term": "Durar",
+   "ar": "الدُّرَر اللَّوَامِع"
+  },
+  {
+   "loc": "tajwid-2es/L22",
+   "term": "d. La thāʾ devant la tāʾ",
+   "ar": "الثاء"
+  },
+  {
+   "loc": "tajwid-2es/L22",
+   "term": "idhhab fa-man",
+   "ar": "فَمَنْ شَاءَ"
+  },
+  {
+   "loc": "tajwid-2es/L22",
+   "term": "al-idghām al-kāmil",
+   "ar": "الإدغام الكبير"
+  },
+  {
+   "loc": "tajwid-2es/L23",
+   "term": "qad",
+   "ar": "قد أفلح"
+  },
+  {
+   "loc": "tajwid-2es/L24",
+   "term": "akhī hāka ʿalman ḥāzahu ghayru khāsir",
+   "ar": "أَخِي"
+  },
+  {
+   "loc": "tajwid-2es/L24",
+   "term": "fa-in lam tafʿalū",
+   "ar": "لَمْ يُقْرَبْهَا"
+  },
+  {
+   "loc": "tajwid-2es/L25",
+   "term": "ʿalīmun bi-dhāti ṣ-ṣudūri",
+   "ar": "عَلِيمًا"
+  },
+  {
+   "loc": "tajwid-2es/L25",
+   "term": "mn",
+   "ar": "من العصبةِ"
+  },
+  {
+   "loc": "tajwid-3es/L5",
+   "term": "d’imāla",
+   "ar": "الإمالة"
+  },
+  {
+   "loc": "tajwid-3es/L7",
+   "term": "waqf",
+   "ar": "وَقْف"
+  },
+  {
+   "loc": "tajwid-3es/L11",
+   "term": "mustaʿlā",
+   "ar": "مُسْتَعْلَى"
+  },
+  {
+   "loc": "tajwid-5ep/intro",
+   "term": "ahtadī wa-aqtadī",
+   "ar": "أهتدي"
+  },
+  {
+   "loc": "tajwid-5ep/intro",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tajwid-5ep/L4",
+   "term": "zawjim bahīj",
+   "ar": "بهيج"
+  },
+  {
+   "loc": "tajwid-5ep/L5",
+   "term": "sājidan wa-qāʾiman",
+   "ar": "السَّاجِد"
+  },
+  {
+   "loc": "tajwid-5ep/L13",
+   "term": "Ghāyat an-Nihāya",
+   "ar": "الغاية"
+  },
+  {
+   "loc": "tajwid-5ep/L13",
+   "term": "Nāfi’",
+   "ar": "نافع"
+  },
+  {
+   "loc": "tajwid-5ep/L15",
+   "term": "Ghāyat an-Nihāya",
+   "ar": "الغاية"
+  },
+  {
+   "loc": "tajwid-5ep/L15",
+   "term": "Nāfi’",
+   "ar": "نافع"
+  },
+  {
+   "loc": "tajwid-5ep/L25",
+   "term": "kam ’asalin naqaṣ",
+   "ar": "نقص"
+  },
+  {
+   "loc": "tajwid-5ep/L25",
+   "term": "mn",
+   "ar": "من العصبةِ"
+  },
+  {
+   "loc": "tajwid-5ep/L25",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tajwid-6ep/L9",
+   "term": "idh",
+   "ar": "إِذ ظَّلَمُواْ"
+  },
+  {
+   "loc": "tajwid-6ep/L16",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tajwid-6ep/L16",
+   "term": "aṣ",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tajwid-6ep/L17",
+   "term": "lam",
+   "ar": "لَمْ يُقْرَبْهَا"
+  },
+  {
+   "loc": "tajwid-6ep/L17",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L2",
+   "term": "fātātiḥ",
+   "ar": "فاتح",
+   "src": "html"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L3",
+   "term": "rubʿ",
+   "ar": "رُبْع"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L3",
+   "term": "ach-chakāziyya",
+   "ar": "والشكازية",
+   "src": "html"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L3",
+   "term": "az-zarqāliyya",
+   "ar": "والزرقالية",
+   "src": "html"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L3",
+   "term": "zarqāliyya",
+   "ar": "والزرقالية",
+   "src": "html"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L8",
+   "term": "rabīʾ",
+   "ar": "ربيع"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L8",
+   "term": "mn",
+   "ar": "من العصبةِ"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L9",
+   "term": "musāmāt",
+   "ar": "مسامتا",
+   "src": "html"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L11",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L12",
+   "term": "mn",
+   "ar": "من العصبةِ"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L12",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L12",
+   "term": "asūs",
+   "ar": "أسوس",
+   "src": "html"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L15",
+   "term": "mn",
+   "ar": "من العصبةِ"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L16",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L17",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L19",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L21",
+   "term": "An-naẓīr",
+   "ar": "نظير",
+   "src": "html"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L24",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "taqtit-tanawi-1/L25",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "taqtit-tanawi-2/intro",
+   "term": "ʿUmdat ahl al-thabt fī ʿilm al-awqāt wa-samt al-bayt",
+   "ar": "عمدة البيان"
+  },
+  {
+   "loc": "taqtit-tanawi-2/L2",
+   "term": "l’as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "taqtit-tanawi-2/L5",
+   "term": "qaws",
+   "ar": "القوس"
+  },
+  {
+   "loc": "taqtit-tanawi-2/L6",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "taqtit-tanawi-2/L8",
+   "term": "baʿd darajat ach-chams",
+   "ar": "بعد"
+  },
+  {
+   "loc": "taqtit-tanawi-2/L8",
+   "term": "taʿrīf baʿd darajat ach-chams",
+   "ar": "التَّعْرِيف"
+  },
+  {
+   "loc": "taqtit-tanawi-2/L9",
+   "term": "ṣūrat al-mayl fī l-hayʾa",
+   "ar": "سورة"
+  },
+  {
+   "loc": "taqtit-tanawi-2/L9",
+   "term": "maʿrifat ʿarḍ al-balad wa-ṭūlihi",
+   "ar": "معرفة السنن والآثار"
+  },
+  {
+   "loc": "taqtit-tanawi-2/L10",
+   "term": "ṣūrat al-ġāya fī al-hayʾa",
+   "ar": "سورة"
+  },
+  {
+   "loc": "taqtit-tanawi-2/L10",
+   "term": "ǧayb awsaṭ",
+   "ar": "الجيب"
+  },
+  {
+   "loc": "taqtit-tanawi-2/L10",
+   "term": "manzūma",
+   "ar": "مَنْظُومَة"
+  },
+  {
+   "loc": "taqtit-tanawi-2/L11",
+   "term": "qaws an-nahār",
+   "ar": "القوس"
+  },
+  {
+   "loc": "taqtit-tanawi-2/L11",
+   "term": "ṣūrat niṣf al-faḍla fī al-hayʾa",
+   "ar": "سورة"
+  },
+  {
+   "loc": "taqtit-tanawi-2/L11",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "taqtit-tanawi-2/L12",
+   "term": "ḥiṣṣa mīqātiyya",
+   "ar": "حصة"
+  },
+  {
+   "loc": "taqtit-tanawi-2/L13",
+   "term": "ittifāq al-mayl wa-l-ʿarḍ fī al-jiha",
+   "ar": "الاتفاق"
+  },
+  {
+   "loc": "taqtit-tanawi-2/L13",
+   "term": "ikhtilāf al-mayl wa-l-ʿarḍ fī al-jiha",
+   "ar": "اختلاف"
+  },
+  {
+   "loc": "taqtit-tanawi-2/L15",
+   "term": "daraja falakiyya zamāniyya",
+   "ar": "الزماني"
+  },
+  {
+   "loc": "taqtit-tanawi-2/L19",
+   "term": "Sunan",
+   "ar": "السنن الكبرى"
+  },
+  {
+   "loc": "taqtit-tanawi-2/L20",
+   "term": "fiqh",
+   "ar": "فِقْه"
+  },
+  {
+   "loc": "taqtit-tanawi-2/L24",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "taqtit-tanawi-2/L26",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "taqtit-tanawi-2/L29",
+   "term": "Marqāt al-ḥisāb",
+   "ar": "مرقاة الحساب"
+  },
+  {
+   "loc": "taqtit-tanawi-3/intro",
+   "term": "mīqāt",
+   "ar": "الميقات"
+  },
+  {
+   "loc": "taqtit-tanawi-3/L1",
+   "term": "manzūma",
+   "ar": "مَنْظُومَة"
+  },
+  {
+   "loc": "taqtit-tanawi-3/L30",
+   "term": "manzūma",
+   "ar": "مَنْظُومَة"
+  },
+  {
+   "loc": "tawhid-1es/L4",
+   "term": "kullu amrin dhī bālin",
+   "ar": "الذي"
+  },
+  {
+   "loc": "tawhid-1es/L5",
+   "term": "yumlīhā",
+   "ar": "يمليه",
+   "src": "html"
+  },
+  {
+   "loc": "tawhid-1es/L8",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tawhid-1es/L9",
+   "term": "yabīd",
+   "ar": "فيبيد",
+   "src": "html"
+  },
+  {
+   "loc": "tawhid-1es/L15",
+   "term": "kamā badaʾakum taʿūdūn",
+   "ar": "كما"
+  },
+  {
+   "loc": "tawhid-1es/L17",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tawhid-1es/L18",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "tawhid-1es/L19",
+   "term": "al-Laqqān",
+   "ar": "اللقاني",
+   "src": "html"
+  },
+  {
+   "loc": "tawhid-1es/L21",
+   "term": "al-arḍ al-mubaddala",
+   "ar": "الأرض"
+  },
+  {
+   "loc": "tawhid-1es/L21",
+   "term": "Sunan",
+   "ar": "السنن الكبرى"
+  },
+  {
+   "loc": "tawhid-1es/L23",
+   "term": "ahl al-qibla",
+   "ar": "أهل الكتاب"
+  },
+  {
+   "loc": "tawhid-1es/L23",
+   "term": "thumma shahida",
+   "ar": "ثم شرَّدَ وقرَّ"
+  },
+  {
+   "loc": "tawhid-1es/L24",
+   "term": "al-Infitār",
+   "ar": "الْإِنْفِطَارُ"
+  },
+  {
+   "loc": "tawhid-1es/L24",
+   "term": "al-fāʿil al-ḥaqīqī",
+   "ar": "الفاعل"
+  },
+  {
+   "loc": "tawhid-2es/L3",
+   "term": "al-Ibāna ʿan uṣūl ad-diyāna",
+   "ar": "الإبانة"
+  },
+  {
+   "loc": "tawhid-2es/L3",
+   "term": "Murshid",
+   "ar": "المرشد المعين"
+  },
+  {
+   "loc": "tawhid-2es/L4",
+   "term": "Iḍāʾat ad-dujna fī ʿaqāʾid ahl as-sunna",
+   "ar": "إضاءة"
+  },
+  {
+   "loc": "tawhid-2es/L9",
+   "term": "Tuḥfat al-murīd ʿalā Jawharat at-tawḥīd",
+   "ar": "تُحْفَة"
+  },
+  {
+   "loc": "tawhid-2es/L9",
+   "term": "Iḍāʾat ad-dujna fī ʿaqāʾid ahl as-sunna",
+   "ar": "إضاءة"
+  },
+  {
+   "loc": "tawhid-2es/L10",
+   "term": "Murshid",
+   "ar": "المرشد المعين"
+  },
+  {
+   "loc": "tawhid-2es/L12",
+   "term": "Ṣaḥīḥ al-Bukhārī",
+   "ar": "صحيح"
+  },
+  {
+   "loc": "tawhid-2es/L13",
+   "term": "Ṣaḥīḥ al-Bukhārī",
+   "ar": "صحيح"
+  },
+  {
+   "loc": "tawhid-2es/L14",
+   "term": "Dhāriyāt",
+   "ar": "الذَّارِيَاتُ"
+  },
+  {
+   "loc": "tawhid-2es/L16",
+   "term": "Murshid",
+   "ar": "المرشد المعين"
+  },
+  {
+   "loc": "tawhid-2es/L21",
+   "term": "Anbiyāʾ",
+   "ar": "الأنبياء"
+  },
+  {
+   "loc": "tawhid-2es/L25",
+   "term": "Dardīr",
+   "ar": "الدردير"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-1/L1",
+   "term": "aṣ-Ṣuyūṭī",
+   "ar": "السيوطي"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-1/L4",
+   "term": "khabar",
+   "ar": "خبر الواحد"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-1/L7",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-1/L10",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-1/L14",
+   "term": "lam",
+   "ar": "لَمْ يُقْرَبْهَا"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-1/L19",
+   "term": "al-ighrāb",
+   "ar": "الإِغْرَاب"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-1/L25",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-1/L27",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-1/L28",
+   "term": "al-ighrāb",
+   "ar": "الإِغْرَاب"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-1/L30",
+   "term": "as-Sunan",
+   "ar": "السنن الكبرى"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-2/L4",
+   "term": "ad-Durar",
+   "ar": "الدرر اللوامع"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-2/L10",
+   "term": "Sunan",
+   "ar": "السنن الكبرى"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-2/L14",
+   "term": "MATN",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-2/L15",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-2/L15",
+   "term": "ilayhi",
+   "ar": "إِلَيْهِ المَصِيرُ"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-2/L16",
+   "term": "lā",
+   "ar": "لَا"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-2/L16",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-2/L17",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-2/L18",
+   "term": "li-man",
+   "ar": "لمن يشاء"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-2/L19",
+   "term": "al-ighrāb",
+   "ar": "الإِغْرَاب"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-2/L22",
+   "term": "Sunan",
+   "ar": "السنن الكبرى"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-2/L23",
+   "term": "Musnad",
+   "ar": "المسند الصحيح"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-3/L1",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-3/L16",
+   "term": "taʿdīl",
+   "ar": "تعديل"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-3/L16",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "ulum-hadith-tanawi-3/L25",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "ulum-quran-1es/L8",
+   "term": "at-Tawba",
+   "ar": "التَّوْبَة"
+  },
+  {
+   "loc": "ulum-quran-1es/L9",
+   "term": "d’Umm",
+   "ar": "أم القرى"
+  },
+  {
+   "loc": "ulum-quran-1es/L10",
+   "term": "l’as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "ulum-quran-1es/L13",
+   "term": "sunan",
+   "ar": "السنن الكبرى"
+  },
+  {
+   "loc": "ulum-quran-1es/L20",
+   "term": "ziyādat al-mabnā tadullu ʿalā ziyādat al-maʿnā",
+   "ar": "زيادة"
+  },
+  {
+   "loc": "ulum-quran-1es/L23",
+   "term": "al-Kahf",
+   "ar": "الكَهْف"
+  },
+  {
+   "loc": "ulum-quran-1es/L26",
+   "term": "Ḥilat al-aʿyān charḥ ʿumdat al-bayān",
+   "ar": "أعيان"
+  },
+  {
+   "loc": "ulum-quran-1es/L26",
+   "term": "al-Fawāʾid al-jamīla ʿalā l-āyāt al-jalīla",
+   "ar": "فوائد"
+  },
+  {
+   "loc": "ulum-quran-2es/L12",
+   "term": "Tuḥfat al-aḥwīdhī bi-charḥ Jāmiʿ al-Tirmidhī",
+   "ar": "تُحْفَة"
+  },
+  {
+   "loc": "ulum-quran-2es/L12",
+   "term": "Les fondements de la religion (uṣūl al-dīn)",
+   "ar": "أصول"
+  },
+  {
+   "loc": "ulum-quran-2es/L13",
+   "term": "l’apparent du commentaire (ẓāhir al-tafsīr)",
+   "ar": "ظاهر"
+  },
+  {
+   "loc": "ulum-quran-2es/L14",
+   "term": "Irchād al-ʿaql al-salīm ilā mazāyā al-Kitāb al-karīm",
+   "ar": "الإِرْشَاد"
+  },
+  {
+   "loc": "ulum-quran-2es/L23",
+   "term": "al-Kahf",
+   "ar": "الكَهْف"
+  },
+  {
+   "loc": "ulum-quran-2es/L24",
+   "term": "l’essence du discours arabe (ʿayn al-kalām al-ʿarabī)",
+   "ar": "عين"
+  },
+  {
+   "loc": "ulum-quran-2es/L24",
+   "term": "sunan",
+   "ar": "السنن الكبرى"
+  },
+  {
+   "loc": "ulum-quran-3es/L4",
+   "term": "Ghāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān",
+   "ar": "غَامِع"
+  },
+  {
+   "loc": "ulum-quran-3es/L9",
+   "term": "muqaṣṣirūn",
+   "ar": "فالمقصرون",
+   "src": "html"
+  },
+  {
+   "loc": "ulum-quran-3es/L9",
+   "term": "muqtaṣidūn",
+   "ar": "والمقتصدون",
+   "src": "html"
+  },
+  {
+   "loc": "ulum-quran-3es/L9",
+   "term": "ghālūn",
+   "ar": "والغالون",
+   "src": "html"
+  },
+  {
+   "loc": "ulum-quran-3es/L10",
+   "term": "al-Kahf",
+   "ar": "الكَهْف"
+  },
+  {
+   "loc": "usul-fiqh-tanawi-1/intro",
+   "term": "Marṭaqī al-wuṣūl ilā l-ḍarūrī min al-uṣūl",
+   "ar": "مَرْتَقِي الوُصُول"
+  },
+  {
+   "loc": "usul-fiqh-tanawi-1/intro",
+   "term": "Kanz al-mufāwaḍ fī ʿilm al-farāʾiḍ",
+   "ar": "كنز الراغبين"
+  },
+  {
+   "loc": "usul-fiqh-tanawi-1/intro",
+   "term": "al-Qamar",
+   "ar": "القَمَر"
+  },
+  {
+   "loc": "usul-fiqh-tanawi-1/L3",
+   "term": "fiqh",
+   "ar": "فِقْه"
+  },
+  {
+   "loc": "usul-fiqh-tanawi-1/L11",
+   "term": "zihār",
+   "ar": "الظهار"
+  },
+  {
+   "loc": "usul-fiqh-tanawi-2/intro",
+   "term": "Marṭaqī al-wuṣūl ilā l-ḍarūrī min al-uṣūl",
+   "ar": "مَرْتَقِي الوُصُول"
+  },
+  {
+   "loc": "usul-fiqh-tanawi-2/intro",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "usul-fiqh-tanawi-2/L3",
+   "term": "ṭā-hā",
+   "ar": "طه"
+  },
+  {
+   "loc": "usul-fiqh-tanawi-2/L23",
+   "term": "ijāza mušāfaha",
+   "ar": "إِجَازَة"
+  },
+  {
+   "loc": "usul-fiqh-tanawi-3/intro",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "usul-fiqh-tanawi-3/L3",
+   "term": "qiyās lā farq fīhi",
+   "ar": "قياس"
+  },
+  {
+   "loc": "usul-fiqh-tanawi-3/L5",
+   "term": "takhrīj al-manāṭ",
+   "ar": "تخريج"
+  },
+  {
+   "loc": "usul-fiqh-tanawi-3/L10",
+   "term": "al-ṣabr wa-l-taqsīm",
+   "ar": "الصبر"
+  },
+  {
+   "loc": "usul-fiqh-tanawi-3/L23",
+   "term": "ḥasan al-masāk",
+   "ar": "الحسن"
+  },
+  {
+   "loc": "usul-fiqh-tanawi-3/L24",
+   "term": "fiqh",
+   "ar": "فِقْه"
+  },
+  {
+   "loc": "usul-fiqh-tanawi-3/L27",
+   "term": "al-nahy",
+   "ar": "النهي عن الصلاة بالهاجرة"
+  },
+  {
+   "loc": "usul-fiqh-tanawi-3/L27",
+   "term": "fiqh",
+   "ar": "فِقْه"
+  },
+  {
+   "loc": "usul-fiqh-tanawi-3/L30",
+   "term": "Taʿlīq aṭ-Ṭuḥfa",
+   "ar": "تعليق"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/intro",
+   "term": "fihris al-maṣādir wa-l-marājiʿ",
+   "ar": "المصادر"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/intro",
+   "term": "matn",
+   "ar": "مَتْن"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L2",
+   "term": "istitrād",
+   "ar": "اسْتِتْرَاد"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L4",
+   "term": "al-jahl al-baṣīṭ",
+   "ar": "البسيط"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L5",
+   "term": "lā",
+   "ar": "لَا"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L6",
+   "term": "waḍʾ",
+   "ar": "وضع"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L6",
+   "term": "mithluka lā yafʿalu kadhā",
+   "ar": "لَا"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L6",
+   "term": "nafy al-shayʾ bi-nafy lāzimihi",
+   "ar": "نَفْيُ الْوحْدَة"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L6",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L7",
+   "term": "ʿalaykum anfusakum",
+   "ar": "عَلَيْكُمْ"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L9",
+   "term": "lā",
+   "ar": "لَا"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L10",
+   "term": "takhsīṣ",
+   "ar": "تخصيص"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L11",
+   "term": "mā qāma illā ʿAliyyan aḥadun",
+   "ar": "مَا"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L11",
+   "term": "ṣifa maʿnawiyya",
+   "ar": "صفة"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L13",
+   "term": "Taqwīm al-adilla",
+   "ar": "التَّقْوِيم"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L14",
+   "term": "waḍʾ",
+   "ar": "وضع"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L14",
+   "term": "katabahunna llāhu ʿalā l-ʿibād",
+   "ar": "الله"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L15",
+   "term": "aṣl aṭ-ṭalab",
+   "ar": "الأصل"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L16",
+   "term": "Ḥātib",
+   "ar": "حاطب"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L18",
+   "term": "matāʾan",
+   "ar": "متى"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L18",
+   "term": "naskh khafī",
+   "ar": "خفي"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L21",
+   "term": "musnad",
+   "ar": "المسند الصحيح"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L21",
+   "term": "ghalaṭ / sahww / nisyān",
+   "ar": "الغلط"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L22",
+   "term": "musnad",
+   "ar": "المسند الصحيح"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L22",
+   "term": "maʿa kulli ṣalāh",
+   "ar": "مَعًا"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L24",
+   "term": "hadath maʿnawī",
+   "ar": "المعنوي"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L26",
+   "term": "manāfiʿ / maḍār",
+   "ar": "المنافع"
+  },
+  {
+   "loc": "usul-fiqh-waraqat/L29",
+   "term": "commentaire du Tanqīḥ al-fuṣūl",
+   "ar": "تنقيح"
+  },
+  {
+   "loc": "usul-qiyam-4ep/L12",
+   "term": "n’as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "usul-qiyam-4ep/L21",
+   "term": "as",
+   "ar": "أسه"
+  },
+  {
+   "loc": "usul-qiyam-5ep/L4",
+   "term": "as",
+   "ar": "أسه"
+  }
+ ],
+ "inserts_skipped": 2312,
+ "empty_tags": 10
+}
