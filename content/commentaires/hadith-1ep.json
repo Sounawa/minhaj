@@ -2,7 +2,7 @@
   "commentaires": {
     "12788": {
       "auteur": "IA-3, vague W121 (14/12/2026)",
-      "resume": "Leçon 1 : le mérite de la lecture du Coran, il viendra au Jour de la résurrection « intercéder en faveur de ses compagnons » (Muslim, Abū Umāma) ; le Coran sera amené « ainsi que ses gens », ceux qui y œuvrèrent, avec al-Baqara et Āl ʿImrān « marchant devant lui, plaidant la cause de leur compagnon » (Muslim, al-Nawwās). La condition est dans le glossaire même : ses compagnons sont « ceux qui le récitent, se parent de son éthique et revêtent ses mérites » ; « œuvrer conformément à lui » = exécuter ses ordres, s’abstenir de ce dont il avertit.",
+      "resume": "Leçon 1 : le mérite de la lecture du Coran, il viendra au Jour de la résurrection « intercéder en faveur de ses compagnons » (Muslim مسلم, Abū أَبُو Umāma الإمام) ; le Coran sera amené « ainsi que ses gens », ceux qui y œuvrèrent, avec al-Baqara et Āl ʿImrān (عمران) « marchant devant lui, plaidant la cause de leur compagnon » (Muslim, al-Nawwās). La condition est dans le glossaire même : ses compagnons sont « ceux qui le récitent, se parent de son éthique et revêtent ses mérites » ; « œuvrer conformément à lui » = exécuter ses ordres, s’abstenir de ce dont il avertit.",
       "notes": [
         {
           "cible": "tamhid",
@@ -10,15 +10,15 @@
         },
         {
           "cible": "il viendra, le Jour de la résurrection, intercéder",
-          "note": "L’intercession, et sa condition cachée dans le glossaire : le Coran intercède pour « ses compagnons » (aṣḥābihi) : « en faveur de ses gens, ceux qui le récitent, SE PARENT DE SON ÉTHIQUE et revêtent ses mérites ». La récitation seule ne fait pas un compagnon, l’objectif 3 de la leçon dit la suite : « faire mienne l’éthique du Coran dans MON comportement »."
+          "note": "L’intercession, et sa condition cachée dans le glossaire : le Coran intercède pour « ses compagnons » (aṣḥābihi أصحابه) : « en faveur de ses gens, ceux qui le récitent, SE PARENT DE SON ÉTHIQUE et revêtent ses mérites ». La récitation seule ne fait pas un compagnon, l’objectif 3 de la leçon dit la suite : « faire mienne l’éthique du Coran dans MON comportement »."
         },
         {
           "cible": "marcheront devant lui",
-          "note": "Le tableau du Jour dernier : « on amènera le Coran ET ses gens » : le livre et ses compagnons arrivent ENSEMBLE, car l’un ne va pas sans l’autre ; al-Baqara et Āl ʿImrān « marchant devant lui, plaidant (tuḥājjāni, elles le défendent, glossaire) la cause de leur compagnon ». Le hadith fait du lecteur un défendeur : sa lecture d’ici-bas est son avocat."
+          "note": "Le tableau du Jour dernier : « on amènera le Coran ET ses gens » : le livre et ses compagnons arrivent ENSEMBLE, car l’un ne va pas sans l’autre ; al-Baqara et Āl ʿImrān (عمران) « marchant devant lui, plaidant (tuḥājjāni تُحَاجَّانِ, elles le défendent, glossaire) la cause de leur compagnon ». Le hadith fait du lecteur un défendeur : sa lecture d’ici-bas est son avocat."
         }
       ],
       "points": [
-        "Le Coran intercède pour ses compagnons (Muslim).",
+        "Le Coran intercède pour ses compagnons (Muslim مسلم).",
         "Compagnon = récite + éthique du Coran + ses mérites.",
         "Le Coran amené AVEC ses gens (Muslim).",
         "Baqara et Āl ʿImrān plaidant en avant.",
@@ -51,11 +51,11 @@
           "fr": "plaidant la cause de leur compagnon : elles le défendent"
         }
       ],
-      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite) font foi."
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite مَالِكٍ) font foi."
     },
     "12792": {
       "auteur": "IA-3, vague W121 (14/12/2026)",
-      "resume": "Leçon 2 : al-Fātiḥa et al-Ikhlāṣ, la Fātiḥa est « la plus grande sourate du Coran » : « les sept versets que l’on répète (al-sabʿ al-mathānī) et le Coran immense qui mʾa été donné » (Bukhārī, Rāfiʿ ibn al-Muʿallā) ; répétée dans chaque rakʿa. Al-Ikhlāṣ « équivaut au tiers du Coran » par le serment, « Par Celui qui détient mon âme en Sa main » ; l’autre version : « lequel serait incapable de réciter le tiers du Coran en une seule nuit », « c’est là le tiers du Coran » (Bukhārī, al-Khudrī).",
+      "resume": "Leçon 2 : al-Fātiḥa et al-Ikhlāṣ, la Fātiḥa (الْفَاتِحَة) est « la plus grande sourate du Coran » : « les sept versets que l’on répète (al-sabʿ al-mathānī) et le Coran immense qui mʾa été donné » (Bukhārī الْبُخَارِيّ, Rāfiʿ رَافِعٍ ibn ابن al-Muʿallā) ; répétée dans chaque rakʿa (رَكْعَةً). Al-Ikhlāṣ « équivaut au tiers du Coran » par le serment, « Par Celui qui détient mon âme en Sa main » ; l’autre version : « lequel serait incapable de réciter le tiers du Coran en une seule nuit », « c’est là le tiers du Coran » (Bukhārī, al-Khudrī).",
       "notes": [
         {
           "cible": "tamhid",
@@ -63,7 +63,7 @@
         },
         {
           "cible": "ce sont les sept versets que l’on répète",
-          "note": "La Fātiḥa, grande par ses finalités : « la plus éloquente pour rassembler les finalités du Coran » (aʿẓam, glossaire) ; al-sabʿ al-mathānī, « redoublée » : « répétée dans chaque unité (rakʿa) de la prière », aucun fidèle ne prie sans elle. Le hadith est une scène : la main prise, la sortie de la mosquée, la réponse attendue."
+          "note": "La Fātiḥa (الْفَاتِحَة), grande par ses finalités : « la plus éloquente pour rassembler les finalités du Coran » (aʿẓam أَعْظَمُ, glossaire) ; al-sabʿ al-mathānī, « redoublée » : « répétée dans chaque unité (rakʿa رَكْعَةً) de la prière », aucun fidèle ne prie sans elle. Le hadith est une scène : la main prise, la sortie de la mosquée, la réponse attendue."
         },
         {
           "cible": "elle équivaut au tiers du Coran",
@@ -71,9 +71,9 @@
         }
       ],
       "points": [
-        "Fātiḥa : la plus grande, les finalités du Coran rassemblées.",
-        "Al-sabʿ al-mathānī : répétée dans chaque rakʿa.",
-        "Ikhlāṣ : le tiers du Coran, par serment (Bukhārī ×2).",
+        "Fātiḥa (الْفَاتِحَة) : la plus grande, les finalités du Coran rassemblées.",
+        "Al-sabʿ al-mathānī : répétée dans chaque rakʿa (رَكْعَةً).",
+        "Ikhlāṣ (الإخلاص) : le tiers du Coran, par serment (Bukhārī الْبُخَارِيّ ×2).",
         "La pédagogie du Prophète ﷺ : question, lourdeur, réponse."
       ],
       "vocabulaire": [
@@ -98,19 +98,19 @@
           "fr": "elle équivaut : elle égale en mérite"
         }
       ],
-      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite) font foi."
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite مَالِكٍ) font foi."
     },
     "12797": {
       "auteur": "IA-3, vague W121 (14/12/2026)",
-      "resume": "Leçon 3 : la sourate al-Kahf, Usayd ibn Ḥuḍayr récitait al-Kahf, un cheval attaché près de lui ; une nuée le couvrait et s’approchait, le cheval s’en effarait ; au matin, le Prophète ﷺ : « c’était la sérénité (sakīna) descendue à cause de la récitation du Coran » (muttafaq ʿalayhi). L’analyse : la nuée = les anges descendus écouter, le récit complet est chez Muslim ; mérite : la descente des anges, « spécialement de la part de celui qui récite avec maîtrise et belle voix ».",
+      "resume": "Leçon 3 : la sourate al-Kahf, Usayd ibn (ابن) Ḥuḍayr (حضير) récitait al-Kahf, un cheval attaché près de lui ; une nuée le couvrait et s’approchait, le cheval s’en effarait ; au matin, le Prophète ﷺ : « c’était la sérénité (sakīna السكينة) descendue à cause de la récitation du Coran » (muttafaq متفق ʿalayhi عليه). L’analyse : la nuée = les anges descendus écouter, le récit complet est chez Muslim (مسلم) ; mérite : la descente des anges, « spécialement de la part de celui qui récite avec maîtrise et belle voix ».",
       "notes": [
         {
           "cible": "tamhid",
-          "note": "Le tamhid relie la leçon à la vie intérieure : la lecture du Coran « parmi les plus importantes formes d’obéissance », par laquelle le croyant « y goûte sérénité et quiétude », la sakīna du hadith n’est pas une anecdote : c’est l’expérience ordinaire du récitant."
+          "note": "Le tamhid relie la leçon à la vie intérieure : la lecture du Coran « parmi les plus importantes formes d’obéissance », par laquelle le croyant « y goûte sérénité et quiétude », la sakīna (السكينة) du hadith n’est pas une anecdote : c’est l’expérience ordinaire du récitant."
         },
         {
           "cible": "descendue à cause de la récitation du Coran",
-          "note": "Le déchiffrement du signe : la nuée = « les anges descendus pour écouter la récitation » d’Usayd ibn Ḥuḍayr, « qui se distinguait par une voix belle et douce ». Le récit complet (Muslim : « Que n’as-tu poursuivi ta récitation jusqu’au matin ! ») est cité par l’analyse : la sérénité descend, et le Prophète ﷺ regrette qu’elle ne soit pas restée, invitation à l’assiduité (objective 3)."
+          "note": "Le déchiffrement du signe : la nuée = « les anges descendus pour écouter la récitation » d’Usayd ibn (ابن) Ḥuḍayr (حضير), « qui se distinguait par une voix belle et douce ». Le récit complet (Muslim مسلم : « Que n’as-tu poursuivi ta récitation jusqu’au matin ! ») est cité par l’analyse : la sérénité descend, et le Prophète ﷺ regrette qu’elle ne soit pas restée, invitation à l’assiduité (objective 3)."
         },
         {
           "cible": "les anges étaient venus écouter ta récitation",
@@ -119,9 +119,9 @@
       ],
       "points": [
         "La nuée = les anges descendus écouter.",
-        "Sakīna : la tranquillité, l’apaisement du cœur.",
+        "Sakīna (السكينة) : la tranquillité, l’apaisement du cœur.",
         "Usayd : belle et douce voix.",
-        "Récit unanimement accordé (Bukhārī + Muslim).",
+        "Récit unanimement accordé (Bukhārī الْبُخَارِيّ + Muslim مسلم).",
         "Assiduité demandée : « jusqu’au matin »."
       ],
       "vocabulaire": [
@@ -146,15 +146,15 @@
           "fr": "la sérénité : l’apaisement du cœur"
         }
       ],
-      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite) font foi."
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite مَالِكٍ) font foi."
     },
     "12799": {
       "auteur": "IA-3, vague W121 (14/12/2026)",
-      "resume": "Leçon 4 : al-Muʿawwidhatayn, « N’as-tu pas vu les versets descendus cette nuit ? On n’en vit jamais de semblables : Qul aʾūdhu… al-falaq et Qul aʾūdhu… al-nās » (Muslim, ʿUqba ibn ʿĀmir). Le nom : on cherche protection par elles contre l’ensemble des maux des créatures ; après leur descente, le Prophète ﷺ « les adopta et délaissa tout le reste », il cherchait protection contre les djinns et le mauvais œil (Tirmidhī, Abū Saʿīd). Al-falaq : l’aube naissante, de falaqa, « fendre une chose ».",
+      "resume": "Leçon 4 : al-Muʿawwidhatayn, « N’as-tu pas vu les versets descendus cette nuit ? On n’en vit jamais de semblables : Qul (قُل) aʾūdhu… al-falaq et Qul aʾūdhu… al-nās » (Muslim مسلم, ʿUqba عقب ibn ابن ʿĀmir عَامِر). Le nom : on cherche protection par elles contre l’ensemble des maux des créatures ; après leur descente, le Prophète ﷺ « les adopta et délaissa tout le reste », il cherchait protection contre les djinns et le mauvais œil (Tirmidhī الترمذي, Abū أَبُو Saʿīd سَعِيد). Al-falaq : l’aube naissante, de falaqa, « fendre une chose ».",
       "notes": [
         {
           "cible": "tamhid",
-          "note": "Le besoin que le tamhid nomme franchement : « la peur le saisit, il se rend aux suggestions (waswās) et aux élans de l’âme qui ordonne le mal », l’homme a besoin « d’apports spirituels qui dissipent son effroi ». Les deux sourates sont présentées comme une pharmacie spirituelle, avec un modèle : le Prophète ﷺ lui-même."
+          "note": "Le besoin que le tamhid nomme franchement : « la peur le saisit, il se rend aux suggestions (waswās وَسْوَاس) et aux élans de l’âme qui ordonne le mal », l’homme a besoin « d’apports spirituels qui dissipent son effroi ». Les deux sourates sont présentées comme une pharmacie spirituelle, avec un modèle : le Prophète ﷺ lui-même."
         },
         {
           "cible": "On n’en vit jamais de semblables",
@@ -162,13 +162,13 @@
         },
         {
           "cible": "il les adopta et délaissa tout le reste",
-          "note": "La sunna concrète, rapportée par Tirmidhī (Livre de la médecine) : le Prophète ﷺ « cherchait protection contre les djinns et contre le mauvais œil des hommes, jusqu’à ce que descendissent les deux muʿawwidhatān », puis les adopta. La finalité de la leçon en découle  : « me mettre à l’abri par la récitation des deux sourates », la protection par le Coran, pas par amulettes ; et al-falaq (glossaire) : l’aube « fendue » par le matin."
+          "note": "La sunna (سُنَّة) concrète, rapportée par Tirmidhī (الترمذي) (Livre de la médecine) : le Prophète ﷺ « cherchait protection contre les djinns et contre le mauvais œil des hommes, jusqu’à ce que descendissent les deux muʿawwidhatān », puis les adopta. La finalité de la leçon en découle  : « me mettre à l’abri par la récitation des deux sourates », la protection par le Coran, pas par amulettes ; et al-falaq (glossaire) : l’aube « fendue » par le matin."
         }
       ],
       "points": [
         "Le nom : ʿīdhāʾ, chercher protection par elles.",
-        "Versets d’une nuit : jamais de semblables (Muslim).",
-        "Le Prophète ﷺ n’a plus cherché protection par autre chose (Tirmidhī).",
+        "Versets d’une nuit : jamais de semblables (Muslim مسلم).",
+        "Le Prophète ﷺ n’a plus cherché protection par autre chose (Tirmidhī الترمذي).",
         "Protection : djinns, mauvais œil, maux des créatures.",
         "Al-falaq : l’aube naissante (fendre)."
       ],
@@ -189,11 +189,11 @@
           "fr": "l’aube naissante : de falaqa, fendre une chose"
         }
       ],
-      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite) font foi."
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite مَالِكٍ) font foi."
     },
     "12800": {
       "auteur": "IA-3, vague W121 (14/12/2026)",
-      "resume": "Leçon 5 : le verset du Trône, Ubayy ibn Kaʿb interrogé deux fois : « sais-tu quel est le plus grand verset du Livre d’Allah que tu possèdes ? », sa réponse : « Allāhu lā ilāha illā huwa l-ḥayyu l-qayyūm » ; le Prophète ﷺ lui frappa la poitrine et dit : « Que la science te soit une joie, ô Abū l-Mundhir ! » (Muslim). Exégèse cité par l’analyse (Tirmidhī, Sufyān ibn ʿUyayna, sur Ibn Masʿūd) : « Allah n’a rien créé, ni des cieux ni de la terre, de plus grand que le verset du Trône ». Al-qayyūm : « Celui qui subsiste par Lui-même… n’a nul besoin de tout ce qui est autre que Lui ».",
+      "resume": "Leçon 5 : le verset du Trône, Ubayy ibn (ابن) Kaʿb (كعب) interrogé deux fois : « sais-tu quel est le plus grand verset du Livre d’Allah que tu possèdes ? », sa réponse : « Allāhu (الله) lā ilāha (إلَاهَة) illā (إلى) huwa (هو) l-ḥayyu l-qayyūm » ; le Prophète ﷺ lui frappa la poitrine et dit : « Que la science te soit une joie, ô Abū (أَبُو) l-Mundhir ! » (Muslim مسلم). Exégèse cité par l’analyse (Tirmidhī الترمذي, Sufyān سُفْيَان ibn ʿUyayna عُيَيْنَةَ, sur Ibn Masʿūd مَسْعُود) : « Allah n’a rien créé, ni des cieux ni de la terre, de plus grand que le verset du Trône ». Al-qayyūm : « Celui qui subsiste par Lui-même… n’a nul besoin de tout ce qui est autre que Lui ».",
       "notes": [
         {
           "cible": "tamhid",
@@ -201,18 +201,18 @@
         },
         {
           "cible": "sais-tu quel est le plus grand verset du Livre d’Allah",
-          "note": "La pédagogie du Prophète ﷺ, scène complète : la question répétée DEUX fois à Ubayy (« Ô Abū l-Mundhir ») ; la réponse correcte ; puis la « frappe » sur la poitrine, signe d’honneur, pas de blâme, et l’invocation : « que la science te soit une joie » (li-yahnika, « sans peine ni fatigue », glossaire). Le savoir du Coran se transmet dans une relation, pas dans un catalogue ; le même schéma que la leçon 2."
+          "note": "La pédagogie du Prophète ﷺ, scène complète : la question répétée DEUX fois à Ubayy (« Ô Abū أَبُو l-Mundhir ») ; la réponse correcte ; puis la « frappe » sur la poitrine, signe d’honneur, pas de blâme, et l’invocation : « que la science te soit une joie » (li-yahnika, « sans peine ni fatigue », glossaire). Le savoir du Coran se transmet dans une relation, pas dans un catalogue ; le même schéma que la leçon 2."
         },
         {
-          "cible": "C’est Allāhu lā ilāha illā huwa l-ḥayyu l-qayyūm",
-          "note": "Pourquoi ce verset est le plus grand : « du fait de ce quʾil renferme », « la manifestation de la grandeur d’Allah et Sa transcendance par rapport à tout ce qui ne Lui sied pas » (aʿẓam, glossaire) ; al-qayyūm défini : « n’a nul besoin de tout ce qui est autre que Lui, tandis que rien d’autre que Lui ne saurait se passer de Lui ». Et l’exégèse ancienne citée (Tirmidhī : Ibn Masʿūd, Sufyān) : « rien de plus grand, ni des cieux ni de la terre »."
+          "cible": "C’est Allāhu (الله) lā ilāha (إلَاهَة) illā (إلى) huwa (هو) l-ḥayyu l-qayyūm",
+          "note": "Pourquoi ce verset est le plus grand : « du fait de ce quʾil (قُلْ) renferme », « la manifestation de la grandeur d’Allah et Sa transcendance par rapport à tout ce qui ne Lui sied pas » (aʿẓam أَعْظَمُ, glossaire) ; al-qayyūm défini : « n’a nul besoin de tout ce qui est autre que Lui, tandis que rien d’autre que Lui ne saurait se passer de Lui ». Et l’exégèse ancienne citée (Tirmidhī الترمذي : Ibn ابن Masʿūd مَسْعُود, Sufyān سُفْيَان) : « rien de plus grand, ni des cieux ni de la terre »."
         }
       ],
       "points": [
-        "Le plus grand verset (Muslim : Ubayy ibn Kaʿb).",
+        "Le plus grand verset (Muslim مسلم : Ubayy ibn ابن Kaʿb كعب).",
         "Question répétée : méthode du Prophète ﷺ.",
         "La « frappe » = honneur ; invocation pour Ubayy.",
-        "Aʿẓam : par la grandeur et la transcendance qu’il renferme.",
+        "Aʿẓam (أَعْظَمُ) : par la grandeur et la transcendance qu’il renferme.",
         "Al-qayyūm : subsiste par soi, nul ne se passe de Lui."
       ],
       "vocabulaire": [
@@ -232,11 +232,11 @@
           "fr": "le Subsistant par soi : nul besoin, tous ont besoin de Lui"
         }
       ],
-      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite) font foi."
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite مَالِكٍ) font foi."
     },
     "12803": {
       "auteur": "IA-3, vague W121 (14/12/2026)",
-      "resume": "Leçon 6 : les derniers versets d’al-Baqara, Jibrīl auprès du Prophète ﷺ entend un bruit sourd : « une porte du ciel s’est ouverte aujourd’hui : elle ne s’était jamais ouverte avant ce jour » ; un ange jamais descendu descend et annonce « deux lumières qui t’ont été données et qui n’ont été données à aucun prophète avant toi : l’Ouverture du Livre et les derniers versets d’al-Baqara, tu n’en liras pas une lettre sans qu’elle ne te soit accordée » (Muslim, Ibn ʿAbbās). Glossaire : al-ḥarf vise « la part, la portion, métonymie pour désigner l’ensemble ».",
+      "resume": "Leçon 6 : les derniers versets d’al-Baqara, Jibrīl (جبريل) auprès du Prophète ﷺ entend un bruit sourd : « une porte du ciel s’est ouverte aujourd’hui : elle ne s’était jamais ouverte avant ce jour » ; un ange jamais descendu descend et annonce « deux lumières qui t’ont été données et qui n’ont été données à aucun prophète avant toi : l’Ouverture du Livre et les derniers versets d’al-Baqara, tu n’en liras pas une lettre sans qu’elle ne te soit accordée » (Muslim مسلم, Ibn ابن ʿAbbās عَبَّاس). Glossaire : al-ḥarf vise « la part, la portion, métonymie pour désigner l’ensemble ».",
       "notes": [
         {
           "cible": "tamhid",
@@ -244,16 +244,16 @@
         },
         {
           "cible": "une porte du ciel qui s’est ouverte aujourd’hui",
-          "note": "La mise en scène de l’exception : bruit sourd (naqīḍan, « un son », glossaire) ; une porte « qui ne s’était JAMAIS ouverte avant ce jour » ; un ange « qui n’était jamais descendu avant ce jour ». Le double jamais dit le rang : l’Ouverture et la fin d’al-Baqara sont une élection propre à cette communauté ; la Fātiḥa, elle, a déjà été étudiée (leçon 2)."
+          "note": "La mise en scène de l’exception : bruit sourd (naqīḍan نَقِيضًا, « un son », glossaire) ; une porte « qui ne s’était JAMAIS ouverte avant ce jour » ; un ange « qui n’était jamais descendu avant ce jour ». Le double jamais dit le rang : l’Ouverture et la fin d’al-Baqara sont une élection propre à cette communauté ; la Fātiḥa (الْفَاتِحَة), elle, a déjà été étudiée (leçon 2)."
         },
         {
           "cible": "Réjouis-toi de deux lumières",
-          "note": "Les deux LUMIÈRES et leur promesse : « tu n’en liras pas une lettre sans qu’elle ne te soit accordée », al-ḥarf vise « la part, la portion, métonymie pour désigner l’ensemble » (glossaire) : chaque part lue obtient sa récompense (uʾṭitahu : « tu en obtiendras la récompense, la rétribution et la faveur »). Et la bonne nouvelle (abshir, bushrā, « la nouvelle qui réjouit ») est donnée par un ange venu exprès."
+          "note": "Les deux LUMIÈRES et leur promesse : « tu n’en liras pas une lettre sans qu’elle ne te soit accordée », al-ḥarf vise « la part, la portion, métonymie pour désigner l’ensemble » (glossaire) : chaque part lue obtient sa récompense (uʾṭitahu : « tu en obtiendras la récompense, la rétribution et la faveur »). Et la bonne nouvelle (abshir, bushrā بشرى, « la nouvelle qui réjouit ») est donnée par un ange venu exprès."
         }
       ],
       "points": [
-        "Porte du ciel jamais ouverte, ange jamais descendu (Muslim).",
-        "Deux lumières : Fātiḥa + fin d’al-Baqara.",
+        "Porte du ciel jamais ouverte, ange jamais descendu (Muslim مسلم).",
+        "Deux lumières : Fātiḥa (الْفَاتِحَة) + fin d’al-Baqara.",
         "Données à aucun prophète avant, élection de la communauté.",
         "Al-ḥarf = la part, métonymie de l’ensemble.",
         "Réciter : parler à Allah ; lire : L’écouter."
@@ -280,11 +280,11 @@
           "fr": "elle te sera accordée : récompense, rétribution, faveur"
         }
       ],
-      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite) font foi."
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite مَالِكٍ) font foi."
     },
     "12810": {
       "auteur": "IA-3, vague W121 (14/12/2026)",
-      "resume": "Leçon 7 : apprendre le Coran et l’enseigner, « le meilleur d’entre vous est celui qui apprend le Coran et l’enseigne » (Bukhārī, ʿUthmān). La préservation est garantie par Allah : « C’est Nous qui avons fait descendre le Rappel, et c’est Nous qui en sommes les gardiens » (al-Ḥijr 9). Apprendre : un devoir, « en le recevant de ses gens, ceux qui en sont les experts » ; l’enseignement : un dépôt (amāna) « que la communauté tout entière a charge d’acquitter » . Finalités : préservation ; « la miséricorde, l’affection, l’amour, l’entraide et la sollicitude mutuelles se répandent parmi les gens » ; la voie du juste milieu.",
+      "resume": "Leçon 7 : apprendre le Coran et l’enseigner, « le meilleur d’entre vous est celui qui apprend le Coran et l’enseigne » (Bukhārī الْبُخَارِيّ, ʿUthmān عثمان). La préservation est garantie par Allah : « C’est Nous qui avons fait descendre le Rappel, et c’est Nous qui en sommes les gardiens » (al-Ḥijr 9). Apprendre : un devoir, « en le recevant de ses gens, ceux qui en sont les experts » ; l’enseignement : un dépôt (amāna الأمانة) « que la communauté tout entière a charge d’acquitter » . Finalités : préservation ; « la miséricorde, l’affection, l’amour, l’entraide et la sollicitude mutuelles se répandent parmi les gens » ; la voie du juste milieu.",
       "notes": [
         {
           "cible": "tamhid",
@@ -292,7 +292,7 @@
         },
         {
           "cible": "Le meilleur d’entre vous est celui qui apprend le Coran et l’enseigne",
-          "note": "Le duo indissociable du hadith : APPRENDRE ET ENSEIGNER, khayrukum glossé « le plus méritant d’entre vous ». L’analyse précise les deux versants : apprendre « en le recevant de ses gens, ceux qui en sont les experts en matière de récitation » ; enseigner « un dépôt (amāna) que la communauté tout entière a charge d’acquitter », celui qui a appris DOIT enseigner « afin de remporter le mérite formulé dans le hadith »."
+          "note": "Le duo indissociable du hadith : APPRENDRE ET ENSEIGNER, khayrukum glossé « le plus méritant d’entre vous ». L’analyse précise les deux versants : apprendre « en le recevant de ses gens, ceux qui en sont les experts en matière de récitation » ; enseigner « un dépôt (amāna الأمانة) que la communauté tout entière a charge d’acquitter », celui qui a appris DOIT enseigner « afin de remporter le mérite formulé dans le hadith »."
         },
         {
           "cible": "se répandent parmi les gens",
@@ -300,9 +300,9 @@
         }
       ],
       "points": [
-        "Le meilleur : apprendre ET enseigner (Bukhārī).",
+        "Le meilleur : apprendre ET enseigner (Bukhārī الْبُخَارِيّ).",
         "Préservation divine : al-Ḥijr 9, le fidèle en est l’instrument.",
-        "Apprendre des experts ; enseigner = amāna.",
+        "Apprendre des experts ; enseigner = amāna (الأمانة).",
         "Finalités : miséricorde, entraide, juste milieu."
       ],
       "vocabulaire": [
@@ -312,29 +312,29 @@
           "fr": "le meilleur d’entre vous : le plus méritant"
         }
       ],
-      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite) font foi."
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite مَالِكٍ) font foi."
     },
     "12811": {
       "auteur": "IA-3, vague W121 (14/12/2026)",
-      "resume": "Leçon 8 : entretenir la récitation, le tamhid ouvre par un cas scolaire (Khālid garde sa mémorisation, Idrīs l’oublie : la raison est l’entretien). Hadiths : « Entretenez ce Coran : par Celui qui détient l’âme de Muḥammad en Sa main, il est plus prompt à s’échapper que les chameaux entravés » (muttafaq ʿalayhi, Abū Mūsā) ; « le compagnon du Coran est à l’image des chameaux entravés : si l’on veille sur leur attache, on les garde ; si on les lâche, ils s’en vont » (muttafaq ʿalayhi, Ibn ʿUmar). Le manuel recommande une part quotidienne (wird) : « lire par exemple deux, cinq ou dix ḥizb par jour ».",
+      "resume": "Leçon 8 : entretenir la récitation, le tamhid ouvre par un cas scolaire (Khālid خالد garde sa mémorisation, Idrīs إِدْرِيس l’oublie : la raison est l’entretien). Hadiths : « Entretenez ce Coran : par Celui qui détient l’âme de Muḥammad (مُحَمَّدٌ) en Sa main, il est plus prompt à s’échapper que les chameaux entravés » (muttafaq متفق ʿalayhi عليه, Abū أَبُو Mūsā مُوسَى) ; « le compagnon du Coran est à l’image des chameaux entravés : si l’on veille sur leur attache, on les garde ; si on les lâche, ils s’en vont » (muttafaq ʿalayhi, Ibn ابن ʿUmar عمر). Le manuel recommande une part quotidienne (wird) : « lire par exemple deux, cinq ou dix ḥizb (الحزب) par jour ».",
       "notes": [
         {
           "cible": "tamhid",
-          "note": "Le tamhid NARRATIF, cas d’école : Khālid et Idrīs mémorisent chacun deux ḥizb au kuttāb ; l’année suivante, Idrīs « s’aperçut quʾil avait tout oublié », au contraire de Khālid : « quelle en est la raison ? ». La question naît de l’expérience des élèves avant le hadith : la pédagogie du manuel part du réel."
+          "note": "Le tamhid NARRATIF, cas d’école : Khālid (خالد) et Idrīs (إِدْرِيس) mémorisent chacun deux ḥizb (الحزب) au kuttāb (كتاب) ; l’année suivante, Idrīs « s’aperçut quʾil (قُلْ) avait tout oublié », au contraire de Khālid : « quelle en est la raison ? ». La question naît de l’expérience des élèves avant le hadith : la pédagogie du manuel part du réel."
         },
         {
           "cible": "il est plus prompt à s’échapper que les chameaux entravés",
-          "note": "L’image du chameau et sa gravité : le serment « par Celui qui détient l’âme de Muḥammad en Sa main » encadre la comparaison ; l’entrave (ʿiqāl, « corde dont on lie le chameau au-dessus du boulet », glossaire) est la révision ; et le manuel en tire le programme : « se fixer une part quotidienne (wird) », deux, cinq ou dix ḥizb par jour : « c’est ce qui poussa nos ancêtres à encourager la lecture du ḥizb régulier »."
+          "note": "L’image du chameau et sa gravité : le serment « par Celui qui détient l’âme de Muḥammad (مُحَمَّدٌ) en Sa main » encadre la comparaison ; l’entrave (ʿiqāl عِقَالٍ, « corde dont on lie le chameau au-dessus du boulet », glossaire) est la révision ; et le manuel en tire le programme : « se fixer une part quotidienne (wird) », deux, cinq ou dix ḥizb (الحزب) par jour : « c’est ce qui poussa nos ancêtres à encourager la lecture du ḥizb régulier »."
         },
         {
           "cible": "si l’on veille sur leur attache, on les garde",
-          "note": "La règle dérivée de la seconde image : veiller = réviser ; lâcher = oublier, « si on les lâche, ils s’en vont ». Le ṣāḥib al-qurʾān (glossaire : « celui qui l’a mémorisé par cœur ») n’est jamais acquis à lui-même : la mémorisation est un état ENTRETENU, pas un titre. La leçon adressée aux élèves de quatrième année est directe : « veiller à entretenir le Coran »."
+          "note": "La règle dérivée de la seconde image : veiller = réviser ; lâcher = oublier, « si on les lâche, ils s’en vont ». Le ṣāḥib (صاحب) al-qurʾān (glossaire : « celui qui l’a mémorisé par cœur ») n’est jamais acquis à lui-même : la mémorisation est un état ENTRETENU, pas un titre. La leçon adressée aux élèves de quatrième année est directe : « veiller à entretenir le Coran »."
         }
       ],
       "points": [
-        "Entretenez ce Coran, serment encadrant (muttafaq ʿalayhi).",
+        "Entretenez ce Coran, serment encadrant (muttafaq متفق ʿalayhi عليه).",
         "L’image du chameau entravé (ʿiqāl).",
-        "Le wird quotidien : deux, cinq ou dix ḥizb.",
+        "Le wird quotidien : deux, cinq ou dix ḥizb (الحزب).",
         "Veiller = réviser ; lâcher = oublier.",
         "La mémorisation est un état entretenu."
       ],
@@ -355,11 +355,11 @@
           "fr": "le compagnon du Coran : celui qui l’a mémorisé par cœur"
         }
       ],
-      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite) font foi."
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite مَالِكٍ) font foi."
     },
     "12814": {
       "auteur": "IA-3, vague W121 (14/12/2026)",
-      "resume": "Leçon 9 : la maîtrise dans la mémorisation, « L’expert dans le Coran sera avec les scribes nobles et dévoués (al-safara al-kirām al-barara)  ; et celui qui lit le Coran en y butant, alors même que cela lui coûte, aura deux récompenses » (muttafaq ʿalayhi, ʿĀʾisha). Glossaire : māhir = qui excelle ; al-safara = les anges écrivains, « ém issaires entre Allah et Sa création » ; al-kirām = « préservés de la souillure des péchés » ; al-barara = « les obéissants » ; yatatātaʾu = « qui trébuche… par faiblesse de mémorisation ».",
+      "resume": "Leçon 9 : la maîtrise dans la mémorisation, « L’expert dans le Coran sera avec les scribes nobles et dévoués (al-safara al-kirām al-barara)  ; et celui qui lit le Coran en y butant, alors même que cela lui coûte, aura deux récompenses » (muttafaq متفق ʿalayhi عليه, ʿĀʾisha عَائِشَة). Glossaire : māhir (الْمَاهِرِ) = qui excelle ; al-safara = les anges écrivains, « ém issaires entre Allah et Sa création » ; al-kirām = « préservés de la souillure des péchés » ; al-barara = « les obéissants » ; yatatātaʾu = « qui trébuche… par faiblesse de mémorisation ».",
       "notes": [
         {
           "cible": "tamhid",
@@ -371,11 +371,11 @@
         },
         {
           "cible": "aura deux récompenses",
-          "note": "Le buteur, doublement récompensé : une récompense pour la LECTURE, une pour la PEINE, « alors même que cela lui coûte » ; yatatātaʾu glossé : « qui trébuche dans sa récitation, dont la langue se prend par faiblesse de mémorisation ». L’école coranique honore le effort autant que le talent : l’objectif de la leçon invite pourtant à « devenir expert (māhir) », le buter est excusé, la maîtrise est visée."
+          "note": "Le buteur, doublement récompensé : une récompense pour la LECTURE, une pour la PEINE, « alors même que cela lui coûte » ; yatatātaʾu glossé : « qui trébuche dans sa récitation, dont la langue se prend par faiblesse de mémorisation ». L’école coranique honore le effort autant que le talent : l’objectif de la leçon invite pourtant à « devenir expert (māhir الْمَاهِرِ) », le buter est excusé, la maîtrise est visée."
         }
       ],
       "points": [
-        "L’expert → avec les safara, kirām, barara.",
+        "L’expert → avec les safara, kirām (كِرَامٍ), barara.",
         "Al-safara : anges émissaires, écrivains des actes.",
         "Maîtrise → attestation de purification.",
         "Le buteur → deux récompenses (lecture + peine).",
@@ -408,11 +408,11 @@
           "fr": "qui y bute : langue prise par faiblesse de mémorisation"
         }
       ],
-      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite) font foi."
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite مَالِكٍ) font foi."
     },
     "12816": {
       "auteur": "IA-3, vague W121 (14/12/2026)",
-      "resume": "Leçon 10 : embellir la voix, « Allah n’a jamais prêté une oreille aussi attentive à quoi que ce soit qu’à Son prophète qui, d’une belle voix, psalmodie le Coran et le récite à voix haute » (muttafaq ʿalayhi, Abū Hurayra) ; « ne fait pas partie des nôtres celui qui ne psalmodie pas le Coran » (Abū Dāwūd). Taghannī : embellir la récitation et la moduler, deux voies : l’exécution (adāʾ, articuler les lettres depuis leurs makhārij) et la belle voix ; sagesse : la récitation perfectionnée « trouve accès dans les âmes des auditeurs », invite aux ordres du Seigneur ; la taṭrīb « agit sur la tendresse du cœur et fait couler les larmes ».",
+      "resume": "Leçon 10 : embellir la voix, « Allah n’a jamais prêté une oreille aussi attentive à quoi que ce soit qu’à Son prophète qui, d’une belle voix, psalmodie le Coran et le récite à voix haute » (muttafaq متفق ʿalayhi عليه, Abū أَبُو Hurayra هريرة) ; « ne fait pas partie des nôtres celui qui ne psalmodie pas le Coran » (Abū Dāwūd دَاوُدُ). Taghannī (التَّغَنِّي) : embellir la récitation et la moduler, deux voies : l’exécution (adāʾ أَدَاء, articuler les lettres depuis leurs makhārij مخارج) et la belle voix ; sagesse : la récitation perfectionnée « trouve accès dans les âmes des auditeurs », invite aux ordres du Seigneur ; la taṭrīb « agit sur la tendresse du cœur et fait couler les larmes ».",
       "notes": [
         {
           "cible": "tamhid",
@@ -420,17 +420,17 @@
         },
         {
           "cible": "Allah n’a jamais prêté une oreille aussi attentive",
-          "note": "Le summum de l’écoute : mā adhina glossé, « a écouté avec attention, allusion à la SATISFACTION et à l’acceptation » ; l’objet : Son prophète « qui, d’une belle voix, psalmodie le Coran et le récite à voix haute ». Et la formule d’Abū Dāwūd qui suit dans l’analyse : « ne fait pas partie des nôtres celui qui ne psalmodie pas », la psalmodie est de l’ethos même de la communauté ; la belle voix d’Usayd (leçon 3) en est l’exemple."
+          "note": "Le summum de l’écoute : mā adhina glossé, « a écouté avec attention, allusion à la SATISFACTION et à l’acceptation » ; l’objet : Son prophète « qui, d’une belle voix, psalmodie le Coran et le récite à voix haute ». Et la formule d’Abū Dāwūd (دَاوُدُ) qui suit dans l’analyse : « ne fait pas partie des nôtres celui qui ne psalmodie pas », la psalmodie est de l’ethos même de la communauté ; la belle voix d’Usayd (leçon 3) en est l’exemple."
         },
         {
           "cible": "Mettre à profit une belle voix",
-          "note": "Les deux voies de la psalmodie, puis sa sagesse : « embellir l’exécution (adāʾ) : articuler les lettres et les faire sortir de leurs points d’articulation (makhārij), afin que le Coran apparaisse clair et limpide » + la belle voix ; puis le pourquoi : « plus elle trouve accès dans les âmes des auditeurs, et plus elle invite à accomplir les ordres du Seigneur » ; la taṭrīb « agit sur la tendresse du cœur et fait couler les larmes », l’esthétique au service de l’édification ; l’objectif 3 relie au tajwīd : « perfectionner et embellir MA récitation »."
+          "note": "Les deux voies de la psalmodie, puis sa sagesse : « embellir l’exécution (adāʾ أَدَاء) : articuler les lettres et les faire sortir de leurs points d’articulation (makhārij مخارج), afin que le Coran apparaisse clair et limpide » + la belle voix ; puis le pourquoi : « plus elle trouve accès dans les âmes des auditeurs, et plus elle invite à accomplir les ordres du Seigneur » ; la taṭrīb « agit sur la tendresse du cœur et fait couler les larmes », l’esthétique au service de l’édification ; l’objectif 3 relie au tajwīd (تَجْوِيد) : « perfectionner et embellir MA récitation »."
         }
       ],
       "points": [
         "L’écoute divine : nul plus volontiers que la psalmodie.",
         "« Ne fait pas partie des nôtres celui qui ne psalmodie pas ».",
-        "Deux voies : adāʾ clair (makhārij) + belle voix.",
+        "Deux voies : adāʾ (أَدَاء) clair (makhārij مخارج) + belle voix.",
         "Sagesse : accès aux âmes, invitation aux ordres.",
         "Taṭrīb : tendresse du cœur, larmes."
       ],
@@ -446,11 +446,11 @@
           "fr": "psalmodie : embellir la récitation et la moduler"
         }
       ],
-      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite) font foi."
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite مَالِكٍ) font foi."
     },
     "12818": {
       "auteur": "IA-3, vague W121 (14/12/2026)",
-      "resume": "Leçon 11 : écouter le Coran par autrui, le Prophète ﷺ à Ibn Masʿūd : « Récite-moi le Coran » ; l’étonnement du Compagnon (« dois-je te le réciter, à toi sur qui il a été descendu ? »), la réponse : « J’aime l’entendre d’un autre que moi ». Al-Nisāʾ récitée jusqu’au verset du témoin (41) : « il te suffit, maintenant », « ses deux yeux versaient des larmes » (muttafaq ʿalayhi). L’analyse : le récitant « se préoccupe le plus souvent de mémoriser… tout occupé quʾil est à régler les mots » ; « l’auditeur, lui, médite et considère ».",
+      "resume": "Leçon 11 : écouter le Coran par autrui, le Prophète ﷺ à Ibn (ابن) Masʿūd (مَسْعُود) : « Récite-moi le Coran » ; l’étonnement du Compagnon (« dois-je te le réciter, à toi sur qui il a été descendu ? »), la réponse : « J’aime l’entendre d’un autre que moi ». Al-Nisāʾ récitée jusqu’au verset du témoin (41) : « il te suffit, maintenant », « ses deux yeux versaient des larmes » (muttafaq متفق ʿalayhi عليه). L’analyse : le récitant « se préoccupe le plus souvent de mémoriser… tout occupé quʾil (قُلْ) est à régler les mots » ; « l’auditeur, lui, médite et considère ».",
       "notes": [
         {
           "cible": "tamhid",
@@ -458,7 +458,7 @@
         },
         {
           "cible": "J’aime l’entendre d’un autre que moi",
-          "note": "La scène d’humilité : le Prophète ﷺ DEMANDE la récitation ; l’étonnement d’Ibn Masʿūd (« à toi sur qui il a été descendu ! ») et la réponse qui tranche. L’analyse en donne la raison précise : le récitant « se préoccupe le plus souvent de mémoriser… tout occupé quʾil est à régler les mots et leur exécution » ; « l’auditeur, lui, médite et considère », surtout « avec maîtrise et belle voix » (rejoindre la leçon 10)."
+          "note": "La scène d’humilité : le Prophète ﷺ DEMANDE la récitation ; l’étonnement d’Ibn Masʿūd (مَسْعُود) (« à toi sur qui il a été descendu ! ») et la réponse qui tranche. L’analyse en donne la raison précise : le récitant « se préoccupe le plus souvent de mémoriser… tout occupé quʾil (قُلْ) est à régler les mots et leur exécution » ; « l’auditeur, lui, médite et considère », surtout « avec maîtrise et belle voix » (rejoindre la leçon 10)."
         },
         {
           "cible": "ses deux yeux versaient des larmes",
@@ -466,7 +466,7 @@
         }
       ],
       "points": [
-        "Le Prophète ﷺ demande la récitation (muttafaq ʿalayhi).",
+        "Le Prophète ﷺ demande la récitation (muttafaq متفق ʿalayhi عليه).",
         "Récitant : réglé par les mots ; auditeur : médite et considère.",
         "Al-Nisāʾ 41, le verset du témoin.",
         "Les larmes : miséricorde pour sa communauté.",
@@ -489,11 +489,11 @@
           "fr": "versent des larmes, par miséricorde pour la communauté"
         }
       ],
-      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite) font foi."
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite مَالِكٍ) font foi."
     },
     "12822": {
       "auteur": "IA-3, vague W121 (14/12/2026)",
-      "resume": "Leçon 12 : réciter dans les demeures, « Ne faites pas de vos demeures des tombeaux : le démon prend la fuite devant la demeure où est récitée la sourate al-Baqara » (Muslim, Abū Hurayra). Glossaire : les demeures « vides d’œuvre et de récitation… vous n’y soyez pareils à des morts » ; yanfiru, « il repousse et se détourne avec le plus profond dédain ». L’analyse : « la demeure où Allah est évoqué, comparée à celle où Allah n’est pas évoqué, est à l’image du vivant comparé au mort » (Muslim, Abū Mūsā).",
+      "resume": "Leçon 12 : réciter dans les demeures, « Ne faites pas de vos demeures des tombeaux : le démon prend la fuite devant la demeure où est récitée la sourate al-Baqara » (Muslim مسلم, Abū أَبُو Hurayra هريرة). Glossaire : les demeures « vides d’œuvre et de récitation… vous n’y soyez pareils à des morts » ; yanfiru, « il repousse et se détourne avec le plus profond dédain ». L’analyse : « la demeure où Allah est évoqué, comparée à celle où Allah n’est pas évoqué, est à l’image du vivant comparé au mort » (Muslim, Abū Mūsā مُوسَى).",
       "notes": [
         {
           "cible": "tamhid",
@@ -501,16 +501,16 @@
         },
         {
           "cible": "Ne faites pas de vos demeures des tombeaux",
-          "note": "L’interdit déchiffré par l’analyse : ne pas laisser les demeures « vides d’évocation (dhikr) et d’obéissance », « elles seraient alors semblables aux tombeaux, et leurs occupants pareils à des morts » : « l’œuvre du défunt a pris fin ». La formule est sévère : « celui qui n’évoque pas Allah dans sa demeure et n’y récite pas le Coran EN FAIT un tombeau et s’y fait un mort » ; et le pendant lumineux (Abū Mūsā, Muslim) : la demeure évoquée = le vivant."
+          "note": "L’interdit déchiffré par l’analyse : ne pas laisser les demeures « vides d’évocation (dhikr ذكر) et d’obéissance », « elles seraient alors semblables aux tombeaux, et leurs occupants pareils à des morts » : « l’œuvre du défunt a pris fin ». La formule est sévère : « celui qui n’évoque pas Allah dans sa demeure et n’y récite pas le Coran EN FAIT un tombeau et s’y fait un mort » ; et le pendant lumineux (Abū أَبُو Mūsā مُوسَى, Muslim مسلم) : la demeure évoquée = le vivant."
         },
         {
           "cible": "le démon prend la fuite devant la demeure où est récitée",
-          "note": "La règle positive qui suit l’interdit : la fuite du démon (yanfiru, glossaire : « il repousse et se détourne avec le plus profond dédain », avec le kasra du fāʾ pour la forme la plus pure) . La raison de l’élection d’al-Baqara rejoint les leçons précédentes : la plus grande sourate, la plus complète (leçons 2 et 6, « deux lumières ») : le démon fuit devant elle."
+          "note": "La règle positive qui suit l’interdit : la fuite du démon (yanfiru, glossaire : « il repousse et se détourne avec le plus profond dédain », avec le kasra du fāʾ فِى pour la forme la plus pure) . La raison de l’élection d’al-Baqara rejoint les leçons précédentes : la plus grande sourate, la plus complète (leçons 2 et 6, « deux lumières ») : le démon fuit devant elle."
         }
       ],
       "points": [
-        "Demeure sans dhikr = tombeau ; occupant = mort.",
-        "Demeure évoquée = vivant (Muslim, Abū Mūsā).",
+        "Demeure sans dhikr (ذكر) = tombeau ; occupant = mort.",
+        "Demeure évoquée = vivant (Muslim مسلم, Abū أَبُو Mūsā مُوسَى).",
         "Le démon fuit devant al-Baqara récitée.",
         "La faveur du Coran s’étend au temps et au lieu."
       ],
@@ -526,11 +526,11 @@
           "fr": "il prend la fuite : repousse avec dédain (kasra pure)"
         }
       ],
-      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite) font foi."
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite مَالِكٍ) font foi."
     },
     "12827": {
       "auteur": "IA-3, vague W121 (14/12/2026)",
-      "resume": "Leçon 13 : la réunion pour réciter et étudier, « des gens ne se réunissent pas dans l’une des maisons d’Allah pour réciter le Livre et l’étudier ensemble, sans que la sérénité (sakīna) ne descende sur eux, que la miséricorde ne les couvre, que les anges ne les entourent et qu’Allah ne les mentionne auprès de ceux qui sont auprès de Lui » (Muslim, Abū Hurayra). Glossaire : les maisons d’Allah = les mosquées ; la sakīna = « une réalité qu’Allah projette dans les cœurs » ; la mention « au sein de l’assemblée suprême (al-malaʾ al-aʿlā) ». Les cercles : étudiants « ou du commun des gens auprès des savants ».",
+      "resume": "Leçon 13 : la réunion pour réciter et étudier, « des gens ne se réunissent pas dans l’une des maisons d’Allah pour réciter le Livre et l’étudier ensemble, sans que la sérénité (sakīna السكينة) ne descende sur eux, que la miséricorde ne les couvre, que les anges ne les entourent et qu’Allah ne les mentionne auprès de ceux qui sont auprès de Lui » (Muslim مسلم, Abū أَبُو Hurayra هريرة). Glossaire : les maisons d’Allah = les mosquées ; la sakīna = « une réalité qu’Allah projette dans les cœurs » ; la mention « au sein de l’assemblée suprême (al-malaʾ al-aʿlā) ». Les cercles : étudiants « ou du commun des gens auprès des savants ».",
       "notes": [
         {
           "cible": "tamhid",
@@ -542,12 +542,12 @@
         },
         {
           "cible": "qu’Allah ne les mentionne auprès de ceux qui sont auprès de Lui",
-          "note": "Les quatre réalités, en gradation montante : 1) la sakīna descend, « une réalité qu’Allah projette dans les cœurs, lesquels dès lors s’apaisent et se calment » ; 2) la miséricorde COUVRE (ghashiyat, « les a enveloppés ») ; 3) les angles entourent ; 4) Allah LES MENTIONNE « au sein de l’assemblée suprême (al-malaʾ al-aʿlā) » (glossaire) : le cercle terrestre devient connu du ciel."
+          "note": "Les quatre réalités, en gradation montante : 1) la sakīna (السكينة) descend, « une réalité qu’Allah projette dans les cœurs, lesquels dès lors s’apaisent et se calment » ; 2) la miséricorde COUVRE (ghashiyat, « les a enveloppés ») ; 3) les angles entourent ; 4) Allah LES MENTIONNE « au sein de l’assemblée suprême (al-malaʾ al-aʿlā) » (glossaire) : le cercle terrestre devient connu du ciel."
         }
       ],
       "points": [
-        "Quatre réalités : sakīna, miséricorde, anges, mention.",
-        "La sakīna : réalité projetée dans les cœurs.",
+        "Quatre réalités : sakīna (السكينة), miséricorde, anges, mention.",
+        "La sakīna (السكينة) : réalité projetée dans les cœurs.",
         "La mention : dans l’assemblée suprême (al-malaʾ al-aʿlā).",
         "Cercles : étudiants comme commun des gens.",
         "Le Livre, « tout le reste en procède »."
@@ -574,11 +574,11 @@
           "fr": "Allah les mentionne, dans l’assemblée suprême"
         }
       ],
-      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite) font foi."
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite مَالِكٍ) font foi."
     },
     "12829": {
       "auteur": "IA-3, vague W121 (14/12/2026)",
-      "resume": "Leçon 14 : l’effet du Coran sur son compagnon, « celui qui n’a rien du Coran dans son sein est comme une maison en ruine » (Tirmidhī, « tradition bonne et authentique », Ibn ʿAbbās) ; et « il sera dit au compagnon du Coran : lis et élève-toi, et psalmodie posément comme tu psalmodiais en ce bas-monde, car ton rang se trouve au niveau du dernier verset que tu liras » (Abū Dāwūd, Tirmidhī, Ibn ʿAmr). Glossaire : jawf = le cœur ; al-bayt al-kharib = « vide de bien et d’habitants » ; irtaqi = « monte les degrés du Paradis à la mesure de ce que tu as mémorisé » ; rattil = tartīl, « prendre son temps, articuler les lettres et les voyelles ».",
+      "resume": "Leçon 14 : l’effet du Coran sur son compagnon, « celui qui n’a rien du Coran dans son sein est comme une maison en ruine » (Tirmidhī الترمذي, « tradition bonne et authentique », Ibn ابن ʿAbbās عَبَّاس) ; et « il sera dit au compagnon du Coran : lis et élève-toi, et psalmodie posément comme tu psalmodiais en ce bas-monde, car ton rang se trouve au niveau du dernier verset que tu liras » (Abū أَبُو Dāwūd دَاوُدُ, Tirmidhī, Ibn ʿAmr عمر). Glossaire : jawf (جوف) = le cœur ; al-bayt al-kharib = « vide de bien et d’habitants » ; irtaqi = « monte les degrés du Paradis à la mesure de ce que tu as mémorisé » ; rattil = tartīl (التَّرْتِيلِ), « prendre son temps, articuler les lettres et les voyelles ».",
       "notes": [
         {
           "cible": "tamhid",
@@ -586,16 +586,16 @@
         },
         {
           "cible": "est comme une maison en ruine",
-          "note": "L’image du cœur vide : jawf glossé, « son cœur » ; al-bayt al-kharib, « celle qui est vide de bien et d’habitants ». Le hadith (classement assumé par Tirmidhī : ḥasan ṣaḥīḥ) dit le NÉANT de la vie sans Coran : une structure debout mais inhabitée ; le pendant positif : le cœur habitée par la récitation (leçons 12-13 : demeure vivante, assemblée bénie)."
+          "note": "L’image du cœur vide : jawf (جوف) glossé, « son cœur » ; al-bayt al-kharib, « celle qui est vide de bien et d’habitants ». Le hadith (classement assumé par Tirmidhī الترمذي : ḥasan الحسن ṣaḥīḥ صحيح) dit le NÉANT de la vie sans Coran : une structure debout mais inhabitée ; le pendant positif : le cœur habitée par la récitation (leçons 12-13 : demeure vivante, assemblée bénie)."
         },
         {
           "cible": "ton rang se trouve au niveau du dernier verset que tu liras",
-          "note": "L’ascension du compagnon du Coran : « lis et élève-toi » (irtaqi, « monte les degrés du Paradis à la mesure de ce que tu as mémorisé ») ; « psalmodie posément COMME TU PSALMODIAIS en ce bas-monde » (rattil, tartīl : prendre son temps, articuler) : l’au-delà CONTINUE la pratique d’ici-bas . Et la mesure du rang est la récitation même : le dernier verset lu, le mérite se lit sur le parcours, pas sur le titre."
+          "note": "L’ascension du compagnon du Coran : « lis et élève-toi » (irtaqi, « monte les degrés du Paradis à la mesure de ce que tu as mémorisé ») ; « psalmodie posément COMME TU PSALMODIAIS en ce bas-monde » (rattil, tartīl التَّرْتِيلِ : prendre son temps, articuler) : l’au-delà CONTINUE la pratique d’ici-bas . Et la mesure du rang est la récitation même : le dernier verset lu, le mérite se lit sur le parcours, pas sur le titre."
         }
       ],
       "points": [
-        "Cœur sans Coran = maison en ruine (ḥasan ṣaḥīḥ).",
-        "Jawf = le cœur ; bayt kharib = vide, inhabitée.",
+        "Cœur sans Coran = maison en ruine (ḥasan الحسن ṣaḥīḥ صحيح).",
+        "Jawf (جوف) = le cœur ; bayt (بَيْتُ) kharib = vide, inhabitée.",
         "« Lis et élève-toi », degrés à la mesure de la mémorisation.",
         "Psalmodie posée, comme en ce bas-monde.",
         "Le rang = le dernier verset lu."
@@ -622,11 +622,11 @@
           "fr": "psalmodie posément (tartīl) : sans hâte, articuler"
         }
       ],
-      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite) font foi."
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite مَالِكٍ) font foi."
     },
     "12830": {
       "auteur": "IA-3, vague W121 (14/12/2026)",
-      "resume": "Leçon 15 : les quatre états (muttafaq ʿalayhi, Abū Mūsā) : le croyant qui récite = « comme le cédrat (utrujja) : son parfum est agréable et son goût est agréable » ; le croyant qui ne récite pas = la datte, « n’a point de parfum, et son goût est doux » ; l’hypocrite qui récite = le basilic (rayḥāna), « parfum agréable et goût amer » ; l’hypocrite qui ne récite pas = la coloquinte (ḥanẓala), « n’a point de parfum et son goût est amer ». Glossaire : al-munāfiq, « celui qui montre une chose et en recèle une autre » . L’analyse : le croyant récitant agissant est « bon pour lui-même comme pour autrui ».",
+      "resume": "Leçon 15 : les quatre états (muttafaq متفق ʿalayhi عليه, Abū أَبُو Mūsā مُوسَى) : le croyant qui récite = « comme le cédrat (utrujja) : son parfum est agréable et son goût est agréable » ; le croyant qui ne récite pas = la datte, « n’a point de parfum, et son goût est doux » ; l’hypocrite qui récite = le basilic (rayḥāna الرَّيْحَانَةِ), « parfum agréable et goût amer » ; l’hypocrite qui ne récite pas = la coloquinte (ḥanẓala حنظلة), « n’a point de parfum et son goût est amer ». Glossaire : al-munāfiq, « celui qui montre une chose et en recèle une autre » . L’analyse : le croyant récitant agissant est « bon pour lui-même comme pour autrui ».",
       "notes": [
         {
           "cible": "tamhid",
@@ -634,7 +634,7 @@
         },
         {
           "cible": "son parfum est agréable et son goût est agréable",
-          "note": "La DOUBLE mesure du hadith, à lire comme une grille 2×2 : le GOÛT = le fruit pour soi (l’intérieur, foi sincère) ; le PARFUM = ce qui se répand autour (le bénéfice pour autrui, la récitation connue) . Le cédrat a les deux : le croyant récitant et agissant est « bon pour lui-même comme pour autrui » (analyse) ; la datte : doux pour soi, rien pour autrui ; le basilic : réputation sans sincérité (rayḥāna, plante au parfum de rose et de jasmin, glossaire) ; la coloquinte : ni l’un ni l’autre."
+          "note": "La DOUBLE mesure du hadith, à lire comme une grille 2×2 : le GOÛT = le fruit pour soi (l’intérieur, foi sincère) ; le PARFUM = ce qui se répand autour (le bénéfice pour autrui, la récitation connue) . Le cédrat a les deux : le croyant récitant et agissant est « bon pour lui-même comme pour autrui » (analyse) ; la datte : doux pour soi, rien pour autrui ; le basilic : réputation sans sincérité (rayḥāna الرَّيْحَانَةِ, plante au parfum de rose et de jasmin, glossaire) ; la coloquinte : ni l’un ni l’autre."
         },
         {
           "cible": "que même les chameaux refusent",
@@ -675,11 +675,11 @@
           "fr": "l’hypocrite : apparent ≠ intime"
         }
       ],
-      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite) font foi."
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite مَالِكٍ) font foi."
     },
     "12834": {
       "auteur": "IA-3, vague W121 (14/12/2026)",
-      "resume": "Leçon 16 : la hiérarchie par le Coran, « certes, Allah, par ce Livre, élève des peuples et en abaisse d’autres » (Muslim, ʿUmar). Deux groupes : celui qui suit la guidée et « acquis par lui élévation et noblesse », celui qui s’en détourne et « demeuré à la traîne du cortège de la gloire ». Causes de l’élévation : le Coran « n’a pas fait descendre… pour être seulement récité… mais pour la guidée et la réforme », méditation (al-Nisāʾ 82), compréhension, mise en pratique, éthique. Détournement : « Allah l’abaisse et l’humilie, le fait rester en retrait du cortège de la civilisation et des valeurs de l’humanité ».",
+      "resume": "Leçon 16 : la hiérarchie par le Coran, « certes, Allah, par ce Livre, élève des peuples et en abaisse d’autres » (Muslim مسلم, ʿUmar عمر). Deux groupes : celui qui suit la guidée et « acquis par lui élévation et noblesse », celui qui s’en détourne et « demeuré à la traîne du cortège de la gloire ». Causes de l’élévation : le Coran « n’a pas fait descendre… pour être seulement récité… mais pour la guidée et la réforme », méditation (al-Nisāʾ 82), compréhension, mise en pratique, éthique. Détournement : « Allah l’abaisse et l’humilie, le fait rester en retrait du cortège de la civilisation et des valeurs de l’humanité ».",
       "notes": [
         {
           "cible": "tamhid",
@@ -687,7 +687,7 @@
         },
         {
           "cible": "Certes, Allah, par ce Livre, élève des peuples et en abaisse d’autres",
-          "note": "La règle des peuples, et sa cause : yarfaʿu glossé « rend puissant et glorieux », yaḍaʿu « humilie et rabaisse ». L’analyse donne la clé : le Coran « n’a pas fait descendre… pour être SEULEMENT récité… mais pour la guidée et la réforme », d’où l’ordre de le méditer (al-Nisāʾ 82 : « s’il provenait d’un autre qu’Allah, ils y trouveraient certes maintes contradictions ») : compréhension + pratique + éthique = élévation."
+          "note": "La règle des peuples, et sa cause : yarfaʿu (يرفع) glossé « rend puissant et glorieux », yaḍaʿu (يضع) « humilie et rabaisse ». L’analyse donne la clé : le Coran « n’a pas fait descendre… pour être SEULEMENT récité… mais pour la guidée et la réforme », d’où l’ordre de le méditer (al-Nisāʾ 82 : « s’il provenait d’un autre qu’Allah, ils y trouveraient certes maintes contradictions ») : compréhension + pratique + éthique = élévation."
         },
         {
           "cible": "Allah l’abaisse et l’humilie",
@@ -695,9 +695,9 @@
         }
       ],
       "points": [
-        "Allah élève et abaisse par ce Livre (Muslim).",
+        "Allah élève et abaisse par ce Livre (Muslim مسلم).",
         "Le Coran : guidée et réforme, pas récitation seule.",
-        "Nisāʾ 82 : la méditation (pas de contradictions).",
+        "Nisāʾ (النساء) 82 : la méditation (pas de contradictions).",
         "Élévation = compréhension + pratique + éthique.",
         "Détournement = retard civilisationnel."
       ],
@@ -713,11 +713,11 @@
           "fr": "abaisse : humilie et rabaisse"
         }
       ],
-      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite) font foi."
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite مَالِكٍ) font foi."
     },
     "12840": {
       "auteur": "IA-3, vague W121 (14/12/2026)",
-      "resume": "Leçon 17 : la quête du savoir, « quiconque emprunte une voie pour y chercher un savoir, Allah lui facilite une voie vers le Paradis » (Muslim, Abū Hurayra) ; variante ḥasan (Abū Dāwūd, Tirmidhī : Livre du savoir) : « et certes, les anges abaissent leurs ailes pour le chercheur de savoir, par satisfaction de ce quʾil fait ». Voies : « quel que soit celui qui l’emprunte et quelle que soit la voie », sensible (voyage vers « les mosquées, les écoles et les universités ») ou spirituelle (« le recours aux savants ») ; logique : « la rétribution… relève de la même nature que son œuvre ».",
+      "resume": "Leçon 17 : la quête du savoir, « quiconque emprunte une voie pour y chercher un savoir, Allah lui facilite une voie vers le Paradis » (Muslim مسلم, Abū أَبُو Hurayra هريرة) ; variante ḥasan (الحسن) (Abū Dāwūd دَاوُدُ, Tirmidhī الترمذي : Livre du savoir) : « et certes, les anges abaissent leurs ailes pour le chercheur de savoir, par satisfaction de ce quʾil (قُلْ) fait ». Voies : « quel que soit celui qui l’emprunte et quelle que soit la voie », sensible (voyage vers « les mosquées, les écoles et les universités ») ou spirituelle (« le recours aux savants ») ; logique : « la rétribution… relève de la même nature que son œuvre ».",
       "notes": [
         {
           "cible": "tamhid",
@@ -729,11 +729,11 @@
         },
         {
           "cible": "les anges abaissent leurs ailes",
-          "note": "L’hommage angélique, dans la variante ḥasan (Abū Dāwūd, Tirmidhī, Livre du savoir) : les anges « abaissent leurs ailes pour le chercheur de savoir, PAR SATISFACTION de ce quʾil fait », le même hommage qu’à l’élu du Jour (coran leçons 6 : l’ange jamais descendu) : le savoir attire la miséricorde."
+          "note": "L’hommage angélique, dans la variante ḥasan (الحسن) (Abū أَبُو Dāwūd دَاوُدُ, Tirmidhī الترمذي, Livre du savoir) : les anges « abaissent leurs ailes pour le chercheur de savoir, PAR SATISFACTION de ce quʾil (قُلْ) fait », le même hommage qu’à l’élu du Jour (coran leçons 6 : l’ange jamais descendu) : le savoir attire la miséricorde."
         }
       ],
       "points": [
-        "Voie du savoir → voie du Paradis (Muslim).",
+        "Voie du savoir → voie du Paradis (Muslim مسلم).",
         "Anges abaissent leurs ailes, par satisfaction.",
         "Quelle que soit la voie : voyage ou recours aux savants.",
         "Rétribution de même nature que l’œuvre."
@@ -750,15 +750,15 @@
           "fr": "y cherche un savoir : y recherche une science"
         }
       ],
-      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite) font foi."
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite مَالِكٍ) font foi."
     },
     "12842": {
       "auteur": "IA-3, vague W121 (14/12/2026)",
-      "resume": "Leçon 18 : la compréhension de la religion, « celui à qui Allah veut du bien, Il lui accorde la compréhension approfondie de la religion » (muttafaq ʿalayhi, Muʿāwiya). Glossaire : yufaqqihhu, « le rend apte à saisir ses subtilités, ses finalités et ses buts » ; al-dīn, « les statuts d’Allah en matière de doctrine, de cultes, de transactions et d’éthique ». Distinction : connaisseur approfondi = saisir les finalités ; « celui qui n’en connaît que les mots et les textes, et qui n’en est pas un ». Acquisition : étude, effort, assiduité + guidée (al-Baqara 282 : « Craignez Allah : Allah vous enseignera » ; al-Kahf 65 : une science émanant de Nous).",
+      "resume": "Leçon 18 : la compréhension de la religion, « celui à qui Allah veut du bien, Il lui accorde la compréhension approfondie de la religion » (muttafaq متفق ʿalayhi عليه, Muʿāwiya مُعَاوِيَة). Glossaire : yufaqqihhu, « le rend apte à saisir ses subtilités, ses finalités et ses buts » ; al-dīn, « les statuts d’Allah en matière de doctrine, de cultes, de transactions et d’éthique ». Distinction : connaisseur approfondi = saisir les finalités ; « celui qui n’en connaît que les mots et les textes, et qui n’en est pas un ». Acquisition : étude, effort, assiduité + guidée (al-Baqara 282 : « Craignez Allah : Allah vous enseignera » ; al-Kahf 65 : une science émanant de Nous).",
       "notes": [
         {
           "cible": "tamhid",
-          "note": "Le bilan du tamhid : la compréhension approfondie « rapporte des effets louables à l’individu comme à la société », et épargne « tous les effets négatifs dont souffrent certaines sociétés et certains individus FAUTE de cette compréhension ». Le fiqh du dīn est une question sociale, pas seulement personnelle."
+          "note": "Le bilan du tamhid : la compréhension approfondie « rapporte des effets louables à l’individu comme à la société », et épargne « tous les effets négatifs dont souffrent certaines sociétés et certains individus FAUTE de cette compréhension ». Le fiqh (فِقْه) du dīn (دِين) est une question sociale, pas seulement personnelle."
         },
         {
           "cible": "Il lui accorde la compréhension approfondie de la religion",
@@ -766,14 +766,14 @@
         },
         {
           "cible": "Craignez Allah",
-          "note": "La double source de la compréhension : humaine, « par l’étude, l’effort et l’assiduité » ; divine, « le procède aussi de la réussite accordée par Allah et de Sa guidée » : al-Baqara 282, « Craignez Allah : Allah vous enseignera » (la taqwā comme porte du savoir) ; al-Kahf 65, le serviteur « instruit d’une science émanant de Nous ». Le savoir de la religion se reçoit à double détente."
+          "note": "La double source de la compréhension : humaine, « par l’étude, l’effort et l’assiduité » ; divine, « le procède aussi de la réussite accordée par Allah et de Sa guidée » : al-Baqara 282, « Craignez Allah : Allah vous enseignera » (la taqwā التَّقْوَى comme porte du savoir) ; al-Kahf 65, le serviteur « instruit d’une science émanant de Nous ». Le savoir de la religion se reçoit à double détente."
         }
       ],
       "points": [
-        "Bien voulu d’Allah → compréhension du dīn (muttafaq ʿalayhi).",
-        "Fiqh = finalités et buts ; mots seuls = pas assez.",
+        "Bien voulu d’Allah → compréhension du dīn (دِين) (muttafaq متفق ʿalayhi عليه).",
+        "Fiqh (فِقْه) = finalités et buts ; mots seuls = pas assez.",
         "Al-dīn : doctrine, cultes, transactions, éthique.",
-        "Étude et effort ; taqwā → enseignement (Baqara 282).",
+        "Étude et effort ; taqwā (التَّقْوَى) → enseignement (Baqara 282).",
         "Kahf 65, une science émanant de Nous."
       ],
       "vocabulaire": [
@@ -788,11 +788,11 @@
           "fr": "la religion : doctrine, cultes, transactions, éthique"
         }
       ],
-      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite) font foi."
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite مَالِكٍ) font foi."
     },
     "12845": {
       "auteur": "IA-3, vague W121 (14/12/2026)",
-      "resume": "Leçon 19 : la sincérité dans la quête du savoir, « quiconque apprend une science parmi celles par lesquelles on recherche la face d’Allah, et ne l’apprend que pour obtenir par elle un bien de ce bas-monde, ne trouvera pas l’odeur du Paradis au Jour de la résurrection » (Abū Dāwūd, chaîne authentique, Abū Hurayra). Glossaire : wajha llāh = « rechercher par elle l’agrément d’Allah » ; ʿaraḍan = « un avantage de ce bas-monde » ; ʿarfa l-janna = « son parfum agréable ». Preuves : al-Bayyina 5 (culte exclusif) ; « les œuvres ne valent que par les intentions », « l’intention est le fondement de toute œuvre ».",
+      "resume": "Leçon 19 : la sincérité dans la quête du savoir, « quiconque apprend une science parmi celles par lesquelles on recherche la face d’Allah, et ne l’apprend que pour obtenir par elle un bien de ce bas-monde, ne trouvera pas l’odeur du Paradis au Jour de la résurrection » (Abū أَبُو Dāwūd دَاوُدُ, chaîne authentique, Abū Hurayra هريرة). Glossaire : wajha llāh (الله) = « rechercher par elle l’agrément d’Allah » ; ʿaraḍan (أَعْرَضَ) = « un avantage de ce bas-monde » ; ʿarfa (عَرْفَ) l-janna = « son parfum agréable ». Preuves : al-Bayyina 5 (culte exclusif) ; « les œuvres ne valent que par les intentions », « l’intention est le fondement de toute œuvre ».",
       "notes": [
         {
           "cible": "tamhid",
@@ -800,11 +800,11 @@
         },
         {
           "cible": "ne trouvera pas l’odeur du Paradis au Jour de la résurrection",
-          "note": "La sanction de l’intention mixte : apprendre une science « par lesquelles on recherche la face d’Allah » puis « ne l’apprend QUE pour obtenir par elle un bien de ce bas-monde » (ʿaraḍan glossé : « un avantage ») : « ne trouvera pas l’odeur du Paradis » (ʿarfa glossé : son parfum). Le sabre de la leçon : la même science peut être Paradis ou perte : tout se joue sur le pourquoi ; la question de l’analyse : « quand l’homme n’est-il pas sincère ? », fonction, gain, prestige."
+          "note": "La sanction de l’intention mixte : apprendre une science « par lesquelles on recherche la face d’Allah » puis « ne l’apprend QUE pour obtenir par elle un bien de ce bas-monde » (ʿaraḍan أَعْرَضَ glossé : « un avantage ») : « ne trouvera pas l’odeur du Paradis » (ʿarfa عَرْفَ glossé : son parfum). Le sabre de la leçon : la même science peut être Paradis ou perte : tout se joue sur le pourquoi ; la question de l’analyse : « quand l’homme n’est-il pas sincère ? », fonction, gain, prestige."
         },
         {
           "cible": "Les œuvres ne valent que par les intentions",
-          "note": "Le fondement théorique : « l’intention est le fondement de toute œuvre : par elle l’œuvre est valide, et selon elle la rétribution et la récompense » ; preuve coranique : al-Bayyina 5, « d’adorer Allah, Lui vouant un culte exclusif et sincère » ; et l’analyse sait que « la quête du savoir et son enseignement SONT une adoration », donc soumis à la règle des intentions ; le hadith continue par « chacun n’obtient que ce quʾil a visé »."
+          "note": "Le fondement théorique : « l’intention est le fondement de toute œuvre : par elle l’œuvre est valide, et selon elle la rétribution et la récompense » ; preuve coranique : al-Bayyina 5, « d’adorer Allah, Lui vouant un culte exclusif et sincère » ; et l’analyse sait que « la quête du savoir et son enseignement SONT une adoration », donc soumis à la règle des intentions ; le hadith continue par « chacun n’obtient que ce quʾil (قُلْ) a visé »."
         }
       ],
       "points": [
@@ -831,19 +831,19 @@
           "fr": "l’odeur du Paradis : son parfum agréable"
         }
       ],
-      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite) font foi."
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite مَالِكٍ) font foi."
     },
     "12846": {
       "auteur": "IA-3, vague W121 (14/12/2026)",
-      "resume": "Leçon 20 : la fiabilité dans le savoir, le Prophète ﷺ « fut envoyé pour parfaire les nobles caractères ». Hadith : « qu’Allah embellisse le visage de l’homme qui a entendu de nous une chose et l’a transmise telle quʾil l’a entendue : combien de transmetteurs retiennent mieux que les auditeurs eux-mêmes » (Tirmidhī, ḥasan ṣaḥīḥ, Ibn Masʿūd). Glossaire : naḍḍara, « la fraîcheur, l’éclat… effet de la grâce divine » ; fa-ballaghahu, « sans ajout ni retranchement » ; awʾā, « d’une compréhension et d’une saisie supérieures ». L’analyse : l’ajout ou le retranchement DÉLIBÉRÉS « relèvent du mensonge » ; la vérification évite « de nuire à autrui, garantit l’unité des musulmans et protège les relations humaines et sociales ».",
+      "resume": "Leçon 20 : la fiabilité dans le savoir, le Prophète ﷺ « fut envoyé pour parfaire les nobles caractères ». Hadith : « qu’Allah embellisse le visage de l’homme qui a entendu de nous une chose et l’a transmise telle quʾil (قُلْ) l’a entendue : combien de transmetteurs retiennent mieux que les auditeurs eux-mêmes » (Tirmidhī الترمذي, ḥasan الحسن ṣaḥīḥ صحيح, Ibn ابن Masʿūd مَسْعُود). Glossaire : naḍḍara (النضر), « la fraîcheur, l’éclat… effet de la grâce divine » ; fa-ballaghahu, « sans ajout ni retranchement » ; awʾā, « d’une compréhension et d’une saisie supérieures ». L’analyse : l’ajout ou le retranchement DÉLIBÉRÉS « relèvent du mensonge » ; la vérification évite « de nuire à autrui, garantit l’unité des musulmans et protège les relations humaines et sociales ».",
       "notes": [
         {
           "cible": "tamhid",
-          "note": "Le cadre du tamhid : le Prophète ﷺ « fut envoyé pour parfaire les nobles caractères : amour, miséricorde, véracité, entraide » ; dans le champ du savoir, « sincérité, noble compétition et fiabilité dans la réception du savoir et des informations comme dans leur transmission ». L’amāna s’étend du hadith à TOUTE information."
+          "note": "Le cadre du tamhid : le Prophète ﷺ « fut envoyé pour parfaire les nobles caractères : amour, miséricorde, véracité, entraide » ; dans le champ du savoir, « sincérité, noble compétition et fiabilité dans la réception du savoir et des informations comme dans leur transmission ». L’amāna (لِمَنْ) s’étend du hadith à TOUTE information."
         },
         {
           "cible": "l’a transmise telle quʾil l’a entendue",
-          "note": "La définition de la fiabilité, dans le glossaire : fa-ballaghahu kamā samiʿahu, « l’a rapportée à autrui SANS AJOUT NI RETRANCHEMENT » ; et la règle de l’analyse : l’ajout ou le retranchement DÉLIBÉRÉS « relèvent du mensonge ». La bénédiction promise : naḍḍara, « qu’Il le dote de naḍra : la fraîcheur, l’éclat, la beauté et la splendeur », une invocation en faveur du transmetteur loyal."
+          "note": "La définition de la fiabilité, dans le glossaire : fa-ballaghahu kamā (كما) samiʿahu (سَمِعَهُ), « l’a rapportée à autrui SANS AJOUT NI RETRANCHEMENT » ; et la règle de l’analyse : l’ajout ou le retranchement DÉLIBÉRÉS « relèvent du mensonge ». La bénédiction promise : naḍḍara (النضر), « qu’Il le dote de naḍra (النضر) : la fraîcheur, l’éclat, la beauté et la splendeur », une invocation en faveur du transmetteur loyal."
         },
         {
           "cible": "combien de transmetteurs retiennent mieux",
@@ -854,7 +854,7 @@
         "Envoyé pour parfaire les nobles caractères.",
         "Transmettre « telle quʾentendue », sans ajout ni retranchement.",
         "Ajout/retranchement délibéré = mensonge.",
-        "Naḍra : la fraîcheur du visage, grâce divine.",
+        "Naḍra (النضر) : la fraîcheur du visage, grâce divine.",
         "Vérification = conduite quotidienne (unité, non-nuisance, relations)."
       ],
       "vocabulaire": [
@@ -874,19 +874,19 @@
           "fr": "retient mieux : saisie supérieure à celle de l’auditeur premier"
         }
       ],
-      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite) font foi."
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite مَالِكٍ) font foi."
     },
     "12847": {
       "auteur": "IA-3, vague W121 (14/12/2026)",
-      "resume": "Leçon 21 : le voyage du savoir, « quiconque sort pour la quête du savoir est sur le chemin d’Allah, jusqu’à ce quʾil revienne » (Tirmidhī, ḥasan ṣaḥīḥ, Anas). Glossaire : kharaja, de sa demeure ou de sa ville ; fī sabīli llāh, « il est au rang du combattant sur le chemin d’Allah ». Fondement coranique : al-Tawba 122, « que seule une partie d’entre eux parte, ceux qui s’adonnent à l’approfondissement de la religion et qui avertissent leur peuple lorsqu’ils reviennent vers lui ». Sortie : mosquée, école, université, ville, pays. Pourquoi ce rang : « la quête du savoir vivifie la religion, humilie le démon, impose de supporter des peines et met l’âme à l’épreuve, comme dans le combat » ; plus « l’imploration du pardon de toutes les créatures ».",
+      "resume": "Leçon 21 : le voyage du savoir, « quiconque sort pour la quête du savoir est sur le chemin d’Allah, jusqu’à ce quʾil (قُلْ) revienne » (Tirmidhī الترمذي, ḥasan الحسن ṣaḥīḥ صحيح, Anas). Glossaire : kharaja, de sa demeure ou de sa ville ; fī sabīli (سبيل) llāh (الله), « il est au rang du combattant sur le chemin d’Allah ». Fondement coranique : al-Tawba 122, « que seule une partie d’entre eux parte, ceux qui s’adonnent à l’approfondissement de la religion et qui avertissent leur peuple lorsqu’ils reviennent vers lui ». Sortie : mosquée, école, université, ville, pays. Pourquoi ce rang : « la quête du savoir vivifie la religion, humilie le démon, impose de supporter des peines et met l’âme à l’épreuve, comme dans le combat » ; plus « l’imploration du pardon de toutes les créatures ».",
       "notes": [
         {
           "cible": "tamhid",
-          "note": "Le statut du tamhid : le savoir est « la marque distinctive de l’islam » ; et « l’effort déployé pour l’acquirir est considéré comme une ADORATION et un COMBAT (jihād) », la sortie pour le savoir reçoit un double statut."
+          "note": "Le statut du tamhid : le savoir est « la marque distinctive de l’islam » ; et « l’effort déployé pour l’acquirir est considéré comme une ADORATION et un COMBAT (jihād الجهاد) », la sortie pour le savoir reçoit un double statut."
         },
         {
-          "cible": "est sur le chemin d’Allah, jusqu’à ce quʾil revienne",
-          "note": "Le rang de combat, et sa DURÉE : « jusqu’à ce quʾil revienne », l’aller comme le retour comptent ; fī sabīli llāh glossé : « il est au rang du combattant ». Fondement coranique cité : al-Tawba 122, la partie partie « s’adonnent à l’approfondissement » puis « avertissent leur peuple lorsqu’ils reviennent » : la sortie n’est complète qu’au retour  (mosquée, école, université, ville, pays)."
+          "cible": "est sur le chemin d’Allah, jusqu’à ce quʾil (قُلْ) revienne",
+          "note": "Le rang de combat, et sa DURÉE : « jusqu’à ce quʾil (قُلْ) revienne », l’aller comme le retour comptent ; fī sabīli (سبيل) llāh (الله) glossé : « il est au rang du combattant ». Fondement coranique cité : al-Tawba 122, la partie partie « s’adonnent à l’approfondissement » puis « avertissent leur peuple lorsqu’ils reviennent » : la sortie n’est complète qu’au retour  (mosquée, école, université, ville, pays)."
         },
         {
           "cible": "la quête du savoir vivifie la religion, humilie le démon",
@@ -894,7 +894,7 @@
         }
       ],
       "points": [
-        "Sortie du savoir → chemin d’Allah, jusqu’au retour (ḥasan ṣaḥīḥ).",
+        "Sortie du savoir → chemin d’Allah, jusqu’au retour (ḥasan الحسن ṣaḥīḥ صحيح).",
         "Au rang du combattant (fī sabīli llāh).",
         "Tawba 122 : approfondir, puis avertir au retour.",
         "Pourquoi : vivifier, humilier le démon, peines, épreuve.",
@@ -917,11 +917,11 @@
           "fr": "est sur le chemin d’Allah, au rang du combattant"
         }
       ],
-      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite) font foi."
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite مَالِكٍ) font foi."
     },
     "12849": {
       "auteur": "IA-3, vague W121 (14/12/2026)",
-      "resume": "Leçon 22 : l’enseignement du savoir, « lorsque le fils d’Adam meurt, son œuvre s’interrompt, sauf en trois choses : une aumône continue (ṣadaqa jāriya), un savoir dont on profite, ou un enfant vertueux qui implore en sa faveur » (Muslim, Abū Hurayra). Glossaire : inqaṭaʿa, « la mort met un terme à l’œuvre » ; ṣadaqa jāriya, toute œuvre bonne dont la récompense se poursuit ; ʿilm yuntafaʿu bihi, « ce quʾil laisse derrière lui en fait d’enseignement, de composition ou de transmission ». L’analyse : mosquées, écoles, hôpitaux, puits, pavage ; l’enfant vertueux inclut « le garçon comme la fille, l’enfant comme le petit-enfant ».",
+      "resume": "Leçon 22 : l’enseignement du savoir, « lorsque le fils d’Adam meurt, son œuvre s’interrompt, sauf en trois choses : une aumône continue (ṣadaqa صدق jāriya الجاري), un savoir dont on profite, ou un enfant vertueux qui implore en sa faveur » (Muslim مسلم, Abū أَبُو Hurayra هريرة). Glossaire : inqaṭaʿa (انْقَطَعَ), « la mort met un terme à l’œuvre » ; ṣadaqa jāriya, toute œuvre bonne dont la récompense se poursuit ; ʿilm (علم) yuntafaʿu (يُنْتَفَعُ) bihi (بِهِ), « ce quʾil (قُلْ) laisse derrière lui en fait d’enseignement, de composition ou de transmission ». L’analyse : mosquées, écoles, hôpitaux, puits, pavage ; l’enfant vertueux inclut « le garçon comme la fille, l’enfant comme le petit-enfant ».",
       "notes": [
         {
           "cible": "tamhid",
@@ -929,7 +929,7 @@
         },
         {
           "cible": "son œuvre s’interrompt",
-          "note": "La règle générale et ses trois exceptions : inqaṭaʿa glossé, « prend fin, car la mort met un terme à l’œuvre ». Et l’enseignement est compté parmi « les œuvres dont le bienfait se poursuit et dont l’AUTEUR PROFITE après sa mort » ; ʿilm yuntafaʿu bihi glossé, trois canaux : « l’enseignement, la COMPOSITION ou la TRANSMISSION », écrire, enseigner, transmettre : trois vies pour une même science ; la ṣadaqa jāriya déclinée en infrastructures : « mosquées, écoles et hôpitaux, le forage de puits et le pavage des voies », le savoir au même rang que le puits."
+          "note": "La règle générale et ses trois exceptions : inqaṭaʿa (انْقَطَعَ) glossé, « prend fin, car la mort met un terme à l’œuvre ». Et l’enseignement est compté parmi « les œuvres dont le bienfait se poursuit et dont l’AUTEUR PROFITE après sa mort » ; ʿilm (علم) yuntafaʿu (يُنْتَفَعُ) bihi (بِهِ) glossé, trois canaux : « l’enseignement, la COMPOSITION ou la TRANSMISSION », écrire, enseigner, transmettre : trois vies pour une même science ; la ṣadaqa (صدق) jāriya (الجاري) déclinée en infrastructures : « mosquées, écoles et hôpitaux, le forage de puits et le pavage des voies », le savoir au même rang que le puits."
         },
         {
           "cible": "L’enfant vertueux",
@@ -937,10 +937,10 @@
         }
       ],
       "points": [
-        "Trois œuvres qui survivent : aumône continue, savoir, enfant (Muslim).",
+        "Trois œuvres qui survivent : aumône continue, savoir, enfant (Muslim مسلم).",
         "Enseignement : le bienfait continue, l’auteur profite.",
         "Trois canaux : enseigner, composer, transmettre.",
-        "Ṣadaqa jāriya : mosquées, écoles, hôpitaux, puits.",
+        "Ṣadaqa (صدق) jāriya (الجاري) : mosquées, écoles, hôpitaux, puits.",
         "Enfant vertueux : fille incluse, petit-enfant inclu."
       ],
       "vocabulaire": [
@@ -960,30 +960,30 @@
           "fr": "savoir dont on profite, enseignement, composition, transmission"
         }
       ],
-      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite) font foi."
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite مَالِكٍ) font foi."
     },
     "12850": {
       "auteur": "IA-3, vague W121 (14/12/2026)",
-      "resume": "Leçon 23 : guider les gens, « par Allah ! Qu’Allah guide, par toi, un seul homme vaut mieux pour toi que de posséder les chameaux roux » (muttafaq ʿalayhi, Sahl à ʿAlī) ; « quiconque appelle à une guidée obtient une récompense égale à la récompense de tous ceux qui le suivent, sans quʾil ne soit rien retranché de leurs récompenses » (Muslim, Abū Hurayra). Glossaire : ḥumr, la chamelle au poil roux, « le bien le plus prisé des Arabes en ce temps » ; daʿā, oriente ; hudan, « le savoir profitable et l’œuvre pie ». L’analyse : l’appel est « la station des prophètes et de ceux qui les ont hérités » ; la guidée d’un seul homme « vaut mieux pour toi que le bas-monde et ce quʾil contient ».",
+      "resume": "Leçon 23 : guider les gens, « par Allah ! Qu’Allah guide, par toi, un seul homme vaut mieux pour toi que de posséder les chameaux roux » (muttafaq متفق ʿalayhi عليه, Sahl à ʿAlī عَلِيّ) ; « quiconque appelle à une guidée obtient une récompense égale à la récompense de tous ceux qui le suivent, sans quʾil (قُلْ) ne soit rien retranché de leurs récompenses » (Muslim مسلم, Abū أَبُو Hurayra هريرة). Glossaire : ḥumr (الْحُمُرِ), la chamelle au poil roux, « le bien le plus prisé des Arabes en ce temps » ; daʿā (الدعاء), oriente ; hudan, « le savoir profitable et l’œuvre pie ». L’analyse : l’appel est « la station des prophètes et de ceux qui les ont hérités » ; la guidée d’un seul homme « vaut mieux pour toi que le bas-monde et ce quʾil contient ».",
       "notes": [
         {
           "cible": "tamhid",
-          "note": "Le fondement du tamhid : « les textes religieux du Noble Coran et de la Sunna attestent le mérite de l’appel des gens à Allah… par la sagesse et la bonne exhortation », la guidance est une œuvre textuellement fondée, pas un choix personnel."
+          "note": "Le fondement du tamhid : « les textes religieux du Noble Coran et de la Sunna (سُنَّة) attestent le mérite de l’appel des gens à Allah… par la sagesse et la bonne exhortation », la guidance est une œuvre textuellement fondée, pas un choix personnel."
         },
         {
           "cible": "vaut mieux pour toi que de posséder les chameaux roux",
-          "note": "La valeur d’un seul guidé : ḥumr glossé, « le bien le plus prisé des Arabes en ce temps » (les chamelles roux) ; et l’analyse UNIVERSELLE le dit : « la guidée d’un seul homme grâce à toi vaut mieux pour toi que le bas-monde ET CE QUʾIL CONTIENT » ; c’est « la station des prophètes et de ceux qui, parmi les savants, les ont hérités et marchent sur leur voie » ; la scène du hadith : le Prophète ﷺ parle à ʿAlī, avec un serment."
+          "note": "La valeur d’un seul guidé : ḥumr (الْحُمُرِ) glossé, « le bien le plus prisé des Arabes en ce temps » (les chamelles roux) ; et l’analyse UNIVERSELLE le dit : « la guidée d’un seul homme grâce à toi vaut mieux pour toi que le bas-monde ET CE QUʾIL (قُلْ) CONTIENT » ; c’est « la station des prophètes et de ceux qui, parmi les savants, les ont hérités et marchent sur leur voie » ; la scène du hadith : le Prophète ﷺ parle à ʿAlī (عَلِيّ), avec un serment."
         },
         {
           "cible": "obtient une récompense égale à la récompense de tous ceux qui le suivent",
-          "note": "La multiplication SANS retranchement : le guide obtient « une récompense ÉGALE à celle de TOUS ceux qui le suivent » ; « sans quʾil ne soit rien retranché de leurs récompenses », récompense REÇUE, pas partagée ; hudan glossé : « ce par quoi l’on se guide : le savoir profitable et l’œuvre pie », la guidance inclut la parole ET l’exemple."
+          "note": "La multiplication SANS retranchement : le guide obtient « une récompense ÉGALE à celle de TOUS ceux qui le suivent » ; « sans quʾil (قُلْ) ne soit rien retranché de leurs récompenses », récompense REÇUE, pas partagée ; hudan glossé : « ce par quoi l’on se guide : le savoir profitable et l’œuvre pie », la guidance inclut la parole ET l’exemple."
         }
       ],
       "points": [
-        "Un seul homme guidé > les chameaux roux (muttafaq ʿalayhi).",
+        "Un seul homme guidé > les chameaux roux (muttafaq متفق ʿalayhi عليه).",
         "La guidée d’un seul > le bas-monde et ce qu’il contient.",
         "Station des prophètes, héritée des savants.",
-        "Récompense égale à tous les suivants, sans retranchement (Muslim).",
+        "Récompense égale à tous les suivants, sans retranchement (Muslim مسلم).",
         "Hudan : savoir profitable + œuvre pie."
       ],
       "vocabulaire": [
@@ -1008,11 +1008,11 @@
           "fr": "une guidée : le savoir profitable et l’œuvre pie"
         }
       ],
-      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite) font foi."
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite مَالِكٍ) font foi."
     },
     "12853": {
       "auteur": "IA-3, vague W121 (14/12/2026)",
-      "resume": "Leçon 24 : la noble compétition, « il n’est d’envie qu’en deux choses : un homme à qui Allah a donné la richesse et le pouvoir de la faire périr dans la voie de la vérité ; et un homme à qui Allah a donné la sagesse : il tranche par elle et l’enseigne » (muttafaq ʿalayhi, Ibn Masʿūd). Glossaire : lā ḥasada, négation visant « l’interdiction et la mise en garde » ; al-ḥikma, « placer chaque chose à sa place » ; yaqḍī, « statue entre les plaideurs ». L’analyse : le ḥasad (souhaiter la DISPARITION du bienfait) est interdit ; souhaiter posséder SANS la disparition = « l’émulation (ghibṭa), et c’est elle que vise le hadith » ; la compétition est autorisée dans la richesse, le savoir et « toutes les œuvres de piété ».",
+      "resume": "Leçon 24 : la noble compétition, « il n’est d’envie qu’en deux choses : un homme à qui Allah a donné la richesse et le pouvoir de la faire périr dans la voie de la vérité ; et un homme à qui Allah a donné la sagesse : il tranche par elle et l’enseigne » (muttafaq متفق ʿalayhi عليه, Ibn ابن Masʿūd مَسْعُود). Glossaire : lā ḥasada (حَسَدَ), négation visant « l’interdiction et la mise en garde » ; al-ḥikma, « placer chaque chose à sa place » ; yaqḍī (يقضي), « statue entre les plaideurs ». L’analyse : le ḥasad (الحسد) (souhaiter la DISPARITION du bienfait) est interdit ; souhaiter posséder SANS la disparition = « l’émulation (ghibṭa الغبطة), et c’est elle que vise le hadith » ; la compétition est autorisée dans la richesse, le savoir et « toutes les œuvres de piété ».",
       "notes": [
         {
           "cible": "tamhid",
@@ -1020,18 +1020,18 @@
         },
         {
           "cible": "Il n’est d’envie qu’en deux choses",
-          "note": "Le paradoxe lexical, déverrouillé par le glossaire : lā ḥasada, « négation visant en réalité l’interdiction et la mise en garde » : le hadith NE fait pas l’éloge de l’envie, il fait l’éloge de ce qu’elle convoite. Et al-ḥikma définie : « placer chaque chose à sa place », ce qui « prévient l’ignorance et détourne du blâmable » ; yaqḍī : « statue entre les plaideurs », la sagesse qui juge et enseigne."
+          "note": "Le paradoxe lexical, déverrouillé par le glossaire : lā ḥasada (حَسَدَ), « négation visant en réalité l’interdiction et la mise en garde » : le hadith NE fait pas l’éloge de l’envie, il fait l’éloge de ce qu’elle convoite. Et al-ḥikma définie : « placer chaque chose à sa place », ce qui « prévient l’ignorance et détourne du blâmable » ; yaqḍī (يقضي) : « statue entre les plaideurs », la sagesse qui juge et enseigne."
         },
         {
           "cible": "l’émulation",
-          "note": "La distinction juridique du cœur : le ḥasad, « souhaiter la DISPARITION du bienfait d’autrui », interdit et proscrit ; souhaiter posséder SANS la disparition → « l’émulation (ghibṭa), et c’est ELLE que vise le hadith ». La leçon morale pour les élèves : admirer le savant et la richesse bien employée est licite ; souhaiter qu’ils quittent leur propriétaire est le vice ; la compétition saine remplace la jalousie."
+          "note": "La distinction juridique du cœur : le ḥasad (الحسد), « souhaiter la DISPARITION du bienfait d’autrui », interdit et proscrit ; souhaiter posséder SANS la disparition → « l’émulation (ghibṭa الغبطة), et c’est ELLE que vise le hadith ». La leçon morale pour les élèves : admirer le savant et la richesse bien employée est licite ; souhaiter qu’ils quittent leur propriétaire est le vice ; la compétition saine remplace la jalousie."
         }
       ],
       "points": [
         "« Il n’est d’envie qu’en deux choses », richesse bien employée + sagesse.",
-        "Lā ḥasada : négation = mise en garde, pas éloge du ḥasad.",
-        "Ḥikma : chaque chose à sa place ; yaqḍī : statue entre les plaideurs.",
-        "Ḥasad interdit ; ghibṭa (émulation) licite.",
+        "Lā ḥasada (حَسَدَ) : négation = mise en garde, pas éloge du ḥasad (الحسد).",
+        "Ḥikma (حِكْمَة) : chaque chose à sa place ; yaqḍī (يقضي) : statue entre les plaideurs.",
+        "Ḥasad (الحسد) interdit ; ghibṭa (الغبطة) (émulation) licite.",
         "Compétition autorisée, richesse, savoir, œuvres de piété."
       ],
       "vocabulaire": [
@@ -1051,11 +1051,11 @@
           "fr": "il tranche : statue entre les plaideurs"
         }
       ],
-      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite) font foi."
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite مَالِكٍ) font foi."
     },
     "12856": {
       "auteur": "IA-3, vague W121 (14/12/2026)",
-      "resume": "Leçon 25 : le mérite des savants, « la supériorité du savant sur le dévot est comme ma supériorité sur le moindre d’entre vous »; puis « certes, Allah, Ses anges, les habitants des cieux et de la terre, jusqu’à la fourmi dans son trou et jusqu’au poisson dans la mer, prient sur ceux qui enseignent le bien aux gens » (Tirmidhī, ḥasan, Abū Umāma). Glossaire : al-ʿālim, « consacre son temps à sa quête et à son enseignement, après s’être acquitté des obligations » ; al-ʿābid, adoration après avoir appris les statuts obligatoires ; adnākum, le moins élevé en rang ; layuṣallūna, « la prière d’Allah est miséricorde, celle des anges imploration du pardon, celle des hommes invocation » ; muʿallimī l-nās = « ce sont les savants » . L’analyse : « ils sont les héritiers des prophètes » ; « le savoir est une lumière qu’Allah projette dans le cœur ».",
+      "resume": "Leçon 25 : le mérite des savants, « la supériorité du savant sur le dévot est comme ma supériorité sur le moindre d’entre vous »; puis « certes, Allah, Ses anges, les habitants des cieux et de la terre, jusqu’à la fourmi dans son trou et jusqu’au poisson dans la mer, prient sur ceux qui enseignent le bien aux gens » (Tirmidhī الترمذي, ḥasan الحسن, Abū أَبُو Umāma الإمام). Glossaire : al-ʿālim, « consacre son temps à sa quête et à son enseignement, après s’être acquitté des obligations » ; al-ʿābid, adoration après avoir appris les statuts obligatoires ; adnākum (أَدْنَاكُمْ), le moins élevé en rang ; layuṣallūna (لَيُصَلُّونَ), « la prière d’Allah est miséricorde, celle des anges imploration du pardon, celle des hommes invocation » ; muʿallimī (مُعَلِّمِي) l-nās = « ce sont les savants » . L’analyse : « ils sont les héritiers des prophètes » ; « le savoir est une lumière qu’Allah projette dans le cœur ».",
       "notes": [
         {
           "cible": "tamhid",
@@ -1063,16 +1063,16 @@
         },
         {
           "cible": "La supériorité du savant sur le dévot",
-          "note": "La comparaison maximale, définie par les deux figures : al-ʿālim, « consacre son temps à sa quête et à son enseignement, APRÈS S’ÊTRE ACQUITTÉ DES OBLIGATIONS » ; al-ʿābid, « passe son temps dans l’adoration, après avoir appris les statuts dont la connaissance lui est obligatoire » : le savoir est le socle, l’adoration le surcroît ; et la mesure : « comme MA supériorité sur le moindre d’entre vous » (adnākum glossé) ; l’analyse : « ils sont les HÉRITIERS DES PROPHÈTES » ; « le savoir est une lumière qu’Allah projette dans le cœur »."
+          "note": "La comparaison maximale, définie par les deux figures : al-ʿālim, « consacre son temps à sa quête et à son enseignement, APRÈS S’ÊTRE ACQUITTÉ DES OBLIGATIONS » ; al-ʿābid, « passe son temps dans l’adoration, après avoir appris les statuts dont la connaissance lui est obligatoire » : le savoir est le socle, l’adoration le surcroît ; et la mesure : « comme MA supériorité sur le moindre d’entre vous » (adnākum أَدْنَاكُمْ glossé) ; l’analyse : « ils sont les HÉRITIERS DES PROPHÈTES » ; « le savoir est une lumière qu’Allah projette dans le cœur »."
         },
         {
           "cible": "jusqu’à la fourmi dans son trou",
-          "note": "L’univers entier en prière sur les enseignants : Allah, « miséricorde » ; les anges, « imploration du pardon » ; les hommes, « invocation et supplication » (layuṣallūna glossé : trois prières différentes pour les trois rang ) ; et l’étendue : « les habitants des cieux et de la terre, JUSQU’À LA FOURMI DANS SON TROU ET JUSQU’AU POISSON DANS LA MER » (juḥruhā glossé) : la création la plus humble et la plus lointaine incluse ; muʿallimī l-nās = « ce sont les savants »."
+          "note": "L’univers entier en prière sur les enseignants : Allah, « miséricorde » ; les anges, « imploration du pardon » ; les hommes, « invocation et supplication » (layuṣallūna لَيُصَلُّونَ glossé : trois prières différentes pour les trois rang ) ; et l’étendue : « les habitants des cieux et de la terre, JUSQU’À LA FOURMI DANS SON TROU ET JUSQU’AU POISSON DANS LA MER » (juḥruhā جُحْرِهَا glossé) : la création la plus humble et la plus lointaine incluse ; muʿallimī (مُعَلِّمِي) l-nās = « ce sont les savants »."
         }
       ],
       "points": [
         "Savant > dévot : comme la supériorité du Prophète ﷺ.",
-        "ʿĀlim : quête + enseignement après les obligations.",
+        "ʿĀlim (عالم) : quête + enseignement après les obligations.",
         "Héritiers des prophètes ; savoir = lumière projetée.",
         "Allah, anges, hommes, trois prières différentes.",
         "Fourmi et poisson : la création entière prie sur eux."
@@ -1099,11 +1099,11 @@
           "fr": "prient sur : miséricorde (Allah), pardon (anges), invocation (hommes)"
         }
       ],
-      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite) font foi."
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite مَالِكٍ) font foi."
     },
     "12857": {
       "auteur": "IA-3, vague W121 (14/12/2026)",
-      "resume": "Leçon 26 : le profit tiré du savoir, la parabole de la pluie (muttafaq ʿalayhi, Abū Mūsā) : une pluie abondante (ghayth) frappa une terre : une partie « pure et tendre », « recueillit l’eau et fit pousser l’herbe et une abondante végétation » ; une partie « de crêtes dures » (ajādib) qui « retinrent l’eau, et par elles Allah fit profiter les gens » ; une dernière « ne fut que des plaines » (qīʾān), « ni l’eau ni aucune herbe ». Application : « c’est l’exemple de celui qui a saisi la religion… il a su et il a enseigné » ; et de celui qui « n’en a pas levé la tête ». Glossaire technique complet, faquha : fiqh = « la compréhension et la saisie ».",
+      "resume": "Leçon 26 : le profit tiré du savoir, la parabole de la pluie (muttafaq متفق ʿalayhi عليه, Abū أَبُو Mūsā مُوسَى) : une pluie abondante (ghayth الغيث) frappa une terre : une partie « pure et tendre », « recueillit l’eau et fit pousser l’herbe et une abondante végétation » ; une partie « de crêtes dures » (ajādib أَجَادِبُ) qui « retinrent l’eau, et par elles Allah fit profiter les gens » ; une dernière « ne fut que des plaines » (qīʾān), « ni l’eau ni aucune herbe ». Application : « c’est l’exemple de celui qui a saisi la religion… il a su et il a enseigné » ; et de celui qui « n’en a pas levé la tête ». Glossaire technique complet, faquha : fiqh (فِقْه) = « la compréhension et la saisie ».",
       "notes": [
         {
           "cible": "tamhid",
@@ -1111,7 +1111,7 @@
         },
         {
           "cible": "il a su et il a enseigné",
-          "note": "La carte des trois terres, appliquée au savoir : la terre pure, « recueillit l’eau et fit pousser » = celui qui « a su et il a ENSEIGNÉ » (récepteur actif qui redonne) ; les crêtes dures, « par elles Allah fit profiter les gens : ils y burent, y abreuvent leurs bêtes et y sèment » = le savoir RETENU qui profite à autrui autrement ; les plaines = « ni l’eau ni aucune herbe ». Et faquha glossé, « il est devenu faqīh : le fiqh est « la compréhension et la saisie », le lien direct avec la leçon 18 du manuel (la compréhension approfondie)."
+          "note": "La carte des trois terres, appliquée au savoir : la terre pure, « recueillit l’eau et fit pousser » = celui qui « a su et il a ENSEIGNÉ » (récepteur actif qui redonne) ; les crêtes dures, « par elles Allah fit profiter les gens : ils y burent, y abreuvent leurs bêtes et y sèment » = le savoir RETENU qui profite à autrui autrement ; les plaines = « ni l’eau ni aucune herbe ». Et faquha glossé, « il est devenu faqīh (فَقِيه) : le fiqh (فِقْه) est « la compréhension et la saisie », le lien direct avec la leçon 18 du manuel (la compréhension approfondie)."
         },
         {
           "cible": "n’en a pas levé la tête",
@@ -1121,7 +1121,7 @@
       "points": [
         "Trois terres : pure (redonne), dure (profite à autrui), plaine (rien).",
         "« Il a su et il a enseigné », la première terre.",
-        "Faquha : le fiqh = la saisie (link leçon 18).",
+        "Faquha : le fiqh (فِقْه) = la saisie (link leçon 18).",
         "L’indifférence, la plaine qui ne refuse pas, n’accueille pas."
       ],
       "vocabulaire": [
@@ -1151,11 +1151,11 @@
           "fr": "a saisi, devenu faqīh : fiqh = compréhension"
         }
       ],
-      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite) font foi."
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite مَالِكٍ) font foi."
     },
     "12859": {
       "auteur": "IA-3, vague W121 (14/12/2026)",
-      "resume": "Leçon 27 : la dissimulation du savoir, « quiconque est interrogé sur un savoir puis le dissimule sera muselé, au Jour de la résurrection, par un mors de feu » (ḥasan, Abū Dāwūd, Tirmidhī ; Abū Hurayra). Glossaire : katamahu, « ne l’expose pas » ; uljim, de lijām, « le mors que l’on place dans la bouche du cheval ». L’analyse : « la menace divine ne frappe que l’abandon d’une obligation ou l’accomplissement d’un interdit » → donc la diffusion est OBLIGATOIRE ; et « il n’y a… nulle différence entre le savoir abondant et le savoir restreint ».",
+      "resume": "Leçon 27 : la dissimulation du savoir, « quiconque est interrogé sur un savoir puis le dissimule sera muselé, au Jour de la résurrection, par un mors de feu » (ḥasan الحسن, Abū أَبُو Dāwūd دَاوُدُ, Tirmidhī الترمذي ; Abū Hurayra هريرة). Glossaire : katamahu, « ne l’expose pas » ; uljim, de lijām (اللِّجَامِ), « le mors que l’on place dans la bouche du cheval ». L’analyse : « la menace divine ne frappe que l’abandon d’une obligation ou l’accomplissement d’un interdit » → donc la diffusion est OBLIGATOIRE ; et « il n’y a… nulle différence entre le savoir abondant et le savoir restreint ».",
       "notes": [
         {
           "cible": "tamhid",
@@ -1163,16 +1163,16 @@
         },
         {
           "cible": "sera muselé, au Jour de la résurrection, par un mors de feu",
-          "note": "L’image retournée du mors : uljim glossé, le lijām est « le mors que l’on place dans la bouche du cheval » : celui qui a tenu les bouches closes sera muselé LUI-MÊME . Et la construction logique de l’analyse : « la menace divine ne frappe que l’abandon d’une obligation ou l’accomplissement d’un interdit » : donc la dissimulation est un péché par OMISSION, la diffusion du savoir est une obligation ; le hadith de la récompense égale (Muslim) est cité en appui."
+          "note": "L’image retournée du mors : uljim glossé, le lijām (اللِّجَامِ) est « le mors que l’on place dans la bouche du cheval » : celui qui a tenu les bouches closes sera muselé LUI-MÊME . Et la construction logique de l’analyse : « la menace divine ne frappe que l’abandon d’une obligation ou l’accomplissement d’un interdit » : donc la dissimulation est un péché par OMISSION, la diffusion du savoir est une obligation ; le hadith de la récompense égale (Muslim مسلم) est cité en appui."
         },
         {
           "cible": "nulle différence entre le savoir abondant et le savoir restreint",
-          "note": "La démocratie du savoir : chacun diffuse selon SA PART, le érudit comme l’élève de quatrième année ; la question de l’analyse demande quand « le besoin de diffuser le savoir se fait-il plus grand », la réponse éditoriale du manuel : au temps de l’ignorance croissante (le hadith cité chez Muslim est placé « au chapitre de la disparition du savoir et de l’apparition de l’ignorance aux derniers temps », passerelle vers la leçon 28."
+          "note": "La démocratie du savoir : chacun diffuse selon SA PART, le érudit comme l’élève de quatrième année ; la question de l’analyse demande quand « le besoin de diffuser le savoir se fait-il plus grand », la réponse éditoriale du manuel : au temps de l’ignorance croissante (le hadith cité chez Muslim مسلم est placé « au chapitre de la disparition du savoir et de l’apparition de l’ignorance aux derniers temps », passerelle vers la leçon 28."
         }
       ],
       "points": [
-        "Interrogé puis dissimulateur → mors de feu (ḥasan).",
-        "Lijām : le mors du cheval, l’image retournée.",
+        "Interrogé puis dissimulateur → mors de feu (ḥasan الحسن).",
+        "Lijām (اللِّجَامِ) : le mors du cheval, l’image retournée.",
         "Menace divine ⇒ diffusion obligatoire (péché par omission).",
         "Savoir abondant ou restreint, chacun diffuse selon sa part."
       ],
@@ -1188,11 +1188,11 @@
           "fr": "muselé : de lijām, le mors du cheval"
         }
       ],
-      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite) font foi."
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite مَالِكٍ) font foi."
     },
     "12861": {
       "auteur": "IA-3, vague W121 (14/12/2026)",
-      "resume": "Leçon 28 : la disparition du savoir, « Allah ne saisit pas le savoir en l’arrachant des serviteurs  ; mais Il le saisit en saisissant les savants, jusqu’à ce quʾil ne subsiste plus un seul savant. Les gens alors se donnent des chefs ignorants : on les interroge, et ils émettent des avis sans science, ils s’égarent et égarent les autres » (muttafaq ʿalayhi, Ibn ʿAmr). Glossaire : yaqbiḍu, « l’élève » ; intizāʾan, naẓʿ, « tirer et arracher » ; bi-qabḍi l-ʿulamāʾ, « par leur mort et le rappel de leurs âmes » ; fa-afatwā, « répondent et statuent ». L’analyse : ni effacement des cœurs ni retrait des livres, « par la mort des savants » ; les savants « le garant des gens et les sources du bien ».",
+      "resume": "Leçon 28 : la disparition du savoir, « Allah ne saisit pas le savoir en l’arrachant des serviteurs  ; mais Il le saisit en saisissant les savants, jusqu’à ce quʾil (قُلْ) ne subsiste plus un seul savant. Les gens alors se donnent des chefs ignorants : on les interroge, et ils émettent des avis sans science, ils s’égarent et égarent les autres » (muttafaq متفق ʿalayhi عليه, Ibn ابن ʿAmr عمر). Glossaire : yaqbiḍu (يَقْبِضُ), « l’élève » ; intizāʾan, naẓʿ, « tirer et arracher » ; bi-qabḍi l-ʿulamāʾ, « par leur mort et le rappel de leurs âmes » ; fa-afatwā, « répondent et statuent ». L’analyse : ni effacement des cœurs ni retrait des livres, « par la mort des savants » ; les savants « le garant des gens et les sources du bien ».",
       "notes": [
         {
           "cible": "tamhid",
@@ -1200,7 +1200,7 @@
         },
         {
           "cible": "Allah ne saisit pas le savoir en l’arrachant des serviteurs",
-          "note": "Le mécanisme de la saisie, précisé par l’analyse : Allah « n’élève pas le savoir en l’effaçant des cœurs et des poitrines, ni en retirant de la terre les livres », « Il l’élève PAR LA MORT DES SAVANTS » ; yaqbiḍu glossé, « l’élève » ; bi-qabḍi l-ʿulamāʾ, « par leur mort et le rappel de leurs âmes ». Le savoir ne meurt pas : il s’élève avec ceux qui le portaient, d’où l’urgence de FORMER des savants."
+          "note": "Le mécanisme de la saisie, précisé par l’analyse : Allah « n’élève pas le savoir en l’effaçant des cœurs et des poitrines, ni en retirant de la terre les livres », « Il l’élève PAR LA MORT DES SAVANTS » ; yaqbiḍu (يَقْبِضُ) glossé, « l’élève » ; bi-qabḍi l-ʿulamāʾ, « par leur mort et le rappel de leurs âmes ». Le savoir ne meurt pas : il s’élève avec ceux qui le portaient, d’où l’urgence de FORMER des savants."
         },
         {
           "cible": "ils s’égarent et égarent les autres",
@@ -1211,7 +1211,7 @@
         "La saisie du savoir = la mort des savants (pas d’effacement).",
         "Savants = « le garant des gens et les sources du bien ».",
         "Chiefs ignorants → avis sans science → égarés ET égarants.",
-        "Yaqbiḍu : le savoir s’élève avec ses porteurs.",
+        "Yaqbiḍu (يَقْبِضُ) : le savoir s’élève avec ses porteurs.",
         "Réponse de l’école : former, enseigner, diffuser."
       ],
       "vocabulaire": [
@@ -1236,27 +1236,27 @@
           "fr": "émettent des avis, répondent et statuent"
         }
       ],
-      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite) font foi."
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; le texte des hadiths et l’exégèse du manuel (école mālikite مَالِكٍ) font foi."
     },
     "12863": {
       "auteur": "IA-3, tour W135 (15/12/2026)",
-      "resume": "Biographies des Compagnons, qu’Allah les agrée (aʿlām), l’index du manuel de hadith de 4ᵉ année primaire tiré des Riyāḍ al-Ṣāliḥīn de l’imam al-Nawawī. La page s’ouvre par Abū Umāma : « c’est Suḍayy, on dit aussi al-Ṣuday, avec l’article, ibn ʿAjlān al-Bāhilī, Compagnon célèbre ; on lui compte deux cent cinquante hadiths rapportés du Messager d’Allah, paix et bénédiction sur lui », puis al-Nawwās ibn Samʿān ; et se clôt par Sahl : « le Prophète, paix et bénédiction sur lui, le renomma Sahl… Il mourut à Médine en l’an 88, on dit aussi 91. Ibn Saʿd dit de lui : il fut le dernier [Compagnon] à mourir à Médine. »  .",
+      "resume": "Biographies des Compagnons, qu’Allah les agrée (aʿlām الأَعْلَام), l’index du manuel de hadith de 4ᵉ année primaire tiré des Riyāḍ (رياض) al-Ṣāliḥīn de l’imam al-Nawawī. La page s’ouvre par Abū (أَبُو) Umāma (الإمام) : « c’est Suḍayy, on dit aussi al-Ṣuday, avec l’article, ibn (ابن) ʿAjlān (عجلان) al-Bāhilī, Compagnon célèbre ; on lui compte deux cent cinquante hadiths rapportés du Messager d’Allah, paix et bénédiction sur lui », puis al-Nawwās ibn Samʿān (سَمْعَانَ) ; et se clôt par Sahl : « le Prophète, paix et bénédiction sur lui, le renomma Sahl… Il mourut à Médine en l’an (لَن) 88, on dit aussi 91. Ibn Saʿd (سعد) dit de lui : il fut le dernier [Compagnon] à mourir à Médine. »  .",
       "notes": [
         {
-          "cible": "Abū (أَبُو) Umāma : c’est Suḍayy, on dit aussi al-Ṣuday",
-          "note": "La première notice   : « ABŪ UMĀMA : c’est SUḌAYY, ON DIT AUSSI al-Ṣuday, avec l’article, ibn ʿAjlān al-Bāhilī… on lui compte DEUX CENT CINQUANTE HADITHS », la notice donne les variantes onomastiques (« on dit aussi »  ) et le décompte des hadiths  ."
+          "cible": "Abū (أَبُو) Umāma (الإمام) : c’est Suḍayy, on dit aussi al-Ṣuday",
+          "note": "La première notice   : « ABŪ (أَبُو) UMĀMA (الإمام) : c’est SUḌAYY, ON DIT AUSSI al-Ṣuday, avec l’article, ibn (ابن) ʿAjlān (عجلان) al-Bāhilī… on lui compte DEUX CENT CINQUANTE HADITHS », la notice donne les variantes onomastiques (« on dit aussi »  ) et le décompte des hadiths  ."
         },
         {
           "cible": "Al-Nawwās ibn Samʿ ān",
-          "note": "La notice vocalisée   : « AL-NAWWĀS ibn Samʿān : al-Nawwās, avec fatḥa du nūn et shadda du wāw… », l’index enseigne aussi la LECTURE des noms    : la vocalisation fait partie de la notice  ."
+          "note": "La notice vocalisée   : « AL-NAWWĀS ibn (ابن) Samʿān (سَمْعَانَ) : al-Nawwās, avec fatḥa (الفتح) du nūn (نُون) et shadda du wāw (وَاو)… », l’index enseigne aussi la LECTURE des noms    : la vocalisation fait partie de la notice  ."
         },
         {
           "cible": "il fut le dernier [Compagnon] à mourir à Médine",
-          "note": "La clôture, Sahl   : « [le Prophète] le renomma Sahl. Al-Zuhrī dit : Sahl entendit [des hadiths] du Prophète… IL MOURUT À MÉDINE EN L’AN 88, ON DIT AUSSI 91. Ibn Saʿd dit de lui : IL FUT LE DERNIER [COMPAGNON] À MOURIR À MÉDINE. », trois sources citées dans une seule notice    ; le crochet restitue le mot sous-entendu  ."
+          "note": "La clôture, Sahl   : « [le Prophète] le renomma Sahl. Al-Zuhrī dit : Sahl entendit [des hadiths] du Prophète… IL MOURUT À MÉDINE EN L’AN (لَن) 88, ON DIT AUSSI 91. Ibn (ابن) Saʿd (سعد) dit de lui : IL FUT LE DERNIER [COMPAGNON] À MOURIR À MÉDINE. », trois sources citées dans une seule notice    ; le crochet restitue le mot sous-entendu  ."
         }
       ],
       "points": [
-        "L’index des Compagnons, Riyāḍ al-Ṣāliḥīn, 4ᵉ année.",
+        "L’index des Compagnons, Riyāḍ (رياض) al-Ṣāliḥīn, 4ᵉ année.",
         "Abū Umāma, Suḍayy/al-Ṣuday, 250 hadiths.",
         "Al-Nawwās, la vocalisation enseignée dans la notice.",
         "Sahl, le dernier Compagnon de Médine (88/91)."
