@@ -26,27 +26,27 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Az-zakāt",
-          "translit": "",
+          "ar": "زَكَاة",
+          "translit": "Az-zakāt",
           "fr": "la croissance : « le blé a crû » (zakā l-zar’)"
         },
         {
-          "ar": "Yurtasam",
+          "ar": "",
           "translit": "yurtasam",
           "fr": "est tracé : est écrit"
         },
         {
-          "ar": "ʿAyn",
-          "translit": "ʿayn",
+          "ar": "عين",
+          "translit": "ʿAyn",
           "fr": "la monnaie : l’or et l’argent"
         },
         {
-          "ar": "Na’am",
+          "ar": "",
           "translit": "na’am",
           "fr": "le cheptel : chameaux, bovins, ovins"
         },
         {
-          "ar": "Al-ifrāk",
+          "ar": "",
           "translit": "al-ifrāk",
           "fr": "l’épiaison : l’épi se passe de l’eau, propre à être consommé"
         }
@@ -79,12 +79,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Awsaq",
+          "ar": "",
           "translit": "awsaq",
           "fr": "cinq wasq : soixante ṣāʾ ; le ṣāʾ : quatre mudd du Prophète ﷺ"
         },
         {
-          "ar": "Niṣāb",
+          "ar": "النصاب",
           "translit": "niṣāb",
           "fr": "le seuil : la limite inférieure de l’aisance légale (ghināʾ charʿī)"
         }
@@ -117,17 +117,17 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Al-’arḍ",
+          "ar": "",
           "translit": "al-’arḍ",
           "fr": "la marchandise : tout bien hors or et argent monnayés"
         },
         {
-          "ar": "Dhū iḥtikār",
+          "ar": "",
           "translit": "dhū iḥtikār",
           "fr": "le thésauriseur : il attend les prix qui lui conviennent"
         },
         {
-          "ar": "Al-ḥawl",
+          "ar": "",
           "translit": "al-ḥawl",
           "fr": "l’année : « l’année a tourné sur lui »"
         }
@@ -160,12 +160,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Jaḍʿa",
+          "ar": "",
           "translit": "jaḍʿa",
           "fr": "ovin de deux ans ; chamelle de quatre ans entrée dans sa cinquième"
         },
         {
-          "ar": "Ibnat al-labūn",
+          "ar": "",
           "translit": "ibnat al-labūn",
           "fr": "la chamelle entrée dans sa troisième année"
         }
@@ -197,12 +197,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Tuṣṭar",
+          "ar": "",
           "translit": "tuṣṭar",
           "fr": "est consigné : est écrit (istaṭara)"
         },
         {
-          "ar": "Tuḍamm",
+          "ar": "تضم",
           "translit": "tuḍamm",
           "fr": "est ajoutée : est réunie"
         }
@@ -235,17 +235,17 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Waqṣ",
+          "ar": "وَقَصٌ",
           "translit": "waqṣ",
           "fr": "l’intervalle entre deux seuils consécutifs du cheptel"
         },
         {
-          "ar": "Muqtāt",
+          "ar": "الْمُقْتَاتِ",
           "translit": "muqtāt",
           "fr": "denrée de base : la subsistance des hommes"
         },
         {
-          "ar": "Yuddakhar",
+          "ar": "",
           "translit": "yuddakhar",
           "fr": "se conserve : se garde longtemps sans se corrompre"
         }
@@ -277,17 +277,17 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Al-jawāmīs",
+          "ar": "",
           "translit": "al-jawāmīs",
           "fr": "les buffles : espèce bovine de l’Orient (sing. jāmūs)"
         },
         {
-          "ar": "Al-sult",
+          "ar": "",
           "translit": "al-sult",
           "fr": "l’orge nue : dépourvue de balle"
         },
         {
-          "ar": "Yuṣār",
+          "ar": "يُصَارُ",
           "translit": "yuṣār",
           "fr": "il est cumulé : l’une des espèces jointe à l’autre"
         }
@@ -320,12 +320,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Murīb",
+          "ar": "مُرِيبٌ",
           "translit": "murīb",
           "fr": "suspect : celui dont la situation est sujette à doute"
         },
         {
-          "ar": "Ṣāʾ",
+          "ar": "صَاءً",
           "translit": "ṣāʾ",
           "fr": "quatre mudd, poignées prises avec deux mains moyennes"
         }
@@ -358,12 +358,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Al-hilāl",
+          "ar": "",
           "translit": "al-hilāl",
           "fr": "le croissant : la lune au début du mois"
         },
         {
-          "ar": "Qubaylan",
+          "ar": "",
           "translit": "qubaylan",
           "fr": "juste avant : diminutif de qabla"
         }
@@ -396,13 +396,13 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Al-qayʾ",
+          "ar": "",
           "translit": "al-qayʾ",
           "fr": "le vomissement : « il a rejeté ce quʾil avait mangé »"
         },
         {
-          "ar": "Li-l-ma’id",
-          "translit": "",
+          "ar": "",
+          "translit": "Li-l-ma’id",
           "fr": "les estomacs : le lieu de la digestion (sing. miʾda)"
         }
       ],
@@ -434,12 +434,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Al-lams",
+          "ar": "لَمْ",
           "translit": "al-lams",
           "fr": "le toucher : le contact avec la main (lamasahū)"
         },
         {
-          "ar": "Hadhar",
+          "ar": "",
           "translit": "hadhar",
           "fr": "vain bavardage : discours sans profit, « tel le délire »"
         }
@@ -471,7 +471,7 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Suḥūr",
+          "ar": "السحور",
           "translit": "suḥūr",
           "fr": "avec fatha sur le sīn : se nourrir à l’aube ; avec ḍamma : le repas lui-même"
         }
@@ -504,12 +504,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Kaffāra",
+          "ar": "الكفار",
           "translit": "kaffāra",
           "fr": "expiation : « ce par quoi la faute est effacée »"
         },
         {
-          "ar": "Yubāḥ",
+          "ar": "يباح",
           "translit": "yubāḥ",
           "fr": "est permis, licite (abāha l-shayʾ)"
         }
@@ -542,12 +542,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Wilāʾ",
+          "ar": "ولا",
           "translit": "wilāʾ",
           "fr": "la consécution : « il a suivi la chose » (wālā)"
         },
         {
-          "ar": "Al-kathīr",
+          "ar": "",
           "translit": "al-kathīr",
           "fr": "l’ordinaire : la subsistance prédominante du pays"
         }
@@ -580,12 +580,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Iḥrām",
+          "ar": "الْإِحْرَامِ",
           "translit": "iḥrām",
           "fr": "entrée en sacralisation : l’intention d’entrer dans le rite (nusuk)"
         },
         {
-          "ar": "Tujbar",
+          "ar": "",
           "translit": "tujbar",
           "fr": "est compensé, réparé"
         }
@@ -617,22 +617,22 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Ĵubirat",
+          "ar": "",
           "translit": "jubirat",
           "fr": "elles ont été rachetées : le défaut rattrapé"
         },
         {
-          "ar": "Mīqāt",
+          "ar": "الميقات",
           "translit": "mīqāt",
           "fr": "le lieu déterminé pour l’iḥrām"
         },
         {
-          "ar": "Wifāq",
+          "ar": "وفاق",
           "translit": "wifāq",
           "fr": "en accord avec les habitants du lieu comme point de départ"
         },
         {
-          "ar": "Talbiya",
+          "ar": "تلبية",
           "translit": "talbiya",
           "fr": "« Me voici, ô Dieu, me voici » (labbayka Allāhumma labbayk)"
         }
@@ -652,7 +652,7 @@
           "note": "La lotion du mīqāt (الميقات), réglée au détail : UNE lotion compte pour l’impureté ET pour l’iḥrām (l’homme en état majeur comme la femme menstruée devenue pure) ; sa forme = celle du ghusl (غُسْل) (on se frotte, on ôte la saleté) ; elle se raccorde à l’iḥrām « comme on raccorde la lotion du vendredi à la prière ». Et elle est « l’une des trois lotions du pèlerinage », iḥrām (إِحْرَام), entrée à La Mecque (Dhū ذو Ṭuwā طُوىً), troisième : le corps du pèlerin suit un calendrier."
         },
         {
-          "cible": "et entre par le col",
+          "cible": "Premièrement : Le déroulement des actes lors de l’entrée en sacralisation",
           "note": "La géographie prophétique de l’entrée : lotion à Dhū (ذو) Ṭuwā (طُوىً), puis entrée « par le col de Kadāʾ (كَدَاءِ) » (Kadāʾ al-thaniya, le col au point haut de La Mecque, glossaire) ; la route elle-même est un rite. Et à l’iḥrām, le duo coranique : al-Kāfirūn PUIS al-Ikhlāṣ, la séparation et l’unicité récitées à l’entrée en sacralisation, avec l’offrande (hady هدي) gardée."
         }
       ],
@@ -665,13 +665,13 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Hady",
+          "ar": "",
           "translit": "hady",
           "fr": "l’offrande : bête égorgée en réparation d’une obligation, ou pour tamattuʿ/qirān"
         },
         {
-          "ar": "Kadāʾ al-thaniya",
-          "translit": "",
+          "ar": "كَدَاءِ",
+          "translit": "Kadāʾ al-thaniya",
           "fr": "le col au point haut de La Mecque (thaniya : col de montagne)"
         }
       ],
@@ -703,17 +703,17 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Ashwāṭ",
+          "ar": "أَشْوَاطٍ",
           "translit": "ashwāṭ",
           "fr": "circuits : tours complets autour de la Kaʿba (sing. shawṭ)"
         },
         {
-          "ar": "Yasara",
+          "ar": "",
           "translit": "yasara",
           "fr": "est à gauche : se trouvait sur la gauche"
         },
         {
-          "ar": "Al-Multazam",
+          "ar": "",
           "translit": "al-multazam",
           "fr": "entre la porte de la Kaʿba et la Pierre noire"
         }
@@ -729,7 +729,7 @@
           "note": "Le tamhid pose l’ordre : le saʿy (السَّعْيِ) est « un pilier du pèlerinage, et de même de l’ʿumra », et il « doit nécessairement suivre une circumambulation valide ». Comme dans la prière (fiqh- فقه1ep, leçon 13), l’ORDRE est une condition de validité."
         },
         {
-          "cible": "Quatre stations sur chacune des deux",
+          "cible": "Premièrement : Le déroulement des actes dans le parcours entre al-Ṣafā et al-Marwa",
           "note": "La comptabilité du rite, à faire compter aux élèves : sept parcours = QUATRE stations à al-Ṣafā et QUATRE à al-Marwa (le départ compte, l’arrivée à Marwa conclut). Entre les deux bornes vertes → le trot (khabab) ; ailleurs la marche. Et l’invocation est libre « dans le parcours et la circumambulation », « son caractère recommandé, au parcours, se révèle »."
         },
         {
@@ -746,17 +746,17 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Khubba",
+          "ar": "",
           "translit": "khubba",
           "fr": "trotte : le khabab est la rapidité dans la marche"
         },
         {
-          "ar": "Iqtifā",
+          "ar": "اقتفاء",
           "translit": "iqtifāʾ",
           "fr": "l’imitation, la suite"
         },
         {
-          "ar": "Labbi",
+          "ar": "",
           "translit": "labbi",
           "fr": "proclame : de labbā yulabbī, répondre"
         }
@@ -789,17 +789,17 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Hunayhatan",
+          "ar": "",
           "translit": "hunayhatan",
           "fr": "un instant, un peu de temps"
         },
         {
-          "ar": "Infir",
+          "ar": "",
           "translit": "infir",
           "fr": "pars, va avec rapidité (asraʿū ilayhi : ils y accoururent)"
         },
         {
-          "ar": "Al-’alamayn",
+          "ar": "",
           "translit": "al-’alamayn",
           "fr": "les deux repères : les deux monts"
         }
@@ -832,18 +832,18 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Waḥṭuṭ",
+          "ar": "وَحُطَّ",
           "translit": "waḥṭuṭ",
           "fr": "dépose : pose tes bagages"
         },
         {
-          "ar": "Al-mash’ar",
+          "ar": "",
           "translit": "al-mash’ar",
           "fr": "le Monument : nom de Muzdalifa, ici un lieu aux confins, côté Minā"
         },
         {
-          "ar": "Baṭn Wādī al-Nār",
-          "translit": "",
+          "ar": "بطن",
+          "translit": "Baṭn Wādī al-Nār",
           "fr": "le creux de la vallée du Feu : entre Muzdalifa et Minā"
         }
       ],
@@ -862,7 +862,7 @@
           "note": "Le moment fixe : la lapidation « après le déclin du premier des jours de tachrīq (التَّشْرِيقِ) » (11, 12, 13) ; le glossaire en garde la rigueur, lā tufit (تُفِتْ) : « ne fais pas sortir la lapidation des stèles de son heure » ; et le quatrième jour (13) est « si tu veux », facultatif : « et s’accomplit ce qui est visé »."
         },
         {
-          "cible": "Prolonge longuement [ton arrêt] après les deux premières",
+          "cible": "4. L’arrêt pour l’invocation , si cela est possible, après les deux premières stèles ;",
           "note": "La géographie et l’étiquette du rite : petite → moyenne → grande (la ʿAqaba عقب, « du côté de La Mecque »), en accord avec le rapport d’Ibn ʿUmar (عمر), arrêt d’invocation aux deux premières « d’un arrêt» , rien à la ʿAqaba ; takbīr (تَكْبِير) à CHAQUE jet ; et la précision du glossaire : les jamarāt (الْجَمَرَاتِ) sont « l’emplacement des pierrettes, non la construction qui s’y dresse », on lapide un lieu, pas un bâtiment."
         }
       ],
@@ -875,17 +875,17 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Lā tufit",
-          "translit": "",
+          "ar": "لَا تُفِتْ",
+          "translit": "Lā tufit",
           "fr": "« ne laisse pas passer » : la lapidation dans son heure"
         },
         {
-          "ar": "Jamarāt",
+          "ar": "الْجَمَرَاتِ",
           "translit": "jamarāt",
           "fr": "stèles : l’emplacement des pierrettes, non la construction"
         },
         {
-          "ar": "Ḥaṣayāt",
+          "ar": "حَصَيَاتٍ",
           "translit": "ḥaṣayāt",
           "fr": "pierrettes : petits cailloux (sing. ḥaṣāh)"
         }
@@ -918,12 +918,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Tajūr",
+          "ar": "تَجُورْ",
           "translit": "tajūr",
           "fr": "dévore, s’attaque à autrui"
         },
         {
-          "ar": "Quffāz",
+          "ar": "قُفَّازٍ",
           "translit": "quffāz",
           "fr": "gants : façonnés à la forme de la paume"
         }
@@ -956,12 +956,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Yaftadī",
+          "ar": "",
           "translit": "yaftadī",
           "fr": "il se rachète : acquitte la réparation (fidya)"
         },
         {
-          "ar": "Al-istiẓlāl",
+          "ar": "",
           "translit": "al-istiẓlāl",
           "fr": "la mise à l’ombre : se tenir à l’ombre"
         }
@@ -981,7 +981,7 @@
           "note": "La ʿumra (عمر), copie du ḥajj (حَجٌّ) : sacralisation au Tanʿīm (« nom d’un lieu proche des confins du territoire sacré », glossaire) sur le mode du recommandé ; après le parcours → raser ou raccourcir ; et les bienséances mecquoises : la ḥurma (حرمة) du voisinage (glossaire : ce que Dieu « a magnifié, et dont Il a ordonné la magnification »), le service accru, le rang (ṣaff صِفَةَ, « le rang de la prière en assemblée »), le ṭawāf (طَوَاف) d’adieu au départ."
         },
         {
-          "cible": "et l’intention qu’exige toute quête",
+          "cible": "Troisièmement : Les bienséances après le pèlerinage et la ʿumra , et la visite honorée",
           "note": "La visite, scellée par la bienséance du retour : marcher vers le tombeau « avec bienséance et l’intention qu’exige toute quête » ; saluer le Prophète ﷺ, puis al-Ṣiddīq, puis ʿUmar (عمر) ; « en ce lieu l’on est exaucé », « ne te lasse pas de demander : demander l’intercession et une fin heureuse ». Et le retour au foyer : « entre de jour, et apporte le présent de la joie aux proches », le pèlerinage s’achève chez les siens."
         }
       ],
@@ -994,17 +994,17 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Al-Tan’īm",
+          "ar": "",
           "translit": "al-tanʿīm",
           "fr": "lieu proche des confins du territoire sacré"
         },
         {
-          "ar": "Al-ḥurma",
+          "ar": "",
           "translit": "al-ḥurma",
           "fr": "le caractère sacré : ce que Dieu a magnifié"
         },
         {
-          "ar": "Al-ṣaff",
+          "ar": "",
           "translit": "al-ṣaff",
           "fr": "le rang : de la prière en assemblée avec l’imam"
         }
@@ -1020,7 +1020,7 @@
           "note": "Le pont du tamhid : après les rites (ḥajj حَجٌّ), le livre s’ouvre aux « œuvres des cœurs » pour « parvenir au degré de l’excellence (iḥsān إِحْسَان) », le soufisme du manuel n’est pas une matière à part : c’est le versant intérieur des mêmes piliers."
         },
         {
-          "cible": "est dû aussitôt, sans condition",
+          "cible": "a. Le repentir ( tawba ) et ses conditions",
           "note": "Le repentir, d’emblée exigé « aussitôt », et ses conditions déroulées par le vers : le regret, « à condition du renoncement et de l’exclusion de toute persévérance », puis « quʾil (أَقَلَّ) répare le réparable, avec la demande de pardon ». La tawba est un programme complet : ressenti, rupture, réparation, invocation."
         },
         {
@@ -1037,22 +1037,22 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Al-mabādī",
+          "ar": "",
           "translit": "al-mabādīʾ",
           "fr": "les principes : ce sur quoi repose la chose visée"
         },
         {
-          "ar": "Al-taṣawwuf",
+          "ar": "",
           "translit": "al-taṣawwuf",
           "fr": "le soufisme : réformer les cœurs, purifier l’âme pour se rapprocher de Dieu"
         },
         {
-          "ar": "Hawādī al-ta’arruf",
-          "translit": "",
+          "ar": "الْهَوَادِي",
+          "translit": "Hawādī al-ta’arruf",
           "fr": "les prémices de la connaissance : les choses qui indiquent Dieu"
         },
         {
-          "ar": "Al-shahīd",
+          "ar": "",
           "translit": "al-shahīd",
           "fr": "le Témoin, le Présent, Dieu"
         }
@@ -1061,7 +1061,7 @@
     },
     "15164": {
       "auteur": "IA-3, vague W119 (14/12/2026)",
-      "resume": "Leçon 27 : les conditions de la purification, la racine des maux des cœurs : « l’amour de la préséance et le rejet de l’À-venir » ; la tête des fautes : l’amour de l’immédiat, « le remède n’est que dans l’ardent besoin de Lui ». Le shaykh (الشيخ) : fréquenter « un shaykh connaisseur des voies », il protège des périls, fait mention de Dieu, conduit le serviteur à son Maître ; la reddition de comptes de l’âme « à chaque souffle », la pensée sourde pesée « à la juste balance  (qisṭās القسطاس, la balance de la Loi) ; l’obligatoire = le capital, le surérogatoire = le profit ; l’évocation du plus pur du cœur, « l’aide, en tout cela, vient de son Seigneur ».",
+      "resume": "Leçon 27 : les conditions de la purification, la racine des maux des cœurs : « l’amour de la préséance et le rejet de l’À-venir » ; la tête des fautes : l’amour de l’immédiat, « le remède n’est que dans l’ardent besoin de Lui ». Le shaykh (الشيخ) : fréquenter « un shaykh connaisseur des voies », il protège des périls, fait mention de Dieu, conduit le serviteur à son Maître ; la reddition de comptes de l’âme « à chaque souffle », la pensée sourde pesée « à la juste balance  (qisṭās القسطاس, la balance de la Loi) ; l’obligatoire = le capital, le surérogatoire = le profit ; l’évocation du plus pur du cœur », « l’aide, en tout cela, vient de son Seigneur ».",
       "notes": [
         {
           "cible": "tamhid",
@@ -1085,28 +1085,28 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Āfāt",
+          "ar": "الْآفَاتِ",
           "translit": "āfāt",
           "fr": "maux : les maladies des cœurs (sing. āfa)"
         },
         {
-          "ar": "Masālik",
+          "ar": "المسالك",
           "translit": "masālik",
           "fr": "voies : la voie qui mène à Dieu (sing. maslak)"
         },
         {
-          "ar": "Khāṭir",
+          "ar": "الخاطر",
           "translit": "khāṭir",
           "fr": "pensée sourde : ce qui traverse le cœur"
         },
         {
-          "ar": "Qisṭās",
+          "ar": "القسطاس",
           "translit": "qisṭās",
           "fr": "la balance équitable, ici la balance de la Loi"
         },
         {
-          "ar": "Bi-ṣafwī lubbih",
-          "translit": "",
+          "ar": "",
+          "translit": "Bi-ṣafwī lubbih",
           "fr": "du plus pur de son cœur : du cœur sincère"
         }
       ],
@@ -1125,7 +1125,7 @@
           "note": "Le combat, défini par l’analyse avec une double précision : c’est « l’endurance de l’effort et de la peine pour brider les élans de l’âme, repousser son égarement et l’affranchir du caprice », et son intention est vérifiée : « en quête de la Face de Dieu… non pour une part, ni ostentation ni renom ». Puis la liste des neuf stations, de la crainte à l’amour : la gradation spirituelle du livre, de la peur à l’union."
         },
         {
-          "cible": "Alors l’a aimé Dieu et l’a élu",
+          "cible": "Il est notoire que toute œuvre a une finalité où elle aboutit ; et les gens de",
           "note": "Le fruit final et la clôture du livre : aimé, élu, « rapprochant de la présence du Très-Saint » (al-Quddūs, glossaire) ; le cheminement aboutit à l’amour divin. Puis le poète signe et clôt : « quatorze [vers] joints à trois cents, atteignent le décompte des Envoyés », le compte des prophètes, chiffre traditionnel ; « Je l’ai nommé al-Murshid al-Muʿīn », le Guide qui donne le secours ; et la demande finale : « le profit par lui, à jamais ». Le manuel se referme sur son propre nom."
         }
       ],
@@ -1138,27 +1138,27 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Yataḥallā",
+          "ar": "يتحلى",
           "translit": "yataḥallā",
           "fr": "se pare, se caractérise de"
         },
         {
-          "ar": "Maqāmāt",
+          "ar": "مَقَامَاتِ",
           "translit": "maqāmāt",
           "fr": "stations : degrés (sing. maqām)"
         },
         {
-          "ar": "Al-yaqīn",
+          "ar": "",
           "translit": "al-yaqīn",
           "fr": "la certitude : science sans doute, comme la vision directe"
         },
         {
-          "ar": "Al-Quddūs",
+          "ar": "",
           "translit": "al-quddūs",
           "fr": "le Très-Saint, nom de Dieu"
         },
         {
-          "ar": "Ijtabāhu",
+          "ar": "اِجْتَبَاهُ",
           "translit": "ijtabāhu",
           "fr": "« l’a choisi » : l’a élu"
         }

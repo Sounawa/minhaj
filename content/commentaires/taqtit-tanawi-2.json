@@ -22,7 +22,8 @@
         "Deux registres de méthodes : rapprochement / vérification et certitude, classer avant de calculer.",
         "L’auteur commente sa propre manẓūma (مَنْظُومَة) : Ḥall (حَلّ) al-ʿuqda porte la glose.",
         "Le but du tawqīt (التوقيت) : connaître les horaires des prières et l’azimut de la Qibla."
-      ]
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "pdf-mut23h30-501": {
       "auteur": "IA-1, tour R825c (11/12/2026)",
@@ -45,7 +46,8 @@
         "Caractéristique négative → fraction décimale : la règle du signe se lit sur 0,0834 → 0,2888.",
         "L’exemple appliqué joint le logarithme au sinus d’arc, la matière du tawqīt (التوقيت) entre dans le calcul.",
         "Première et seconde parties des tables : manier puis comparer, la méthode de travail."
-      ]
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "pdf-mut23h30-502": {
       "auteur": "IA-1, tour R825c (11/12/2026)",
@@ -64,14 +66,15 @@
         "La table se lit par croisement : nombre à la gauche, chiffre restant au haut ou au bas.",
         "La mantisse se complète par le baīnī (بيني), la fonction du nombre caractéristique annoncée.",
         "Le logarithme sert la multiplication et la division des calculs d’horaires."
-      ]
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "pdf-mut23h30-503": {
       "auteur": "IA-1, tour R825c (11/12/2026)",
       "resume": "Le nombre exprimé en toutes lettres (ʿadad عدد bayānī بياني) : la table du baīnī (بيني), zéro pour les unités, un pour les dizaines, deux pour les centaines, la règle de son usage avant le passage aux sinus.",
       "notes": [
         {
-          "cible": "La table du baīnī (بيني), la progression par puissances de dix",
+          "cible": "Deux, La règle du traitement dans le nombre baīnī",
           "note": "La leçon pose la table : le baīnī (بيني) de 0,47712 est zéro ; de 1,47712 est un ; de 2,47712 est deux ; de 3,47712 est trois, si le nombre est des unités, des dizaines, des centaines, des milliers : la caractéristique compte les ordres de grandeur."
         },
         {
@@ -87,7 +90,8 @@
         "Le baīnī (بيني) compte les ordres de grandeur : unités → 0, dizaines → 1, centaines → 2, milliers → 3.",
         "Le baīnī (بيني) se tient à part de la mantisse et se règle selon l’opération.",
         "La table des logarithmes travaille à cinq décimales (quinaire)."
-      ]
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "pdf-mut23h30-504": {
       "auteur": "IA-1, tour R825c (11/12/2026)",
@@ -110,7 +114,8 @@
         "Le zéro ne nuit pas : « six » tient lieu de « soixante » dans la règle de décalage.",
         "Deux voies symétriques : du qaws (القوس) au sinus, du sinus au qaws.",
         "Le sinus se pose en degrés, minutes, secondes, le décalage à chaque étage."
-      ]
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "pdf-mut23h30-505": {
       "auteur": "IA-1, tour R825c (11/12/2026)",
@@ -133,7 +138,8 @@
         "Ẓill (الظل) = la tangente : directe et inversée, avec sa réciproque.",
         "Ad-dafātiq, les rangs des tables : le lexique du baīnî se prolonge.",
         "Les fragments du matn (مَتْن) consignés tels qu’imprimés, la règle portée par le texte."
-      ]
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "pdf-mut23h30-506": {
       "auteur": "IA-1, tour R825c (11/12/2026)",
@@ -156,7 +162,8 @@
         "Le bloc d’activités est hors manẓūma (مَنْظُومَة) : la distinction source / pédagogie assumée.",
         "Trois activités : lecture, tables, atelier du cercle, consolidation des leçons 1-6.",
         "L’atelier du cercle figure la géométrie des sinus et des ombres."
-      ]
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "pdf-mut23h30-507": {
       "auteur": "IA-1, tour R825c (11/12/2026)",
@@ -179,7 +186,8 @@
         "Le degré du soleil se lit par mois dans le tableau des mois agricoles.",
         "La variante أسموسها/أسماءها consignée, non corrigée.",
         "Du degré à l’équinoxe vers la déclinaison partielle : le chaînon suivant annoncé."
-      ]
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "pdf-mut23h30-508": {
       "auteur": "IA-1, tour R838 (12/12/2026)",
@@ -225,7 +233,8 @@
           "translit": "ṭūl al-balad",
           "fr": "la longitude du lieu"
         }
-      ]
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "pdf-mut23h30-509": {
       "auteur": "IA-1, tour R838 (12/12/2026)",
@@ -271,7 +280,8 @@
           "translit": "tamām al-mayl",
           "fr": "le complétement de la déclinaison (jusqu’à 90°)"
         }
-      ]
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     }
   }
 }

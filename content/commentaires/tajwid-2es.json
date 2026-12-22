@@ -2,7 +2,7 @@
   "commentaires": {
     "17889": {
       "auteur": "IA-3, vague W130 (14/12/2026)",
-      "resume": "Les états du hamza (هَمْزَة) et les causes de son altération, « une lettre forte, douée de sonorité (jahr) et d’intensité (shidda), de point d’émission lointain : elle sort du fond du gosier »  ; « voici pourquoi on ne l’a pas maintenue en son état originaire, la réalisation (taḥqīq تَحْقِيق), mais l’a modifiée en vue de son allègement »  ; le mathn d’Ibn Barrī (بري)  : « de la hamza, l’élision et la substitution … « le dire sur la réalisation et l’atténuation », « tantôt ils l’atténuèrent, et tantôt l’élidèrent … et en transférèrent la voyelle au quiescent… et la substituèrent en pure lettre d’allongement » ; gloses : tashīl (التَّسْهِيل), tabdīl (التبديل).",
+      "resume": "Les états du hamza (هَمْزَة) et les causes de son altération, « une lettre forte, douée de sonorité (jahr) et d’intensité (shidda), de point d’émission lointain : elle sort du fond du gosier »  ; « voici pourquoi on ne l’a pas maintenue en son état originaire, la réalisation (taḥqīq تَحْقِيق), mais l’a modifiée en vue de son allègement »  ; le mathn d’Ibn Barrī (بري)  : « de la hamza », l’élision et la substitution … « le dire sur la réalisation et l’atténuation », « tantôt ils l’atténuèrent, et tantôt l’élidèrent … et en transférèrent la voyelle au quiescent… et la substituèrent en pure lettre d’allongement » ; gloses : tashīl (التَّسْهِيل), tabdīl (التبديل).",
       "notes": [
         {
           "cible": "elle sort du fond du gosier",
@@ -10,7 +10,7 @@
         },
         {
           "cible": "prononcer la hamza (هَمْزَة) entre elle-même et la lettre propre à sa voyelle",
-          "note": "Le TASHĪL (التَّسْهِيل), défini au plus près  : « prononcer la hamza (هَمْزَة) ENTRE elle-même et la LETTRE PROPRE à sa voyelle »  ; « et tel est ce que vise le tashīl, employé sans précision, chez les lecteurs »  ; la conversion (tabdīl التبديل) le suit »  : « l’explication » ; les trois objectifs de la leçon encadrent le geste  : connaître les états, les distinguer, et « m’astreindre à la véracité, éviter le mensonge »: la lecture vraie commence par nommer les états sans les confondre."
+          "note": "Le TASHĪL (التَّسْهِيل), défini au plus près  : « prononcer la hamza (هَمْزَة) ENTRE elle-même et la LETTRE PROPRE à sa voyelle »  ; « et tel est ce que vise le tashīl, employé sans précision, chez les lecteurs »  « ; la conversion (tabdīl التبديل) le suit »  : « l’explication » ; les trois objectifs de la leçon encadrent le geste  : connaître les états, les distinguer, et « m’astreindre à la véracité, éviter le mensonge »: la lecture vraie commence par nommer les états sans les confondre."
         }
       ],
       "points": [
@@ -21,12 +21,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "at-taḥqīq",
+          "ar": "",
           "translit": "at-taḥqīq",
           "fr": "la réalisation, la hamza pleinement prononcée"
         },
         {
-          "ar": "at-tashīl",
+          "ar": "",
           "translit": "at-tashīl",
           "fr": "l’atténuation, entre hamza et lettre de voyelle"
         }
@@ -55,13 +55,13 @@
       ],
       "vocabulaire": [
         {
-          "ar": "bayn bayn",
+          "ar": "",
           "translit": "bayn bayn",
           "fr": "entre-deux, l’atténuation médiane"
         },
         {
-          "ar": "ukhrā l-hamzatayn",
-          "translit": "",
+          "ar": "هَمْزَة",
+          "translit": "ukhrā l-hamzatayn",
           "fr": "la seconde des deux hamzas, celle qui change"
         }
       ],
@@ -89,7 +89,7 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-idkhāl",
+          "ar": "",
           "translit": "al-idkhāl",
           "fr": "l’insertion, l’alif de séparation chez Qālūn"
         }
@@ -102,7 +102,7 @@
       "notes": [
         {
           "cible": "est-ce là une faute de lecture",
-          "note": "Le LAḤN (أَلْحَنَ), jugé par le scénario  : l’élision de la première hamza (هَمْزَة), « jā AJALUHUM »  ; l’interrogation  : « faute de lecture (laḥn), ou lecture VALIDE ?»  ; la réponse fonde la règle  : valide « en la transmission de QĀLŪN (قالون) »  ; la pédagogie du manuel passe par la question d’un élève  : le doute nommé est le début de la science  ; l’objective comportementale prolonge »  : « veiller à la préservation des biens publics »  ."
+          "note": "Le LAḤN (أَلْحَنَ), jugé par le scénario  : l’élision de la première hamza (هَمْزَة), « jā AJALUHUM »  ; l’interrogation  : « faute de lecture (laḥn), ou lecture VALIDE ?»  ; la réponse fonde la règle  : valide « en la transmission de QĀLŪN (قالون) »  « ; la pédagogie du manuel passe par la question d’un élève  : le doute nommé est le début de la science  ; l’objective comportementale prolonge »  : « veiller à la préservation des biens publics »  ."
         },
         {
           "cible": "jā ʾa amrunā",
@@ -117,7 +117,7 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-laḥn",
+          "ar": "",
           "translit": "al-laḥn",
           "fr": "la faute de lecture, opposée à la lecture valide"
         }
@@ -130,7 +130,7 @@
       "notes": [
         {
           "cible": "as-samā ʾi ʾin",
-          "note": "L’EXEMPLE-ÉTENDARD du chapitre  : « comme MIN (مِنْ) AS-SAMĀ ʾI ʾIN (إِنْ), pour l’ÉGYPTIEN », Warsh (ورش), le transmetteur égyptien de Nāfiʿ (نافع)  ; la hamza (هَمْزَة) brisée suit le samāʾ (السماء) prolongé  ; les autres exemples cités »  : « ʿalā (على) l-bighāʾi ʾin », « hāʾulāʾi (هَؤُلَاءِ) ʾin »  ; l’objective 2 l’entraîne  : « l’atténuation ET la substitution de la seconde hamza des deux brisées »  ."
+          "note": "L’EXEMPLE-ÉTENDARD du chapitre  : « comme MIN (مِنْ) AS-SAMĀ ʾI ʾIN (إِنْ), pour l’ÉGYPTIEN »« , Warsh (ورش), le transmetteur égyptien de Nāfiʿ (نافع)  ; la hamza (هَمْزَة) brisée suit le samāʾ (السماء) prolongé  ; les autres exemples cités »  : « ʿalā (على) l-bighāʾi ʾin », « hāʾulāʾi (هَؤُلَاءِ) ʾin »  ; l’objective 2 l’entraîne  : « l’atténuation ET la substitution de la seconde hamza des deux brisées »  ."
         },
         {
           "cible": "atténue l’ultérieure",
@@ -145,12 +145,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-ukhrā",
+          "ar": "",
           "translit": "al-ukhrā",
           "fr": "la seconde des deux hamzas, celle qui change"
         },
         {
-          "ar": "al-iḥsān",
+          "ar": "",
           "translit": "al-iḥsān",
           "fr": "l’excellence, le degré visé par la tazkiya"
         }
@@ -163,7 +163,7 @@
       "notes": [
         {
           "cible": "ce point tracé après l’alif du mot",
-          "note": "Le SIGNE graphique de Qālūn (قالون)  : « un POINT TRACÉ APRÈS L’ALIF du mot as-samāʾ », la kasra du second lieu pointée  ; le manuel enseigne le rasm ET sa lecture  ; le N.d.T. identifie le verset en image »  : « les Poètes 187, l’exemple même du mathn de la leçon précédente, seul lieu célèbre où as-samāʾ précède une hamza (هَمْزَة) brisée »  ; la note fait foi là où la source numérique manque  ."
+          "note": "Le SIGNE graphique de Qālūn (قالون)  : « un POINT TRACÉ APRÈS L’ALIF du mot as-samāʾ »« , la kasra du second lieu pointée  ; le manuel enseigne le rasm ET sa lecture  ; le N.d.T. identifie le verset en image »  : « les Poètes 187, l’exemple même du mathn de la leçon précédente, seul lieu célèbre où as-samāʾ précède une hamza (هَمْزَة) brisée »  ; la note fait foi là où la source numérique manque  ."
         },
         {
           "cible": "s’empressa d’interroger sa maîtresse",
@@ -178,7 +178,7 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-kasra",
+          "ar": "",
           "translit": "al-kasra",
           "fr": "la brisure, voyelle du second type"
         }
@@ -207,7 +207,7 @@
       ],
       "vocabulaire": [
         {
-          "ar": "aḍ-ḍamma",
+          "ar": "",
           "translit": "aḍ-ḍamma",
           "fr": "la fermeture, voyelle du troisième type"
         }
@@ -235,7 +235,7 @@
       ],
       "vocabulaire": [
         {
-          "ar": "an-naqṭ",
+          "ar": "",
           "translit": "an-naqṭ",
           "fr": "le point, le signe porté au lieu de la hamza"
         }
@@ -263,12 +263,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "hamzat al-waṣl",
+          "ar": "",
           "translit": "hamzat al-waṣl",
           "fr": "la hamza de liaison, tombée en cours de mot"
         },
         {
-          "ar": "hamzat al-qaṭʿ",
+          "ar": "",
           "translit": "hamzat al-qaṭʿ",
           "fr": "la hamza de coupe, ici l’interrogative"
         }
@@ -296,7 +296,7 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-istifhām",
+          "ar": "",
           "translit": "al-istifhām",
           "fr": "l’interrogation, le mot qui interroge"
         }
@@ -323,8 +323,8 @@
       ],
       "vocabulaire": [
         {
-          "ar": "ad-Durar al-lawāmiʾ",
-          "translit": "",
+          "ar": "النَّظْم",
+          "translit": "ad-Durar al-lawāmiʾ",
           "fr": "les perles brillantes, le mathn d’Ibn Barrī"
         }
       ],
@@ -340,7 +340,7 @@
         },
         {
           "cible": "que l’imam Warsh substitue en une wāw",
-          "note": "La RÈGLE de Warsh (ورش), posée par la réponse  : la hamza (هَمْزَة) simple initiale, « Warsh SUBSTITUE en une WĀW (وَاو) d’allongement »  ; et la délimitation demandée  : « distinguer entre ce que WARSH substitue… et ce que substituent TOUS les lecteurs »  ; la particularité de Warsh contre le commun  ; l’objective comportementale élargit »  : « respecter autrui et veiller sur ses droits »  : chaque voie a son droit, qu’il faut savoir laisser."
+          "note": "La RÈGLE de Warsh (ورش), posée par la réponse  : la hamza (هَمْزَة) simple initiale, « Warsh SUBSTITUE en une WĀW (وَاو) d’allongement »  ; et la délimitation demandée  : « distinguer entre ce que WARSH substitue… et ce que substituent TOUS les lecteurs »  « ; la particularité de Warsh contre le commun  ; l’objective comportementale élargit »  : « respecter autrui et veiller sur ses droits »  : chaque voie a son droit, qu’il faut savoir laisser."
         }
       ],
       "points": [
@@ -351,8 +351,8 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-hamza al-mufrada",
-          "translit": "",
+          "ar": "تَجْوِيد",
+          "translit": "al-hamza al-mufrada",
           "fr": "la hamza simple, non redoublée"
         }
       ],
@@ -379,7 +379,7 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-hamza sākina",
+          "ar": "",
           "translit": "al-hamza sākina",
           "fr": "la hamza quiescente, sans voyelle"
         }
@@ -407,12 +407,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "an-naql",
+          "ar": "",
           "translit": "an-naql",
           "fr": "le transfert, de la voyelle au quiescent précédent"
         },
         {
-          "ar": "al-ikhlāṣ",
+          "ar": "",
           "translit": "al-ikhlāṣ",
           "fr": "la sincérité, l’adoration pure"
         }
@@ -440,7 +440,7 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-ʾarḍa",
+          "ar": "",
           "translit": "al-ʾarḍa",
           "fr": "la terre, le mot du scénario"
         }
@@ -456,7 +456,7 @@
           "note": "L’ACCORD des deux transmetteurs  : « des mots EN NOMBRE COMPTÉ sur lesquels Warsh (ورش) et Qālūn (قالون) S’ACCORDÈRENT à transférer, sans diverger en cela »  ; l’exception inverse la règle du livre   (Warsh seul, d’ordinaire)  ; l’objective 2 la nomme  : « les faces de lecture établies de Warsh et Qālūn »  ; l’accord aussi se transmet, comme la divergence."
         },
         {
-          "cible": "les premiers ʿ Ād",
+          "cible": "Premièrement : les mots sur lesquels Warsh et Qālūn , de Nāfiʿ , s’accordèrent à",
           "note": "Les TROIS mots comptés  : « \" soutien \", \" maintenant \", et \" les premiers ʿ Ād \" ENSEMBLE »  ; puis « un mot transféré »  : « leur transfert, en la connexion »  ; l’objective comportementale encadre la leçon  : « me parer d’humilité, éviter l’orgueil et l’injustice »  ; compter les mots, c’est ne pas étendre la règle au-delà d’elle-même, l’humilité de la science  ."
         }
       ],
@@ -468,7 +468,7 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-ittifāq",
+          "ar": "",
           "translit": "al-ittifāq",
           "fr": "l’accord, des deux transmetteurs de Nāfiʿ"
         }
@@ -496,12 +496,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-iẓhār",
+          "ar": "",
           "translit": "al-iẓhār",
           "fr": "la manifestation, la lettre laissée claire"
         },
         {
-          "ar": "al-idghām",
+          "ar": "",
           "translit": "al-idghām",
           "fr": "l’assimilation, la lettre fondue dans la suivante"
         }
@@ -528,7 +528,7 @@
       ],
       "vocabulaire": [
         {
-          "ar": "qad",
+          "ar": "قد قامت الصلاة",
           "translit": "qad",
           "fr": "la particule, dont le dāl se règle"
         }
@@ -556,7 +556,7 @@
       ],
       "vocabulaire": [
         {
-          "ar": "tāʾ at-taʾnīth",
+          "ar": "",
           "translit": "tāʾ at-taʾnīth",
           "fr": "le tāʾ du féminin, marque de l’agent féminin"
         }
@@ -584,7 +584,7 @@
       ],
       "vocabulaire": [
         {
-          "ar": "ḥal / bal",
+          "ar": "",
           "translit": "ḥal / bal",
           "fr": "les deux particules, dont le lām se manifeste"
         }
@@ -612,8 +612,8 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-idghām al-muṭlaq",
-          "translit": "",
+          "ar": "",
+          "translit": "al-idghām al-muṭlaq",
           "fr": "l’assimilation obligatoire, acceptée de tous"
         }
       ],
@@ -640,7 +640,7 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-makhraj",
+          "ar": "",
           "translit": "al-makhraj",
           "fr": "le point d’articulation, le lieu de sortie"
         }
@@ -669,7 +669,7 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-yaqīn",
+          "ar": "",
           "translit": "al-yaqīn",
           "fr": "la certitude, visée par le chapitre"
         }
@@ -697,7 +697,7 @@
       ],
       "vocabulaire": [
         {
-          "ar": "at-tanwīn",
+          "ar": "",
           "translit": "at-tanwīn",
           "fr": "le nunation, la nūn portée par la voyelle"
         }
@@ -725,12 +725,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-qalb",
+          "ar": "",
           "translit": "al-qalb",
           "fr": "la conversion, une lettre en une autre"
         },
         {
-          "ar": "al-ikhfāʾ",
+          "ar": "",
           "translit": "al-ikhfāʾ",
           "fr": "l’occultation, le son voilé"
         }
@@ -758,7 +758,7 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-bāʾ",
+          "ar": "",
           "translit": "al-bāʾ",
           "fr": "le bāʾ, l’unique lettre du qalb"
         }
@@ -786,7 +786,7 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-ḥifẓ",
+          "ar": "",
           "translit": "al-ḥifẓ",
           "fr": "la mémorisation, le texte porté en soi"
         }

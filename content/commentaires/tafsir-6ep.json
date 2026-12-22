@@ -429,8 +429,8 @@
           "fr": "les dénombrer : en dénombrer les heures"
         },
         {
-          "ar": "تاب عليكم",
-          "translit": "tāba ’alaykum",
+          "ar": "عَلَيْكُمْ",
+          "translit": "ʿalaykum",
           "fr": "Il vous a fait retour : ramenés à l’allègement"
         },
         {
@@ -1315,8 +1315,8 @@
           "fr": "un rappel : une exhortation"
         },
         {
-          "ar": "عليما",
-          "translit": "’alīman",
+          "ar": "عَلِيمًا",
+          "translit": "ʿalīman",
           "fr": "Omniscient : d’une science immense"
         },
         {
@@ -1552,7 +1552,7 @@
     },
     "14599": {
       "auteur": "IA-3, tour W135 (15/12/2026)",
-      "resume": "Index des figures citées, l’index du livre du Tafsīr (تَفْسِير) de 6ᵉ année primaire à travers le Tafsīr al-Jalālayn. La page s’ouvre par al-Maḥallī : « spécialiste des fondements (uṣūl أصول) et exégète. Né et mort au Caire, il composa un livre de tafsīr que Jalāl (جَلَال) al-Suyūṭī acheva », « l a d’autres ouvrages, dont Kanz (كنز) al-rāghibīn, commentaire du[…] », et se clôt par al-Wāḥidī : « [il a plusieurs ouvrages, dont] al-Basīṭ, al-Wasīṭ et al-Wajīz en tafsīr, et Asbāb (أسباب) al-nuzūl. Il mourut, qu’Allah lui fasse miséricorde, à Nishapur en 468 H. »  .",
+      "resume": "Index des figures citées, l’index du livre du Tafsīr (تَفْسِير) de 6ᵉ année primaire à travers le Tafsīr al-Jalālayn. La page s’ouvre par al-Maḥallī : « spécialiste des fondements (uṣūl أصول) et exégète. Né et mort au Caire, il composa un livre de tafsīr que Jalāl (جَلَال) al-Suyūṭī acheva », « Il a d’autres ouvrages, dont Kanz (كنز) al-rāghibīn, commentaire du[…] », et se clôt par al-Wāḥidī : « [il a plusieurs ouvrages, dont] al-Basīṭ, al-Wasīṭ et al-Wajīz en tafsīr, et Asbāb (أسباب) al-nuzūl. Il mourut, qu’Allah lui fasse miséricorde, à Nishapur en 468 H. »  .",
       "notes": [
         {
           "cible": "Kanz al-rāghibīn",
@@ -1560,7 +1560,7 @@
         },
         {
           "cible": "al-Basīṭ », « al-Wasīṭ » et « al-Wajīz",
-          "note": "La clôture, al-Wāḥidī   : « [originaire] d’une famille de marchands, de Sāwa (ساوى). Il a plusieurs ouvrages, dont AL-BASĪṬ, AL-WASĪṬ et AL-WAJĪZ en tafsīr (تَفْسِير), et ASBĀB (أسباب) AL-NUZŪL », « l mourut… à Nishapur en 468 H. », le maître des causes de la révélation    : sa notice ferme l’index  ."
+          "note": "La clôture, al-Wāḥidī   : « [originaire] d’une famille de marchands, de Sāwa (ساوى). Il a plusieurs ouvrages, dont AL-BASĪṬ, AL-WASĪṬ et AL-WAJĪZ en tafsīr (تَفْسِير), et ASBĀB (أسباب) AL-NUZŪL », « Il mourut… à Nishapur en 468 H. », le maître des causes de la révélation    : sa notice ferme l’index  ."
         },
         {
           "cible": "à travers le Tafsīr (تَفْسِير) al-Jalālayn , pour la sixième année",

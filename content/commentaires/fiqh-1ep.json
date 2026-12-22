@@ -30,28 +30,28 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Khabath",
+          "ar": "الخبث",
           "translit": "khabath",
           "fr": "souillure : toute chose répugnante"
         },
         {
-          "ar": "Ḥamʾa",
+          "ar": "حَمْأَة",
           "translit": "ḥamʾa",
           "fr": "boue noire à l’odeur altérée"
         },
         {
-          "ar": "Dasam",
-          "translit": "dasam",
+          "ar": "دَسَم",
+          "translit": "Dasam",
           "fr": "la graisse de la viande et ce qui est semblable"
         },
         {
-          "ar": "Waḍaḥ",
+          "ar": "",
           "translit": "waḍaḥ",
           "fr": "excréments et urine attachés à la laine des moutons"
         },
         {
-          "ar": "Sabkha",
-          "translit": "sabkha",
+          "ar": "سَبَخَة",
+          "translit": "Sabkha",
           "fr": "la terre salée"
         }
       ],
@@ -87,22 +87,22 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Mirkafayn",
+          "ar": "",
           "translit": "mirkafayn",
           "fr": "les deux coudes : l’articulation avant-bras/bras, point d’appui"
         },
         {
-          "ar": "Ka’bayn",
+          "ar": "",
           "translit": "ka’bayn",
           "fr": "les deux chevilles : os saillants jambe/pied"
         },
         {
-          "ar": "Kū ʾayn",
-          "translit": "kūʾayn",
+          "ar": "كُوعَيْن",
+          "translit": "Kūʿayn",
           "fr": "les deux poignets : extrémité de l’avant-bras côté main"
         },
         {
-          "ar": "Luqma",
+          "ar": "",
           "translit": "luqma",
           "fr": "partie omise : endroit que l’eau n’a pas atteint"
         }
@@ -139,23 +139,23 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Tasmiya",
+          "ar": "",
           "translit": "tasmiya",
           "fr": "dire « Au nom de Dieu » en entamant les ablutions"
         },
         {
-          "ar": "Siwāk",
+          "ar": "سِوَاك",
           "translit": "siwāk",
           "fr": "se frotter les dents avec un bâton d’arak"
         },
         {
-          "ar": "Takhlīl",
+          "ar": "تَخْلِيل",
           "translit": "takhlīl",
           "fr": "introduire les doigts entre les doigts ou les orteils pour bien frictionner"
         },
         {
-          "ar": "Barbe épaisse",
-          "translit": "",
+          "ar": "",
+          "translit": "Barbe épaisse",
           "fr": "poils fournis qui s’enchevêtrent, les uns pénétrant les autres"
         }
       ],
@@ -191,27 +191,27 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Aḥdāth",
+          "ar": "أحداث",
           "translit": "aḥdāth",
           "fr": "impuretés rituelles : ce qui annule par lui-même"
         },
         {
-          "ar": "Asbāb",
+          "ar": "أسباب",
           "translit": "asbāb",
           "fr": "causes : ce qui entraîne l’annulation"
         },
         {
-          "ar": "Waswās",
+          "ar": "وَسْوَاس",
           "translit": "waswās",
           "fr": "celui que le doute assaille le plus souvent"
         },
         {
-          "ar": "Maḍī",
+          "ar": "مضي",
           "translit": "maḍī",
           "fr": "liquide blanc et fluide du plaisir mineur"
         },
         {
-          "ar": "Wadī",
+          "ar": "وَدِيّ",
           "translit": "wadī",
           "fr": "liquide blanc et épais après l’urine"
         }
@@ -248,28 +248,28 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Ghusl",
+          "ar": "غسل",
           "translit": "ghusl",
           "fr": "lavage intégral : prescrit pour l’impureté majeure"
         },
         {
-          "ar": "Ḥayḍ",
+          "ar": "حَيْض",
           "translit": "ḥayḍ",
           "fr": "menstrues : écoulement habituel, sans accouchement ni maladie"
         },
         {
-          "ar": "Nifās",
+          "ar": "النِّفَاسِ",
           "translit": "nifās",
           "fr": "lochies : écoulement après l’accouchement"
         },
         {
-          "ar": "Ḥachfa",
+          "ar": "الْحَشَفَةِ",
           "translit": "ḥachfa",
           "fr": "le gland"
         },
         {
-          "ar": "Pavillon",
-          "translit": "",
+          "ar": "الْحَشَفَةِ",
+          "translit": "Ḥachfa",
           "fr": "de l’oreille : sa face et son côté"
         }
       ],
@@ -305,22 +305,22 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Chiqq",
+          "ar": "",
           "translit": "chiqq",
           "fr": "le côté, la moitié"
         },
         {
-          "ar": "Junub",
+          "ar": "",
           "translit": "junub",
           "fr": "celui que l’impureté majeure a atteint"
         },
         {
-          "ar": "Ta’awwud",
+          "ar": "",
           "translit": "ta’awwud",
           "fr": "chercher protection et se prémunir"
         },
         {
-          "ar": "Āla",
+          "ar": "إلى",
           "translit": "āla",
           "fr": "ce avec quoi on chauffe l’eau"
         }
@@ -357,28 +357,28 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Ta’ayyanat",
+          "ar": "",
           "translit": "ta’ayyanat",
           "fr": "s’impose personnellement : obligation individuelle"
         },
         {
-          "ar": "Ṣaʿīd",
+          "ar": "صَعِيد",
           "translit": "ṣaʿīd",
           "fr": "surface de la terre, qu’elle soit de terre ou d’autre chose"
         },
         {
-          "ar": "Khakhkhāḍ",
+          "ar": "",
           "translit": "khakhkhāḍ",
           "fr": "la boue imbibée d’eau"
         },
         {
-          "ar": "Jiṣṣ",
+          "ar": "",
           "translit": "jiṣṣ",
           "fr": "plâtre : ce dont on blanchit les maisons"
         },
         {
-          "ar": "Munāwil",
-          "translit": "munāwil",
+          "ar": "مُنَاوِيل",
+          "translit": "Munāwīl",
           "fr": "un aide qui lui présente l’eau"
         }
       ],
@@ -414,12 +414,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Nawāfil",
+          "ar": "النوافل",
           "translit": "nawāfil",
           "fr": "les prières non obligatoires"
         },
         {
-          "ar": "Tilāwa",
+          "ar": "تِلَاوَة",
           "translit": "tilāwa",
           "fr": "la récitation"
         }
@@ -452,12 +452,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Talaffiqat",
+          "ar": "",
           "translit": "talaffiqat",
           "fr": "elle regroupe : additionne ses jours jusqu’à compléter l’habitude"
         },
         {
-          "ar": "Tastaẓhar",
+          "ar": "",
           "translit": "tastaẓhar",
           "fr": "elle prend une marge : ajoute trois jours à son habitude"
         }
@@ -490,13 +490,13 @@
       "vocabulaire": [
         {
           "ar": "",
-          "translit": "",
-          "fr": "« le sang lui revient » : il revient après avoir cessé"
+          "translit": "« Le sang lui revient »",
+          "fr": "il revient après avoir cessé"
         },
         {
           "ar": "",
-          "translit": "",
-          "fr": "« il est joint » : réuni au premier écoulement, compté parmi les lochies"
+          "translit": "« Il est joint »",
+          "fr": "réuni au premier écoulement, compté parmi les lochies"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le matn (مَتْن) d’al-Akhḍarī et l’exégèse du manuel (école mālikite مالك) font foi."
@@ -531,27 +531,27 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Qāma",
+          "ar": "قَامَ",
           "translit": "qāma",
           "fr": "l’ombre devenue égale à la personne"
         },
         {
-          "ar": "Iṣfirār",
+          "ar": "إِصْفِرَار",
           "translit": "iṣfirār",
           "fr": "jaunissement : l’ombre égale à elle deux fois"
         },
         {
-          "ar": "Chafaq",
+          "ar": "",
           "translit": "chafaq",
           "fr": "la rougeur du côté du couchant après le coucher"
         },
         {
-          "ar": "Iṣfār supérieur",
-          "translit": "",
+          "ar": "إِصْفَار",
+          "translit": "Iṣfār supérieur",
           "fr": "l’aube où l’on distingue son voisin d’assis"
         },
         {
-          "ar": "Wird",
+          "ar": "",
           "translit": "wird",
           "fr": "les surérogatoires de constance"
         }
@@ -588,17 +588,17 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Ḥadath",
+          "ar": "حَدَث",
           "translit": "ḥadath",
           "fr": "l’urine, les selles et le vent"
         },
         {
-          "ar": "Khabath",
-          "translit": "khabath",
+          "ar": "الخبث",
+          "translit": "Khabath",
           "fr": "la souillure (najāsa)"
         },
         {
-          "ar": "Fāʾita",
+          "ar": "فَائِتَة",
           "translit": "fāʾita",
           "fr": "la prière dont le temps s’est écoulé"
         }
@@ -630,22 +630,22 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Iʿtidāl",
-          "translit": "iʿtidāl",
+          "ar": "تِدَال",
+          "translit": "I’ tidāl",
           "fr": "le redressement, la station droite"
         },
         {
-          "ar": "Ṭumaʾnīna",
+          "ar": "",
           "translit": "ṭumaʾnīna",
           "fr": "l’immobilité des membres, la stabilisation des articulations"
         },
         {
-          "ar": "Muqāranatuhā",
+          "ar": "",
           "translit": "muqāranatuhā",
           "fr": "l’accompagner, la concomitance de l’intention et du takbīr"
         },
         {
-          "ar": "Rumḥ",
+          "ar": "الرمح",
           "translit": "rumḥ",
           "fr": "bâton à pointe de fer, employé à la guerre et à la chasse"
         }
@@ -678,17 +678,17 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Iltifāt",
+          "ar": "",
           "translit": "iltifāt",
           "fr": "détour du visage : de la joue ou du cou"
         },
         {
-          "ar": "Ta’awwudh",
+          "ar": "",
           "translit": "ta’awwudh",
           "fr": "formule de protection : « Je cherche protection auprès de Dieu contre Satan le lapidé »"
         },
         {
-          "ar": "Ta’mīn",
+          "ar": "",
           "translit": "ta’mīn",
           "fr": "dire « Āmīn »"
         }
@@ -756,27 +756,27 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Dhimma",
+          "ar": "ذمة",
           "translit": "dhimma",
           "fr": "la capacité à ce que des obligations s’établissent à sa charge"
         },
         {
-          "ar": "Ḥaḍariyya",
+          "ar": "حَضَرِيَّة",
           "translit": "ḥaḍariyya",
           "fr": "prière de résidence"
         },
         {
-          "ar": "Safariyya",
+          "ar": "",
           "translit": "safariyya",
           "fr": "prière de voyage"
         },
         {
-          "ar": "Khusūf",
+          "ar": "خُسُوف",
           "translit": "khusūf",
           "fr": "la perte de la lumière du soleil ou de la lune, totale ou partielle"
         },
         {
-          "ar": "Istisqāʾ",
+          "ar": "اسْتِسْقَاء",
           "translit": "istisqāʾ",
           "fr": "la requête de l’arrosage (la pluie)"
         }
@@ -813,14 +813,14 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Sahw",
+          "ar": "",
           "translit": "sahw",
           "fr": "la distraction, l’inadvertance"
         },
         {
           "ar": "",
-          "translit": "",
-          "fr": "« n’en tient pas lieu » : la prosternation ne suffit pas au retranchement d’une obligation"
+          "translit": "« n’en tient pas lieu »",
+          "fr": "la prosternation ne suffit pas au retranchement d’une obligation"
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; pour les règles, le matn (مَتْن) d’al-Akhḍarī et l’exégèse du manuel (école mālikite مالك) font foi."
@@ -850,12 +850,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Chakk",
+          "ar": "",
           "translit": "chakk",
           "fr": "le doute : l’hésitation entre deux termes égaux"
         },
         {
-          "ar": "Muwaswis",
+          "ar": "",
           "translit": "muwaswis",
           "fr": "avec fatha du second wāw : l’atteint de l’obsession du doute"
         }
@@ -888,17 +888,17 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Qunūt",
+          "ar": "قُنُوت",
           "translit": "qunūt",
           "fr": "l’invocation de la dernière rakʿa de l’aube, après la sourate"
         },
         {
-          "ar": "Jahr",
+          "ar": "",
           "translit": "jahr",
           "fr": "élever la voix"
         },
         {
-          "ar": "Sirr",
+          "ar": "",
           "translit": "sirr",
           "fr": "de sarrahu bi-l-ḥadīth : lui parler à l’oreille, la discrétion"
         }
@@ -931,22 +931,22 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Rire",
-          "translit": "",
+          "ar": "",
+          "translit": "Rire",
           "fr": "les dents avec un son, aussi qahqaha, le rire aux éclats"
         },
         {
-          "ar": "Sourire",
-          "translit": "",
+          "ar": "",
+          "translit": "Sourire",
           "fr": "l’apparition des dents sans son"
         },
         {
-          "ar": "Tarhab",
+          "ar": "",
           "translit": "tarhab",
           "fr": "de rahiba yarhabu : craindre"
         },
         {
-          "ar": "Tamādā",
+          "ar": "",
           "translit": "tamādā",
           "fr": "« il poursuit » : persévérer en quelque chose"
         }
@@ -983,23 +983,23 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Sadda fāhu",
-          "translit": "",
+          "ar": "فَاهُ",
+          "translit": "hu",
           "fr": "« il appliqua sa main sur sa bouche »"
         },
         {
-          "ar": "Tashmīt",
+          "ar": "تَشْمِيت",
           "translit": "tashmīt",
           "fr": "dire à l’éternuant « Que Dieu te fasse miséricorde »"
         },
         {
-          "ar": "Tasāwub",
+          "ar": "",
           "translit": "tasāwub",
           "fr": "bâillement : ouverture de la bouche sans intention, le sommeil qui gagne"
         },
         {
-          "ar": "Nafth",
-          "translit": "nafth",
+          "ar": "النَّفْثُ",
+          "translit": "Nafth",
           "fr": "rejeter la salive hors de la bouche"
         }
       ],
@@ -1035,27 +1035,27 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Anīn",
+          "ar": "الْأنِينُ",
           "translit": "anīn",
           "fr": "gémissement : le son de la douleur ou de la maladie"
         },
         {
-          "ar": "Tanāḥnuḥ",
+          "ar": "تَنَاحْنُح",
           "translit": "tanāḥnuḥ",
           "fr": "raclement : le son qui se répercute dans la poitrine"
         },
         {
-          "ar": "Fataḥa ʿalayhi",
-          "translit": "",
+          "ar": "الفتح",
+          "translit": "Fataḥa ʿalayhi",
           "fr": "« lui ouvrir » : transmettre ce qui lui a échappé du Coran"
         },
         {
-          "ar": "Shiqq al-jabha",
-          "translit": "",
+          "ar": "الجبهة",
+          "translit": "al-jabha",
           "fr": "le côté du front"
         },
         {
-          "ar": "Qals",
+          "ar": "",
           "translit": "qals",
           "fr": "ce qui monte du ventre à la bouche, le reflux"
         }
@@ -1092,12 +1092,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Na’asa",
+          "ar": "",
           "translit": "na’asa",
           "fr": "somnoler : le relâchement qui approche du sommeil"
         },
         {
-          "ar": "Zūḥima",
+          "ar": "",
           "translit": "zūḥima",
           "fr": "être à l’étroit : serré au point de manquer un pilier"
         }
@@ -1130,12 +1130,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Masbūq",
+          "ar": "مَسْبُوق",
           "translit": "masbūq",
           "fr": "celui que l’imām a devancé, d’une rakʿa ou davantage"
         },
         {
-          "ar": "Ajzāhu",
+          "ar": "",
           "translit": "ajzāhu",
           "fr": "« cela lui a suffi » : l’en dispense"
         }
@@ -1168,18 +1168,18 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Kharra sājidan",
-          "translit": "",
+          "ar": "السَّاجِد",
+          "translit": "Kharra sājidan",
           "fr": "« il s’abattit prosterné » : se jeter face contre terre"
         },
         {
-          "ar": "Tamādā ʿalā al-shayʾ",
-          "translit": "",
+          "ar": "تَمَادَى",
+          "translit": "Tamādā ʿalā al-shayʾ",
           "fr": "persévérer en quelque chose"
         },
         {
-          "ar": "ʾAqada al-rakʿa",
-          "translit": "",
+          "ar": "رَكْعَةً",
+          "translit": "al-rakʿa",
           "fr": "« achever la rakʿa » : se relever de son inclinaison"
         }
       ],
@@ -1215,12 +1215,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Abadan",
+          "ar": "",
           "translit": "abadan",
           "fr": "toujours, à jamais"
         },
         {
-          "ar": "Tanahhada",
+          "ar": "",
           "translit": "tanahhada",
           "fr": "soupirer : laisser échapper son souffle, sous la douleur ou la tristesse"
         }
@@ -1257,17 +1257,17 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Tayaqqana",
+          "ar": "",
           "translit": "tayaqqana",
           "fr": "acquérir la certitude, savoir à coup sûr"
         },
         {
-          "ar": "ʿadlayn",
+          "ar": "",
           "translit": "ʿadlayn",
           "fr": "duel de ʿadl : qui évite les péchés majeurs et se garde des mineurs"
         },
         {
-          "ar": "Kamāl",
+          "ar": "",
           "translit": "kamāl",
           "fr": "l’achèvement de la prière, son accomplissement complet"
         }
@@ -1308,18 +1308,18 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Sabbaba",
+          "ar": "",
           "translit": "sabbaba",
           "fr": "dire à l’imām « Subḥāna-llāh » (Gloire à Dieu), le tasbīh"
         },
         {
-          "ar": "ʾAqada",
+          "ar": "",
           "translit": "ʾaqada",
           "fr": "achever son inclinaison : s’en relever droit debout"
         },
         {
-          "ar": "Alghaytahā",
-          "translit": "",
+          "ar": "وَالْغَيْتَهَا",
+          "translit": "Alghaytahā",
           "fr": "« tu l’as annulée » : invalidée et non comptée"
         }
       ],

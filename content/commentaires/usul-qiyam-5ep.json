@@ -21,12 +21,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-asmāʾ al-ḥusnā",
-          "translit": "",
+          "ar": "لدى",
+          "translit": "al-asmāʾ al-ḥusnā",
           "fr": "les plus beaux noms de Dieu, par lesquels l’invoquer"
         },
         {
-          "ar": "al-ḥasan",
+          "ar": "",
           "translit": "al-ḥasan",
           "fr": "parvenu à l’extrême de la beauté"
         }
@@ -54,12 +54,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "ʿulūw al-himma",
-          "translit": "",
+          "ar": "",
+          "translit": "ʿulūw al-himma",
           "fr": "la noblesse d’aspiration, l’ambition du haut et du licite"
         },
         {
-          "ar": "at-tawakkul",
+          "ar": "",
           "translit": "at-tawakkul",
           "fr": "la confiance remise, recours à Dieu avec les causes"
         }
@@ -88,7 +88,7 @@
       ],
       "vocabulaire": [
         {
-          "ar": "at-takāful",
+          "ar": "",
           "translit": "at-takāful",
           "fr": "la solidarité, l’appoint des besoins des uns par les autres"
         }
@@ -117,7 +117,7 @@
       ],
       "vocabulaire": [
         {
-          "ar": "at-takhṭīṭ",
+          "ar": "",
           "translit": "at-takhṭīṭ",
           "fr": "la planification, l’arrangement des délais et moyens"
         }
@@ -145,12 +145,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-Raḥmān",
+          "ar": "",
           "translit": "al-Raḥmān",
           "fr": "le Tout-Miséricordieux, miséricorde de toutes les créatures"
         },
         {
-          "ar": "al-Ḥalīm",
+          "ar": "",
           "translit": "al-Ḥalīm",
           "fr": "le Magnanime, ne s’empresse pas de punir"
         }
@@ -163,7 +163,7 @@
       "notes": [
         {
           "cible": "Dieu aime que quiconque",
-          "note": "Le texte de la perfection, enseigné « comme AMOUR divin, non habitude »  : « Dieu AIME que… l’œuvre soit PERFECTIONNÉE » (al-Bayhaqī dans Šuʿab شعب al-īmān)  ; la distinction demandée par l’objective »  : travail ORDINAIRE contre travail PARFAIT, la maîtrise « jusqu’à sa complétude » est ce que Dieu aime."
+          "note": "Le texte de la perfection, enseigné « comme AMOUR divin, non habitude »  : « Dieu AIME que… l’œuvre soit PERFECTIONNÉE » « (al-Bayhaqī dans Šuʿab شعب al-īmān)  ; la distinction demandée par l’objective »  : travail ORDINAIRE contre travail PARFAIT, la maîtrise « jusqu’à sa complétude » est ce que Dieu aime."
         },
         {
           "cible": "l’œuvre présente devant Dieu",
@@ -178,8 +178,8 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-iḥsān fī l-ʿamal",
-          "translit": "",
+          "ar": "",
+          "translit": "al-iḥsān fī l-ʿamal",
           "fr": "la perfection au travail, la maîtrise jusqu’à la complétude"
         }
       ],
@@ -206,7 +206,7 @@
       ],
       "vocabulaire": [
         {
-          "ar": "at-taʿāwun",
+          "ar": "",
           "translit": "at-taʿāwun",
           "fr": "la coopération, solidarité pour une œuvre commune"
         }
@@ -234,8 +234,8 @@
       ],
       "vocabulaire": [
         {
-          "ar": "saʿat al-ṣadr",
-          "translit": "",
+          "ar": "saʿat سعة al-ṣadr صدر",
+          "translit": "saʿat al-ṣadr",
           "fr": "la largeur d’esprit, patience et mansuétude devant le tort"
         }
       ],
@@ -262,7 +262,7 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-Raqīb",
+          "ar": "",
           "translit": "al-Raqīb",
           "fr": "le Vigilant, le Gardien qui observe les serviteurs"
         }
@@ -290,8 +290,8 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-jūd wa-l-karam",
-          "translit": "",
+          "ar": "",
+          "translit": "al-jūd wa-l-karam",
           "fr": "la libéralité et le don, envers le nécessiteux"
         }
       ],
@@ -318,12 +318,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-ghibta",
+          "ar": "",
           "translit": "al-ghibta",
           "fr": "la convoitise sans envie, licite"
         },
         {
-          "ar": "al-ḥasad",
+          "ar": "",
           "translit": "al-ḥasad",
           "fr": "l’envie blâmable, souhaiter la disparition du bien d’autrui"
         }
@@ -351,8 +351,8 @@
       ],
       "vocabulaire": [
         {
-          "ar": "ṭalāqat al-wajh",
-          "translit": "",
+          "ar": "ṭalāqat طلاقة al-wajh وجه",
+          "translit": "ṭalāqat al-wajh",
           "fr": "la sérénité du visage, ouverture et affabilité"
         }
       ],
@@ -375,7 +375,7 @@
       ],
       "vocabulaire": [
         {
-          "ar": "at-taqwīm",
+          "ar": "",
           "translit": "at-taqwīm",
           "fr": "l’évaluation, séance de soutien et d’ancrage"
         }
@@ -403,8 +403,8 @@
       ],
       "vocabulaire": [
         {
-          "ar": "taʿẓīm ar-rasūl",
-          "translit": "",
+          "ar": "",
+          "translit": "taʿẓīm ar-rasūl",
           "fr": "la glorification du Prophète, exaltation, amour, sunna"
         }
       ],
@@ -431,7 +431,7 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-ʿafw",
+          "ar": "",
           "translit": "al-ʿafw",
           "fr": "le pardon, la magnanimité sous la capacité"
         }
@@ -459,7 +459,7 @@
       ],
       "vocabulaire": [
         {
-          "ar": "aṣ-ṣuḥba",
+          "ar": "",
           "translit": "aṣ-ṣuḥba",
           "fr": "le compagnonnage, la fréquentation des gens droits"
         }
@@ -487,8 +487,8 @@
       ],
       "vocabulaire": [
         {
-          "ar": "shukr al-muḥsin",
-          "translit": "",
+          "ar": "",
+          "translit": "shukr al-muḥsin",
           "fr": "reconnaître les mérites d’autrui, avouer la faveur et traiter avec justice"
         }
       ],
@@ -515,7 +515,7 @@
       ],
       "vocabulaire": [
         {
-          "ar": "āl al-bayt",
+          "ar": "",
           "translit": "āl al-bayt",
           "fr": "la famille du Prophète, la lignée purifiée et ses épouses"
         }
@@ -543,13 +543,13 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-iʿtibār",
+          "ar": "",
           "translit": "al-iʿtibār",
           "fr": "la méditation instructive, du donné à la conséquence utile"
         },
         {
-          "ar": "as-sunan al-ilāhiyya",
-          "translit": "",
+          "ar": "",
+          "translit": "as-sunan al-ilāhiyya",
           "fr": "les Lois divines, les cours constants de Dieu"
         }
       ],
@@ -576,7 +576,7 @@
       ],
       "vocabulaire": [
         {
-          "ar": "aṣ-ṣulḥ",
+          "ar": "",
           "translit": "aṣ-ṣulḥ",
           "fr": "la réconciliation, la guérison de la discorde"
         }
@@ -604,8 +604,8 @@
       ],
       "vocabulaire": [
         {
-          "ar": "ǧabr al-ḫawāṭir",
-          "translit": "",
+          "ar": "ǧabr جبر al-ḫawāṭir الخواطر",
+          "translit": "ǧabr al-ḫawāṭir",
           "fr": "le réconfort des cœurs, réjouir l’affligé"
         }
       ],
@@ -632,7 +632,7 @@
       ],
       "vocabulaire": [
         {
-          "ar": "at-taqwīm",
+          "ar": "",
           "translit": "at-taqwīm",
           "fr": "l’évaluation, séance de soutien et d’ancrage"
         }

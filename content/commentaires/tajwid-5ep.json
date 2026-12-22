@@ -26,7 +26,7 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-iẓhār",
+          "ar": "",
           "translit": "al-iẓhār",
           "fr": "la manifestation : sortie claire de la lettre, sans ghunna ni assimilation"
         }
@@ -54,12 +54,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-idghām bi-ghunna",
-          "translit": "",
+          "ar": "",
+          "translit": "al-idghām bi-ghunna",
           "fr": "l’assimilation avec nasalisation"
         },
         {
-          "ar": "al-ghunna",
+          "ar": "",
           "translit": "al-ghunna",
           "fr": "la nasalisation : le son nasal conservé pendant l’assimilation"
         }
@@ -87,8 +87,8 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-idghām bi-ghayri ghunna",
-          "translit": "",
+          "ar": "",
+          "translit": "al-idghām bi-ghayri ghunna",
           "fr": "l’assimilation sans nasalisation, lām, rāʾ"
         }
       ],
@@ -116,7 +116,7 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-qalb",
+          "ar": "",
           "translit": "al-qalb",
           "fr": "la conversion : nūn quiescente/tanwīn → mīm, devant bāʾ"
         }
@@ -145,7 +145,7 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-ikhfāʾ",
+          "ar": "",
           "translit": "al-ikhfāʾ",
           "fr": "l’occultation : quinze lettres, ghunna, sans assimilation"
         }
@@ -173,8 +173,8 @@
       ],
       "vocabulaire": [
         {
-          "ar": "taṭbīq ʿāmm",
-          "translit": "",
+          "ar": "",
+          "translit": "taṭbīq ʿāmm",
           "fr": "application générale : extraire puis classer"
         }
       ],
@@ -201,8 +201,8 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-ikhfāʾ ash-shafawī",
-          "translit": "",
+          "ar": "",
+          "translit": "al-ikhfāʾ ash-shafawī",
           "fr": "l’occultation labiale : mīm + bāʾ, ghunna deux voyelles"
         }
       ],
@@ -229,8 +229,8 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-idghām al-mithlayn",
-          "translit": "",
+          "ar": "",
+          "translit": "al-idghām al-mithlayn",
           "fr": "l’assimilation des deux semblables, mīm dans mīm"
         }
       ],
@@ -242,7 +242,7 @@
       "notes": [
         {
           "cible": "me garder avec insistance",
-          "note": "Le pourquoi de l’insistance : mīm (مِيم), wāw (وَاو), fāʾ (فِى) partagent le même geste labial, les lèvres fermées ou frôlées « attirent l’occulter à tort ; seule la lettre claire protège la règle ; la question est posée EN TÊTE de leçon, le manuel enseigne d’abord la vigilance, ensuite le verset."
+          "note": "Le pourquoi de l’insistance : mīm (مِيم), wāw (وَاو), fāʾ (فِى) partagent le même geste labial, les lèvres fermées ou frôlées « attirent l’occulter à tort »; seule la lettre claire protège la règle ; la question est posée EN TÊTE de leçon, le manuel enseigne d’abord la vigilance, ensuite le verset."
         },
         {
           "cible": "la marque du sukūn posée sur elle",
@@ -258,8 +258,8 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-iẓhār ash-shafawī",
-          "translit": "",
+          "ar": "",
+          "translit": "al-iẓhār ash-shafawī",
           "fr": "la manifestation labiale de la mīm quiescente"
         }
       ],
@@ -286,17 +286,17 @@
       ],
       "vocabulaire": [
         {
-          "ar": "mīm al-jamʿ",
-          "translit": "",
+          "ar": "تَجْوِيد",
+          "translit": "mīm al-jamʿ",
           "fr": "la mīm du pluriel : désinentielle, pronoms affixes"
         },
         {
-          "ar": "al-madd al-mushbaʿ",
-          "translit": "",
+          "ar": "",
+          "translit": "al-madd al-mushbaʿ",
           "fr": "l’allongement saturé, quatre à six voyelles (Warsh)"
         },
         {
-          "ar": "aṣ-ṣila",
+          "ar": "",
           "translit": "aṣ-ṣila",
           "fr": "la liaison pronominale : son allongement mesuré"
         }
@@ -325,13 +325,13 @@
       ],
       "vocabulaire": [
         {
-          "ar": "iltiqāʾ as-sākinayn",
-          "translit": "",
+          "ar": "",
+          "translit": "iltiqāʾ as-sākinayn",
           "fr": "la rencontre des deux quiescentes"
         },
         {
-          "ar": "hamzat al-waṣl",
-          "translit": "",
+          "ar": "",
+          "translit": "hamzat al-waṣl",
           "fr": "la hamza de liaison : sākine à l’arrêt, voyellée en chaîne"
         }
       ],
@@ -359,17 +359,17 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-ghunna",
+          "ar": "",
           "translit": "al-ghunna",
           "fr": "la nasalisation, deux temps, fosses nasales"
         },
         {
-          "ar": "al-khayāshīm",
+          "ar": "",
           "translit": "al-khayāshīm",
           "fr": "les fosses nasales : point d’articulation de la ghunna"
         },
         {
-          "ar": "taḥqīq",
+          "ar": "",
           "translit": "taḥqīq",
           "fr": "l’articulation réalisée : chaque lettre donnée en entier"
         }
@@ -398,8 +398,8 @@
       ],
       "vocabulaire": [
         {
-          "ar": "islāmakum bal",
-          "translit": "",
+          "ar": "الْمَاءُ",
+          "translit": "islāmakum bal",
           "fr": "votre soumission, mais : la mīm occultée devant bāʾ"
         }
       ],
@@ -427,13 +427,13 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-madd aṭ-ṭabīʿī",
-          "translit": "",
+          "ar": "",
+          "translit": "al-madd aṭ-ṭabīʿī",
           "fr": "l’allongement naturel, deux temps, sans cause"
         },
         {
-          "ar": "al-madd al-aṣlī / al-farʿī",
-          "translit": "",
+          "ar": "",
+          "translit": "al-madd al-aṣlī / al-farʿī",
           "fr": "originaire / dérivé, selon la présence d’une cause"
         }
       ],
@@ -455,7 +455,7 @@
       ],
       "vocabulaire": [
         {
-          "ar": "murājaʿa",
+          "ar": "",
           "translit": "murājaʿa",
           "fr": "la révision : reprendre la séance, l’affermir"
         }
@@ -478,8 +478,8 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-madd aṭ-ṭabīʿī",
-          "translit": "",
+          "ar": "",
+          "translit": "al-madd aṭ-ṭabīʿī",
           "fr": "l’allongement naturel, deux temps"
         }
       ],
@@ -507,13 +507,13 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-madd al-muttaṣil",
-          "translit": "",
+          "ar": "",
+          "translit": "al-madd al-muttaṣil",
           "fr": "l’allongement connecté, hamza dans le mot, wājib"
         },
         {
-          "ar": "al-ishbāʾ wa-t-tamkīn",
-          "translit": "",
+          "ar": "",
+          "translit": "al-ishbāʾ wa-t-tamkīn",
           "fr": "satiation et renforcement, la voix monte vers la hamza"
         }
       ],
@@ -541,13 +541,13 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-madd al-munfaṣil",
-          "translit": "",
+          "ar": "",
+          "translit": "al-madd al-munfaṣil",
           "fr": "l’allongement séparé, hamza dans le mot suivant"
         },
         {
-          "ar": "ḥaḍr / tadwīr / taḥqīq",
-          "translit": "",
+          "ar": "",
+          "translit": "ḥaḍr / tadwīr / taḥqīq",
           "fr": "course / vitesse moyenne / examination lente, les trois allures"
         }
       ],
@@ -575,8 +575,8 @@
       ],
       "vocabulaire": [
         {
-          "ar": "qirāʾa mujawwada",
-          "translit": "",
+          "ar": "تَجْوِيد",
+          "translit": "qirāʾa mujawwada",
           "fr": "lecture tajwīdée : récitation réglée et embellie"
         }
       ],
@@ -604,13 +604,13 @@
       ],
       "vocabulaire": [
         {
-          "ar": "madd al-badal",
-          "translit": "",
+          "ar": "",
+          "translit": "madd al-badal",
           "fr": "l’allongement de substitution, l’alif à la place de la hamza"
         },
         {
-          "ar": "al-wajh al-mukhtār",
-          "translit": "",
+          "ar": "",
+          "translit": "al-wajh al-mukhtār",
           "fr": "le visage retenu : la lecture choisie de l’école"
         }
       ],
@@ -638,17 +638,17 @@
       ],
       "vocabulaire": [
         {
-          "ar": "at-tashīl",
+          "ar": "",
           "translit": "at-tashīl",
           "fr": "l’adoucissement de la hamza"
         },
         {
-          "ar": "al-ibdāl",
+          "ar": "",
           "translit": "al-ibdāl",
           "fr": "la substitution, la hamza changée en lettre"
         },
         {
-          "ar": "an-naql",
+          "ar": "",
           "translit": "an-naql",
           "fr": "le transfert, le mouvement de la hamza vers la lettre suivante"
         }
@@ -677,12 +677,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "ḥarf al-līn",
-          "translit": "",
+          "ar": "",
+          "translit": "ḥarf al-līn",
           "fr": "la lettre de tendresse : wāw/yāʾ quiescent après fatḥa"
         },
         {
-          "ar": "al-ishbāʾ",
+          "ar": "",
           "translit": "al-ishbāʾ",
           "fr": "la satiation, le degré le plus long de l’arrêt"
         }
@@ -691,7 +691,7 @@
     },
     "19040": {
       "auteur": "IA-3, vague W123 (14/12/2026)",
-      "resume": "Leçon 23 : activités générales sur le badal (بَدَلُ) et le līn (اللِّينِ), consolidation du bloc (substitution après hamze fixe, après hamza هَمْزَة changée, exceptions, tendre) ; l’exercice 3 condense les deux EXCEPTIONS : « je ne les allonge pas au-delà de deux temps » (badal) et « je ne les allonge d’aucune mesure » (līn), la note du transcripteur les accorde aux leçons précédentes ; exposition de « lecture modèle  puis imitation ; activité 2 : élire quatre traits des gens du Coran dans les « deux schèmes mentaux » parus ; versets perdus à l’extraction (N.d.T.).",
+      "resume": "Leçon 23 : activités générales sur le badal (بَدَلُ) et le līn (اللِّينِ), consolidation du bloc (substitution après hamze fixe, après hamza هَمْزَة changée, exceptions, tendre) ; l’exercice 3 condense les deux EXCEPTIONS : « je ne les allonge pas au-delà de deux temps » (badal) et « je ne les allonge d’aucune mesure » (līn), la note du transcripteur les accorde aux leçons précédentes ; exposition de « lecture modèle  puis imitation ; activité 2  »: élire quatre traits des gens du Coran dans les « deux schèmes mentaux » parus ; versets perdus à l’extraction (N.d.T.).",
       "notes": [
         {
           "cible": "je ne les allonge pas au-delà de deux temps",
@@ -711,8 +711,8 @@
       ],
       "vocabulaire": [
         {
-          "ar": "mustathniyāt",
-          "translit": "",
+          "ar": "mustathniyāt مستثنيات",
+          "translit": "mustathniyāt",
           "fr": "les exceptions : cas qui échappent à la règle générale"
         }
       ],
@@ -740,13 +740,13 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-madd al-lāzim",
-          "translit": "",
+          "ar": "",
+          "translit": "al-madd al-lāzim",
           "fr": "l’allongement obligatoire, six temps"
         },
         {
-          "ar": "mukhaffaf / muthaqqal",
-          "translit": "",
+          "ar": "",
+          "translit": "mukhaffaf / muthaqqal",
           "fr": "allégé / alourdi, selon l’absence ou la présence d’idghām"
         }
       ],
@@ -774,13 +774,13 @@
       ],
       "vocabulaire": [
         {
-          "ar": "fawātiḥ as-suwar",
-          "translit": "",
+          "ar": "",
+          "translit": "fawātiḥ as-suwar",
           "fr": "les ouvertures des sourates : les lettres mystiques"
         },
         {
-          "ar": "ḥayyu raḥṭin / kam ʿasalin naqaṣ",
-          "translit": "",
+          "ar": "حي",
+          "translit": "ḥayyu raḥṭin / kam ʿasalin naqaṣ",
           "fr": "mnémoniques des cinq et des sept lettres d’ouverture"
         }
       ],
@@ -808,8 +808,8 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-qāriʿ al-māhir",
-          "translit": "",
+          "ar": "",
+          "translit": "al-qāriʿ al-māhir",
           "fr": "le lecteur habile : le récitants accompli"
         }
       ],
@@ -837,18 +837,18 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-waqf",
+          "ar": "",
           "translit": "al-waqf",
           "fr": "l’arrêt : parfait, suffisant ou bon"
         },
         {
-          "ar": "al-ibtidāʾ",
-          "translit": "",
+          "ar": "al-ibtidāʾ ابتداء",
+          "translit": "al-ibtidāʾ",
           "fr": "le commencement, reprendre la lecture en un lieu valide"
         },
         {
-          "ar": "sakta / qaṭʿ",
-          "translit": "",
+          "ar": "",
+          "translit": "sakta / qaṭʿ",
           "fr": "suspension (sans reprise du souffle) / coupure (avec)"
         }
       ],
@@ -876,18 +876,18 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Tuḥfat al-aṭfāl",
-          "translit": "",
+          "ar": "تَجْوِيد",
+          "translit": "Tuḥfat al-aṭfāl",
           "fr": "le « joyau des enfants », le mathn d’al-Jamzūrī sur le tajwīd"
         },
         {
-          "ar": "mathn",
+          "ar": "",
           "translit": "mathn",
           "fr": "poème à doubles vers, la forme didactique de l’école"
         },
         {
-          "ar": "yarmalūn / yanmu",
-          "translit": "",
+          "ar": "عين",
+          "translit": "yarmalūn / yanmu",
           "fr": "mnémoniques des six lettres de la manifestation et de l’assimilation"
         }
       ],
@@ -915,13 +915,13 @@
       ],
       "vocabulaire": [
         {
-          "ar": "madd ʿāriḍ li-s-sukūn",
-          "translit": "",
+          "ar": "",
+          "translit": "madd ʿāriḍ li-s-sukūn",
           "fr": "l’allongement accidentel de la quiescence, à l’arrêt"
         },
         {
-          "ar": "waṣl / waqf",
-          "translit": "",
+          "ar": "",
+          "translit": "waṣl / waqf",
           "fr": "liaison / arrêt, la paire qui détermine la règle"
         }
       ],
@@ -949,13 +949,13 @@
       ],
       "vocabulaire": [
         {
-          "ar": "ḥarf sākin ṣaḥīḥ",
-          "translit": "",
+          "ar": "",
+          "translit": "ḥarf sākin ṣaḥīḥ",
           "fr": "lettre quiescente saine, ni faible ni redoublée"
         },
         {
-          "ar": "taʾāhud",
-          "translit": "",
+          "ar": "",
+          "translit": "taʾāhud",
           "fr": "l’entretien : lire le Coran avec constance"
         }
       ],

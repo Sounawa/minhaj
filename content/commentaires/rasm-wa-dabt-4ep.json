@@ -21,12 +21,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "ar-rasm",
+          "ar": "الرسم",
           "translit": "ar-rasm",
           "fr": "le dessin, l’orthographe du muṣḥaf"
         },
         {
-          "ar": "aḍ-ḍabṭ",
+          "ar": "",
           "translit": "aḍ-ḍabṭ",
           "fr": "le réglage, voyelles et consonnes silencieuses"
         }
@@ -54,12 +54,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-Muṣḥaf al-ʿUthmānī",
-          "translit": "",
+          "ar": "",
+          "translit": "al-Muṣḥaf al-ʿUthmānī",
           "fr": "le codex uthmānien, l’orthographe suivie"
         },
         {
-          "ar": "aṣ-ṣamṭ",
+          "ar": "",
           "translit": "aṣ-ṣamṭ",
           "fr": "la consonne silencieuse, objet du ḍabṭ"
         }
@@ -87,8 +87,8 @@
       ],
       "vocabulaire": [
         {
-          "ar": "Bahjat an-Naẓar wa-l-Ayān",
-          "translit": "",
+          "ar": "الوَدْغِيرِي",
+          "translit": "Bahjat an-Naẓar wa-l-Ayān",
           "fr": "la splendeur du regard et des yeux, le commentaire de l’arjūza"
         }
       ],
@@ -116,12 +116,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-maḥḍūf",
+          "ar": "",
           "translit": "al-maḥḍūf",
           "fr": "l’élidé, la lettre écrite non prononcée"
         },
         {
-          "ar": "al-Kāmil",
+          "ar": "",
           "translit": "al-Kāmil",
           "fr": "le mètre du poème"
         }
@@ -138,7 +138,7 @@
         },
         {
           "cible": "à invoquer l’assistance",
-          "note": "L’ISTIGĀDA, fin du poème et objective comportementale  : « je demande à Allah Son assistance », « persévérer à invoquer l’assistance dans le chemin de la science, tant dans l’apprentissage que dans l’enseignement »  ; la triple gloire du matn (مَتْن) »  : « Gloire à Lui, gloire à Lui, gloire à Lui »  ; la science commence et finit dans la prière."
+          "note": "L’ISTIGĀDA, fin du poème et objective comportementale  : « je demande à Allah Son assistance », « persévérer à invoquer l’assistance dans le chemin de la science, tant dans l’apprentissage que dans l’enseignement »  « ; la triple gloire du matn (مَتْن) »  : « Gloire à Lui, gloire à Lui, gloire à Lui »  ; la science commence et finit dans la prière."
         }
       ],
       "points": [
@@ -149,12 +149,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-istigāda",
+          "ar": "",
           "translit": "al-istigāda",
           "fr": "l’invoque de l’assistance, en tête des sciences"
         },
         {
-          "ar": "ar-rajaz",
+          "ar": "",
           "translit": "ar-rajaz",
           "fr": "le mètre rajaz, le registre didactique"
         }
@@ -167,7 +167,7 @@
       "notes": [
         {
           "cible": "au commencement de Yūsuf",
-          "note": "Les EXEMPLES du matn (مَتْن), répartis en trois cas  : l’élision, « sawʾat, munchaʾat, qurʾanan (قَرَنَ), ÔTE l’alif » (Yūsuf يُوسُفُ, az-Zukhruf)  ; le maintien, « à la DROITE du lām (لَام), ATTACHE »  ; l’exception »  : « l’alif d’insertion, HORS celui d’al-Jinn »  ; le chapitre d’ouverture du poème fixe les trois gestes du rasm  : ôter, attacher, exceptionner."
+          "note": "Les EXEMPLES du matn (مَتْن), répartis en trois cas  : l’élision, « sawʾat, munchaʾat, qurʾanan (قَرَنَ), ÔTE l’alif » (Yūsuf يُوسُفُ, az-Zukhruf)  ; le maintien, « à la DROITE du lām (لَام), ATTACHE »  « ; l’exception »  : « l’alif d’insertion, HORS celui d’al-Jinn »  ; le chapitre d’ouverture du poème fixe les trois gestes du rasm  : ôter, attacher, exceptionner."
         },
         {
           "cible": "préserver le rasm du noble Coran et son ḍabṭ (ضبط)",
@@ -182,7 +182,7 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-ḥadhaf",
+          "ar": "",
           "translit": "al-ḥadhaf",
           "fr": "l’élision, la lettre omise au rasm"
         }
@@ -210,13 +210,13 @@
       ],
       "vocabulaire": [
         {
-          "ar": "an-naẓẓām",
+          "ar": "",
           "translit": "an-naẓẓām",
           "fr": "le versificateur, l’auteur de l’arjūza"
         },
         {
-          "ar": "al-jamʿ aṣ-ṣalīm",
-          "translit": "",
+          "ar": "",
+          "translit": "al-jamʿ aṣ-ṣalīm",
           "fr": "le pluriel sain, une des formes du ḥadhaf"
         }
       ],
@@ -243,13 +243,13 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-maq ṣ ūrāt",
+          "ar": "",
           "translit": "al-maq ṣ ūrāt",
           "fr": "les mots à l’alif maq ṣ ūra, dessinée au yāʾ ou sans"
         },
         {
-          "ar": "al-alif ath-thābita",
-          "translit": "",
+          "ar": "",
+          "translit": "al-alif ath-thābita",
           "fr": "l’alif fixe, maintenue à l’extrémité"
         }
       ],
@@ -277,13 +277,13 @@
       ],
       "vocabulaire": [
         {
-          "ar": "ad-Dānī",
+          "ar": "",
           "translit": "ad-Dānī",
           "fr": "le maître du rasm, autorité citée du chapitre"
         },
         {
-          "ar": "al-jamʿ as-sālim",
-          "translit": "",
+          "ar": "",
+          "translit": "al-jamʿ as-sālim",
           "fr": "le pluriel salim, tā ʾ ibūna et semblables"
         }
       ],
@@ -311,12 +311,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "ʾiʾtalaf",
+          "ar": "",
           "translit": "ʾiʾtalaf",
           "fr": "il a été écrit au yāʾ"
         },
         {
-          "ar": "fī ṭarafin",
+          "ar": "",
           "translit": "fī ṭarafin",
           "fr": "à l’extrémité du mot"
         }
@@ -333,7 +333,7 @@
         },
         {
           "cible": "une mémoire de différences",
-          "note": "La formule de la leçon  : « la mémoire de l’écriture sacrée est une MÉMOIRE DE DIFFÉRENCES » »  : « là où la tāʾ (التاء) supprimait d’une manière, la thāʾ (الثاء) supprime d’une AUTRE »  ; « le corpus coranique porte les témoins de chaque dessin »  ; et la triple question du seuil  : suppression, « RÉSERVES (quwayūd)… posées pour qu’elles soient distinguées », exceptions."
+          "note": "La formule de la leçon  : « la mémoire de l’écriture sacrée est une MÉMOIRE DE DIFFÉRENCES »«  »  : « là où la tāʾ (التاء) supprimait d’une manière, la thāʾ (الثاء) supprime d’une AUTRE »  ; « le corpus coranique porte les témoins de chaque dessin »  ; et la triple question du seuil  : suppression, « RÉSERVES (quwayūd)… posées pour qu’elles soient distinguées », exceptions."
         }
       ],
       "points": [
@@ -344,12 +344,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-muʾjama",
+          "ar": "",
           "translit": "al-muʾjama",
           "fr": "les points diacritiques"
         },
         {
-          "ar": "al-quwayūd",
+          "ar": "",
           "translit": "al-quwayūd",
           "fr": "les réserves, les cas à part du ḥadhaf"
         }
@@ -362,7 +362,7 @@
       "notes": [
         {
           "cible": "celles du jihād et du jidāl",
-          "note": "Les māddas (مادة) les plus NETTES du muṣḥaf (مُصْحَف)  : « celles du JIHĀD (الجهاد) et du JIDĀL (الجدال) », l’alif élidée du mot jihād est « nette » parce qu’elle se retrouve partout et se reconnaît au premier trait  ; la leçon en fait la vitrine du chapitre »  ; autour, « une population de pluriels, de duels et de noms » dont le dessin « décide, lettre à lettre, de la graphie coranique »."
+          "note": "Les māddas (مادة) les plus NETTES du muṣḥaf (مُصْحَف)  : « celles du JIHĀD (الجهاد) et du JIDĀL (الجدال) », l’alif élidée du mot jihād est « nette » « parce qu’elle se retrouve partout et se reconnaît au premier trait  ; la leçon en fait la vitrine du chapitre »  ; autour, « une population de pluriels, de duels et de noms » dont le dessin « décide, lettre à lettre, de la graphie coranique »."
         },
         {
           "cible": "depuis ad-Dānī jusqu’à l’inventaire",
@@ -377,7 +377,7 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-mādda",
+          "ar": "",
           "translit": "al-mādda",
           "fr": "l’alif prolongative, étirée de la fatiḥa"
         }
@@ -386,7 +386,7 @@
     },
     "19768": {
       "auteur": "IA-3, vague W129 (14/12/2026)",
-      "resume": "Chapitre du ḥāʾ (الحاء), une population « d’une autre ampleur encore »  : « le nom isḥāq (إِسْحَاقُ) que l’appareil déclare élidée où quʾil (قُلْ) soit mentionné dans le Coran »  ; quatre pluriels masculins salim, cinq féminins salim ; « le nom maḥārīb (مَحَارِيبَ) », « le lexème aṣḥāb (أصحاب) pris absolument », « la louange subḥāna (سُبْحَانَ) muḍāfa (مضاف) au nom explicite ou au pronom » » ; et « la māddat (مادة) al-ḥifẓ tout entière, dont l’alif après le ḥāʾ est élidée, à DEUX EXCEPTIONS près que le naẓẓām (نظام) nomme nommément dans son quatrième bayt (بَيْتُ) »  .",
+      "resume": "Chapitre du ḥāʾ (الحاء), une population « d’une autre ampleur encore »  : « le nom isḥāq (إِسْحَاقُ) que l’appareil déclare élidée où quʾil (قُلْ) soit mentionné dans le Coran »  ; quatre pluriels masculins salim, cinq féminins salim ; « le nom maḥārīb (مَحَارِيبَ) », « le lexème aṣḥāb (أصحاب) pris absolument », « la louange subḥāna (سُبْحَانَ) muḍāfa (مضاف) au nom explicite ou au pronom »«  » ; et « la māddat (مادة) al-ḥifẓ tout entière, dont l’alif après le ḥāʾ est élidée, à DEUX EXCEPTIONS près que le naẓẓām (نظام) nomme nommément dans son quatrième bayt (بَيْتُ) »  .",
       "notes": [
         {
           "cible": "où quʾil soit mentionné dans le Coran",
@@ -406,12 +406,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "māddat al-ḥifẓ",
+          "ar": "",
           "translit": "māddat al-ḥifẓ",
           "fr": "l’alif du garde, élidée après le ḥāʾ"
         },
         {
-          "ar": "subḥāna",
+          "ar": "سُبْحَنَ",
           "translit": "subḥāna",
           "fr": "la louange, dont l’alif suit la régence"
         }
@@ -440,12 +440,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-ḥadhf",
+          "ar": "",
           "translit": "al-ḥadhf",
           "fr": "la suppression, de l’alif au rasm ʿUthmānien"
         },
         {
-          "ar": "al-qiyās",
+          "ar": "",
           "translit": "al-qiyās",
           "fr": "l’analogie, le dessin étymologique"
         }
@@ -473,12 +473,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-muthannā",
+          "ar": "",
           "translit": "al-muthannā",
           "fr": "le duel, ici à alif médiane"
         },
         {
-          "ar": "ath-thubūt",
+          "ar": "",
           "translit": "ath-thubūt",
           "fr": "le maintien, de l’alif au rasm"
         }
@@ -495,7 +495,7 @@
         },
         {
           "cible": "une mémoire de points",
-          "note": "La formule du chapitre  : « la mémoire du muṣḥaf (مُصْحَف) est une MÉMOIRE DE POINTS », « le POINT qui sépare le dāl (دَال) du dhāl (ذَال) suffit à REDISTRIBUER toutes les écritures de l’alif »  ; et la cascade des cas fins »  : « la dhāriyāt (الذَّارِيَاتُ) aux deux alifs (أَلِف) élidées d’UN SEUL trait », « le dhālika (ذَلِكَ) élidé de manière ABSOLUE »  ; l’observation graphique la plus minuscule porte la règle la plus large."
+          "note": "La formule du chapitre  : « la mémoire du muṣḥaf (مُصْحَف) est une MÉMOIRE DE POINTS », « le POINT qui sépare le dāl (دَال) du dhāl (ذَال) suffit à REDISTRIBUER toutes les écritures de l’alif »  « ; et la cascade des cas fins »  : « la dhāriyāt (الذَّارِيَاتُ) aux deux alifs (أَلِف) élidées d’UN SEUL trait », « le dhālika (ذَلِكَ) élidé de manière ABSOLUE »  ; l’observation graphique la plus minuscule porte la règle la plus large."
         }
       ],
       "points": [
@@ -507,12 +507,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-mulḥaq bil-muthannā",
-          "translit": "",
+          "ar": "",
+          "translit": "al-mulḥaq bil-muthannā",
           "fr": "ce qui est assimilé au duel"
         },
         {
-          "ar": "al-mutaṭarrifa",
+          "ar": "",
           "translit": "al-mutaṭarrifa",
           "fr": "les mots à l’alif extrême après le dhāl"
         }
@@ -540,7 +540,7 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-awzān",
+          "ar": "",
           "translit": "al-awzān",
           "fr": "les schèmes, moules du pluriel et du duel"
         }
@@ -557,7 +557,7 @@
         },
         {
           "cible": "ḥadhf ’ ichāra",
-          "note": "L’élision qui parle  : « celles dont l’élision est elle-même un SIGNE, le ḥadhf (حذف) ʾichāra (إِشَارَةٍ) »  ; l’alif n’y manque pas par accident  : elle signale, distingue, renvoie, décompte  ; et la question du seuil  : « quel est le raisonnement (taʿlīl التعليل) de l’élision ? »  ; au rāʾ (الراء), on n’apprend pas des listes  : on cherche la cause de chaque dessin »  ; l’écart de numérotation (17e imprimé / 19e série) de nouveau consigné."
+          "note": "L’élision qui parle  : « celles dont l’élision est elle-même un SIGNE, le ḥadhf (حذف) ʾichāra (إِشَارَةٍ) »  ; l’alif n’y manque pas par accident  : elle signale, distingue, renvoie, décompte  ; et la question du seuil  : « quel est le raisonnement (taʿlīl التعليل) de l’élision ? »  « ; au rāʾ (الراء), on n’apprend pas des listes  : on cherche la cause de chaque dessin »  ; l’écart de numérotation (17e imprimé / 19e série) de nouveau consigné."
         }
       ],
       "points": [
@@ -568,13 +568,13 @@
       ],
       "vocabulaire": [
         {
-          "ar": "at-taʿlīl",
+          "ar": "",
           "translit": "at-taʿlīl",
           "fr": "le raisonnement, la cause cherchée"
         },
         {
-          "ar": "al-ḥadhf ʾichāra",
-          "translit": "",
+          "ar": "",
+          "translit": "al-ḥadhf ʾichāra",
           "fr": "l’élision-signifiant, l’alif qui indique"
         }
       ],
@@ -585,7 +585,7 @@
       "resume": "Chapitre du rāʾ (الراء) (3), « un reste de cette population… avec d’autres mots du même chapitre qui, EUX, sont dessinés à l’ALIF CONSTANTE »  ; la double question : les élidées restantes , les mots « que le nāẓim (النَّاظِم) a mentionnés à l’alif constante » ; l’appareil : « ad-dars ath-thāmin ʿachar (عشر), la dix-huitième leçon de l’imprimé… vingtième position de la série des trente leçons » ; et « le fascicule porte une date, le LUNDI 13 MAI 2024, réapparition remarquée après une longue suite de leçons livrées sans rubrique datée »  .",
       "notes": [
         {
-          "cible": "remarqu ée après une longue suite",
+          "cible": "Sur la fente liminaire, la date et l’inventaire. La série des fentes datées s’interrompt",
           "note": "L’appareil des rubriques, documenté par la transcription  : « le fascicule PORTE une date, le lundi 13 mai 2024, RÉAPPARITION REMARQUÉE après une longue suite de leçons livrées SANS rubrique datée »  ; la date d’un fascicule daté, entourée de vacances  ; l’appareil la signale au lieu de la taire, la matérialité du livre est transmise avec sa science."
         },
         {
@@ -601,7 +601,7 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-alif ath-thābita",
+          "ar": "",
           "translit": "al-alif ath-thābita",
           "fr": "l’alif constante, dessinée en toutes occurrences"
         }
@@ -618,7 +618,7 @@
         },
         {
           "cible": "de nouveaux mots, dessinés à l’alif élidée",
-          "note": "Le contenu du chapitre  : « faire connaître de NOUVEAUX mots, DESSINÉS à l’alif élidée, dans le chapitre du ZĀY (زَاي) »  ; le seuil rappelle la continuité »  : la leçon précédente « avait déjà exposé ce qui regarde le chapitre du rāʾ (الراء), les mots à l’alif élidée et ceux à l’alif constante, et les ḥukm (حكم) qui s’y rattachent »  ; l’alphabet avance, la méthode ne change pas."
+          "note": "Le contenu du chapitre  : « faire connaître de NOUVEAUX mots, DESSINÉS à l’alif élidée, dans le chapitre du ZĀY (زَاي) »  « ; le seuil rappelle la continuité »  : la leçon précédente « avait déjà exposé ce qui regarde le chapitre du rāʾ (الراء), les mots à l’alif élidée et ceux à l’alif constante, et les ḥukm (حكم) qui s’y rattachent »  ; l’alphabet avance, la méthode ne change pas."
         }
       ],
       "points": [
@@ -629,7 +629,7 @@
       ],
       "vocabulaire": [
         {
-          "ar": "ar-rubʿ",
+          "ar": "",
           "translit": "ar-rubʿ",
           "fr": "la rubrique liminaire, jour et date du fascicule"
         }
@@ -645,8 +645,8 @@
           "note": "Le COMPTE de l’appareil  : « HUITIÈME tour consécutif SANS rubrique datée depuis le lundi 13 mai 2024 », l’ancre datée du rāʾ (الراء) (3) sert de repère à toute la série  ; la transcription compte les vacances comme les leçons  : la matérialité du fascicule est un calendrier."
         },
         {
-          "cible": "l’y joint sans séparation",
-          "note": "La RAISON du double chapitre  : « le ṭāʾ (الطاء) fait suite au zāy (زَاي) dont la première livraison s’est achevée à la leçon précédente, et le ẓĀʾ (الظَّاءِ) L’Y JOINT SANS SÉPARATION »  ; deux lettres, une seule leçon  ; le contenu reste le propos de l’arjūza »  : « les mots élidées de leur alif (أَلِف) à travers les BAYTS (بَيْتُ) du naẓīm (نَظِيم) »  ; la matière suit la matière, l’appareil n’intervient pas."
+          "cible": "Premièrement : les mots qui viennent à l’alif élidée en milieu de mot dans le chapitre du",
+          "note": "La RAISON du double chapitre  : « le ṭāʾ (الطاء) fait suite au zāy (زَاي) dont la première livraison s’est achevée à la leçon précédente, et le ẓĀʾ (الظَّاءِ) L’Y JOINT SANS SÉPARATION »  « ; deux lettres, une seule leçon  ; le contenu reste le propos de l’arjūza »  : « les mots élidées de leur alif (أَلِف) à travers les BAYTS (بَيْتُ) du naẓīm (نَظِيم) »  ; la matière suit la matière, l’appareil n’intervient pas."
         }
       ],
       "points": [
@@ -657,7 +657,7 @@
       ],
       "vocabulaire": [
         {
-          "ar": "an-naẓīm",
+          "ar": "",
           "translit": "an-naẓīm",
           "fr": "le versificateur, l’auteur de l’arjūza"
         }
@@ -673,7 +673,7 @@
           "note": "Le DARS BAYNA (بَيْنَ) DARSAYN  : le fascicule même la nomme « unE LEÇON ENTRE DEUX LEÇONS », « encadrée par le chapitre du ẓāʾ (الظَّاءِ) DERRIÈRE et la suite du kāf (كَاف) DEVANT »  ; la position d’entre-deux est assumée par l’imprimé lui-même  ; l’appareil de la transcription reprend le nom du fascicule au lieu de le gommé  : tout ce que le livre dit de sa propre structure est livré."
         },
         {
-          "cible": "neuvième tour consécutif sans rubrique datée",
+          "cible": "Sur la fente liminaire. La rubrique du jour et de la date revient une neuvième fois vide,",
           "note": "Le compte continue  : « NEUVIÈME tour consécutif sans rubrique datée depuis le lundi 13 mai 2024 qu’avait portée la leçon du chapitre du rāʾ (الراء) (3) »  ; chaque leçon repart de la même ancre datée  ; le lecteur peut reconstituer d’un seul regard la suite des rubriques du fascicule  ; et le contenu avance  : « le naẓīm (نَظِيم) a mentionné dans… », l’inventaire du kāf (كَاف) s’ouvre."
         }
       ],
@@ -685,7 +685,7 @@
       ],
       "vocabulaire": [
         {
-          "ar": "dars bayna darsayn",
+          "ar": "",
           "translit": "dars bayna darsayn",
           "fr": "une leçon entre deux leçons, l’entre-deux assumé"
         }
@@ -712,7 +712,7 @@
       ],
       "vocabulaire": [
         {
-          "ar": "at-takmila",
+          "ar": "",
           "translit": "at-takmila",
           "fr": "le complément, second temps d’un cours"
         }
@@ -724,7 +724,7 @@
       "resume": "Chapitre du lām (لَام), « le naẓīm (نَظِيم) suit l’ordre des lettres de l’alphabet et passe au chapitre du lām, la SEPTIÈME LETTRE du sabʿ »  ; le fascicule la nomme « une leçon entre deux leçons, dans le chapitre du lām »  ; positions : 23e imprimé / 25e série  .",
       "notes": [
         {
-          "cible": "la septième lettre du sabʿ",
+          "cible": "Le naẓīm , dit le seuil du fascicule, après avoir achevé son discours dans le cours passé",
           "note": "La place du lām (لَام), donnée par l’ordre  : « le naẓĪM (نَظِيم) SUIT l’ordre des lettres de l’ALPHABET et passe au chapitre du lām, la SEPTIÈME LETTRE du sabʿ »  ; l’avancement du poème est alphabétique  ; le décompte des lettres se suit d’une leçon à l’autre, kāf (كَاف) derrière, lām devant."
         },
         {
@@ -739,7 +739,7 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-lām",
+          "ar": "",
           "translit": "al-lām",
           "fr": "le lām, chapitre du poème"
         }
@@ -766,7 +766,7 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-ʿaqda",
+          "ar": "",
           "translit": "al-ʿaqda",
           "fr": "l’attache, le dessin de liaison de l’alif"
         }
@@ -793,7 +793,7 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-mīm",
+          "ar": "",
           "translit": "al-mīm",
           "fr": "le mīm, chapitre du poème"
         }
@@ -805,11 +805,11 @@
       "resume": "Chapitre du mīm (مِيم) (2), « REFERMER l’inventaire par ce qui en reste, les bayts (بَيْتُ) 118 à 123 que l’iʿdād de la leçon précédente tendait déjà »  ; présentée comme « la suite de la leçon du chapitre du mīm »  ; positions : 26e imprimé / 28e série  .",
       "notes": [
         {
-          "cible": "les bayts 118 à 123",
-          "note": "La clôture par le DÉCOMPTE  : « REFERMER l’inventaire par ce qui en reste, les BAYTS (بَيْتُ) 118 À 123 »  ; le poème est décompté verset par verset  : la fin du mīm (مِيم) s’annonce par ses NUMÉROS »  ; l’élève sait toujours où il en est de l’arjūza  ; le livre entier s’achève sur des comptes tenus, lettres, bayts, positions  ."
+          "cible": "Sur le matn des bayts 118-123 et la clôture du livre. La chaîne des numérotations se",
+          "note": "La clôture par le DÉCOMPTE  : « REFERMER l’inventaire par ce qui en reste, les BAYTS (بَيْتُ) 118 À 123 »  « ; le poème est décompté verset par verset  : la fin du mīm (مِيم) s’annonce par ses NUMÉROS »  ; l’élève sait toujours où il en est de l’arjūza  ; le livre entier s’achève sur des comptes tenus, lettres, bayts, positions  ."
         },
         {
-          "cible": "dād de la leçon précédente tendait",
+          "cible": "Sur le matn des bayts 118-123 et la clôture du livre. La chaîne des numérotations se",
           "note": "La continuité pédagogique  : « l’iʿdād, la PRÉPARATION, de la leçon précédente TENDAIT déjà » vers ces derniers bayts (بَيْتُ)  ; chaque leçon prépare la suivante  ; l’iʿdād n’est pas un préambule jeté  : il tisse la chaîne des leçons, la méthode du manuel se conclut comme elle avait commencé  : en annonçant la suite (par la même conscience que l’exorde donnait sa fidélité)."
         }
       ],
@@ -820,12 +820,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-iʿdād",
+          "ar": "",
           "translit": "al-iʿdād",
           "fr": "la préparation, liminaire de la leçon"
         },
         {
-          "ar": "al-bayt",
+          "ar": "",
           "translit": "al-bayt",
           "fr": "le vers, unité du décompte du poème"
         }
@@ -834,7 +834,7 @@
     },
     "20052": {
       "auteur": "IA-3, tour W135 (15/12/2026)",
-      "resume": "Les biographies des savants, « ls arrêt » du livre sur ses hommes : « Une table de vingt et une notices », chacune appariée nom/vie, généalogies, kunyas, nisbas (نِسْبَة), maîtres, chaires, morts, du muṣḥaf (مُصْحَف) d’ʿUthmān au ḍabṭ (ضبط) du Kharrāz (الخراز) ; positions consignées : 27ᵉ séance / 29ᵉ de la série des trente, avant-dernière pièce avant le fihrist (فهرس)  .",
+      "resume": "Les biographies des savants, « l’arrêt » du livre sur ses hommes : « Une table de vingt et une notices », chacune appariée nom/vie, généalogies, kunyas, nisbas (نِسْبَة), maîtres, chaires, morts, du muṣḥaf (مُصْحَف) d’ʿUthmān au ḍabṭ (ضبط) du Kharrāz (الخراز) ; positions consignées : 27ᵉ séance / 29ᵉ de la série des trente, avant-dernière pièce avant le fihrist (فهرس)  .",
       "notes": [
         {
           "cible": "Une table de vingt et une notices",
@@ -842,7 +842,7 @@
         },
         {
           "cible": "scellé au tick R350 en trentième position, l’attend",
-          "note": "Le décompte de positions   : « l fihrist (فهرس), SCELLÉ AU TICK R350 EN TRENTIÈME POSITION, l’attend », « l’vant-dernière pièce, celle qui donne des visages aux noms avant que le fihrist ne nomme les œuvres », la chaîne se referme    : « l règle, les œuvres, les hommes, tout sera dit »  ."
+          "note": "Le décompte de positions   : « Le fihrist (فهرس), SCELLÉ AU TICK R350 EN TRENTIÈME POSITION, l’attend », « l’vant-dernière pièce, celle qui donne des visages aux noms avant que le fihrist ne nomme les œuvres », la chaîne se referme    : « La règle, les œuvres, les hommes, tout sera dit »  ."
         }
       ],
       "points": [

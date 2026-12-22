@@ -14,7 +14,7 @@
           "note": "Chaque attribut du poème est appuyé par le commentaire sur un verset du Livre, l’élection, la rétribution, la guidée, l’envoi des messagers, et le détail est réservé à la science du tawḥīd (تَوْحِيد) : l’uṣūl ne revendique pas le théologique, il s’y appuie."
         },
         {
-          "cible": "La distinction du hamd et du shukr selon al-Rajrajī",
+          "cible": "Distinction du hamd et du šukr (شكر) selon al-Raǧraǧī: éloges parfois synonymes, parfois",
           "note": "Al-Raǧraǧī tient les deux éloges parfois synonymes, parfois l’un plus général que l’autre selon les avis : la leçon en fait une matière d’exercice en classe, montrer aux élèves qu’un même vocable se discute, c’est déjà faire de l’uṣūl."
         },
         {
@@ -26,7 +26,8 @@
         "La manẓūma (مَنْظُومَة) s’ouvre par la bienséance : Dieu, le Prophète ﷺ, l’humilité, la porte ouverte à la correction.",
         "Chaque attribut du hamd s’appuie sur un verset ; le détail est réservé au tawḥīd (تَوْحِيد).",
         "Hamd et šukr se discutent : la synonymie partielle est matière d’exercice, non de polémique."
-      ]
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "pdf-mut23h3d-2": {
       "auteur": "IA-1, tour R825 (11/12/2026)",
@@ -54,14 +55,15 @@
         "Environ 850 bays (copies : 849), l’approximation assumée face à la variation des copies.",
         "Marṭaqī al-Wuṣūl, l’escabeau du nécessaire : le périmètre annoncé par le nom même.",
         "Critique légitime = science + équité ; l’auteur autorise la correction d’avance."
-      ]
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "pdf-mut23h3d-3": {
       "auteur": "IA-1, tour R825 (11/12/2026)",
       "resume": "L’utilité de l’uṣūl et sa définition, les trois emprunts de la science, théologie, langue, statuts, puis la partition des percepts de l’intellect en conception et assentiment, chacun nécessaire ou théorique.",
       "notes": [
         {
-          "cible": "La définition de l’uṣūl et son ancrage chez al-Shāṭibī",
+          "cible": "L’uṣūl (الأصول) puise sa matière à trois sources, que le poème déroule: la science de la",
           "note": "L’uṣūl est la science des preuves communes du fiqh (فِقْه) et des voies d’en tirer les statuts : le commentaire d’al-Šāṭibī y ajoute les utilités concrètes, extraire les statuts des cas nouveaux, connaître les méthodes des mujtahid (مجتهد), défendre l’école et montrer la force de ses preuves."
         },
         {
@@ -82,7 +84,8 @@
         "Le fiqh (فِقْه) conditionne l’uṣūl : les questions de l’une donnent leurs exemples à l’autre.",
         "Trois sources : théologie, langue, statuts, la carte de la discipline.",
         "Percepts de l’intellect : conception/assentiment × nécessaire/théorique, la quadruple partition."
-      ]
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "pdf-mut23h3d-4": {
       "auteur": "IA-1, tour R825 (11/12/2026)",
@@ -109,7 +112,8 @@
         "Échelle : science > opinion > illusion ; chaque terme a son rang épistémique exact.",
         "Le reçu, le fiable qui apaise l’âme sans atteindre la masse : le terme clé du khabar (خبر) al-wāḥid.",
         "Conformité = rapport massif ; célèbre = le réputé au regard sain."
-      ]
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "pdf-mut23h3d-5": {
       "auteur": "IA-1, tour R825 (11/12/2026)",
@@ -136,7 +140,8 @@
         "Trois preuves : rationnelle, sensible, transmise, chacune se pèse à son rang.",
         "La certitude transmise : texte catégorique, Sunna (سُنَّة) massive, consensus explicite.",
         "Trois arguments rationnels : syllogisme, induction, analogie exemplaire, déployés à la leçon suivante."
-      ]
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "pdf-mut23h3d-6": {
       "auteur": "IA-1, tour R825 (11/12/2026)",
@@ -164,7 +169,8 @@
         "L’analogie exemplaire : l’égalité dans la cause, origine de l’avis et source du fiqh (فِقْه).",
         "Al-Šāṭibī : le transmis précède, l’intellect suit, à la mesure que la Loi concède.",
         "Beau et laid : par la Loi (Sunna سُنَّة) ou par l’intellect avant elle (muʿtazila), accord sur certains aspects."
-      ]
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "pdf-mut23h3d-7": {
       "auteur": "IA-1, tour R825 (11/12/2026)",
@@ -191,7 +197,8 @@
         "Statut des choses avant la Loi : trois avis, jumeaux de la question du beau et du laid.",
         "L’imposition fait du vocable l’indice du sens : immédiat → légal, usage spécial, usage général.",
         "L’ordre de l’être : imposition, usage, rapport, la triple architecture du sens."
-      ]
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "pdf-mut23h3d-8": {
       "auteur": "IA-1, tour R825 (11/12/2026)",
@@ -218,7 +225,8 @@
         "Quatre avis sur l’origine des langues ; la révélation des noms à Adam relève du rapport transmis.",
         "L’analogie n’a pas de champ dans les langues : usages des peuples, non démonstrations.",
         "Quatre rapports : divergent, massif, gradué, synonyme, chacun par son exemple."
-      ]
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "pdf-mut23h3d-9": {
       "auteur": "IA-1, tour R825 (11/12/2026)",
@@ -246,7 +254,8 @@
         "Emportement d’un coup ou par contexte : les deux voies rendues, l’exemple du flux menstruel.",
         "Le non-arabe dans le Livre : refusé par la plupart, compté par le poème, la balance, la niche de fenêtre.",
         "La substitution des synonymes passe sauf réservation légale, grain et blé."
-      ]
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "pdf-mut23h3d-10": {
       "auteur": "IA-1, tour R825 (11/12/2026)",
@@ -274,7 +283,8 @@
         "Maǧāz (مجاز) = empêchement du propre + indice du figuré : les deux conditions ensemble.",
         "Sens propre légal : enclavé (pour l’une) ou augmenté de conditions (al-Bāqillānī).",
         "Relations du passage : tout-partie, passé/à venir, voisinage, sans épuisement."
-      ]
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "pdf-mut23h3d-11": {
       "auteur": "IA-1, tour R825 (11/12/2026)",
@@ -302,7 +312,8 @@
         "Ordre : spécification devant général, restriction et transfert devant partagé.",
         "L’abrogation, dernière issue : le vocable abrogé tombe en caducité, jamais en première intention.",
         "Les exemples canoniques (refrain de la Miséricorde, prière sans pureté, tour du Temple) instruisent la méthode."
-      ]
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "pdf-mut23h3d-12": {
       "auteur": "IA-1, tour R825 (11/12/2026)",
@@ -329,7 +340,8 @@
         "Trois voies du sens : énoncé, sous-entendu, indicateur, la carte complète d’abord.",
         "Ton déclaratif : certains versets se vérifient par un supplément implicite.",
         "Insinuation : l’invite (īhām) et l’indication (išāra إِشَارَةٍ), réserves différentes sur la vérité."
-      ]
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "pdf-mut23h3d-13": {
       "auteur": "IA-1, tour R825 (11/12/2026)",
@@ -356,7 +368,8 @@
         "Concept conforme : deux niveaux de rappel, le discours couvre plus qu’il ne désigne.",
         "Concept contraire : Abū (أَبُو) Ḥanīfa (حنيفة) l’écarte ; Mālik (مَالِك) et al-Šāfiʿī l’admettent sans frein.",
         "L’application se règle sur les conditions : le frein dans l’énoncé empêche."
-      ]
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "pdf-mut23h3d-14": {
       "auteur": "IA-1, tour R825 (11/12/2026)",
@@ -384,7 +397,8 @@
         "Les statuts attachent aux actes des assujettis, avec intention, non aux choses.",
         "L’annexe qui complète un devoir devient prescrite, si elle est en la puissance du sujet et demandée par la Loi.",
         "Prescrit et requis : deux écoles, une différence de rang, pas de contenu."
-      ]
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "pdf-mut23h3d-15": {
       "auteur": "IA-1, tour R825 (11/12/2026)",
@@ -412,7 +426,8 @@
         "Obligation au choix : deux voies équivalentes, l’obligation demeure.",
         "Délai large/serré : les cinq prières ne sortent de leurs temps que par excuse légitime.",
         "Devoirs bornés et non bornés : pèlerinage et serment différé échappent au temps fixé."
-      ]
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "pdf-mut23h3d-16": {
       "auteur": "IA-1, tour R825 (11/12/2026)",
@@ -440,7 +455,8 @@
         "La vérité de l’ordre au recommandé se débat : le poème tient sa position sans imposer.",
         "Permis par soi (choix) et dispensation (levée de la gêne) : deux sens distincts.",
         "La dispensation suit l’anéantissement de son principe : les trois questions closent le chapitre."
-      ]
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "pdf-mut23h3d-17": {
       "auteur": "IA-1, tour R825 (11/12/2026)",
@@ -467,7 +483,8 @@
         "Triple architecture du statut rituel : cause (fait paraître), condition (accompagne), empêchement (disperse).",
         "Condition manquante = naissance empêchée ; empêchement présent = statut détruit.",
         "Les causes se partagent : en la puissance du redevable (vœu, serment) ou hors de sa puissance (mort, eau courante)."
-      ]
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "pdf-mut23h3d-18": {
       "auteur": "IA-1, tour R825 (11/12/2026)",
@@ -494,7 +511,8 @@
         "Une cause → plusieurs effets ; un effet ← plusieurs causes : les deux multiplicités.",
         "La cause unique suffit et se prend en compte, l’exemple de l’émission de semence.",
         "Une seule condition manquante ruine le statut : l’absence de propriété ruine la vente."
-      ]
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "pdf-mut23h3d-19": {
       "auteur": "IA-1, tour R825 (11/12/2026)",
@@ -522,7 +540,8 @@
         "Validité : définitions distinctes chez juristes et théologiens, le mot varie avec l’école.",
         "Le rattrapage aboli subsiste par l’exécution : même résultat dans les deux écoles.",
         "La validité est plus large que l’exécution : adoration et coutume contre ce qui est réclamé."
-      ]
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "pdf-mut23h3d-20": {
       "auteur": "IA-1, tour R825 (11/12/2026)",
@@ -550,7 +569,8 @@
         "Sommeil et oubli : excuses légitimes, la prière omise reste due au rattrapage.",
         "L’acte du régent n’est pas une image blâmable : la majorité exige un ordre de reprise.",
         "Le rattrapage s’écoule quand l’acte devient impossible, prières rattrapées, jeûne non."
-      ]
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "pdf-mut23h3d-21": {
       "auteur": "IA-1, tour R825 (11/12/2026)",
@@ -578,7 +598,8 @@
         "Cinq conservations : religion, personne, raison, descendance, biens.",
         "Le besoin rend la vie praticable : permissions du voyageur et du malade en exemples.",
         "Le rang des fins départage les bénéfices en dispute, la balance uṣūlī (الأصولي)."
-      ]
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "pdf-mut23h3d-22": {
       "auteur": "IA-1, tour R825 (11/12/2026)",
@@ -606,7 +627,8 @@
         "Actes financiers : la personne née ne porte la charge d’une autre, même enceinte.",
         "La niyya pleine s’impose là où coutume et Loi ne bornent point.",
         "Les ruses légales se rendent au regard des gens de science, le chapitre reste ouvert."
-      ]
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "pdf-mut23h3d-23": {
       "auteur": "IA-1, tour R825 (11/12/2026)",
@@ -634,7 +656,8 @@
         "L’ordre exige l’acte ; l’avis autorise seulement, la distinction par la force.",
         "La balance des bénéfices départage en dispute : le lien direct aux maqāṣid (مقاصد).",
         "Les entraves suspendent la charge : le sujet doué d’obligation annoncé."
-      ]
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "pdf-mut23h3d-24": {
       "auteur": "IA-1, tour R825 (11/12/2026)",
@@ -662,7 +685,8 @@
         "L’impossible n’est pas ordonné : l’appel d’al-Baqara vise la charge lourde, non l’impossible (Ibn ابن Ǧarīr).",
         "Abū (أَبُو) Lahab était capable de la foi : la capacité n’est pas la réalisation.",
         "La convocation des mécréants aux branches : débat réservé à l’activité finale."
-      ]
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "pdf-mut23h3d-25": {
       "auteur": "IA-1, tour R825 (11/12/2026)",
@@ -690,7 +714,8 @@
         "Le droit pur de Dieu ne s’éteint que par la mort : la catégorie produit des effets sur la dette.",
         "Exemples : zakat (pur de Dieu), dette (pur de l’homme), limite de la calomnie (partagé).",
         "Déterminé / indéterminé : la mesure du droit se règle sur sa détermination."
-      ]
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "pdf-mut23h3d-26": {
       "auteur": "IA-1, tour R825 (11/12/2026)",
@@ -718,7 +743,8 @@
         "Dix actes par lesquels les droits naissent, se transfèrent ou s’éteignent.",
         "Compensation et compromis : extinction et naissance de droits ensemble, les effets croisés.",
         "La réception forcée (le relèvement d’Ibn Ǧuzayy) échappe à la volonté du débiteur."
-      ]
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     },
     "pdf-mut23h3d-27": {
       "auteur": "IA-1, tour R825 (11/12/2026)",
@@ -746,7 +772,8 @@
         "Le classement des droits vérifie les effets : chaque catégorie a sa conséquence dans la dette.",
         "Signaler ce qui reste obscur et préparer les réponses : la gestion de l’incompris fait partie de la leçon.",
         "La relecture du prologue vérifie la promesse du livre, l’élève juge l’ouvrage à sa déclaration."
-      ]
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     }
   }
 }

@@ -857,8 +857,8 @@
       ],
       "vocabulaire": [
         {
-          "ar": "علق",
-          "translit": "’alaq",
+          "ar": "العلق",
+          "translit": "ʿAlaq",
           "fr": "l’adhérence : le petit fragment de sang épais, le caillot"
         },
         {
@@ -1272,7 +1272,7 @@
           "fr": "la rivalité d’abondance : ostentation par les biens, les enfants"
         },
         {
-          "ar": "ألهتكم",
+          "ar": "الحاكم",
           "translit": "alhākum",
           "fr": "vous a distraits : occupés au point d’oublier l’obéissance"
         },
@@ -1596,11 +1596,11 @@
     },
     "13621": {
       "auteur": "IA-3, tour W135 (15/12/2026)",
-      "resume": "Personnalités citées (aʿlām الأَعْلَام), l’index du livre d’exégèse de 4ᵉ année primaire selon le Tafsīr (تَفْسِير) al-Jalālayn. La page donne « ls notices biographiques des savants mentionnés dans le Livre d’exégèse selon le Tafsīr al-Jalālayn »  , ouverte par al-Maḥallī : « Jalāl (جَلَال) al-Dīn al-Maḥallī, Muḥammad (مُحَمَّدٌ) ibn (ابن) Aḥmad (أَحْمَد) ibn Muḥammad ibn Ibrāhīm (إِبْرَاهِيمُ) al-Maḥallī, shāfiʿite : spécialiste des uṣūl (أصول) et exégète. Né et mort au Caire, il composa un livre d’exégèse que Jalāl al-Suyūṭī acheva », et clôturée par la notice de l’exégète tunisien : « [il a laissé] Maqāṣid (مقاصد) al-Sharīʾa al-Islāmiyya et al-Taḥrīr wa-l-Tanwīr, exégèse du Coran… Mort, qu’Allah lui fasse miséricorde, en 1393 H. »  .",
+      "resume": "Personnalités citées (aʿlām الأَعْلَام), l’index du livre d’exégèse de 4ᵉ année primaire selon le Tafsīr (تَفْسِير) al-Jalālayn. La page donne « Les notices biographiques des savants mentionnés dans le Livre d’exégèse selon le Tafsīr al-Jalālayn »  , ouverte par al-Maḥallī : « Jalāl (جَلَال) al-Dīn al-Maḥallī, Muḥammad (مُحَمَّدٌ) ibn (ابن) Aḥmad (أَحْمَد) ibn Muḥammad ibn Ibrāhīm (إِبْرَاهِيمُ) al-Maḥallī, shāfiʿite : spécialiste des uṣūl (أصول) et exégète. Né et mort au Caire, il composa un livre d’exégèse que Jalāl al-Suyūṭī acheva », et clôturée par la notice de l’exégète tunisien : « [il a laissé] Maqāṣid (مقاصد) al-Sharīʾa al-Islāmiyya et al-Taḥrīr wa-l-Tanwīr, exégèse du Coran… Mort, qu’Allah lui fasse miséricorde, en 1393 H. »  .",
       "notes": [
         {
           "cible": "al-Maḥallī , shāfi ’ite : spécialiste des uṣ ūl et exégète",
-          "note": "La première notice   : « Jalāl (جَلَال) al-Dīn AL-MAḤALLĪ…, SHĀFIʿITE : SPÉCIALISTE DES UṢŪL (أصول) et exégète. Né et mort au Caire », « l composa un livre d’exégèse que Jalāl al-Suyūṭī acheva, d’où le nom de Tafsīr (تَفْسِير) al-Jalālayn », le « ls deux Jalāl » du titre   expliqué par la notice même  ."
+          "note": "La première notice   : « Jalāl (جَلَال) al-Dīn AL-MAḤALLĪ…, SHĀFIʿITE : SPÉCIALISTE DES UṢŪL (أصول) et exégète. Né et mort au Caire », « Il composa un livre d’exégèse que Jalāl al-Suyūṭī acheva, d’où le nom de Tafsīr (تَفْسِير) al-Jalālayn », le « Des deux Jalāl » du titre   expliqué par la notice même  ."
         },
         {
           "cible": "al-Taḥrīr wa-l-Tanwīr",

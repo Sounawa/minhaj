@@ -22,17 +22,17 @@
       ],
       "vocabulaire": [
         {
-          "ar": "farāʾiḍ",
+          "ar": "الفرائض",
           "translit": "farāʾiḍ",
           "fr": "obligations, sans quoi l’adoration n’est pas valide"
         },
         {
-          "ar": "al-mirfaqān",
+          "ar": "",
           "translit": "al-mirfaqān",
           "fr": "les deux coudes, l’articulation avant-bras/bras"
         },
         {
-          "ar": "al-kaʿbān",
+          "ar": "",
           "translit": "al-kaʿbān",
           "fr": "les deux chevilles, l’os entre la jambe et le pied"
         }
@@ -49,7 +49,7 @@
         },
         {
           "cible": "les mérites sont au nombre de onze",
-          "note": "Les ONZE faḍāʾil (فَضَائِل), le degré de perfection  : « la formule du Nom (tasmiya تسمية) , un endroit purifié , la parcimonie d’eau , commencer par la droite , la lenteur , le doublement et le triplement »  ; « le siwāk (سِوَاك) » , ordonner ses sunan (السنن الكبرى) , l’avant de la tête , les orteils du petit  ; le préambule les hiérarchise  : obligations, « suffisance » ; sunan, « perfection  ; mérites, « lui qui est recherché »: la parure de la munājāt (مناجاة)."
+          "note": "Les ONZE faḍāʾil (فَضَائِل), le degré de perfection  : « la formule du Nom (tasmiya تسمية) , un endroit purifié , la parcimonie d’eau , commencer par la droite , la lenteur , le doublement et le triplement »  ; « le siwāk (سِوَاك) » , ordonner ses sunan (السنن الكبرى) , l’avant de la tête , les orteils du petit  ; le préambule les hiérarchise  : obligations, « suffisance » ; sunan, « perfection  ; mérites », « lui qui est recherché »: la parure de la munājāt (مناجاة)."
         }
       ],
       "points": [
@@ -61,17 +61,17 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-maḍmaḍa",
+          "ar": "",
           "translit": "al-maḍmaḍa",
           "fr": "faire mouvoir l’eau dans la bouche"
         },
         {
-          "ar": "al-istinshāq / al-istinthār",
-          "translit": "",
+          "ar": "",
+          "translit": "al-istinshāq / al-istinthār",
           "fr": "introduire l’eau dans le nez / la rejeter"
         },
         {
-          "ar": "at-tasmiya",
+          "ar": "",
           "translit": "at-tasmiya",
           "fr": "dire « Au nom de Dieu »"
         }
@@ -100,12 +100,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-zayd",
+          "ar": "",
           "translit": "al-zayd",
           "fr": "l’ajout, l’excédent sur la mesure"
         },
         {
-          "ar": "al-muwālāt",
+          "ar": "",
           "translit": "al-muwālāt",
           "fr": "la continuité, enchaîner les membres sans délai"
         }
@@ -134,17 +134,17 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-ibṭ",
+          "ar": "",
           "translit": "al-ibṭ",
           "fr": "le creux de l’épaule (l’aisselle)"
         },
         {
-          "ar": "al-rufgh",
-          "translit": "al-rufgh",
+          "ar": "الرُّفْـغِ",
+          "translit": "Al-rufgh",
           "fr": "l’aine, l’articulation ventre/cuisse"
         },
         {
-          "ar": "al-āliyatān",
+          "ar": "",
           "translit": "al-āliyatān",
           "fr": "les deux fesses"
         }
@@ -173,12 +173,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-jāmiʿ",
+          "ar": "",
           "translit": "al-jāmiʿ",
           "fr": "la mosquée cathédrale, où se tient le vendredi"
         },
         {
-          "ar": "al-farsakh",
+          "ar": "",
           "translit": "al-farsakh",
           "fr": "la lieue, seuil de la charge du vendredi"
         }
@@ -207,17 +207,17 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-ashall",
-          "translit": "al-ashall",
+          "ar": "أسهل",
+          "translit": "Al-ashall",
           "fr": "celui qui a la main sèche, blessure ou autre"
         },
         {
-          "ar": "al-quḥūr",
+          "ar": "",
           "translit": "al-quḥūr",
           "fr": "les plaies où s’est accumulé le pus"
         },
         {
-          "ar": "al-aṣāṭīn",
+          "ar": "",
           "translit": "al-aṣāṭīn",
           "fr": "les colonnes de la mosquée"
         }
@@ -246,12 +246,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-muqtadī",
+          "ar": "",
           "translit": "al-muqtadī",
           "fr": "le suiveur, qui fait comme l’imam"
         },
         {
-          "ar": "al-masbūq",
+          "ar": "",
           "translit": "al-masbūq",
           "fr": "celui que l’imam a devancé d’une rakʿa ou plus"
         }
@@ -268,7 +268,7 @@
         },
         {
           "cible": "celui qui n’a pas obtenu une rakʿa (رَكْعَةً) ne se prosterne pas",
-          "note": "Le seuil des prosternations de l’oubli pour le masbūq (مَسْبُوق)  : « il prononce le takbīr (تَكْبِير) s’il a obtenu un NOMBRE PAIR (shafʿ الشَّفْعِ) , ou MOINS d’une rakʿa (رَكْعَةً) »  ; alors « l’oubli retombe SUR LUI »  ; sous le seuil »  : « ne se prosterne PAS »  ; la prosternation « ANTÉRIEURE se fait avec l’imam , la POSTÉRIEURE après le salut », atteinte ou non, « précisez-le »."
+          "note": "Le seuil des prosternations de l’oubli pour le masbūq (مَسْبُوق)  : « il prononce le takbīr (تَكْبِير) s’il a obtenu un NOMBRE PAIR (shafʿ الشَّفْعِ) , ou MOINS d’une rakʿa (رَكْعَةً) »  ; alors « l’oubli retombe SUR LUI »  « ; sous le seuil »  : « ne se prosterne PAS »  ; la prosternation « ANTÉRIEURE se fait avec l’imam , la POSTÉRIEURE après le salut », atteinte ou non, « précisez-le »."
         }
       ],
       "points": [
@@ -280,12 +280,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "shafʿ",
+          "ar": "",
           "translit": "shafʿ",
           "fr": "le nombre pair, deux, quatre, six, huit…"
         },
         {
-          "ar": "munjalī",
+          "ar": "",
           "translit": "munjalī",
           "fr": "manifeste, mis en évidence"
         }

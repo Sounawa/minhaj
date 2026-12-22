@@ -26,28 +26,28 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-faḍāʾil",
+          "ar": "",
           "translit": "al-faḍāʾil",
           "fr": "les mérites : le degré éminent (contraire : la radhīla)"
         },
         {
-          "ar": "shafīʾan",
+          "ar": "",
           "translit": "shafīʾan",
           "fr": "intercesseur : qui délivre et profite au Jour de la résurrection"
         },
         {
-          "ar": "li-aṣḥābihi",
-          "translit": "",
+          "ar": "أَصْحَابَهُ؟",
+          "translit": "li-aṣḥābihi",
           "fr": "en faveur de ses compagnons : ses gens, récitants, éthique, mérites"
         },
         {
-          "ar": "yaʿmalūna bihi fī l-dunyā",
-          "translit": "",
+          "ar": "يَعْمَلُونَ",
+          "translit": "yaʿmalūna bihi fī l-dunyā",
           "fr": "qui en ce bas-monde œuvraient conformément à lui"
         },
         {
-          "ar": "tuḥājjāni ʿan ṣāḥibihimā",
-          "translit": "",
+          "ar": "تُحَاجَّانِ",
+          "translit": "tuḥājjāni ʿan ṣāḥibihimā",
           "fr": "plaidant la cause de leur compagnon : elles le défendent"
         }
       ],
@@ -78,22 +78,22 @@
       ],
       "vocabulaire": [
         {
-          "ar": "aʿẓam sūra",
-          "translit": "",
+          "ar": "",
+          "translit": "aʿẓam sūra",
           "fr": "la plus grande sourate : la plus éloquente pour les finalités"
         },
         {
-          "ar": "al-sabʿ al-mathānī",
-          "translit": "",
+          "ar": "al-sabʿ سبع al-mathānī المثاني",
+          "translit": "al-sabʿ al-mathānī",
           "fr": "les sept versets répétés, dans chaque rakʿa"
         },
         {
-          "ar": "wa-lladhī nafsī bi-yadihi",
-          "translit": "",
+          "ar": "وَالَّذِي نَفْسِي بِيَدِهِ",
+          "translit": "wa-lladhī nafsī bi-yadihi",
           "fr": "par Celui qui détient mon âme en Sa main : le serment"
         },
         {
-          "ar": "taʿdilu",
+          "ar": "",
           "translit": "taʿdilu",
           "fr": "elle équivaut : elle égale en mérite"
         }
@@ -126,22 +126,22 @@
       ],
       "vocabulaire": [
         {
-          "ar": "kāna rajulun",
-          "translit": "",
+          "ar": "كان رجل",
+          "translit": "kāna rajulun",
           "fr": "« un homme » : le Compagnon Usayd ibn Ḥuḍayr"
         },
         {
-          "ar": "shaṭnayn",
-          "translit": "",
+          "ar": "شَطَنَيْنِ",
+          "translit": "shaṭnayn",
           "fr": "deux longes : corde (shaṭan)"
         },
         {
-          "ar": "taghshshat-hu",
-          "translit": "",
+          "ar": "",
+          "translit": "taghshshat-hu",
           "fr": "le couvrit : le recouvrit et mit à l’ombre"
         },
         {
-          "ar": "al-sakīna",
+          "ar": "السكينة",
           "translit": "al-sakīna",
           "fr": "la sérénité : l’apaisement du cœur"
         }
@@ -174,17 +174,17 @@
       ],
       "vocabulaire": [
         {
-          "ar": "lam yura mithluhunna",
-          "translit": "",
+          "ar": "",
+          "translit": "lam yura mithluhunna",
           "fr": "on n’en vit jamais de semblables : exclusivement demande de protection"
         },
         {
-          "ar": "aʾūdhu",
-          "translit": "aʾūdhu",
+          "ar": "أَعُوذُ",
+          "translit": "aʿūdhu",
           "fr": "je cherche protection : me réfugie, me retranche, demande secours"
         },
         {
-          "ar": "al-falaq",
+          "ar": "الْفَلَقُ",
           "translit": "al-falaq",
           "fr": "l’aube naissante : de falaqa, fendre une chose"
         }
@@ -217,17 +217,17 @@
       ],
       "vocabulaire": [
         {
-          "ar": "aʿẓam",
+          "ar": "",
           "translit": "aʿẓam",
           "fr": "le plus grand : le plus éminent en mérite et en contenu"
         },
         {
-          "ar": "li-yahnika l-ʿilm",
-          "translit": "",
+          "ar": "لِيَهْنِكَ",
+          "translit": "li-yahnika",
           "fr": "que la science te soit une joie, sans peine ni fatigue"
         },
         {
-          "ar": "al-qayyūm",
+          "ar": "",
           "translit": "al-qayyūm",
           "fr": "le Subsistant par soi : nul besoin, tous ont besoin de Lui"
         }
@@ -260,22 +260,22 @@
       ],
       "vocabulaire": [
         {
-          "ar": "naqīḍan",
+          "ar": "نَقِيضًا",
           "translit": "naqīḍan",
           "fr": "un bruit sourd : un son"
         },
         {
-          "ar": "abshir",
+          "ar": "",
           "translit": "abshir",
           "fr": "réjouis-toi : bonne nouvelle (bushrā)"
         },
         {
-          "ar": "al-ḥarf",
+          "ar": "",
           "translit": "al-ḥarf",
           "fr": "la lettre, ici la part, la portion (métonymie)"
         },
         {
-          "ar": "uʾṭitahu",
+          "ar": "",
           "translit": "uʾṭitahu",
           "fr": "elle te sera accordée : récompense, rétribution, faveur"
         }
@@ -307,7 +307,7 @@
       ],
       "vocabulaire": [
         {
-          "ar": "khayrukum",
+          "ar": "",
           "translit": "khayrukum",
           "fr": "le meilleur d’entre vous : le plus méritant"
         }
@@ -340,18 +340,18 @@
       ],
       "vocabulaire": [
         {
-          "ar": "taʾāhadū",
-          "translit": "",
+          "ar": "",
+          "translit": "taʾāhadū",
           "fr": "entretenez : veillez à sa lecture, soyez constants"
         },
         {
-          "ar": "ʿuqulihā",
-          "translit": "",
+          "ar": "أقلها",
+          "translit": "’uqulihā",
           "fr": "leurs entraves : corde liée au-dessus du boulet (ʿiqāl)"
         },
         {
-          "ar": "ṣāḥib al-qurʾān",
-          "translit": "",
+          "ar": "صاحب",
+          "translit": "ṣāḥib al-qurʾān",
           "fr": "le compagnon du Coran : celui qui l’a mémorisé par cœur"
         }
       ],
@@ -383,28 +383,28 @@
       ],
       "vocabulaire": [
         {
-          "ar": "māhir bihi",
-          "translit": "",
+          "ar": "مَاهِرٌ بِهِ",
+          "translit": "māhir bihi",
           "fr": "expert en lui : qui excelle dans sa mémorisation"
         },
         {
-          "ar": "al-safara",
+          "ar": "السَّفَرَةِ",
           "translit": "al-safara",
           "fr": "les scribes : anges émissaires entre Allah et Sa création"
         },
         {
-          "ar": "al-kirām",
+          "ar": "",
           "translit": "al-kirām",
           "fr": "les nobles : préservés des péchés"
         },
         {
-          "ar": "al-barara",
+          "ar": "",
           "translit": "al-barara",
           "fr": "les dévoués : obéissants (birr)"
         },
         {
-          "ar": "yatatātaʾu fīhi",
-          "translit": "",
+          "ar": "آيَةٍ؟",
+          "translit": "yatatātaʾu fīhi",
           "fr": "qui y bute : langue prise par faiblesse de mémorisation"
         }
       ],
@@ -436,13 +436,13 @@
       ],
       "vocabulaire": [
         {
-          "ar": "mā adhina llāhu",
-          "translit": "",
+          "ar": "",
+          "translit": "mā adhina llāhu",
           "fr": "Allah a écouté avec attention, satisfaction, acceptation"
         },
         {
-          "ar": "yataghannā",
-          "translit": "",
+          "ar": "يَتَغَنَّى",
+          "translit": "yataghannā",
           "fr": "psalmodie : embellir la récitation et la moduler"
         }
       ],
@@ -474,18 +474,18 @@
       ],
       "vocabulaire": [
         {
-          "ar": "bi-shahīd",
-          "translit": "",
+          "ar": "",
+          "translit": "bi-shahīd",
           "fr": "un témoin : son prophète, contre elle pour ses actes"
         },
         {
-          "ar": "ḥasbuka",
+          "ar": "حَسْبُكَ",
           "translit": "ḥasbuka",
           "fr": "il te suffit : cela te suffit"
         },
         {
-          "ar": "tadhfarān",
-          "translit": "",
+          "ar": "",
+          "translit": "tadhfarān",
           "fr": "versent des larmes, par miséricorde pour la communauté"
         }
       ],
@@ -516,12 +516,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "lā tajʾalū buyūtakum maqābir",
-          "translit": "",
+          "ar": "",
+          "translit": "lā tajʾalū buyūtakum maqābir",
           "fr": "ne faites pas de vos demeures des tombeaux, vides d’œuvre"
         },
         {
-          "ar": "yanfiru",
+          "ar": "",
           "translit": "yanfiru",
           "fr": "il prend la fuite : repousse avec dédain (kasra pure)"
         }
@@ -554,23 +554,23 @@
       ],
       "vocabulaire": [
         {
-          "ar": "yatadārasūnahu",
-          "translit": "",
+          "ar": "يَتَدَارَسُونَهُ",
+          "translit": "yatadārasūnahu",
           "fr": "ils l’étudient ensemble : partagent son étude"
         },
         {
-          "ar": "buyūt Allāh",
-          "translit": "",
+          "ar": "اللَّه",
+          "translit": "buyūt Allāh",
           "fr": "les maisons d’Allah : les mosquées"
         },
         {
-          "ar": "al-sakīna",
+          "ar": "",
           "translit": "al-sakīna",
           "fr": "réalité qu’Allah projette dans les cœurs"
         },
         {
-          "ar": "dhakarahumu llāhu",
-          "translit": "",
+          "ar": "الله",
+          "translit": "dhakarahumu llāhu",
           "fr": "Allah les mentionne, dans l’assemblée suprême"
         }
       ],
@@ -602,22 +602,22 @@
       ],
       "vocabulaire": [
         {
-          "ar": "jawfuhu",
+          "ar": "",
           "translit": "jawfuhu",
           "fr": "son sein : son cœur"
         },
         {
-          "ar": "al-bayt al-kharib",
-          "translit": "",
+          "ar": "البيت",
+          "translit": "al-bayt",
           "fr": "la maison en ruine : vide de bien et d’habitants"
         },
         {
-          "ar": "irtaqi",
+          "ar": "",
           "translit": "irtaqi",
           "fr": "élève-toi : monte les degrés selon la mémorisation"
         },
         {
-          "ar": "rattil",
+          "ar": "",
           "translit": "rattil",
           "fr": "psalmodie posément (tartīl) : sans hâte, articuler"
         }
@@ -650,27 +650,27 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-utrujja",
+          "ar": "",
           "translit": "al-utrujja",
           "fr": "le cédrat : bel aspect, parfum agréable"
         },
         {
-          "ar": "al-tamra",
+          "ar": "",
           "translit": "al-tamra",
           "fr": "la datte : fruit du palmier"
         },
         {
-          "ar": "al-rayḥāna",
+          "ar": "",
           "translit": "al-rayḥāna",
           "fr": "le basilic : parfum de rose et de jasmin"
         },
         {
-          "ar": "al-ḥanẓala",
+          "ar": "",
           "translit": "al-ḥanẓala",
           "fr": "la coloquinte : fruit amer, refusée même aux chameaux"
         },
         {
-          "ar": "al-munāfiq",
+          "ar": "",
           "translit": "al-munāfiq",
           "fr": "l’hypocrite : apparent ≠ intime"
         }
@@ -703,12 +703,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "yarfaʿu",
+          "ar": "يرفع",
           "translit": "yarfaʿu",
           "fr": "élève : rend puissant et glorieux"
         },
         {
-          "ar": "yaḍaʿu",
+          "ar": "يضع",
           "translit": "yaḍaʿu",
           "fr": "abaisse : humilie et rabaisse"
         }
@@ -740,13 +740,13 @@
       ],
       "vocabulaire": [
         {
-          "ar": "salaka tarīqan",
-          "translit": "",
+          "ar": "",
+          "translit": "salaka tarīqan",
           "fr": "emprunte une voie : la suit et chemine en elle"
         },
         {
-          "ar": "yaltamisu fīhi ʿilman",
-          "translit": "",
+          "ar": "عِلْمٍ",
+          "translit": "ʿilman",
           "fr": "y cherche un savoir : y recherche une science"
         }
       ],
@@ -778,12 +778,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "yufaqqihhu",
+          "ar": "",
           "translit": "yufaqqihhu",
           "fr": "lui accorde la compréhension, subtilités, finalités"
         },
         {
-          "ar": "al-dīn",
+          "ar": "",
           "translit": "al-dīn",
           "fr": "la religion : doctrine, cultes, transactions, éthique"
         }
@@ -816,18 +816,18 @@
       ],
       "vocabulaire": [
         {
-          "ar": "yabtaghī bihi wajha llāh",
-          "translit": "",
+          "ar": "",
+          "translit": "yabtaghī bihi wajha llāh",
           "fr": "rechercher par elle la face d’Allah : Son agrément"
         },
         {
-          "ar": "ʿaraḍan",
-          "translit": "",
+          "ar": "أَعْرَضَ",
+          "translit": "ʿaraḍan",
           "fr": "un bien : un avantage de ce bas-monde (deux fatḥa)"
         },
         {
-          "ar": "ʿarfa l-janna",
-          "translit": "",
+          "ar": "",
+          "translit": "ʿarfa l-janna",
           "fr": "l’odeur du Paradis : son parfum agréable"
         }
       ],
@@ -859,17 +859,17 @@
       ],
       "vocabulaire": [
         {
-          "ar": "naḍḍara llāhu imraʾan",
-          "translit": "",
+          "ar": "",
+          "translit": "naḍḍara llāhu imraʾan",
           "fr": "qu’Allah embellisse le visage : la naḍra, éclat"
         },
         {
-          "ar": "fa-ballaghahu kamā samiʿahu",
-          "translit": "",
+          "ar": "كما",
+          "translit": "fa-ballaghahu kamā samiʿahu",
           "fr": "l’a transmise telle quʾentendue, sans ajout ni retranchement"
         },
         {
-          "ar": "awʾā",
+          "ar": "أَوَى",
           "translit": "awʾā",
           "fr": "retient mieux : saisie supérieure à celle de l’auditeur premier"
         }
@@ -902,18 +902,18 @@
       ],
       "vocabulaire": [
         {
-          "ar": "man kharaja",
-          "translit": "",
+          "ar": "خرج",
+          "translit": "kharaja",
           "fr": "quiconque sort : de sa demeure ou de sa ville"
         },
         {
-          "ar": "fī ṭalabi l-ʿilm",
-          "translit": "",
+          "ar": "فِي طَلَبِ العِلْمِ",
+          "translit": "fī ṭalabi l-ʿilm",
           "fr": "pour la quête du savoir : le recevoir et l’acquirir"
         },
         {
-          "ar": "fa-huwa fī sabīli llāh",
-          "translit": "",
+          "ar": "فهو",
+          "translit": "fa-huwa",
           "fr": "est sur le chemin d’Allah, au rang du combattant"
         }
       ],
@@ -945,18 +945,18 @@
       ],
       "vocabulaire": [
         {
-          "ar": "inqaṭaʿa ʿamaluhu",
-          "translit": "",
+          "ar": "",
+          "translit": "inqaṭaʿa ʿamaluhu",
           "fr": "son œuvre s’interrompt, la mort met un terme"
         },
         {
-          "ar": "ṣadaqa jāriya",
-          "translit": "",
+          "ar": "",
+          "translit": "ṣadaqa jāriya",
           "fr": "aumône continue : récompense qui se poursuit après la mort"
         },
         {
-          "ar": "ʿilm yuntafaʿu bihi",
-          "translit": "",
+          "ar": "علم",
+          "translit": "ʿilm",
           "fr": "savoir dont on profite, enseignement, composition, transmission"
         }
       ],
@@ -988,22 +988,22 @@
       ],
       "vocabulaire": [
         {
-          "ar": "yahdī llāhu bika rajulan",
-          "translit": "",
+          "ar": "",
+          "translit": "yahdī llāhu bika rajulan",
           "fr": "qu’Allah guide par toi un homme, grâce à toi"
         },
         {
-          "ar": "ḥumr",
+          "ar": "الْحُمُرِ",
           "translit": "ḥumr",
           "fr": "chameaux roux : le bien le plus prisé des Arabes"
         },
         {
-          "ar": "daʿā",
+          "ar": "الدعاء",
           "translit": "daʿā",
           "fr": "appelle : oriente"
         },
         {
-          "ar": "hudan",
+          "ar": "",
           "translit": "hudan",
           "fr": "une guidée : le savoir profitable et l’œuvre pie"
         }
@@ -1036,17 +1036,17 @@
       ],
       "vocabulaire": [
         {
-          "ar": "lā ḥasada",
-          "translit": "",
+          "ar": "لَا حَسَدَ",
+          "translit": "lā ḥasada",
           "fr": "il n’est d’envie, négation visant la mise en garde"
         },
         {
-          "ar": "al-ḥikma",
+          "ar": "",
           "translit": "al-ḥikma",
           "fr": "la sagesse : placer chaque chose à sa place"
         },
         {
-          "ar": "yaqḍī",
+          "ar": "يقضي",
           "translit": "yaqḍī",
           "fr": "il tranche : statue entre les plaideurs"
         }
@@ -1079,23 +1079,23 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-ʿālim",
+          "ar": "",
           "translit": "al-ʿālim",
           "fr": "le savant : quête et enseignement après les obligations"
         },
         {
-          "ar": "al-ʿābid",
-          "translit": "al-ʿābid",
+          "ar": "أبد",
+          "translit": "bid",
           "fr": "le dévot : adoration après les statuts appris"
         },
         {
-          "ar": "adnākum",
+          "ar": "أَدْنَاكُمْ",
           "translit": "adnākum",
           "fr": "le moindre d’entre vous : le moins élevé en rang"
         },
         {
-          "ar": "layuṣallūna",
-          "translit": "",
+          "ar": "لَيُصَلُّونَ",
+          "translit": "layuṣallūna",
           "fr": "prient sur : miséricorde (Allah), pardon (anges), invocation (hommes)"
         }
       ],
@@ -1111,7 +1111,7 @@
         },
         {
           "cible": "il a su et il a enseigné",
-          "note": "La carte des trois terres, appliquée au savoir : la terre pure, « recueillit l’eau et fit pousser » = celui qui « a su et il a ENSEIGNÉ » (récepteur actif qui redonne) ; les crêtes dures, « par elles Allah fit profiter les gens : ils y burent, y abreuvent leurs bêtes et y sèment » = le savoir RETENU qui profite à autrui autrement ; les plaines = « ni l’eau ni aucune herbe ». Et faquha glossé, « il est devenu faqīh (فَقِيه) : le fiqh (فِقْه) est « la compréhension et la saisie », le lien direct avec la leçon 18 du manuel (la compréhension approfondie)."
+          "note": "La carte des trois terres, appliquée au savoir : la terre pure, « recueillit l’eau et fit pousser » = celui qui « a su et il a ENSEIGNÉ » (récepteur actif qui redonne) ; les crêtes dures, « par elles Allah fit profiter les gens : ils y burent, y abreuvent leurs bêtes et y sèment » = le savoir RETENU qui profite à autrui autrement ; les plaines = « ni l’eau ni aucune herbe ». Et faquha glossé, « il est devenu faqīh (فَقِيه)  »: le fiqh (فِقْه) est « la compréhension et la saisie », le lien direct avec la leçon 18 du manuel (la compréhension approfondie)."
         },
         {
           "cible": "n’en a pas levé la tête",
@@ -1126,27 +1126,27 @@
       ],
       "vocabulaire": [
         {
-          "ar": "mathal",
+          "ar": "مِثْلَ",
           "translit": "mathal",
           "fr": "parabole : l’équivalent et le semblable"
         },
         {
-          "ar": "naqiyya",
+          "ar": "نَقِيَّةٌ",
           "translit": "naqiyya",
           "fr": "pure : terre tendre et bonne"
         },
         {
-          "ar": "ajādib",
+          "ar": "أَجَادِبُ",
           "translit": "ajādib",
           "fr": "crêtes dures : d’où l’eau ne s’infiltre pas"
         },
         {
-          "ar": "qīʾān",
+          "ar": "",
           "translit": "qīʾān",
           "fr": "plaines : plate, lisse, ne produit rien"
         },
         {
-          "ar": "faquha",
+          "ar": "",
           "translit": "faquha",
           "fr": "a saisi, devenu faqīh : fiqh = compréhension"
         }
@@ -1178,12 +1178,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "katamahu",
+          "ar": "",
           "translit": "katamahu",
           "fr": "le dissimule : ne l’expose pas"
         },
         {
-          "ar": "uljim",
+          "ar": "",
           "translit": "uljim",
           "fr": "muselé : de lijām, le mors du cheval"
         }
@@ -1216,23 +1216,23 @@
       ],
       "vocabulaire": [
         {
-          "ar": "yaqbiḍu l-ʿilm",
-          "translit": "",
+          "ar": "يَقْبِضُ الْعِلْمَ",
+          "translit": "yaqbiḍu l-ʿilm",
           "fr": "saisit le savoir : l’élève"
         },
         {
-          "ar": "intizāʾan",
-          "translit": "",
+          "ar": "بِقَبْضِ",
+          "translit": "intizāʾan",
           "fr": "par arrachement : tirer et arracher (naẓʿ)"
         },
         {
-          "ar": "bi-qabḍi l-ʿulamāʾ",
-          "translit": "",
+          "ar": "بِقَبْضِ",
+          "translit": "bi-qabḍi l-ʿulamāʾ",
           "fr": "en saisissant les savants, par leur mort"
         },
         {
-          "ar": "fa-afatwā",
-          "translit": "",
+          "ar": "الفتوى",
+          "translit": "fa-afatwā",
           "fr": "émettent des avis, répondent et statuent"
         }
       ],
@@ -1247,7 +1247,7 @@
           "note": "La première notice   : « ABŪ (أَبُو) UMĀMA (الإمام) : c’est SUḌAYY, ON DIT AUSSI al-Ṣuday, avec l’article, ibn (ابن) ʿAjlān (عجلان) al-Bāhilī… on lui compte DEUX CENT CINQUANTE HADITHS », la notice donne les variantes onomastiques (« on dit aussi »  ) et le décompte des hadiths  ."
         },
         {
-          "cible": "Al-Nawwās ibn Samʿ ān",
+          "cible": "Al-Nawwās (النَّوَّاسِ) ibn Samʿān (سَمْعَانَ) : al-Nawwās (النَّوَّاسِ) , avec fatḥa",
           "note": "La notice vocalisée   : « AL-NAWWĀS ibn (ابن) Samʿān (سَمْعَانَ) : al-Nawwās, avec fatḥa (الفتح) du nūn (نُون) et shadda du wāw (وَاو)… », l’index enseigne aussi la LECTURE des noms    : la vocalisation fait partie de la notice  ."
         },
         {

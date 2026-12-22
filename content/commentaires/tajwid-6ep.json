@@ -21,13 +21,13 @@
       ],
       "vocabulaire": [
         {
-          "ar": "makhraj",
+          "ar": "",
           "translit": "makhraj",
           "fr": "point d’articulation : l’endroit où naît la lettre"
         },
         {
-          "ar": "makhārij al-ḥurūf",
-          "translit": "",
+          "ar": "makhārij مخارج al-ḥurūf الحروف",
+          "translit": "makhārij al-ḥurūf",
           "fr": "les points d’articulation des lettres"
         }
       ],
@@ -55,8 +55,8 @@
       ],
       "vocabulaire": [
         {
-          "ar": "makhraj ʿāmm / khāṣṣ",
-          "translit": "",
+          "ar": "",
+          "translit": "makhraj ʿāmm / khāṣṣ",
           "fr": "point d’articulation général / spécifique"
         }
       ],
@@ -83,12 +83,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "ḥalqiyya",
-          "translit": "",
+          "ar": "ḥalqiyya الْحَلْقِيَّةِ",
+          "translit": "ḥalqiyya",
           "fr": "lettres gutturales : six lettres du gosier"
         },
         {
-          "ar": "jawfiyya",
+          "ar": "",
           "translit": "jawfiyya",
           "fr": "cavitaires : alif, wāw, yāʾ d’allongement"
         }
@@ -104,7 +104,7 @@
           "note": "Le verset d’ouverture (restitué par le transcripteur, l’emplacement était vide dans le manuel) pose la gratitude avant la technique : « Ne lui avons-Nous pas assigné deux yeux… et une langue et deux lèvres ? » ; et l’ordre coranique s’explique : la langue « est le point d’articulation comptant le plus de lettres », dix points, dix-huit lettres : le chapitre de la langue sera le plus long du livre."
         },
         {
-          "cible": "et du palais",
+          "cible": "Deuxièmement : l’extrémité ultime de la langue",
           "note": "La distinction fine que l’objective 2 demande de « distinguer » : le qāf (قَاف) appuie l’extrémité de la langue SUR le ḥanak (glossaire  : « il vise la mâchoire supérieure ») ; le kāf (كَاف) se forme « un peu en dessous » ; même zone, deux adresses  : c’est le type même de la finesse qu’exige la lecture juste, et le glossaire le rappelle : tudrak, « il est connu et prononcé »."
         }
       ],
@@ -116,12 +116,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-ḥanak",
+          "ar": "",
           "translit": "al-ḥanak",
           "fr": "le palais : la mâchoire supérieure"
         },
         {
-          "ar": "tudrak",
+          "ar": "",
           "translit": "tudrak",
           "fr": "tu le saisiras : il est connu et prononcé"
         }
@@ -149,12 +149,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "wasaṭ al-lisān",
-          "translit": "",
+          "ar": "",
+          "translit": "wasaṭ al-lisān",
           "fr": "le milieu de la langue, point unique"
         },
         {
-          "ar": "shajriyya",
+          "ar": "",
           "translit": "shajriyya",
           "fr": "les « arborées » : jīm, chīn, yāʾ"
         }
@@ -182,12 +182,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "ḥāfa",
+          "ar": "",
           "translit": "ḥāfa",
           "fr": "le bord : le côté de la langue"
         },
         {
-          "ar": "aḍrās",
+          "ar": "",
           "translit": "aḍrās",
           "fr": "les molaires : les dennes de fond supérieures"
         }
@@ -216,7 +216,7 @@
       ],
       "vocabulaire": [
         {
-          "ar": "shajriyya",
+          "ar": "",
           "translit": "shajriyya",
           "fr": "jīm, chīn, yāʾ, les lettres du milieu de la langue"
         }
@@ -244,8 +244,8 @@
       ],
       "vocabulaire": [
         {
-          "ar": "lithawiyya",
-          "translit": "",
+          "ar": "lithawiyya اللِّثَوِيَّةِ",
+          "translit": "lithawiyya",
           "fr": "interdentaires : la langue entre les dents"
         }
       ],
@@ -256,11 +256,11 @@
       "resume": "Leçon 8 : lām (لَام), rāʾ (الراء), nūn (نُون), DEUX avis présentés : al-Farrāʾ (Yaḥyā يَحْيَى b. Ziyād زياد, « commandeur des croyants en la science de la grammaire ») : les trois sortent du bout de la langue, « tel quʾal-Farrāʾ l’a rapporté » ; puis le choix du versificateur, « la vérité est que le lām s’étend du bord de la langue, à partir de sa partie antérieure  ; le rāʾ est plus enfoncé vers le dos de la langue que le point d’articulation du nūn » ; méthode : « il », « ir », « in » ; al-ḥaqq glossé  : « le propos prépondérant ».",
       "notes": [
         {
-          "cible": "l’a rapporté",
+          "cible": "Tajwīd (تَجْوِيد) : les points d’articulation des lettres : la langue, le lām (لَام) , le",
           "note": "La leçon enseigne la DIVERGENCE, pas seulement la règle : premier avis, al-Farrāʾ : lām (لَام), rāʾ (الراء), nūn (نُون) du bout de la langue ; second avis, « la VÉRITÉ est que le lām s’étend du bord… » ; le glossaire nomme le statut : al-ḥaqq, « le propos PRÉPONDÉRANT » ; l’objective 2, « distinguer les avis des savants », fait de la divergence une matière d’étude, pas un scandale ; et la figure d’al-Farrāʾ est présentée avec son titre : « le commandeur des croyants en la science de la grammaire »."
         },
         {
-          "cible": "est plus enfoncé vers le dos",
+          "cible": "Tajwīd (تَجْوِيد) : les points d’articulation des lettres : la langue, le lām (لَام) , le",
           "note": "La hiérarchie finale en trois vers : lām (لَام), du bord, « à partir de sa partie antérieure » ; rāʾ (الراء), « PLUS ENFONCÉ vers le dos de la langue » que le nūn (نُون) ; nūn, le moins enfoncé des trois ; trois adresses, trois lettres familières ; la méthode du sukūn (السكون) (« il », « ir », « in ») déjà vue sert à y accéder, l’élève vérifie LUI-MÊME la progression du dos."
         }
       ],
@@ -272,12 +272,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-Farrāʾ",
-          "translit": "",
+          "ar": "نُون",
+          "translit": "al-Farrāʾ",
           "fr": "Yaḥyā b. Ziyād, « commandeur des croyants en la grammaire »"
         },
         {
-          "ar": "al-ḥaqq",
+          "ar": "",
           "translit": "al-ḥaqq",
           "fr": "le propos prépondérant, le choix du versificateur"
         }
@@ -306,12 +306,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "laḥn",
+          "ar": "",
           "translit": "laḥn",
           "fr": "l’erreur, la faute de prononciation"
         },
         {
-          "ar": "muhmala",
+          "ar": "",
           "translit": "muhmala",
           "fr": "non-pointée : sans point figuré"
         }
@@ -339,13 +339,13 @@
       ],
       "vocabulaire": [
         {
-          "ar": "asaliyya",
+          "ar": "سَلِيَّةِ",
           "translit": "asaliyya",
           "fr": "ṣād, zāy, sīn, les « miel » : le sifflement de leur sortie"
         },
         {
-          "ar": "baynihimā",
-          "translit": "",
+          "ar": "baynihimā بينهما",
+          "translit": "baynihimā",
           "fr": "l’entre-deux : entre langue et incisives"
         }
       ],
@@ -372,17 +372,17 @@
       ],
       "vocabulaire": [
         {
-          "ar": "shafawiyya",
-          "translit": "",
+          "ar": "shafawiyya الشَّفَوِيَّةِ",
+          "translit": "shafawiyya",
           "fr": "labiales : fāʾ, mīm, bāʾ, wāw"
         },
         {
-          "ar": "khayshūm",
+          "ar": "",
           "translit": "khayshūm",
           "fr": "la cavité nasale : cavité interne du nez"
         },
         {
-          "ar": "iltiqāʾ",
+          "ar": "",
           "translit": "iltiqāʾ",
           "fr": "la jonction : la fermeture des lèvres"
         }
@@ -410,13 +410,13 @@
       ],
       "vocabulaire": [
         {
-          "ar": "dhulqiyya",
-          "translit": "",
+          "ar": "النِّطْعِيَّةِ",
+          "translit": "niṭʿiyya",
           "fr": "ṭāʾ, tāʾ, dāl, les lettres du bord"
         },
         {
-          "ar": "niṭʿiyya",
-          "translit": "",
+          "ar": "النِّطْعِيَّةِ",
+          "translit": "niṭʿiyya",
           "fr": "le ḍād, la lettre du bord contre les molaires"
         }
       ],
@@ -444,7 +444,7 @@
       ],
       "vocabulaire": [
         {
-          "ar": "ṣifa / ṣifāt",
+          "ar": "",
           "translit": "ṣifa / ṣifāt",
           "fr": "la qualité / les qualités de la lettre"
         }
@@ -472,17 +472,17 @@
       ],
       "vocabulaire": [
         {
-          "ar": "hams",
+          "ar": "",
           "translit": "hams",
           "fr": "le chuchotement : souffle qui s’écoule (10 lettres)"
         },
         {
-          "ar": "jahr",
+          "ar": "",
           "translit": "jahr",
           "fr": "la sonorité : l’air retenu"
         },
         {
-          "ar": "hijāʾ",
+          "ar": "",
           "translit": "hijāʾ",
           "fr": "l’épellation : les lettres du mot-code"
         }
@@ -510,17 +510,17 @@
       ],
       "vocabulaire": [
         {
-          "ar": "šidda",
+          "ar": "",
           "translit": "šidda",
           "fr": "la tension : la voix retenue"
         },
         {
-          "ar": "rakhāwa",
+          "ar": "",
           "translit": "rakhāwa",
           "fr": "la mollesse : l’air s’écoule"
         },
         {
-          "ar": "bayniyya",
+          "ar": "",
           "translit": "bayniyya",
           "fr": "l’intermédiaire, entre les deux"
         }
@@ -548,12 +548,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "istifāl",
+          "ar": "",
           "translit": "istifāl",
           "fr": "l’abaissement : la langue descend du palais"
         },
         {
-          "ar": "istiʿlāʾ",
+          "ar": "",
           "translit": "istiʿlāʾ",
           "fr": "l’élévation : la langue monte vers le palais"
         }
@@ -581,12 +581,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "iṭbāq",
+          "ar": "",
           "translit": "iṭbāq",
           "fr": "l’occlusion : le collage de la langue au palais"
         },
         {
-          "ar": "infitāḥ",
+          "ar": "",
           "translit": "infitāḥ",
           "fr": "l’ouverture : la séparation"
         }
@@ -614,12 +614,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "ḏalāqa",
+          "ar": "",
           "translit": "ḏalāqa",
           "fr": "la fluidité : souplesse et légèreté (6 lettres)"
         },
         {
-          "ar": "iṣmāt",
+          "ar": "",
           "translit": "iṣmāt",
           "fr": "l’empêchement : lourdeur, prononciation non rapide"
         }
@@ -647,8 +647,8 @@
       ],
       "vocabulaire": [
         {
-          "ar": "tāʾ sākina",
-          "translit": "",
+          "ar": "ه",
+          "translit": "tāʾ sākina",
           "fr": "le tāʾ immobile, makhraj, souffle et intensité à donner"
         }
       ],
@@ -663,7 +663,7 @@
           "note": "L’image du sifflement : un son SUPPLÉMENTAIRE « qui se mêle à la lettre lors de sa sortie, semblable au chant de l’oiseau » ; trois lettres : sīn (سِين), ṣād (الصاد), zāy (زَاي), et la précision du mathn : le zāy « SONORE » (jahīr glossé, qui porte la sonorité) ; le son ajouté est « la marque de leur force », le ṣafīr (الصفير) n’est pas un défaut : c’est la signature de ces lettres."
         },
         {
-          "cible": "que c’est dans le ḍād",
+          "cible": "Ressentir l’importance du bon conseil ( naṣīḥa النصيحة ) et en observer les convenances.",
           "note": "La divergence sur la diffusion, exposée sans être tranchée : le chīn (شِين) et le fāʾ (فِى) font l’unanimité ; « ET IL FUT DIT que c’est dans le ḍād (ضَاد) », un second rapport, formulé par « il fut dit » ; le manuel enseigne la pluralité des transmissions là où elle existe ; et l’objective 3 passe du son au conseil : « ressentir l’importance du bon conseil et en observer les convenances »."
         }
       ],
@@ -675,12 +675,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "ṣafīr",
+          "ar": "",
           "translit": "ṣafīr",
           "fr": "le sifflement : son supplémentaire, sīn, ṣād, zāy"
         },
         {
-          "ar": "tafashshī",
+          "ar": "",
           "translit": "tafashshī",
           "fr": "la diffusion : l’air se propage dans la bouche"
         }
@@ -708,17 +708,17 @@
       ],
       "vocabulaire": [
         {
-          "ar": "istiṭāla",
+          "ar": "",
           "translit": "istiṭāla",
           "fr": "l’étendue, le ḍād «la longue»"
         },
         {
-          "ar": "inḥirāf",
+          "ar": "",
           "translit": "inḥirāf",
           "fr": "la déviation, le lām «l’inclinée»"
         },
         {
-          "ar": "takrīr",
+          "ar": "",
           "translit": "takrīr",
           "fr": "le roulement, le rāʾ, à contenir"
         }
@@ -734,7 +734,7 @@
           "note": "Les DEUX états du rebond : en LIAISON, la lettre à rebond « si elle est immobile » (sukūn السكون venu des règles) ; à l’ARRÊT, « ce sera PLUS MANIFESTE ENCORE » ; le mathn de la Jazariyya ajoute la consigne : « articule distinctement (wa-bayyinan) », clarifier, pas exagérer ; l’attribut est ACCIDENTEL, il n’existe que dans ces états, jamais sur la lettre voyellée ; le changement de source (Ibn ابن al-Jazarī, pas Ibn Barrī بري) est dit par le manuel, le chapitre emprunte au grand poème."
         },
         {
-          "cible": "immobiles, ouverts",
+          "cible": "Deuxièmement : la souplesse (layn)",
           "note": "La souplesse, retrouvée : « le wāw (وَاو) et le yāʾ (يَا) IMMOBILES, OUVERTS», sans vowel propre, après une voyelle a ; l’élève de sixième année reconnaît ici le madd (الْمَدِّ) līn (اللِّينِ) de la cinquième année (tajwid-5ep, leçon 22, la lettre de tendresse) : même réalité, vu côté ṣifāt (صفات) cette fois ; la boucle entre les deux livres est faite ; l’objective 3 : « la sincérité dans MON adoration et mes œuvres »."
         }
       ],
@@ -747,12 +747,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "qalqala",
+          "ar": "",
           "translit": "qalqala",
           "fr": "le rebond : à l’émission d’une quiescente, quṭbu jad"
         },
         {
-          "ar": "layn",
+          "ar": "",
           "translit": "layn",
           "fr": "la souplesse : wāw/yāʾ sākina après fatḥa"
         }
@@ -781,12 +781,12 @@
       ],
       "vocabulaire": [
         {
-          "ar": "ghunna",
+          "ar": "",
           "translit": "ghunna",
           "fr": "la nasalité : son doux de la cavité nasale"
         },
         {
-          "ar": "khayshūm",
+          "ar": "",
           "translit": "khayshūm",
           "fr": "la partie la plus haute du nez et ce qui est au-dessus des narines"
         }
@@ -815,7 +815,7 @@
       ],
       "vocabulaire": [
         {
-          "ar": "takrīr",
+          "ar": "",
           "translit": "takrīr",
           "fr": "le roulement du rāʾ, à contenir"
         }
@@ -839,8 +839,8 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-ḥurūf al-mu’jam",
-          "translit": "",
+          "ar": "",
+          "translit": "al-ḥurūf al-mu’jam",
           "fr": "les lettres de l’alphabet, les vingt-neuf lettres du tableau"
         }
       ],
@@ -851,11 +851,11 @@
       "resume": "Leçon 27 : le mathn complet d’al-Durar al-Lawāmiʿ, la pièce de clôture  : le poème intégral d’Ibn Barrī (بري), lu d’un trait, les makhārij (مخارج) (« Elles sont trois, avec dix et deux »), le gosier, la langue lettre par lettre, les lèvres et la cavité nasale ; avec le vers de la divergence : « tel qu’al-Farrāʾ l’a rapporté… La vérité est que le lām (لَام) s’étend du bord… » ; l’élève reconnaît les vers travaillés leçon par leçon.",
       "notes": [
         {
-          "cible": "Elles sont trois, avec dix et deux",
+          "cible": "Tajwīd (تَجْوِيد) , mathn al-Durar al-Lawāmiʿ d’Ibn Barrī , chapitre des points",
           "note": "La clôture en forme de boucle, comme dans le livre de cinquième année  : le poème ENTIER est donné à lire d’un trait ; l’élève retrouve chacun des vers qu’il a travaillés au fil des leçons, le qāf (قَاف) et le kāf (كَاف), le ḍād (ضَاد) du bord, les muhmala, les interdentaires, les asaliyya (سَلِيَّةِ), les labiales et la cavité nasale : l’année entière tient en quelques vers ; à mémoriser, comme l’école le demande."
         },
         {
-          "cible": "La vérité est que le lām",
+          "cible": "Tajwīd (تَجْوِيد) : le matn (مَتْن) al-Durar al-Lawāmiʿ (اللوامع) d’Ibn Barrī (بري) …",
           "note": "Le vers de la divergence, relu dans son ensemble : le poème rapporte d’abord al-Farrāʾ (« le lām لَام de son bout, et le rāʾ الراء, et le nūn نُون de même »), PUIS tranche, « La VÉRITÉ est que le lām s’étend du bord… le rāʾ est plus enfoncé… que le nūn » ; le poème lui-même enseigne la hiérarchie des avis, rapporter, puis choisir le prépondérant ; la leçon 8 n’avait rien ajouté au poème : elle l’avait expliqué."
         }
       ],
@@ -868,13 +868,13 @@
       ],
       "vocabulaire": [
         {
-          "ar": "al-Durar al-Lawāmiʿ",
-          "translit": "",
+          "ar": "تَجْوِيد",
+          "translit": "al-Durar al-Lawāmiʿ",
           "fr": "« les perles rayonnantes », le mathn d’Ibn Barrī sur les makhārij"
         },
         {
-          "ar": "al-Nujūm al-Ṭawāliʿ",
-          "translit": "",
+          "ar": "النجوم",
+          "translit": "al-Nujūm al-Ṭawāliʿ",
           "fr": "« les étoiles ascendantes », le commentaire d’al-Mārighnī"
         }
       ],
