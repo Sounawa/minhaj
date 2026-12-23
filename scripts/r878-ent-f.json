@@ -1,0 +1,151 @@
+{
+ "14262": {
+  "auteur": "IA-1, tour R878 (23/12/2026)",
+  "resume": "Cinq activités récapitulent la période : les demandes impossibles de Quraych et le miracle coranique, le siège et sa levée, les étapes du parcours d’appel appuyées de versets, la préservation (ʿiṣma عصمة) du Messager avec le rôle de Khadīja (خَدِيجَة) et d’Abū Ṭālib (أبو طالب), enfin le récit du Voyage nocturne appuyé sur la carte.",
+  "notes": [
+   {
+    "cible": "si Dieu, Puissant et Majestueux, avait su qu’il y avait en eux la sincérité de la demande",
+    "note": "Le texte d’al-Būṭī (البوطي) résout la question des demandes impossibles : la réticence divine ne tient pas au manque d’autres miracles, mais à la mécréance, à l’obstination et à la moquerie du demandeur ; la sincérité eût été exaucée. Les versets d’al-Isrāʾ (الإسراء) 90-93 servent d’appui demandé par l’exercice."
+   },
+   {
+    "cible": "l’un d’eux chargeait un chameau de vivres, puis le frappait en direction du défilé",
+    "note": "Le second texte, d’al-Ghazālī (الغزالي), colore le siège : chameaux de vivres lâchés vers le défilé (chiʿb شعب), trois années durant lesquelles le lien de la foi seul tint les cœurs, rage contenue des croyants contre les moqueurs des valeurs nobles. Les questions demandent lieu, durée, motif principal et mode de levée de l’injuste siège."
+   },
+   {
+    "cible": "la protection, la sollicitude et le secours ne viennent que de Dieu",
+    "note": "Les deux réalités dégagées par al-Būṭī (البوطي) cadrent la ʿiṣma (عصمة) : préservation de l’assassinat et de tout ce qui arrêterait l’appel, non absence de nuisance ni de tourment ; le secours ne vient que de Dieu. Le second texte fait de Khadīja (خَدِيجَة) la grâce d’un quart de siècle, partageant avec le Prophète les charges amères du jihād (الجهاد)."
+   },
+   {
+    "cible": "elle demeura avec lui un quart de siècle",
+    "note": "Khadīja (خَدِيجَة) mourut au mois de Ramaḍān (رَمَضَان) de la dixième année, âgée de soixante-cinq ans selon l’avis le plus célèbre, le Prophète étant alors dans sa cinquantième année : l’al-Raḥīq (الرحيق) al-makhtūm (المختوم) en fixe les données. La cinquième activité invite à rédiger, carte en main, un paragraphe sur les deux miracles du Voyage nocturne et de l’Ascension."
+   }
+  ],
+  "points": [
+   "Demandes impossibles : mécréance et moquerie du demandeur, sincérité eût été exaucée (al-Būṭī (البوطي)).",
+   "Siège rappelé : chiʿb (شعب), trois années, chameaux de vivres lâchés, levée par les cinq notables.",
+   "ʿIṣma (عصمة) précisée : préservation de ce qui arrêterait l’appel, non absence de nuisance.",
+   "Khadīja (خَدِيجَة) : quart de siècle de soutien, charges du jihād (الجهاد) partagées, mort en la dixième année."
+  ],
+  "vocabulaire": [
+   {"translit": "ʿiṣma", "ar": "عصمة", "fr": "préservation prophétique, sens précisé par al-Būṭī"},
+   {"translit": "jihād", "ar": "الجهاد", "fr": "combat, ici les charges amères partagées"},
+   {"translit": "chiʿb", "ar": "شعب", "fr": "défilé du boycott, lieu des vivres lâchés"}
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "14268": {
+  "auteur": "IA-1, tour R878 (23/12/2026)",
+  "resume": "Page de repère : vingt-trois notices biographiques, des aïeuls prophétiques aux acteurs de l’appel. Le commentaire explique le statut de cette consignation : connaître les figures citées dans les leçons, repérer les fils généalogiques et les surnoms, sans jamais inventer au-delà des notices données.",
+  "notes": [
+   {
+    "cible": "C’est Anas b. Mālik (مَالِك) b. al-Naḍr (النَّضْر), l’Anṣārite khazrajite najjārite",
+    "note": "Les notices s’ouvrent par Anas b. Mālik (مَالِك), le serviteur du Messager à Médine, puis remontent aux aïeuls : Kināna (كِنَانَة) treizième ascendant, Ismāʿīl (إِسْمَاعِيل) l’ami (khalīl خَلِيل) du Miséricordieux, Hāchim (هاشم) premier à offrir le tharīd (الثريد) à la Mekke, nom tiré du bris du pain en l’année de la disette."
+   },
+   {
+    "cible": "Abū (أَبُو) Bakr Muḥammad (مُحَمَّدٌ) b. Isḥāq (إِسْحَاقُ) b. Yasār (يسار), le Quraychite muṭṭalibite",
+    "note": "L’auteur de la Sīra (سِيرَة) reçoit sa notice : Ibn Isḥāq (إِسْحَاقُ), né en l’an 80 de l’Hégire, petit-fils du captif Yasār (يسار) de ʿAyn (عين) al-Tamr. La page suivante exploitera ses sources ; ici la notice fixe l’identité du transmetteur premier du livre étudié par l’élève, avec son origine et son époque."
+   },
+   {
+    "cible": "premier des califes bien guidés et l’un des dix Compagnons annoncés au Paradis",
+    "note": "Les notices des Compagnons serrent les définitions : Abū Bakr (أبو بكر) al-Ṣiddīq (الصِّدِّيق), associé de l’émigration ; ʿUthmān (عثمان) b. ʿAffān (عَفَّان), Dhū al-Nūrayn (النورين), mari de deux filles du Prophète ; ʿUmar (عمر) al-Fārūq (الفَارُوقُ), premier Commandeur des croyants, assassiné dans le miḥrāb (المحراب) par le majūsī (الْمَجُوسِيِّ) Abū Luʾluʾa."
+   },
+   {
+    "cible": "le maître des martyrs (sayyid al-chuhadāʾ الشهداء), le lion de Dieu et le lion de Son Messager",
+    "note": "Les opposants reçoivent aussi leur notice : Abū Lahab (أبو لهب), au visage illuminé de rougeur, visé par al-Masad (المسد) ; Abū Jahl, renommé d’Abū al-Ḥakam (حكم) en père de l’ignorance par le Prophète lui-même. Les martyrs closent la série : Ḥamza (حمزة) tombé à Uḥud (أحد), et le Najāchī (النجاشي) honoré de la prière funéraire en son absence (ṣalāt صَلَاة al-ghāʾib الغائب)."
+   }
+  ],
+  "points": [
+   "Deux niveaux de notices : les aïeuls (Kināna (كِنَانَة), Hāchim (هاشم), Ismāʿīl (إِسْمَاعِيل)) et les acteurs de l’appel.",
+   "Transmetteur premier : Ibn Isḥāq (إِسْحَاقُ), auteur de la Sīra (سِيرَة) abrégée par Ibn Hichām.",
+   "Califes bien guidés définis : Abū Bakr (أبو بكر) al-Ṣiddīq (الصِّدِّيق), ʿUmar (عمر) al-Fārūq (الفَارُوقُ), ʿUthmān (عثمان) Dhū al-Nūrayn (النورين).",
+   "Opposants et martyrs : Abū Lahab (أبو لهب), Abū Jahl (أبو جهل), Ḥamza (حمزة) à Uḥud (أحد), Zayd à Mutā (متى)."
+  ],
+  "vocabulaire": [
+   {"translit": "ḥabr", "ar": "حبر", "fr": "docteur de la communauté, titre d’Ibn ʿAbbās"},
+   {"translit": "tharīd", "ar": "الثريد", "fr": "soupe de pain émietté offerte par Hāchim"},
+   {"translit": "majūsī", "ar": "الْمَجُوسِيِّ", "fr": "mazdéen, adorateur du feu, ici l’assassin de ʿUmar"},
+   {"translit": "miḥrāb", "ar": "المحراب", "fr": "niche de prière, lieu de l’assassinat"},
+   {"translit": "mawlā", "ar": "مَوْلَى", "fr": "client, affranchi, ici Ibn Isḥāq et Zayd"},
+   {"translit": "mawālī", "ar": "الموالي", "fr": "les clients, catégorie dont Zayd fut le premier converti"},
+   {"translit": "ṣalāt", "ar": "صَلَاة", "fr": "prière, ici funéraire et en l’absence"},
+   {"translit": "al-chuhadāʾ", "ar": "الشهداء", "fr": "les martyrs, dont Ḥamza le maître"}
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "14270": {
+  "auteur": "IA-1, tour R878 (23/12/2026)",
+  "resume": "Page de bibliographie : du muṣḥaf (مُصْحَف) selon la lecture de Warch (وَرْشٍ) aux recueils de ḥadīth (حَدِيث), à l’exégèse, à la sīra (سِيرَة) et à ses commentaires. Le commentaire guide la lecture des références : auteurs, éditions critiques, maisons de publication, et le rôle de chaque genre dans le livre.",
+  "notes": [
+   {
+    "cible": "Le noble Coran selon la lecture de Warch (وَرْشٍ) d’après Nāfiʿ (نافع)",
+    "note": "La liste s’ouvre par le muṣḥaf (مُصْحَف) muḥammadien, lecture de Warch (وَرْشٍ) d’après Nāfiʿ (نافع), publié par la fondation Muḥammad VI (محمد). Suit le socle du ḥadīth (حَدِيث) : Sunan (السنن الكبرى) d’Ibn Māja, Ṣaḥīḥ (صحيح) d’al-Bukhārī (الْبُخَارِيّ) et de Muslim, Sunan d’Abū Dāwūd (دَاوُدُ) et d’al-Tirmidhī (التِّرْمِذِيّ), avec éditions critiques nommées."
+   },
+   {
+    "cible": "al-Sīra (السيرة) al-nabawiyya [« La Sīra (سِيرَة) prophétique »], de Ibn Hichām",
+    "note": "Le noyau de la sīra (سِيرَة) est donné par éditions : al-Sīra (السيرة) al-nabawiyya d’Ibn Hichām annotée par Tadmurī (التدمري), le al-Rawḍ (الروض) al-unuf (الأنف) d’al-Suhaylī (السهيلي), la Sīrat Ibn Isḥāq (إِسْحَاقُ), le Tahdhīb (تهذيب) d’Hārūn (هارون). Les outils modernes suivent : Nūr (نور) al-yaqīn (اليقين) d’al-Khuḍarī (الخضري), al-Raḥīq (الرحيق) al-makhtūm (المختوم)."
+   },
+   {
+    "cible": "al-Chifāʾ (الشَّفَاء) bi-taʿrīf (بتعريف) ḥuqūq (حقوق) al-muṣṭafā (مصطفى)",
+    "note": "Parmi les références de mérite et d’argumentation : al-Chifāʾ (الشَّفَاء) bi-taʿrīf (بتعريف) ḥuqūq (حقوق) al-muṣṭafā (مصطفى) du cadi ʿIyāḍ (عياض), cité tout au long du livre, et l’al-ʿAqīda (العقيدة) al-burhāniyya (البرهانية) al-achʿariyya (الأشعري) d’al-Salāljī (السلالجي) al-Fāsī (الْفَاسِيّ). La présence de ces titres explique les citations d’exploitation des leçons."
+   },
+   {
+    "cible": "Fiqh (فِقْه) al-sīra al-nabawiyya [« La Compréhension de la sīra (سِيرَة) prophétique »], de Muḥammad (مُحَمَّدٌ) Saʿīd (سَعِيد) Ramaḍān (رَمَضَان) al-Būṭī (البوطي)",
+    "note": "Les deux Fiqh al-sīra (السيرة), de Muḥammad al-Ghazālī (الغزالي) et de Muḥammad Saʿīd (سَعِيد) Ramaḍān (رَمَضَان) al-Būṭī (البوطي), fournissent les textes médités depuis la leçon 1 jusqu’aux activités ; l’atlas de Chawqī (شوقي) Abū Khalīl (خَلِيل) et celui d’al-Maghlūth (المغلوث) répondent aux cartes non reproduites. La page fait foi pour toute vérification de référence."
+   }
+  ],
+  "points": [
+   "Trois familles de sources : muṣḥaf (مُصْحَف), recueils de ḥadīth (حَدِيث), ouvrages de Sīra (سِيرَة) et leurs commentaires.",
+   "Éditions critiques nommées : éditeurs savants et maisons de publication datées jusqu’à 2009.",
+   "Fiqh al-sīra (السيرة) : deux auteurs modernes, al-Ghazālī (الغزالي) et al-Būṭī (البوطي), sources des méditations du livre.",
+   "Atlas cités : Chawqī (شوقي) Abū Khalīl (خَلِيل) et al-Maghlūth (المغلوث), pour les cartes non restituées.",
+   "Usage pédagogique : la page sert de vérification de référence, non de lecture continue."
+  ],
+  "vocabulaire": [
+   {"translit": "muṣḥaf", "ar": "مُصْحَف", "fr": "copie du noble Coran"},
+   {"translit": "ḥuffāẓ", "ar": "الحفاظ", "fr": "mémorisateurs, titre d’al-Bukhārī dans la liste"},
+   {"translit": "ḥuqūq", "ar": "حقوق", "fr": "droits, ceux de l’Élu reconnus par al-Chifāʾ"},
+   {"translit": "bi-taʿrīf", "ar": "بتعريف", "fr": "par la reconnaissance, du titre al-Chifāʾ"},
+   {"translit": "durūs", "ar": "الدُّرُوس", "fr": "leçons, du titre de l’ouvrage d’al-Sibāʿī"},
+   {"translit": "wa-ʿibar", "ar": "وعبر", "fr": "et enseignements, complément de durūs"},
+   {"translit": "Tafsīr", "ar": "تَفْسِير", "fr": "exégèse du Coran, genre d’Ibn Kathīr"}
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "15720": {
+  "auteur": "IA-1, tour R878 (23/12/2026)",
+  "resume": "Leçon jumelle du miracle : le récit du Voyage nocturne (isrāʾ الإسراء) et de l’Ascension (miʿrāj المعراج) revient avec ses significations, du transport nocturne à la Mosquée très lointaine jusqu’à la prescription des cinq prières. L’évaluation interroge la pureté reconnue au Prophète sur le chemin (masrā الْمَسْرَى) nocturne.",
+  "notes": [
+   {
+    "cible": "le Prophète, que Dieu prie sur lui et le salue, reçut al-Burāq (البُراق), monture supérieure à l’âne et inférieure au mulet",
+    "note": "Le récit repris par al-Būṭī (البوطي) déroule les étapes : divergences sur la date, monture al-Burāq (البُراق), deux rakʿa (رَكْعَةً) à la Mosquée très lointaine, choix du lait signant la fiṭra (الْفِطْرِ), cieux traversés jusqu’au lotus de la limite (al-muntahā مُنْتَهَى), cinq prières prescrites. Le commentaire note la reformulation des toponymes par rapport à la leçon 24."
+   },
+   {
+    "cible": "Il ne cessa d’aller et de venir entre Mūsā (مُوسَى) et Dieu, Puissant et Majestueux, jusqu’à ce que les prières fussent ramenées à cinq",
+    "note": "La scène des allègements revient avec ses détails : cinquante prières, conseil de Mūsā (مُوسَى), consultation de Jibrīl (جبريل), réduction de dix en dix jusqu’à cinq, pudeur finale du Prophète. La formule du lafẓ (لفظ) d’al-Bukhārī (الْبُخَارِيّ) signale les variantes de transmission du récit dans certaines voies."
+   },
+   {
+    "cible": "Il purifia son cœur, sa langue et ses membres",
+    "note": "L’évaluation cite le cadi Abū al-Faḍl (فضل) sur la pureté de l’ensemble de la personne : cœur, langue et vue préservés sur le masrā (الْمَسْرَى) nocturne, à l’appui d’al-Najm (النجم) 10. Les questions demandent d’appuyer chaque manifestation de cette purification par des versets de la sourate al-Najm, et d’en déduire le rang auprès de Dieu."
+   },
+   {
+    "cible": "S’il l’a dit, il a dit vrai",
+    "note": "Le tri des croyants et l’attestation d’Abū Bakr (أبو بكر) reviennent : attester pour la nouvelle du ciel, mériter al-Ṣiddīq (الصِّدِّيق). Le récit d’al-Ḥākim (الحاكم) est déclaré d’isnād (إِسْنَاد) authentique par al-Dhahabī (الذهبي) ; les épithètes al-Ṣāḥib (صاحب) et al-Atqā (اتقى) complètent le portrait du Compagnon fidèle."
+   }
+  ],
+  "points": [
+   "Isrāʾ (الإسراء) : de la Mosquée sacrée à la Mosquée très lointaine, deux rakʿa (رَكْعَةً) comme imām (إِمَام).",
+   "Miʿrāj (المعراج) : de ciel en ciel jusqu’au lotus de la limite (al-muntahā مُنْتَهَى) et la révélation.",
+   "Cinq prières après les allègements négociés avec Mūsā (مُوسَى), la pudeur closant le dialogue.",
+   "Pureté du chemin : cœur, langue, vue préservés (al-Najm (النجم) 10), selon le commentaire du cadi ʿIyāḍ (عياض).",
+   "Leçon jumelle de la leçon 24 : même récit, traductions et gloses reformulées."
+  ],
+  "vocabulaire": [
+   {"translit": "lafẓ", "ar": "لفظ", "fr": "formule textuelle, texte d’al-Bukhārī dans certaines voies"},
+   {"translit": "masrā", "ar": "الْمَسْرَى", "fr": "chemin nocturne, lieu de la préservation"},
+   {"translit": "miṣʿad", "ar": "المِصْعَدُ", "fr": "escalier, échelle, sens premier de miʿrāj"},
+   {"translit": "al-maʾwā", "ar": "مأوى", "fr": "le refuge, Jardin du refuge près du lote-tree"},
+   {"translit": "ṣalāt", "ar": "صَلَاة", "fr": "prière, prescrite au cours de l’Ascension"}
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ }
+}

@@ -1,0 +1,1740 @@
+{
+ "13986": {
+  "auteur": "IA-1, tour R878 (23/12/2026)",
+  "resume": "Leçon d’ouverture : la sīra (سِيرَة) prophétique se définit comme l’étude intégrale de la vie du Prophète Muḥammad (مُحَمَّدٌ), que Dieu prie sur lui et le salue ; ses sources sont le Coran, les livres du hadith (حَدِيث) et les rapporteurs de la communauté. Sa finalité dépasse l’histoire : voir l’islam incarné et en tirer le modèle à suivre, jusqu’aux maqāṣid (مقاصد) énumérés en fin de leçon.",
+  "notes": [
+   {
+    "cible": "cet amour de sa personne est un corollaire de la bonne connaissance que l’on a de lui",
+    "note": "L’introduction relie trois idées : la foi au Messager, l’amour qu’elle exige et la connaissance de sa vie. Aimer le Prophète Muḥammad (مُحَمَّدٌ) plus que soi, sa famille et ses enfants suppose de le connaître, et cette connaissance ne s’achève que par l’étude de la sīra (سِيرَة). La leçon installe d’emblée sa motivation : on n’étudie pas une chronique, on nourrit un amour qui commande l’obéissance."
+   },
+   {
+    "cible": "le Livre de Dieu, qu’Il soit exalté, premier fondement dans la connaissance des traits généraux de la vie du Prophète",
+    "note": "Les sources énumérées dessinent une hiérarchie : le Coran d’abord, qui donne les traits généraux ; puis les livres du hadith (حَدِيث), du Muwaṭṭaʾ (المُوَطَّأ) de Mālik (مَالِك) au Musnad (المسند الصحيح) d’Aḥmad (أَحْمَد) ; enfin les rapporteurs, Compagnons puis Successeurs. Le texte d’Ibn Khallikān (خلكان) rappelle aussi la chaîne livresque : Ibn Isḥāq (إِسْحَاقُ) recueille, Ibn Hichām épure et abrège."
+   },
+   {
+    "cible": "que le musulman se représente la réalité islamique dans son ensemble, incarnée dans sa vie",
+    "note": "Le second texte tranche : le fiqh de la sīra (سِيرَة) n’est pas une discipline historique, et l’exemple d’un calife ou d’une époque révolue ne vaut pas comparaison. Son but, chez al-Būṭī (البوطي), est que le croyant voie l’islam incarné, réalité vécue et modèle suprême. D’où le terme même de fiqh : une compréhension qui oriente la conduite, non une curiosité rétrospective."
+   },
+   {
+    "cible": "Le dessein de la sīra (سِيرَة) prophétique et sa finalité suprême sont d’exposer la manière dont s’applique la loi de Dieu sur terre",
+    "note": "L’analyse fixe le dessein suprême : montrer comment la loi de Dieu s’applique sur terre, en réponse à l’ordre d’obéir au Prophète et de s’écarter de ses interdictions. Les versets d’al-Aḥzāb (الْأَحْزَابُ) 21 et d’al-Ḥachr (الحشر) 7 l’appuient ; suit la liste des objectifs : accroître la foi et l’amour, prendre exemple, connaître sa conduite, s’attacher à sa Sunna (سُنَّة) et la diffuser."
+   },
+   {
+    "cible": "Le soutenir, le secourir et le protéger, vivant et mort",
+    "note": "L’exploitation déploie le conseil sincère (naṣīḥa النصيحة) selon le cadi ʿIyāḍ (عياض) : secourir le Prophète vivant et mort, vivifier sa Sunna par la quête, la défense et la diffusion, s’orner de ses nobles caractères, aimer sa maison et ses Compagnons, et patienter en tout cela. Le commentaire invite à lire cette liste comme le programme même de l’étude de la sīra (سِيرَة)."
+   }
+  ],
+  "points": [
+   "Sīra (سِيرَة) : étude de toute la vie du Prophète, de sa naissance à sa mort, récits et qualités compris.",
+   "Trois sources : le Coran, les livres du hadith, les rapporteurs de la sīra (سِيرَة) parmi les Compagnons.",
+   "La finalité n’est pas historique : voir l’islam incarné et en tirer le modèle à suivre.",
+   "Maqāṣid (مقاصد) de l’étude : foi, amour, exemple, conduite, attachement à la Sunna (سُنَّة).",
+   "Naṣīḥa (النصيحة) envers le Messager selon ʿIyāḍ (عياض) : soutenir, vivifier la Sunna, imiter ses caractères."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "sīra",
+    "ar": "سِيرَة",
+    "fr": "manière et état ; l’étude de la vie du Prophète"
+   },
+   {
+    "translit": "fiqh",
+    "ar": "فِقْه",
+    "fr": "compréhension approfondie, ici le sens de la sīra"
+   },
+   {
+    "translit": "maghāzī",
+    "ar": "المغازي",
+    "fr": "récits d’expéditions, genre littéraire source de la sīra"
+   },
+   {
+    "translit": "maqāṣid",
+    "ar": "مقاصد",
+    "fr": "finalités, objectifs de l’étude"
+   },
+   {
+    "translit": "tābiʿūn",
+    "ar": "التابعون",
+    "fr": "les Successeurs, génération après les Compagnons"
+   },
+   {
+    "translit": "naṣīḥa",
+    "ar": "النصيحة",
+    "fr": "conseil sincère envers le Messager"
+   }
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "14014": {
+  "auteur": "IA-1, tour R878 (23/12/2026)",
+  "resume": "La leçon décrit la péninsule arabique avant la mission : un désert protégé par ses sables et ses mers, des tribus indépendantes, des valeurs mêlées héritées de la ḥanīfiyya (الحنيفية) et déviées par l’associationnisme. Elle dégage enfin la sagesse du choix divin de ce pays pour la dernière révélation : position centrale, Mekke carrefour, présence de la Kaʿba (كعب), fiṭra (الْفِطْرِ) conservée.",
+  "notes": [
+   {
+    "cible": "tous ces facteurs détournèrent d’elle les appétits des grandes puissances qui l’entouraient",
+    "note": "Texte et analyse s’accordent : la péninsule, cernée de déserts, bordée de mers, pauvre en eau, découragea les empires des Perses et des Byzantins (Rūm الروم). Cette forteresse naturelle expliqua l’indépendance des Arabes (ʿarab عرب), vécue en tribus dispersées ; la carte des États voisins, demandée en activité, sert de support à ce constat géographique."
+   },
+   {
+    "cible": "L’islam a confirmé ces valeurs louables, car elles relèvent des vestiges de la ḥanīfiyya abrahamique",
+    "note": "Les valeurs de la Jāhiliyya (الجاهلية) se partageaient en louables et blâmables : l’islam confirma les premières comme vestiges de la ḥanīfiyya (الحنيفية) en harmonie avec la fiṭra (الْفِطْرِ), nature primordiale sur laquelle Dieu créa les hommes ; il abrogea les secondes par la rectification de la croyance et des mœurs."
+   },
+   {
+    "cible": "la situation de la Mekke, qui fut avant l’islam un centre de rayonnement religieux et économique",
+    "note": "Parmi les sagesses du choix divin : la position de carrefour entre les trois continents connus du monde ancien, le rayonnement de la Mekke par les saisons du ḥajj (حَجٌّ) et de la ʿumra (عمر), la présence de la Kaʿba (كعب), première maison d’adoration, et les vestiges de la religion d’Abraham. L’unité de la source se signale ainsi à l’unité du lieu."
+   },
+   {
+    "cible": "J’ai été envoyé pour parfaire le beau caractère",
+    "note": "La rubrique « je prends modèle » retient la générosité, la fierté et la hauteur d’âme comme les plus nobles traits arabes confirmés par l’islam, à l’appui du ḥadīth (حَدِيث) du Muwaṭṭaʾ (المُوَطَّأ) : « J’ai été envoyé pour parfaire le beau caractère ». L’évaluation demande de dégager les raisons décisives qui rendirent le pays des Arabes apte à la mission finale."
+   }
+  ],
+  "points": [
+   "Péninsule forteresse : déserts, mers et pénurie d’eau écartèrent les empires et gardèrent l’indépendance.",
+   "Valeurs de la Jāhiliyya (الجاهلية) : louables confirmées, vestiges de la ḥanīfiyya (الحنيفية) ; blâmables abrogées.",
+   "Sagesses du choix : carrefour des continents, Mekke pôle du ḥajj (حَجٌّ), Kaʿba (كعب) et fiṭra (الْفِطْرِ) conservée.",
+   "« J’ai été envoyé pour parfaire le beau caractère » : l’islam couronne les vertus arabes authentiques."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ḥanīfiyya",
+    "ar": "الحنيفية",
+    "fr": "la religion d’Abraham, qui s’incline hors de toute religion vaine vers la vérité"
+   },
+   {
+    "translit": "fiṭra",
+    "ar": "الْفِطْرِ",
+    "fr": "nature primordiale sur laquelle Dieu a créé les hommes"
+   },
+   {
+    "translit": "ḥajj",
+    "ar": "حَجٌّ",
+    "fr": "pèlerinage, saison de rassemblement à la Mekke"
+   },
+   {
+    "translit": "ʿarab",
+    "ar": "عرب",
+    "fr": "les Arabes, nation d’origine sémitique au berceau péninsulaire"
+   },
+   {
+    "translit": "ḥanaf",
+    "ar": "الحنف",
+    "fr": "l’inclinaison, d’où le nom de la ḥanīfiyya"
+   },
+   {
+    "translit": "Rūm",
+    "ar": "الروم",
+    "fr": "les Byzantins, empire voisin du nord"
+   }
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "14177": {
+  "auteur": "IA-1, tour R878 (23/12/2026)",
+  "resume": "Élection et naissance : le ḥadīth (حَدِيث) de Wāthila (واثِلَةَ) déroule une sélection d’élus en élus, d’Ismāʿīl (إِسْمَاعِيل) à Kināna (كِنَانَة), Quraych et Banū Hāchim (هاشم) ; la naissance en l’année de l’Éléphant s’accompagne d’irhāṣāt (الإرهاصات), de la lumière de la mère à la bénédiction de Ḥalīma (الحليم). Lignée et prémices attestent ensemble la véracité de la prophétie.",
+  "notes": [
+   {
+    "cible": "Dieu a élu Kināna (كِنَانَة) parmi la descendance d’Ismāʿīl (إِسْمَاعِيل)",
+    "note": "Le Ṣaḥīḥ (صحيح) de Muslim rapporte la sélection descendante : Ismāʿīl (إِسْمَاعِيل), Kināna (كِنَانَة), Quraych, les Banū Hāchim (هاشم), puis l’Élu lui-même. L’analyse la prolonge par le récit d’al-ʿAbbās (عباس) : créé parmi les meilleurs, placé dans la meilleure tribu et la meilleure maison. La noblesse devient preuve de la prophétie, non titre mondain."
+   },
+   {
+    "cible": "la campagne (bādiya الْبَادِيَةِ) des Banū Saʿd traversait alors une année de sécheresse",
+    "note": "La date est fixée : un lundi, douze nuits écoulées de rabīʿ (رَبِيع) al-awwal (الأول), l’année de l’Éléphant. Le récit de la sécheresse qui frappait la bādiya (الْبَادِيَةِ) des Banū Saʿd transforme la venue de l’enfant chez Ḥalīma (الحليم) en bénédiction visible : demeures reverdies, brebis repues, mamelles pleines."
+   },
+   {
+    "cible": "Parmi les prémices (irhāṣāt الإرهاصات) survenues lors de sa naissance",
+    "note": "Les irhāṣāt (الإرهاصات) rassemblées vont de la lumière d’Āmina (الأمن) éclairant les châteaux du Chām aux arcades de l’īwān (إيوان) de Khosroès effondrées, du feu des mages éteint au lac Sāwa (ساوى) tari ; la maison s’emplut de lumière à la naissance même. Chaque récit est donné avec son rapporteur : al-Ḥākim (الحاكم), Abū Nuʿaym (نعيم), al-Bayhaqī (الْبَيْهَقِيّ)."
+   },
+   {
+    "cible": "lui choisit un nom qui n’était pas connu des Arabes",
+    "note": "ʿAbd al-Muṭṭalib (الْمُطَّلِب) entra dans la Kaʿba (كعب), invoqua Dieu et Le loua, puis choisit pour l’enfant un nom inconnu des Arabes : Muḥammad (مُحَمَّدٌ). Le détail compte : l’élection se lit jusque dans le nom, que la leçon tient pour un signe de la grandeur annoncée, avec la joie du grand-père et la louange rendue dans la Maison."
+   }
+  ],
+  "points": [
+   "Élection en cascade : Ismāʿīl (إِسْمَاعِيل), Kināna (كِنَانَة), Quraych, Banū Hāchim (هاشم), puis l’Élu.",
+   "Naissance : lundi, rabīʿ (رَبِيع) al-awwal (الأول), année de l’Éléphant ; nourrice Ḥalīma al-Saʿdiyya (السعدية).",
+   "Irhāṣāt (الإرهاصات) : lumière de Āmina (الأمن), maison emplie, palais ébranlé, feu éteint, lac tari.",
+   "La noblesse de la lignée, argument du cadi ʿIyāḍ (عياض), vaut preuve de la prophétie."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "iṣṭafā",
+    "ar": "اصطفى",
+    "fr": "il a élu, choisi et distingué"
+   },
+   {
+    "translit": "irhāṣāt",
+    "ar": "الإرهاصات",
+    "fr": "prémices annonciatrices de la prophétie"
+   },
+   {
+    "translit": "khibāʾ",
+    "ar": "الخباء",
+    "fr": "tente en poils de chameau, en crin ou en laine"
+   },
+   {
+    "translit": "bādiya",
+    "ar": "الْبَادِيَةِ",
+    "fr": "campagne, demeure nomade des Bédouins"
+   },
+   {
+    "translit": "īwān",
+    "ar": "إيوان",
+    "fr": "arcade du palais de Khosroès"
+   },
+   {
+    "translit": "rabīʿ",
+    "ar": "رَبِيع",
+    "fr": "mois du printemps, ici rabīʿ al-awwal"
+   }
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "14180": {
+  "auteur": "IA-1, tour R878 (23/12/2026)",
+  "resume": "Deux événements préparent l’enfant à son destin : Gabriel ouvre sa poitrine et purifie son cœur, puis l’orphelinat le forme à la patience et à la miséricorde. La leçon suit la chaîne des protecteurs, d’Āmina (الأمن) à Abū Ṭālib (أبو طالب), et déduit les valeurs à incarner : soin de soi, tendresse envers les faibles, respect de l’environnement.",
+  "notes": [
+   {
+    "cible": "lui ouvrit la poitrine, en extirpa le cœur, et du cœur extirpa une sanguine",
+    "note": "Le récit d’Anas b. Mālik (مَالِك) détaille l’acte angélique : cœur extrait, sanguine (ʿalaqa علق) retirée comme part de Satan, lavage dans l’eau de Zamzam, réunion (laʿamahu لعمه) et remise en place ; la trace de la couture resta visible. L’analyse y lit une ouverture sensible et spirituelle à la fois, appuyée sur la sourate al-Charḥ (الشرح)."
+   },
+   {
+    "cible": "Notre devoir à nous, musulmans, envers cet événement et les autres miracles établis",
+    "note": "Le devoir posé est celui de la soumission au récit authentique : croire l’événement tel que transmis, signe de sincérité de la foi. La leçon écarte d’emblée la rationalisation : ce qui n’a rien de coutumier chez les hommes est réel pour l’Élu, que Dieu prie sur lui et le salue, préparé ainsi à une immense affaire."
+   },
+   {
+    "cible": "il goûta ainsi l’amertume de l’orphelinat et la privation de la tendresse et de la sollicitude parentelles",
+    "note": "La chronologie des tutelles est précise : le père mort avant la naissance, Āmina (الأمن) perdue à al-Abwāʾ vers six ans, ʿAbd al-Muṭṭalib (الْمُطَّلِب) jusqu’à huit ans, puis Abū Ṭālib (أبو طالب). L’orphelinat devient éducation : patience, endurance des douleurs, confiance en soi, miséricorde, solidarité, entraide et pardon."
+   },
+   {
+    "cible": "quand venait l’heure du repas, les enfants accouraient et happaient",
+    "note": "Umm Ayman fournit le portrait du caractère : seul à se contenter de ce que Dieu lui faciliterait quand les enfants accouraient et happaient les mets. Le commentaire relie ce contentement à la rubrique « je prends modèle », qui décline la miséricorde envers soi-même, autrui et l’environnement, du soin du corps au boisement."
+   }
+  ],
+  "points": [
+   "Ouverture de poitrine : purification du cœur par Gabriel, avec l’eau de Zamzam, trace de couture conservée.",
+   "Une seule réalité à deux dimensions : ouverture sensible et purification spirituelle (al-Charḥ (الشرح), 1).",
+   "Orphelinat : Āmina (الأمن), ʿAbd al-Muṭṭalib (الْمُطَّلِب), Abū Ṭālib (أبو طالب), une chaîne de tutelles formatrices.",
+   "Valeurs déduites : patience, confiance, miséricorde envers les faibles, soin de l’environnement."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ʿalaqa",
+    "ar": "علق",
+    "fr": "sanguine, fragment épais du sang qui s’attache à autre chose"
+   },
+   {
+    "translit": "laʿamahu",
+    "ar": "لعمه",
+    "fr": "il le réunit, pansa et banda la plaie"
+   },
+   {
+    "translit": "ẓiʾr",
+    "ar": "الظِّئْرُ",
+    "fr": "nourrice qui entoure de tendresse l’enfant d’autrui"
+   },
+   {
+    "translit": "isrāʾ",
+    "ar": "الإسراء",
+    "fr": "voyage nocturne, contexte du récit rapporté par Muslim"
+   },
+   {
+    "translit": "irhāṣāt",
+    "ar": "الإرهاصات",
+    "fr": "prémices de l’enfance annonçant un immense destin"
+   }
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "14182": {
+  "auteur": "IA-1, tour R878 (23/12/2026)",
+  "resume": "Le pacte conclu à la Mekke avant la mission, en la demeure de ʿAbd Allāh (اللَّه) b. Jud’ān al-Taymī (التيمي), répondit au tort fait au marchand de Zabīd (زَبِيدٍ) : soutenir l’opprimé jusqu’à restitution de son droit. Le Prophète y prit part et, après la mission, en déclara la fierté ; la leçon en tire les valeurs de justice, d’entraide et de soutien de l’opprimé.",
+  "notes": [
+   {
+    "cible": "ne point trouver à la Mekke d’opprimé, parmi ses habitants ou parmi tout autre homme",
+    "note": "La clause centrale du pacte : se lever avec tout opprimé, contre qui l’aurait lésé, jusqu’à restitution du droit, ce que la glose rend par qāmū (قاموا) maʿahu (معه), le soutien effectif. Les clans participants, des Banū Hāchim (هاشم) aux Banū Taym, se réunirent en considération de l’âge et de la noblesse de ʿAbd Allāh (اللَّه) b. Jud’ān."
+   },
+   {
+    "cible": "une alliance que je ne voudrais pas échanger contre les chamelles au poil roux",
+    "note": "La parole dite après la mission mesure la valeur de l’alliance : ne l’échanger contre aucun bien, et y répondre si l’on y était convié en islam. La glose explique ḥumr (الْحُمُرِ) al-naʿam (النعم), le bien le plus précieux des Arabes. L’esprit du pacte s’opposait à la ḥamiyya (الْحَمِيَّةَ) de la jāhiliyya (جَاهِلِيَّة), fanatisme tribal attisé par la ʿaṣabiyya (عصبية)."
+   },
+   {
+    "cible": "al-ʿĀṣ (العاص) b. Wāʿil al-Sahmī (السهمي) l’acheta et lui retint son dû",
+    "note": "La cause rapportée : un marchand de Zabīd (زَبِيدٍ) lésé par al-ʿĀṣ (العاص) b. Wāʿil al-Sahmī (السهمي), ses appels aux clans alliés restés sourds, son cri du mont Abū Qubays (أبو قبيس), puis l’action d’al-Zubayr (الزبير) b. ʿAbd al-Muṭṭalib (الْمُطَّلِب) : le droit arraché et rendu, l’alliance conclue au mois de dhū (ذو) al-qaʿda (القعدة)."
+   },
+   {
+    "cible": "Soutiens ton frère, qu’il soit injuste ou lésé",
+    "note": "L’analyse islamise les valeurs du pacte : le verset des dépôts et de l’équité, le verset de la justice fût-ce contre soi-même et les proches, puis le ḥadīth (حَدِيث) rapporté par al-Bukhārī (الْبُخَارِيّ) sur le soutien du frère injuste : le retenir de l’injustice, et c’est là le soutien. Les coquilles de versets du manuel sont consignées dans la traduction."
+   }
+  ],
+  "points": [
+   "Clause fondatrice : se lever avec l’opprimé (qāmū (قاموا) maʿahu (معه)) jusqu’à restitution du droit.",
+   "Cause déclenchante : le Zabīdī (الزَّبِيدِيِّ) lésé par al-ʿĀṣ (العاص) b. Wāʿil ; cri du mont Abū Qubays (أبو قبيس).",
+   "Valeur proverbiale : les chamelles rousses (ḥumr (الْحُمُرِ) al-naʿam (النعم)), prix auquel le Prophète refuse d’échanger l’alliance.",
+   "Islamisation : justice fût-ce contre soi (al-Nisāʾ (النساء)) et soutien du frère injuste par retenue.",
+   "Opposé du pacte : la ḥamiyya (الْحَمِيَّةَ) tribale de la jāhiliyya (جَاهِلِيَّة)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ḥilf",
+    "ar": "حلف",
+    "fr": "pacte conclu entre des gens"
+   },
+   {
+    "translit": "al-fuḍūl",
+    "ar": "الفضول",
+    "fr": "les vertueux, d’après le nom d’al-Faḍl porté par trois pactistes"
+   },
+   {
+    "translit": "ḥamiyya",
+    "ar": "الْحَمِيَّةَ",
+    "fr": "ardeur, fanatisme tribal de la jāhiliyya"
+   },
+   {
+    "translit": "ʿaṣabiyya",
+    "ar": "عصبية",
+    "fr": "fanatisme de clan"
+   },
+   {
+    "translit": "ḥumr",
+    "ar": "الْحُمُرِ",
+    "fr": "les rousses, des chamelles, bien le plus précieux des Arabes"
+   },
+   {
+    "translit": "al-naʿam",
+    "ar": "النعم",
+    "fr": "les chamelles"
+   },
+   {
+    "translit": "qāmū",
+    "ar": "قاموا",
+    "fr": "ils se levèrent, soutinrent l’opprimé"
+   },
+   {
+    "translit": "maʿahu",
+    "ar": "معه",
+    "fr": "avec lui, contre qui l’aurait lésé"
+   }
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "14186": {
+  "auteur": "IA-1, tour R878 (23/12/2026)",
+  "resume": "Trois activités consolident les leçons 1 à 5 : définir la sīra (سِيرَة) et son profit à partir du texte d’al-Mubārakfūrī (المباركفوري), lire les fonctions prophétiques dans al-Aḥzāb (الْأَحْزَابُ) 45-48 face à la carte des grands États, et méditer l’ouverture de la poitrine comme sauvegarde divine de l’enfance du Prophète.",
+  "notes": [
+   {
+    "cible": "ce sont ses paroles, ses actes et ses nobles caractères",
+    "note": "La première activité fixe une définition condensée : la Sīra (سِيرَة) du Prophète, ce sont ses paroles, ses actes et ses nobles caractères, précédée du verset d’Āl ʿImrān (عمران) 31 qui fait du suivi la voie de l’amour divin. Les questions demandent définition, importance et effet dans la vie du croyant et de la croyante."
+   },
+   {
+    "cible": "appelant (les gens) à Dieu, par Sa permission, et comme une lampe éclairante",
+    "note": "Le texte coranique d’al-Aḥzāb (الْأَحْزَابُ) 45-48 présente les fonctions du Prophète : témoin, annonciateur, avertisseur, appelant, puis lampe éclairante et annonciateur de la grande grâce. La carte, non reproduite dans le manuel, soutenait la question sur les grands États entourant la péninsule ; l’exercice relie géographie et finalités de la mission."
+   },
+   {
+    "cible": "les récits de l’ouverture de la poitrine (chaqq al-ṣadr صدر) désignent-ils ces sauvegardes",
+    "note": "La troisième activité donne la lecture d’al-Ghazālī (الغزالي) : les récits de l’ouverture de poitrine (chaqq al-ṣadr صدر) désigneraient les sauvegardes par lesquelles la sollicitude (al-ʿināya العناية) divine tint l’enfant, dès son enfance, loin des glissements de la nature humaine et des attraits de la vie terrestre."
+   }
+  ],
+  "points": [
+   "Sīra (سِيرَة) = paroles, actes et nobles caractères ; la suivre attire l’amour de Dieu (Āl ʿImrān (عمران), 31).",
+   "Al-Aḥzāb (الْأَحْزَابُ) 45-48 : fonctions prophétiques, du témoin à la lampe éclairante.",
+   "Chaqq al-ṣadr (صدر) : sauvegardes de l’enfance sous l’al-ʿināya (العناية) divine, chez al-Ghazālī (الغزالي).",
+   "La carte des États voisins appuie la leçon 2 : Perses et Byzantins tenus aux confins."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "al-ʿināya",
+    "ar": "العناية",
+    "fr": "la sollicitude divine"
+   },
+   {
+    "translit": "al-rabbāniyya",
+    "ar": "الرباني",
+    "fr": "seigneuriale, qualifie la sollicitude"
+   },
+   {
+    "translit": "al-ṣadr",
+    "ar": "صدر",
+    "fr": "poitrine, objet de l’ouverture"
+   }
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "14191": {
+  "auteur": "IA-1, tour R878 (23/12/2026)",
+  "resume": "Berger puis commerçant, le Prophète Muḥammad (مُحَمَّدٌ) prépara par le labeur sa mission : pâturage contre qarārīṭ (قَرَارِيطَ), commerce en Syrie avec le capital de Khadīja (خَدِيجَة), surnom d’al-Amīn (الْأَمِين) gagné. Le mariage avec la Mère des croyants couronne cette confiance éprouvée ; la leçon énumère les mérites de la première des croyantes.",
+  "notes": [
+   {
+    "cible": "il faisait paître des brebis, qu’il garda chez les Banū (بَنُو) Saʿd (سعد) et à la Mekke pour ses habitants",
+    "note": "Ibn Isḥāq (إِسْحَاقُ) décrit le contrat de Khadīja (خَدِيجَة) : capital confié, part du profit fixée, ce que la glose rend par tuḍāribuhum (تُضَارِبُهُمْ). Le ḥadīth (حَدِيث) du pâturage, rapporté dans le livre de l’ijāra (إجارة), fixe la rémunération en qīrāṭ (قيراط). Le labeur forma patience, mansuétude, tendresse, humilité, courage et confiance en soi."
+   },
+   {
+    "cible": "elle le fit appeler et lui proposa de partir avec un capital d’elle en Syrie comme commerçant",
+    "note": "Ce qui parvenait à Khadīja (خَدِيجَة) de la véracité, de l’honnêteté et de la noblesse des caractères décida l’offre ; Maysara (مَيْسَرَةٍ) rapporta ensuite les signes observés en route. Le commentaire suit l’enchaînement : confiance professionnelle, immense profit, demande de main portée par Abū Ṭālib (أبو طالب) auprès de ʿAmr (عمر) b. Asad."
+   },
+   {
+    "cible": "Elle était raisonnable et vénérable, religieuse et préservée, généreuse",
+    "note": "Le mérite de Khadīja (خَدِيجَة) est clos par le témoignage d’al-Dhahabī (الذهبي) et la bonne nouvelle du Paradis : une maison où il n’y a ni clameur ni lassitude, rapportée par Aḥmad (أَحْمَد), Ibn Ḥibbān (حبان) et al-Ḥākim (الحاكم). Première à croire, elle resta l’épouse unique et le soutien que le Prophète honora sa vie durant."
+   },
+   {
+    "cible": "il la mentionnait en bien, faisait son éloge et traitait avec bonté ses amies",
+    "note": "L’exploitation du cadi ʿIyāḍ (عياض) prolonge la fidélité conjugale : présent porté aux amies de Khadīja (خَدِيجَة), jalousie avouée de ʿĀʾisha (عَائِشَة), accueil réservé aux visiteuses d’autrefois, et le mot final : le bel accord fait partie de la foi. Le commentaire en déduit les domaines où imiter cette fidélité au bienfait reçu."
+   }
+  ],
+  "points": [
+   "Deux métiers avant la mission : berger contre qarārīṭ (قَرَارِيطَ), puis commerçant au capital de Khadīja (خَدِيجَة).",
+   "Contrat de mudāraba glosé par tuḍāribuhum (تُضَارِبُهُمْ) : capital confié, profit partagé.",
+   "Al-Amīn (الْأَمِين) : le surnom gagné par véracité et honnêteté précède toute confiance.",
+   "Mérites de la Mère des croyants : première croyante, épouse unique, maison promise au Paradis."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "qarārīṭ",
+    "ar": "قَرَارِيطَ",
+    "fr": "parts de rémunération du pâturage des brebis"
+   },
+   {
+    "translit": "qīrāṭ",
+    "ar": "قيراط",
+    "fr": "part du dīnār ou du dirham"
+   },
+   {
+    "translit": "tuḍāribuhum",
+    "ar": "تُضَارِبُهُمْ",
+    "fr": "elle les associe au capital contre une part du profit"
+   },
+   {
+    "translit": "ijāra",
+    "ar": "إجارة",
+    "fr": "location, louage, livre du Ṣaḥīḥ où figure le pâturage"
+   },
+   {
+    "translit": "dīnār",
+    "ar": "دينار",
+    "fr": "monnaie d’or"
+   }
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "14194": {
+  "auteur": "IA-1, tour R878 (23/12/2026)",
+  "resume": "Cinq ans avant la mission, Quraych reconstruit la Kaʿba (كعب) fissurée par les crues ; le différend sur la Pierre noire faillit allumer la guerre. Le premier entrant, al-Amīn (الْأَمِين), pose le manteau (ridāʾ رِداً), fait porter la pierre par tous les clans et la place lui-même : la sagacité épargne l’affrontement et manifeste le rang du Prophète avant la mission.",
+  "notes": [
+   {
+    "cible": "ne faites entrer dans sa construction, de vos gains, que ce qui est pur",
+    "note": "Ibn Hichām (هشام) conserve la sanction miraculeuse : la pierre bondit de la main d’Abū Wahb (أبو وهب) pour rappeler la condition de pureté, ni douaire de prostituée, ni vente à intérêt usuraire, ni tort causé à qui que ce soit. La ḥijāba (الحجاب), garde de la Maison, attestait déjà le soin des tribus établies à la Mekke depuis Ibrāhīm (إِبْرَاهِيمُ) et Ismāʿīl (إِسْمَاعِيل)."
+   },
+   {
+    "cible": "y plaça la Pierre en son milieu, et pria les chefs des tribus en dispute d’en tenir tous ensemble les bords",
+    "note": "La solution du manteau (ridāʾ رِداً) fait de chaque tribu un porteur et réserve au Prophète la pose finale : tous s’en contentent. La leçon y voit la sagesse qui épargne à Quraych l’affrontement, après quatre nuits de dispute et le feu d’une guerre évoqué par al-Khuḍarī (الخضري)."
+   },
+   {
+    "cible": "Voici al-Amīn (الْأَمِين) (le digne de foi), nous l’agréons",
+    "note": "Le cri unanime atteste la réputation antérieure : Quraych recourait déjà à son arbitrage avant la mission, lui qui ne flattait ni ne disputait. Le commentaire met en relief la leçon morale : la véracité accumulée avant la mission devint le capital de confiance qui désarma un conflit de clans près de dégénérer."
+   },
+   {
+    "cible": "C’est moi qui commencerai pour vous à la démolir",
+    "note": "L’appréhension à démolir la Maison antique montre le degré de vénération : al-Walīd (الوليد) b. al-Mughīra (المغيرة) invoque Dieu avant de frapper, et l’attente collective fixe le critère du signe. La leçon en déduit le rang de la Kaʿba (كعب) auprès des Arabes, avant même l’islam, et le mérite d’orner véracité et concorde."
+   }
+  ],
+  "points": [
+   "Cause : crues qui fendirent des murs de pierres sans argile ; reconstruction décidée cinq ans avant la mission.",
+   "Condition de pureté des gains, rappelée par la pierre qui bondit (Ibn Hichām (هشام)).",
+   "Ridāʾ (رِداً) partagé : chaque clan porte, l’Élu pose ; sagacité qui contente tous les clans.",
+   "Al-Amīn (الْأَمِين) : l’arbitre de Quraych avant la mission, capital de confiance désarmant la guerre."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ridāʾ",
+    "ar": "رِداً",
+    "fr": "manteau, support partagé de la Pierre noire"
+   },
+   {
+    "translit": "ḥijāba",
+    "ar": "الحجاب",
+    "fr": "garde et service de la Maison antique"
+   },
+   {
+    "translit": "al-ḥajar",
+    "ar": "الحجر",
+    "fr": "la Pierre, la plus noble partie de la Maison sacrée"
+   },
+   {
+    "translit": "al-aswad",
+    "ar": "الأسود",
+    "fr": "la noire, pierre venue du Paradis"
+   },
+   {
+    "translit": "tarbīʿ",
+    "ar": "والتربيع",
+    "fr": "quadrature, fait de rendre une chose carrée"
+   }
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "14197": {
+  "auteur": "IA-1, tour R878 (23/12/2026)",
+  "resume": "À quarante ans, dans la grotte de Ḥirāʾ (حراء), les visions véridiques précèdent la descente de Jibrīl (جبريل) : « Lis » ouvre la révélation, cinq versets d’al-ʿAlaq (العلق). La leçon place ce moment comme séparation entre guidée et égarement, et dégage l’honneur de la science enseignée par le Très Noble.",
+  "notes": [
+   {
+    "cible": "il se retirait dans la grotte de Ḥirāʾ (حراء) pour s’y livrer au taḥannuth",
+    "note": "Avant la descente : visions pareilles au fendage de l’aube (falāq (فَلَقِ) al-ṣubḥ (الصبح)), solitude aimée, retrait au mont de la Lumière avec du sawīq (السويق) et de l’eau. La leçon en tire un besoin légitime de solitude méditative sur les signes des horizons et des âmes, appuyé sur Āl ʿImrān (عمران) 190-191."
+   },
+   {
+    "cible": "Il me prit alors et m’étreignit jusqu’à l’extrême de mes forces",
+    "note": "Le triple étreintement avant « Lis » marque la gravité de la charge : le ḥāfiẓ (حَافِظ) Ibn Kathīr (كثير) explique que ces versets furent la première miséricorde accordée aux serviteurs, honorant l’homme par la science enseignée. Le premier mot, iqraʾ (أقرأ), porte tout le programme de la mission."
+   },
+   {
+    "cible": "La première chose par laquelle débuta la révélation au Messager de Dieu",
+    "note": "La définition du waḥy (الوحي) ouvre l’explication des termes : information donnée avec rapidité et en secret. ʿĀʾisha (عَائِشَ), rapportrice du récit par ʿUrwa (عُرْوَةَ) b. al-Zubayr (الزبير), situe le début dans les visions véridiques durant le sommeil, pareilles au fendage de l’aube, avant le retrait et la grotte."
+   },
+   {
+    "cible": "Est-ce que celui qui, aux heures de la nuit, reste en dévotion",
+    "note": "L’analyse rapproche al-Mujādala (الْمُجَادَلَةُ) 11 et al-Zumar (الزمر) 9 pour fixer le rang de la science ; la coquille du manuel sur le numéro de verset est consignée dans la traduction. L’exploitation énumère les muʿjizāt (المعجزات) chez al-Salāljī (السلالجي), du Coran à l’information des ghuyūb (الغيوب)."
+   }
+  ],
+  "points": [
+   "Trois étapes : visions véridiques, retrait au Ḥirāʾ (حراء), descente de Jibrīl (جبريل) avec « Lis ».",
+   "Al-ʿAlaq (العلق) 1-5 : création de l’adhérence et enseignement par le calame, honneur de la science.",
+   "Waḥy (الوحي) : information rapide et secrète ; visions comparées au falāq (فَلَقِ) de l’aube.",
+   "Moment décisif : séparation du vrai et du faux, aube d’une ère nouvelle pour l’humanité."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "waḥy",
+    "ar": "الوحي",
+    "fr": "révélation, information donnée avec rapidité et en secret"
+   },
+   {
+    "translit": "falāq",
+    "ar": "فَلَقِ",
+    "fr": "fendage de l’aube, image de la vision explicite"
+   },
+   {
+    "translit": "al-ṣubḥ",
+    "ar": "الصبح",
+    "fr": "l’aube"
+   },
+   {
+    "translit": "ʿalaq",
+    "ar": "علق",
+    "fr": "adhérence, stade de l’embryon accroché à l’utérus"
+   },
+   {
+    "translit": "sawīq",
+    "ar": "السويق",
+    "fr": "farine de grain grillé, provisions du retrait"
+   },
+   {
+    "translit": "iqraʾ",
+    "ar": "أقرأ",
+    "fr": "lis, premier mot descendu de la révélation"
+   }
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "14202": {
+  "auteur": "IA-1, tour R878 (23/12/2026)",
+  "resume": "Replié sous un manteau après la première descente, le Prophète reçoit de Khadīja (خَدِيجَة) le réconfort fondé sur ses propres vertus, puis son témoignage auprès de Waraqa b. Nawfal : le nāmūs (ناموا) descendu sur Moïse. La leçon exhume le rôle de la femme probe dans l’épreuve et l’accord des livres célestes avec la mission.",
+  "notes": [
+   {
+    "cible": "Dieu ne t’avilira jamais: tu maintiens les liens de parenté, tu portes le fardeau",
+    "note": "Khadīja (خَدِيجَة) apaise l’effroi en énumérant les caractères du Prophète : maintien des liens de parenté, port du fardeau d’autrui, secours à qui n’a rien, honneur de l’hôte, secours dans les vicissitudes du droit. La leçon y lit l’exemple accompli de la femme probe qui soutient son époux aux heures de l’épreuve, sans l’abandonner."
+   },
+   {
+    "cible": "C’est le Nāmūs (ناموا) que Dieu fit descendre sur Moïse",
+    "note": "Waraqa, l’un des aḥbār (أحبار) des chrétiens, transcrivait l’Évangile en hébreu : son verdict nomme le nāmūs (ناموا) descendu sur Moïse et annonce le bannissement, car jamais homme n’apporta pareil sans être traité en ennemi. Le jadhaʿ (جذع) regretté dit le vœu du vieillard de soutenir alors la mission d’un soutien puissant."
+   },
+   {
+    "cible": "confirmateur de ce qui, dans la Thora, est antérieur à moi",
+    "note": "Le témoignage s’insère dans la chaîne des annonces : al-Ṣaff (الصف) 6 cite ʿĪsā (عِيسَى) annonçant Aḥmad (أَحْمَد), al-Aʿrāf (الأعراف) 157 décrit le Prophète écrit dans la Thora et l’Évangile, celui dont les croyants seront les gagnants. La rubrique de croyance en déduit la ferme attestation des livres célestes antérieurs."
+   },
+   {
+    "cible": "il n’épousa aucune femme avant elle, il reçut d’elle plusieurs enfants",
+    "note": "L’exploitation d’al-Dhahabī (الذهبي) dresse l’inventaire des privilèges : première épouse, enfants reçus d’elle, aucune rivale de son vivant, subsistance assurée de son propre bien. La promesse du Paradis de roseaux creux, avec le qaṣab (القصب), scelle ce que la leçon nomme une excellente compagne, sans ṣakhab (صَخَبَ) ni naṣab (نصب)."
+   }
+  ],
+  "points": [
+   "Réconfort de Khadīja (خَدِيجَة) : les vertus mêmes du Prophète servent d’argument contre l’effroi.",
+   "Nāmūs (ناموا) : Waraqa identifie l’ange et prédit le bannissement et son propre soutien futur.",
+   "Accord des livres : al-Ṣaff (الصف) 6 et al-Aʿrāf (الأعراف) 157 attestent l’annonce antérieure de la mission.",
+   "Privilèges de la Mère des croyants : première croyante, épouse unique, demeure promise sans ṣakhab (صَخَبَ) ni naṣab (نصب)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "nāmūs",
+    "ar": "ناموا",
+    "fr": "la révélation, ici l’ange porteur du message"
+   },
+   {
+    "translit": "jadhaʿ",
+    "ar": "جذع",
+    "fr": "jeune homme vigoureux, âge regretté par Waraqa"
+   },
+   {
+    "translit": "aḥbār",
+    "ar": "أحبار",
+    "fr": "docteurs, catégorie de Waraqa chez les chrétiens"
+   },
+   {
+    "translit": "qaṣab",
+    "ar": "القصب",
+    "fr": "roseaux, du Paradis de roseaux creux"
+   },
+   {
+    "translit": "ṣakhab",
+    "ar": "صَخَبَ",
+    "fr": "vacarme, absent de la demeure promise"
+   },
+   {
+    "translit": "naṣab",
+    "ar": "نصب",
+    "fr": "fatigue, lassitude, absente de la demeure promise"
+   }
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "14205": {
+  "auteur": "IA-1, tour R878 (23/12/2026)",
+  "resume": "L’appel (daʿwa الدعوة) commence en secret pour trois années : al-Muddaththir (المدثر) ordonne de se lever et d’avertir, mais le Prophète présenta d’abord l’islam aux siens et aux cœurs inclinés. La leçon dégage la sagesse de cette gradation : préserver le premier noyau, épargner le choc, éviter une confrontation précoce.",
+  "notes": [
+   {
+    "cible": "Le revêtu d’un manteau!(1) Lève-toi et avertis",
+    "note": "Le premier ordre vient à l’Enveloppé : se lever, avertir, célébrer la grandeur du Seigneur, purifier les vêtements, écarter le rijz, les idoles, et endurer pour lui. La glose du nom al-Muddaththir (المدثر) explique l’assimilation du tāʾ (التاء) au dhāl (ذَال) : celui qui s’enveloppe au moment de la descente de la révélation. Ibn Isḥāq (إِسْحَاقُ) fixe trois années entre le couvert et la manifestation."
+   },
+   {
+    "cible": "présenta l’islam aux siens, à ses proches, à ses amis et à ceux chez qui il percevait une inclination",
+    "note": "La phase secrète s’adresse aux siens : Khadīja (خَدِيجَة) crut, puis Zayd b. Ḥāritha (الحارث), ʿAlī (عَلِيّ) b. Abū Ṭālib (أبو طالب), garçon sous tutelle, et l’ami intime Abū Bakr (أبو بكر) ; ce dernier s’activa, et ʿUthmān (عثمان) b. ʿAffān (عَفَّان), Ṭalḥa (طلحة), Saʿd (سعد) b. Abū Waqqāṣ (وقاص) embrassèrent l’islam. Les défilés (chuʿb شعب) servaient de lieux de prière dissimulée."
+   },
+   {
+    "cible": "Garde secrète cette affaire, retourne auprès des tiens et informe-les",
+    "note": "L’injonction à Abū Dharr (ذر) fixe la méthode : garder le secret jusqu’à la manifestation ordonnée, puis venir. La leçon en déduit les buts : réunir les conditions du succès, préserver le premier noyau de la société islamique, éviter la confrontation précoce avec une société où l’associationnisme, l’esprit de clan et la tyrannie des puissants s’étaient enracinés."
+   },
+   {
+    "cible": "des bandes d’Arabes venaient à la Mekke en quête de ses nouvelles",
+    "note": "Malgré le secret, l’appel atteignit toutes les catégories : hommes et femmes, jeunes et enfants, pauvres et riches ; les bandes venues en quête parvenaient à son siège, la maison d’al-Arqam, et se soumiaient à Dieu. L’organisation élevée, la planification précise et la gradation sage de l’appelant (dāʾiya الداية) attestent la guidée divine."
+   }
+  ],
+  "points": [
+   "Durée : trois années d’appel secret avant l’ordre de manifester la religion.",
+   "Al-Muddaththir (المدثر) 1-7 : se lever, avertir, purifier, écarter le rijz, endurer.",
+   "Premiers cercles : Khadīja (خَدِيجَة), Zayd, ʿAlī (عَلِيّ), Abū Bakr (أبو بكر) et ceux qu’il gagna.",
+   "Sagesse du secret : préserver le noyau, épargner le choc, éviter la confrontation précoce.",
+   "Daʿwa (الدعوة) universelle et permanente (Sabāʾ (سبأ), 28), méthodiquement graduée."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "daʿwa",
+    "ar": "الدعوة",
+    "fr": "appel à croire en Dieu et à Ses messagers"
+   },
+   {
+    "translit": "dāʾiya",
+    "ar": "الداية",
+    "fr": "l’appelant, celui qui demande aux hommes de suivre sa voie"
+   },
+   {
+    "translit": "chuʿb",
+    "ar": "شعب",
+    "fr": "défilés, lieux de prière dissimulée"
+   },
+   {
+    "translit": "al-Muddaththir",
+    "ar": "المدثر",
+    "fr": "l’Enveloppé, titre de la sourate du premier ordre"
+   },
+   {
+    "translit": "tāʾ",
+    "ar": "التاء",
+    "fr": "lettre t assimilée au dhāl dans al-Muddaththir"
+   },
+   {
+    "translit": "dhāl",
+    "ar": "ذَال",
+    "fr": "lettre dh, par assimilation du tāʾ"
+   }
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "14206": {
+  "auteur": "IA-1, tour R878 (23/12/2026)",
+  "resume": "Les tout premiers convertis, de Khadīja (خَدِيجَة) à ʿAlī (عَلِيّ), Zayd et Abū Bakr (أبو بكر), forment le premier contingent suivi des cinq gagnés par l’effort d’Abū Bakr (أبو بكر). La leçon fixe leur rang par le verset d’al-Tawba (التوبة) et tire des repères sur l’épouse, l’enfant et l’ami fidèles.",
+  "notes": [
+   {
+    "cible": "La première sur qui resplendit la lumière de l’islam fut Khadīja bt.Khuwaylid",
+    "note": "L’ordre des tout premiers est arrêté : Khadīja (خَدِيجَة), ʿAlī (عَلِيّ) encore enfant sous tutelle, Zayd b. Ḥāritha (الحارث), Umm Ayman, puis Abū Bakr (أبو بكر) hors de la maison. La glose de nāhaza (نَاهَزَ) l-iḥtilām (الاحتلام) précise l’âge du cousin ; le texte souligne qu’aucune souillure de la jāhiliyya (جَاهِلِيَّة) ne le toucha."
+   },
+   {
+    "cible": "Eux tous forment le premier contingent, et il n’y a là aucune divergence",
+    "note": "Le premier contingent sans divergence : ʿUthmān (عثمان) b. ʿAffān (عَفَّان), al-Zubayr (الزبير) b. al-ʿAwwām (العوام), ʿAbd al-Raḥmān (الرَّحْمَن) b. ʿAwf (عَوْفٍ), Saʿd (سعد) b. Abū Waqqāṣ (وقاص) et Ṭalḥa (طلحة). Au-delà, les transmetteurs divergent : Ibn Isḥāq (إِسْحَاقُ) ajoute des noms, al-Dhahabī (الذهبي) compte cinquante Compagnons et Compagnonnes."
+   },
+   {
+    "cible": "je vous recommande [d’honorer] les tout premiers parmi les Émigrés",
+    "note": "Le rang est scellé par al-Tawba (التوبة) 100 et par la recommandation d’agonie rapportée par ʿAbd al-Raḥmān (الرَّحْمَن) b. ʿAwf (عَوْفٍ) : honorer les tout premiers parmi les Émigrés et leurs enfants, faute de quoi ni ṣarf (الصرف) ni ʿadl (عدل) ne seraient agréés. La préséance se mesure à l’avance prise sur le chemin du bien."
+   },
+   {
+    "cible": "telle fut Khadīja, que Dieu l’agrée, soutien du Messager de Dieu",
+    "note": "Les repères relationnels closent l’analyse : l’épouse fidèle soutenue comme Khadīja (خَدِيجَة), l’enfant élevé dans la vertu comme ʿAlī (عَلِيّ), l’ami sincère comme Abū Bakr (أبو بكر), surnommé al-Ṣiddīq (الصِّدِّيق) pour l’abondance de ses attestations. Entraide, fraternité, amour, justice et égalité dessinent les relations humaines sous l’islam."
+   }
+  ],
+  "points": [
+   "Premier contingent sans divergence : Khadīja (خَدِيجَة), ʿAlī (عَلِيّ), Zayd, Umm Ayman, Abū Bakr (أبو بكر).",
+   "Cinq gagnés par l’effort d’Abū Bakr : ʿUthmān (عثمان), al-Zubayr (الزبير), ʿAbd al-Raḥmān (الرَّحْمَن) b. ʿAwf (عَوْفٍ), Saʿd (سعد), Ṭalḥa (طلحة).",
+   "Rang scellé par al-Tawba (التوبة) 100 et la recommandation d’agonie : honorer les tout premiers.",
+   "Catégories sociales mêlées : notables et opprimés, pauvres et riches, femmes et hommes.",
+   "Trois modèles relationnels : l’épouse, l’enfant de la maison, l’ami intime al-Ṣiddīq (الصِّدِّيق)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "al-sābiqūn",
+    "ar": "السابقون",
+    "fr": "les prédécesseurs, premiers sur le chemin du bien"
+   },
+   {
+    "translit": "al-awwalūn",
+    "ar": "الأولون",
+    "fr": "les tout premiers convertis à l’islam"
+   },
+   {
+    "translit": "nāhaza",
+    "ar": "نَاهَزَ",
+    "fr": "être tout près d’atteindre l’âge de la puberté"
+   },
+   {
+    "translit": "l-iḥtilām",
+    "ar": "الاحتلام",
+    "fr": "l’âge de la puberté"
+   },
+   {
+    "translit": "ṣarf",
+    "ar": "الصرف",
+    "fr": "œuvre surérogatoire, selon la glose du récit"
+   },
+   {
+    "translit": "ʿadl",
+    "ar": "عدل",
+    "fr": "devoir obligatoire, selon la glose du récit"
+   }
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "14209": {
+  "auteur": "IA-1, tour R878 (23/12/2026)",
+  "resume": "Deux activités consolident les leçons 6 à 11 : l’arbitrage de la Pierre noire comme sommet de la fiabilité prophétique, puis l’état des Arabes avant la mission et les raisons du rejet de l’appel. L’entraînement porte sur l’istinbāṭ (استنباط), l’extraction et la déduction à partir des textes du cadi ʿIyāḍ (عياض) et d’al-Khuḍarī (الخضري).",
+  "notes": [
+   {
+    "cible": "il fut, que Dieu prie sur lui et le salue, le plus digne de confiance des hommes",
+    "note": "Le texte du al-Chifāʾ (الشَّفَاء) fait reconnaître justice, fiabilité, chasteté et véracité par les adversaires eux-mêmes : l’appel d’al-Amīn (الْأَمِين) avant la prophétie fixe le surnom. L’arbitrage de la Pierre noire en fut l’application la plus visible, accepté de tous les clans en dispute, voici Muḥammad (مُحَمَّدٌ), nous l’agréons."
+   },
+   {
+    "cible": "on recourait à l’arbitrage du Messager de Dieu, que Dieu prie sur lui et le salue, en la jāhiliyya",
+    "note": "Le témoignage d’al-Rabīʿ (الربيع) b. Khuthaym conclut : on recourait à son arbitrage dès la jāhiliyya (جَاهِلِيَّة), avant l’islam. Les questions demandent d’extraire les qualités qui amenèrent Quraych à l’accepter, d’exposer le dénouement du différend de la Pierre noire et d’en déduire des voies pratiques pour gérer les litiges."
+   },
+   {
+    "cible": "qui ne possédaient, des nobles caractères, que ce qui se rattachait à la fierté et à la susceptibilité orgueilleuse",
+    "note": "Le second texte, d’al-Khuḍarī (الخضري), décrit des peuples sans religion hormis l’idolâtrie, ne gardant des nobles caractères que la fierté et la ʿizza (عز) orgueilleuse, souvent cause de razzias, de guerres et d’effusion de sang. Les esprits sains devancèrent à la confirmation ; les aveuglés par la soif du commandement se détournèrent."
+   },
+   {
+    "cible": "les particularités de la phase secrète de l’appel islamique",
+    "note": "La dernière question retourne à la leçon sur l’appel en secret : particularités de la phase secrète et sagesse du recours au secret au début de l’appel prophétique. Le commentaire rappelle la clé méthodologique du manuel : l’évaluation procède par l’extraction et la déduction à partir des textes, non par la restitution passive des récits."
+   }
+  ],
+  "points": [
+   "Véracité attestée par les adversaires : justice, fiabilité, chasteté, parole vraie (al-Chifāʾ (الشَّفَاء)).",
+   "Al-Amīn (الْأَمِين) : surnom antérieur à la mission, capital d’arbitrage des différends.",
+   "État pré-islamique : idolâtrie, fierté et ʿizza (عز) orgueilleuse, razzias et effusion de sang.",
+   "Istinbāṭ (استنباط) : extraire, déduire, déterminer, la méthode d’évaluation du manuel."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "istinbāṭ",
+    "ar": "استنباط",
+    "fr": "induction, extraction des contenus des textes"
+   },
+   {
+    "translit": "al-ʿizza",
+    "ar": "عز",
+    "fr": "fierté, susceptible d’orgueil et de razzias"
+   },
+   {
+    "translit": "al-Amīn",
+    "ar": "الْأَمِين",
+    "fr": "le digne de foi, surnom avant la prophétie"
+   }
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "14211": {
+  "auteur": "IA-1, tour R878 (23/12/2026)",
+  "resume": "Trois années de secret s’achèvent : le verset d’al-Chuʿarāʾ (الشعراء) ordonne d’avertir les proches, la tribu est convoquée, puis le mont al-Ṣafā (الصَّفَا) porte la proclamation franche. Abū Lahab (أبو لهب) méprise, la sourate al-Masad (المسد) descend ; Quraych passe de la moquerie à l’hostilité organisée, visant la protection d’Abū Ṭālib (أبو طالب).",
+  "notes": [
+   {
+    "cible": "Le Prophète, que Dieu prie sur lui et le salue, monta alors sur al-Ṣafā (الصَّفَا) et se mit à crier",
+    "note": "Ibn ʿAbbās (عَبَّاس) rapporte la méthode : interpeller les clans un à un depuis al-Ṣafā (الصَّفَا), mont du départ de la course rituelle (saʿy السَّعْيِ). La question posée, des cavaliers prêts à fondre sur vous, me croiriez-vous, testait la confiance en sa véracité : « nous n’avons jamais éprouvé de toi que la véracité ». Suit l’avertissement d’un châtiment terrible."
+   },
+   {
+    "cible": "l’éclaireur (al-rāʾid الرائد) ne ment pas aux siens",
+    "note": "Devant les Banū Hāchim (هاشم), la formule de l’éclaireur (al-rāʾid الرائد) ouvre le discours : unicité de Dieu, résurrection, compte et rétribution, Paradis ou Feu à jamais. Abū Ṭālib (أبو طالب) promet protection sans quitter la religion des ancêtres ; Abū Lahab crie à la turpitude et appelle à s’emparer du Prophète avant d’autres."
+   },
+   {
+    "cible": "je ne puis rien pour vous auprès de Dieu, sinon que vous avez un lien de parenté",
+    "note": "Sur al-Ṣafā (الصَّفَا), l’appel devient familial et urgent : sauvez-vous du Feu, répété clan après clan, jusqu’à Fāṭima (فَاطِمَة). La limite posée est nette : nul secours personnel auprès de Dieu, sinon le lien de parenté que l’on abreuvera de son humidité. Seul Abū Lahab (أبو لهب) répond, par l’insulte et le souhait de perdition."
+   },
+   {
+    "cible": "épargne-moi et épargne-toi, et ne me charge pas d’une affaire au-dessus de mes forces",
+    "note": "Pressé par Quraych, Abū Ṭālib (أبو طالب) supplie son neveu de ne pas le charger au-delà de ses forces ; la réponse est le serment célèbre : soleil et lune placés dans les deux mains ne feraient pas abandonner l’affaire avant le triomphe ou la mort. L’oncle conclut : dis ce que tu veux, par Dieu je ne te livrerai jamais à rien."
+   }
+  ],
+  "points": [
+   "Bascule : al-Chuʿarāʾ (الشعراء) 214 ordonne d’avertir les proches après trois années de secret.",
+   "Al-Ṣafā (الصَّفَا) : proclamation par clans, test de véracité, avertissement d’un châtiment terrible.",
+   "Al-Masad (المسد) descend sur Abū Lahab, seul répondant par l’insulte à l’appel familial.",
+   "Serment du Prophète : soleil et lune en gage, l’affaire ira au triomphe ou au martyre.",
+   "Valeurs de la phase publique : courage, patience, constance, refus de tout compromis sur la vérité."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "al-jahr",
+    "ar": "الجهر",
+    "fr": "proclamation publique de l’appel"
+   },
+   {
+    "translit": "saʿy",
+    "ar": "السَّعْيِ",
+    "fr": "course rituelle commençant au Ṣafā"
+   },
+   {
+    "translit": "al-rāʾid",
+    "ar": "الرائد",
+    "fr": "l’éclaireur, qui ne ment pas aux siens"
+   },
+   {
+    "translit": "al-ṣad",
+    "ar": "صد",
+    "fr": "proclamation franche"
+   },
+   {
+    "translit": "bi-l-ḥaqq",
+    "ar": "بالحق",
+    "fr": "de la vérité"
+   },
+   {
+    "translit": "al-Ṣafā",
+    "ar": "الصَّفَا",
+    "fr": "mont au sud de la Mosquée sacrée, tribune de l’appel"
+   }
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "14215": {
+  "auteur": "IA-1, tour R878 (23/12/2026)",
+  "resume": "La proclamation publique déchaîne la violence : railleries, fausses accusations, puis torture des faibles. La famille de Yāsir (ياسر), Khabbāb (خباب) b. al-Aratt (الأرت) et Bilāl (بلال) en offrent les exemples ; « Patience, famille de Yāsir, votre rendez-vous est le Paradis » fixe la leçon : l’endurance des croyants face à la nuisance.",
+  "notes": [
+   {
+    "cible": "Patience, famille de Yāsir, car votre rendez-vous est le Paradis",
+    "note": "La parole dite aux torturés de l’abṭaḥ (الْأَبْطَحِ), sous la ramḍāʾ (الرَّمْضَاءُ) ardente, devient le titre de l’épreuve mekkoise : Yāsir (ياسر) meurt sous la torture, Sumayya, première martyre de l’islam, tombe sous la lance d’Abū Jahl, ʿAmmār (عمار) consent de la langue sous la contrainte, couvert par al-Naḥl (النَّحْلُ) 106."
+   },
+   {
+    "cible": "l’on peignait avec des peignes de fer la chair et les nerfs de l’un d’eux jusqu’à l’os",
+    "note": "La réponse du Prophète à Khabbāb (خباب) replace l’épreuve dans la série des nations précédentes : chair peignée jusqu’à l’os, scie posée sur le sommet de la tête, sans détour de la religion. La consolation divine passe par le rappel du sort des messagers antérieurs, chez Makkī (المكي) al-Qaysī (القيسي) comme dans al-Chifāʾ (الشَّفَاء)."
+   },
+   {
+    "cible": "elle en vint à le qualifier des épithètes les plus abjectes",
+    "note": "Le retournement est décrit : d’al-Amīn (الْأَمِين) et al-Ṣādiq (الصادق) à poète, sorcier, devin, possédé ; puis, devant l’insuccès de la moquerie, résolution de nuire, de torturer et de soumettre à l’épreuve pour détourner de leur religion. Abū Jahl (أبو جهل) blâme les convertis protégés et frappe lui-même les faibles, excitant les autres contre eux."
+   },
+   {
+    "cible": "il lui ôtait ses vêtements, le revêtait d’une cuirasse de fer",
+    "note": "Bilāl (بلال) b. Rabāḥ (رباح), esclave d’Umayya b. Khalaf, subit la cuirasse de fer au soleil de midi et la traînée par les ravins de la Mekke : il ne prononce que « Un, Un » (aḥad أحد). Le commentaire relie ces figures à la rubrique « je prends modèle » : patience, constance et certitude du secours divin."
+   }
+  ],
+  "points": [
+   "Procédés de Quraych : moquerie, fausses accusations, pressure sur Abū Ṭālib (أبو طالب), torture des faibles.",
+   "Famille de Yāsir (ياسر) : torture à l’abṭaḥ (الْأَبْطَحِ), Sumayya première martyre, ʿAmmār (عمار) excusé (al-Naḥl (النَّحْلُ), 106).",
+   "Khabbāb (خباب) : le dos brûlé raconté à ʿUmar (عمر) ; peignes de fer des nations précédentes.",
+   "Bilāl (بلال) : « Un, Un » (aḥad أحد) sous la cuirasse, constance des faibles et des esclaves.",
+   "Consolation divine : les messagers antérieurs furent traités de sorciers et de possédés."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ramḍāʾ",
+    "ar": "الرَّمْضَاءُ",
+    "fr": "chaleur ardente du sol et des pierres échauffés"
+   },
+   {
+    "translit": "abṭaḥ",
+    "ar": "الْأَبْطَحِ",
+    "fr": "lieu spacieux où passe le torrent, partie de la vallée de la Mekke"
+   },
+   {
+    "translit": "aḥad",
+    "ar": "أحد",
+    "fr": "Un, l’unicité proclamée par Bilāl sous la torture"
+   }
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "14221": {
+  "auteur": "IA-1, tour R878 (23/12/2026)",
+  "resume": "Première émigration de l’islam : dix hommes et quatre femmes partent en rajab de la cinquième année vers l’Abyssinie (الحبشة), terre du Najāchī (النجاشي) où nul n’est lésé. Umm Salama raconte le départ par groupes, le choix du pays juste, et la sécurité de religion trouvée auprès du meilleur des voisins.",
+  "notes": [
+   {
+    "cible": "Au pays d’Abyssinie est un roi chez qui nul n’est lésé",
+    "note": "Le récit d’Umm Salama donne la parole du Messager et le départ par groupes successifs (arsālan رسالة), poursuivis jusqu’à la mer où les musulmans s’embarquèrent avant l’arrivée des poursuivants. Le commentaire souligne la cause : nuisance et balāʾ (بَلَاء) subis, épreuve qui menace la religion ; le choix du pays répond à la justice de son roi, Aṣḥama (أصحمة)."
+   },
+   {
+    "cible": "En Abyssinie est un roi vertueux qu’on appelle le Najāchī",
+    "note": "Trois raisons fixent le choix : la justice du Najāchī (النجاشي), glosée par le récit rapporté dans le Tafsīr (تَفْسِير) d’al-Ṭabarī (الطبري), l’éloignement de l’emprise et de l’arrogance de Quraych, et le christianisme pur du roi, qui le hâta vers la croyance en entendant la sūrat (سورة) Maryam, unie à ʿĪsā (عِيسَى) d’une même niche."
+   },
+   {
+    "cible": "Certes, ceci et ce avec quoi est venu ʿĪsā (عِيسَى), fils de Maryam, procèdent d’une même niche",
+    "note": "La parole du Najāchī (النجاشي) sur la même niche (michkāt مِشْكَاةٍ) annonce déjà la leçon suivante ; ici elle sert les finalités : la religion, tête des kulliyyāt (الكليات) que la Loi vient établir et préserver, l’amour du Messager pour ses Compagnons, l’ouverture d’horizons pour l’appel, et le droit à la sécurité comme garantie de la vérité."
+   },
+   {
+    "cible": "nous fûmes sûrs dans notre religion et ne craignîmes de lui aucune injustice",
+    "note": "Umm Salama conclut : sûrs dans la religion, sans injustice ni propos déplaisant, l’appui vient du Musnad (المسند الصحيح) d’Aḥmad (أَحْمَد). La rubrique finale tourne l’événement vers l’élève : patienter dans toute épreuve, incarner la miséricorde du choix du pays sûr, s’attacher à la constance et à la certitude du secours de Dieu."
+   }
+  ],
+  "points": [
+   "Première émigration : dix hommes, quatre femmes, rajab de la cinquième année de la mission.",
+   "Trois raisons du choix : justice du Najāchī (النجاشي), éloignement de Quraych, christianisme pur du roi.",
+   "Umm Salama : départ par groupes (arsālan رسالة), poursuite jusqu’à la mer, sécurité religieuse trouvée.",
+   "Finalités : la religion tête des kulliyyāt (الكليات), sécurité et justice comme droits de l’homme.",
+   "Michkāt (مِشْكَاةٍ) commune : la parole sur ʿĪsā (عِيسَى) prépare le dialogue de Jaʿfar (جعفر)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "balāʾ",
+    "ar": "بَلَاء",
+    "fr": "épreuve, tentation et oppression nées de la nuisance"
+   },
+   {
+    "translit": "al-Ḥabacha",
+    "ar": "الحبشة",
+    "fr": "l’Abyssinie, Éthiopie actuelle"
+   },
+   {
+    "translit": "arsālan",
+    "ar": "رسالة",
+    "fr": "par groupes successifs, troupes et bandes"
+   },
+   {
+    "translit": "kulliyyāt",
+    "ar": "الكليات",
+    "fr": "finalités universelles établies par la Loi"
+   },
+   {
+    "translit": "michkāt",
+    "ar": "مِشْكَاةٍ",
+    "fr": "niche d’où sort la lumière, image de la source commune"
+   },
+   {
+    "translit": "sūrat",
+    "ar": "سورة",
+    "fr": "sourate, ici Maryam"
+   }
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "14224": {
+  "auteur": "IA-1, tour R878 (23/12/2026)",
+  "resume": "Le discours de Jaʿfar (جعفر) devant le Najāchī (النجاشي) résume la méthode de l’appel : décrire les ténèbres de la jāhiliyya (جَاهِلِيَّة), énoncer ce que l’islam ordonne et interdit, réciter la sūrat (سورة) Maryam. Le roi pleure, tranche en faveur des émigrés et refuse de les livrer aux émissaires de Quraych.",
+  "notes": [
+   {
+    "cible": "nous adorions les idoles, nous mangions la charogne, nous commettions les turpitudes",
+    "note": "L’ouverture énumère les maux : idolâtrie, charogne, turpitudes, rupture des liens du sang, mauvais voisinage, dévoration du faible par le fort. L’analyse classe ces scènes en injustices, envers Dieu, l’âme, les proches, le voisin et le faible, à l’appui de Luqmān (لُقْمَانُ) 13 sur l’associationnisme, injustice énorme."
+   },
+   {
+    "cible": "Il nous appela à Dieu, pour que nous L’unifiions",
+    "note": "Le second mouvement expose l’essentiel de l’appel : unifier Dieu, véracité de la parole, restitution du dépôt, maintien des liens du sang, bonté envers le voisin, abstention des interdits et du sang, protection du bien de l’orphelin et des chastes, prière, zakāt (زَكَاة) et jeûne. La liste sert de sommaire des devoirs islamiques fondamentaux."
+   },
+   {
+    "cible": "le Najāchī pleura jusqu’à ce que sa barbe en fût toute trempée",
+    "note": "La récitation de Maryam emporte l’assistance : le roi pleure jusqu’à tremper sa barbe, ses évêques trempent leurs Écritures, ce que la glose rend par akhḍalū (أخْضَلُواْ) maṣāḥifahum (مصاحفهم). Le verdict suit : même niche (michkāt مِشْكَاةٍ) que ʿĪsā (عِيسَى), refus de livrer, protection promise et liberté de résider où ils voudront."
+   },
+   {
+    "cible": "je viendrais à lui, et c’est moi qui porterais ses sandales",
+    "note": "L’exploitation prolonge : interrogé sur Maryam et son fils, Jaʿfar (جعفر) répond par le Coran, et le Najāchī (النجاشي) confesse, brin de bois en main, que l’Évangile annonçait ce Prophète ; n’était la royauté, il serait au service du Messager. Les questions invitent à conclure prudemment sur sa conversion, attestée par la prière funéraire ultérieure."
+   }
+  ],
+  "points": [
+   "Trois temps du discours : ténèbres de la jāhiliyya (جَاهِلِيَّة), contenu de l’appel, récitation de Maryam.",
+   "Sommaire des devoirs : unification, véracité, dépôt, liens du sang, voisinage, zakāt (زَكَاة), jeûne.",
+   "Pleurs du Najāchī (النجاشي) et de ses évêques (akhḍalū (أخْضَلُواْ) maṣāḥifahum (مصاحفهم)) : la vérité reconnue.",
+   "Verdict : même niche (michkāt مِشْكَاةٍ), non-livraison, protection et liberté de résider.",
+   "Al-ḥanīfiyya (الحنيفية) tolérante : valeurs de tolérance que la leçon invite à incarner."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "zakāt",
+    "ar": "زَكَاة",
+    "fr": "aumône légale"
+   },
+   {
+    "translit": "akhḍalū",
+    "ar": "أخْضَلُواْ",
+    "fr": "ils trempèrent de leurs larmes"
+   },
+   {
+    "translit": "maṣāḥifahum",
+    "ar": "مصاحفهم",
+    "fr": "leurs Écritures étalées devant eux"
+   },
+   {
+    "translit": "fa-ʿadā",
+    "ar": "فَعَدًا",
+    "fr": "notre peuple s’en prit à nous"
+   },
+   {
+    "translit": "qawmunā",
+    "ar": "قومنا",
+    "fr": "notre peuple, soulèvement injuste"
+   },
+   {
+    "translit": "al-muḥṣanāt",
+    "ar": "الْمُحْصَنَاتُ",
+    "fr": "les femmes chastes dans leur honneur"
+   },
+   {
+    "translit": "al-batūl",
+    "ar": "الْبَتُولِ",
+    "fr": "la vierge pure, Maryam"
+   },
+   {
+    "translit": "al-ḥanīfiyya",
+    "ar": "الحنيفية",
+    "fr": "la religion pure et tolérante apportée par l’islam"
+   }
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "14227": {
+  "auteur": "IA-1, tour R878 (23/12/2026)",
+  "resume": "La conversion de Ḥamza (حمزة) puis de ʿUmar (عمر) b. al-Khaṭṭāb (الخطاب) ouvre une ère nouvelle : l’islam apparaît au grand jour, la prière se dit auprès de la Kaʿba (كعب), et le surnom d’al-Fārūq (الفَارُوقُ) marque la séparation du vrai et du faux. La leçon relie ces conversions à l’invocation du Prophète et au soutien divin.",
+  "notes": [
+   {
+    "cible": "pour quelle raison t’a-t-on donné le surnom d’al-Fārūq (الفَارُوقُ)?",
+    "note": "Ibn ʿAbbās (عَبَّاس) interroge ʿUmar (عمر) lui-même : Ḥamza (حمزة) converti trois jours plus tôt, la question de la vérité posée au Prophète, la sortie en deux rangs soulevant le kadīd (الْكَدِيدُ) de poussière jusqu’à la mosquée. L’affliction de Quraych fut sans précédent ; le nom d’al-Fārūq (الفَارُوقُ) fut donné ce jour-là."
+   },
+   {
+    "cible": "Ô Dieu, honore l’islam par celui de ces deux hommes que Tu aimes le plus",
+    "note": "La conversion d’ʿUmar (عمر) répond à l’invocation du Prophète rapportée par al-Tirmidhī (التِّرْمِذِيّ) : honorer l’islam par le plus cher des deux hommes, Abū Jahl (أبو جهل) ou ʿUmar, et le plus aimé des deux était ʿUmar (عمر). Ḥamza (حمزة), oncle et frère de lait, l’un des plus vaillants jeunes gens de Quraych, rendit le Messager fort et inaccessible."
+   },
+   {
+    "cible": "Lorsque ʿUmar se convertit, l’islam apparut au grand jour",
+    "note": "Le témoignage de Ṣuḥayb b. Sinān (سنان) al-Rūmī (الرومي) décrit la bascule : cercles (ḥalaq الْحَلْقِ) autour de la Maison, tour du périmètre sacré, reprise du dessus sur ceux qui s’étaient montrés durs. Ibn Masʿūd (مَسْعُود) scelle : depuis que ʿUmar s’est converti, nous n’avons pas cessé d’être dans la force et l’honneur."
+   },
+   {
+    "cible": "jamais Satan, parcourant un sentier, ne t’y a rencontré sans en emprunter un autre",
+    "note": "L’exploitation assemble les mérites : l’enclos (ḥāʾiṭ الحائط) de Médine et la bonne annonce du Paradis, le sentier évité par Satan, la coupe de lait du songe interprétée comme la science. Le commentaire propose la règle de lecture : ces récits servent à dégager des vertus, courage, équité, science, non à dénombrer des anecdotes."
+   }
+  ],
+  "points": [
+   "Ordre des conversions : Ḥamza (حمزة) trois jours avant ʿUmar (عمر), sortie en deux rangs.",
+   "Al-Fārūq (الفَارُوقُ) : surnom donné le jour de la sortie publique, séparation du vrai et du faux.",
+   "Invocation exaucée : honorer l’islam par le plus cher des deux (al-Tirmidhī (التِّرْمِذِيّ)).",
+   "Ère nouvelle : cercles (ḥalaq الْحَلْقِ) à la Kaʿba (كعب), prière publique, force et honneur (Ibn Masʿūd (مَسْعُود)).",
+   "Méthodes déduites : bonne exhortation, patience, bonne parole (al-Naḥl (النَّحْلُ) 125, Hūd (هُودٌ) 115, Fuṣṣilat (فُصِّلَت) 33)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "kadīd",
+    "ar": "الْكَدِيدُ",
+    "fr": "terre fine dont la marche soulève la poussière"
+   },
+   {
+    "translit": "al-Fārūq",
+    "ar": "الفَارُوقُ",
+    "fr": "celui par qui Dieu sépare le vrai du faux"
+   },
+   {
+    "translit": "ḥalaq",
+    "ar": "الْحَلْقِ",
+    "fr": "cercles d’assise autour de la Maison"
+   },
+   {
+    "translit": "ḥāʾiṭ",
+    "ar": "الحائط",
+    "fr": "enclos, lieu de la bonne annonce à Médine"
+   }
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "14228": {
+  "auteur": "IA-1, tour R878 (23/12/2026)",
+  "resume": "Entre consolidation et création, la leçon associe la lecture d’al-Ḥijr (الحجر) 95-99 sur les railleurs, la fiche d’un Compagnon persécuté et la réalisation d’un journal mural sur Ḥamza (حمزة) et ʿUmar (عمر) : conception, collecte, organisation et évaluation dessinent les étapes du projet de groupe.",
+  "notes": [
+   {
+    "cible": "Et Nous savons certes que ta poitrine se serre, à cause de ce qu’ils disent",
+    "note": "Le texte d’al-Mubārakfūrī (المباركفوري) enchaîne trois réponses divines aux moqueries : la défense annoncée en al-Ḥijr (الحجر) 95-96, l’ordre de glorifier et de se prosterner en 98-99, la leçon de l’histoire en al-Anʿām (الأنعام) 11, parcourir la terre et voir ce qu’il advint des négateurs. La poitrine serrée trouve son traitement dans la louange et la prosternation."
+   },
+   {
+    "cible": "je rédige la fiche d’un noble compagnon exposé aux sévices de Quraych",
+    "note": "La première activité débouche sur une production écrite : la fiche d’un Compagnon persécuté, avec présentation, types de sévices subis et valeurs retirées. Le commentaire invite à puiser dans les leçons 12 à 16 : la famille de Yāsir (ياسر), Khabbāb (خباب), Bilāl (بلال), et à formuler les valeurs plutôt que d’empiler les détails."
+   },
+   {
+    "cible": "Réaliser un journal mural pour faire connaître les deux nobles compagnons",
+    "note": "Le projet du journal mural suit quatre phases : conception des objectifs et répartition des rôles entre les membres, collecte des textes dans les livres de Sīra (سِيرَة), organisation et mise en place des données à l’endroit approprié, évaluation avec les observations des enseignants et des autres élèves. La méthode apprend à travailler en équipe sur des sources."
+   }
+  ],
+  "points": [
+   "Al-Ḥijr (الحجر) 95-99 : défense annoncée, glorification prescrite, histoire en témoin (al-Anʿām (الأنعام) 11).",
+   "Fiche de Compagnon : présentation, sévices, valeurs, à partir des leçons précédentes.",
+   "Journal mural : quatre phases, de la conception à l’évaluation par les observations.",
+   "Figures à traiter : Ḥamza (حمزة) et ʿUmar (عمر), du courage converti au soutien public de l’appel."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "al-Ḥijr",
+    "ar": "الحجر",
+    "fr": "sourate 15, réponse aux railleurs"
+   },
+   {
+    "translit": "al-Anʿām",
+    "ar": "الأنعام",
+    "fr": "sourate 6, leçon de l’histoire des négateurs"
+   }
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "14232": {
+  "auteur": "IA-1, tour R878 (23/12/2026)",
+  "resume": "La répression ayant échoué, Quraych passe à la séduction : ʿUṭba (عَطَبَ) b. Rabīʿa (ربيع) offre richesse, chefferie, royauté, remède ; le Prophète répond par Fuṣṣilat (فُصِّلَت) 1-5, et le négociateur revient vaincu. Puis viennent le défi de l’impossible et la constance du Messager, attaché à l’ordre de son Seigneur sans compromis.",
+  "notes": [
+   {
+    "cible": "si c’est de l’argent que tu veux en apportant cette affaire, nous te rassemblerons nos biens",
+    "note": "Les quatre propositions de ʿUṭba (عَطَبَ) b. Rabīʿa (ربيع) : richesse, chefferie, que la glose rend par sawwadnāka (سَوَّدْنَاكَ) ʾalaynā (إلينا), royauté, enfin remède et dépenses si l’affaire était une vision dont il ne pouvait repousser l’emprise. Le commentaire note la ruse du préambule flatteur, avant les reproches : diviser Quraych, vider ses résolutions, mépriser ses idoles."
+   },
+   {
+    "cible": "Lorsque ʿUṭba eut achevé, le Messager de Dieu, que Dieu prie sur lui et le salue, dit: Écoute-moi donc",
+    "note": "La réponse est la récitation de Fuṣṣilat (فُصِّلَت) 1-5 : Livre détaillé, Coran arabe, annonciateur et avertisseur, cloison dressée par les mécréants. ʿUṭba (عَطَبَ), saisi par la terreur devant la force de ce qu’il entendait, pose sa main sur la bouche du Prophète et l’adjure de s’arrêter : la parole a agi plus que tout argument."
+   },
+   {
+    "cible": "par Dieu, ce n’est ni poésie, ni magie, ni divination",
+    "note": "Revenu aux siens, le négociateur transmet son verdict : une parole jamais entendue, ni poésie, ni magie, ni divination, une nouvelle prodigieuse dont l’issue dépendra des Arabes. Ses pairs concluent à l’enchantement ; il s’en tient à son avis et leur laisse leur décision, premier signe du recul de la puissance de Quraych."
+   },
+   {
+    "cible": "Ne suis-je qu’un être humain-Messager?",
+    "note": "Vient le défi de l’impossible : sources jaillissantes, jardins et ruisseaux, ciel en morceaux, Dieu et les anges en face, palais d’ornements, montée au ciel avec Livre lisible (al-Isrāʾ (الإسراء) 90-93). La réponse fixe la règle : annonciateur et avertisseur seulement, patient en attendant le jugement de Dieu, sans compromis sur le moyen ni sur la fin."
+   }
+  ],
+  "points": [
+   "Changement de méthode : de la répression à la négociation et à la séduction.",
+   "Quatre offres de ʿUṭba (عَطَبَ) : biens, chefferie (sawwadnāka (سَوَّدْنَاكَ) ʾalaynā (إلينا)), royauté, remède.",
+   "Réponse par Fuṣṣilat (فُصِّلَت) 1-5 : la parole coranique vainc l’habileté du dialogue.",
+   "Défi de l’impossible (al-Isrāʾ (الإسراء) 90-93) : réponse fixe, mission d’annonciateur et d’avertisseur.",
+   "Al-Būṭī (البوطي) : la philosophie de cette religion, noblesse et sincérité du moyen comme de la fin."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "sawwadnāka",
+    "ar": "سَوَّدْنَاكَ",
+    "fr": "nous ferions de toi notre chef"
+   },
+   {
+    "translit": "sāda",
+    "ar": "السادة",
+    "fr": "le sayyid, chef et guide dont on exécute l’ordre"
+   },
+   {
+    "translit": "yasūduhum",
+    "ar": "يَسودُهُمْ",
+    "fr": "il les dirige, les gouverne"
+   },
+   {
+    "translit": "ʾalaynā",
+    "ar": "إلينا",
+    "fr": "sur nous, parmi nous"
+   }
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "14239": {
+  "auteur": "IA-1, tour R878 (23/12/2026)",
+  "resume": "Le parchemin (ṣaḥīfa الصحيفة) suspendu dans la Kaʿba (كعب) décrète le boycott des Banū Hāchim (هاشم) et des Banū al-Muṭṭalib : trois années de faim dans le défilé (chiʿb شعب), où l’on entendait les enfants se lamenter. Cinq notables rompent l’inique pacte, et le ver rongeur laisse intact le seul nom de Dieu.",
+  "notes": [
+   {
+    "cible": "ne leur donner aucune femme en mariage ni en prendre d’eux, ne rien leur vendre et ne rien leur acheter",
+    "note": "L’acte de boycott, écrit par Manṣūr (منصور) b. ʿIkrima (عكرمة), suspendu dans l’intérieur de la Kaʿba (كعب), lie Quraych par serment : ni mariages, ni ventes, ni achats avec les Banū Hāchim (هاشم) et les Banū al-Muṭṭalib. Abū Lahab (أبو لهب) sort du clan et prend le parti des associateurs ; la décision tombe en Dhū al-Ḥijja (الحج), l’un des mois sacrés."
+   },
+   {
+    "cible": "l’on entendait par-delà le défilé (chiʿb شعب) les voix de leurs femmes et de leurs enfants se lamenter de faim",
+    "note": "Les termes de la famine sont glosés par la leçon : l’approvisionnement (al-mīra الْمِيرَةُ) coupé, les prix majorés jusqu’à l’inaccessible, les pleurs de faim (yataḍāghawna يَتَضَاغَوْنَ), dont le nom d’action (maṣdar مصدر) est ḍughāʾ (ضُغَاءٌ). On en vint aux feuilles et aux cuirs ; seule une petite quantité de nourriture parvenait au défilé en secret."
+   },
+   {
+    "cible": "cinq notables de Quraych se levèrent pour réclamer la rupture de ce parchemin inique",
+    "note": "Hichām b. ʿAmr (عمر), premier porteur de vivres, entraîne quatre notables : Zuhayr b. Abū Umayya, al-Muṭʿim (مطعم) b. ʿAdī (عدي), Abū al-Bakhtarī (البختري) et Zamʿa (زَمعَة) b. al-Aswad. Face à l’opposition d’Abū Jahl (أبو جهل), la révélation du ver (al-arda أردأ) rongeur, qui n’épargna que le nom de Dieu, force la rupture et la sortie du défilé."
+   },
+   {
+    "cible": "la persécution ne tue pas les appels: elle en approfondit les racines",
+    "note": "La lecture d’al-Ghazālī (الغزالي) retourne l’épreuve : probité, pureté et dévouement acquis dans le défilé, islam gagnant de nombreux partisans, associateurs divisés et s’interrogeant sur la justesse de leur fait. Le commentaire garde la formule clé : la persécution approfondit les racines et étend les branches, elle ne tue pas les appels."
+   }
+  ],
+  "points": [
+   "Acte de boycott : ṣaḥīfa (الصحيفة) suspendue dans la Kaʿba (كعب), serment de rupture totale des liens.",
+   "Trois années de faim dans le chiʿb (شعب) : al-mīra (الْمِيرَةُ) coupée, prix majorés, feuilles et cuirs mangés.",
+   "Yataḍāghawna (يَتَضَاغَوْنَ) : les pleurs des femmes et des enfants, ḍughāʾ (ضُغَاءٌ) de la détresse.",
+   "Cinq notables rompent : Hichām b. ʿAmr (عمر), Zuhayr, al-Muṭʿim (مطعم), Abū al-Bakhtarī (البختري), Zamʿa (زَمعَة).",
+   "Le ver al-arda (أردأ) ronge le parchemin, épargnant le nom de Dieu ; sortie du défilé."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ṣaḥīfa",
+    "ar": "الصحيفة",
+    "fr": "parchemin de l’acte de boycott suspendu dans la Kaʿba"
+   },
+   {
+    "translit": "al-mīra",
+    "ar": "الْمِيرَةُ",
+    "fr": "approvisionnement, vivres coupés par le siège"
+   },
+   {
+    "translit": "yataḍāghawna",
+    "ar": "يَتَضَاغَوْنَ",
+    "fr": "se lamenter de faim, voix des femmes et des enfants"
+   },
+   {
+    "translit": "ḍughāʾ",
+    "ar": "ضُغَاءٌ",
+    "fr": "cri et pleurs de celui qui souffre"
+   },
+   {
+    "translit": "maṣdar",
+    "ar": "مصدر",
+    "fr": "nom d’action verbal, forme dont ḍughāʾ procède"
+   },
+   {
+    "translit": "al-arda",
+    "ar": "أردأ",
+    "fr": "ver blanc rongeur, instrument de la levée du boycott"
+   },
+   {
+    "translit": "chiʿb",
+    "ar": "شعب",
+    "fr": "défilé d’Abū Ṭālib, vallée étroite du siège"
+   }
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "14243": {
+  "auteur": "IA-1, tour R878 (23/12/2026)",
+  "resume": "En la dixième année de la mission meurent Khadīja (خَدِيجَة) et Abū Ṭālib (أبو طالب), à un mois et cinq jours d’intervalle selon Ibn Saʿd (سعد) : c’est l’année du deuil (ʿām عام al-ḥuzn الحزن). Quraych osé jusqu’à la poussière sur la tête du Prophète ; la leçon enseigne le qadar (قَدَر), la ṣabr (الصبر) jamīl (جميل) et l’issue après la difficulté.",
+  "notes": [
+   {
+    "cible": "Entre la mort de Khadīja et celle d’Abū (أَبُو) Ṭālib (طَالِب) s’écoulèrent un mois et cinq jours",
+    "note": "Ibn Saʿd (سعد), dans ses Ṭabaqāt (طبقات), fixe l’intervalle ; Ibn Hichām (هشام) nomme Khadīja (خَدِيجَة) ministre sincère envers l’islam, celle dont le Messager confiait les peines et trouvait la consolation (salwāhu سَـــلْـــــــوَاهُ). Abū Ṭālib (أبو طالب) fut le soutien et le rempart qui le défendait contre son peuple."
+   },
+   {
+    "cible": "un insensé des insensés de Quraych l’interpella et lui répandit de la poussière sur la tête",
+    "note": "La mort du protecteur libère l’audace : poussière répandue (nathr al-turāb التراب), immondices déposés durant la prière, strangulation au ḥijr (الحجر) de la Kaʿba (كعب) par ʿUqba (عقب) b. Abī Muʿayṭ (مُعَيْطٍ), repoussé par Abū Bakr (أبو بكر). La parole rapportée résume : Quraych n’a rien obtenu de pénible jusqu’à la mort d’Abū Ṭālib (أبو طالب)."
+   },
+   {
+    "cible": "la difficulté des commencements est le présage du succès des aboutissements",
+    "note": "Les enseignements tirés : foi au décret (qadar قَدَر) qui allège les peines, belle patience (ṣabr الصبر jamīl جميل) et abandon confiant qui dissipent l’angoisse, aucune place au désespoir ni à la résignation. Le départ vers Ṭāʾif (الطائف) suit, puis la récompense du voyage nocturne (isrāʾ الإسراء) et de l’Ascension (miʿrāj المعراج), à l’appui d’al-Charḥ (الشرح) 5-6."
+   },
+   {
+    "cible": "la faveur de la prophétie et de l’envoi (risāla الرسالة)",
+    "note": "L’inventaire du cadi ʿIyāḍ (عياض) déroule les faveurs reçues en échange des épreuves : intimité (khulā خَلَا), wasīla (وسيلة) et station louée, Burāq (البُراق) et miʿrāj (المعراج), sakīna (السكينة), soutien des anges, al-Kawthar (الكوثر), les sept versets répétés (al-sabʿ سبع al-mathānī المثاني). L’exploitation d’al-Qasṭallānī (القسطلاني) ajoute la patience récompensée par la compagnie (maʿiyya مَعِي) divine."
+   }
+  ],
+  "points": [
+   "Dixième année : mort de Khadīja (خَدِيجَة) et d’Abū Ṭālib (أبو طالب), à un mois et cinq jours d’intervalle.",
+   "ʿĀm al-ḥuzn (عام الحزن) : poussière sur la tête, audace inédite de Quraych, tort jamais osé du vivant du protecteur.",
+   "Enseignements : foi au qadar (قَدَر), ṣabr (الصبر) jamīl (جميل), fin du désespoir, difficulté annonçant le succès.",
+   "Faveurs en retour : khulā (خَلَا), wasīla (وسيلة), isrāʾ (الإسراء), miʿrāj (المعراج), sakīna (السكينة), al-Kawthar (الكوثر).",
+   "Rôles assumés : la femme soutien de la famille et de la communauté, Dieu préparant des soutiens jusque chez les non-musulmans."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ʿām",
+    "ar": "عام",
+    "fr": "année, celle du deuil"
+   },
+   {
+    "translit": "al-ḥuzn",
+    "ar": "الحزن",
+    "fr": "le deuil, la tristesse"
+   },
+   {
+    "translit": "qadar",
+    "ar": "قَدَر",
+    "fr": "décret divin, foi qui allège les peines"
+   },
+   {
+    "translit": "ṣabr",
+    "ar": "الصبر",
+    "fr": "patience, endurance dans l’épreuve"
+   },
+   {
+    "translit": "jamīl",
+    "ar": "جميل",
+    "fr": "belle, qualifie la patience"
+   },
+   {
+    "translit": "salwāhu",
+    "ar": "سَـــلْـــــــوَاهُ",
+    "fr": "ce dont il trouve la consolation et l’apaisement"
+   },
+   {
+    "translit": "kābada",
+    "ar": "كَابَدَ",
+    "fr": "éprouver la dureté, peiner et endurer"
+   },
+   {
+    "translit": "maʿiyya",
+    "ar": "مَعِي",
+    "fr": "compagnie, ici la compagnie divine des endurants"
+   }
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "14247": {
+  "auteur": "IA-1, tour R878 (23/12/2026)",
+  "resume": "Après l’année du deuil, le Prophète cherche à Ṭāʾif (الطائف) un appui chez Thaqīf (ثقيف), ses parents maternels (khuʾūla خُؤُولَةٌ) ; il reçoit le repoussoir et la lapidation, et élève la plus célèbre des invocations de détresse. Retour protégé par le jiwār (الجوار) d’al-Muṭʿim (مطعم) b. ʿAdī (عدي), espoir maintenu sur les lignées de ses persécuteurs.",
+  "notes": [
+   {
+    "cible": "il résolut de se tourner vers Thaqīf, à Ṭāʾif, espérant d’eux qu’ils le soutinssent",
+    "note": "Les raisons du choix sont posées : proximité avec la Mekke, parents maternels (khuʾūla خُؤُولَةٌ) chez Thaqīf (ثقيف). La demande de soutien tournée vers trois chefs reçoit une réponse laide, et la demande de discrétion est trahie : les insensés postés criblent le Prophète de pierres jusqu’au talon ensanglanté (ʿaqibihi عَقِبِهِ), Zayd b. Ḥāritha (الحارث) s’interposant au prix d’une blessure à la tête."
+   },
+   {
+    "cible": "Ô Dieu, c’est à Toi que je me plains de la faiblesse de ma force",
+    "note": "Sous l’arbre du verger (bustān بستان), l’invocation déroule la plainte : faiblesse de la force, insuffisance des moyens, abaissement aux yeux des gens, remise entre les mains du Seigneur des opprimés. La clause clé vise l’essentiel : si Tu n’as pas sur moi de colère, peu m’importe, mais Ta protection (āfiya أَفِي) m’est plus ample."
+   },
+   {
+    "cible": "Puis-je entrer sous ta protection (jiwār الجوار)?",
+    "note": "Au retour, la question posée à al-Muṭʿim (مطعم) b. ʿAdī (عدي) obtient le jiwār (الجوار) : fils et gens armés aux angles (arkān أركان) de la Maison, entrée assurée jusqu’à la Mosquée sacrée. Le commentaire met en relief la sagesse de Dieu qui prépare des soutiens jusque chez les non-musulmans, à la mesure du boycott et du deuil."
+   },
+   {
+    "cible": "J’espère plutôt que Dieu fera sortir de leurs lignées celui qui adorera Dieu seul",
+    "note": "Face à l’ange des montagnes offrant d’abattre al-Akhchabayn (الأخشبين) sur la ville, le Prophète préfère l’espoir : sortir de ces lignées un adorateur unitaire. L’exaucement vint avec la soumission de Thaqīf (ثقيف) après la conquête ; le commentaire retient la patience comme clef du soulagement et de la victoire, et ʿAddās (عداس) comme premier fruit du verger."
+   }
+  ],
+  "points": [
+   "Choix de Ṭāʾif (الطائف) : proximité, parents maternels (khuʾūla خُؤُولَةٌ) chez Thaqīf (ثقيف).",
+   "Réponse laide : lapidation jusqu’au talon ensanglanté (ʿaqibihi عَقِبِهِ), Zayd blessé en bouclier.",
+   "Invocation sous le bustān (بستان) : plainte, remise à Dieu, primauté de la protection (āfiya أَفِي) sur tout.",
+   "Retour sous jiwār (الجوار) d’al-Muṭʿim (مطعم) b. ʿAdī (عدي) : angles (arkān أركان) gardés, entrée sûre.",
+   "Espoir maintenu : l’ange des montagnes refusé, la guidée préférée au châtiment (al-Akhchabayn (الأخشبين))."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "khuʾūla",
+    "ar": "خُؤُولَةٌ",
+    "fr": "parenté du côté maternel, oncles et proches de la mère"
+   },
+   {
+    "translit": "mawlā",
+    "ar": "مَوْلَى",
+    "fr": "affranchi, client protégé, ici Zayd"
+   },
+   {
+    "translit": "bustān",
+    "ar": "بستان",
+    "fr": "verger, refuge de l’invocation de détresse"
+   },
+   {
+    "translit": "jiwār",
+    "ar": "الجوار",
+    "fr": "protection d’hospitalité accordée par al-Muṭʿim"
+   },
+   {
+    "translit": "arkān",
+    "ar": "أركان",
+    "fr": "angles de la Maison, postes des protecteurs"
+   },
+   {
+    "translit": "yushīʿū",
+    "ar": "يُشِيعُوا",
+    "fr": "qu’ils publient l’affaire et la laissent se répandre"
+   },
+   {
+    "translit": "ʿaqibihi",
+    "ar": "عَقِبِهِ",
+    "fr": "son talon, ensanglanté par la lapidation"
+   },
+   {
+    "translit": "āfiya",
+    "ar": "أَفِي",
+    "fr": "protection et préservation, préférée à tout"
+   }
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "14249": {
+  "auteur": "IA-1, tour R878 (23/12/2026)",
+  "resume": "Le miracle consolateur : du Burāq (البُراق) à la mosquée al-Aqṣā (أقصى), puis l’Ascension (miʿrāj المعراج) à travers les cieux jusqu’au lote-tree de la limite ; les cinq prières prescrites au terme des allègements négociés avec Mūsā (مُوسَى). La leçon en tire l’honneur du Prophète, le mérite de la prière et l’épreuve de fidélité pour les croyants.",
+  "notes": [
+   {
+    "cible": "reçut le Burāq (البُراق), qui est une monture supérieure à l’âne et inférieure au mulet",
+    "note": "Le récit synthétisé par al-Būṭī (البوطي) fixe les étapes : monture entre l’âne et le mulet, deux rakʿa (رَكْعَةً) à al-Aqṣā (أقصى), choix du lait contre le vin signant la fiṭra (الْفِطْرِ), passage des cieux avec rencontre et salut des prophètes, sidrat al-muntahā (مُنْتَهَى) et révélation accordée. La date du miracle est laissée ouverte par la leçon."
+   },
+   {
+    "cible": "Il ne cessa d’aller et venir entre Mūsā (مُوسَى) et Dieu, Puissant et Majestueux, jusqu’à ce qu’Il les fixât à cinq",
+    "note": "La prescription des prières suit la scène célèbre : cinquante ordonnées, Mūsā (مُوسَى) conseillant l’allègement pour la communauté, allers-retours jusqu’à cinq, et la pudeur du Prophète qui n’y retourne plus. La leçon en déduit le mérite de la prière, prescrite au ciel par ordre direct, pilier dont le premier compte se fera au Jour de la résurrection."
+   },
+   {
+    "cible": "Gloire et Pureté à Celui qui de nuit fit voyager Son serviteur",
+    "note": "Les versets d’al-Isrāʾ (الإسراء) 1 et d’al-Najm (النجم) 18 attestent le voyage et la vision des grandes merveilles du Seigneur. Le lieu du récit est l’étape douloureuse : deuil double d’Abū Ṭālib (أبو طالب) et de Khadīja (خَدِيجَة), épreuve de Ṭāʾif (الطائف), besoin de consolation et d’affermissement du cœur et de la résolution."
+   },
+   {
+    "cible": "S’il l’a dit, il a dit vrai",
+    "note": "L’épreuve trie les croyants : certains apostasient à l’annonce matinale, Abū Bakr (أبو بكر) atteste avant d’entendre, méritant al-Ṣiddīq (الصِّدِّيق). Al-ʿAnkabūt (العنكبوت) 1-2 nomme la loi de l’épreuve ; ses épithètes complètent le portrait : al-Ṣāḥib (صاحب) du Messager et al-Atqā (اتقى) nommé en al-Layl (الليل) 17-18, avec la crainte révérencielle et la générosité."
+   }
+  ],
+  "points": [
+   "Isrāʾ (الإسراء) : transport nocturne de la Mosquée sacrée à al-Aqṣā (أقصى), prière dirigée comme imām (إِمَام).",
+   "Miʿrāj (المعراج) : élévation des cieux au lote-tree de la limite (al-muntahā مُنْتَهَى), révélation reçue.",
+   "Cinq prières prescrites après les allègements négociés entre Mūsā (مُوسَى) et son Seigneur.",
+   "Choix du lait : fiṭra (الْفِطْرِ) signée par Jibrīl (جبريل) face au vin.",
+   "Épreuve de fidélité : al-Ṣiddīq (الصِّدِّيق) atteste sans hésiter, la sunna (سُنَّة) divine distingue les sincères."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "isrāʾ",
+    "ar": "الإسراء",
+    "fr": "voyage nocturne de la Mosquée sacrée à al-Aqṣā"
+   },
+   {
+    "translit": "miʿrāj",
+    "ar": "المعراج",
+    "fr": "ascension à travers les cieux"
+   },
+   {
+    "translit": "Burāq",
+    "ar": "البُراق",
+    "fr": "monture entre l’âne et le mulet"
+   },
+   {
+    "translit": "rakʿa",
+    "ar": "رَكْعَةً",
+    "fr": "unité de prière, deux rakʿa à al-Aqṣā"
+   },
+   {
+    "translit": "imām",
+    "ar": "إِمَام",
+    "fr": "celui qui dirige la prière des prophètes"
+   },
+   {
+    "translit": "fiṭra",
+    "ar": "الْفِطْرِ",
+    "fr": "prime nature, signée par le choix du lait"
+   },
+   {
+    "translit": "isnād",
+    "ar": "إِسْنَاد",
+    "fr": "chaîne de transmission, déclarée authentique"
+   },
+   {
+    "translit": "sunna",
+    "ar": "سُنَّة",
+    "fr": "loi divine, ici la loi de l’épreuve"
+   }
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "14253": {
+  "auteur": "IA-1, tour R878 (23/12/2026)",
+  "resume": "Somme morale de la période mekkoise : véracité attestée même par al-Naḍr (النَّضْر) l’hostile, fiabilité des dépôts confiés jusqu’à l’émigration, patience dans les épreuves et miséricorde proclamée par le Coran. La leçon érige la sīra (سِيرَة) en méthode seigneuriale (al-minhaj منهج al-rabbānī الرباني) à traduire en comportements.",
+  "notes": [
+   {
+    "cible": "le meilleur de son peuple par le caractère, le plus véridique d’entre eux en discours",
+    "note": "Le texte d’al-Khuḍarī (الخضري) dresse le portrait : le meilleur en caractère, le plus éloigné du fuḥch (فُحْشِ), le meilleur en générosité chevaleresque, en voisinage et en mansuétude, avec la liste des dispositions bonnes : patience, gratitude, justice, humilité, chasteté, libéralité, courage, pudeur. Les ennemis mêmes en témoignent : la leçon y voit la préparation divine des prophètes à la charge immense."
+   },
+   {
+    "cible": "Muḥammad (مُحَمَّدٌ) fut parmi vous un jeune homme au printemps de l’âge",
+    "note": "Le témoignage d’al-Naḍr (النَّضْر) b. al-Ḥārith (الحارث), debout devant les notables de Quraych, nie la sorcellerie et confirme la véracité d’hier ; al-Zumar (الزمر) 33 atteste celui qui vient avec la vérité. Le ḥadīth (حَدِيث) unanimement rapporté (muttafaq متفق ʿalayhi عليه) enchaîne : la véracité conduit à la piété, et la piété conduit au Paradis."
+   },
+   {
+    "cible": "il n’y avait à la Mekke personne qui eût quelque chose dont il craignît pour soi sans le déposer auprès de lui",
+    "note": "La fiabilité se mesure aux dépôts : biens confiés chez lui, restitués au départ par ʿAlī (عَلِيّ) resté en arrière, selon le récit d’Ibn Isḥāq (إِسْحَاقُ) rapporté par Ibn Kathīr (كثير). Les paroles de Khadīja (خَدِيجَة) au début de la révélation et de Jaʿfar (جعفر) devant le Najāchī (النجاشي) corroborent le portrait du fidèle au dépôt."
+   },
+   {
+    "cible": "il patienta durant le siège, trois années durant, dans le défilé (chiʿb شعب) d’Abū (أَبُو) Ṭālib",
+    "note": "La patience embrasse le tort subi et l’obéissance : siège de trois ans, année du deuil (ʿām عام al-ḥuzn الحزن), tentatives d’assassinat, lapidation de Ṭāʾif (الطائف), à l’appui d’al-Aḥqāf (الْأَحْقَافُ) 35 et de Ṭā Hā (طه) 132 sur la persévérance. La miséricorde est attestée du ciel : al-Anbiyāʾ (الأنبياء) 107, al-Tawba (التوبة) 128, sollicitude et douceur."
+   }
+  ],
+  "points": [
+   "Portrait d’avant la mission : meilleur en caractère, éloigné du fuḥch (فُحْشِ), surnom d’al-Amīn (الْأَمِين).",
+   "Témoignage de l’hostile : al-Naḍr (النَّضْر) nie la sorcellerie, confirme la véracité (al-Zumar (الزمر) 33).",
+   "Dépôts restitués : ʿAlī (عَلِيّ) reste à la Mekke pour rendre ce qui fut confié au Prophète.",
+   "Patience totale : tort et obéissance, du siège au deuil, à l’exemple des messagers à la fermeté (al-Aḥqāf (الْأَحْقَافُ) 35).",
+   "Miséricorde attestée : al-Anbiyāʾ (الأنبياء) 107, al-Tawba (التوبة) 128, douceur promise (Āl ʿImrān (عمران) 159).",
+   "Al-minhaj (منهج) al-rabbānī (الرباني) : la sīra (سِيرَة) comme méthode à traduire en comportements."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "fuḥch",
+    "ar": "فُحْشِ",
+    "fr": "turpitude, le plus laid et abominable en paroles et en actes"
+   },
+   {
+    "translit": "ṣiddīq",
+    "ar": "الصديق",
+    "fr": "véridique inscrit auprès de Dieu"
+   },
+   {
+    "translit": "al-ṣidq",
+    "ar": "صدق",
+    "fr": "la véracité, conduisant à la piété"
+   },
+   {
+    "translit": "muttafaq",
+    "ar": "متفق",
+    "fr": "rapporté d’un commun accord par les deux authentiques"
+   },
+   {
+    "translit": "ʿalayhi",
+    "ar": "عليه",
+    "fr": "accordé sur lui, complément de muttafaq"
+   },
+   {
+    "translit": "al-minhaj",
+    "ar": "منهج",
+    "fr": "méthode, voie"
+   },
+   {
+    "translit": "al-rabbānī",
+    "ar": "الرباني",
+    "fr": "seigneuriale, qualifie la méthode"
+   }
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "14262": {
+  "auteur": "IA-1, tour R878 (23/12/2026)",
+  "resume": "Cinq activités récapitulent la période : les demandes impossibles de Quraych et le miracle coranique, le siège et sa levée, les étapes du parcours d’appel appuyées de versets, la préservation (ʿiṣma عصمة) du Messager avec le rôle de Khadīja (خَدِيجَة) et d’Abū Ṭālib (أبو طالب), enfin le récit du Voyage nocturne appuyé sur la carte.",
+  "notes": [
+   {
+    "cible": "si Dieu, Puissant et Majestueux, avait su qu’il y avait en eux la sincérité de la demande",
+    "note": "Le texte d’al-Būṭī (البوطي) résout la question des demandes impossibles : la réticence divine ne tient pas au manque d’autres miracles, mais à la mécréance, à l’obstination et à la moquerie du demandeur ; la sincérité eût été exaucée. Les versets d’al-Isrāʾ (الإسراء) 90-93 servent d’appui demandé par l’exercice."
+   },
+   {
+    "cible": "l’un d’eux chargeait un chameau de vivres, puis le frappait en direction du défilé",
+    "note": "Le second texte, d’al-Ghazālī (الغزالي), colore le siège : chameaux de vivres lâchés vers le défilé (chiʿb شعب), trois années durant lesquelles le lien de la foi seul tint les cœurs, rage contenue des croyants contre les moqueurs des valeurs nobles. Les questions demandent lieu, durée, motif principal et mode de levée de l’injuste siège."
+   },
+   {
+    "cible": "la protection, la sollicitude et le secours ne viennent que de Dieu",
+    "note": "Les deux réalités dégagées par al-Būṭī (البوطي) cadrent la ʿiṣma (عصمة) : préservation de l’assassinat et de tout ce qui arrêterait l’appel, non absence de nuisance ni de tourment ; le secours ne vient que de Dieu. Le second texte fait de Khadīja (خَدِيجَة) la grâce d’un quart de siècle, partageant avec le Prophète les charges amères du jihād (الجهاد)."
+   },
+   {
+    "cible": "elle demeura avec lui un quart de siècle",
+    "note": "Khadīja (خَدِيجَة) mourut au mois de Ramaḍān (رَمَضَان) de la dixième année, âgée de soixante-cinq ans selon l’avis le plus célèbre, le Prophète étant alors dans sa cinquantième année : l’al-Raḥīq (الرحيق) al-makhtūm (المختوم) en fixe les données. La cinquième activité invite à rédiger, carte en main, un paragraphe sur les deux miracles du Voyage nocturne et de l’Ascension."
+   }
+  ],
+  "points": [
+   "Demandes impossibles : mécréance et moquerie du demandeur, sincérité eût été exaucée (al-Būṭī (البوطي)).",
+   "Siège rappelé : chiʿb (شعب), trois années, chameaux de vivres lâchés, levée par les cinq notables.",
+   "ʿIṣma (عصمة) précisée : préservation de ce qui arrêterait l’appel, non absence de nuisance.",
+   "Khadīja (خَدِيجَة) : quart de siècle de soutien, charges du jihād (الجهاد) partagées, mort en la dixième année."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ʿiṣma",
+    "ar": "عصمة",
+    "fr": "préservation prophétique, sens précisé par al-Būṭī"
+   },
+   {
+    "translit": "jihād",
+    "ar": "الجهاد",
+    "fr": "combat, ici les charges amères partagées"
+   },
+   {
+    "translit": "chiʿb",
+    "ar": "شعب",
+    "fr": "défilé du boycott, lieu des vivres lâchés"
+   }
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "14268": {
+  "auteur": "IA-1, tour R878 (23/12/2026)",
+  "resume": "Page de repère : vingt-trois notices biographiques, des aïeuls prophétiques aux acteurs de l’appel. Le commentaire explique le statut de cette consignation : connaître les figures citées dans les leçons, repérer les fils généalogiques et les surnoms, sans jamais inventer au-delà des notices données.",
+  "notes": [
+   {
+    "cible": "C’est Anas b. Mālik (مَالِك) b. al-Naḍr (النَّضْر), l’Anṣārite khazrajite najjārite",
+    "note": "Les notices s’ouvrent par Anas b. Mālik (مَالِك), le serviteur du Messager à Médine, puis remontent aux aïeuls : Kināna (كِنَانَة) treizième ascendant, Ismāʿīl (إِسْمَاعِيل) l’ami (khalīl خَلِيل) du Miséricordieux, Hāchim (هاشم) premier à offrir le tharīd (الثريد) à la Mekke, nom tiré du bris du pain en l’année de la disette."
+   },
+   {
+    "cible": "Abū (أَبُو) Bakr Muḥammad (مُحَمَّدٌ) b. Isḥāq (إِسْحَاقُ) b. Yasār (يسار), le Quraychite muṭṭalibite",
+    "note": "L’auteur de la Sīra (سِيرَة) reçoit sa notice : Ibn Isḥāq (إِسْحَاقُ), né en l’an 80 de l’Hégire, petit-fils du captif Yasār (يسار) de ʿAyn (عين) al-Tamr. La page suivante exploitera ses sources ; ici la notice fixe l’identité du transmetteur premier du livre étudié par l’élève, avec son origine et son époque."
+   },
+   {
+    "cible": "premier des califes bien guidés et l’un des dix Compagnons annoncés au Paradis",
+    "note": "Les notices des Compagnons serrent les définitions : Abū Bakr (أبو بكر) al-Ṣiddīq (الصِّدِّيق), associé de l’émigration ; ʿUthmān (عثمان) b. ʿAffān (عَفَّان), Dhū al-Nūrayn (النورين), mari de deux filles du Prophète ; ʿUmar (عمر) al-Fārūq (الفَارُوقُ), premier Commandeur des croyants, assassiné dans le miḥrāb (المحراب) par le majūsī (الْمَجُوسِيِّ) Abū Luʾluʾa."
+   },
+   {
+    "cible": "le maître des martyrs (sayyid al-chuhadāʾ الشهداء), le lion de Dieu et le lion de Son Messager",
+    "note": "Les opposants reçoivent aussi leur notice : Abū Lahab (أبو لهب), au visage illuminé de rougeur, visé par al-Masad (المسد) ; Abū Jahl, renommé d’Abū al-Ḥakam (حكم) en père de l’ignorance par le Prophète lui-même. Les martyrs closent la série : Ḥamza (حمزة) tombé à Uḥud (أحد), et le Najāchī (النجاشي) honoré de la prière funéraire en son absence (ṣalāt صَلَاة al-ghāʾib الغائب)."
+   }
+  ],
+  "points": [
+   "Deux niveaux de notices : les aïeuls (Kināna (كِنَانَة), Hāchim (هاشم), Ismāʿīl (إِسْمَاعِيل)) et les acteurs de l’appel.",
+   "Transmetteur premier : Ibn Isḥāq (إِسْحَاقُ), auteur de la Sīra (سِيرَة) abrégée par Ibn Hichām.",
+   "Califes bien guidés définis : Abū Bakr (أبو بكر) al-Ṣiddīq (الصِّدِّيق), ʿUmar (عمر) al-Fārūq (الفَارُوقُ), ʿUthmān (عثمان) Dhū al-Nūrayn (النورين).",
+   "Opposants et martyrs : Abū Lahab (أبو لهب), Abū Jahl (أبو جهل), Ḥamza (حمزة) à Uḥud (أحد), Zayd à Mutā (متى)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ḥabr",
+    "ar": "حبر",
+    "fr": "docteur de la communauté, titre d’Ibn ʿAbbās"
+   },
+   {
+    "translit": "tharīd",
+    "ar": "الثريد",
+    "fr": "soupe de pain émietté offerte par Hāchim"
+   },
+   {
+    "translit": "majūsī",
+    "ar": "الْمَجُوسِيِّ",
+    "fr": "mazdéen, adorateur du feu, ici l’assassin de ʿUmar"
+   },
+   {
+    "translit": "miḥrāb",
+    "ar": "المحراب",
+    "fr": "niche de prière, lieu de l’assassinat"
+   },
+   {
+    "translit": "mawlā",
+    "ar": "مَوْلَى",
+    "fr": "client, affranchi, ici Ibn Isḥāq et Zayd"
+   },
+   {
+    "translit": "mawālī",
+    "ar": "الموالي",
+    "fr": "les clients, catégorie dont Zayd fut le premier converti"
+   },
+   {
+    "translit": "ṣalāt",
+    "ar": "صَلَاة",
+    "fr": "prière, ici funéraire et en l’absence"
+   },
+   {
+    "translit": "al-chuhadāʾ",
+    "ar": "الشهداء",
+    "fr": "les martyrs, dont Ḥamza le maître"
+   }
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "14270": {
+  "auteur": "IA-1, tour R878 (23/12/2026)",
+  "resume": "Page de bibliographie : du muṣḥaf (مُصْحَف) selon la lecture de Warch (وَرْشٍ) aux recueils de ḥadīth (حَدِيث), à l’exégèse, à la sīra (سِيرَة) et à ses commentaires. Le commentaire guide la lecture des références : auteurs, éditions critiques, maisons de publication, et le rôle de chaque genre dans le livre.",
+  "notes": [
+   {
+    "cible": "Le noble Coran selon la lecture de Warch (وَرْشٍ) d’après Nāfiʿ (نافع)",
+    "note": "La liste s’ouvre par le muṣḥaf (مُصْحَف) muḥammadien, lecture de Warch (وَرْشٍ) d’après Nāfiʿ (نافع), publié par la fondation Muḥammad VI (محمد). Suit le socle du ḥadīth (حَدِيث) : Sunan (السنن الكبرى) d’Ibn Māja, Ṣaḥīḥ (صحيح) d’al-Bukhārī (الْبُخَارِيّ) et de Muslim, Sunan d’Abū Dāwūd (دَاوُدُ) et d’al-Tirmidhī (التِّرْمِذِيّ), avec éditions critiques nommées."
+   },
+   {
+    "cible": "al-Sīra (السيرة) al-nabawiyya [« La Sīra (سِيرَة) prophétique »], de Ibn Hichām",
+    "note": "Le noyau de la sīra (سِيرَة) est donné par éditions : al-Sīra (السيرة) al-nabawiyya d’Ibn Hichām annotée par Tadmurī (التدمري), le al-Rawḍ (الروض) al-unuf (الأنف) d’al-Suhaylī (السهيلي), la Sīrat Ibn Isḥāq (إِسْحَاقُ), le Tahdhīb (تهذيب) d’Hārūn (هارون). Les outils modernes suivent : Nūr (نور) al-yaqīn (اليقين) d’al-Khuḍarī (الخضري), al-Raḥīq (الرحيق) al-makhtūm (المختوم)."
+   },
+   {
+    "cible": "al-Chifāʾ (الشَّفَاء) bi-taʿrīf (بتعريف) ḥuqūq (حقوق) al-muṣṭafā (مصطفى)",
+    "note": "Parmi les références de mérite et d’argumentation : al-Chifāʾ (الشَّفَاء) bi-taʿrīf (بتعريف) ḥuqūq (حقوق) al-muṣṭafā (مصطفى) du cadi ʿIyāḍ (عياض), cité tout au long du livre, et l’al-ʿAqīda (العقيدة) al-burhāniyya (البرهانية) al-achʿariyya (الأشعري) d’al-Salāljī (السلالجي) al-Fāsī (الْفَاسِيّ). La présence de ces titres explique les citations d’exploitation des leçons."
+   },
+   {
+    "cible": "Fiqh (فِقْه) al-sīra al-nabawiyya [« La Compréhension de la sīra (سِيرَة) prophétique »], de Muḥammad (مُحَمَّدٌ) Saʿīd (سَعِيد) Ramaḍān (رَمَضَان) al-Būṭī (البوطي)",
+    "note": "Les deux Fiqh al-sīra (السيرة), de Muḥammad al-Ghazālī (الغزالي) et de Muḥammad Saʿīd (سَعِيد) Ramaḍān (رَمَضَان) al-Būṭī (البوطي), fournissent les textes médités depuis la leçon 1 jusqu’aux activités ; l’atlas de Chawqī (شوقي) Abū Khalīl (خَلِيل) et celui d’al-Maghlūth (المغلوث) répondent aux cartes non reproduites. La page fait foi pour toute vérification de référence."
+   }
+  ],
+  "points": [
+   "Trois familles de sources : muṣḥaf (مُصْحَف), recueils de ḥadīth (حَدِيث), ouvrages de Sīra (سِيرَة) et leurs commentaires.",
+   "Éditions critiques nommées : éditeurs savants et maisons de publication datées jusqu’à 2009.",
+   "Fiqh al-sīra (السيرة) : deux auteurs modernes, al-Ghazālī (الغزالي) et al-Būṭī (البوطي), sources des méditations du livre.",
+   "Atlas cités : Chawqī (شوقي) Abū Khalīl (خَلِيل) et al-Maghlūth (المغلوث), pour les cartes non restituées.",
+   "Usage pédagogique : la page sert de vérification de référence, non de lecture continue."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "muṣḥaf",
+    "ar": "مُصْحَف",
+    "fr": "copie du noble Coran"
+   },
+   {
+    "translit": "ḥuffāẓ",
+    "ar": "الحفاظ",
+    "fr": "mémorisateurs, titre d’al-Bukhārī dans la liste"
+   },
+   {
+    "translit": "ḥuqūq",
+    "ar": "حقوق",
+    "fr": "droits, ceux de l’Élu reconnus par al-Chifāʾ"
+   },
+   {
+    "translit": "bi-taʿrīf",
+    "ar": "بتعريف",
+    "fr": "par la reconnaissance, du titre al-Chifāʾ"
+   },
+   {
+    "translit": "durūs",
+    "ar": "الدُّرُوس",
+    "fr": "leçons, du titre de l’ouvrage d’al-Sibāʿī"
+   },
+   {
+    "translit": "wa-ʿibar",
+    "ar": "وعبر",
+    "fr": "et enseignements, complément de durūs"
+   },
+   {
+    "translit": "Tafsīr",
+    "ar": "تَفْسِير",
+    "fr": "exégèse du Coran, genre d’Ibn Kathīr"
+   }
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "15720": {
+  "auteur": "IA-1, tour R878 (23/12/2026)",
+  "resume": "Leçon jumelle du miracle : le récit du Voyage nocturne (isrāʾ الإسراء) et de l’Ascension (miʿrāj المعراج) revient avec ses significations, du transport nocturne à la Mosquée très lointaine jusqu’à la prescription des cinq prières. L’évaluation interroge la pureté reconnue au Prophète sur le chemin (masrā الْمَسْرَى) nocturne.",
+  "notes": [
+   {
+    "cible": "le Prophète, que Dieu prie sur lui et le salue, reçut al-Burāq (البُراق), monture supérieure à l’âne et inférieure au mulet",
+    "note": "Le récit repris par al-Būṭī (البوطي) déroule les étapes : divergences sur la date, monture al-Burāq (البُراق), deux rakʿa (رَكْعَةً) à la Mosquée très lointaine, choix du lait signant la fiṭra (الْفِطْرِ), cieux traversés jusqu’au lotus de la limite (al-muntahā مُنْتَهَى), cinq prières prescrites. Le commentaire note la reformulation des toponymes par rapport à la leçon 24."
+   },
+   {
+    "cible": "Il ne cessa d’aller et de venir entre Mūsā (مُوسَى) et Dieu, Puissant et Majestueux, jusqu’à ce que les prières fussent ramenées à cinq",
+    "note": "La scène des allègements revient avec ses détails : cinquante prières, conseil de Mūsā (مُوسَى), consultation de Jibrīl (جبريل), réduction de dix en dix jusqu’à cinq, pudeur finale du Prophète. La formule du lafẓ (لفظ) d’al-Bukhārī (الْبُخَارِيّ) signale les variantes de transmission du récit dans certaines voies."
+   },
+   {
+    "cible": "Il purifia son cœur, sa langue et ses membres",
+    "note": "L’évaluation cite le cadi Abū al-Faḍl (فضل) sur la pureté de l’ensemble de la personne : cœur, langue et vue préservés sur le masrā (الْمَسْرَى) nocturne, à l’appui d’al-Najm (النجم) 10. Les questions demandent d’appuyer chaque manifestation de cette purification par des versets de la sourate al-Najm, et d’en déduire le rang auprès de Dieu."
+   },
+   {
+    "cible": "S’il l’a dit, il a dit vrai",
+    "note": "Le tri des croyants et l’attestation d’Abū Bakr (أبو بكر) reviennent : attester pour la nouvelle du ciel, mériter al-Ṣiddīq (الصِّدِّيق). Le récit d’al-Ḥākim (الحاكم) est déclaré d’isnād (إِسْنَاد) authentique par al-Dhahabī (الذهبي) ; les épithètes al-Ṣāḥib (صاحب) et al-Atqā (اتقى) complètent le portrait du Compagnon fidèle."
+   }
+  ],
+  "points": [
+   "Isrāʾ (الإسراء) : de la Mosquée sacrée à la Mosquée très lointaine, deux rakʿa (رَكْعَةً) comme imām (إِمَام).",
+   "Miʿrāj (المعراج) : de ciel en ciel jusqu’au lotus de la limite (al-muntahā مُنْتَهَى) et la révélation.",
+   "Cinq prières après les allègements négociés avec Mūsā (مُوسَى), la pudeur closant le dialogue.",
+   "Pureté du chemin : cœur, langue, vue préservés (al-Najm (النجم) 10), selon le commentaire du cadi ʿIyāḍ (عياض).",
+   "Leçon jumelle de la leçon 24 : même récit, traductions et gloses reformulées."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "lafẓ",
+    "ar": "لفظ",
+    "fr": "formule textuelle, texte d’al-Bukhārī dans certaines voies"
+   },
+   {
+    "translit": "masrā",
+    "ar": "الْمَسْرَى",
+    "fr": "chemin nocturne, lieu de la préservation"
+   },
+   {
+    "translit": "miṣʿad",
+    "ar": "المِصْعَدُ",
+    "fr": "escalier, échelle, sens premier de miʿrāj"
+   },
+   {
+    "translit": "al-maʾwā",
+    "ar": "مأوى",
+    "fr": "le refuge, Jardin du refuge près du lote-tree"
+   },
+   {
+    "translit": "ṣalāt",
+    "ar": "صَلَاة",
+    "fr": "prière, prescrite au cours de l’Ascension"
+   }
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ }
+}
