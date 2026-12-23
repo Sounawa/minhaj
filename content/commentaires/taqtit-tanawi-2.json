@@ -282,6 +282,876 @@
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h30-510": {
+      "auteur": "IA-1, tour R876 (23/12/2026)",
+      "resume": "La onzième leçon chante deux règles d’un même souffle : la distance du diamètre (buʿd al-quṭr بعد القطر) au sinus de la latitude multiplié par le sinus de l’inclinaison, et la demi-équation (niṣf al-faḍla نصف الفضلة) par ses deux voies, la tangente doublée ou la division de la distance du diamètre par l’aṣl muṭlaq (الأصل المطلق) ; les définitions posent l’équinoxe comme étalon de tout le calcul des parts.",
+      "notes": [
+        {
+          "cible": "l’un mesuré verticalement au diamètre du cercle (la distance du diamètre), l’autre horizontalement sur le cercle lui-même",
+          "note": "Le couple annoncé par les objectifs est fait de deux arcs d’un même cercle diurne : la distance du diamètre se mesure perpendiculairement au diamètre de l’orbite, la demi-équation se mesure sur le cercle lui-même ; la première règle la longueur relative du jour, la seconde en nomme l’excès ou le défaut sur l’étalon équinoxal."
+        },
+        {
+          "cible": "multiplie [le] sinus de l’inclinaison",
+          "note": "Le premier vers donne la voie mère : au sinus de la latitude, « multiplie » le sinus de l’inclinaison, l’impératif أَجِرْ vocalisé à la kasre de l’imprimé ; dans le système des ansāb (الأنساب), la multiplication des rapports est une addition des valeurs, la somme revenant au rayon par le retranchement."
+        },
+        {
+          "cible": "ce par quoi la moitié du jour autre que l’équinoxe excède la moitié du jour d’équinoxe",
+          "note": "La définition prend la moitié du jour d’équinoxe, toujours six heures, comme étalon : la demi-équation est la différence, en plus ou en moins, de tout autre jour ; sa réalité est un arc du cercle de l’orbite entre l’un des bouts du diamètre et l’horizon, nul quand les deux arcs se valent."
+        },
+        {
+          "cible": "et ouvre sur la citation d’al-ʿIlmī",
+          "note": "L’exploitation ouvre sur la citation d’al-ʿIlmī (العلمي), consignée lettre à lettre : à l’équinoxe l’orbite du soleil est le cercle qui partage le jour et la nuit, et dès l’inclinaison l’orbite reste parallèle, élevée au nord ou abaissée au sud, ce qui accroît l’un des deux arcs ; la distance du diamètre y est définie comme la ligne descendue du centre de l’orbite perpendiculairement au sol."
+        }
+      ],
+      "points": [
+        "Deux règles d’un même souffle : la distance du diamètre au sinus, la demi-équation par tangente ou par division.",
+        "L’équinoxe, six heures, sert d’étalon : la demi-équation est l’excès ou le défaut de tout autre jour.",
+        "L’évaluation fait opérer les deux voies sur des valeurs données (9,13355 et 9,74713 ; 9,75617 et 9,62362).",
+        "L’exploitation cite al-ʿIlmī (العلمي) : au solstice, l’orbite s’élève au nord ou s’abaisse au sud, et la distance du diamètre est la ligne du centre de l’orbite abaissée perpendiculairement au sol."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "buʿd al-quṭr",
+          "ar": "بعد القطر",
+          "fr": "la distance du diamètre, arc mesuré perpendiculairement au diamètre de l’orbite"
+        },
+        {
+          "translit": "niṣf al-faḍla",
+          "ar": "نصف الفضلة",
+          "fr": "la demi-équation, excès ou défaut du jour sur l’étalon de l’équinoxe"
+        },
+        {
+          "translit": "aṣl muṭlaq",
+          "ar": "الأصل المطلق",
+          "fr": "l’origine absolue, divisant de la seconde voie"
+        },
+        {
+          "translit": "madār",
+          "ar": "مدار",
+          "fr": "l’orbite, circonférence imaginaire tracée par le soleil diurne"
+        },
+        {
+          "translit": "ansāb",
+          "ar": "الأنساب",
+          "fr": "les rapports, système d’al-ʿIlmī où multiplier revient à additionner"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h30-511": {
+      "auteur": "IA-1, tour R876 (23/12/2026)",
+      "resume": "La douzième leçon quitte la versification : le matn (مَتْن) en prose de la Marqāt al-ḥisāb (مرقاة الحساب) donne la règle mère de toutes les parts, la demi-équation ajoutée à quatre-vingt-dix degrés en concordance ou retranchée en discordance ; l’exécution se déroule en temps local puis en temps de Greenwich, du coucher réel au lever légal.",
+      "notes": [
+        {
+          "cible": "Certains pensent que l’observation du coucher du soleil et de son lever est une chose facile",
+          "note": "Le préambule démonte une évidence trompeuse : le relief, les conditions climatiques et d’autres causes rendent l’observation directe incertaine ; d’où le détour savant par le demi-arc du jour et le demi-arc de la nuit, extraits chaque jour avant toute part de prière."
+        },
+        {
+          "cible": "le demi-arc du jour: la durée qui sépare le midi du lever du soleil ou de son coucher",
+          "note": "Les deux définitions se répondent par symétrie : le demi-arc du jour se mesure depuis le midi, le demi-arc de la nuit depuis le minuit, toutes deux en degrés temporels ; doubler l’un rend l’arc entier, et leur somme vaut le jour entier, vingt-quatre heures ou trois cent soixante degrés."
+        },
+        {
+          "cible": "pour obtenir la différence entre les deux heures, il faut la connaissance de l’ajustement du temps et de la longitude du pays",
+          "note": "Le second volet passe au temps de Greenwich : l’ajustement du temps (taʿdīl az-zamān تعديل الزمن) se prend dans la table des minutes, et la longitude du pays (ṭūl al-balad طول البلد) donne la différence entre les deux heures ; s’y ajoutent les minutes de l’horizon, dix au coucher, huit au lever, qui séparent le coucher réel du légal."
+        },
+        {
+          "cible": "nous les déroulons aux heures",
+          "note": "La charte-résumé replie la leçon en deux branches symétriques : le coucher réel, corrigé des minutes de l’horizon, devient le coucher légal local, puis, de la différence entre les deux heures, le coucher en temps de Greenwich ; la branche du lever suit le même chemin en retranchant les minutes."
+        }
+      ],
+      "points": [
+        "La règle mère : la demi-équation ajoutée à 90° rend le demi-arc du jour, retranchée rend le demi-arc de la nuit, l’inverse en discordance.",
+        "Double programme : les deux parts d’abord en temps local, puis en temps de Greenwich.",
+        "La conversion 110°.05′ rend 7 heures, 20 minutes et 20 secondes, exercice de l’évaluation recalculable.",
+        "Le coucher réel et le légal diffèrent de dix minutes, le lever de huit, aux minutes de l’horizon."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "maġrib",
+          "ar": "المغرب",
+          "fr": "le coucher du soleil, première part méatique"
+        },
+        {
+          "translit": "šurūq",
+          "ar": "الشروق",
+          "fr": "le lever du soleil"
+        },
+        {
+          "translit": "niṣf qaws an-nahār",
+          "ar": "نصف قوس النهار",
+          "fr": "le demi-arc du jour, mesuré depuis le midi"
+        },
+        {
+          "translit": "niṣf qaws al-layl",
+          "ar": "نصف قوس الليل",
+          "fr": "le demi-arc de la nuit, mesuré depuis le minuit"
+        },
+        {
+          "translit": "taʿdīl az-zamān",
+          "ar": "تعديل الزمن",
+          "fr": "l’ajustement du temps, table des minutes dite équation du temps"
+        },
+        {
+          "translit": "ṭūl al-balad",
+          "ar": "طول البلد",
+          "fr": "la longitude du pays, second terme de la différence entre les deux heures"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h30-512": {
+      "auteur": "IA-1, tour R876 (23/12/2026)",
+      "resume": "Ce treizième slot n’est pas un chapitre de la manẓūma (مَنْظُومَة) mais le second bloc didactique intercalé par le manuel : quatre activités de consolidation des acquis des leçons 8 à 12, du fiqh (فِقْه) mālikite de l’instant légal du coucher jusqu’à la présentation collective du dossier des heures de prière.",
+      "notes": [
+        {
+          "cible": "Que je fixe mes connaissances et que j’exploite mes acquisitions astronomiques et légales",
+          "note": "Les objectifs tiennent le double registre du manuel entier : les acquisitions astronomiques et légales (sharʿiyya شرعية) s’exercent ensemble, et le verbe أستثمر est tranché au recoupement de deux lectures contre une première passe écartée, l’arbitrage consigné comme partout dans la livraison."
+        },
+        {
+          "cible": "Dit al-Ḥaṭṭāb, que Dieu lui fasse miséricorde",
+          "note": "La première activité ouvre sur un long extrait de fiqh (فِقْه) mālikite sur l’instant légal du coucher du soleil, sous le renvoi de marge [Mawāhib al-jalīl مواهب الجليل, t. 2, p. 24], la grande somme du mālikite Abū ʿAbdallāh al-Ḥaṭṭāb (الْحَطَّاب) ar-Raḥūnī al-Marrakushi, citation longue d’une dizaine de lignes consignée mot à mot."
+        },
+        {
+          "cible": "je travaille en coopération avec mes amis, sous la supervision de l’enseignant(e), en formant trois groupes",
+          "note": "La deuxième activité est un travail d’équipes : trois groupes, chacun extrait les données astronomiques d’un des jours du tableau, comme le mercredi 4 shaʿbān (شعبان) 1440 ou le lundi 12 rabīʿ (ربيع) ath-thānī ; la colonne du groupe reste à remplir par l’élève."
+        },
+        {
+          "cible": "accomplis ce qui suit",
+          "note": "La troisième activité donne trois exercices individuels : la différence entre les deux heures pour la longitude d’Oujda, 1°.56, le 10 octobre, l’extraction des données du jour, la part demandée ; la longitude est consignée telle qu’imprimée et corroborée par la position d’Oujda à 1°.56′ ouest de Greenwich."
+        },
+        {
+          "cible": "présenter les résultats de l’activité des élèves désignée dans l’exploitation de la huitième leçon",
+          "note": "La quatrième activité organise la présentation collective des dossiers de heures de prière, l’objet renvoyant à l’exploitation (al-istithmār الِاسْتِثْمَارُ) de la huitième leçon, « préparation d’un dossier » ; le mot الثامن est tranché au recoupement de deux lectures contre la passe التاسع écartée."
+        }
+      ],
+      "points": [
+        "Le bloc intercale consolidation et leçons : il ne porte aucun matn (مَتْن), seulement des activités.",
+        "Le fiqh (فِقْه) et l’astronomie s’y mêlent : l’instant légal du coucher (al-Ḥaṭṭāb الْحَطَّاب) et les tables du jour.",
+        "Les arbitrages de lecture de la livraison sont consignés à l’intérieur même des consignes.",
+        "La boucle du dossier, ouvert à la leçon 8, se referme ici par la présentation collective."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "nashāṭ",
+          "ar": "النشاط",
+          "fr": "l’activité, les quatre blocs de consolidation"
+        },
+        {
+          "translit": "sharʿiyya",
+          "ar": "الشرعية",
+          "fr": "légal, ce qui relève de la Loi révélée"
+        },
+        {
+          "translit": "al-Ḥaṭṭāb",
+          "ar": "الحطاب",
+          "fr": "le mālikite auteur des Mawāhib al-jalīl, mort en 963"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h30-513": {
+      "auteur": "IA-1, tour R876 (23/12/2026)",
+      "resume": "La leçon est appuyée sur le chapitre du dāʾir (الدائر) de la manẓūma (مَنْظُومَة) : le couple du dāʾir, l’arc de jour, et de son faḍl (الفضل), l’excès, extrait d’après la hauteur de l’astre, y est résumé en trois vers ; la règle conduit des deux préservés (maḥfūẓān المحفوظان) au demi-faḍl par la voie sinusoïdale.",
+      "notes": [
+        {
+          "cible": "Le dāʾir, son faḍl et la hauteur comptent parmi les demandes fondamentales",
+          "note": "Le préambule fonde le chapitre : le dāʾir (دار), son faḍl (فضل) et la hauteur sont les demandes fondamentales de nombreux chapitres de la science des horaires (mīqāt الميقات), car le réglage des temps de la prière et la connaissance de la qibla en dépendent ; deux questions ouvrent la matière, le sens astronomique et la règle d’extraction."
+        },
+        {
+          "cible": "Le dāʾir du ciel est ce qui s’est écoulé du lever du soleil jusqu’à ton heure",
+          "note": "La définition partage le dāʾir (دار) selon la position de l’heure : ce qui s’est écoulé du lever jusqu’à ton heure si elle était avant le midi, ce qui reste pour le coucher si elle était après ; sa réalité est un arc du cercle de l’orbite entre l’horizon et l’astre, du côté proche du levant ou du couchant, et le faḍl (فضل) en est la part complémentaire."
+        },
+        {
+          "cible": "nous prenons la hauteur de l’astre et nous ajoutons son complétement au complétement de la ghāya",
+          "note": "La règle déroule la voie : la moitié de la somme du complétement de la hauteur et du complétement de la ghāya (الغاية) se nomme premier préservé (maḥfūẓ المحفوظ), le second préservé est le premier diminué du complétement de la ghāya ; les valeurs sinus des deux préservés, diminuées de la valeur sinus de l’origine absolue, rendent la valeur sinus du demi-faḍl (نصف الفضل)."
+        },
+        {
+          "cible": "je recopie le tableau suivant dans mon cahier",
+          "note": "L’exploitation confie à l’élève le tableau à cinq colonnes : le complétement de la hauteur, le complétement de la ghāya (الغاية), les deux préservés, la valeur sinus de l’origine absolue puis celle du demi-faḍl du dāʾir (دار) ; les cases de réponses sont consignées vides telles qu’imprimées."
+        }
+      ],
+      "points": [
+        "Trois vers du chapitre du dāʾir (دار) portent toute la règle, la troisième ligne tronquée d’une élision pointée après دائرةُ.",
+        "La charte plie la règle en sept encadrés chaînés, des deux préservés au demi-faḍl (نصف الفضل).",
+        "L’exemple appliqué extrait le dāʾir (دار) et son faḍl (فضل) pour une hauteur de 30° au 26° du Verseau, latitude de Rabat 34°.01, le 15 février.",
+        "L’évaluation demande la figure dessinée pour une hauteur supposée de 50° et le calcul du 18 mai pour la latitude 34°.20.",
+        "La préparation ouvre le chapitre suivant : le premier et le second ẓuhr (ظُهْر)."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "dāʾir",
+          "ar": "الدائر",
+          "fr": "l’arc de jour, écoulé depuis le lever ou restant pour le coucher"
+        },
+        {
+          "translit": "faḍl",
+          "ar": "الفضل",
+          "fr": "l’excès du dāʾir, sa part complémentaire"
+        },
+        {
+          "translit": "maḥfūẓ",
+          "ar": "المحفوظ",
+          "fr": "le préservé, quantité intermédiaire de la règle"
+        },
+        {
+          "translit": "ghāya",
+          "ar": "الغاية",
+          "fr": "la limite du croissant de la hauteur, dont le complétement entre dans la somme"
+        },
+        {
+          "translit": "tamām",
+          "ar": "التمام",
+          "fr": "le complétement de la hauteur ou de la ghāya"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h30-514": {
+      "auteur": "IA-1, tour R876 (23/12/2026)",
+      "resume": "La leçon est appuyée sur le chapitre du ẓuhr (الظهر) de la manẓūma (مَنْظُومَة) : le couple des deux ẓuhr se déduit du rapport entre l’ombre de la culmination et la même ombre chargée d’un quart de qāma (القامة) ; le premier ouvre le temps obligatoire, le second est le retard recommandé pour saisir la grâce de la prière en commun.",
+      "notes": [
+        {
+          "cible": "Parmi les conditions d’obligation de la prière du ẓuhr, il y a que le soleil traverse le point du midi",
+          "note": "Le préambule part de la condition d’obligation, le franchissement du point du midi et la reprise de croissance de l’ombre, puis nomme la coutume : certaines mosquées des villes anciennes du Maroc retardent la prière d’un temps pour que les gens saisissent la grâce de la prière en commun, ce que les horlogers nomment le second ẓuhr (ظُهْر)."
+        },
+        {
+          "cible": "Le second ẓuhr est celui dont il est recommandé de retarder la prière en commun",
+          "note": "La définition mesure le retard : le second ẓuhr (ظُهْر) est retardé quand un quart de qāma (قَامَ) s’est ajouté à l’ombre de la ghāya (الغاية) ; la glose fixe la constante du chapitre, la qāma de douze doigts (aṣbāʿ أصابع), son quart valant 03, et la ghāya étant la culmination où le soleil est au cœur du ciel."
+        },
+        {
+          "cible": "que je me familiarise avec le premier ẓuhr et le second ẓuhr et la différence entre eux",
+          "note": "Les objectifs ordonnent la matière : les deux ẓuhr (ظُهْر) et leur différence, la règle de la part du premier, l’extraction de la part du second ; l’analyse suit exactement ce double programme, définition du premier à l’entrée de son temps, définition du second au quart de qāma (قَامَ) ajouté."
+        },
+        {
+          "cible": "je calcule le temps du second ẓuhr local pour le jour où la ghāya du soleil est 79°.19′",
+          "note": "L’évaluation applique la règle au jour dont la ghāya (الغاية) est 79°.19′, la valeur sinus de l’origine absolue 9,88073 et la hauteur du second ẓuhr (ظُهْر) 38°.02′ ; l’exploitation propose deux villes et deux jours, Rabat le 10 novembre 2021 et Tiznit le 9 décembre 2021, les cases laissées à l’élève."
+        }
+      ],
+      "points": [
+        "Le premier ẓuhr (ظُهْر) entre à l’écart du zénith, évalué par les astronomes légaux à une demi-degree temporelle, deux minutes.",
+        "Le vers ajoute la qāma (قَامَ) entière à l’ombre de la ghāya (الغاية) pour l’ʿaṣr, son quart pour le niẓhar, le second ẓuhr (ظُهْر).",
+        "Le déroulé ajoute aux minutes de tamkīn (تمكين) (05′) au temps du zénith, puis la différence entre les deux heures pour Greenwich.",
+        "La préparation ouvre le chapitre du premier ʿaṣr (العصر) : faḍl du dāʾir, étapes, conversion au temps de Greenwich."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "ẓuhr",
+          "ar": "الظهر",
+          "fr": "la prière du milieu du jour, ici au pluriel des deux moments"
+        },
+        {
+          "translit": "qāma",
+          "ar": "القامة",
+          "fr": "l’unité d’ombre de douze doigts, constante du chapitre"
+        },
+        {
+          "translit": "ghāya",
+          "ar": "الغاية",
+          "fr": "la culmination de la hauteur du soleil"
+        },
+        {
+          "translit": "aṣbāʿ",
+          "ar": "أصابع",
+          "fr": "les doigts, unité de mesure des ombres"
+        },
+        {
+          "translit": "tamkīn",
+          "ar": "التمكين",
+          "fr": "les minutes d’aisance ajoutées au temps du zénith"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h30-515": {
+      "auteur": "IA-1, tour R876 (23/12/2026)",
+      "resume": "La leçon est appuyée sur le chapitre de l’ʿaṣr (العصر) de la manẓūma (مَنْظُومَة) : le premier ʿaṣr, dernier des temps du ẓuhr (ظُهْر) quand l’ombre a dépassé l’ombre du midi d’une qāma (القامة), premier des trois temps de l’ʿaṣr chez les imams autres qu’Abū Ḥanīfa (حنيفة) ; la règle conduit du faḍl (فضل) du dāʾir (دار) à la part, du temps local à Greenwich.",
+      "notes": [
+        {
+          "cible": "les savants calculateurs d’horaires ont mis en place pour cela un procédé facile et précis",
+          "note": "Le préambule contraste deux voies : le rèsidu de l’ombre ou d’autres moyens d’un côté, le procédé des muwaqqitūn (المؤقتون) de l’autre, le faḍl du dāʾir (دار) ; deux questions ouvrent le chapitre, la définition du faḍl du dāʾir de la hauteur du premier ʿaṣr (عصر) et ses étapes d’extraction."
+        },
+        {
+          "cible": "Le premier ʿaṣr est le dernier des temps du ẓuhr",
+          "note": "La définition enchaîne les écoles : le premier ʿaṣr (عصر) clôt le temps du ẓuhr (ظُهْر) quand l’ombre dépasse l’ombre du midi d’une qāma (قَامَ), et il est le premier des trois temps de l’ʿaṣr (عصر) chez les imams autres qu’Abū (أَبُو) Ḥanīfa (حنيفة) ; l’ʿaṣr compte trois temps que la leçon pose d’emblée."
+        },
+        {
+          "cible": "Le faḍl du dāʾir de la hauteur du premier ʿaṣr est ce qui s’est écoulé du midi",
+          "note": "Le faḍl (فضل) du dāʾir (دار) de la hauteur du premier ʿaṣr (عصر) est ce qui s’est écoulé du midi jusqu’au moment de cette hauteur ; il est la demande fondamentale pour connaître le temps de l’ʿaṣr (عصر) en un jour donné et pour une latitude de pays donnée, et la chaîne de calcul le rend par le double du demi-faḍl (نصف الفضل) des deux préservés."
+        },
+        {
+          "cible": "Si tu veux la part du premier ʿaṣr, dépense le faḍl du dāʾir de la hauteur du premier ʿaṣr en heures",
+          "note": "La règle finale convertit : le faḍl (فضل) du dāʾir (دار) dépensé en heures rend la part du premier ʿaṣr (عصر) au temps local ; ajoutée la différence entre les deux heures, la part se produit au temps de Greenwich, le même enchaînement que les leçons des parts du jour."
+        }
+      ],
+      "points": [
+        "Le vers du chapitre est la seconde ligne du vers de la leçon 16, les lectures natives consignées lettre à lettre.",
+        "Deux chaînes encadrent la règle : huit étapes pour le faḍl (فضل) du dāʾir (دار), six pour la hauteur du premier ʿaṣr (عصر).",
+        "L’exemple appliqué calcule le faḍl (فضل) du dāʾir (دار) pour la latitude de Rabat 34°.01.",
+        "L’évaluation demande la différence entre les données de l’ʿaṣr (عصر) premier et du second ẓuhr (ظُهْر), et la hauteur pour un mantisse de 27.53.",
+        "L’exploitation confie le tableau du 10 avril 2022 pour Rabat, les cases vides laissées à l’élève."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "ʿaṣr",
+          "ar": "العصر",
+          "fr": "la prière de l’après-midi, à trois temps"
+        },
+        {
+          "translit": "ghāya",
+          "ar": "الغاية",
+          "fr": "la culmination de la hauteur du soleil"
+        },
+        {
+          "translit": "ẓill",
+          "ar": "الظل",
+          "fr": "l’ombre, matière première de toute la règle"
+        },
+        {
+          "translit": "faḍl ad-dāʾir",
+          "ar": "فضل الدائر",
+          "fr": "l’excès du dāʾir, écoulé du midi au moment demandé"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h30-516": {
+      "auteur": "IA-1, tour R876 (23/12/2026)",
+      "resume": "La leçon poursuit le chapitre de l’ʿaṣr (العصر) : le second ʿaṣr, le retard recommandé pour la prière en commun, évalué par les savants à une coudée ou deux de qāma (القامة) après la première ; le vers de la leçon 15 est repris pour la hauteur et le faḍl du dāʾir (الدائر), et la part se déroule au temps de Greenwich.",
+      "notes": [
+        {
+          "cible": "Les savants ont évalué la durée pendant laquelle il est possible de retarder le temps de l’ʿaṣr",
+          "note": "Le préambule nomme l’unité du retard : une coudée (ḍirāʿ ذراع) ou deux coudées de qāma après la première qāma, durée à laquelle les savants ont donné le nom de second ʿaṣr (عصر) ; trois questions suivent, la définition, la hauteur et le faḍl (فضل) du dāʾir (دار), les étapes de la part."
+        },
+        {
+          "cible": "Le second ʿaṣr est ce vers quoi il est recommandé de retarder la prière de l’ʿaṣr pour la prière en commun",
+          "note": "La définition mesure le retard recommandé : une qāma (قَامَ) et un quart ajoutés sur l’ombre de la culmination, et l’imprimé scelle le choix, « c’est cela qui est pratiqué et auquel on se fie généralement » ; la glose du vers fixe le faḍl (فضل) du dāʾir (دار) entre le temps et le midi, et « ce qui s’est écoulé » renvoie à ce qui a déjà été extrait en plus d’une occasion."
+        },
+        {
+          "cible": "dit le faqīh muwaqqit Muḥammad al-Būjirfāwī",
+          "note": "La consultation du poème (al-istishār الاستشهار) cite le faqīh muwaqqit Muḥammad al-Būjīrfāwī (البوجيرفاوي), que Dieu lui fasse miséricorde : trois vers consignés tels qu’imprimés portent le second ʿaṣr (عصر), le temps demandé, l’ajout sur le reste et les quinze parts du décompte."
+        },
+        {
+          "cible": "tu obtiens la part du second ʿaṣr au temps de Greenwich",
+          "note": "La règle finale est celle du premier ʿaṣr (عصر) à l’altitude près : le faḍl (فضل) du dāʾir (دار) dépensé en heures rend la part au temps local, augmentée de la différence entre les deux horloges elle se produit au temps de Greenwich ; la définition du faḍl est la même, ce qui s’est écoulé du midi jusqu’au moment de la hauteur du second ʿaṣr."
+        }
+      ],
+      "points": [
+        "Le vers est la seconde ligne du vers de la leçon 15, les lectures natives 600 dpi consignées lettre à lettre.",
+        "L’évaluation part de l’ombre donnée en coudées, 15.20, le rapport de la qāma (قَامَ) rendu par les tables du livre.",
+        "La préparation ouvre le chapitre de l’ʿišāʾ (عِشَاء) : le šafaq, le far et le qaṭ (قَطْ) à expliquer.",
+        "Le déroulé ajoute la qāma (قَامَ) (12) et son quart (03) à l’ombre de la culmination pour l’ombre du second ʿaṣr (عصر)."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "dhirāʿ",
+          "ar": "الذراع",
+          "fr": "la coudée, mesure du retard de l’ʿaṣr"
+        },
+        {
+          "translit": "al-Būjīrfāwī",
+          "ar": "البوجيرفاوي",
+          "fr": "le faqīh muwaqqit auteur des trois vers de la consultation"
+        },
+        {
+          "translit": "istishhār",
+          "ar": "الاستشهار",
+          "fr": "la consultation du poème, rubrique de la leçon"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h30-517": {
+      "auteur": "IA-1, tour R876 (23/12/2026)",
+      "resume": "La leçon ouvre le chapitre de l’ʿišāʾ (العشاء) et du šafaq (الشفق) de la manẓūma (مَنْظُومَة) : chez les Mālikites, le temps entre par la disparition du šafaq rouge, premier des deux shafuq, réalisée quand le soleil s’enfonce de dix-sept degrés sous l’horizon occidental ; le beyt règle le complétement de l’élévation et le faḍl (فضل) depuis le midi.",
+      "notes": [
+        {
+          "cible": "se rattache, chez les Mālikites, à la disparition du šafaq rouge",
+          "note": "Le préambule fixe l’autorité mālikite : l’entrée du temps se rattache à la disparition du šafaq (الشفق) rouge, et les Maghrébins la réalisent quand le soleil s’est enfoncé de dix-sept degrés sous l’horizon occidental ; deux questions suivent, le sens du šafaq et l’extraction de la part pour tout pays."
+        },
+        {
+          "cible": "Il s’étend jusqu’au temps où l’on peut voir, après le coucher du soleil et à l’œil nu, les astres de première grandeur",
+          "note": "Les divisions du šafaq (الشفق) se mesurent à la vue : le šafaq usuel s’étend au temps où Sirius la syrienne (aš-šiʿrā al-yamāniyya الشعرى اليمانية) se voit encore à l’œil nu, le soleil étant enfoncé de six degrés ; le šafaq légal, lui, porte la disparition du rouge à dix-sept degrés."
+        },
+        {
+          "cible": "lʿišāʾ (le šafaq): sa définition, ses divisions, son temps",
+          "note": "L’analyse partage la leçon en deux chefs, la définition, les divisions et le temps d’abord, l’extraction de la part au temps de Greenwich d’après le šafaq (الشفق) rouge ensuite ; le temps fait le débat des écoles, la majorité de l’Umma et les trois imams sur le rouge, Abū (أبو) Ḥanīfa (حنيفة) sur le blanc."
+        },
+        {
+          "cible": "ce qui s’est écoulé du passage au méridien jusqu’au temps de lʿišāʾ",
+          "note": "La glose du beyt transpose aux temps du soir l’acception éprouvée : « du midi » est ce qui s’est écoulé du passage au méridien jusqu’au temps de l’ʿišāʾ (العشاء), la même acception que le faḍl (فضل) du dāʾir (دار) des leçons 15 à 17, portée du soleil levant de l’après-midi au soleil enfoncé du crépuscule."
+        }
+      ],
+      "points": [
+        "Le beyt porte deux lignes, la seconde tronquée par des points, la définition du šafaq (الشفق) vient du commentaire même d’al-ʿIlmī (العلمي).",
+        "Le šafaq (الشفق) est le brouillard répandu sur l’horizon occidental, le léger se nomme ghabash (الغبش).",
+        "Le débat des couleurs traverse les écoles : le rouge pour la majorité et les trois imams, le blanc pour Abū (أبو) Ḥanīfa (حنيفة).",
+        "La règle d’extraction suit : du midi écoulé jusqu’au temps de l’ʿišāʾ (العشاء), puis la conversion au temps de Greenwich."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "šafaq",
+          "ar": "الشفق",
+          "fr": "le crépuscule rouge de l’horizon occidental, premier des deux"
+        },
+        {
+          "translit": "ghabash",
+          "ar": "الغبش",
+          "fr": "le brouillard léger répandu du šafaq sur la terre"
+        },
+        {
+          "translit": "aš-šiʿrā al-yamāniyya",
+          "ar": "الشعرى اليمانية",
+          "fr": "Sirius la syrienne, astre de première grandeur du repère usuel"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h30-518": {
+      "auteur": "IA-1, tour R876 (23/12/2026)",
+      "resume": "La leçon poursuit le chapitre pour l’aube : le beyt du šafaq et du faǧr (الفجر) porte qaz et qaṭ, et le ğummal (الجُمَّل) déchiffre qaṭ, qāf cent et ṭāʾ (الطاء) neuf, la distance zénithale du soleil au temps du faǧr, cent neuf degrés ; la définition pose dix-neuf degrés sous l’horizon oriental, les deux aubes et le temps de la grâce suivent.",
+      "notes": [
+        {
+          "cible": "109° par le calcul des lettres du ğummal",
+          "note": "La glose du beyt déchiffre le mot-scénario qaṭ (قَطْ) par le ğummal, le calcul des lettres : qāf (قَاف) cent et ṭāʾ (الطاء) neuf rendent cent neuf degrés, la distance du soleil au zénith au temps du faǧr (الفجر) ; la lettre que la leçon 18 réservait à la leçon 19 trouve ici son éclat, la dépression orientale de l’aube posée par le seul mot du vers."
+        },
+        {
+          "cible": "Le faǧr est la clarté répandue sur l’horizon oriental",
+          "note": "La définition, sous la source rouge [az-ziyāda du Ḥall al-ʿuqda (حَلّ العُقْدَة), p. 31], pose le faǧr : la clarté répandue sur l’horizon oriental par les rayons du soleil avant son lever, celui-ci se trouvant à dix-neuf degrés de l’horizon, en miroir des dix-sept degrés du crépuscule occidental."
+        },
+        {
+          "cible": "le faǧr est double: véridique et fallacieux",
+          "note": "Les divisions scindent l’aube : le faǧr (الفجر) fallacieux, nommé premier, s’élève en forme allongée comme la queue du loup (dhanab ذنب as-sirḥān) puis disparaît, la Voie lactée (al-mijarra المجرة) blanche montant avant lui trompe l’œil ; le faǧr véridique s’étend sur l’horizon et engage le temps de la prière."
+        },
+        {
+          "cible": "le temps de la prière de l’aube commence du lever du faǧr second",
+          "note": "Le temps fait consensus sur ses bornes, du lever du faǧr (الفجر) véridique au lever du soleil, et débat sur la grâce : la majorité, Mālik (مَالِك), al-Layth b. Saʿd (سعد), ash-Shāfiʿī, Aḥmad (أَحْمَد) et Dāwūd (دَاوُدُ), préfère le tajyīs, la ténèbre de la fin de nuit, à l’isfār (الإسفار), et leurs arguments sont consignés tels qu’imprimés."
+        }
+      ],
+      "points": [
+        "Le beyt complet est consigné avec la vocalisation arbitrée sur les lectures natives 600 dpi de la leçon 19.",
+        "Qaṭ (قَطْ) par le ğummal : cent neuf degrés de distance zénithale pour l’aube.",
+        "Les deux aubes, fallacieuse puis véridique, séparent l’illusion du temps légal.",
+        "La règle d’extraction de la part du faǧr (الفجر) suit les étapes éprouvées des autres parts."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "faǧr",
+          "ar": "الفجر",
+          "fr": "l’aube, clarté de l’horizon oriental avant le lever"
+        },
+        {
+          "translit": "ğummal",
+          "ar": "الجُمَّل",
+          "fr": "le calcul des lettres, qāf cent et ṭāʾ neuf rendent 109°"
+        },
+        {
+          "translit": "mijarra",
+          "ar": "المجرة",
+          "fr": "la Voie lactée, blanche, trompe l’œil avant l’aube"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h30-519": {
+      "auteur": "IA-1, tour R876 (23/12/2026)",
+      "resume": "Ce vingtième slot n’est pas un chapitre de la manẓūma (مَنْظُومَة) : troisième bloc didactique, il consolide les leçons 14 à 19 par quatre activités, la Risāla (الرسالة) d’Ibn Abī (أَبِي) Zayd al-Qayrawānī (الْقَيْرَوَانِيّ) lue en accompagnement, les ateliers (waršāt ورشات) conduits par leur grille, le tableau des quatre parts à remplir et la passe de suivi des dossiers.",
+      "notes": [
+        {
+          "cible": "en quoi mes acquis se sont-ils réalisés",
+          "note": "Les objectifs inversent la formule des leçons : à la première personne, l’élève s’interroge sur ce qu’il a consolidé, connaissance, exploitation des acquisitions astronomiques et légales, créativité (al-ʾījādiyya الإِيجَادِيَّةِ) consignée telle qu’imprimée."
+        },
+        {
+          "cible": "a dit Ibn Abī Zayd al-Qayrawānī, que Dieu lui fasse miséricorde",
+          "note": "La première activité est une lecture accompagnée : un long extrait de la Risāla (الرسالة), l’épitre de fiqh mālikite qui règne sur l’enseignement traditionnel marocain depuis le Xe siècle, portant les temps légaux des cinq prières, sous la référence rouge du [متن الرسالـة]."
+        },
+        {
+          "cible": "le travail des ateliers",
+          "note": "La deuxième activité organise le travail d’ateliers (waršāt ورشات) : la grille de pilotage en trois colonnes imprimées, le plan de préparation, les étapes de réalisation, les étapes de réalisation et d’exploitation, la colonne de droite portant la phase de plan divisée en ses deux volets."
+        },
+        {
+          "cible": "je recopie le tableau suivant dans mon cahier",
+          "note": "La troisième activité est un exercice de remplissage : le tableau des quatre parts du jour, les deux ẓuhr (ظُهْر) et les deux ʿaṣr (عصر), dont trois valeurs du demi-faḍl (نصف الفضل) sont données et le reste confié à l’élève, chaque résultat écrit dans sa case appropriée."
+        }
+      ],
+      "points": [
+        "Le bloc intercale la consolidation sans chapitre de la manẓūma (مَنْظُومَة), comme les slots 13 et 20.",
+        "La Risāla (الرسالة) ancre les temps légaux dans l’autorité du fiqh (فِقْه) mālikite.",
+        "La grille d’ateliers outille le travail collectif de la préparation à l’exploitation.",
+        "La quatrième activité poursuit le suivi du dossier ouvert à la leçon 8."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "Risāla",
+          "ar": "الرسالة",
+          "fr": "l’épitre d’Ibn Abī Zayd al-Qayrawānī, somme mālikite élémentaire"
+        },
+        {
+          "translit": "waršāt",
+          "ar": "الورشات",
+          "fr": "les ateliers, forme du travail collectif de la deuxième activité"
+        },
+        {
+          "translit": "ʾījādiyya",
+          "ar": "الإيجادية",
+          "fr": "la créativité, troisième visée des objectifs du bloc"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h30-520": {
+      "auteur": "IA-1, tour R876 (23/12/2026)",
+      "resume": "La vingt-et-unième leçon ouvre la famille de l’azimut (as-samt السمت) de la manẓūma (مَنْظُومَة) : l’amplitude du lever et du coucher, petit arc de l’horizon entre le jour supposé et l’équinoxe, et la hauteur sans azimut (al-irtifāʿ alladhī lā samta lahu الارتفاع الذي لا سمت له), le double chaînon qui mène à l’azimut de la qibla.",
+      "notes": [
+        {
+          "cible": "Parmi les exigences de l’extraction de l’azimut de la qibla",
+          "note": "Le préambule pose l’office que le calcul sert : l’extraction de l’azimut de la qibla exige la connaissance de l’amplitude orientale et occidentale, et l’établissement de la ligne de l’orient et de l’occident repose sur le fondement de la hauteur sans azimut ; le triple chaînon ordonne toute la leçon."
+        },
+        {
+          "cible": "L’amplitude du lever est un petit arc du cercle de l’horizon",
+          "note": "Les deux définitions jumelles mesurent l’écart à l’équinoxe : l’amplitude du lever est un petit arc de l’horizon entre le lever de la part au jour supposé et son lever au jour de l’équinoxe, l’amplitude du coucher en fait autant du côté occidental ; les gloses du vers les rendent soumises à la direction de la déclinaison, au nord ou au sud."
+        },
+        {
+          "cible": "La hauteur sans azimut est la hauteur qui n’a pas de direction",
+          "note": "La hauteur sans azimut ne connaît ni le nord ni le sud : sa réalité est la hauteur de la part alors qu’elle se trouve sur le cercle premier des azimuts, la circonférence passant par les deux pôles du cercle du midi et de l’horizon ; elle n’existe que sous deux conditions, consignées telles qu’imprimées."
+        },
+        {
+          "cible": "J’extrais le rapport sinusoïdal de la hauteur sans azimut pour une déclinaison du soleil de 23°.08′",
+          "note": "L’évaluation applique la règle au cas limite de la déclinaison nordique 23°.08′ avec le complétement de la latitude de Fès, 55°.56′, et demande d’abord les conditions d’existence de la hauteur sans azimut, la définition précédant l’opération."
+        }
+      ],
+      "points": [
+        "L’onglet porte ici « les réalisations des élèves », là où la leçon 9 portait les objectifs de la leçon.",
+        "Le matn (مَتْن) est un couple d’hémistiches, la glose lie l’amplitude à la direction de la déclinaison.",
+        "Le cercle premier des azimuts passe par les deux pôles du midi et de l’horizon.",
+        "La préparation ouvre le chapitre de l’azimut pour une hauteur donnée, l’étape suivante vers la qibla."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "saʿa",
+          "ar": "السعة",
+          "fr": "l’amplitude du lever ou du coucher, écart à l’équinoxe sur l’horizon"
+        },
+        {
+          "translit": "as-samt",
+          "ar": "السمت",
+          "fr": "l’azimut, la direction dont la hauteur ici se passe"
+        },
+        {
+          "translit": "awwal as-sumūt",
+          "ar": "أول السموت",
+          "fr": "le cercle premier des azimuts, passant par les deux pôles du midi et de l’horizon"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h30-521": {
+      "auteur": "IA-1, tour R876 (23/12/2026)",
+      "resume": "La vingt-deuxième leçon poursuit la famille de l’azimut (السمت) : la portion d’azimut (ḥiṣṣat as-samt حصة السمت), son ajustement (taʿdīl التعديل) et l’azimut de la hauteur, dit azimut du temps ; le matn (مَتْن) est le plus ample du livre jusqu’ici, six beyts de la manẓūma (مَنْظُومَة) consignés lettre à lettre.",
+      "notes": [
+        {
+          "cible": "la connaissance de la portion d’azimut, de son ajustement et de l’azimut de la hauteur est parmi les fondements",
+          "note": "Le préambule élève la matière au rang de socle : aucun étudiant de la science du tawqīt (التوقيت) et de l’astronomie n’y échappe, la portion d’azimut, son ajustement et l’azimut de la hauteur étant parmi les fondements de l’accomplissement des ouvrages astronomiques et mériotiques."
+        },
+        {
+          "cible": "L’étendue (saʿa), en langue: la direction visée",
+          "note": "La définition part de la langue puis resserre l’usage : en langue la direction visée, en usage la quantité de l’écart du soleil d’avec le cercle premier des azimuts, la circonférence au-dessus de la ligne de l’équinoxe ; la portion d’azimut est ce même écart retenu dans le calcul des six beyts."
+        },
+        {
+          "cible": "L’azimut de la hauteur ou l’azimut du temps est la quantité de l’écart du soleil",
+          "note": "L’azimut de la hauteur, au temps donné, est un arc du cercle de l’horizon entre le cercle de hauteur et le cercle premier des azimuts ; par lui se connaît l’écart du soleil au levant-couchant en tout temps du jour, et par lui se déterminent les quatre directions, le fondement de l’orient de la qibla."
+        },
+        {
+          "cible": "le reste après la soustraction, son nom est le rapport sinusoïdal de la portion d’azimut",
+          "note": "La glose du vers nomme le résultat : sāma (سما) est le reste après la soustraction, le rapport sinusoïdal de la portion d’azimut ; « en réalité » porte le cas d’accord de la latitude et de la déclinaison dans la direction, le cas inverse commandant l’ajustement enseigné au second volet."
+        }
+      ],
+      "points": [
+        "Six beyts portent la règle, le matn (مَتْن) le plus ample du livre jusqu’à cette leçon.",
+        "L’analyse déroule deux volets : la portion d’azimut et son ajustement, puis l’azimut de la hauteur supposée.",
+        "L’onglet porte « les réalisations des élèves » comme à la leçon 21.",
+        "L’azimut du temps détermine les quatre directions, la marche vers l’azimut de la Mecque."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "ḥiṣṣat as-samt",
+          "ar": "حصة السمت",
+          "fr": "la portion d’azimut, écart du soleil au cercle premier"
+        },
+        {
+          "translit": "taʿdīl as-samt",
+          "ar": "تعديل السمت",
+          "fr": "l’ajustement de l’azimut selon la direction"
+        },
+        {
+          "translit": "samt al-irtifāʿ",
+          "ar": "سمت الارتفاع",
+          "fr": "l’azimut de la hauteur, dit azimut du temps"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h30-522": {
+      "auteur": "IA-1, tour R876 (23/12/2026)",
+      "resume": "La vingt-troisième leçon clôt la famille de l’azimut (السمت) de la manẓūma (مَنْظُومَة) : le faḍl (الفضل) du cercle de hauteur qui n’a pas d’azimut, rendu par la voie éprouvée des deux préservés (maḥfūẓān المحفوظان), conduit à la détermination des quatre directions par le quart répondant (ar-rubʿ al-mujīb الربع المجيب).",
+      "notes": [
+        {
+          "cible": "Pour connaître le moment de la hauteur qui n’a pas d’azimut",
+          "note": "Le préambule pose le programme en quatre questions : le moment de la hauteur sans azimut pour déterminer les quatre directions le jour requis, le faḍl (فضل) du cercle de hauteur, la règle de son extraction, et la manière de trancher les directions par le quart répondant et ses compagnons d’usage."
+        },
+        {
+          "cible": "leur superficie: multiplie le rapport sinusoïdal du premier maḥfūẓ",
+          "note": "L’explication déchiffre la langue du beyt : la « superficie » (saṭḥuhumā سَطْحُهُمَا) est le produit des deux sinus, le rapport sinusoïdal du premier préservé multiplié par celui du second, l’accusatif du vers devenant addition ; la seconde entrée pose le جنب, le côté qui porte la moitié du faḍl (فضل)."
+        },
+        {
+          "cible": "Le faḍl du cercle pour la hauteur qui n’a pas d’azimut est ce qui reste jusqu’au midi",
+          "note": "La définition double selon l’heure de l’opération : ce qui reste jusqu’au midi au moment de la hauteur sans azimut si l’opération est avant le midi, ce qui s’est écoulé du midi jusqu’au moment de cette hauteur si elle est après ; la règle ajoute les complétements, moitié de la somme, retranchement, produit des sinus."
+        },
+        {
+          "cible": "cette leçon embrasse ce qui suit",
+          "note": "L’analyse porte les irrégularités de l’imprimé consignées telles quelles : le يآتي pour يأتي, et le second chef imprimé ثامنًا, « huitièmement », pour ثانيا, « deuxièmement », la graphie du tirage gardée lettre à lettre dans la livraison."
+        }
+      ],
+      "points": [
+        "Deux beyts portent la règle, variante du beyt du dāʾir avec اِحْفَظْ وَاطْرَحْ, retiens et retranche.",
+        "Les quatre directions se tranchent par le quart répondant (ar-rubʿ الربع al-mujīb المجيب) et les usages voisins.",
+        "L’extraction des contenus scinde la règle : la moitié du faḍl (فضل) d’abord, le faḍl tout entier ensuite.",
+        "La définition du faḍl (فضل) suit le partage avant midi, après midi, éprouvé depuis la leçon du dāʾir (الدائر)."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "saṭḥuhumā",
+          "ar": "سَطْحُهُمَا",
+          "fr": "leur superficie, le produit des deux sinus du beyt"
+        },
+        {
+          "translit": "ar-rubʿ al-mujīb",
+          "ar": "الربع المجيب",
+          "fr": "le quart répondant, trancheur des quatre directions"
+        },
+        {
+          "translit": "istikhrāj al-maḍāmīn",
+          "ar": "استخراج المضامين",
+          "fr": "l’extraction des contenus, rubrique de la leçon"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h30-523": {
+      "auteur": "IA-1, tour R876 (23/12/2026)",
+      "resume": "La vingt-quatrième leçon ouvre la famille de la qibla de la manẓūma (مَنْظُومَة) : l’azimut de la Mecque (سَمَتْ مَكَّةُ), arc du cercle maximum du pays demandeur entre l’équinoxe et le cercle passant par les pôles des deux horizons ; quatre beyts règlent le complétement de la latitude de la Mecque et la différence des longitudes, jusqu’à l’orientation du miḥrāb (المحراب).",
+      "notes": [
+        {
+          "cible": "Dépendent beaucoup de choses légales",
+          "note": "Le préambule ancre le thème dans le droit : la prière, la construction des mosquées, l’ensevelissement des morts et d’autres choses légales dépendent de la connaissance de l’azimut de la qibla, et Dieu, Puissant et Majestueux, a ordonné à Son Prophète, que la prière et le salut soient sur lui, de tourner son visage vers la direction sacrée."
+        },
+        {
+          "cible": "le rapport sinusoïdal de la différence entre la longitude de la Mecque et celle du pays",
+          "note": "L’explication déchiffre les deux mots-clés du beyt : « l’expression des longitudes » est le rapport sinusoïdal de la différence entre la longitude de la Mecque et celle du pays où l’azimut est demandé, et « retiens ce qui s’épuise » est le conservé entre les deux tables, la matière du calcul des quatre beyts."
+        },
+        {
+          "cible": "L’azimut de la Mecque est un arc du cercle maximum du pays",
+          "note": "La définition pose la figure : un arc du cercle maximum du pays demandeur entre l’équinoxe, le milieu du jour, et le cercle passant par les pôles des deux horizons, du pays demandeur et du pays dont l’azimut est cherché ; l’extraction déroule ensuite les étapes jusqu’à la direction."
+        },
+        {
+          "cible": "cette leçon embrasse ce qui suit",
+          "note": "L’application porte les graphies du tirage consignées telles quelles : التَّطْبِيْلُ imprimé pour التطبيق, et يَتَنَمَّلُ imprimé pour يتضمن ; deux volets suivent, l’azimut de la Mecque d’abord, la connaissance de sa direction, son accueil et le réglage du miḥrāb (المحراب) ensuite."
+        }
+      ],
+      "points": [
+        "Quatre beyts portent la règle, les longitudes des deux pays dans le premier hémistiche.",
+        "La définition s’appuie sur le cercle maximum et les pôles des deux horizons.",
+        "L’extraction des contenus scinde la matière : le faṣl (فصل) des longitudes, les étapes de l’azimut et du miḥrāb (المحراب).",
+        "Les irrégularités de l’imprimé (التطبيل, يتنمّل) sont consignées lettre à lettre dans la livraison."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "samt Makkah",
+          "ar": "سمت مكة",
+          "fr": "l’azimut de la Mecque, arc du grand cercle du pays demandeur"
+        },
+        {
+          "translit": "miḥrāb",
+          "ar": "المحراب",
+          "fr": "la niche d’orientation de la mosquée, dressée selon l’azimut"
+        },
+        {
+          "translit": "faṣl aṭ-ṭūl",
+          "ar": "فصل الطول",
+          "fr": "la différence des longitudes de la Mecque et du pays"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h30-524": {
+      "auteur": "IA-1, tour R876 (23/12/2026)",
+      "resume": "La vingt-cinquième leçon est la troisième séance d’activités du livre, {leçons 21 à 24}, après {1-6}, {8-12} et {14-19} : elle investit le quadrilatère de l’amplitude et de l’azimut (السمت), de l’extrait du tafsīr d’al-Qurṭubī (الْقُرْطُبِيّ) sur le changement de qibla jusqu’à la sortie pratique avec le quart répondant (ar-rubʿ al-mujīb الربع المجيب).",
+      "notes": [
+        {
+          "cible": "que je stabilise et consolide les connaissances acquises des leçons précédentes",
+          "note": "Les produits de l’apprentissage (muntaǧāt at-taʿallum مُنْتَجَاتُ التَّعَلُّمِ) double la visée : stabiliser et consolider les connaissances des leçons précédentes, développer les habiletés du calcul, de l’induction, de l’analyse et de l’application, les trois items consignés tels qu’imprimés."
+        },
+        {
+          "cible": "Dit l’imām al-Qurṭubī",
+          "note": "La première activity ouvre sur l’extrait d’al-Qurṭubī (القرطبي), que Dieu lui fasse miséricorde, dans son tafsīr (تَفْسِير) du verset du changement de visage [al-Baqara: 143], le passage du face-à-face céleste à la qibla de la mosquée sacrée, l’autorité exégétique mettant le calcul au service du droit."
+        },
+        {
+          "cible": "la graduation du nord 90 au sud 90",
+          "note": "La seconde activité donne la figure de l’imprimé, le quart répondant avec son échelle graduée et ses éléments numérotés : l’échelle horizontale court du nord 90 au sud 90 de part et d’autre du zéro, la figure consignée d’après la passe native avec les réserves d’usage."
+        },
+        {
+          "cible": "l’enseignant(e) transfère la cohorte des élèves vers la cour de l’établissement",
+          "note": "La troisième activité prescrit la sortie pratique : la cour de l’établissement ou un lieu qui reçoit les rayons du soleil, pour appliquer la manière de déterminer les quatre directions, l’azimut de la qibla, la ligne de rang et l’orientation du miḥrāb (المحراب) par le quart répondant, étape par étape."
+        }
+      ],
+      "points": [
+        "La bannière de l’imprimé porte الدرس 25 selon le décompte du livre.",
+        "La graphie التَّشَاطُ pour النشاط est consignée telle qu’imprimée.",
+        "La sortie pratique relie le calcul du bureau au terrain de la mosquée.",
+        "Le quadrilatère traité va de l’amplitude du lever à l’azimut de la Mecque."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "muntaǧāt",
+          "ar": "المنتجات",
+          "fr": "les produits de l’apprentissage, visées du bloc d’activités"
+        },
+        {
+          "translit": "al-Qurṭubī",
+          "ar": "القرطبي",
+          "fr": "l’imām exégète, auteur du grand tafsīr cité sur la qibla"
+        },
+        {
+          "translit": "ṣaff",
+          "ar": "الصف",
+          "fr": "la ligne de rang des prières, dressée par le quart répondant"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h30-525": {
+      "auteur": "IA-1, tour R876 (23/12/2026)",
+      "resume": "La vingt-sixième leçon n’est plus un درس de la progression mais l’appendice poétique du livre : le matn (مَتْن) entier de l’ʿUmda (العمدة) fī at-tawqīt, chapitre après chapitre, de l’ajustement par proportionnalité à l’azimut de la Mecque auguste, chaque beyt consigné tel qu’imprimé avec sa vocalisation.",
+      "notes": [
+        {
+          "cible": "le matn de l’Appui dans le calcul des heures",
+          "note": "La page d’ouverture porte le grand titre مَتْنُ العِمْدَةِ فِي التَّوْقِيْتِ et la dédicace au savant du ciel, mon seigneur Muḥammad (مُحَمَّدٌ) ibn Muḥammad al-ʿIlmī (العلمي), que Dieu lui fasse miséricorde : le poème entier que l’élève a mémorisé chapitre après chapitre se trouve enfin réuni."
+        },
+        {
+          "cible": "l’ajustement de ce qui est entre les deux lignes",
+          "note": "Le premier chapitre réglé en vert donne l’ajustement par proportionnalité, l’interpolation conduite aux leçons 15 et 16 : le beyt de la relation de l’imām (إِمَام) au qui ajoute, comme le rapport de la différence, pose la règle d’interpolation dont toutes les tables du livre usent."
+        },
+        {
+          "cible": "Cinq beyts, les mêmes que l’encadré de la leçon 23",
+          "note": "Le poème redonne, beyt pour beyt, les règles des leçons : le dāʾir (دَائِر) et son faḍl (فضل) de la leçon 22, la hauteur du midi et de l’ʿaṣr (عصر) des leçons 14 et 15, le crépuscule et l’aube des leçons 18 et 19, la portion d’azimut de la leçon 22 ; l’appendice est la table de correspondance de toute l’année."
+        },
+        {
+          "cible": "l’azimut de la Mecque auguste",
+          "note": "Le dernier chapitre, à la page 211, clôt le poème par la connaissance de l’azimut de la Mecque, que Dieu l’accroisse en honorification et en générosité : la fin visée de toute la science des horaires, la qibla, ferme la manẓūma (مَنْظُومَة) comme elle ouvre la famille des leçons finales."
+        }
+      ],
+      "points": [
+        "Les chapitres du poème suivent la géographie du livre : logarithmes, sinus, arcs, flèche, ombres, puis les grandeurs du jour.",
+        "Les beyts des encadrés des leçons se retrouvent identiques dans l’appendice, les vocalisations arbitrées consignées.",
+        "Les chapitres des levers des astres fixes et du milieu du jour dépassent le programme des prières, le ciel entier du tawqīt (التوقيت).",
+        "Le poème se mémorise : la préparation des leçons l’a commandé chapitre après chapitre toute l’année."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "naẓm",
+          "ar": "النظم",
+          "fr": "le poème didactique, forme du matn"
+        },
+        {
+          "translit": "ʿUmda",
+          "ar": "العمدة",
+          "fr": "l’Appui, titre du poème d’al-ʿIlmī"
+        },
+        {
+          "translit": "bayt",
+          "ar": "البيت",
+          "fr": "le vers, unité de la manẓūma"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h30-526": {
+      "auteur": "IA-1, tour R876 (23/12/2026)",
+      "resume": "Ce vingt-septième slot n’est pas un chapitre de la manẓūma (مَنْظُومَة) mais le lexique du livre, posé après le matn (مَتْن) complet et ses gloses : vingt et un termes en table, du lūġārītam (اللوغاريتم) des premières leçons au faḍl ad-dāʾir (الفضل الدائر) des dernières, chacun défini comme dans la leçon qui l’a porté.",
+      "notes": [
+        {
+          "cible": "les vingt et un mots de l’année",
+          "note": "Sous la bannière كشّاف المُصطلحات الفلكيّة والميقاتيّة, l’explicitation des termes d’astronomie et de mīqāt (الميقات), le livre réunit en table, aux pages 212-213 du volume, la colonne du terme face à sa signification : les vingt et un mots de l’année, du logarithme des premières leçons au faḍl ad-dāʾir (الفضل الدائر) des dernières."
+        },
+        {
+          "cible": "Chaque définition est celle du livre lui-même",
+          "note": "Les définitions reprennent, mot pour mot, celles des leçons elles-mêmes : l’élève qui sait relire cette table sait de quoi il a parlé toute l’année, le lexique ne disant rien que les leçons n’ont déjà dit, mais les disant au vocabulaire pur."
+        },
+        {
+          "cible": "les six dernières les grandeurs du jour",
+          "note": "La table se partage en trois tranches : les cinq premières les outils du calcul, du logarithme aux deux ombres ; les cinq suivantes les données célestes des leçons 8 à 10 ; les six dernières les grandeurs du jour que les leçons 13 à 19 ont converties en heures de prière, le faḍl (فضل) du dāʾir (دار), les demi-arcs, l’origine absolue, la ghāya (الغاية)."
+        }
+      ],
+      "points": [
+        "Vingt et une entrées, une à trois lignes chacune, consignées telles qu’imprimées.",
+        "L’ordre de la table suit la progression des leçons, du calcul pur aux heures de prière.",
+        "La position dans l’imprimé est vérifiée depuis le fihrist (الفهرس), p. 212, les notices à la p. 214."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "kaššāf",
+          "ar": "الكشّاف",
+          "fr": "l’explicitation, bannière du lexique"
+        },
+        {
+          "translit": "muṣṭalaḥ",
+          "ar": "المصطلح",
+          "fr": "le terme, première colonne de la table"
+        },
+        {
+          "translit": "dalāla",
+          "ar": "الدلالة",
+          "fr": "la signification, seconde colonne de la table"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h30-527": {
+      "auteur": "IA-1, tour R876 (23/12/2026)",
+      "resume": "Ce vingt-huitième slot n’est pas un chapitre de la manẓūma (مَنْظُومَة) mais la galerie des portraits qui fait suite au lexique : huit notices biographiques sous la bannière تَرَاجَم الأَعْلَام, du géomètre de Bagdad au muwaqqit (المؤقت) de l’Anjra, la chaîne du tawqīt (التوقيت) de Bagdad à Fès, de Damas au Caire, de Marrakech à l’Anjra.",
+      "notes": [
+        {
+          "cible": "Les huit notices sont consignées telles qu’imprimées",
+          "note": "Les huit notices se lisent en table, l’entête الأعلام, « l’autorité savante », face à تراجمهم, « leur notice biographique », répétée à chaque page du livre, avec leur traduction française ; les passages vocalisés de l’imprimé sont consignés lettre à lettre et les arbitrages au zoom natif 200-300 dpi sont notés en fin de table."
+        },
+        {
+          "cible": "Les arbitrages natifs sont consignés au fil des notices",
+          "note": "La livraison garde ses décisions visibles : le mot الأوائلِ de la notice d’al-Ḫwārizmī est tranché au sens des Anciens, la graphie imprimée demeure limite lisible au 200 dpi, les passes des transcriptions notées et la leçon régularisée écartée faute de lection imprimée sûre ; la passe تَرايِم de la bannière est écartée au zoom natif."
+        },
+        {
+          "cible": "La galerie porte le sceau du livre",
+          "note": "Deux savants du Maroc contemporain, al-ʿIlmī (العلمي), l’auteur de la manẓūma (مَنْظُومَة) que l’élève déclame depuis la première leçon, et ar-Rammašānī (الرمشاني), l’auteur des tables logarithmiques, côtoient al-Ḫwārizmī (الخوارزمي) et Ibn al-Haytham, Ibn al-Bannāʾ (البناء) de Marrakech et Ibn al-Šāṭir (الشاطر) de Damas, Ibn ʿAbd ar-Razzāq (الرَّزَّاقُ) de Marrakech et Būzīd de l’Anjra ; la chaîne du tawqīt (التوقيت) se lit d’un bout à l’autre de la table."
+        }
+      ],
+      "points": [
+        "Huit notices, en table comme le lexique, imprimées pp. 214-216 du volume.",
+        "L’auteur de la manẓūma (مَنْظُومَة) figure parmi ses propres autorités, la chaîne vivante.",
+        "La géographie traverse Bagdad, Damas, le Caire, Marrakech, Fès et l’Anjra.",
+        "Les notices donnent à chaque nom cité dans les leçons son portrait d’origine."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "tarāǧim",
+          "ar": "التراجم",
+          "fr": "les notices biographiques, bannière du slot"
+        },
+        {
+          "translit": "aʿlām",
+          "ar": "الأعلام",
+          "fr": "les autorités savantes, première colonne de la table"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     }
   }
 }

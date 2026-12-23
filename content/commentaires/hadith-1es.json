@@ -822,6 +822,52 @@
         }
       ],
       "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "13014": {
+      "auteur": "IA-1, tour R876 (23/12/2026)",
+      "resume": "La présentation du manuel de ḥadīth (حديث) de première année : le Muwaṭṭaʾ (الْمُوَطَّأ) de l’imam Mālik (مَالِك) avec le commentaire d’al-Zarqānī (الزَّرْقَانِيّ) comme source principale, vingt-huit leçons qui courent de la pratique des ablutions aux règles propres à l’imam et au maʾmūm (المأموم), la gradation de la mémorisation à l’application.",
+      "notes": [
+        {
+          "cible": "l’adoption du Muwaṭṭaʾ de l’imam Mālik",
+          "note": "La source principale du niveau est le Muwaṭṭaʾ (الْمُوَطَّأ), que Dieu lui fasse miséricorde, avec le commentaire de l’imam al-Zarqānī (الزَّرْقَانِيّ), parcouru par ses livres : la pureté, la prière, le vendredi, la prière surérogatoire de Ramaḍān (رَمَضَان), la prière nocturne, puis le vendredi de nouveau pour l’exposé des bienséances."
+        },
+        {
+          "cible": "que la méthodologie de composition procède graduellement",
+          "note": "Deux principes règlent la composition : la gradation, de la mémorisation et de la compréhension à l’analyse, l’argumentation et l’application, et l’intégration avec les autres sciences légales, au premier rang la science du fiqh (فقه), le hadith portant ici les preuves des règles de culte."
+        },
+        {
+          "cible": "À la fin de l’année scolaire, il est attendu de l’apprenant",
+          "note": "Les compétences visées tracent le profil de sortie : maîtriser les règles de fiqh (فِقْه) du livre prescrit selon l’école de l’imam Mālik (مَالِك), détenir un capital de hadiths mémorisés et compris, relier les règles des cultes à leurs preuves légales tirées du Noble Coran, du vénérable ḥadīth (الحديث) et des efforts d’interprétation de l’école mālikite (مالك), et rester à l’écart de l’excès, sur la méthode du juste milieu."
+        },
+        {
+          "cible": "Sommaire des leçons du livre",
+          "note": "Le sommaire déroule vingt-huit leçons : les ablutions et leurs règles jusqu’aux menstrues et au tayammum (تَيَمُّم) pour la pureté, l’appel à la prière puis la récitation et le tashahhud (التشهد) pour la prière, l’oubli en deux leçons, le vendredi en deux leçons, Ramaḍān (رَمَضَان) et la prière nocturne, la prière en groupe, et les règles propres à l’imam et au maʾmūm (مَأْمُوم) ; notices des Compagnons et liste des sources ferment le livre."
+        }
+      ],
+      "points": [
+        "Le livre relie l’apprenant aux valeurs de tolérance et aux constantes de la nation, ouvert au monde contemporain.",
+        "Le commentaire d’al-Zarqānī (الزَّرْقَانِيّ) porte la matière : le Muwaṭṭaʾ (الْمُوَطَّأ) expliqué, texte et preuves ensemble.",
+        "Le fil du fiqh (فِقْه) traverse les vingt-huit leçons, de la pureté aux règles de la prière en groupe.",
+        "Le juste milieu et la facilité sont posés comme méthode des pratiques d’adoration."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "Muwaṭṭaʾ",
+          "ar": "الموطأ",
+          "fr": "le livre de l’imam Mālik, source principale du niveau"
+        },
+        {
+          "translit": "al-Zarqānī",
+          "ar": "الزرقاني",
+          "fr": "le commentateur du Muwaṭṭaʾ dans ce manuel"
+        },
+        {
+          "translit": "maʾmūm",
+          "ar": "المأموم",
+          "fr": "celui qui prie derrière l’imam, objet de la leçon 28"
+        }
+      ],
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
     }
   }
 }
