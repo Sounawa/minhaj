@@ -1,0 +1,191 @@
+{
+ "pdf-mut23h31-542": {
+  "auteur": "IA-1, tour R877 (23/12/2026)",
+  "resume": "L’exactitude des noms des transmetteurs ouvre la science des hommes : trois paires de genres, al-muttafiq wa-l-muftariq (المتفق والمفترق), al-muʾtalif (الْمُؤْتَلِفُ) wa-l-muḫtalif (مختلف), al-mutašābih (المتشابه), plus des sous-genres composés. Le genre fut compilé par al-Khaṭīb (الخطيب), et les registres en sont les instruments.",
+  "notes": [
+   {
+    "cible": "les noms et les ascendants s’accordent, les personnes diffèrent",
+    "note": "La première paire est la plus troublante : al-muttafiq wa-l-muftariq (المتفق والمفترق), des homonymes à lignée commune portant le même nom, fils du même père, dont les personnes diffèrent. La leçon pose la définition avant les exemples : l’accord des noms ne dit rien des personnes, et c’est précisément ce rien que la science des hommes doit remplir."
+   },
+   {
+    "cible": "les noms s’accordent à l’écrit mais divergent à la prononciation",
+    "note": "La deuxième paire joue sur l’écrit : al-muʾtalif (الْمُؤْتَلِفُ) wa-l-muḫtalif (مختلف), des noms qui s’accordent à l’écrit mais divergent à la prononciation, cas fameux des transmetteurs dont la forme écrite se confond. Le copiste juxtapose deux hommes distincts sous une même graphie ; la lecture à voix haute les sépare, d’où l’usage de ces deux termes appariés."
+   },
+   {
+    "cible": "al-mutašābih (المتشابه): les noms s’accordent et les pères diffèrent, ou l’inverse",
+    "note": "La troisième paire complète le tableau : al-mutašābih (المتشابه), les noms s’accordent et les pères diffèrent, ou l’inverse ; de même si l’accord porte sur le nom et le père et la divergence sur la lignée (nasab نسب). Les sous-genres composés ajoutent la différence d’une ou deux lettres, ou l’avance et le recul dans l’ordre des noms."
+   },
+   {
+    "cible": "Le genre fut compilé par al-Khaṭīb (خطيب).",
+    "note": "La leçon place les compilations : le genre fut compilé par al-Khaṭīb (الخطيب), et les registres en sont les instruments, le Taḥdhīb al-kamāl (تهذيب الكمال) d’al-Mizzī (المزي) et le Taḥdhīb al-taḥdhīb (تهذيب التهذيب) d’Ibn Ḥajar (ابن الحجر). Doctrine de la leçon : l’exactitude des noms est la porte de la discipline des chaînes, et confondre deux transmetteurs est l’erreur classique des mémorisants."
+   }
+  ],
+  "points": [
+   "Al-muttafiq wa-l-muftariq (المتفق والمفترق) : noms et ascendants identiques, personnes différentes.",
+   "Al-muʾtalif (الْمُؤْتَلِفُ) wa-l-muḫtalif (مختلف) : accord à l’écrit, divergence à la prononciation.",
+   "Al-mutašābih (المتشابه) : noms identiques et pères différents, ou l’inverse ; variantes sur la lignée (nasab نسب).",
+   "Sous-genres composés : une à deux lettres de différence, avance/recul des noms.",
+   "Compilateur du genre : al-Khaṭīb (الخطيب) ; instruments : les registres d’al-Mizzī (المزي) et d’Ibn Ḥajar (ابن الحجر)."
+  ],
+  "vocabulaire": [
+   {"translit": "al-muttafiq wa-l-muftariq", "ar": "المتفق والمفترق", "fr": "noms et ascendants s’accordant, personnes différentes"},
+   {"translit": "al-muʾtalif", "ar": "الْمُؤْتَلِفُ", "fr": "l’homographe, nom s’accordant à l’écrit"},
+   {"translit": "muḫtalif", "ar": "مختلف", "fr": "le divergent à la prononciation, pair du précédent"},
+   {"translit": "mutašābih", "ar": "المتشابه", "fr": "les ressemblants : noms identiques, pères différents ou l’inverse"},
+   {"translit": "nasab", "ar": "نسب", "fr": "la lignée, support de divergence entre homonymes"},
+   {"translit": "Taḥdhīb al-kamāl", "ar": "تهذيب الكمال", "fr": "le registre des noms d’al-Mizzī (المزي)"},
+   {"translit": "Taḥdhīb al-taḥdhīb", "ar": "تهذيب التهذيب", "fr": "le registre d’Ibn Ḥajar (ابن الحجر), refonte du précédent"}
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h31-543": {
+  "auteur": "IA-1, tour R877 (23/12/2026)",
+  "resume": "La connaissance des ṭabaqāt (طبقات) des transmetteurs, leurs naissances, décès, patries et états, est du nombre des choses importantes selon la khātima (خاتمة) du matn (مَتْن) : elle contrôle les rencontres maître-disciple documentées par les dates. Le genre a ses compilateurs, base de la science des hommes (rijāl الرجال).",
+  "notes": [
+   {
+    "cible": "la connaissance des strates (ṭabaqāt طبقات) des transmetteurs, leurs naissances, leurs décès, leurs patries et leurs états",
+    "note": "Le programme de la leçon vient de la khātima (خاتمة) du matn (مَتْن) : la connaissance des strates (ṭabaqāt طبقات) des transmetteurs, leurs naissances, leurs décès, leurs patries et leurs états en termes de validation, de critique et de jahāla (الجهالة), est du nombre des choses importantes. Quatre données, une seule finalité : savoir qui a pu rencontrer qui."
+   },
+   {
+    "cible": "les générations des transmetteurs, celle des grands Compagnons (comme Abū أَبُو Bakr), puis leurs suivants, puis leurs élèves",
+    "note": "La leçon définit les ṭabaqāt (طبقات) par la marche des générations : celle des grands Compagnons, comme Abū Bakr (أبو بكر), puis leurs suivants, puis leurs élèves, etc. L’étagement n’est pas décoratif : il fournit le cadre dans lequel une rencontre maître-disciple est possible ou impossible, avant même l’examen de la fiabilité."
+   },
+   {
+    "cible": "elle contrôle les rencontres possibles entre maître et disciple documentées par les dates.",
+    "note": "La valeur du dossier est fonctionnelle : la connaissance des ṭabaqāt (طبقات) contrôle les rencontres possibles entre maître et disciple, documentées par les dates. Sans dates, la chaîne ne se vérifie pas ; avec elles, le lien se soumet à un test simple et brutal, la coexistence dans le temps de deux personnes nommées sur une même ligne."
+   },
+   {
+    "cible": "Ibn (ابن) Saʿd (سعد) (al-Ṭabaqāt طبقات al-kubrā الْكُبْرَى), al-Bukhārī (الْبُخَارِيّ) (son Histoire)",
+    "note": "La leçon égrène les compilateurs du genre : Ibn Saʿd (ابن سعد) avec al-Ṭabaqāt al-kubrā (الطبقات الكبرى), al-Bukhārī (البخاري) avec son Histoire, Ibn Ḥibbān (ابن حبان), et Ibn Ḥajar (ابن الحجر) lui-même avec le Taḥdhīb al-taḥdhīb (تهذيب التهذيب), la base de la science des hommes (rijāl الرجال). L’élève sait ainsi où chercher une date, une patrie, un état de transmetteur."
+   }
+  ],
+  "points": [
+   "Ṭabaqāt (طبقات) : générations des transmetteurs, naissances, décès, patries, états (taʿdīl تعديل, jarḥ الجرح, jahāla الجهالة).",
+   "Définition par l’étagement : grands Compagnons (Abū Bakr أبو بكر), suivants, élèves.",
+   "La connaissance des ṭabaqāt (طبقات) contrôle les rencontres possibles, documentées par les dates.",
+   "Compilateurs : Ibn Saʿd (ابن سعد), al-Bukhārī (البخاري), Ibn Ḥibbān (ابن حبان), Ibn Ḥajar (ابن الحجر) ; base du rijāl (الرجال)."
+  ],
+  "vocabulaire": [
+   {"translit": "ṭabaqāt", "ar": "طبقات", "fr": "les strates de générations des transmetteurs"},
+   {"translit": "khātima", "ar": "خاتمة", "fr": "la clôture du matn, qui programme la science des hommes"},
+   {"translit": "rijāl", "ar": "الرجال", "fr": "la science des hommes, base posée par ces compilations"},
+   {"translit": "jarḥ", "ar": "الجرح", "fr": "la critique des transmetteurs, un des « états » relevés"},
+   {"translit": "taʿdīl", "ar": "تعديل", "fr": "la validation, second des « états »"},
+   {"translit": "jahāla", "ar": "الجهالة", "fr": "l’anonymat, troisième des « états »"},
+   {"translit": "al-Ṭabaqāt al-kubrā", "ar": "الطبقات الكبرى", "fr": "la grande compilation d’Ibn Saʿd (ابن سعد)"}
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h31-544": {
+  "auteur": "IA-1, tour R877 (23/12/2026)",
+  "resume": "La balance du droit des hommes : la critique (jarḥ الجرح) et la réhabilitation (taʿdīl تعديل) ont chacune leurs degrés nommés, du superlatif au mot le plus léger, et des règles de fond : la tazkiya (تزكية) du connaisseur, la préséance du jarḥ (الجرح) motivé, l’admission globale du taʿdīl (تعديل) nu, choix du matn (مَتْن).",
+  "notes": [
+   {
+    "cible": "Degrés du jarḥ: le pire, la forme du superlatif (« le plus grand menteur des hommes »)",
+    "note": "La leçon établit l’échelle descendante du jarḥ (الجرح) : au pire, la forme du superlatif (« le plus grand menteur des hommes »), puis « dağğāl » (الدَّجَّالِ), « faiseur de mensonges » (waḍḍāʿ وَضَّاعٍ), « menteur » (kadhdhāb الكذاب) ; au plus léger, « souple » (layyin ليّن), « mauvaise mémoire », « il y a un propos sur lui ». Chaque échelon pèse différemment sur la voie, du rejet absolu à la simple réserve."
+   },
+   {
+    "cible": "Degrés du taʿdīl: le plus haut, le superlatif (« le plus digne de confiance des hommes »)",
+    "note": "L’échelle du taʿdīl (تعديل) descend en sens inverse : au plus haut, le superlatif (« le plus digne de confiance des hommes »), puis le redoublement d’attributs (« thiqa thiqa ثقة », « thiqa ḥāfiẓ حَافِظ ») ; au plus bas, ce qui approche du jarḥ (الجرح) léger : « vieil homme » (shaykh الشيخ). La leçon montre que même l’éloge a ses degrés, et que le mot le plus bas laisse presque le suspect intact."
+   },
+   {
+    "cible": "La tazkiya est reçue d’un connaisseur de ses causes, même d’un seul selon le plus juste",
+    "note": "Les règles de fond d’abord : la tazkiya (تزكية) est reçue d’un connaisseur de ses causes, même d’un seul selon le plus juste. La validation ne se décrète pas à la majorité ; elle vient de celui qui sait pourquoi il valide. La leçon installe ainsi l’autorité de la compétence au-dessus du nombre, dans les deux sens de la balance."
+   },
+   {
+    "cible": "le jarḥ a préséance sur le taʿdīl quand il vient d’un connaisseur explicite de ses raisons",
+    "note": "La règle la plus discutée du dossier : le jarḥ (الجرح) motivé a préséance sur le taʿdīl (تعديل) quand il vient d’un connaisseur explicite de ses raisons ; sans justification, le taʿdīl (تعديل) seul tenu est admis globalement, choix du matn (مَتْن). La préséance récompense l’argument, non le verbe ; c’est la prudence du droit des chaînes face aux jugements portés sans raison."
+   }
+  ],
+  "points": [
+   "Jarḥ (الجرح) du pire au léger : superlatif, dağğāl (الدَّجَّالِ), waḍḍāʿ (وَضَّاعٍ), kadhdhāb (الكذاب), puis layyin (ليّن), mauvaise mémoire, propos.",
+   "Taʿdīl (تعديل) du plus haut au plus bas : superlatif, thiqa thiqa (ثقة)/thiqa ḥāfiẓ (حَافِظ), puis shaykh (الشيخ).",
+   "Tazkiya (تزكية) du connaisseur des causes, même d’un seul selon le plus juste.",
+   "Jarḥ (الجرح) motivé : préséance ; taʿdīl (تعديل) nu : admis globalement, choix du matn (مَتْن)."
+  ],
+  "vocabulaire": [
+   {"translit": "jarḥ", "ar": "الجرح", "fr": "la critique du transmetteur, avec ses degrés nommés"},
+   {"translit": "taʿdīl", "ar": "تعديل", "fr": "la réhabilitation du transmetteur, avec ses degrés"},
+   {"translit": "tazkiya", "ar": "تزكية", "fr": "l’attestation de fiabilité d’un connaisseur des causes"},
+   {"translit": "kadhdhāb", "ar": "الكذاب", "fr": "le menteur, degré grave du jarḥ"},
+   {"translit": "waḍḍāʿ", "ar": "وَضَّاعٍ", "fr": "le faiseur de mensonges, degré du jarḥ"},
+   {"translit": "dağğāl", "ar": "الدَّجَّالِ", "fr": "l’imposteur, degré du jarḥ"},
+   {"translit": "layyin", "ar": "ليّن", "fr": "« souple », le degré le plus léger du jarḥ"},
+   {"translit": "thiqa", "ar": "ثقة", "fr": "le digne de confiance, cœur du taʿdīl"}
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h31-545": {
+  "auteur": "IA-1, tour R877 (23/12/2026)",
+  "resume": "Les kunya (كُنْيَة) et les noms : neuf dossiers de la khātima (خاتمة) du matn (مَتْن), du nommé par sa kunya à celui dont le maître et le transmetteur d’après lui s’accordent. Le genre fut compilé par Muslim (مسلم) dans al-Kunā wa-l-asmāʾ (كنا والسماء) et par al-Nasāʾī (النسائي).",
+  "notes": [
+   {
+    "cible": "Les kunya des nommés et les noms des surnommés",
+    "note": "La leçon énumère les neuf dossiers de la khātima (خاتمة) : les kunya (كُنْيَة) des nommés et les noms des surnommés ; celui dont le nom est sa kunya ; celui dont la kunya est disputée ; celui dont les kunya ou les surnoms se multiplient ; celui dont la kunya correspond au nom du père ou l’inverse ; celle qui égale la kunya de l’épouse ; l’attribué à autre que son père ; les noms alignés sur trois générations ; le maître et le transmetteur d’après lui homonymes."
+   },
+   {
+    "cible": "La kunya est l’appellation « Abū (أَبُو)... » (père de...)",
+    "note": "La définition de base est rappelée : la kunya (كُنْيَة) est l’appellation « Abū » (أَبُو), « père de… », suivie du nom d’un fils, d’un père ou d’autre chose encore. L’appellation traverse la société savante de l’époque, du Prophète (paix et salut sur lui) aux compilateurs ; l’élève la manie comme un outil d’identification, non comme une politesse décorative."
+   },
+   {
+    "cible": "le genre fut compilé par Muslim (مسلم) ibn (ابن) al-Ḥağğāğ (الحجاج) (al-Kunā كنا wa-l-asmāʾ والسماء) et al-Nasāʾī (النَّسَائِيّ)",
+    "note": "La leçon place les compilations : Muslim (مسلم) ibn al-Ḥağğāğ (ابن الحجاج) avec al-Kunā wa-l-asmāʾ (كنا والسماء), et al-Nasāʾī (النسائي), base de l’identification des transmetteurs. Le genre a donc ses traités dédiés comme le ġarīb (غريب) ou le muškil (مشكل) : chaque difficulté de la transmission finit par avoir sa bibliothèque."
+   },
+   {
+    "cible": "elle distingue les personnes là où les noms se confondent.",
+    "note": "La doctrine de la leçon ferme le dossier : la kunya (كُنْيَة) n’est pas un ornement, elle distingue les personnes là où les noms se confondent. Entre deux hommes portant le même nom, la kunya tranche ; entre le père et le fils homonymes, elle désigne ; c’est la raison pour laquelle les registres d’homonymes des leçons suivantes la convoquent."
+   }
+  ],
+  "points": [
+   "Neuf dossiers de la khātima (خاتمة) : kunya/noms croisés, kunya disputée, multiplications, kunya du père, kunya de l’épouse, attribution à autrui, noms alignés, maître et disciple.",
+   "Kunya (كُنْيَة) : l’appellation « Abū » (أَبُو), « père de… », outil d’identification.",
+   "Compilateurs : Muslim (مسلم) (al-Kunā wa-l-asmāʾ كنا والسماء) et al-Nasāʾī (النسائي).",
+   "La kunya (كُنْيَة) distingue les personnes là où les noms se confondent."
+  ],
+  "vocabulaire": [
+   {"translit": "kunya", "ar": "كنية", "fr": "l’appellation « Abū… », surnom honorifique d’identification"},
+   {"translit": "al-Kunā wa-l-asmāʾ", "ar": "كنا والسماء", "fr": "« les kunya et les noms », compilation de Muslim (مسلم)"},
+   {"translit": "Muslim", "ar": "مسلم", "fr": "l’auteur du Ṣaḥīḥ (صحيح) et du genre des kunya"},
+   {"translit": "al-Ḥağğāğ", "ar": "الحجاج", "fr": "le père de Muslim, nommé dans le genre"},
+   {"translit": "laqab", "ar": "لقب", "fr": "le titre honorifique, voisin de la kunya dans les neuf dossiers"}
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h31-546": {
+  "auteur": "IA-1, tour R877 (23/12/2026)",
+  "resume": "Complément du dossier des homonymes : ceux dont les noms s’accordent totalement, ascendants compris, alors que leurs personnes diffèrent, le cas typique des qurrāʾ (القراء) comme les deux Warsh (ورش) et les Ḥafṣ (حفص). La règle pédagogique : jamais fusionner, toujours consulter le registre.",
+  "notes": [
+   {
+    "cible": "la connaissance de ceux dont les noms s’accordent totalement (ascendants compris) alors que leurs personnes diffèrent",
+    "note": "La leçon 18 complète la leçon 14 : ici, les noms s’accordent totalement, ascendants compris, et ce sont les personnes qui diffèrent. Le cas typique vient de la chaîne des qurrāʾ (القراء) : les deux Warsh (ورش), les Ḥafṣ (حفص). Deux lecteurs du Coran homonymes sur trois générations : la chaîne qui dit « ʿan (عن) Warsh » doit préciser lequel."
+   },
+   {
+    "cible": "Le muttafiq-muftariq (même nom, même père, autres personnes) est le genre auquel Ibn (ابن) Ḥajar (الحجر) consacre son propre recueil.",
+    "note": "Le genre a son traité dédié : le muttafiq-muftariq (المتفق والمفترق), même nom, même père, autres personnes, est le genre auquel Ibn Ḥajar (ابن الحجر) consacre son propre recueil. La leçon relie ainsi la nomenclature posée plus tôt à sa bibliothèque : chaque genre d’homonymie a été compilé, l’élève sait où aller vérifier."
+   },
+   {
+    "cible": "L’élève apprend à ne pas fusionner deux transmetteurs, erreur classique des mémorisants.",
+    "note": "La règle pédagogique est explicite : ne pas fusionner deux transmetteurs, erreur classique des mémorisants. La fusion réduit deux chaînes à une et fabrique des liens imaginaires ; la leçon la nomme comme un piège à déjouer dès l’apprentissage, avant même la fréquentation des grands registres."
+   },
+   {
+    "cible": "l’homonymie se résout par le registre, dates, patries, chaînes, maîtres; la fusion est le premier piège du débutant.",
+    "note": "La doctrine de la leçon : l’homonymie se résout par le registre, dates, patries, chaînes, maîtres, notamment le Taḥdhīb al-kamāl (تهذيب الكمال) d’al-Mizzī (المزي) et le Taḥdhīb al-taḥdhīb (تهذيب التهذيب) d’Ibn Ḥajar (ابن الحجر). La fusion est le premier piège du débutant ; la consultation méthodique est le premier réflexe de l’élève formé."
+   }
+  ],
+  "points": [
+   "Homonymes totaux (noms + ascendants), personnes différentes : le cas des qurrāʾ (القراء), les deux Warsh (ورش), les Ḥafṣ (حفص).",
+   "Le muttafiq-muftariq (المتفق والمفترق) : genre auquel Ibn Ḥajar (ابن الحجر) consacre son propre recueil.",
+   "Règle pédagogique : ne pas fusionner deux transmetteurs, erreur classique des mémorisants.",
+   "Résolution par le registre : dates, patries, chaînes, maîtres ; jamais l’impression."
+  ],
+  "vocabulaire": [
+   {"translit": "qurrāʾ", "ar": "القراء", "fr": "les lecteurs du Coran, source du cas d’homonymes"},
+   {"translit": "Warsh", "ar": "ورش", "fr": "deux lecteurs homonymes de la chaîne des qurrāʾ"},
+   {"translit": "Ḥafṣ", "ar": "حفص", "fr": "autre famille d’homonymes lecteurs"},
+   {"translit": "al-Mizzī", "ar": "المزي", "fr": "l’auteur du Taḥdhīb al-kamāl (تهذيب الكمال)"},
+   {"translit": "Taḥdhīb al-kamāl", "ar": "تهذيب الكمال", "fr": "le registre des noms, instrument de résolution"},
+   {"translit": "Taḥdhīb al-taḥdhīb", "ar": "تهذيب التهذيب", "fr": "le registre d’Ibn Ḥajar (ابن الحجر), refonte du précédent"}
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ }
+}

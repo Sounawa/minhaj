@@ -1,0 +1,158 @@
+{
+ "pdf-mut23h31-538": {
+  "auteur": "IA-1, tour R877 (23/12/2026)",
+  "resume": "Premier volet des formules de transmission : le samāʿ (سماع), l’audition directe, l’inbāʾ (أنباء), quasi équivalente, et la transmission par ʿan (عن), la plus faible tant qu’elle peut cacher un tadlīs (التَّدْلِيس). La valeur d’une formule se mesure à ce qu’elle garantit du lien.",
+  "notes": [
+   {
+    "cible": "le disciple entend directement le maître, la plus haute formule",
+    "note": "Le samāʿ (سماع) est la plus haute formule : le disciple entend directement le maître. « Samiʿtu » (سَمِعْتُ) l’exprime au premier degré, « ḥaddathanī » (حدثني) reste la deuxième plus explicite selon certains. La leçon fonde ainsi la hiérarchie des formules sur la proximité de l’audition, avant d’examiner ce que chaque degré inférieur présuppose."
+   },
+   {
+    "cible": "quasi équivalente du samāʿ, l’information directe.",
+    "note": "L’inbāʾ (أنباء), « il m’a informé », est quasi équivalente du samāʿ (سماع) : l’information directe du maître au disciple. La quasi-équivalence n’est pas l’identité ; le droit des formules garde des nuances, et l’élève retient que deux formules proches peuvent se classer différemment chez les mémorisants quand leur présupposé change."
+   },
+   {
+    "cible": "La formule la plus faible, sauf quand elle ne cache pas de tadlīs (التَّدْلِيس)",
+    "note": "La transmission par « ʿan » (عن), l’al-ʿanʿana (العنعنة), est la formule la plus faible, sauf quand elle ne cache pas de tadlīs (التَّدْلِيس), l’occultation du maillon : dans ce cas elle atteste le lien direct. La leçon donne la mesure du risque : le mot « ʿan » ne dit pas si le relateur a entendu le nommé ou un intermédiaire, d’où la gradation basse de la formule."
+   },
+   {
+    "cible": "admise des maîtres de fiabilité avérée (comme al-Zuhrī الزهري, Ibn ابن Sirīn)",
+    "note": "Les règles d’usage accompagnent la formule : admise des maîtres de fiabilité avérée, comme al-Zuhrī (الزهري) et Ibn Sirīn (ابن سيرين) ; chez le mudallis (مدلس), il faut la formule explicite du samāʿ (سماع) pour que le récit tienne. La doctrine générale ferme la leçon : la valeur d’une formule se mesure à ce qu’elle garantit du lien, et le tadlīs (التَّدْلِيس) en est la mesure du risque."
+   }
+  ],
+  "points": [
+   "Samāʿ (سماع) : la plus haute formule, l’audition directe ; « samiʿtu » (سَمِعْتُ) puis « ḥaddathanī » (حدثني).",
+   "Inbāʾ (أنباء) : quasi équivalente du samāʿ (سماع), l’information directe.",
+   "ʿAn (عن) : la plus faible, sauf sans tadlīs (التَّدْلِيس) où elle atteste le lien direct.",
+   "Admise chez les thiqāt (ثقات) ; chez le mudallis (مدلس), la formule explicite du samāʿ (سماع) est exigée."
+  ],
+  "vocabulaire": [
+   {"translit": "samāʿ", "ar": "سماع", "fr": "l’audition directe, la plus haute formule de transmission"},
+   {"translit": "samiʿtu", "ar": "سَمِعْتُ", "fr": "« j’ai entendu », l’énoncé du samāʿ"},
+   {"translit": "ḥaddathanī", "ar": "حدثني", "fr": "« il m’a rapporté », la deuxième formule la plus explicite"},
+   {"translit": "inbāʾ", "ar": "أنباء", "fr": "l’information directe, quasi équivalente du samāʿ"},
+   {"translit": "ʿan", "ar": "عن", "fr": "« de la part de », la formule la plus faible"},
+   {"translit": "al-ʿanʿana", "ar": "العنعنة", "fr": "le nom technique de la transmission par « ʿan »"},
+   {"translit": "tadlīs", "ar": "التَّدْلِيس", "fr": "l’occultation du maillon qui menace la formule faible"},
+   {"translit": "thiqāt", "ar": "ثقات", "fr": "les transmetteurs de confiance, chez qui la formule s’admet"}
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h31-539": {
+  "auteur": "IA-1, tour R877 (23/12/2026)",
+  "resume": "Les deux modes écrits de la licence : la mukātaba (المكاتبة), le livre envoyé par le maître, et la munāwala (الْمُنَاوَلَةِ), la remise de main en main, le plus haut rang de l’ijāza (إِجَازَة) quand elle porte l’autorisation. La conscience du geste est la condition du lien.",
+  "notes": [
+   {
+    "cible": "Le maître envoie son livre au disciple par écrit, al-Khaṭīb (خطيب) l’a traitée.",
+    "note": "La mukātaba (المكاتبة) est le mode écrit par excellence : le maître envoie son livre au disciple par écrit, dossier traité par al-Khaṭīb (الخطيب). La correspondance élargit la transmission au-delà de la séance ; l’élève voit que le droit des formules couvre aussi l’écrit, à condition d’encadrer ce qu’il ouvre et ce qu’il ne peut pas ouvrir."
+   },
+   {
+    "cible": "Elle équivaut à l’inbāʾ (أنباء) si le maître autorise le récit d’après l’écrit",
+    "note": "Le classement de la mukātaba (المكاتبة) dépend de l’autorisation : elle équivaut à l’inbāʾ (أنباء) si le maître autorise le récit d’après l’écrit ; sans l’autorisation, le livre reste un document, non une voie. La différence entre document et voie est le pivot de toute la leçon : le papier ne transmet pas par lui-même."
+   },
+   {
+    "cible": "le maître donne le texte de main en main, licencié pour la transmission, accompagnée de l’autorisation (idhn إذن)",
+    "note": "La munāwala (الْمُنَاوَلَةِ) est la remise directe : le maître donne le texte de main en main, licenciée pour la transmission, accompagnée de l’autorisation (idhn إذن) ; c’est, dans le matn (مَتْن), le plus haut rang de l’ijāza (إِجَازَة). La remise et la licence ensemble produisent la forme la plus haute du mode écrit, devant la mukātaba (المكاتبة) simple."
+   },
+   {
+    "cible": "sinon rien ne distingue le hadith pris du livre d’un hadith volé.",
+    "note": "La doctrine de la leçon est saisissante par son image : la remise non accompagnée reste sans effet, car le droit exige une remise consciente, sinon rien ne distingue le hadith pris du livre d’un hadith volé. La conscience du geste est la condition du lien ; les modes écrits passent tous par l’autorisation explicite du maître."
+   }
+  ],
+  "points": [
+   "Mukātaba (المكاتبة) : le livre envoyé par écrit, dossier traité par al-Khaṭīb (الخطيب).",
+   "Mukātaba (المكاتبة) autorisée : équivaut à l’inbāʾ (أنباء) ; sans autorisation, document sans force de voie.",
+   "Munāwala (الْمُنَاوَلَةِ) + idhn (إذن) : le plus haut rang de l’ijāza (إِجَازَة) selon le matn (مَتْن).",
+   "Remise non consciente : sans effet, rien ne la distingue du hadith pris sans droit."
+  ],
+  "vocabulaire": [
+   {"translit": "mukātaba", "ar": "المكاتبة", "fr": "la correspondance, le livre envoyé par le maître au disciple"},
+   {"translit": "munāwala", "ar": "الْمُنَاوَلَةِ", "fr": "la remise de main en main du texte"},
+   {"translit": "idhn", "ar": "إذن", "fr": "l’autorisation du maître, condition des modes écrits"},
+   {"translit": "ijāza", "ar": "إِجَازَة", "fr": "la licence de transmettre, dont la munāwala autorisée est le plus haut rang"},
+   {"translit": "inbāʾ", "ar": "أنباء", "fr": "l’information directe, niveau que la mukātaba autorisée rejoint"}
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h31-540": {
+  "auteur": "IA-1, tour R877 (23/12/2026)",
+  "resume": "Les modes faibles de la transmission licenciée : la wijāda (الوِجَادَةِ), la trouvaille, le legs (waṣiyya الوصية) et l’information (iʿlām الأَعْلَام), puis les degrés de l’ijāza (إِجَازَة) et les trois licences sans effet. Doctrine du dossier : licenciée et appréhendée, sinon rien ne compte.",
+  "notes": [
+   {
+    "cible": "trouver un texte d’un maître sans avoir entendu ni reçu",
+    "note": "La wijāda (الوِجَادَةِ) est la trouvaille : un texte d’un maître trouvé sans avoir été entendu ni reçu. Le classement diverge, admise par certains, refusée par d’autres ; selon le matn (مَتْن) elle exige l’autorisation pour être valide. L’élève comprend le sens du débat : la trouvaille prouve l’existence d’un texte, non la licence de le transmettre."
+   },
+   {
+    "cible": "al-waṣiyya (الوصية): le legs du livre",
+    "note": "La waṣiyya (الوصية) est le legs du livre : le maître légue son texte au disciple, qui s’en autorise ; l’iʿlām (الأَعْلَام) est la notification, le maître apprend au disciple que tel texte est le sien, même règle. Les deux modes faibles reposent sur la volonté explicite du maître ; la mort ne transmet pas par elle-même."
+   },
+   {
+    "cible": "La licence: la plus haute jointe à la remise (munāwala الْمُنَاوَلَةِ)",
+    "note": "Les degrés de l’ijāza (إِجَازَة) reprennent la leçon 6 : la plus haute est jointe à la remise (munāwala الْمُنَاوَلَةِ) ; l’ijāza générale, la licence faite au mağhūl (مجهول), l’inconnu, et au maʿdūm (المعدوم), l’être non né, sont sans effet selon le plus juste. La licence suppose un bénéficiaire nommé, présent et apte, comme la remise suppose un geste conscient."
+   },
+   {
+    "cible": "aucune transmission ne compte si elle n’est pas licenciée et appréhendée",
+    "note": "La doctrine commune du dossier résume trois leçons : aucune transmission ne compte si elle n’est pas licenciée et appréhendée ; les modes faibles ne valent que par l’autorisation du maître. L’élève garde la formule en mémoire pour les activités de la leçon 13, où les formules se classent avec le jugement de chacune."
+   }
+  ],
+  "points": [
+   "Wijāda (الوِجَادَةِ) : la trouvaille, classée diversement, valide avec l’autorisation selon le matn (مَتْن).",
+   "Waṣiyya (الوصية) : le legs du livre ; iʿlām (الأَعْلَام) : la notification ; même règle d’autorisation.",
+   "Ijāza (إِجَازَة) la plus haute : jointe à la munāwala (الْمُنَاوَلَةِ) ; générale, à l’inconnu, à l’être non né : sans effet.",
+   "Doctrine du dossier : licenciée et appréhendée, sinon rien ne compte."
+  ],
+  "vocabulaire": [
+   {"translit": "wijāda", "ar": "الوِجَادَةِ", "fr": "la trouvaille d’un texte sans audition ni réception"},
+   {"translit": "waṣiyya", "ar": "الوصية", "fr": "le legs du livre par le maître au disciple"},
+   {"translit": "iʿlām", "ar": "الأَعْلَام", "fr": "la notification que tel texte est celui du maître"},
+   {"translit": "ijāza", "ar": "إِجَازَة", "fr": "la licence de transmettre, avec ses degrés"},
+   {"translit": "mağhūl", "ar": "مجهول", "fr": "l’inconnu, bénéficiaire qui annule la licence"},
+   {"translit": "maʿdūm", "ar": "المعدوم", "fr": "l’être non encore né, bénéficiaire sans valeur"},
+   {"translit": "munāwala", "ar": "الْمُنَاوَلَةِ", "fr": "la remise de main en main, jointe à la licence la plus haute"}
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h31-541": {
+  "auteur": "IA-1, tour R877 (23/12/2026)",
+  "resume": "Séance de consolidation de la deuxième période (leçons 8 à 12) : résoudre le précédent et le subséquent par les dates, lever le muḥmal (محمل) par la désignation, classer les formules d’émission et produire des exemples de musalsal (مسلسل). Les énoncés officiels restent à recopier du fascicule.",
+  "notes": [
+   {
+    "cible": "applications sur sābiq (السابق)/lāḥiq (اللاحق), muḥmal (محمل), déni du maître, musalsal",
+    "note": "La deuxième période close applique les dossiers du lien : sābiq (السابق)/lāḥiq (اللاحق), muḥmal (محمل), déni du maître, musalsal (مسلسل) et les trois volets des formules d’émission. Le travail se fait sur des chaînes présentées et des formules classées, conformément à la méthode du cours : chaque exercice part d’une donnée réelle, jamais d’un terme abstrait."
+   },
+   {
+    "cible": "déterminer sābiq et lāḥiq d’après les dates de mort",
+    "note": "Première famille : résoudre une double question, déterminer sābiq (السابق) et lāḥiq (اللاحق) d’après les dates de mort, et lever le muḥmal (محمل) en désignant l’un des homonymes. L’exercice rejoue la doctrine de la leçon 8 : le rang se mesure par la mort, l’ambiguïté se lève par la désignation ; rien ne se décide sans les données qui tranchent."
+   },
+   {
+    "cible": "classer des formules d’émission présentées (samiʿtu سَمِعْتُ, anbaʾanī أَنْبِئْنِي, ʿan عن, nāwalanī ناولني)",
+    "note": "Deuxième famille : classer des formules d’émission présentées, avec le jugement de chacune chez le mudallis (مدلس). Le critère hérité de la leçon 10 fait la différence : chez le transmetteur fiable la formule faible peut passer ; chez le mudallis (مدلس), seule la formule explicite du samāʿ (سماع) fait tenir le récit."
+   },
+   {
+    "cible": "produire des exemples de musalsal (par la formule, par la main, par le lieu)",
+    "note": "Quatrième famille : produire des exemples de musalsal (مسلسل), par la formule, par la main, par le lieu, et expliquer la cause de l’accord dans chaque cas. L’exercice inverse le regard : au lieu de subir une chaîne, l’élève la construit, et la cause d’accord explicitée montre que l’insistance du lien se laisse décrire, pas seulement deviner."
+   },
+   {
+    "cible": "Les énoncés exacts du fascicule restent indisponibles, la séance est composée de travail.",
+    "note": "La réserve de consignation encadre la séance comme à la leçon 7 : énoncés exacts du fascicule habous indisponibles, séance composée à partir des chapitres du cours, à remplacer par les énoncés officiels. Le commentaire suit cette frontière : il guide les exercices tels que le cours les expose, sans prêter au fascicule un contenu qu’il n’a pas livré."
+   }
+  ],
+  "points": [
+   "La séance applique les dossiers du lien : ordre, homonymes, déni, musalsal (مسلسل), formules.",
+   "Sābiq (السابق)/lāḥiq (اللاحق) par les dates de mort ; muḥmal (محمل) par la désignation de l’homonyme.",
+   "Classer les formules avec le jugement de chacune chez le mudallis (مدلس).",
+   "Produire des musalsal (مسلسل) par la formule, la main, le lieu, avec la cause d’accord.",
+   "Énoncés officiels indisponibles : séance composée de travail, à remplacer."
+  ],
+  "vocabulaire": [
+   {"translit": "sābiq", "ar": "السابق", "fr": "le précédent, ordre réglé par la date de mort"},
+   {"translit": "lāḥiq", "ar": "اللاحق", "fr": "le subséquent, survivant du même maître"},
+   {"translit": "muḥmal", "ar": "محمل", "fr": "l’homonyme non désigné, levé par la précision"},
+   {"translit": "musalsal", "ar": "مسلسل", "fr": "la chaîne d’insistance, exercice de production"},
+   {"translit": "samiʿtu", "ar": "سَمِعْتُ", "fr": "« j’ai entendu », première formule classée"},
+   {"translit": "anbaʾanī", "ar": "أَنْبِئْنِي", "fr": "« il m’a informé », formule quasi équivalente"},
+   {"translit": "nāwalanī", "ar": "ناولني", "fr": "« il m’a remis le livre », mode écrit classé"}
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ }
+}

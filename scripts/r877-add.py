@@ -1,0 +1,131 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+# R877-A — fusion des 27 entrées de la vague 17 + validation complète :
+# ancres (moteur du builder), vocab pair_ok_v2, typographie, conventions de
+# glose (1ʳᵉ occurrence par champ), auteur/avertissement, garde anti-arabe nu.
+import json, re, sys, unicodedata, warnings, html as H
+from pathlib import Path
+from collections import Counter
+warnings.filterwarnings('ignore')
+REPO = Path('/home/z/my-project/minhaj-repo')
+sys.path.insert(0, str(REPO / 'scripts'))
+import importlib.util
+_spec = importlib.util.spec_from_file_location('bs', REPO / 'scripts' / 'build-site.py')
+bs = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(bs)
+sys.path.insert(0, '/home/z/my-project/scripts')
+from r874libv2 import pair_ok_v2
+
+SLUG = 'ulum-hadith-tanawi-3'
+OUT = Path('/home/z/my-project/scripts/r877-entries.json')
+
+ENT = {}
+for part in 'abcdef':
+    p = Path(f'/home/z/my-project/scripts/r877-ent-{part}.json')
+    d = json.loads(unicodedata.normalize('NFC', json.dumps(json.loads(p.read_text('utf-8')), ensure_ascii=False)))
+    ENT.update(d)
+print('entrées fusionnées :', len(ENT), sorted(ENT.keys()))
+
+AR = re.compile(r'[\u0600-\u06FF]')
+AR_LETTER = re.compile(r'[\u0621-\u064A]')
+TR = re.compile(r'[āīūṭḍṣšḥẓʾʿṯḏḫǧĀĪŪṬḌṢḤẒ]')
+WARN = ("Ce commentaire est un guide de lecture du manuel ; en cas de divergence "
+        "d’expression, le manuel et sa traduction savante font foi.")
+AUTH = 'IA-1, tour R877 (23/12/2026)'
+
+bd = json.loads((REPO / 'content' / 'books' / f'{SLUG}.json').read_text('utf-8'))
+les = {l['docId']: l for l in bd.get('lessons', [])}
+
+
+def fields(e):
+    yield 'resume', e.get('resume') or ''
+    for i, n in enumerate(e.get('notes') or []):
+        yield f'notes[{i}]', str(n.get('note') or '')
+    for i, s in enumerate(e.get('points') or []):
+        yield f'points[{i}]', str(s)
+
+
+errs = Counter()
+details = []
+for doc, e in ENT.items():
+    lesson = les.get(doc)
+    if lesson is None:
+        errs['doc_absent'] += 1
+        details.append((doc, 'DOC', 'absent du livre'))
+        continue
+    h = lesson.get('htmlFr') or ''
+    if (e.get('avertissement') or '').strip() != WARN:
+        errs['avert'] += 1
+        details.append((doc, 'AVERT', repr((e.get('avertissement') or '')[:60])))
+    if (e.get('auteur') or '').strip() != AUTH:
+        errs['auteur'] += 1
+        details.append((doc, 'AUTEUR', repr(e.get('auteur'))))
+    if not e.get('resume') or not e.get('notes') or not e.get('points'):
+        errs['champ_manquant'] += 1
+    # notes : 3-5, points : 3-6, longueur des notes
+    n_notes = len(e.get('notes') or [])
+    if not (3 <= n_notes <= 5):
+        errs['notes_nombre'] += 1
+        details.append((doc, 'NNOTES', str(n_notes)))
+    if not (3 <= len(e.get('points') or []) <= 6):
+        errs['points_nombre'] += 1
+    for i, n in enumerate(e.get('notes') or []):
+        w = len(str(n.get('note') or '').split())
+        if not (35 <= w <= 90):
+            errs['note_longueur'] += 1
+            details.append((doc, 'NLONG', f'notes[{i}] {w} mots'))
+    # ancres — moteur du builder
+    _, restantes = bs.ancrer_notes(h, e)
+    if restantes:
+        errs['sans_ancre'] += len(restantes)
+        for n in restantes:
+            details.append((doc, 'ANCRE', str(n.get('cible'))[:90]))
+    # typographie
+    for fname, txt in fields(e):
+        if '—' in txt:
+            errs['tiret'] += 1; details.append((doc, 'TIRET', fname))
+        if "'" in txt:
+            errs['apostrophe_droite'] += 1; details.append((doc, 'APOS', fname))
+        if txt.count('«') != txt.count('»'):
+            errs['guillemets'] += 1; details.append((doc, 'GUIL', f'{fname}: {txt[:60]}'))
+        if re.search(r'[ \t]{2,}', txt):
+            errs['doubles_espaces'] += 1; details.append((doc, 'DBSP', fname))
+        if re.search(r'[\u0600-\u06FF]', txt) and '<span' in txt:
+            errs['html_dans_champ'] += 1; details.append((doc, 'HTML', fname))
+        # gloses : chaque translit diacritique doit avoir de l'arabe à la 1ʳᵉ occurrence
+        seen_w = set()
+        for m in re.finditer(r'(?<![\w\u0600-\u06FF])([A-Za-z\u00C0-\u024F\u1E00-\u1EFF\u02BC\u02BE\u02BF\u2019-]{3,45})', txt):
+            w = m.group(1)
+            if not TR.search(w):
+                continue
+            wl = w.lower()
+            if wl in seen_w:
+                continue
+            seen_w.add(wl)
+            after = txt[m.end():m.end() + 25]
+            before = txt[max(0, m.start() - 25):m.start()]
+            if not AR.search(after) and not AR.search(before):
+                errs['sans_glose'] += 1
+                details.append((doc, 'GLOSE', f'{fname}: {w}'))
+    # vocabulaire : paires validées
+    for i, v in enumerate(e.get('vocabulaire') or []):
+        ar, tr = v.get('ar') or '', v.get('translit') or ''
+        if not (ar and tr and v.get('fr')):
+            errs['vocab_incomplet'] += 1; details.append((doc, 'VOCAB', str(i)))
+            continue
+        if not AR_LETTER.search(ar):
+            errs['vocab_ar_non_arabe'] += 1; details.append((doc, 'VAR', f'{tr}|{ar}'))
+        elif not pair_ok_v2(tr, ar):
+            errs['vocab_paire_ko'] += 1; details.append((doc, 'VPAIR', f'{tr}|{ar}'))
+        # pas de tirets ni d'apostrophes droites dans les colonnes (guillemets admis, convention du corpus)
+        for f2 in ('ar', 'translit', 'fr'):
+            s = str(v.get(f2) or '')
+            if '—' in s or "'" in s:
+                errs['vocab_typo'] += 1; details.append((doc, 'VTYPO', f'{f2}:{s[:40]}'))
+
+print('ERREURS :', dict(errs) or 'AUCUNE')
+for d in details[:60]:
+    print('  ', d)
+
+OUT.write_text(json.dumps(ENT, ensure_ascii=False, indent=1), 'utf-8')
+print('écrites dans', OUT)

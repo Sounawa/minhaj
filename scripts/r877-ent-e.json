@@ -1,0 +1,194 @@
+{
+ "pdf-mut23h31-547": {
+  "auteur": "IA-1, tour R877 (23/12/2026)",
+  "resume": "Séance de consolidation de la troisième période (leçons 14 à 18) : ranger les genres d’homonymes, ordonner les échelons du jarḥ (الجرح) et du taʿdīl (تعديل), situer une kunya (كنية) connue dans les neuf dossiers, discuter la préséance du jarḥ (الجرح) motivé. Les énoncés officiels du fascicule restent indisponibles.",
+  "notes": [
+   {
+    "cible": "applications sur muttafiq/muʾtalif (الْمُؤْتَلِفُ)/mutašābih (المتشابه), ṭabaqāt (طبقات), jarḥ (الجرح) wa-taʿdīl (تعديل) (والتعديل), kunā (كنا) et les homonymes.",
+    "note": "La troisième période close rassemble la science des hommes : applications sur muttafiq/muʾtalif (الْمُؤْتَلِفُ)/mutašābih (المتشابه), ṭabaqāt (طبقات), jarḥ (الجرح) wa-taʿdīl (تعديل), kunā (كنا) et les homonymes. Le travail se fait sur des noms présentés et des échelons classés, conformément à la méthode des séances précédentes."
+   },
+   {
+    "cible": "ranger les termes dans leurs genres",
+    "note": "Première famille : ranger les termes dans leurs genres, de muttafiq/muftariq (المتفق والمفترق) à muğarrada, mufrada et laqab (لقب). L’exercice prépare la leçon 20 : les noms abstraits et singuliers rejoignent le même tableau que les homonymes, et le genre est le seul critère qui décide du rang d’un terme dans le cours."
+   },
+   {
+    "cible": "ordonner les échelons du jarḥ et du taʿdīl (تعديل) du pire au léger et du plus haut au plus bas",
+    "note": "Deuxième famille : ordonner les échelons du jarḥ (الجرح) et du taʿdīl (تعديل), du pire au léger et du plus haut au plus bas. L’exercice refait l’échelle de la leçon 16 : superlatif, dağğāl (الدَّجَّالِ), waḍḍāʿ (وَضَّاعٍ), kadhdhāb (الكذاب) d’un côté ; thiqa (ثقة) redoublée, puis le mot presque neutre de l’autre. Ordonner, c’est retrouver la gravité de chaque mot."
+   },
+   {
+    "cible": "rechercher une kunya connue (Abū أَبُو Hurayra, Abū أَبُو ʿAbd عبد Allāh اللَّه...) et la situer dans l’un des neuf dossiers",
+    "note": "Troisième famille : rechercher une kunya (كنية) connue, comme Abū Hurayra (أبو هريرة) ou Abū ʿAbd Allāh (أبو عبد الله), et la situer dans l’un des neuf dossiers de la leçon 17. Quatrième famille : discuter la règle de préséance du jarḥ (الجرح) motivé sur le taʿdīl (تعديل), la question doctrinale la plus vive de la période."
+   },
+   {
+    "cible": "Les énoncés exacts du fascicule restent indisponibles, la séance est composée de travail.",
+    "note": "Comme aux leçons 7 et 13, la réserve de consignation encadre la séance : énoncés exacts du fascicule habous indisponibles, séance composée à partir des chapitres du cours, à remplacer par les énoncés officiels. Le commentaire guide les exercices tels que posés, sans invention sur le contenu du fascicule absent."
+   }
+  ],
+  "points": [
+   "La séance consolide la science des hommes : genres, échelons, kunya (كنية), préséance du jarḥ (الجرح).",
+   "Ranger les termes dans leurs genres : muttafiq/muftariq (المتفق والمفترق), muʾtalif (الْمُؤْتَلِفُ)/muḫtalif (مختلف), mutašābih (المتشابه).",
+   "Ordonner les échelons du jarḥ (الجرح) et du taʿdīl (تعديل), du pire au léger et du plus haut au plus bas.",
+   "Situer une kunya (كنية) connue dans les neuf dossiers ; discuter la préséance du jarḥ (الجرح) motivé.",
+   "Énoncés officiels indisponibles : séance composée de travail, à remplacer."
+  ],
+  "vocabulaire": [
+   {"translit": "mutašābih", "ar": "المتشابه", "fr": "les ressemblants, genre d’homonymes à ranger"},
+   {"translit": "muʾtalif", "ar": "الْمُؤْتَلِفُ", "fr": "l’homographe, genre à ranger"},
+   {"translit": "ṭabaqāt", "ar": "طبقات", "fr": "les strates de générations, dossier de la période"},
+   {"translit": "jarḥ", "ar": "الجرح", "fr": "la critique, échelons à ordonner"},
+   {"translit": "taʿdīl", "ar": "تعديل", "fr": "la réhabilitation, échelons à ordonner"},
+   {"translit": "kunā", "ar": "كنا", "fr": "les kunya (كنية), dossier à situer"},
+   {"translit": "laqab", "ar": "لقب", "fr": "le titre honorifique, terme à ranger dans son genre"}
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h31-548": {
+  "auteur": "IA-1, tour R877 (23/12/2026)",
+  "resume": "Les noms abstraits et singuliers, les kunya (كنية), les titres (alqāb ألقاب) et les lignées (ansāb الأنساب) : le registre des hommes se complète par les clients (mawālī الموالي) et la parenté (al-iḫwān إخوان). Le nom est une carte où tribu, patrie, métier et clientèle laissent leur trace.",
+  "notes": [
+   {
+    "cible": "la connaissance des noms abstraits (muğarrada, seuls sans père ni lignée), singuliers (mufrada, d’un seul nom portés)",
+    "note": "La leçon ouvre sur les types de noms : abstraits (muğarrada المجرّدة, seuls sans père ni lignée), singuliers (mufrada المفردة, d’un seul nom portés), puis les kunya (كنية), les titres honorifiques (alqāb ألقاب) et les lignées (ansāb الأنساب). Le vocabulaire d’identification se complète : chaque type de nom appelle son mode de lecture dans les registres."
+   },
+   {
+    "cible": "Les ansāb se rattachent aux tribus et aux patries (villes, villages, ruelles ou voisinage), aux métiers et aux professions",
+    "note": "Les ansāb (الأنساب) se rattachent aux tribus et aux patries, villes, villages, ruelles ou voisinage, aux métiers et aux professions ; il s’y produit comme dans les noms des accords et des confusions, et certains ansāb (الأنساب) deviennent des titres. L’origine géographique ou professionnelle transforme un nom en repère d’identification, à condition de le contrôler."
+   },
+   {
+    "cible": "la connaissance des clients (mawālī الموالي), des deux sortes, rapportés d’en haut ou par en bas selon l’esclavage ou le pacte (ḥilf حلف)",
+    "note": "Les dossiers complémentaires précisent l’origine : les clients (mawālī الموالي), deux sortes, rapportés d’en haut ou par en bas selon l’esclavage ou le pacte (ḥilf حلف) ; puis les frères et sœurs (al-iḫwān إخوان wa-l-aḫawāt), la parenté des transmetteurs complétant le registre des hommes. La clientèle par alliance ou par affranchissement explique des noms que la seule lignée laisse inexpliqués."
+   },
+   {
+    "cible": "le nom est une carte, tribu, patrie, métier, clientèle y laissent leur trace",
+    "note": "La doctrine de la leçon condense tout le chapitre : le nom est une carte, tribu, patrie, métier, clientèle y laissent leur trace, et la lecture des noms réclame ces dossiers. Le lecteur d’une chaîne lit donc plus qu’un nom : un ancrage social complet, dont chaque strate peut départager deux homonymes."
+   }
+  ],
+  "points": [
+   "Muğarrada (المجرّدة) : nom sans père ni lignée ; mufrada (المفردة) : d’un seul nom porté.",
+   "Alqāb (ألقاب) : titres honorifiques ; ansāb (الأنساب) : lignées rattachées aux tribus, patries, métiers.",
+   "Certains ansāb (الأنساب) deviennent des titres ; accords et confusions comme dans les noms.",
+   "Mawālī (الموالي) : deux sortes, par esclavage ou par pacte (ḥilf حلف) ; frères et sœurs complètent le registre."
+  ],
+  "vocabulaire": [
+   {"translit": "muğarrada", "ar": "المجرّدة", "fr": "le nom abstrait, sans père ni lignée"},
+   {"translit": "mufrada", "ar": "المفردة", "fr": "le nom singulier, d’un seul nom porté"},
+   {"translit": "alqāb", "ar": "ألقاب", "fr": "les titres honorifiques"},
+   {"translit": "ansāb", "ar": "الأنساب", "fr": "les lignées, rattachées aux tribus, patries, métiers"},
+   {"translit": "mawālī", "ar": "الموالي", "fr": "les clients, par esclavage ou par pacte"},
+   {"translit": "ḥilf", "ar": "حلف", "fr": "le pacte d’alliance, origine de la clientèle"},
+   {"translit": "al-iḫwān", "ar": "إخوان", "fr": "les frères, parenté qui complète le registre des hommes"}
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h31-549": {
+  "auteur": "IA-1, tour R877 (23/12/2026)",
+  "resume": "La face éthique de la transmission : les bienséances du maître, de l’intention au protocole du majlis (مجلس), celles de l’élève, du respect à la guidance d’autrui. L’éthique déployée par al-Ağurrī (الأجري), al-Khaṭīb (الخطيب) (al-Kifāya كفاية) et al-Nawawī (النووي) (Taqrīb تقريب) est la porte de la maîtrise.",
+  "notes": [
+   {
+    "cible": "Sa première règle est l’intention, n’enseigner que pour l’utilité de la communauté",
+    "note": "La première bienséance du maître est l’intention : n’enseigner que pour l’utilité de la communauté. Il transmet ce qu’il a mémorisé sans afféterie ni entêtement, il ne thésaurise pas sa science, il garde le protocole du cercle (majlis مجلس) et est soigneux dans ce qu’il rapporte. L’éthique du maître commence là où commence son office : la science confiée aux autres."
+   },
+   {
+    "cible": "Respect absolu du maître en parole et en action",
+    "note": "Les bienséances de l’élève s’égrènent : respect absolu du maître en parole et en action ; assiduité aux séances d’écoute sans y faire de bruit ; écriture complète de ce qu’il entend, avec soin de la notation et de la rigueur ; ne laisser passer aucune utilité par pudeur ou orgueil ; réviser son mémorisé pour qu’il demeure ferme dans l’esprit ; guider les autres vers ce qu’il a appris."
+   },
+   {
+    "cible": "Al-Ağurrī (ٱلْجَرْيِ), al-Khaṭīb (خطيب) (al-Kifāya كفاية) et al-Nawawī (النووي) (Taqrīb تقريب) ont déployé cette éthique",
+    "note": "La leçon ancre l’éthique dans ses auteurs : al-Ağurrī (الأجري), al-Khaṭīb (الخطيب) avec al-Kifāya (كفاية), et al-Nawawī (النووي) avec le Taqrīb (تقريب), le matn (مَتْن) la rappelant comme la porte de la maîtrise. L’élève voit que les bienséances ne sont pas un hors-d’œuvre du cours : elles ont leurs traités dédiés, comme les formules ou les homonymes."
+   },
+   {
+    "cible": "réviser son mémorisé pour qu’il demeure ferme dans l’esprit",
+    "note": "Parmi les bienséances de l’élève, la révision fait lien avec toute la leçon 3 : le mémorisé se révise pour demeurer ferme dans l’esprit, sinon la mémoire défaillante rejoint les dossiers du shādh (الشاذ) et du muḫtaliṭ (المختلط). L’éthique et la technique se joignent ici : la bonne conduite de l’élève est aussi la condition de la fiabilité de ses transcriptions."
+   }
+  ],
+  "points": [
+   "Maître : intention pour la communauté, mémorisé sans afféterie ni entêtement, générosité, protocole du majlis (مجلس).",
+   "Élève : respect, assiduité sans bruit, écriture complète et rigoureuse, ni pudeur ni orgueil.",
+   "Réviser son mémorisé pour qu’il demeure ferme dans l’esprit ; guider les autres vers ce qu’on a appris.",
+   "Auteurs de l’éthique : al-Ağurrī (الأجري), al-Khaṭīb (الخطيب) (al-Kifāya كفاية), al-Nawawī (النووي) (Taqrīb تقريب)."
+  ],
+  "vocabulaire": [
+   {"translit": "majlis", "ar": "مجلس", "fr": "le cercle d’enseignement, dont le protocole s’observe"},
+   {"translit": "al-Kifāya", "ar": "كفاية", "fr": "« la suffisance », traité d’al-Khaṭīb (الخطيب) sur la science du hadith"},
+   {"translit": "Taqrīb", "ar": "تقريب", "fr": "« l’approximation », traité d’al-Nawawī (النووي) sur la méthode"},
+   {"translit": "al-Nawawī", "ar": "النووي", "fr": "l’auteur du Taqrīb (تقريب), héritier de l’éthique de la transmission"},
+   {"translit": "matn", "ar": "مَتْن", "fr": "le texte-mère, qui rappelle l’éthique comme porte de la maîtrise"}
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h31-550": {
+  "auteur": "IA-1, tour R877 (23/12/2026)",
+  "resume": "Les conditions de la réception (taḥammul تحمل) et de l’émission (adāʾ أَدَاء) : l’âge se mesure par la capacité de distinction (tamyīz التمييز), l’émission par le besoin et l’aptitude, l’âge étant une mesure souple. La réception s’étend au converti et au repenti établi.",
+  "notes": [
+   {
+    "cible": "Le plus juste est de mesurer l’âge de l’écoute par la capacité de distinction (tamyīz التمييز).",
+    "note": "Le plus juste, pour la réception : mesurer l’âge de l’écoute par la capacité de distinction (tamyīz التمييز), non par un nombre d’années. L’enfant qui distingue ce qu’il entend peut écouter et être attesté ; c’est la coutume instaurée des savants du hadith, qui amenait les enfants aux séances et attestait leur présence."
+   },
+   {
+    "cible": "à condition de la licence du maître-écoutant (musmiʿ المسمع).",
+    "note": "La condition technique de l’attestation d’enfants : la licence du maître-écoutant (musmiʿ المسمع), celui qui fait écouter sous son autorité. S’agissant de l’élève lui-même, le plus juste est qu’il ait atteint l’aptitude. Le dossier rejoint ainsi la leçon 6 : aucune voie ne vaut sans licence et appréhension, même quand l’auditeur est un enfant."
+   },
+   {
+    "cible": "La réception est aussi valide pour le non-musulman dès qu’il émet après sa conversion",
+    "note": "L’étendue de la réception : valide pour le non-musulman dès qu’il émet après sa conversion, et à plus forte raison pour le pécheur après son repentir et l’établissement de son intégrité. La leçon sépare l’état moral antérieur de la capacité présente ; ce qui compte au moment de l’émission, c’est l’intégrité établie, non le passé."
+   },
+   {
+    "cible": "Certains ont fixé cinquante ans, d’autres n’ont pas interdit à quarante, al-Shāfiʿī (الشافعي) et Mālik (مَالِك) ont transmis avant.",
+    "note": "Pour l’émission, pas d’âge déterminé : la mesure est le besoin concret et l’aptitude du transmetteur. Certains ont fixé cinquante ans, d’autres n’ont pas interdit à quarante, et al-Shāfiʿī (الشافعي) comme Mālik (مَالِك) ont transmis avant ces barres. La règle est l’utilité, non l’âge ; la doctrine de la leçon : la capacité de distinction commande la réception, l’aptitude et le besoin commandent l’émission."
+   }
+  ],
+  "points": [
+   "Taḥammul (تحمل) : l’âge de l’écoute se mesure par la capacité de distinction (tamyīz التمييز).",
+   "Enfants amenés aux séances, présence attestée, à condition de la licence du musmiʿ (المسمع).",
+   "Réception valide du non-musulman après conversion, du pécheur repenti à intégrité établie.",
+   "Adāʾ (أَدَاء) : pas d’âge fixe, besoin et aptitude ; al-Shāfiʿī (الشافعي) et Mālik (مَالِك) ont transmis avant les barres proposées."
+  ],
+  "vocabulaire": [
+   {"translit": "taḥammul", "ar": "تحمل", "fr": "la réception du hadith, premier temps de la transmission"},
+   {"translit": "adāʾ", "ar": "أَدَاء", "fr": "l’émission du hadith, second temps"},
+   {"translit": "tamyīz", "ar": "التمييز", "fr": "la capacité de distinction, mesure de l’âge d’écoute"},
+   {"translit": "musmiʿ", "ar": "المسمع", "fr": "le maître-écoutant qui atteste la présence"},
+   {"translit": "al-Shāfiʿī", "ar": "الشافعي", "fr": "l’imam qui a transmis avant la barre d’âge proposée"},
+   {"translit": "Mālik", "ar": "مَالِك", "fr": "l’imam de Médine, même cas cité par le matn"}
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h31-551": {
+  "auteur": "IA-1, tour R877 (23/12/2026)",
+  "resume": "La graphie du hadith comme discipline technique : transcription explicite, vocalisée et ponctuée, présentation (ʿarḍ عرض) par confrontation, voyage (riḥla رحلة) réglé, et l’art de compiler (taṣnīf تصنيف) selon quatre plans. La graphie prépare la rencontre fiable.",
+  "notes": [
+   {
+    "cible": "Transcrire en rendant explicite, en vocalisant ce qui est confus et en le ponctuant",
+    "note": "Les règles de l’écriture : transcrire en rendant explicite, en vocalisant ce qui est confus et en le ponctuant ; l’omission se reporte en marge de droite tant que la ligne a de l’espace, sinon à gauche. Le copiste du hadith ne se contente pas de recopier : il explicite, vocalise, ponctue, et signale tout manque sans le faire disparaître."
+   },
+   {
+    "cible": "La présentation (ʿarḍ عرض): confronter avec le maître-écoutant ou un homme fiable, ou avec soi-même peu à peu.",
+    "note": "La présentation (ʿarḍ عرض) est la confrontation : avec le maître-écoutant, avec un homme fiable, ou avec soi-même peu à peu. Elle répare la mémoire du transcripteur en la soumettant à un témoin ; l’écoute et la lecture demandent en retour l’abstention de ce qui gêne, transcription, bavardage ou somnolence. Le dossier rejoint la bienséance de l’élève posée à la leçon 21."
+   },
+   {
+    "cible": "on commence par épuiser le hadith de ses gens du pays, puis on voyage pour acquérir ce qui manque",
+    "note": "Le voyage (riḥla رحلة) est réglé : on commence par épuiser le hadith de ses gens du pays, puis on voyage pour acquérir ce qui manque ; mieux vaut s’employer à multiplier le contenu écouté qu’à multiplier les maîtres. La leçon oriente l’effort vers la matière, non vers la collection de noms : la quête vise le texte sûr, pas la liste."
+   },
+   {
+    "cible": "quatre plans, par chaînes (masānīd الْمَسَانِيدِ: rassembler chaque Compagnon, par ancienneté ou alphabet)",
+    "note": "La composition (taṣnīf تصنيف) a quatre plans : par chaînes (masānīd الْمَسَانِيدِ), rassembler chaque Compagnon par ancienneté ou alphabet ; par chapitres juridiques (abwāb أبواب), regrouper selon les sujets en se limitant de préférence au solide ; par défauts (ʿilal علل), noter le texte avec ses voies et les divergences des transmetteurs ; par extrémités (aṭrāf أطراف), rappeler le segment qui renvoie au reste. L’élève reconnaîtra ces plans dans les grands livres à la leçon 25."
+   }
+  ],
+  "points": [
+   "Écriture : explicite, vocalisée, ponctuée ; omissions en marge droite puis gauche.",
+   "ʿArḍ (عرض) : confrontation avec le musmiʿ (المسمع), un fiable, ou soi-même progressivement.",
+   "Riḥla (رحلة) : le pays d’abord puis l’ailleurs ; le contenu écouté vaut mieux que le nombre de maîtres.",
+   "Taṣnīf (تصنيف) : masānīd (الْمَسَانِيدِ), abwāb (أبواب), ʿilal (علل), aṭrāf (أطراف)."
+  ],
+  "vocabulaire": [
+   {"translit": "ʿarḍ", "ar": "عرض", "fr": "la présentation du texte devant un témoin fiable"},
+   {"translit": "riḥla", "ar": "رحلة", "fr": "le voyage en quête de hadith, réglé du pays vers l’ailleurs"},
+   {"translit": "taṣnīf", "ar": "تصنيف", "fr": "l’art de composer un livre de hadith selon quatre plans"},
+   {"translit": "masānīd", "ar": "الْمَسَانِيدِ", "fr": "les compilations par chaînes, Compagnon par Compagnon"},
+   {"translit": "abwāb", "ar": "أبواب", "fr": "les compilations par chapitres juridiques"},
+   {"translit": "ʿilal", "ar": "علل", "fr": "les compilations par défauts, textes et voies comparés"},
+   {"translit": "aṭrāf", "ar": "أطراف", "fr": "les compilations par extrémités, segments renvoyant au reste"}
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ }
+}

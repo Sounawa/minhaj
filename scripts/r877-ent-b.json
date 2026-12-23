@@ -1,0 +1,155 @@
+{
+ "pdf-mut23h31-534": {
+  "auteur": "IA-1, tour R877 (23/12/2026)",
+  "resume": "Les huit formules d’émission du hadith se rangent par ordre décroissant de valeur, du samāʿ (سماع) au simple ʿan (عن), et leur validité dépend de la licence du maître : la munāwala (الْمُنَاوَلَةِ) n’est rien sans l’autorisation, et trois ijāza (إِجَازَة) sont déclarées sans valeur. La formule mesure la garantie du lien.",
+  "notes": [
+   {
+    "cible": "Les huit formules, par ordre décroissant de valeur",
+    "note": "La leçon égrène la hiérarchie des formules : « j’ai entendu » (samāʿ سماع) et « mʿa transmis » (taḥdīṯ تحديث), les plus hautes ; puis l’information (aḫbarnī أَخْبِرْنِي) et la lecture devant le maître (qirāʾa قراءة) ; puis la remise du livre (nāwalanī ناولني), l’instruction de vive voix (šāfahanī شافهني), l’écrit (kataba كَتَبَ), et enfin le simple « de la part de » (ʿan عن), le plus faible. Chaque degré dit ce que la formule garantit du lien."
+   },
+   {
+    "cible": "La munāwala (الْمُنَاوَلَةِ) n’est valide qu’accompagnée de l’autorisation",
+    "note": "La condition transversale est l’autorisation du maître : la munāwala (الْمُنَاوَلَةِ), la remise de main en main, n’est valide qu’accompagnée de l’idhn (إذن), et c’est alors le plus haut rang de l’ijāza (إِجَازَة). La wiğāda (الوِجَادَةِ), la waṣiyya (الوصية) et l’iʿlām (الأَعْلَام) restent sans force sans elle : le droit exige un lien licencié et appréhendé."
+   },
+   {
+    "cible": "générale, celle au mağhūl (مجهول) et celle au maʿdūm (المعدوم) (l’être non encore né) sont sans valeur",
+    "note": "Trois licences sont déclarées nulles selon le plus juste : l’ijāza (إِجَازَة) générale, celle faite au mağhūl (مجهول), l’inconnu, et celle au maʿdūm (المعدوم), l’être non encore né. L’élève comprend que la licence suppose un bénéficiaire nommé, présent et apte ; sinon la formule n’ouvre aucune voie de transmission recevable."
+   },
+   {
+    "cible": "Le musalsal: la chaîne où les transmetteurs s’accordent dans la formule ou une autre circonstance.",
+    "note": "Le musalsal (مسلسل) clôt la leçon : la chaîne où les transmetteurs s’accordent dans la formule ou une autre circonstance. L’accord insiste sur le lien là où les formules faibles le menaceraient ; la leçon 9 développe ce dossier avec ses espèces, de la formule commune au geste partagé."
+   }
+  ],
+  "points": [
+   "Huit formules par ordre décroissant de valeur, du samāʿ (سماع) et du taḥdīṯ (تحديث) au simple ʿan (عن).",
+   "Munāwala (الْمُنَاوَلَةِ) accompagnée de l’autorisation : le plus haut rang de l’ijāza (إِجَازَة).",
+   "Wiğāda (الوِجَادَةِ), waṣiyya (الوصية), iʿlām (الأَعْلَام) sans autorisation : sans force.",
+   "Ijāza (إِجَازَة) générale, à l’inconnu (mağhūl مجهول) et à l’être non né (maʿdūm المعدوم) : sans valeur selon le plus juste.",
+   "Musalsal (مسلسل) : accord des transmetteurs dans la formule ou une autre circonstance."
+  ],
+  "vocabulaire": [
+   {"translit": "samāʿ", "ar": "سماع", "fr": "l’audition directe du maître, la formule la plus haute"},
+   {"translit": "taḥdīṯ", "ar": "تحديث", "fr": "la transmission accompagnée, second rang"},
+   {"translit": "aḫbarnī", "ar": "أَخْبِرْنِي", "fr": "« il m’a informé », formule d’information directe"},
+   {"translit": "qirāʾa", "ar": "قراءة", "fr": "la lecture du texte devant le maître"},
+   {"translit": "nāwalanī", "ar": "ناولني", "fr": "« il m’a remis le livre », la remise du texte"},
+   {"translit": "šāfahanī", "ar": "شافهني", "fr": "l’instruction de vive voix"},
+   {"translit": "ʿan", "ar": "عن", "fr": "« de la part de », la formule la plus faible"},
+   {"translit": "ijāza", "ar": "إِجَازَة", "fr": "la licence de transmettre, avec ses degrés et conditions"}
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h31-535": {
+  "auteur": "IA-1, tour R877 (23/12/2026)",
+  "resume": "Séance de consolidation de la première période (leçons 2 à 6) : quatre familles d’exercices relient les dossiers du matn (مَتْن), du classement des termes aux espèces d’ʿulūw (علو). Les énoncés exacts du fascicule restant indisponibles, la séance est composée de travail à partir des chapitres du cours.",
+  "notes": [
+   {
+    "cible": "applications sur le ġarīb (غريب) et le muškil (مشكل)",
+    "note": "La séance ferme la première période par des applications sur le ġarīb (غريب) et le muškil (مشكل), le faible de mémoire et les trois dossiers des catégories du hadith : le terme (marfūʿ مَرْفُوع, mawqūf موقوف, maqṭūʿ مَقْطُوع), l’élévation et l’abaissement, la réception et l’émission. Le lecteur y vérifie la carte des termes posée aux leçons précédentes."
+   },
+   {
+    "cible": "rattacher chaque terme à son dossier",
+    "note": "Première famille d’exercices : rattacher chaque terme à son dossier, de ġarīb (غريب) à musnad (المسند الصحيح). L’exercice entretient la discipline du classement, condition de toute lecture des chaînes : un terme isolé ne veut rien dire, il ne vaut que par le dossier qui le définit et par les critères qui le distinguent de ses voisins."
+   },
+   {
+    "cible": "ordonner les huit formules d’émission selon leurs rangs avec la raison de chaque rang",
+    "note": "Troisième famille : ordonner les huit formules d’émission selon leurs rangs, avec la raison de chaque rang. L’élève doit restituer le critère, non la simple liste : chaque formule dit ce qu’elle garantit du lien entre maître et disciple, du samāʿ (سماع) qui entend au simple ʿan (عن) qui ne garantit rien par lui-même."
+   },
+   {
+    "cible": "extraire d’une chaîne choisie son espèce d’ʿulūw (علو)",
+    "note": "Quatrième famille : extraire d’une chaîne choisie son espèce d’ʿulūw (علو) ou de nuzūl (نزول), entre muwāfaqa (الموافق), badal (بَدَلُ), musāwā (مساوة) et muṣāfaḥa (الْمُصَافَحَةُ). L’exercice demande d’abord d’identifier la chaîne du compilateur de référence, sans quoi aucune espèce ne se nomme ; c’est le sens du travail sur des chaînes présentées."
+   },
+   {
+    "cible": "Les énoncés exacts du fascicule restent indisponibles, la séance est composée de travail.",
+    "note": "La réserve de consignation accompagne la séance : les énoncés exacts du fascicule habous sont indisponibles, la séance est composée à partir des chapitres du cours et sera remplacée par les énoncés officiels. Le commentaire garde cette frontière : il guide la lecture des exercices réellement posés, sans inventer le contenu du fascicule absent."
+   }
+  ],
+  "points": [
+   "La séance relie les dossiers du matn (مَتْن) de la première période, des leçons 2 à 6.",
+   "Quatre familles d’exercices : termes → dossiers, deux degrés de jahāla (الجهالة), rang des formules, espèces d’ʿulūw (علو)/nuzūl (نزول).",
+   "Chaque rang de formule se restitue avec sa raison, chaque espèce avec sa chaîne de référence.",
+   "Énoncés officiels du fascicule indisponibles : la séance est composée de travail, à remplacer."
+  ],
+  "vocabulaire": [
+   {"translit": "matn", "ar": "مَتْن", "fr": "le texte-mère dont les chapitres servent d’exercices"},
+   {"translit": "jahāla", "ar": "الجهالة", "fr": "l’anonymat du transmetteur, revisitée en exercice"},
+   {"translit": "marfūʿ", "ar": "مَرْفُوع", "fr": "le récit remontant au Prophète, premier des trois termes"},
+   {"translit": "ʿulūw", "ar": "علو", "fr": "l’élévation de la chaîne, objet de l’exercice d’extraction"},
+   {"translit": "nuzūl", "ar": "نزول", "fr": "l’abaissement, opposé de l’élévation"},
+   {"translit": "musnad", "ar": "المسند الصحيح", "fr": "le récit d’un Compagnon à chaîne continue, terme à rattacher"}
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h31-536": {
+  "auteur": "IA-1, tour R877 (23/12/2026)",
+  "resume": "Deux dossiers jumeaux : le précédent et le subséquent (sābiq السابق/lāḥiq اللاحق) se réglés par la mort, l’omis (muḥmal محمل) se résout par la désignation de l’homonyme. Les deux énigmes des chaînes se dénouent par la précision, jamais par l’impression.",
+  "notes": [
+   {
+    "cible": "Quand deux transmetteurs partagent un même maître et que le décès de l’un précède celui de l’autre",
+    "note": "La situation type : deux transmetteurs partagent un même maître, le décès de l’un précède celui de l’autre ; celui qui meurt d’abord est le sābiq (السابق), l’autre le lāḥiq (اللاحق). La question devient concrète dès qu’une chaîne passe par eux : qui a pu rencontrer le maître, et dans quel ordre la transmission a pu s’opérer."
+   },
+   {
+    "cible": "Le rang se mesure par la mort, non par la naissance",
+    "note": "La règle est claire : le rang se mesure par la mort, non par la naissance ; la règle des chaînes documente la rencontre, et la mort fixe l’ordre. Deux disciples nés la même année peuvent être précédent et subséquent ; deux disciples d’âges très différents peuvent être simultanés. La date de décès est l’instrument, les registres des ṭabaqāt (طبقات) en gardent la mémoire."
+   },
+   {
+    "cible": "Un hadith transmis d’après deux homonymes sans que le transmetteur les distingue",
+    "note": "Le muḥmal (محمل) est l’énigme jumelle : un hadith transmis d’après deux homonymes que le transmetteur ne distingue pas. Tant que nul ne précise lequel des deux il a entendu, la chaîne porte une indétermination ; le matn (مَتْن) en fait loi : l’attribution à l’un des homonymes éclaire le négligé, et la désignation vaut levée d’ambiguïté."
+   },
+   {
+    "cible": "les deux dossiers se résolvent par précision, dates pour l’ordre, désignation pour les homonymes.",
+    "note": "La doctrine commune des deux dossiers : tout se résout par précision. Dates pour l’ordre du précédent et du subséquent, désignation pour les homonymes de l’omis. La leçon apprend ainsi une posture : face à une chaîne trouble, l’élève cherche les données qui décident, au lieu de trancher par la première impression."
+   }
+  ],
+  "points": [
+   "Sābiq (السابق)/lāḥiq (اللاحق) : deux disciples d’un même maître, l’ordre se fixe par la mort.",
+   "Le rang se mesure par la mort, non par la naissance ; la règle des chaînes documente la rencontre.",
+   "Muḥmal (محمل) : transmission de deux homonymes non distingués, la désignation lève l’ambiguïté.",
+   "Les deux dossiers se résolvent par précision : dates pour l’ordre, désignation pour les homonymes."
+  ],
+  "vocabulaire": [
+   {"translit": "sābiq", "ar": "السابق", "fr": "le précédent, celui des deux disciples qui meurt d’abord"},
+   {"translit": "lāḥiq", "ar": "اللاحق", "fr": "le subséquent, celui qui survit à son confrériste"},
+   {"translit": "muḥmal", "ar": "محمل", "fr": "l’omis, l’homonyme non désigné dans la chaîne"},
+   {"translit": "matn", "ar": "مَتْن", "fr": "le texte-mère de l’année, qui fait loi dans le dossier"}
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h31-537": {
+  "auteur": "IA-1, tour R877 (23/12/2026)",
+  "resume": "Le déni du maître (inkār إنكار al-shaykh الشيخ) juge la fiabilité du lien, fermé ou probable, et le musalsal (مسلسل) en marque au contraire l’insistance par l’accord des transmetteurs dans la formule ou l’état. Deux instruments d’examen des chaînes opposés par leur fonction.",
+  "notes": [
+   {
+    "cible": "Si le maître nie fermement avoir dit ce que le disciple lui attribue, le récit est rejeté",
+    "note": "La règle du déni est graduée : si le maître nie fermement avoir dit ce que le disciple lui attribue, le récit est rejeté ; si son déni n’est que probable, il est admis selon le plus juste. Al-Khaṭīb (الخطيب) a traité ce dossier ; la nuance protège autant la voix du maître que la voie du disciple, au lieu de sacrifier l’une à l’autre."
+   },
+   {
+    "cible": "le matn (مَتْن) y attache le hadith de celui qui transmet puis oublie",
+    "note": "Le matn (مَتْن) attache au dossier le hadith de celui qui transmet puis oublie, « man ḥaddaṯa wa-nasiya » (من حدث ونسي), et la sagesse du droit est donnée : que personne ne croie que l’oubli n’affecte pas le plus grand des maîtres. La mémoire des plus éminents transmetteurs reste soumise à l’examen, la grandeur ne dispense de rien."
+   },
+   {
+    "cible": "La chaîne où les transmetteurs s’accordent, soit dans les formules de transmission",
+    "note": "Le musalsal (مسلسل) désigne l’accord des transmetteurs : tous disent « samiʿtu » (سَمِعْتُ) ou « anbaʾanī » (أَنْبِئْنِي), ou partagent un autre état. Ses espèces énumérées sont concrètes : mêmes gestes, le musalsal de la main transmis de main en main ; mêmes lieux ; mêmes âges ; paroles identiques. L’accord répété rend le lien visible d’anneau en anneau."
+   },
+   {
+    "cible": "le déni juge la fiabilité du lien; le musalsal, à l’inverse, en marque l’insistance",
+    "note": "La leçon pose l’opposition des deux instruments : le déni juge la fiabilité du lien, le musalsal (مسلسل) en marque l’insistance. Les deux appartiennent à la boîte à outils de l’examen des chaînes ; les activités de la leçon 13 demanderont de produire des exemples de musalsal et de situer le hadith de l’oubli dans le dossier du déni."
+   }
+  ],
+  "points": [
+   "Déni fermé du maître → récit rejeté ; déni probable → admis selon le plus juste (dossier traité par al-Khaṭīb الخطيب).",
+   "Le matn (مَتْن) attache au dossier le hadith de celui qui transmet puis oublie : l’oubli affecte même les plus grands maîtres.",
+   "Musalsal (مسلسل) : accord des transmetteurs dans la formule ou l’état, main en main, lieux, âges, paroles.",
+   "Deux instruments d’examen opposés : le déni éprouve le lien, le musalsal (مسلسل) le souligne."
+  ],
+  "vocabulaire": [
+   {"translit": "inkār", "ar": "إنكار", "fr": "le déni du maître contestant ce que le disciple lui attribue"},
+   {"translit": "al-shaykh", "ar": "الشيخ", "fr": "le maître dont le déni est examiné"},
+   {"translit": "musalsal", "ar": "مسلسل", "fr": "la chaîne d’insistance, accord des transmetteurs dans la formule ou l’état"},
+   {"translit": "samiʿtu", "ar": "سَمِعْتُ", "fr": "« j’ai entendu », formule commune du musalsal"},
+   {"translit": "anbaʾanī", "ar": "أَنْبِئْنِي", "fr": "« il m’a informé », autre formule d’accord"},
+   {"translit": "man ḥaddaṯa wa-nasiya", "ar": "من حدث ونسي", "fr": "« qui transmet puis oublie », le hadith attaché au dossier"}
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ }
+}
