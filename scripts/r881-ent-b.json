@@ -1,0 +1,176 @@
+{
+ "13066": {
+  "resume": "Versets 19 et 20 de la sourate al-Luqmān (لقمان) : la démarche modeste et la voix abaissée, puis les faveurs assujetties et le blâme de la disputation sans science. Le commentaire distingue la disputation louable de la blâmable avec Ibn Baṭṭāl (بطال) et Ibn ʿAbd al-Barr (عبد).",
+  "notes": [
+   {
+    "cible": "averti l’homme des faveurs apparentes et cachées dont Il l’a comblé",
+    "note": "Le commentaire déplie l’honneur fait à l’homme : assujettissement du soleil, de la lune, des étoiles et des nuages, eaux, arbres et bêtes, puis faveurs des corps et des intelligences. L’interrogation « Ne voyez-vous pas » vise à affirmer l’absence de vision, et le singulier niʿma (نعمة) indique la multitude, avec le renvoi coranique du manuel."
+   },
+   {
+    "cible": "Il y a là blâme de l’imitation aveugle (taqlīd التقليد) et de la sclérose",
+    "note": "Sur la disputation sans science, le commentaire établit le lien avec la suite des pères : suivre ce sur quoi l’on a trouvé les ancêtres, contre la Loi, relève de l’imitation aveugle (taqlīd التقليد). Le renvoi à al-Baqara (الْبَقَرَة) 170, dont le manuel signale la coquille d’impression, donne le verset parallèle pour l’exploitation."
+   },
+   {
+    "cible": "il en est une partie blâmée et une partie louée",
+    "note": "L’enrichissement nuance le sujet : Ibn Baṭṭāl (بطال), Sharḥ (شَرْح) Ṣaḥīḥ (صحيح) al-Bukhārī (الْبُخَارِيّ), t. 10, p. 377, distingue la disputation louable, celle du livre et de la sagesse, de la blâmable ; Ibn ʿAbd (عبد) al-Barr (البر), al-Istidhkār (الْاسْتِذْكَار), t. 2, p. 513, ajoute que les gens de la Sunna s’abstiennent de la disputation en matière de credo."
+   },
+   {
+    "cible": "Expose les manifestations de la largesse de Dieu, qu’Il soit exalté, envers Sa création.",
+    "note": "L’évaluation oriente la leçon vers la gratitude raisonnée : extraire la puissance des deux versets, énumérer les manifestations de la largesse divine, puis comprendre pourquoi la disputation sans science est blâmée. Le commentaire invite à lier les deux mouvements : celui qui voit les faveurs rend grâce, celui qui les ignore dispute."
+   }
+  ],
+  "points": [
+   "Faveurs assujetties : astres, nuages, eaux, bêtes, corps et intelligences.",
+   "Niʿma (نعمة) au singulier : la multitude exprimée par un nom d’unité.",
+   "Blâme de la disputation sans science et de l’imitation des pères.",
+   "Disputation louable et blâmable : Ibn Baṭṭāl (بطال), puis Ibn ʿAbd al-Barr (عبد) sur le credo."
+  ],
+  "vocabulaire": [
+   {"translit": "taqlīd", "ar": "التقليد", "fr": "l’imitation aveugle blâmée dans la disputation sans science"},
+   {"translit": "al-Baqara", "ar": "الْبَقَرَة", "fr": "sourate citée sur la suite des pères égarés"},
+   {"translit": "Baṭṭāl", "ar": "بطال", "fr": "l’auteur du commentaire du Ṣaḥīḥ cité sur la disputation"},
+   {"translit": "al-Barr", "ar": "البر", "fr": "Ibn ʿAbd al-Barr, auteur de l’Istidhkār cité en enrichissement"},
+   {"translit": "al-Istidhkār", "ar": "الْاسْتِذْكَار", "fr": "l’ouvrage cité sur l’abstention des gens de la Sunna"}
+  ]
+ },
+ "13069": {
+  "resume": "Versets 21 à 25 de la sourate al-Luqmān (لقمان) : l’abandon à Dieu comme anse la plus ferme, la consolation du Messager face à la négation, puis le credo des associationnistes démasqué. Le hadith de Jibrīl (جبريل) sur l’iḥsān (إِحْسَان) et l’istithmār (الاستِثْمَار) d’Ibn Kathīr (كثير) sur la talbiya (تلبية) éclairent la leçon.",
+  "notes": [
+   {
+    "cible": "quiconque rend sincère son intention et son culte envers Dieu",
+    "note": "Le commentaire lit « wajh » comme l’intention : quiconque remet son affaire à Dieu en toute sincère s’accroche à l’anse la plus ferme, métaphore de la foi. Il cite le hadith de Jibrīl (جبريل) dans le Ṣaḥīḥ (صحيح) d’al-Bukhārī (الْبُخَارِيّ) sur l’iḥsān (إِحْسَان) : adorer Dieu comme si tu Le voyais, ce qui fonde l’abandon confié."
+   },
+   {
+    "cible": "généralisation par laquelle on vise que toutes les affaires, sans exception, sont remises à Dieu",
+    "note": "L’article défini de « al-umūr » (الأمور) est commenté comme une inclusion exhaustive : toutes les affaires, sans exception, sont remises à Dieu. Cette précision grammaticale au service du dogme montre la méthode du manuel : la langue est un outil de croyance, et chaque particule porte un sens que l’élève doit apprendre à repérer."
+   },
+   {
+    "cible": "car la mission des messagers est la transmission",
+    "note": "La consolation du Messager repose sur une règle claire : la mission des messagers est la transmission, avec le renvoi d’al-Shūrā (الشورى) dont le manuel signale la coquille. Le messager n’est pas tristesse ni oppression de poitrine devant l’obstination : Dieu prend en charge la rétribution des négateurs ingrats et connaît le contenu des poitrines."
+   },
+   {
+    "cible": "sinon un associé qui T’appartient: Tu le possèdes, lui et ce qu’il possède.",
+    "note": "L’enrichissement donne Ibn Kathīr (كثير), Tafsīr (تَفْسِير) al-Qurʾān (القُرْآن) al-ʿAẓīm (العظيم), t. 6, p. 294, retouches : les associationnistes reconnaissent Dieu Créateur et Pourvoyeur mais adorent autre que Lui ; leur talbiya (تلبية) même le dit. La contradiction interne de leur credo est l’argument central que la question d’exploitation fait dégager."
+   }
+  ],
+  "points": [
+   "Wajh lu comme intention ; l’anse la plus ferme, métaphore de la foi.",
+   "Article défini d’al-umūr (الأمور) : remise exhaustive des affaires à Dieu.",
+   "La mission des messagers : la transmission, non la contrainte des cœurs.",
+   "Credo des associationnistes : Créateur reconnu, culte donné à la créature."
+  ],
+  "vocabulaire": [
+   {"translit": "Jibrīl", "ar": "جبريل", "fr": "l’ange du hadith de l’iḥsān cité dans le commentaire"},
+   {"translit": "iḥsān", "ar": "إِحْسَان", "fr": "adorer Dieu comme si tu Le voyais"},
+   {"translit": "al-Shūrā", "ar": "الشورى", "fr": "sourate citée sur la transmission du message"},
+   {"translit": "al-ʿAẓīm", "ar": "العظيم", "fr": "qualificatif du Coran dans le titre du Tafsīr d’Ibn Kathīr"},
+   {"translit": "talbiya", "ar": "تلبية", "fr": "la formule de pèlerinage où les associationnistes avouent leur contradiction"},
+   {"translit": "asbāb", "ar": "أسباب", "fr": "les moyens dont l’anse la plus ferme est le plus solide"}
+  ]
+ },
+ "13072": {
+  "resume": "Versets 26 à 31 de la sourate al-Luqmān (لقمان) : l’étendue de la science de Dieu face à la brièveté de celle de l’homme, la puissance attestée par la création, la nuit et le jour, puis les états des hommes dans la tribulation et l’aisance. Ibn ʿAṭiyya (عطية) ferme la leçon sur le sens du peu de connaissance.",
+  "notes": [
+   {
+    "cible": "annonce la multitude des paroles de Dieu, et le visé est l’étendue de Sa science",
+    "note": "Sur les sept océans d’encre, le commentaire explique que « sept » exprime la multitude chez les Arabes : sept, soixante-dix-sept, sept cents. Le parallèle d’al-Kahf (الكهف) 109, dont la coquille est signalée, prolonge l’image ; la visée reste l’étendue de la science divine, non le calcul des calames."
+   },
+   {
+    "cible": "le peu et le beaucoup, le petit et le grand sont égaux",
+    "note": "La puissance de Dieu est établie par la création et la résurrection : créer et ressusciter sont également aisés, le peu et le beaucoup, le petit et le grand sont égaux. Le commentaire relève l’imbrication de la nuit dans le jour et les orbites du soleil et de la lune jusqu’à un terme fixé, preuves répétées du gouvernement divin."
+   },
+   {
+    "cible": "n’as-tu pas regardé, ô homme, d’un regard de considération et de méditation",
+    "note": "Le vaisseau voguant par la grâce de Dieu est un appel au regard méditatif : preuves pour tout homme patient et reconnaissant. Le commentaire distingue ensuite les deux groupes après le sauvetage : le muqtaṣid (المقتصد) fidèle au promis, et le khattār (خَتّارٍ) kafūr (كَفُورٍۢ) qui renie les signes une fois l’aisance revenue."
+   },
+   {
+    "cible": "La Torah est peu de chose au regard de beaucoup.",
+    "note": "L’enrichissement d’Ibn ʿAṭiyya (عطية), al-Muḥarrar (المُحَرَّر) al-wajīz (الوَجِيز), t. 4, p. 353-354, retouches, rapporte d’Ibn ʿAbbās (عَبَّاس) le dialogue sur al-Isrāʾ (الإسراء) 85 : la Torah est peu de chose au regard de beaucoup. La question d’exploitation demande d’élucider ce rapport entre les Livres et la science infinie de Dieu."
+   }
+  ],
+  "points": [
+   "Sept océans d’encre : « sept » exprime la multitude chez les Arabes.",
+   "Puissance : créer et ressusciter également aisés, nuit et jour imbriqués.",
+   "Après le sauvetage : le muqtaṣid (المقتصد) juste et le kafūr (كَفُورٍۢ) ingrat.",
+   "Ibn ʿAṭiyya (عطية) : la Torah, peu de chose au regard de la science divine."
+  ],
+  "vocabulaire": [
+   {"translit": "al-Kahf", "ar": "الكهف", "fr": "sourate citée en parallèle des paroles qui ne s’épuisent pas"},
+   {"translit": "muqtaṣid", "ar": "المقتصد", "fr": "celui qui tient le juste milieu fidèle au promis"},
+   {"translit": "Khattār", "ar": "خَتّارٍ", "fr": "le traître perfide, d’une perfidie extrême"},
+   {"translit": "Kafūr", "ar": "كَفُورٍۢ", "fr": "celui qui porte l’ingratitude à l’excès"},
+   {"translit": "al-Isrāʾ", "ar": "الإسراء", "fr": "sourate citée sur le peu de connaissance donné"},
+   {"translit": "al-Muḥarrar", "ar": "المُحَرَّر", "fr": "l’exégèse abrégée d’Ibn ʿAṭiyya citée en enrichissement"}
+  ]
+ },
+ "13082": {
+  "resume": "Versets 32 et 33 de la sourate al-Luqmān (لقمان) : la vague qui recouvre et l’invocation sincère, puis la crainte du jour où le père ne répondra en quoi que ce soit pour l’enfant. Le commentaire expose la taqwā (التَّقْوَى) face au Dernier Jour et les cinq clefs de l’invisible d’al-Bukhārī (الْبُخَارِيّ).",
+  "notes": [
+   {
+    "cible": "un jour où un père ne profitera pas à son enfant",
+    "note": "Le commentaire installe l’horizon du Dernier Jour : jour immense où les affaires sont dans la main du Maître de la royauté, chacun occupé de soi au point d’être détourné d’autrui. La promesse de Dieu est vérité ferme ; la vie présente ne doit pas duper, et le Trompeur distrait de l’obéissance, selon la glose d’al-ghurūr (الغرور)."
+   },
+   {
+    "cible": "elles sont au nombre de cinq, ainsi qu’il est venu dans le hadith authentique",
+    "note": "Les clefs de l’invisible sont cinq, d’après le Ṣaḥīḥ (صحيح) d’al-Bukhārī (الْبُخَارِيّ), Livre du commentaire coranique : l’Heure, la pluie, les matrices, le lendemain, le lieu de la mort, avec al-Aʿrāf (الأعراف) 187. Le commentaire les liste une à une : c’est la matière doctrinale centrale de la clôture de la sourate."
+   },
+   {
+    "cible": "Ce que l’homme est aujourd’hui en mesure d’attendre de la chute des pluies",
+    "note": "Le commentaire pose la frontière entre science et invisible : prévoir les pluies par calculs précis ou connaître le fœtus par appareils ne relève pas de l’invisible, car l’homme y parvient par des causes connues. La distinction protège le dogme des cinq clefs tout en valorisant l’effort scientifique, avec l’exemple de Zakariyyā (زَكَرِيَّا) et Yaḥyā (يَحْيَى)."
+   },
+   {
+    "cible": "Expose les limites de la science humaine dans ce domaine, au moyen des moyens scientifiques modernes",
+    "note": "L’exploitation fait dialoguer la révélation et la modernité : al-Qurṭubī (الْقُرْطُبِيّ), al-Jāmiʿ (الْجَامِع) li-aḥkām (لِأَحْكَام) al-Qurʾān (القُرْآن) : 14/83, rapporte de Muqātil (مقاتل) la question d’al-Wārith (الوارث) b. ʿAmr (عمر) sur les cinq choses. L’élève doit exposer ce que la science moderne atteint et ce qui demeure réservé à Dieu seul."
+   }
+  ],
+  "points": [
+   "Jour immense : chacun occupé de soi, le père sans profit pour l’enfant.",
+   "Cinq clefs de l’invisible : Heure, pluie, matrices, lendemain, lieu de la mort.",
+   "Frontière : prévisions par causes connues ne relèvent pas de l’invisible.",
+   "al-Wārith (الوارث) b. ʿAmr (عمر) : la cause de révélation rapportée par al-Qurṭubī (الْقُرْطُبِيّ)."
+  ],
+  "vocabulaire": [
+   {"translit": "taqwā", "ar": "التَّقْوَى", "fr": "la piété commandée en préparation du Dernier Jour"},
+   {"translit": "al-ghurūr", "ar": "الغرور", "fr": "tout ce qui distrait l’homme de l’obéissance à Dieu"},
+   {"translit": "al-sāʿa", "ar": "الساعة", "fr": "l’Heure, première des clefs de l’invisible"},
+   {"translit": "al-Aʿrāf", "ar": "الأعراف", "fr": "sourate citée sur l’ignorance de l’Heure"},
+   {"translit": "Zakariyyā", "ar": "زَكَرِيَّا", "fr": "le prophète de l’exemple cité sur l’invisible de la progéniture"},
+   {"translit": "Muqātil", "ar": "مقاتل", "fr": "l’exégète source de la cause de révélation rapportée"}
+  ]
+ },
+ "13087": {
+  "resume": "Ouverture de la sourate al-Sajda (سَجَدَ), versets 1 à 3 : fiche de la sourate, rang du Noble Coran contre l’accusation de forgerie, et appel à avertir un peuple sans avertisseur. Le commentaire s’appuie sur le Tashīl (التَّسْهِيل) d’Ibn Juzayy pour l’istiwāʾ (الاستواء) et cite les mérites de la sourate.",
+  "notes": [
+   {
+    "cible": "La sourate al-Sajda est mecquoise, à l’exception des versets 16 à 20",
+    "note": "La fiche d’identité ouvre le second livre du programme : mecquoise hors v. 16-20, trente versets, révélée après al-Muʾminūn (الْمُؤْمِنُون), nommée sourate de la Prosternation pour la prosternation des croyants à l’écoute du Coran, dite aussi des Lits (al-Maḍājiʿ الْمَضَاجِعِ), distincte de Fuṣṣilat (فُصِّلَت) qui porte aussi le nom d’al-Sajda."
+   },
+   {
+    "cible": "ce sont des lettres détachées, dont nul ne connaît le sens sinon Dieu",
+    "note": "Le commentaire relève que la sourate est la sixième ouverte par les lettres détachées : al-Baqara (الْبَقَرَة), Āl (آل) ʿImrān (عمران), al-ʿAnkabūt (العنكبوت), al-Rūm (الروم), al-Luqmān (لقمان). Le Coran n’est ni poésie, ni prose de devin, ni légendes des anciens ; il défie les Arabes d’apporter la semblable de sa plus courte sourate."
+   },
+   {
+    "cible": "L’établissement (istiwāʾ الاستواء) est connu, le comment en est ignoré",
+    "note": "Sur l’istiwāʾ (الاستواء), le manuel cite le Tashīl (التَّسْهِيل) d’Ibn Juzayy, 1/290 : le sens apparent selon Ibn Abī (أَبِي) Zayd, « Il a visé » selon d’autres, « istawlā » (استولى) chez les Ashʿarites, la parole de Mālik (مَالِك) b. Anas : connu, ignoré, innovation. Le commentaire enseigne ainsi la règle : rapporter les avis, puis suspendre le comment, sans figuration ni interrogation."
+   },
+   {
+    "cible": "Comment réponds-tu à la prétention des associationnistes selon laquelle le Noble Coran aurait été forgé",
+    "note": "L’évaluation revient à l’accusation de forgerie : la réponse passe par l’iʿjāz (إعجاز), la vérité venant du Seigneur de l’univers et l’avertissement d’un peuple sans avertisseur. Les mérites de la sourate cités en enrichissement, du Ṣaḥīḥ (صحيح) et du Musnad (المسند الصحيح) d’al-Dārimī (الدارمي), ancrent sa valeur dans la pratique de récitation."
+   }
+  ],
+  "points": [
+   "Fiche : mecquoise hors v. 16-20, trente versets, après al-Muʾminūn (الْمُؤْمِنُون).",
+   "Sixième sourate ouverte par les lettres détachées ; défi de la plus courte sourate.",
+   "istiwāʾ (الاستواء) : connu, le comment ignoré, la parole de Mālik (مَالِك) rapportée.",
+   "Mérites : récitation à l’aurore du vendredi avec al-Insān (الْإِنْسَانُ)."
+  ],
+  "vocabulaire": [
+   {"translit": "al-Muʾminūn", "ar": "الْمُؤْمِنُون", "fr": "la sourate après laquelle al-Sajda fut révélée"},
+   {"translit": "al-Maḍājiʿ", "ar": "الْمَضَاجِعِ", "fr": "les Lits, autre nom de la sourate de la Prosternation"},
+   {"translit": "Fuṣṣilat", "ar": "فُصِّلَت", "fr": "la sourate appelée aussi al-Sajda, à distinguer de celle-ci"},
+   {"translit": "istiwāʾ", "ar": "الاستواء", "fr": "l’établissement sur le Trône, connu dans son énoncé"},
+   {"translit": "iʿjāz", "ar": "إعجاز", "fr": "l’inimitabilité du Coran, réponse à l’accusation de forgerie"},
+   {"translit": "al-Dārimī", "ar": "الدارمي", "fr": "l’auteur du Musnad cité pour le mérite de la récitation nocturne"}
+  ]
+ }
+}

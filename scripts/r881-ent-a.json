@@ -1,0 +1,177 @@
+{
+ "12381": {
+  "resume": "Préface du livre d’exégèse : le ministère des Habous présente le tafsīr (تَفْسِير) de première année, appuyé sur le Tashīl (التَّسْهِيل) d’Ibn Juzayy et sur les ouvrages-mères. La préface fixe les finalités, la méthode par gradation et le dispositif d’évaluation qui conclut chaque leçon.",
+  "notes": [
+   {
+    "cible": "met entre les mains des apprenants et des apprenantes",
+    "note": "L’ouverture place les destinataires, apprenants et apprenantes, devant un contrat de lecture : un soutien éducatif et une assise pédagogique pour la matière d’exégèse de la première année de l’enseignement traditionnel (taʿlīm تَعْلِيم ʿatīq تَعْلِيم عَتِيق). Comprendre les termes du programme, les assimiler, puis atteindre l’excellence scolaire : la préface annonce ainsi ce que chaque leçon devra réaliser."
+   },
+   {
+    "cible": "l’exégèse des sourates al-Luqmān (لقمان), al-Sajda (سَجَدَ), al-Ḥujurāt (الحجرات) et Qāf",
+    "note": "Le programme de l’année est ici posé : quatre sourates commentées à travers le Tashīl (التَّسْهِيل) li-ʿulūm (لعلوم) al-tanzīl (التنزيل) d’Ibn Juzayy, en profitant des ouvrages-mères de l’exégèse. Le commentaire retient ce double ancrage : un ouvrage de base unique qui donne la colonne vertébrale de chaque leçon, et des références savantes qui l’élargissent."
+   },
+   {
+    "cible": "Pour réaliser ces finalités, la composition de ce livre a adopté",
+    "note": "La méthode annoncée mérite d’être suivie leçon par leçon : une gradation dans la construction de la leçon, des activités éducatives variées, un égard pour le niveau cognitif des élèves. La visée dépasse le savoir : saisir les finalités légales et éducatives de la parole divine, jusqu’aux enseignements de l’islam tolérant, marqués par la modération, le juste milieu et le vivre-ensemble."
+   },
+   {
+    "cible": "cultiver les capacités des destinataires, développer leurs compétences et stimuler en eux",
+    "note": "Le dispositif d’évaluation traduit la méthode : questions d’évaluation pour mesurer les objectifs, textes d’exploitation pour cultiver les capacités, questions de préparation préalable pour stimuler la recherche et l’apprentissage autonome. Le commentaire invite l’élève à traiter ces trois rubriques comme une boucle complète : lire, exploiter, préparer la leçon suivante."
+   }
+  ],
+  "points": [
+   "Programme de l’année : sourates al-Luqmān (لقمان), al-Sajda (سَجَدَ), al-Ḥujurāt (الحجرات) et Qāf (قَاف).",
+   "Double ancrage : le Tashīl (التَّسْهِيل) d’Ibn Juzayy comme ouvrage de base, les ouvrages-mères comme élargissement.",
+   "Méthode : gradation dans la leçon, activités variées, égard au niveau des apprenants.",
+   "Boucle pédagogique : évaluation, exploitation, préparation préalable."
+  ],
+  "vocabulaire": [
+   {"translit": "tafsīr", "ar": "تَفْسِير", "fr": "l’exégèse, la matière enseignée par ce manuel"},
+   {"translit": "Tashīl", "ar": "التَّسْهِيل", "fr": "l’ouvrage de base d’Ibn Juzayy, Tashīl li-ʿulūm al-tanzīl"},
+   {"translit": "taʿlīm", "ar": "تَعْلِيم", "fr": "l’enseignement, qualifié ici de traditionnel"},
+   {"translit": "al-Luqmān", "ar": "لقمان", "fr": "première sourate du programme, celle du Sage"},
+   {"translit": "al-Sajda", "ar": "سَجَدَ", "fr": "la sourate de la Prosternation, deuxième du programme"},
+   {"translit": "al-Ḥujurāt", "ar": "الحجرات", "fr": "la sourate des Appartements, troisième du programme"},
+   {"translit": "Qāf", "ar": "قَاف", "fr": "la sourate ouverte par la lettre Qāf, dernière du programme"}
+  ]
+ },
+ "13046": {
+  "resume": "Première leçon de la sourate al-Luqmān (لقمان) : versets 1 à 4. Le tamhīd (تَمْهِيد) présente la sourate, puis le commentaire établit les caractéristiques du Noble Coran, livre de sagesse, et les qualités des croyants bienfaisants qui l’accomplissent par la prière, la zakāt (زَكَاة) et la certitude.",
+  "notes": [
+   {
+    "cible": "est une sourate mecquoise, à l’exception des versets vingt-sept, vingt-huit et vingt-neuf",
+    "note": "L’introduction donne la fiche d’identité de la sourate : mecquoise, hors trois versets médinois, trente-quatre versets, révélée après al-Ṣāffāt (الصافات), nommée d’après l’histoire de Luqmān (لُقْمَانُ) le Sage. Le commentaire apprend à traiter cette fiche comme un outil : le lieu de la révélation éclaire déjà les thèmes de croyance annoncés ensuite."
+   },
+   {
+    "cible": "qui accomplissent la Salât, acquittent la Zakât et qui croient avec certitude en l’au-delà.(4)",
+    "note": "Les qualités des croyants sont détaillées avec précision : l’excellence (iḥsān إِحْسَان) qui observe Dieu en toute affaire, la prière acquittée en ses temps avec ses convenances et son recueillement (khushūʿ الخشوع), le hadith « Priez comme vous m’avez vu prier », puis la zakāt (زَكَاة) aux ayants droit d’al-Tawba (التوبة) 60, enfin la certitude ferme en l’au-delà."
+   },
+   {
+    "cible": "pour signifier que le Coran est composé de la même espèce de choses",
+    "note": "Sur les lettres détachées, le commentaire retient l’avis de certains exégètes : Dieu a ouvert la sourate par des lettres de l’alphabet arabe pour signifier que le Coran est composé de la même matière que le discours des Arabes, lesquels ont été impuissants à en produire de semblable. Le miracle est ainsi indexé sur la langue même des destinataires."
+   },
+   {
+    "cible": "Dieu a fait de ce Coran une guidance, une guérison et une miséricorde pour les bienfaisants",
+    "note": "L’enrichissement (istithmār الاستِثْمَار) donne à lire Ibn Kathīr (كثير), Tafsīr (تَفْسِير) al-Qurʾān (القُرْآن) al-ʿAẓīm (العظيم), t. 6, p. 330 : guidance, guérison et miséricorde réservées aux bienfaisants qui accomplissent l’œuvre. L’élève est invité à en déduire les qualités des bienfaisants, prolongeant l’exercice d’extraction des idées posé dans la leçon."
+   }
+  ],
+  "points": [
+   "Fiche de la sourate : mecquoise hors v. 27-29, trente-quatre versets, après al-Ṣāffāt (الصافات).",
+   "Lettres détachées : nul ne connaît leur sens sinon Dieu ; indice du iʿjāz (إعجاز) du Coran.",
+   "Sagesse parfaite : ni abrogation ni défectuosité une fois la descente achevée.",
+   "Qualités des croyants : iḥsān (إِحْسَان), prière avec khushūʿ (الخشوع), zakāt, certitude de l’au-delà."
+  ],
+  "vocabulaire": [
+   {"translit": "tamhīd", "ar": "تَمْهِيد", "fr": "l’introduction qui ouvre chaque leçon du manuel"},
+   {"translit": "al-Ṣāffāt", "ar": "الصافات", "fr": "la sourate après laquelle al-Luqmān fut révélée"},
+   {"translit": "Luqmān", "ar": "لُقْمَانُ", "fr": "le Sage dont l’exhortation donne son nom à la sourate"},
+   {"translit": "al-ḥakīm", "ar": "الْحَكِيمُ", "fr": "le Livre plein de sagesse, sans défectuosité ni contradiction"},
+   {"translit": "iḥsān", "ar": "إِحْسَان", "fr": "l’excellence dans l’œuvre, observer Dieu en toutes affaires"},
+   {"translit": "khushūʿ", "ar": "الخشوع", "fr": "le recueillement exigé dans l’accomplissement de la prière"},
+   {"translit": "taqlīd", "ar": "التقليد", "fr": "l’imitation servile que la sourate blâme"}
+  ]
+ },
+ "13050": {
+  "resume": "Versets 5 à 10 de la sourate al-Luqmān (لقمان) : deux situations face au Coran. Le commentaire suit l’achat de plaisants discours et le détournement orgueilleux, puis la promesse des Jardins des délices, et conclut par les preuves de l’unicité dans le ciel sans piliers, les montagnes et l’eau.",
+  "notes": [
+   {
+    "cible": "il le raconte aux hommes, le répand parmi eux et l’embellit à leurs yeux",
+    "note": "La mécanique du faux est décrite en trois gestes : raconter, répandre, enjoliver. Le commentaire précise que l’achat est pris au sens figuré (majāz المجاز) et cite Ibn ʿĀshūr (عاشور), al-Taḥrīr (التحرير) wa-l-tanwīr (والتنوير), t. 21, p. 142 : al-Naḍr (النَّضْر) b. al-Ḥārith (الحارث) rapportait de Perse les fables des héros pour rivaliser avec le Coran dans les veillées de Quraysh (قريش)."
+   },
+   {
+    "cible": "troquant l’égarement contre la guidance et le faux contre le vrai",
+    "note": "L’échange inversé éclaire le vocabulaire du verset : troquer l’égarement contre la guidance, c’est perdre au change en croyant gagner. Le commentaire renvoie à al-Baqara (الْبَقَرَة) 16, où le négoce des égarés n’a point profité ; l’exercice d’exploitation peut faire manipuler ce champ lexical du commerce spirituel en classe."
+   },
+   {
+    "cible": "(9) Il a créé les cieux sans piliers que vous puissiez voir",
+    "note": "La démonstration cosmique ferme la séquence : cieux sans piliers, montagnes fermes (rawāsiya رواسي) enfoncées contre le basculement, animaux propagés, eau descendue et plantes par couples. Le commentaire y lit une démonstration décisive de l’unicité, avant l’interpellation des associationnistes au verset 11 cité en clôture de leçon."
+   },
+   {
+    "cible": "Pourquoi Dieu, le Très-Haut, mérite-t-Il l’adoration à l’exclusion de tout autre?",
+    "note": "La dernière question de l’évaluation relie l’exégèse à l’adoration : comparer les situations des croyants et des détournés, puis établir que le Créateur seul mérite le culte. L’exploitation coranique d’al-Jāthiya (الْجَاثِيَةُ) 5-9, avec son « Malheur à tout grand imposteur pécheur », fournit le prolongement naturel de la réponse."
+   }
+  ],
+  "points": [
+   "L’achat de plaisants discours : sens figuré, illustration d’al-Naḍr (النَّضْر) b. al-Ḥārith (الحارث).",
+   "Le détourné orgueilleux : poids dans les oreilles, châtiment avilissant annoncé.",
+   "Les croyants : Jardins des délices, promesse véritable du Puissant, le Sage.",
+   "Preuves d’unicité : ciel sans piliers, rawāsiya (رواسي), couples de végétaux."
+  ],
+  "vocabulaire": [
+   {"translit": "majāz", "ar": "المجاز", "fr": "le sens figuré, ici l’achat qui désigne l’amour du faux"},
+   {"translit": "al-Naḍr", "ar": "النَّضْر", "fr": "l’ennemi qui vendait les fables de Perse contre le Coran"},
+   {"translit": "Rawāsiya", "ar": "رواسي", "fr": "les montagnes stables enfoncées dans la terre"},
+   {"translit": "al-Baqara", "ar": "الْبَقَرَة", "fr": "sourate citée sur l’achat de l’égarement au prix de la guidance"},
+   {"translit": "Quraysh", "ar": "قريش", "fr": "la tribu auditrice des fables dans ses veillées"}
+  ]
+ },
+ "13055": {
+  "resume": "Versets 11 à 14 de la sourate al-Luqmān (لقمان) : la gratitude envers Dieu, l’interdit de l’associationnisme et la bienfaisance filiale. Le commentaire identifie Luqmān (لُقْمَانُ), montre l’injustice énorme du shirk (شرك) et cite le hadith d’Abū Hurayra sur la mère, avec les causes de révélation d’al-Wāḥidī (الواحدي).",
+  "notes": [
+   {
+    "cible": "La majorité des exégètes tient qu’il ne fut pas prophète",
+    "note": "La question de l’identité de Luqmān (لُقْمَانُ) est traitée avec la prudence du manuel : la majorité des exégètes le tient pour un sage non prophète ; l’indéclinabilité de son nom et la sagesse reçue sont relevées. Le commentaire retient la méthode : rapporter la divergence, donner l’avis le plus solide, sans trancher au-delà du texte."
+   },
+   {
+    "cible": "il met le Créateur au rang de la créature",
+    "note": "L’associationnisme est qualifié d’injustice énorme pour une raison précise : il met le Créateur au rang de la créature. Le commentaire y ajoute le rang du péché parmi les plus grands, ce qui prépare l’élève à comprendre pourquoi le premier conseil de Luqmān (لُقْمَانُ) à son fils porte sur l’unicité avant toute autre exhortation morale."
+   },
+   {
+    "cible": "de faire son droit plus grand que celui du père",
+    "note": "La bienfaisance filiale est graduée : la mère a un surcroît d’attention, attesté par le hadith d’Abū Hurayra dans le Ṣaḥīḥ (صحيح) d’al-Bukhārī (الْبُخَارِيّ) : « Ta mère, puis ta mère, puis ton père ». La leçon y joint le sevrage à deux ans et la faiblesse sur faiblesse de la grossesse, bases concrètes de la reconnaissance filiale."
+   },
+   {
+    "cible": "elle patienta alors trois jours, sans manger, sans boire et sans s’abriter sous une ombre",
+    "note": "L’enrichissement élargit au verset parallèle al-ʿAnkabūt (العنكبوت) 8 : al-Wāḥidī (الواحدي), Asbāb (أسباب) al-nuzūl (نزول), p. 340-341, rapporte la grève de la faim de Ḥamna (حَمْنَةُ), mère de Saʿd (سعد) b. Abī Waqqāṣ, contre la foi de son fils. La question posée, les limites de l’obéissance aux parents, fait travailler la règle : pas d’obéissance à la créature contre le Créateur."
+   }
+  ],
+  "points": [
+   "Luqmān (لُقْمَانُ) : sage non prophète selon la majorité des exégètes.",
+   "L’associationnisme : injustice énorme, le Créateur mis au rang de la créature.",
+   "Droit de la mère : surcroît d’attention attesté par le hadith d’Abū (أَبُو) Hurayra.",
+   "Limites de l’obéissance : al-Wāḥidī (الواحدي) rapporte le cas de Saʿd et de sa mère."
+  ],
+  "vocabulaire": [
+   {"translit": "al-ḥikma", "ar": "الحكم", "fr": "la sagesse donnée à Luqmān, justesse dans la parole et l’action"},
+   {"translit": "nuṭfa", "ar": "النطفة", "fr": "la goutte, évoquée dans la chaîne de la création de l’homme"},
+   {"translit": "al-Wāḥidī", "ar": "الواحدي", "fr": "l’auteur des Asbāb al-nuzūl, causes de révélation"},
+   {"translit": "Saʿd", "ar": "سعد", "fr": "le Compagnon dont la mère voulait le détourner de l’islam"},
+   {"translit": "al-ʿAnkabūt", "ar": "العنكبوت", "fr": "sourate dont le verset 8 traite aussi l’obéissance filiale"}
+  ]
+ },
+ "13064": {
+  "resume": "Versets 15 à 18 de la sourate al-Luqmān (لقمان) : obéissance filiale restreinte, surveillance de Dieu, prière, ordre du convenable et de l’interdit, patience, puis belle conduite avec les gens. Le commentaire cite Muslim sur les trois degrés du blâmable et al-Qurṭubī sur le tadābur (التدابر).",
+  "notes": [
+   {
+    "cible": "dans les domaines de l’unicité divine (tawḥīd تَوْحِيد), du culte, des transactions et des mœurs",
+    "note": "L’introduction cartographie les conseils de Luqmān (لُقْمَانُ) : unicité divine, culte, transactions, mœurs. Le commentaire retient cette quadrature comme grille de lecture de toute la fin de la sourate : chaque verset nouveau peut être classé dans l’un des quatre domaines, ce que l’élève réutilisera dans les deux leçons suivantes."
+   },
+   {
+    "cible": "la vigilance à l’égard de Dieu, qu’Il soit exalté, dans le secret comme en public",
+    "note": "Le grain de moutarde au fond du rocher enseigne que nulle œuvre n’est vaine, si petite soit-elle : Dieu produit le peu et le beaucoup des œuvres. Le commentaire relève la répétition de l’appel « O mon enfant », technique pédagogique de l’exhortation, et le rocher comme amplification du lieu caché de l’œuvre."
+   },
+   {
+    "cible": "la patience dans les épreuves relève des résolutions fermes (min ʿazm al-umūr)",
+    "note": "Le commentaire établit la prière comme pilier de la religion, base fondamentale dont la préservation entraîne le reste, puis classe la patience parmi les résolutions fermes (ʿazm عزم). Il cite Muslim, Ṣaḥīḥ (صحيح), Livre de la foi : le blâmable à changer par la main pour le détenteur du pouvoir, par la langue pour le savant, par le cœur pour le commun."
+   },
+   {
+    "cible": "il n’est pas permis à un musulman de délaisser son frère au-delà de trois",
+    "note": "L’enrichissement d’al-Qurṭubī (الْقُرْطُبِيّ), Tafsīr (تَفْسِير) al-Qurʾān (القُرْآن), t. 14, p. 70, rapporte la chaîne de l’imām Mālik (مَالِك) : « Ne vous détestez pas, ne vous tournez pas le dos… soyez des frères ». La définition du tadābur (التدابر) et l’interprétation de Mujāhid (مجاهد) donnent à l’élève le vocabulaire exact de la rupture fraternelle et de son remède."
+   }
+  ],
+  "points": [
+   "Quatre domaines des conseils : tawḥīd (تَوْحِيد), culte, transactions, mœurs.",
+   "Grain de moutarde : nulle œuvre vaine, Dieu produit le peu et le beaucoup.",
+   "Trois degrés du blâmable : main, langue, cœur, selon le Ṣaḥīḥ (صحيح) de Muslim.",
+   "Conduite avec les gens : marche moyenne, voix abaissée, fraternité retrouvée."
+  ],
+  "vocabulaire": [
+   {"translit": "tawḥīd", "ar": "تَوْحِيد", "fr": "l’unicité divine, premier domaine des conseils de Luqmān"},
+   {"translit": "ʿazm", "ar": "عزم", "fr": "la résolution ferme, catégorie à laquelle la patience est rattachée"},
+   {"translit": "Ṣaḥīḥ", "ar": "صحيح", "fr": "le recueil authentique de Muslim cité sur les trois degrés du blâmable"},
+   {"translit": "al-Qurṭubī", "ar": "الْقُرْطُبِيّ", "fr": "l’exégète cité en enrichissement sur le tadābur"},
+   {"translit": "tadābur", "ar": "التدابر", "fr": "le fait de se tourner le dos, rupture interdite entre frères"},
+   {"translit": "Mujāhid", "ar": "مجاهد", "fr": "l’exégète cité sur la parole des frères"}
+  ]
+ }
+}
