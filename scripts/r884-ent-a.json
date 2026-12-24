@@ -1,0 +1,328 @@
+{
+ "18671": {
+  "resume": "Préface du manuel de tafsīr (تَفْسِير) de troisième année secondaire, consacré à la sourate al-Kahf (الكَهْف) à travers le Muḥarrar (المُحَرَّر) al-Wajīz (الوجيز) d’Ibn ʿAṭiyya (عطية), complété par Abū Ḥayyān (حيان) et al-Qurṭubī (الْقُرْطُبِيّ) pour les passages laissés sans exégèse. La présentation expose une méthodologie en cinq points, de l’orientation vers l’istinbāṭ (استنباط) jusqu’aux laṭāʾif et fawāʾid (فوائد) qui clôturent chaque leçon, puis déroule la table des matières complète.",
+  "notes": [
+   {
+    "cible": "sans prolixité lassante ni concision mutilante",
+    "note": "La formule résume l’équilibre éditorial du ministère : le style doit être « scientifique et pédagogique » à la fois, ni bavard ni mutilé. Le livre se fonde sur Ibn ʿAṭiyya (عطية) mais s’autorise à compléter les versets que l’imam a laissés sans exégèse ou traités « en condensant la formule », par le recours à Abū Ḥayyān (حيان) et à al-Qurṭubī (الْقُرْطُبِيّ) et aux autres ouvrages-mères."
+   },
+   {
+    "cible": "le tafsīr étant le domaine où les différentes sciences se rencontrent",
+    "note": "Définition scolaire de l’exégèse : elle capitalise les acquis des sciences religieuses et linguistiques et vise l’istinbāṭ (استنباط), c’est-à-dire l’inférence doctrinale et juridique à partir du texte. Le cours prépare ainsi l’élève à croiser grammaire, lectures, langage et législation dans une même leçon, au lieu de traiter le verset par le seul récit."
+   },
+   {
+    "cible": "elles vous font découvrir la beauté de la langue du Noble Coran",
+    "note": "La présentation promet, en clôture de chaque leçon, des laṭāʾif et des fawāʾid (فوائد) révélant la beauté de la langue coranique et son inimitabilité d’élocution (iʿjāz إعجاز), avec des bénéfices scientifiques, rhétoriques, dogmatiques, éducatifs et légaux. Ce chapeau annonce le rituel des leçons : après la philologie, la jouissance esthétique et la portée normative du texte."
+   }
+  ],
+  "points": [
+   "La table des matières découpe al-Kahf (الكَهْف) en vingt-six leçons de deux à huit versets, suivies des activités de consolidation et de deux index.",
+   "Le livre est fondé sur le Muḥarrar (المُحَرَّر) d’Ibn ʿAṭiyya (عطية), cadi de Grenade du sixième siècle.",
+   "L’allocution « Ô élève, ô écolière » inscrit le manuel dans la pédagogie adressée du programme officiel.",
+   "Le volet des ouvrages-mères : Abū Ḥayyān (حيان) et al-Qurṭubī (الْقُرْطُبِيّ) comblent les silences du Muḥarrar (المُحَرَّر)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "al-Kahf",
+    "ar": "الكَهْف",
+    "fr": "la Caverne, dix-huitième sourate du Coran"
+   },
+   {
+    "translit": "tafsīr",
+    "ar": "تَفْسِير",
+    "fr": "l’exégèse du Coran"
+   },
+   {
+    "translit": "al-Muḥarrar",
+    "ar": "المُحَرَّر",
+    "fr": "le concis d’Ibn ʿAṭiyya"
+   },
+   {
+    "translit": "al-wajīz",
+    "ar": "الوجيز",
+    "fr": "l’abrégé"
+   },
+   {
+    "translit": "ʿAṭiyya",
+    "ar": "عطية",
+    "fr": "Ibn ʿAṭiyya, cadi de Grenade"
+   },
+   {
+    "translit": "istinbāṭ",
+    "ar": "استنباط",
+    "fr": "l’inférence doctrinale et juridique"
+   },
+   {
+    "translit": "iʿjāz",
+    "ar": "إعجاز",
+    "fr": "l’inimitabilité du Coran"
+   },
+   {
+    "translit": "fawāʾid",
+    "ar": "فوائد",
+    "fr": "les bénéfices scientifiques"
+   }
+  ]
+ },
+ "pdf-mut23h2u-226": {
+  "resume": "Ouverture de la sourate al-Kahf (الكَهْف), versets 1 à 5 : la sourate mecquoise d’après tous les exégètes, ses mérites par deux ḥadīth (حَدِيث), la cause du début dans les trois questions de Quraysh (قريش), l’orthographe de l’« obliquité », les lectures de « de Sa part » et le dossier théologique de « Dieu S’est pris un enfant » contre les Juifs au sujet de ʿUzayr (عزير), les chrétiens et les Arabes.",
+  "notes": [
+   {
+    "cible": "Cette sourate est mecquoise dans le propos de tous les exégètes",
+    "note": "Unanimité remarquable : tous les exégètes la déclarent mecquoise, un groupe réservant toutefois son début jusqu’au verset 8 comme médinois. Le manuel situe aussi le Muḥarrar (المُحَرَّر) dans l’édition de Dār al-Kutub al-ʿIlmīya (العلمية), tome 3, pages 494-496 : la référence savante apprend à l’élève la citation précise des sources."
+   },
+   {
+    "cible": "Elle compte parmi les plus éminentes sourates du Coran",
+    "note": "Le rang de la sourate est prouvé par deux traditions : la récitation du vendredi vaut pardon des péchés jusqu’au vendredi suivant « avec trois jours de plus » chez Anas, et l’ampleur qui remplit ce qui est entre ciel et terre. Le commentaire établit ainsi la lumière et la sauvegarde de l’épreuve de la tombe avant l’exégèse linguistique."
+   },
+   {
+    "cible": "La raison de ce début de sourate est que Quraysh",
+    "note": "Le ton ironique du « Louange à Dieu qui a fait descendre » répond aux trois questions que les Juifs avaient prescrites à Quraysh (قريش) : l’esprit, la caverne, le Possesseur des deux Cornes. Le Prophète avait dit « demain » sans « si Dieu le veut » : la révélation fut retenue quinze jours. Ibn Isḥāq (إِسْحَاق) fournit la chaîne complète de l’enquête."
+   },
+   {
+    "cible": "les tenants de ce dire sont certains Juifs au sujet de ʿUzayr",
+    "note": "Le triple procès des prétentions : les Juifs dirent de ʿUzayr (عزير) ce que les chrétiens dirent du Messie et les Arabes des anges. Ibn ʿAṭiyya (عطية) préfère la négation composée de « eux n’en ont aucune connaissance » et renvoie l’évaluation de leur parole à Dieu, plus désobligeant encore qu’une récusation explicite."
+   }
+  ],
+  "points": [
+   "L’« obliquité » s’écrit avec kasra (ضم) de la ʿayn pour l’immatériel, avec fatha pour les corps : bâton et mur.",
+   "Lectures de « de Sa part » : quatre parlers articulés, dont celui de ʿĀṣim (عَاصِم) par Abū Bakr avec inflexion mitigée.",
+   "La lecture « et annoncer » est celle de ʿAbdallāh et de Ṭalḥa (طلحة).",
+   "Le waqf de Ḥafṣ (حفص) d’après ʿĀṣim (عَاصِم) fait pause légère à l’« obliquité » et à Ṣād (الصاد) 38:52."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "tafsīr",
+    "ar": "تَفْسِير",
+    "fr": "l’exégèse du Coran"
+   },
+   {
+    "translit": "al-Kahf",
+    "ar": "الكَهْف",
+    "fr": "la Caverne"
+   },
+   {
+    "translit": "ḥadīth",
+    "ar": "حَدِيث",
+    "fr": "le hadith, tradition prophétique"
+   },
+   {
+    "translit": "Quraysh",
+    "ar": "قريش",
+    "fr": "la tribu mecquoise"
+   },
+   {
+    "translit": "ʿUzayr",
+    "ar": "عزير",
+    "fr": "Esdras, figure disputée des Juifs"
+   },
+   {
+    "translit": "ʿĀṣim",
+    "ar": "عَاصِم",
+    "fr": "le lecteur ʿĀṣim"
+   },
+   {
+    "translit": "Ḥafṣ",
+    "ar": "حفص",
+    "fr": "le transmetteur Ḥafṣ"
+   },
+   {
+    "translit": "tāʾ",
+    "ar": "التاء",
+    "fr": "la lettre tāʾ"
+   }
+  ]
+ },
+ "pdf-mut23h2u-227": {
+  "resume": "Versets 6 à 9 : la consolation du Prophète et le chagrin distingué de la colère, la parure de la terre et son sol aride au terme des temps, puis le grand dossier de la caverne et de al-Raqīm (الرَّقِيم) avec ses dix identifications, du village au livre inscrit, jusqu’à l’aveu d’Ibn ʿAbbās (عَبَّاس) qui n’en connaissait le sens qu’auprès de Dieu.",
+  "notes": [
+   {
+    "cible": "Ce verset est une consolation pour le Prophète, paix et salut sur lui",
+    "note": "La dissuasion du verset 6 : « il se peut que tu te perdes » de chagrin. Al-Zajjāj (الزجاج) met la peine ou la colère ; le juge Abū (أَبُو) Muḥammad (مُحَمَّدٌ) tranche pour la peine, l’objet étant hors de sa prise, la colère supposant un pouvoir sur la personne, comme le montre le parallèle d’al-Zukhruf 55. Un vers d’al-Aʿshā (الأعشى) atteste le sens."
+   },
+   {
+    "cible": "afin de les mettre à l’épreuve, et cela comporte une dose de menace",
+    "note": "La parure de la terre est le théâtre d’une épreuve dosée : quatre opinions sur « ce qui est sur terre », des hommes aux biens en généralité, puis le sol aride qui marque la finitude du monde « pièce par pièce puis à la résurrection ». Sufyān (سُفْيَان) al-Thawrī (الثوري) et Abū ʿĀṣim (عَاصِم) en tirent la règle du détachement."
+   },
+   {
+    "cible": "Il ressort de ces récits qu’ils étaient des gens à chronologier les événements",
+    "note": "Le dossier de al-Raqīm (الرَّقِيم) est l’exercice de modestie le plus complet du Muḥarrar (المُحَرَّر) : village, vallée, rocher, livre inscrit ou voilé, plaque de cuivre, tablette de pierre, dirhams, chien, encrier. L’aveu d’Ibn ʿAbbās (عَبَّاس) sur trois mots du Coran enseigne que l’ignorance déclarée est une science."
+   },
+   {
+    "cible": "est celui qui se tue d’amour passionné et de chagrin pour une affaire",
+    "note": "La définition lexicale du chagrin ouvre la leçon : elle autorise la distinction d’avec la colère et fonde l’adjudication d’Ibn ʿAṭiyya (عطية). La doctrine de Sībawayh (سيبويه) sur la particule de rupture sans hamza interrogative, contre l’interrogation visant à établir la merveille chez al-Zahrāwī (الزهراوي), complète l’appareil grammatical du passage."
+   }
+  ],
+  "points": [
+   "Quatre opinions sur « ce qui est sur terre » : hommes, successeurs, biens, tout en généralité.",
+   "Le chien : chien de chasse ou de berger, distinction du lexique pastoral.",
+   "La racine de l’inscription : écrit inscrit, serpent arqué, rigole de la vallée.",
+   "Qatāda (قتادة) et Mujāhid (مجاهد) lisent le grand désarroi dans le chagrin du verset 6."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "al-Raqīm",
+    "ar": "الرَّقِيم",
+    "fr": "al-Raqīm, énigme du verset 9"
+   },
+   {
+    "translit": "al-Muḥarrar",
+    "ar": "المُحَرَّر",
+    "fr": "le Muḥarrar d’Ibn ʿAṭiyya"
+   },
+   {
+    "translit": "al-Zajjāj",
+    "ar": "الزجاج",
+    "fr": "le philologue al-Zajjāj"
+   },
+   {
+    "translit": "Sībawayh",
+    "ar": "سيبويه",
+    "fr": "le grammairien de Bassora"
+   },
+   {
+    "translit": "ʿAbbās",
+    "ar": "عَبَّاس",
+    "fr": "Ibn ʿAbbās, l’interprète du Coran"
+   },
+   {
+    "translit": "ʿĀṣim",
+    "ar": "عَاصِم",
+    "fr": "le lecteur ʿĀṣim"
+   },
+   {
+    "translit": "sukūn",
+    "ar": "السكون",
+    "fr": "le soukoune, absence de voyelle"
+   }
+  ]
+ },
+ "pdf-mut23h2u-228": {
+  "resume": "Versets 10 à 12 : le récit des Gens de la Caverne selon quatre narrations parallèles, l’onomastique barbare jugée à chaîne faible, le chien de chasse et son nom, la chronologie inscrite à la porte de la ville, les lectures de « miséricorde » motivées par la parenté des rimes, la frappe des oreilles et le comparatif du quadrilitère dans « conserverait le mieux le compte ».",
+  "notes": [
+   {
+    "cible": "Les jeunes, selon ce qui est rapporté, étaient des gens d’entre les fils des notables",
+    "note": "L’identification des Dormants : fils de notables de la ville de Decius, Romains, colliers et bracelets d’or, religion de Jésus ou antérieure. La liste d’al-Ṭabarī (الطبري) va de Maksīlimīnā à Yāṭūnus, mais Ibn ʿAṭiyya (عطية) abrège le propos et ne retient que ce dont le verset ne saurait se passer : manifeste de méthode du Muḥarrar (المُحَرَّر)."
+   },
+   {
+    "cible": "Quant à leurs noms, ils sont barbares, et la chaîne de transmission",
+    "note": "Double verdict critique : les noms sont barbares et l’isnad faible. Le manuel montre ainsi que la narration historique obéit aux mêmes règles de fiabilité que le ḥadīth (حَدِيث) : la matière isrāʾīliyyāt n’entre que pesée. Le récit de Wahb ibn Munabbih (مُحَمَّدٌ) et celui de ʿUbayd ibn ʿUmayr (عمير) restent juxtaposés sans fusion."
+   },
+   {
+    "cible": "Quant au chien, on rapporte qu’il était un chien de chasse à l’un d’eux",
+    "note": "Le chien de chasse ou de berger, nommé Ḥumrān (حُمْران) ou Qaṭīr : le détail zoologique prépare la théologie de la bienveillance, car celui qui aime les gens du bien reçoit de leurs bénédictions. Les deux juges croyants dissimulés, Budrūs (بودروس) et Rūnās (روناس), ensevelirent les tablettes inscrites du compte."
+   },
+   {
+    "cible": "Il convient à tout croyant de faire de ce verset son invocation",
+    "note": "La porte spirituelle du verset 10 : « miséricorde » désigne la subsistance et « heureuse issue » le beau dénouement. La préférence de la lecture marḥaman (مَرْحَمَن) sur murḥaman (مُرْحَمَن) se fonde sur sa parenté avec les rimes voisines, argument de sajʿ (سَجْع) au service du taḥrīr (التحرير) des lectures : la prosodie arbitre la philologie."
+   }
+  ],
+  "points": [
+   "Quatre narrations parallèles : Mujāḥid (مجاهد), la fête, Wahb ibn Munabbih (مُحَمَّدٌ), ʿUbayd ibn ʿUmayr (عمير).",
+   "La chronologie inscrite sur tablette de plomb ou de cuivre à la porte de la ville.",
+   "Le comparatif du quadrilitère prouvé par le ḥadīth (حَدِيث) « plus noire que le goudron ».",
+   "Al-Zuhrī (الزهري) lit « pour savoir » avec yāʾ (يَا), savoir qu’on fait exister."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "al-Ṭabarī",
+    "ar": "الطبري",
+    "fr": "l’exégète al-Ṭabarī"
+   },
+   {
+    "translit": "ḥadīth",
+    "ar": "حَدِيث",
+    "fr": "le hadith"
+   },
+   {
+    "translit": "Ḥumrān",
+    "ar": "حُمْران",
+    "fr": "nom rapporté du chien"
+   },
+   {
+    "translit": "yāʾ",
+    "ar": "يَا",
+    "fr": "la lettre yāʾ"
+   },
+   {
+    "translit": "muṣḥaf",
+    "ar": "مُصْحَف",
+    "fr": "le codex coranique"
+   },
+   {
+    "translit": "ʿAṭiyya",
+    "ar": "عطية",
+    "fr": "Ibn ʿAṭiyya"
+   },
+   {
+    "translit": "fatḥa",
+    "ar": "الفتح",
+    "fr": "la fatha"
+   }
+  ]
+ },
+ "pdf-mut23h2u-229": {
+  "resume": "Versets 13 à 16 : la guidance accrue et la ligature des cœurs, la définition du récit terminologique, l’énormité comme injustice exorbitante, les codex d’Ibn Masʿūd (مَسْعُود) et de Hārūn (هارون), puis le dossier complet des deux lectures de « une commodité » avec la triple dispute sur le coude et l’arbitrage d’Ibn ʿAṭiyya (عطية) : deux parlers.",
+  "notes": [
+   {
+    "cible": "Et dans l’ensemble de ces versets réside la réponse à Quraysh",
+    "note": "Le verset 13 referme l’ouverture : la réponse faite à Quraysh (قريش) sur la question que les enfants d’Israël leur avaient prescrite. La définition terminologique du récit, information par une affaire qui se déroule sans discours explicité chose par chose, donne à l’élève le critère qui distingue narration et exposition."
+   },
+   {
+    "cible": "que s’attachèrent les soufis dans le lever et le dire",
+    "note": "Intervention spirituelle rare dans un manuel scolaire : « C’est à ces termes que s’attachèrent les soufis dans le lever et le dire », le décret pris comme résolution. Al-Aʿmash (الأعمش) lit « d’un lever et dirent ». La trace de la spiritualité d’Ibn ʿAṭiyya (عطية) montre que la philologie serve aussi la formation des cœurs."
+   },
+   {
+    "cible": "L’énormité est l’injustice exorbitante, le dépassement du terme et l’exagération selon la circonstance",
+    "note": "Le lexique du verset 14 : l’énormité dépasse le terme comme l’offre de prix et la distance ; « voilà nos gens » double le cadrage ; « pourquoi n’apportent-ils pas » exhorte à l’impossible. Qatāda (قتادة) lit « la preuve » comme excuse claire : l’argument du monothéisme face au culte des idoles."
+   },
+   {
+    "cible": "La substance de ce verset est que les uns ont dit aux autres",
+    "note": "Le dossier des codex : Ibn Masʿūd (مَسْعُود) lit « en dehors de Dieu » et Hārūn (هارون) « en dehors de Nous ». Les deux lectures de « une commodité » opposent Nāfiʿ (نافع) et Ibn ʿĀmir (عَامِر) à Ibn Kathīr (كثير) et aux lecteurs d’al-Kisāʾī (الكِسَائِيّ) : la dispute sur le coude, de al-Farrāʾ (الفراء) à Abū Ḥātim (حاتم), s’achève en deux parlers."
+   }
+  ],
+  "points": [
+   "La ligature des cœurs : métaphore empruntée au jarret lié et à la mère de Moïse.",
+   "« Accru leur guidance » : des accroissements par-dessus la foi, facilitation et détachement.",
+   "Exception disjointe ou continue selon la connaissance que les Arabes ont de Dieu.",
+   "Le comparatif du quadrilitère « qui conserve le mieux » : preuves hadithennes et propos d’ʿUmar (عمر)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "Quraysh",
+    "ar": "قريش",
+    "fr": "la tribu mecquoise"
+   },
+   {
+    "translit": "Masʿūd",
+    "ar": "مَسْعُود",
+    "fr": "le codex d’Ibn Masʿūd"
+   },
+   {
+    "translit": "Nāfiʿ",
+    "ar": "نافع",
+    "fr": "le lecteur Nāfiʿ"
+   },
+   {
+    "translit": "al-Kisāʾī",
+    "ar": "الكِسَائِيّ",
+    "fr": "le lecteur al-Kisāʾī"
+   },
+   {
+    "translit": "ʿĀṣim",
+    "ar": "عَاصِم",
+    "fr": "le lecteur ʿĀṣim"
+   },
+   {
+    "translit": "ḥadīth",
+    "ar": "حَدِيث",
+    "fr": "le hadith"
+   },
+   {
+    "translit": "al-Zajjāj",
+    "ar": "الزجاج",
+    "fr": "le philologue al-Zajjāj"
+   }
+  ]
+ }
+}
