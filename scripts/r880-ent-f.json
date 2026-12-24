@@ -1,0 +1,93 @@
+{
+  "31917": {
+    "resume": "L’annexe rassemble les notices des figures de la matière : ʿĀʾisha (عَائِشَة) l’héroïne de l’ifk et grande rapporteuse, Umm Salama la conseillère, Abū Bakr al-Ṣiddīq (الصِّدِّيق), ʿUthmān (عثمان) ḏū l-nūrayn (النورين), ʿAlī (عَلِيّ) le héros de Khaybar (خيبر), Jaʿfar (جعفر) le martyr de Muʾta (مؤتة), Khālid (خالد), Kaʿb (كعب) et Muʿādh (معاذ).",
+    "notes": [
+      {
+        "cible": "héroïne de l’ifk, faqīha (فقيه) et grande rapporteuse de hadiths",
+        "note": "La notice d’ʿĀʾisha (عَائِشَة) bint Abī (أَبِي) Bakr, morte en 58 H., relie les scènes du cours : héroïne de l’ifk et son innocence versétique, faqīha (فقيه) consultée, grande rapporteuse de hadiths. La rubrique d’annexe habitue l’élève à lire une figure par ses transmissions autant que par ses épreuves : le rang se mesure à ce que la personne a laissé en savoir."
+      },
+      {
+        "cible": "la sage conseillère d’al-Ḥudaybiyya (الحديبية)",
+        "note": "Umm Salama, morte en 65 H., est résumée en un rôle : la sage conseillère d’al-Ḥudaybiyya (الحديبية). La notice rappelle Hind bint Abī (أَبِي) Umayya et sa lignée des Makhzūm (مخزوم), puis le conseil donné et suivi. L’annexe montre qu’une même figure peut être épreuve, voix et transmission : la mémoire du cours se fixe par ses visages."
+      },
+      {
+        "cible": "protagoniste du repentir et poète",
+        "note": "Kaʿb (كعب) b. Mālik (مَالِك) al-Anṣārī (الْأَنْصَارِيّ), mort en 50 H., figure comme protagoniste du repentir et poète : la leçon 17 se relit dans la notice. L’ensemble des dates, Abū Bakr (أبو بكر) mort en 13 H., ʿUthmān (عثمان) en 35 H., ʿAlī (عَلِيّ) en 40 H., est posé sur la date standard des sources, al-Iṣāba (أَصَابَ) en appui documenté."
+      }
+    ],
+    "points": [
+      "Notices datées : ʿĀʾisha (عَائِشَة) 58 H., Umm Salama 65 H., Abū Bakr 13 H., ʿUthmān (عثمان) 35 H., ʿAlī (عَلِيّ) 40 H.",
+      "Chaque notice relie la figure à la scène du cours où elle apparaît.",
+      "Correction documentée : dates standard des sources, al-Iṣāba (أَصَابَ) et dictionnaires biographiques.",
+      "Notices officielles du manuel à recopier à la disponibilité du fascicule."
+    ],
+    "vocabulaire": [
+      {"translit": "faqīha", "ar": "فقيه", "fr": "la femme juriste, titre d’ʿĀʾisha dans la notice"},
+      {"translit": "al-Ṣiddīq", "ar": "الصِّدِّيق", "fr": "le très véridique, titre d’Abū Bakr"},
+      {"translit": "l-nūrayn", "ar": "النورين", "fr": "les deux lumières, titre d’ʿUthmān"},
+      {"translit": "al-Ṭayyār", "ar": "طيار", "fr": "l’oiseau ailé, surnom de Jaʿfar martyr"},
+      {"translit": "tarājim", "ar": "تراجم", "fr": "les notices biographiques, genre de l’annexe"},
+      {"translit": "al-Anṣārī", "ar": "الْأَنْصَارِيّ", "fr": "le médinois, appartenance de Kaʿb"}
+    ]
+  },
+  "31918": {
+    "resume": "La bibliographie liste les ouvrages réellement mobilisés : la Sīra (سِيرَة) d’Ibn Hishām (هشام), al-Raḥīq (الرحيق) al-makhtūm (المختوم), les deux Fiqh al-sīra d’al-Ghazālī (الغزالي) et d’al-Būṭī (البوطي), al-Rawḍ (الروض) al-unuf (الأنف), les deux Ṣaḥīḥ (صحيح), les Shamāʾil (الشمائل), Nūr (نور) al-yaqīn (اليقين) et al-Iṣāba (أَصَابَ). La liste officielle sera ajustée à la disponibilité du fascicule.",
+    "notes": [
+      {
+        "cible": "celles citées au fil des textes",
+        "note": "La liste recueille les références citées au fil des textes : sources primaires comme la Sīra (سِيرَة) d’Ibn (ابن) Hishām (هشام) et les deux Ṣaḥīḥ (صحيح), ouvrages de biographie méditée avec les deux Fiqh al-sīra (السيرة), chroniques et dictionnaires des Compagnons. L’élève apprend à reconnaître la nature d’une source avant de la citer, et à garder la traçabilité des pages."
+      },
+      {
+        "cible": "la liste ci-dessus est celle des ouvrages réellement mobilisés",
+        "note": "La rubrique « Le repère officiel » fixe la méthode d’actualisation : la liste officielle du manuel sera ajustée quand elle sera disponible, fascicule 404, la liste ci-dessus étant celle des ouvrages réellement mobilisés dans la matière. Lire une bibliographie, c’est distinguer l’attesté de l’annoncé : la leçon transmet cette prudence documentaire."
+      },
+      {
+        "cible": "Biographie: al-Iṣāba d’Ibn Ḥajar",
+        "note": "Les repères de la rubrique finale organisent la mémoire : piliers de la sīra avec la Sīra (سِيرَة) d’Ibn Hishām (هشام), ar-Raḥīq (الرحيق) et les deux Fiqh al-sīra ; recueils de ḥadīth (حَدِيث) avec al-Bukhārī (الْبُخَارِيّ), Muslim et les Shamāʾil (الشمائل) d’al-Tirmidhī (التِّرْمِذِيّ) ; biographie avec al-Iṣāba (أَصَابَ) d’Ibn Ḥajar (الحجر) et Nūr (نور) al-yaqīn (اليقين) d’al-Khuḍarī (الخضري)."
+      }
+    ],
+    "points": [
+      "Piliers : Sīra (سِيرَة) d’Ibn Hishām (هشام), ar-Raḥīq (الرحيق), les deux Fiqh al-sīra.",
+      "Recueils : al-Bukhārī (الْبُخَارِيّ), Muslim, shamāʾil (الشمائل) d’al-Tirmidhī (التِّرْمِذِيّ).",
+      "Biographie : al-Iṣāba (أَصَابَ) d’Ibn Ḥajar (الحجر), Nūr (نور) al-yaqīn (اليقين) d’al-Khuḍarī (الخضري).",
+      "Liste officielle à ajuster à la disponibilité du fascicule, prudence documentaire."
+    ],
+    "vocabulaire": [
+      {"translit": "al-yaqīn", "ar": "اليقين", "fr": "la certitude, seconde partie du titre d’al-Khuḍarī"},
+      {"translit": "tamyīz", "ar": "التمييز", "fr": "le discernement, dans le titre d’al-Iṣāba"},
+      {"translit": "al-ṣaḥāba", "ar": "الصحابة", "fr": "les Compagnons, objet du dictionnaire d’Ibn Ḥajar"},
+      {"translit": "al-makhtūm", "ar": "المختوم", "fr": "le scellé, épithète d’al-Raḥīq"},
+      {"translit": "al-nabawiyya", "ar": "نَبَوِيَّةٌ", "fr": "la prophétique, épithète de la sīra dans les titres"},
+      {"translit": "al-unuf", "ar": "الأنف", "fr": "l’épithète d’al-Rawḍ, l’ouvrage d’al-Suhaylī"}
+    ]
+  },
+  "31919": {
+    "resume": "Dernière entrée du livre : la couverture, page réservée au titre, à la collection, au niveau, au logo, aux auteurs et à la maison d’édition. Les éléments officiels seront reproduits depuis le fascicule lorsqu’il sera disponible ; en attendant, l’entrée garde la structure de la page et les repères de transcription.",
+    "notes": [
+      {
+        "cible": "titre, collection, niveau, logo, auteurs, maison d’édition",
+        "note": "Les composantes de la couverture se recopient d’un seul tenant : titre, collection, niveau, logo, auteurs, maison d’édition. La page d’ouverture d’un manuel n’est pas décorative : elle fixe l’identité de la matière, l’année d’application et l’autorité éditoriale, premières informations que l’élève doit savoir lire et citer correctement."
+      },
+      {
+        "cible": "éléments à reproduire depuis le document officiel",
+        "note": "La consigne renvoie au document officiel : les éléments seront reproduits depuis le fascicule quand il sera disponible, à l’identique de la page réelle. La leçon de clôture enseigne ainsi une règle de travail : ne rien substituer à la source officielle, garder la structure en attendant, et vérifier chaque champ avant publication."
+      },
+      {
+        "cible": "Éléments officiels à recopier depuis le document officiel",
+        "note": "La ligne de rétention résume l’entrée : éléments officiels à recopier depuis le document officiel. En clôture du livre, elle rappelle la chaîne complète des annexes, notices, sources, couverture : le manuel s’achève sur la rigueur documentaire avec laquelle il s’ouvre, la transcription fidèle précédant tout commentaire."
+      }
+    ],
+    "points": [
+      "Composantes : titre, collection, niveau, logo, auteurs, maison d’édition.",
+      "Source : le document officiel, fascicule à reproduire à l’identique.",
+      "Clôture : la couverture suit les notices et les sources dans la chaîne des annexes.",
+      "Règle de travail : vérifier chaque champ avant publication, rien substituer à la source."
+    ],
+    "vocabulaire": [
+      {"translit": "sīra", "ar": "سِيرَة", "fr": "le titre du livre, biographie prophétique"},
+      {"translit": "al-nabawiyya", "ar": "نَبَوِيَّةٌ", "fr": "l’épithète prophétique du titre"},
+      {"translit": "tamhīd", "ar": "تَمْهِيد", "fr": "la rubrique d’introduction récurrente du livre"},
+      {"translit": "istithmār", "ar": "الاستِثْمَار", "fr": "la rubrique d’enrichissement récurrente du livre"}
+    ]
+  }
+}
