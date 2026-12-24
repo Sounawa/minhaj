@@ -1,0 +1,2456 @@
+{
+ "18670": {
+  "resume": "Présentation du manuel d’exégèse (tafsīr تَفْسِير) : les trois sourates Fāṭir (فَاطِرٌ), al-Ḥadīd (الحديد) et al-Mujādala (الْمُجَادَلَةُ) sont commentées à travers le Tashīl (التَّسْهِيل) d’Ibn Juzayy. La présentation fixe le contrat de lecture : fondements de la doctrine, règles légales et morales, méthode qui fait de l’apprenant l’axe de la leçon.",
+  "notes": [
+   {
+    "cible": "Nous avons pris pour source principale de l’élaboration du contenu de ce livre le commentaire",
+    "note": "Le choix du Tashīl (التَّسْهِيل) d’Ibn Juzayy comme ouvrage de base mérite d’être signalé : l’auteur andalou mort en 741 H. y condense l’exégèse des imams en un corps dense et ordonné. Le manuel s’appuie sur cette colonne vertébrale unique, puis puise dans les commentaires de référence pour élargir chaque question."
+   },
+   {
+    "cible": "selon un style qui rapproche le sens des versets des apprenants et leur en facilite la compréhension",
+    "note": "La promesse de la présentation est une méthode par gradation : exposer le sens des versets dans une langue accessible, sans sacrifier la rigueur du commentaire. Ce compromis éclaire la structure de chaque leçon, du tamhīd (تَمْهِيد) introductif jusqu’aux finalités, en passant par la compréhension des termes et le tafsīr (تَفْسِير) du corps du texte."
+   },
+   {
+    "cible": "la spécificité de l’enseignement traditionnel, fondé sur les matn",
+    "note": "Le livre assume son double ancrage : fidélité aux matn (مَتْن) scientifiques de l’enseignement traditionnel, et ouverture aux innovations pédagogiques contemporaines. Les activités qui ponctuent chaque leçon, évaluation, exploitation et préparation préalable, matérialisent ce compromis en faisant de l’apprenant un acteur qui participe à la construction du savoir."
+   },
+   {
+    "cible": "pénétrés des valeurs de l’islam tolérant, caractérisées par le juste milieu et la modération",
+    "note": "La visée finale est doctrinale autant que morale : assimiler les contenus, déduire les maqāṣid (مقاصد) grands desseins des sourates, et porter les valeurs du juste milieu. Le commentaire invite à relire chaque leçon avec ce fil conducteur : une doctrine établie par des preuves, des règles qui garantissent les droits, une éducation de l’âme."
+   }
+  ],
+  "points": [
+   "Programme de l’année : sourates Fāṭir (فَاطِرٌ), al-Ḥadīd (الحديد) et al-Mujādala (الْمُجَادَلَةُ).",
+   "Source principale : le Tashīl (التَّسْهِيل) d’Ibn Juzayy, mort en 741 H.",
+   "Double ancrage : matn (مَتْن) traditionnels et innovations pédagogiques.",
+   "Finalité : déduire les maqāṣid (مقاصد) et vivre le juste milieu."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "tafsīr",
+    "ar": "تَفْسِير",
+    "fr": "l’exégèse, matière enseignée par ce manuel"
+   },
+   {
+    "translit": "Tashīl",
+    "ar": "التَّسْهِيل",
+    "fr": "l’ouvrage de base d’Ibn Juzayy, Tashīl li-ʿulūm al-tanzīl"
+   },
+   {
+    "translit": "Fāṭir",
+    "ar": "فَاطِرٌ",
+    "fr": "la sourate 35, Créateur"
+   },
+   {
+    "translit": "al-Ḥadīd",
+    "ar": "الحديد",
+    "fr": "la sourate 57, le Fer"
+   },
+   {
+    "translit": "al-Mujādala",
+    "ar": "الْمُجَادَلَةُ",
+    "fr": "la sourate 58, la Plaidante"
+   },
+   {
+    "translit": "matn",
+    "ar": "مَتْن",
+    "fr": "les textes de base mémorisés dans l’enseignement traditionnel"
+   },
+   {
+    "translit": "maqāṣid",
+    "ar": "مقاصد",
+    "fr": "les desseins, les finalités des versets"
+   }
+  ],
+  "auteur": "IA-1, tour R882 (24/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "16797": {
+  "resume": "Ouverture de la sourate Fāṭir (فَاطِرٌ) : la louange inaugurale, les anges messagers pourvus d’ailes, l’ouverture et la rétention de la miséricorde, puis le rappel du bienfait et la question démentitive sur le créateur. La leçon établit la puissance divine et prépare la gratitude envers Dieu.",
+  "notes": [
+   {
+    "cible": "l’établissement des preuves décisives de Son existence et de Sa puissance dans la création du monde",
+    "note": "Le tamhīd (تَمْهِيد) situe le programme doctrinal de la sourate : unicité de Dieu, preuves décisives de Son existence dans la création du monde et des anges, institution de ceux-ci comme intermédiaires entre Lui et Ses prophètes. Le commentaire garde ce plan en tête : chaque verset de la leçon sert l’argumentation dogmatique."
+   },
+   {
+    "cible": "Le sens du verset est : nul ne peut retenir ce que Dieu a donné",
+    "note": "La leçon décompose le vocabulaire du verset 2 : le fatḥ (الفتح) désigne le don, l’imsāk (الإمساك) la privation, l’irsāl (إرسال) le relâchement après la rétention. La miséricorde y embrasse tous les biens d’ici-bas et de l’au-delà : le don de Dieu échappe à toute concurrence humaine."
+   },
+   {
+    "cible": "L’interrogation est ici démentitive, valant négation",
+    "note": "Sur « Y a-t-il un créateur autre que Dieu ? », la leçon retient la lecture de Qurṭubī (القرطبي) : l’interrogation démentitive vaut négation, le « man » renforce le démenti, et « autre » se met au nominatif comme épithète par position d’après le lieu syntaxique. Une leçon de rhétorique coranique au service du tawḥīd (تَوْحِيد)."
+   },
+   {
+    "cible": "L’importance de protéger les droits des hommes de toute atteinte",
+    "note": "Parmi les maqāṣid (مقاصد) de la leçon figure une finalité éducative remarquable : nul donateur sinon Dieu, nul rétenteur sinon Lui ; l’islam se soucie donc des droits de l’homme, finalité de toute législation. L’exploitation du hadith d’Abū (أَبُو) Saʿīd (سَعِيد) al-Khuḍrī (الْخُضْرِيّ) prolonge cette gratitude liturgique."
+   }
+  ],
+  "points": [
+   "La sourate Fāṭir (فَاطِرٌ) est mecquoise, quarante-six versets.",
+   "Le faṭr (الْفِطْرِ) : l’institution à l’origine, sans modèle antérieur.",
+   "Les anges : messagers pourvus d’ailes deux par deux, trois et quatre.",
+   "Desseins : gratitude, unicité, protection des droits des hommes."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "faṭr",
+    "ar": "الْفِطْرِ",
+    "fr": "l’institution à l’origine, la création première"
+   },
+   {
+    "translit": "fatḥ",
+    "ar": "الفتح",
+    "fr": "l’ouverture, ici le don"
+   },
+   {
+    "translit": "imsāk",
+    "ar": "الإمساك",
+    "fr": "la rétention, la privation"
+   },
+   {
+    "translit": "irsāl",
+    "ar": "إرسال",
+    "fr": "l’envoi, le relâchement après la rétention"
+   },
+   {
+    "translit": "raḥma",
+    "ar": "رَحْمَة",
+    "fr": "la miséricorde, tout bien accordé par Dieu"
+   },
+   {
+    "translit": "maqāṣid",
+    "ar": "مقاصد",
+    "fr": "les desseins des versets"
+   },
+   {
+    "translit": "ʿadl",
+    "ar": "عدل",
+    "fr": "le transfert qui empêche la déclinaison"
+   }
+  ],
+  "auteur": "IA-1, tour R882 (24/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "16799": {
+  "resume": "Fatir (فَاطِرٌ) 4-6 : après l’unicité, le message et la résurrection. La leçon console le Prophète face au démenti, définit la promesse face à la menace, et dénonce l’enivrement par la vie immédiate et par le démon, ennemi ancien qui ne conduit son parti qu’à la Fournaise.",
+  "notes": [
+   {
+    "cible": "ces versets posent le second fondement : le message",
+    "note": "Le commentaire montre la progression doctrinale : la leçon précédente portait le tawḥīd (تَوْحِيد), celle-ci pose le second fondement, la risāla (الرسالة), et annonce un troisième, la résurrection. Al-Nasafī (النسفي) y lit une consolation en règle : le démenti subi par le Prophète rejoint celui des messagers antérieurs."
+   },
+   {
+    "cible": "est un nom d’action : l’information donnée par l’informateur",
+    "note": "La distinction conceptuelle clé vient d’Ibn ʿĀshūr : la waʿd (وعد) promesse porte le plus souvent sur le bien, la waʿīd (وعيد) menace sur le mal ; le terme générique les embrasse. L’annexion de la promesse à Dieu marque sa véracité, car de Dieu ne vient pas le vain."
+   },
+   {
+    "cible": "L’enivrement par la vie immédiate est l’occupation de l’homme par son bonheur",
+    "note": "La leçon rend raison de la métonymie coranique : attribuer l’enivrement à la duniyā (الدنيا) revient à attribuer l’acte à sa cause, car qui enivre l’homme, c’est son âme séduite par les plaisirs. Suit l’avertissement contre le démon, dont Saʿīd (سَعِيد) b. Jubayr définit l’illusion : pécher puis espérer le pardon."
+   },
+   {
+    "cible": "Le démon est pour vous un ennemi : prenez-le pour ennemi",
+    "note": "L’ordre coranique de prendre le démon pour ennemi reçoit son commentaire chez Ibn Kathīr (كثير) : lui faire front dans l’inimitié, traiter de mensonge ce par quoi il enivre. Le verset final dévoile son but : ne conduire son parti, ḥizbahu (حِزْبَهُۥ), que vers la Fournaise."
+   }
+  ],
+  "points": [
+   "Progression : tawḥīd (تَوْحِيد), puis risāla (الرسالة), puis résurrection.",
+   "waʿd (وعد) promesse et waʿīd (وعيد) menace : deux noms d’action distincts.",
+   "L’enivrement de la vie immédiate : attribution de l’acte à sa cause.",
+   "Le démon : ennemi ancien, appelant son parti au Feu."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "tawḥīd",
+    "ar": "تَوْحِيد",
+    "fr": "l’unicité de Dieu, premier fondement de la doctrine"
+   },
+   {
+    "translit": "risāla",
+    "ar": "الرسالة",
+    "fr": "le message, second fondement"
+   },
+   {
+    "translit": "duniyā",
+    "ar": "الدنيا",
+    "fr": "la vie immédiate, le bas monde"
+   },
+   {
+    "translit": "waʿd",
+    "ar": "وعد",
+    "fr": "la promesse"
+   },
+   {
+    "translit": "waʿīd",
+    "ar": "وعيد",
+    "fr": "la menace"
+   },
+   {
+    "translit": "taswīf",
+    "ar": "التسويف",
+    "fr": "le report, dire du Séducteur"
+   },
+   {
+    "translit": "gharra",
+    "ar": "الغرر",
+    "fr": "enivrer, abuser"
+   }
+  ],
+  "auteur": "IA-1, tour R882 (24/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "16808": {
+  "resume": "Fatir (فَاطِرٌ) 7-9 : deux groupes, deux rétributions. La leçon oppose le châtiment violent des mécréants au pardon et à l’immense salaire des croyants, console le Prophète du regret, et établit la résurrection par les vents qui soulèvent le nuage et vivifient la contrée morte.",
+  "notes": [
+   {
+    "cible": "Ce [verset] est une reprise liminaire valant conclusion de ce qui précède",
+    "note": "La technique du verset 7 est nommée : une reprise liminaire qui conclut ce qui précède. Le châtiment, ʿadhāb (عذاب), est laissé à l’indéterminé pour magnifier sa durée ; la foi et l’œuvre bonne fondent ensuite toute la distinction des hommes au Jour de la résurrection."
+   },
+   {
+    "cible": "Que ton âme ne s’en aille donc pas sur eux en déchirures de regret",
+    "note": "La consolation prophétique est un thème méthodique : Dieu interdit à Son messager le déchirement de regret envers qui s’est détourné. Ibn ʿAjība (عجيبة) éclaire le verset 8 : l’égaré voit le faux vrai et le suit, le guidé voit le faux faux et l’évite ; la mission se limite à la transmission."
+   },
+   {
+    "cible": "la vivification de la terre après sa mort est une preuve manifeste de la résurrection",
+    "note": "La preuve cosmique du verset 9 : Dieu envoie les vents qui soulèvent, tuthīru (تُثِيرُ), un nuage, saḥāban (سَحَابًا), mené vers une contrée morte qu’il vivifie. Le sens de al-nushūr (ٱلنُّشُورُ) est le rassemblement : de même la terre, ainsi les morts ressuscités."
+   },
+   {
+    "cible": "Les versets visent à réaliser de nombreux desseins éducatifs",
+    "note": "Les maqāṣid (مقاصد) de la leçon débordent le dogme : équité de la rétribution à chacun selon son dû, méthode de sagesse dans l’appel sans imposer l’acceptation ni le refus, appel à la purification de l’âme et à la préparation du Jour de la résurrection par les œuvres bonnes."
+   }
+  ],
+  "points": [
+   "Reprise liminaire valant conclusion : la technique du verset 7.",
+   "ʿadhāb (عذاب) à l’indéterminé : magnifier la durée du châtiment.",
+   "Consolation prophétique : la mission se limite à la transmission.",
+   "La terre vivifiée : preuve manifeste de la résurrection."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ʿadhāb",
+    "ar": "عذاب",
+    "fr": "le châtiment"
+   },
+   {
+    "translit": "al-nushūr",
+    "ar": "ٱلنُّشُورُ",
+    "fr": "la résurrection, le rassemblement"
+   },
+   {
+    "translit": "tuthīru",
+    "ar": "تُثِيرُ",
+    "fr": "elles soulèvent, en parlant des vents"
+   },
+   {
+    "translit": "saḥāban",
+    "ar": "سَحَابًا",
+    "fr": "un nuage"
+   },
+   {
+    "translit": "Sūʾu",
+    "ar": "سوء",
+    "fr": "la laideur de son œuvre"
+   },
+   {
+    "translit": "maqāṣid",
+    "ar": "مقاصد",
+    "fr": "les desseins éducatifs des versets"
+   }
+  ],
+  "auteur": "IA-1, tour R882 (24/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "16812": {
+  "resume": "Fatir (فَاطِرٌ) 10-11 : la gloire n’appartient qu’à Dieu, la parole bonne monte vers Lui et l’œuvre bonne l’élève. La leçon conjure la machination de Quraysh, puis établit la résurrection par la création de l’homme, la grossesse sous Sa science et les âges inscrits dans un Livre.",
+  "notes": [
+   {
+    "cible": "Ce verset comporte trois sens",
+    "note": "Sur « Quiconque veut la gloire », la leçon déplie trois lectures : demander la gloire auprès de Dieu seul, savoir que qui combat l’islam est vaincu, savoir que la gloire tout entière est à Dieu. La parole bonne y monte : du dhikr (ذكر) à la récitation et à l’enseignement, la généralité est préférable."
+   },
+   {
+    "cible": "la machination de Quraysh contre le Messager de Dieu",
+    "note": "Le verset 10 vise le complot de Quraysh à Dār (دَار) al-Nadwa : le tuer, l’emprisonner ou l’expulser. La leçon note la syntaxe : makara ne se construit pas transitivement, « les mauvaises » valant nom d’action ; et le bawār (البوار) est la perte : leur machination s’avorte et ne leur sert de rien."
+   },
+   {
+    "cible": "la longueur de l’âge ; le retranchement : sa brièveté",
+    "note": "Le verset 11 fonde la résurrection par le commencement : création d’Adam de terre, descendance d’une goutte, couples, grossesses sous Sa science. Sur la longévité, taʿmīr (التعمير), la leçon expose trois réponses, dont la correcte : nulle personne unique visée, tous les âges inscrits dans la Table gardée."
+   },
+   {
+    "cible": "l’école des muʿtazilites, qui affirment deux termes, non celle des achariens",
+    "note": "La précision doctrinale vaut une leçon d’école : dire que l’aumône accroît l’âge écrit sur la Table est l’école des muʿtazilites (المعتزلة), tenants des deux termes, non celle des achariens ; le cas de Kaʿb (كعب) au moment du poignardage d’ʿUmar (عمر) est rapporté comme exemple d’argument rejeté."
+   }
+  ],
+  "points": [
+   "Trois sens du verset de la gloire, la gloire tout entière à Dieu.",
+   "Machination de Quraysh à Dār (دَار) al-Nadwa : vouée à l’échec.",
+   "Preuve de la résurrection : la création initiale de l’homme.",
+   "Les âges inscrits dans un Livre : la Table gardée."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ʿizza",
+    "ar": "عز",
+    "fr": "la gloire, la noblesse"
+   },
+   {
+    "translit": "al-makr",
+    "ar": "مكر",
+    "fr": "la machination, la ruse"
+   },
+   {
+    "translit": "yabūru",
+    "ar": "يَبُورُ",
+    "fr": "il s’enraye, il périt"
+   },
+   {
+    "translit": "bawār",
+    "ar": "البوار",
+    "fr": "la perte, l’avortement"
+   },
+   {
+    "translit": "taʿmīr",
+    "ar": "التعمير",
+    "fr": "la longévité"
+   },
+   {
+    "translit": "dhikr",
+    "ar": "ذكر",
+    "fr": "l’évocation, l’invocation"
+   },
+   {
+    "translit": "Azwājan",
+    "ar": "أَزْوَاجًا",
+    "fr": "des couples, par espèces"
+   }
+  ],
+  "auteur": "IA-1, tour R882 (24/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "16823": {
+  "resume": "Fatir (فَاطِرٌ) 12-14 : les deux mers, douce et salée, la chair fraîche et la parure, le navire fendant l’eau ; la nuit et le jour entrecroisés, le soleil et la lune assujettis. La leçon clôt par la réfutation des idoles, qui ne possèdent pas même la pellicule d’un noyau de datte.",
+  "notes": [
+   {
+    "cible": "Le verset vise à signaler la puissance de Dieu, Son unicité et Sa grâce envers Ses serviteurs",
+    "note": "Le verset 12 oppose les deux mers : douce à l’extrême, salée brûlante de salinité jointe à l’amertume. La leçon y lit la puissance, l’unicité et la grâce de Dieu, puis un excursus sur les bienfaits : la chair fraîche, la parure, et le navire fendant l’eau pour que l’homme recherche Sa faveur et remercie."
+   },
+   {
+    "cible": "la parure ne sort que de la mer salée, non de la douce",
+    "note": "Sur « de chacune », la leçon déplie trois réponses : la latitude d’expression, avec le parallèle d’al-Anʿām (الأنعام) ; la rencontre des fleuves d’eau douce et de la pluie avec la mer salée ; et la prétention que la perle sortirait des deux, démentie par le constat. La méthode du triple recours forme la lecture des commentateurs."
+   },
+   {
+    "cible": "Il a dompté le soleil et la lune au profit des serviteurs",
+    "note": "Le verset 13 élargit le tableau aux āfāq (الآفاق) : la nuit entrant dans le jour et le jour dans la nuit, chacun des deux astres courant dans son orbite jusqu’au Jour de la résurrection. Suit la réfutation des adorés d’à côté : corps inertes, sans sensation, sans pouvoir de procurer un profit."
+   },
+   {
+    "cible": "les idoles ne possèdent pas la moindre des choses, de la grandeur d’une pellicule de noyau",
+    "note": "Le qiṭmīr (قِطْمِيرٍ) mesure l’indigence des idoles, avec les pendants d’al-Aḥqāf (الْأَحْقَافُ) et de Maryam : elles désavoueront l’association au Jour de la résurrection. L’exploitation d’al-Alūsī (الآلُوسِي) compare an-Naḥl (النَّحْلُ) et Fāṭir (فَاطِرٌ) sur l’avance de mawākhir (مَوَاخِرَ) et le wāw (وَاو) abandonné, selon l’orientation de chaque contexture."
+   }
+  ],
+  "points": [
+   "Deux mers : douce à l’extrême, salée et âcre.",
+   "Trois réponses sur la parure sortie « de chacune ».",
+   "āfāq (الآفاق) : nuit, jour, soleil et lune assujettis.",
+   "qiṭmīr (قِطْمِيرٍ) : la pellicule que les idoles ne possèdent pas."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "mawākhir",
+    "ar": "مَوَاخِرَ",
+    "fr": "les navires fendant l’eau"
+   },
+   {
+    "translit": "qiṭmīr",
+    "ar": "قِطْمِيرٍ",
+    "fr": "la pellicule du noyau de datte"
+   },
+   {
+    "translit": "ṭariyyan",
+    "ar": "طريا",
+    "fr": "fraîche, en parlant de la chair"
+   },
+   {
+    "translit": "Ujāj",
+    "ar": "أُجَاجٌ",
+    "fr": "d’une salinité extrême"
+   },
+   {
+    "translit": "āfāq",
+    "ar": "الآفاق",
+    "fr": "l’horizon, les signes cosmiques"
+   },
+   {
+    "translit": "li-tabtaghū",
+    "ar": "لِتَبْتَغُوا۟",
+    "fr": "pour que vous recherchiez"
+   },
+   {
+    "translit": "mākhira",
+    "ar": "ماخرة",
+    "fr": "le navire"
+   }
+  ],
+  "auteur": "IA-1, tour R882 (24/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "16839": {
+  "resume": "Fatir (فَاطِرٌ) 15-18 : l’homme indigent, Dieu Riche et Loué. La leçon établit la richesse absolue de Dieu, Sa justice au Jour de la résurrection où nulle porteuse ne portera le fardeau d’une autre, et le profit de l’appel prophétique réservé à ceux qui craignent leur Seigneur en secret.",
+  "notes": [
+   {
+    "cible": "l’indigence est le propre du genre humain",
+    "note": "Sur l’article de « les indigents », la leçon donne une règle de style : l’article détermine la qualité pour marquer que l’indigence est le propre du genre humain, la plus grande des indigences. L’adjonction du Riche et du Loué écarte l’illusion que la dispense de Dieu libérerait de l’adoration."
+   },
+   {
+    "cible": "écarte l’illusion des hommes qu’ils ne seraient pas tenus d’adorer Dieu",
+    "note": "La clé conceptuelle est la restriction d’une qualité à son sujet : les hommes ont besoin de Dieu, et Lui n’a pas besoin d’eux ; pourtant Il loue quiconque répond à Son appel. Les versets 16 et 17 explicite alors la proposition : Il peut anéantir et faire venir une création nouvelle, chose ni impossible ni ardue."
+   },
+   {
+    "cible": "Le sens est : nul ne portera les fautes d’un autre",
+    "note": "Sur « Nulle porteuse ne portera le fardeau d’une autre », la leçon s’appuie sur le Tashīl (التَّسْهِيل) : le fardeau a le sens premier de poids, ici visé sur les fautes ; la wāzira (وَازِرَةٌۭ) vient au féminin pour l’âme acquéreuse des actes, avec les parallèles d’al-Anʿām (الأنعام) et d’al-Muddaththir."
+   },
+   {
+    "cible": "l’avertissement ne profite qu’à ceux qui craignent leur Seigneur",
+    "note": "Le verset 18 délimite le profit de l’appel : la crainte en secret, bi-l-ghayb (بِٱلْغَيْبِ), comme circonstance de l’agent ; l’établissement de la prière selon la glose du Tashīl (التَّسْهِيل) ; la purification dont le fruit revient à soi-même ; et le devenir, al-maṣīr (مصير), dont l’article vaut le genre."
+   }
+  ],
+  "points": [
+   "Restriction d’une qualité à son sujet : les hommes indigents, Dieu Riche.",
+   "Le Riche (الغني) suivi du Loué (الحميد) : écarter l’illusion de dispense.",
+   "Nulle porteuse ne portera le fardeau d’une autre : justice absolue.",
+   "Profit de l’appel : crainte en secret et prière établie."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "al-maṣīr",
+    "ar": "مصير",
+    "fr": "le devenir, la destination finale"
+   },
+   {
+    "translit": "bi-l-ghayb",
+    "ar": "بِٱلْغَيْبِ",
+    "fr": "en secret, hors des regards"
+   },
+   {
+    "translit": "wāzira",
+    "ar": "وَازِرَةٌۭ",
+    "fr": "la porteuse de fardeau"
+   },
+   {
+    "translit": "yasah",
+    "ar": "يَسْهُ",
+    "fr": "il veut, il est aisé"
+   },
+   {
+    "translit": "yudhhibkum",
+    "ar": "يُذْهِبْكُمْ",
+    "fr": "Il vous fait disparaître"
+   },
+   {
+    "translit": "Tazakkā",
+    "ar": "تَزَكَّىٰ",
+    "fr": "se purifie"
+   },
+   {
+    "translit": "ʿAzīz",
+    "ar": "عزيز",
+    "fr": "inaccessible, dominant"
+   }
+  ],
+  "auteur": "IA-1, tour R882 (24/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "16851": {
+  "resume": "Fatir (فَاطِرٌ) 19-26 : quatre paraboles pour deux groupes, l’aveugle et le voyant, les ténèbres et la lumière, l’ombre fraîche et le vent brûlant, les vivants et les morts. La leçon affirme la véracité du message, l’envoi d’un avertisseur à chaque communauté, et console le Prophète du démenti.",
+  "notes": [
+   {
+    "cible": "L’aveugle et le voyant : image du croyant et du mécréant",
+    "note": "Les quatre paraboles sont distribuées selon la qualité, l’état et l’effet des deux groupes. Ibn ʿĀshūr (عاشور) y lit l’éclaircissement de la restriction du verset 18 : l’aveugle mélange son affaire entre raison et ignorance, comme se mélange celle de l’aveugle entre perception et non-perception ; les ténèbres dissimulent les réalités doctrinales."
+   },
+   {
+    "cible": "c’est plus fort que ce qui précède, à cause de la répétition du verbe",
+    "note": "La gradation rhétorique est signalée : « Les vivants et les morts ne sont pas pareils » est plus fort que ce qui précède, par la répétition du verbe et le lām (لَا) redoublé qui affermit la négation. Le ḥarūr (الحرور) dépasse le samūm (السموم), car il embrasse la chaleur du jour et de la nuit."
+   },
+   {
+    "cible": "il n’est de communauté où ne soit passé un avertisseur",
+    "note": "Le verset 24 établit la prophétie universelle : un avertisseur, Nadhīr (نذير), est passé en chaque communauté. La leçon résout les objections apparentes avec al-Sajda : l’interruption de six cents ans entre Jésus et Muḥammad (مُحَمَّدٌ) n’abolit pas la preuve parvenue, et le contexte des deux versets diffère."
+   },
+   {
+    "cible": "certaines communautés n’ont pas reçu d’annonce",
+    "note": "Pourquoi l’avertisseur seul, sans l’annonciateur ? La leçon rapporte le hadith d’Ibn ʿAbbās (عَبَّاس) dans le Ṣaḥīḥ (صحيح) d’al-Bukhārī (الْبُخَارِيّ) : des prophètes passeront seuls au Jour de la résurrection, leurs peuples n’ayant pas cru. Les feuillets et le Livre visés au verset 25 complètent le tableau des preuves données aux messagers."
+   }
+  ],
+  "points": [
+   "Quatre paraboles : aveugle/voyant, ténèbres/lumière, ombre/chaleur, vivants/morts.",
+   "ḥarūr (الحرور) : chaleur de jour et de nuit, plus vaste que le samūm (السموم).",
+   "Nadhīr (نذير) passé en chaque communauté : prophétie universelle.",
+   "Consolation : Puis J’ai saisi ceux qui ont mécréu, comment fut Mon refus."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ḥarūr",
+    "ar": "الحرور",
+    "fr": "l’extrême chaleur, le jour et la nuit"
+   },
+   {
+    "translit": "Nadhīr",
+    "ar": "نذير",
+    "fr": "l’avertisseur"
+   },
+   {
+    "translit": "Al-zubur",
+    "ar": "زبر",
+    "fr": "les écritures, les feuillets"
+   },
+   {
+    "translit": "samūm",
+    "ar": "السموم",
+    "fr": "le vent brûlant de jour"
+   },
+   {
+    "translit": "bi-l-bayyināt",
+    "ar": "بينات",
+    "fr": "avec les preuves éclatantes"
+   },
+   {
+    "translit": "nakīr",
+    "ar": "نَكِيرِ",
+    "fr": "le refus, le désaveu"
+   }
+  ],
+  "auteur": "IA-1, tour R882 (24/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h33-556": {
+  "resume": "Reprise de Fatir (فَاطِرٌ) 1-3, premier cycle du livre imprimé : la louange totale, les anges messagers, l’ouverture et la rétention de la miséricorde, le rappel du bienfait et le démenti de tout créateur autre que Dieu. La leçon affermit l’unicité et appelle à la gratitude.",
+  "notes": [
+   {
+    "cible": "toutes les louanges Lui appartiennent de façon permanente",
+    "note": "La leçon précise la portée de al-ḥamdu (الحمد) : l’alif (أَلِف) et le lām (لَام) marquent l’exhaustivité, toutes les louanges Lui appartiennent de façon permanente. L’anecdote d’Ibn ʿAbbās (عَبَّاس) et des deux bédouins disputant d’un puits fonde le sens de faṭartuhā (فَطَرْتُهَا), instituer à l’origine."
+   },
+   {
+    "cible": "nul ne retient ce qu’Allah a donné, et nul ne donne ce qu’Allah a retenu",
+    "note": "Le verset 2 reçoit la même décomposition que la leçon 1, avec les termes fatḥ (الفتح), imsāk (الإمساك) et irsāl (إرسال), et la réponse à l’objection du féminin et du masculin des pronoms. La citation d’Abū (أَبُو) Ḥayyān (حيان) dans al-Baḥr (البحر) al-muḥīṭ (المحيط) accompagne le Puissant, le Sage."
+   },
+   {
+    "cible": "L’interrogation est ici négative, au sens de la négation",
+    "note": "La leçon reprend la discussion grammaticale de Qurṭubī (القرطبي) sur « Y a-t-il un créateur en dehors d’Allah » : interrogation négative renforcée par le man, « ghayr » au nominatif comme adjectif selon la fonction ou incliné selon la forme littérale. La couche FR change d’habillage, la substance exégétique demeure."
+   },
+   {
+    "cible": "les a exhortés à Le remercier par l’engagement dans Son obéissance",
+    "note": "Le tamhīd (تَمْهِيد) de cette version formule l’exhortation : remercier par l’engagement dans l’obéissance d’Allah et de Son messager. Les finalités concluent sur la protection des droits des hommes, finalité de toute législation, et l’exploitation reprend le hadith du relèvement de l’inclinaison dans le Ṣaḥīḥ (صحيح) de Muslim."
+   }
+  ],
+  "points": [
+   "Premier cycle du livre : les versets 1-3 intégralement imprimés.",
+   "al-ḥamdu (الحمد) : exhaustivité et permanence de la louange.",
+   "faṭartuhā (فَطَرْتُهَا) : instituer à l’origine, leçon des deux bédouins.",
+   "Gratitude : par la connaissance du droit et l’obéissance au Maître."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "al-ḥamdu",
+    "ar": "الحمد",
+    "fr": "la louange inaugurale"
+   },
+   {
+    "translit": "faṭartuhā",
+    "ar": "فَطَرْتُهَا",
+    "fr": "je l’ai instituée à l’origine"
+   },
+   {
+    "translit": "fatḥ",
+    "ar": "الفتح",
+    "fr": "l’ouverture, le don"
+   },
+   {
+    "translit": "imsāk",
+    "ar": "الإمساك",
+    "fr": "la rétention"
+   },
+   {
+    "translit": "irsāl",
+    "ar": "إرسال",
+    "fr": "l’envoi après la rétention"
+   },
+   {
+    "translit": "raḥma",
+    "ar": "رَحْمَة",
+    "fr": "la miséricorde"
+   },
+   {
+    "translit": "ulī",
+    "ar": "إِلَيَّ",
+    "fr": "possesseurs, pourvus d’ailes"
+   }
+  ],
+  "auteur": "IA-1, tour R882 (24/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h33-557": {
+  "resume": "Fatir (فَاطِرٌ) 4-6, premier cycle : la consolation du Prophète par le démenti des messagers antérieurs, la vérité de la promesse, l’avertissement contre l’illusion du bas monde et du Trompeur, et l’ordre de traiter Satan en ennemi, lui qui ne conduit son parti qu’à la Fournaise.",
+  "notes": [
+   {
+    "cible": "ces versets ont posé le second fondement, qui est la mission prophétique",
+    "note": "La structure doctrinale du livre est explicitée : après l’unicité, la mission prophétique comme second fondement, puis la résurrection comme troisième. Al-Nasafī (النسفي) fournit la consolation détaillée : des messagers en grand nombre, aux longues vies et aux cœurs patients, et la récompense qui suit la condition."
+   },
+   {
+    "cible": "est un nom d’action : l’information donnée par l’énonciateur",
+    "note": "La leçon rapporte la définition d’Ibn ʿĀchūr (عاشور) : la promesse est un nom d’action, information d’un fait à venir, le plus souvent distinct du mal réservé à la waʿīd (وعيد) menace. La vérité, al-ḥaqq (حق), s’oppose au mensonge : de Dieu ne provient pas le vain."
+   },
+   {
+    "cible": "attribuer l’abus à la vie terrestre est une attribution figurée",
+    "note": "La même règle de métonymie que la leçon 2 est réexposée : qui abuse l’homme est son âme dupée par les plaisirs, l’attribution à la vie terrestre vaut attribution de l’action à sa cause. La définition de l’illusion au sujet d’Allah par Saʿīd (سَعِيد) ibn Jubayr est citée par Qurṭubī (القرطبي)."
+   },
+   {
+    "cible": "Satan est un ennemi ancien pour vous",
+    "note": "Le commentaire établit l’inimitié ancienne du démon : cause de la sortie du père de l’humanité du Paradis, proclamée en de nombreux versets d’an-Nisāʾ (النِّسَاء) et d’al-Aʿrāf (الأعراف). Ibn Kathīr (كثير) commente l’ordre de lui faire front, et le but final : ne conduire son parti, ḥizbahu (حِزْبَهُ), qu’à la Géhenne ardent."
+   }
+  ],
+  "points": [
+   "Trois fondements : unicité, mission prophétique, résurrection.",
+   "Promesse (وعد) et menace (وعيد) : définition d’Ibn ʿĀchūr.",
+   "L’illusion au sujet d’Allah : pécher puis espérer le pardon.",
+   "Prendre Satan en ennemi : lui faire front et traiter son mensonge."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "waʿīd",
+    "ar": "وعيد",
+    "fr": "la menace"
+   },
+   {
+    "translit": "al-ḥaqq",
+    "ar": "حق",
+    "fr": "la vérité"
+   },
+   {
+    "translit": "gharra",
+    "ar": "الغرر",
+    "fr": "abuser, enivrer"
+   },
+   {
+    "translit": "bāʾ",
+    "ar": "الباء",
+    "fr": "la lettre bāʾ de circonstance"
+   },
+   {
+    "translit": "as-saʿīr",
+    "ar": "السعير",
+    "fr": "la Fournaise embrasée"
+   },
+   {
+    "translit": "riqqāq",
+    "ar": "الرقاق",
+    "fr": "les attendrissements, livre du Ṣaḥīḥ"
+   },
+   {
+    "translit": "mā",
+    "ar": "مَا",
+    "fr": "le conditionnel, la négation"
+   }
+  ],
+  "auteur": "IA-1, tour R882 (24/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h33-558": {
+  "resume": "Fatir (فَاطِرٌ) 7-9, premier cycle : le châtiment dur des mécréants et le pardon des croyants, l’interdiction au Prophète de se consumer de regrets, et la preuve de la résurrection par les vents qui soulèvent les nuées et vivifient la contrée morte, selon Fakhr al-Dīn (الدِّين) al-Rāzī (الرازي).",
+  "notes": [
+   {
+    "cible": "ceci est un recommencement initial tenant lieu de conséquence de ce qui précède",
+    "note": "La leçon nomme la procédé : un recommencement initial qui vaut conséquence. Le châtiment laissé indéterminé magnifie sa durée ; puis le groupe opposé reçoit pardon et récompense immense. Toute l’affaire est édifiée sur la foi et l’œuvre bonne, par lesquelles les hommes se distinguent au Jour de la résurrection."
+   },
+   {
+    "cible": "Que ton âme ne se consumme donc pas de regrets à leur sujet",
+    "note": "La consolation du verset 8 est commentée par Ibn ʿAjība (عجيبة) dans al-Baḥr (البحر) al-madīd (المديد) : l’égaré voit le faux sous l’aspect du vrai, le guidé l’évite. La finalité éducative en découle : ne pas s’affliger de celui dont la mauvaise action a été embellie, la mission se limite à la transmission."
+   },
+   {
+    "cible": "dans la vivification de la terre après sa mort, il y a une preuve manifeste de la résurrection",
+    "note": "Le verset 9 déroule la scène cosmique : vents, nuées, contrée morte, terre vivifiée ; le sens de an-nuchūr (ٱلنُّشُورُ) est le rassemblement. L’exploitation cite Fakhr al-Dīn (الدِّين) al-Rāzī (الرازي) sur l’accompli de « Il a envoyé » et l’inaccompli de « elles soulèvent », marques de la promptitude divine et de l’élaboration temporelle du vent."
+   }
+  ],
+  "points": [
+   "Recommencement initial tenant lieu de conséquence : le verset 7.",
+   "Consolation : ne pas se consumer de regrets, mission de transmission.",
+   "al-nuchūr (ٱلنُّشُورُ) : le rassemblement des morts.",
+   "Vent et nuée : la détermination divine vaut l’envoi, selon al-Rāzī (الرازي)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "an-nuchūr",
+    "ar": "ٱلنُّشُورُ",
+    "fr": "la résurrection, le rassemblement"
+   },
+   {
+    "translit": "suʾu",
+    "ar": "ساء",
+    "fr": "la laideur de son action"
+   },
+   {
+    "translit": "azwājan",
+    "ar": "أَزْوَاجًا",
+    "fr": "en couples, par catégories"
+   },
+   {
+    "translit": "yabūr",
+    "ar": "يَبُورُ",
+    "fr": "il périt, il s’anéantit"
+   },
+   {
+    "translit": "al-ʿizza",
+    "ar": "عز",
+    "fr": "la gloire"
+   },
+   {
+    "translit": "ʿamalih",
+    "ar": "عمله",
+    "fr": "son action"
+   }
+  ],
+  "auteur": "IA-1, tour R882 (24/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h33-559": {
+  "resume": "Fatir (فَاطِرٌ) 10-11, premier cycle : la gloire demandée à Allah seul, la bonne parole et l’œuvre bonne élevées, la ruse de Quraych à Dār (دَار) an-Nadwa vouée au bawār (البوار), puis la preuve de la résurrection par la création de l’homme et les existences consignées dans la Tablette gardée.",
+  "notes": [
+   {
+    "cible": "Ce verset comporte trois sens. Le premier, et c’est le plus apparent",
+    "note": "La leçon reprend les trois sens du verset de la gloire : demander la gloire à Allah, savoir vaincu qui Le combat, savoir la gloire tout entière à Lui. La bonne parole vise l’ilāha (إلَاهَة) illā (إلى) llāh (الله), et la généralité couvre le rappel, l’invocation, la récitation et l’enseignement."
+   },
+   {
+    "cible": "l’allusion vise ici la ruse de Quraych contre le Messager d’Allah",
+    "note": "Le complot de Dār (دَار) an-Nadwa est identifié : tuer, emprisonner, bannir. La leçon traite la syntaxe : verbe makara intransitif, as-sayyiʾāt (السيئات) nominal ou objet selon yaktasibūna (يكتسبون), et le bawār (البوار) anéantissement : leur ruse s’annule et ne leur profite pas."
+   },
+   {
+    "cible": "la longévité (taʿmīr التعمير) est la longueur de l’existence",
+    "note": "Le verset 11 établit la preuve par la création initiale : Adam de terre, descendance d’une goutte, couples, grossesses sous Sa science. La leçon déplie les trois réponses sur la longévité et le retranchement, la correcte étant que nulle personne unique n’est visée, tous les âges inscrits dans la Tablette gardée."
+   },
+   {
+    "cible": "chacune de leurs ruses est une action mauvaise",
+    "note": "L’exploitation d’Aṭ-Ṭāhir (الطاهر) Ibn ʿĀchūr (عاشور) justifie le pluriel : signaler les espèces multiples de la ruse des alliés de Satan, chacune une action mauvaise, sur le modèle de ṣāliḥa (الصالح) dans le vers de Jarīr. Les espèces en sont données par al-Anfāl (الْأَنْفَال) : immobiliser, tuer, bannir."
+   }
+  ],
+  "points": [
+   "Trois sens du verset de la gloire, dont le plus apparent.",
+   "Complot de Dār (دَار) an-Nadwa : tuer, emprisonner, bannir.",
+   "La ruse vouée au bawār (البوار) : l’anéantissement.",
+   "Existences inscrites dans la Tablette gardée avant la création."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "bawār",
+    "ar": "البوار",
+    "fr": "l’anéantissement, la dépréciation"
+   },
+   {
+    "translit": "taʿmīr",
+    "ar": "التعمير",
+    "fr": "la longévité"
+   },
+   {
+    "translit": "naqṣ",
+    "ar": "نقص",
+    "fr": "la diminution, la brièveté"
+   },
+   {
+    "translit": "maṣdar",
+    "ar": "مصدر",
+    "fr": "le nom d’action, le nominal"
+   },
+   {
+    "translit": "as-sayyiʾāt",
+    "ar": "السيئات",
+    "fr": "les mauvaises actions"
+   },
+   {
+    "translit": "muʿammar",
+    "ar": "معمر",
+    "fr": "doté de longévité"
+   },
+   {
+    "translit": "azwājan",
+    "ar": "أَزْوَاجًا",
+    "fr": "par couples"
+   }
+  ],
+  "auteur": "IA-1, tour R882 (24/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h33-560": {
+  "resume": "Fatir (فَاطِرٌ) 12-14, premier cycle : les deux mers douces et salées, la chair fraîche et la parure, le navire fendant l’eau, la nuit et le jour entrecroisés, puis la réfutation des idoles qui ne possèdent pas même la pellicule d’un noyau de datte. La leçon appelle au culte réservé à Dieu seul.",
+  "notes": [
+   {
+    "cible": "sur la description des deux mers et les bienfaits qu’elles contiennent",
+    "note": "La leçon identifie le procédé d’Ibn ʿĀshūr : un istitrād (اسْتِتْرَاد), excursus sur les bienfaits des deux mers. La question de la parure sortie « de chacune » reçoit trois réponses : latitude d’expression, rencontre des fleuves d’eau douce et de la mer salée, prétention démentie par le constat."
+   },
+   {
+    "cible": "la réponse se fait de trois manières",
+    "note": "La règle exégétique du triple recours est observable dans cette leçon comme dans sa jumelle : une objection, trois réponses hiérarchisées. Le procédé forme les élèves à la méthode des commentateurs : ne jamais laisser une difficulté apparente sans restitution des avis et de leur lien."
+   },
+   {
+    "cible": "Il a dompté le soleil et la lune au profit des serviteurs",
+    "note": "L’assujettissement cosmique du verset 13 est commenté : chacun des deux courts dans son orbite jusqu’au Jour de la résurrection, dans les manifestations de la puissance de Dieu dans l’horizon, āfāq (الآفاق). Le verset 14 déroule ensuite le triple démenti des idoles : elles n’entendent, ne répondent, et désavoueront l’association."
+   },
+   {
+    "cible": "les idoles ne possèdent pas la moindre des choses",
+    "note": "Le qiṭmīr (قِطْمِيرٍ), pellicule du noyau de datte, mesure l’indigence des adorés d’à côté : pas même cela. L’exploitation d’al-Alūsī (الآلُوسِي) compare an-Naḥl (النَّحْلُ) et Fāṭir (فَاطِرٌ) sur l’avance de mawākhira (مَوَاخِرَ) et le wāw (وَاو) abandonné, selon l’orientation de chaque contexture : énumération des bienfaits là-bas, excursus ici."
+   }
+  ],
+  "points": [
+   "istitrād (اسْتِتْرَاد) : l’excursus sur les bienfaits des deux mers.",
+   "Trois réponses sur la parure « de chacune » des deux mers.",
+   "āfāq (الآفاق) : nuit, jour, soleil et lune assujettis.",
+   "qiṭmīr (قِطْمِيرٍ) : la pellicule que les idoles ne possèdent pas."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "istitrād",
+    "ar": "اسْتِتْرَاد",
+    "fr": "l’excursus, l’entrée digressive"
+   },
+   {
+    "translit": "mawākhira",
+    "ar": "مَوَاخِرَ",
+    "fr": "les navires fendant l’eau"
+   },
+   {
+    "translit": "qiṭmīr",
+    "ar": "قِطْمِيرٍ",
+    "fr": "la pellicule du noyau de datte"
+   },
+   {
+    "translit": "āfāq",
+    "ar": "الآفاق",
+    "fr": "l’horizon, les signes cosmiques"
+   },
+   {
+    "translit": "ujājun",
+    "ar": "أُجَاجٌۭ",
+    "fr": "d’une salinité extrême"
+   },
+   {
+    "translit": "furātun",
+    "ar": "فرات",
+    "fr": "d’une douceur extrême"
+   },
+   {
+    "translit": "sāʾighun",
+    "ar": "سَائِغٌ",
+    "fr": "douce à boire, qui descend aisément"
+   }
+  ],
+  "auteur": "IA-1, tour R882 (24/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h33-561": {
+  "resume": "Fatir (فَاطِرٌ) 15-18, premier cycle : l’indigence des hommes face au Riche Loué, la promesse d’équité où nul ne porte le fardeau d’autrui, et le profit de l’appel prophétique réservé à ceux qui craignent leur Seigneur dans l’invisible et accomplissent la prière.",
+  "notes": [
+   {
+    "cible": "l’indigence est le propre du genre humain",
+    "note": "L’article de « les indigents » est commenté comme dans la leçon jumelle : la qualité est déterminée pour marquer que l’indigence est le propre du genre humain, la plus grande. La suite du Riche par le Digne de louanges lève le soupçon que la dispense divine libérerait de l’adoration."
+   },
+   {
+    "cible": "la levée du soupçon des gens qu’ils ne seraient pas tenus d’adorer Dieu",
+    "note": "La leçon définit la restriction d’un attribut à son sujet, qaṣr (قصر) : les hommes ont besoin de Dieu, et Lui n’a pas besoin d’eux. Les versets 16-17 explicite la proposition et l’objet omis de « veut », l’estimation étant : s’Il veut votre disparition, chose aisée pour Lui."
+   },
+   {
+    "cible": "il ne les porterait pas pour elle",
+    "note": "Le verset 18 expose la justice subsistante : si l’âme surchargée appelle au secours, rien ne sera porté. Le ḥiml (حمل) désigne les péchés ; l’objet de « appelle » est omis par indication du sens en vue de la généralité ; et le verset éclaire al-Isrāʾ (الإسراء) : nulle porteuse ne portera le fardeau d’une autre."
+   },
+   {
+    "cible": "car chacun dira : « mon âme, mon âme »",
+    "note": "La scène finale du verset 18 est l’une des plus fortes de la leçon : même le proche parent ne portera rien, chacun dira nafsī (نفسي), mon âme. L’exploitation d’Ibn ʿĀchūr (عاشور) concilie ce tableau avec l’intercession, permission divine et intercession institutionnelle, makaffirāt (مُكَفِّرَاتٌ) des fautes établies pour les croyants."
+   }
+  ],
+  "points": [
+   "qaṣr (قصر) : restriction de l’indigence aux hommes.",
+   "Le Riche suivi du Loué : lever le soupçon de dispense.",
+   "ḥiml (حمل) : le fardeau, ici les péchés.",
+   "nafsī (نفسي) : chacun pour son âme au Jour du compte."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "bi-l-ghayb",
+    "ar": "بِٱلْغَيْبِ",
+    "fr": "dans l’invisible, en secret"
+   },
+   {
+    "translit": "al-maṣīr",
+    "ar": "مصير",
+    "fr": "la destination finale"
+   },
+   {
+    "translit": "wāzira",
+    "ar": "وَازِرَةٌۭ",
+    "fr": "la porteuse de fardeau"
+   },
+   {
+    "translit": "qaṣr",
+    "ar": "قصر",
+    "fr": "la restriction d’une qualité à son sujet"
+   },
+   {
+    "translit": "ikhlāṣ",
+    "ar": "الإخلاص",
+    "fr": "le dévouement exclusif, la sincérité"
+   },
+   {
+    "translit": "makaffirāt",
+    "ar": "مُكَفِّرَاتٌ",
+    "fr": "les expiations des péchés"
+   },
+   {
+    "translit": "jaʿliyya",
+    "ar": "جَعْلِيَّةٌ",
+    "fr": "institutionnelle, établie par Dieu"
+   }
+  ],
+  "auteur": "IA-1, tour R882 (24/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h33-562": {
+  "resume": "Fatir (فَاطِرٌ) 19-26, premier cycle : quatre paraboles des deux groupes, la guidance réservée à Dieu, la mission d’annonce et d’avertissement, l’avertisseur passé en chaque communauté, et la consolation par le sort des démenteurs antérieurs, saisis par Dieu.",
+  "notes": [
+   {
+    "cible": "l’aveugle et le voyant sont une figure du croyant et de l’infidèle",
+    "note": "Les quatre paraboles du livre imprimé distribuent les deux groupes selon l’attribut, l’état et l’effet, comme dans la leçon 7. Ibn ʿĀshūr (عاشور) y voit l’éclaircissement de la restriction du verset 18, et la métonymie des ténèbres : les réalités doctrinales demeurent cachées au négateur, quand même le Coran les lui expose."
+   },
+   {
+    "cible": "ceci est plus expressif que ce qui précède, du fait de la répétition du verbe",
+    "note": "La gradation est notée sur « Les vivants et les morts ne sont pas semblables » : répétition du verbe et adjonction de la négation renforcée. Le ḥarūr (الحرور) embrasse la chaleur de jour et de nuit, plus vaste que le simoun ; l’ombre figure le Paradis, la chaleur accablante figure le Feu."
+   },
+   {
+    "cible": "son sens est que Dieu a envoyé à chaque communauté un prophète",
+    "note": "Le verset 24 établit la prophétie universelle. La leçon résout les objections : six cents années sans prophète entre Jésus et Muḥammad (مُحَمَّدٌ), mais l’appel antérieur était parvenu ; et la parole d’as-Sajda visant un peuple sans avertisseur marque le besoin d’avertissement, non l’absence de toute preuve."
+   },
+   {
+    "cible": "six cents années sans qu’un prophète ne soit envoyé",
+    "note": "La leçon rapporte aussi le hadith d’Ibn ʿAbbās (عَبَّاس) dans le Ṣaḥīḥ (صحيح) d’al-Bukhārī (الْبُخَارِيّ) : des prophètes passeront seuls, leurs peuples n’ayant pas cru, d’où la restriction à l’avertisseur. L’exploitation d’al-Rāzī (الرازي) déplie la sagesse du singulier et du pluriel dans les paraboles : le genre opposé au genre, puis l’écart plus grand des vivants et des morts, le vrai un et le faux multiple."
+   }
+  ],
+  "points": [
+   "Quatre paraboles distribuées : attribut, état, effet des deux groupes.",
+   "ḥarūr (الحرور) : plus vaste que le simoun de jour.",
+   "Nadhīr (نذير) en chaque communauté : prophétie universelle.",
+   "Le vrai est un, le faux multiple : lecture d’al-Rāzī (الرازي)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ḥarūr",
+    "ar": "الحرور",
+    "fr": "la chaleur accablante, jour et nuit"
+   },
+   {
+    "translit": "nadhīr",
+    "ar": "نذير",
+    "fr": "l’avertisseur"
+   },
+   {
+    "translit": "Torāh",
+    "ar": "تراه",
+    "fr": "la Torah"
+   },
+   {
+    "translit": "ruqāq",
+    "ar": "الرقاق",
+    "fr": "les attendrissements, livre du Ṣaḥīḥ"
+   },
+   {
+    "translit": "tawḥīd",
+    "ar": "تَوْحِيد",
+    "fr": "l’unicité"
+   },
+   {
+    "translit": "qaṣr",
+    "ar": "قصر",
+    "fr": "la restriction"
+   }
+  ],
+  "auteur": "IA-1, tour R882 (24/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h33-563": {
+  "resume": "Fatir (فَاطِرٌ) 27-28 : une eau du ciel fait sortir des fruits de couleurs différentes, les montagnes aux veines blanches et rouges et aux roches noires, puis la variété des hommes et des bêtes. Seuls les savants craignent leur Seigneur : la science qui nourrit la crainte révérencielle.",
+  "notes": [
+   {
+    "cible": "Cette vision est une vision du cœur et de la science",
+    "note": "Sur « N’as-tu pas vu », la leçon rapporte la note de Qurṭubī (القرطبي) : la vision visée est celle du cœur et de la science, « que » avec son nom et son attribut tenant lieu des deux compléments de voir. La scène cosmique sert l’affirmation de l’agent libre, fāʿil (الفاعل) mukhtār (المختار)."
+   },
+   {
+    "cible": "car de la nature ne procède qu’une seule espèce",
+    "note": "La leçon donne au verset une portée apologétique : des fruits différents à partir d’une même eau réfutent les naturalistes, pour qui la nature ne produit qu’une seule espèce. Les deux phrases verbales de « fait descendre » et « fait sortir » marquent le renouvellement permanent de la grâce, inʿām (الأنعام)."
+   },
+   {
+    "cible": "L’épithète la plus forte a été placée en tête alors qu’il lui revenait de venir en second",
+    "note": "Une leçon de rhétorique sur gharābīb (غَرَابِيبُ) : le noir absolu avancé devant les couleurs, à dessein d’accentuation, procédé fréquent dans le discours des Arabes. La phrase nominale des montagnes et des animaux, contraire aux phrases verbales précédentes, marque la différence permanente des états de l’instauration."
+   },
+   {
+    "cible": "les savants en Dieu, en Ses attributs et en Ses lois",
+    "note": "Le verset 28 fonde le thème central : parmi Ses serviteurs, seuls les savants Le craignent, khuchya (خشية), d’une science qui impose la crainte du châtiment. La glose d’al-Nasafī (النسفي) motive l’obligation de crainte par la maîtrise du Punisseur et le pardon envers les gens de l’obéissance."
+   }
+  ],
+  "points": [
+   "Vision du cœur et de la science : le sens de « N’as-tu pas vu ».",
+   "Réfutation des naturalistes : d’une seule eau, espèces variées.",
+   "gharābīb (غَرَابِيبُ) en tête : accentuation rhétorique.",
+   "khuchya (خشية) : la crainte révérencielle propre aux savants."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "khuchya",
+    "ar": "خشية",
+    "fr": "la crainte révérencielle"
+   },
+   {
+    "translit": "gharābīb",
+    "ar": "غَرَابِيبُ",
+    "fr": "les roches d’un noir profond"
+   },
+   {
+    "translit": "tabūr",
+    "ar": "تَبُورَ",
+    "fr": "elle ne se corrompt point"
+   },
+   {
+    "translit": "naʿt",
+    "ar": "نعت",
+    "fr": "l’épithète"
+   },
+   {
+    "translit": "sababī",
+    "ar": "سَبَبِيّ",
+    "fr": "de cause, qualificatif de cause"
+   },
+   {
+    "translit": "inʿām",
+    "ar": "الأنعام",
+    "fr": "la grâce, le bienfait"
+   },
+   {
+    "translit": "fiqh",
+    "ar": "فِقْه",
+    "fr": "la compréhension, la jurisprudence"
+   }
+  ],
+  "auteur": "IA-1, tour R882 (24/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h33-564": {
+  "resume": "Fatir (فَاطِرٌ) 29-31 : les récitateurs du Livre, l’accomplissement de la prière et la dépense en secret et en public, un commerce qui ne périra jamais. La leçon ajoute le plein salaire et la grâce accrue, puis le Coran confirmateur des Livres antérieurs, affermissant le cœur du Prophète.",
+  "notes": [
+   {
+    "cible": "l’œuvre de la langue, l’œuvre des membres et la dépense",
+    "note": "La leçon relie les versets au précédent : après l’œuvre du cœur, la khuchya (خشية) des savants, le verset 29 nomme l’œuvre de la langue, la récitation, l’œuvre des membres, la Ṣalāt (الصلاة), et la dépense, infāq (الإنفاق), en secret et en public. Trois plans de l’adoration, un seul serviteur."
+   },
+   {
+    "cible": "la rétribution que mérite l’obéissant",
+    "note": "Le versement intégral des salaires se distingue de l’augmentation, ziyāda (زيادة) : le dédoublement au-delà du dû, dit-on la contemplation du visage de Dieu. Les parallèles d’an-Nisāʾ (النِّسَاء) et d’an-Nūr, avec leurs coquilles de numérotation consignées, appuient la promesse scellée par le Pardonneur Reconnaissant."
+   },
+   {
+    "cible": "Pardonneur de leurs fautes et de leurs méfaits, Reconnaissant de leurs bonnes actions",
+    "note": "La leçon glose la clôture de la promesse : le Pardon embrasse les forfaits nombreux, la Reconnaissance agrée les œuvres minimes. Un équilibre pédagogique qui interdit le désespoir comme la confiance aveugle, et prépare l’entrée dans les versets suivants sur les trois catégories de serviteurs."
+   },
+   {
+    "cible": "un pareil Livre inimitable, lequel fait étalon pour les autres Livres",
+    "note": "Le verset 31 affermit le cœur du Prophète : la révélation est la Vérité confirmant ce qui l’a précédé des Livres. La glose d’al-Nasafī (النسفي) conclut : Dieu a jugé Son serviteur digne d’un Livre inimitable, étalon des autres Livres, Le connaissant parfaitement les serviteurs et Clairvoyant sur eux."
+   }
+  ],
+  "points": [
+   "Trois œuvres réunies : langue, membres, dépense (الإنفاق).",
+   "ziyāda (زيادة) : le dédoublement au-delà du plein salaire.",
+   "Pardonneur des fautes nombreuses, Reconnaissant des œuvres minimes.",
+   "Le Coran confirmateur : étalon inimitable des Livres antérieurs."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "tabūr",
+    "ar": "تَبُورَ",
+    "fr": "elle ne périt point"
+   },
+   {
+    "translit": "ziyāda",
+    "ar": "زيادة",
+    "fr": "l’augmentation, la grâce accrue"
+   },
+   {
+    "translit": "khabar",
+    "ar": "الخبر",
+    "fr": "l’attribut, l’information"
+   },
+   {
+    "translit": "infāq",
+    "ar": "الإنفاق",
+    "fr": "la dépense"
+   },
+   {
+    "translit": "awrathnā",
+    "ar": "أَوْرَثْنَا",
+    "fr": "Nous fîmes héritiers"
+   },
+   {
+    "translit": "Khabīr",
+    "ar": "الخبير",
+    "fr": "l’Informé des réalités subtiles"
+   },
+   {
+    "translit": "muʾakkida",
+    "ar": "مؤكدة",
+    "fr": "d’accentuation, en parlant d’un état"
+   }
+  ],
+  "auteur": "IA-1, tour R882 (24/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h33-565": {
+  "resume": "Fatir (فَاطِرٌ) 32-35 : trois catégories parmi les héritiers du Livre, l’injuste envers lui-même, le mesuré et celui qui devance par les œuvres bonnes. La leçon décrit la rétribution commune : jardins d’Eden, bracelets et soie, louange du Pardonneur Reconnaissant, Demeure de la station sans fatigue ni lassitude.",
+  "notes": [
+   {
+    "cible": "que Dieu leur a donné le Livre après les autres communautés",
+    "note": "Le tawrīth (توريث) est défini : faire hériter la communauté de Muḥammad (مُحَمَّدٌ) du Coran après les autres communautés. L’avis prépondérant, rājiḥ (الراجح), rapporté dʿUmar, d’Ibn Masʿūd (مَسْعُود), d’Ibn ʿAbbās (عَبَّاس), de Kaʿb (كعب) et d’ʿĀʾicha, place les trois espèces toutes dans cette communauté : l’injuste désobéissant, le pieux qui devance, le mesuré entre deux."
+   },
+   {
+    "cible": "il en est qui est injuste envers lui-même",
+    "note": "Le hadith d’Abū (أَبُو) al-Dardāʾ (الدرداء) dans le Musnad d’Aḥmad (أَحْمَد) distribue les destinées : celui qui devance entre sans compte, ḥisāb (الحساب), le mesuré d’un compte léger, l’injuste compté durant la longueur du rassemblement, puis pris en charge par la miséricorde. Al-Ḥasan (الحسن) propose une lecture par la balance des œuvres, tous entrant au Paradis."
+   },
+   {
+    "cible": "afin qu’il ne désespère pas",
+    "note": "L’ordre des trois catégories reçoit deux justifications : l’injuste mentionné en premier par égards pour lui, celui qui devance repoussé à la fin pour qu’il ne s’admire pas ; et al-Zamakhcharī (الزمخشري) d’ajouter le grand nombre des injustes face au petit nombre des devanciers. Un art de la composition coranique au service de l’espérance."
+   },
+   {
+    "cible": "que parce qu’ils y séjournent sans en sortir",
+    "note": "La Demeure de la station, dār (دار) al-muqāma (مقام), est nommée ainsi pour le séjour sans sortie. La leçon glose la fatigue du corps, naṣab (نصب), et la lassitude de l’âme, lughūb (لُغُوبٌ), puis cite le hadith : nul n’entrera au Paradis par son œuvre, pas même le Prophète, sinon par la faveur et la miséricorde de Dieu."
+   }
+  ],
+  "points": [
+   "tawrīth (توريث) : héritage du Livre par la communauté élue.",
+   "Trois espèces toutes dans la communauté : avis rājiḥ (الراجح).",
+   "Injuste en tête : égards pour l’espérance, dit al-Zamakhcharī (الزمخشري).",
+   "dār al-muqāma (دار مقام) : séjour sans sortie, sans fatigue ni lassitude."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ẓālimun",
+    "ar": "ظَالِمٌ",
+    "fr": "injuste envers lui-même"
+   },
+   {
+    "translit": "muqtaṣid",
+    "ar": "المقتصد",
+    "fr": "mesuré, du juste milieu"
+   },
+   {
+    "translit": "sābiq",
+    "ar": "السابق",
+    "fr": "celui qui devance par les œuvres bonnes"
+   },
+   {
+    "translit": "tawrīth",
+    "ar": "توريث",
+    "fr": "l’héritage du Livre"
+   },
+   {
+    "translit": "iṣṭifāʾ",
+    "ar": "اصطفى",
+    "fr": "l’élection divine"
+   },
+   {
+    "translit": "lughūb",
+    "ar": "لُغُوبٌ",
+    "fr": "la lassitude de l’âme"
+   },
+   {
+    "translit": "naṣab",
+    "ar": "نصب",
+    "fr": "la fatigue du corps"
+   }
+  ],
+  "auteur": "IA-1, tour R882 (24/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h33-566": {
+  "resume": "Fatir (فَاطِرٌ) 36-37 : le Feu où l’on n’achève pas les mécréants pour qu’ils meurent, leurs cris pour revenir au bas monde, la vie longue donnée pour réfléchir et l’avertisseur venu. La leçon établit la preuve épuisée contre eux et l’absence de tout secoureur pour les injustes.",
+  "notes": [
+   {
+    "cible": "pour qu’ils se reposent du châtiment douloureux",
+    "note": "Le verset 36 reçoit une leçon de syntaxe : « pour qu’ils meurent », fayamūtū (فَيَمُوتُوا۟), se pose en réponse à la négation et est à l’accusatif par un an sous-entendu ; rien ne leur est allégé du châtiment, conformément à al-Isrāʾ (الإسراء). Le négateur obstiné, kafūr (كَفُورٍ), reçoit une pareille rétribution."
+   },
+   {
+    "cible": "à leur endroit et un établissement de la preuve contre eux",
+    "note": "Le verset 37 dévoile le regret en vain : les impétrants, yaṣṭarikhūna (يَصْطَرِخُونَ), hurlent au secours sur le schème de yiftaʿilūna (يفتعلون), avec l’aveu de la mauvaiseté de leur œuvre. Mais Dieu sait que le retour serait retour à la mécréance : la phrase devient un reproche, tawbīkh (توبيخ), et un établissement de preuve."
+   },
+   {
+    "cible": "Dieu a pleinement fait valoir",
+    "note": "Sur la durée de vie suffisante, la leçon rapporte l’avis prépondérant : soixante ans, appuyé par le hadith du Musnad d’Aḥmad (أَحْمَد) où Dieu a pleinement fait valoir Son excuse, aʿdhara (أَعْذَرَ), envers qui Il a fait vivre cet âge. Le hadith d’al-Tirmidhī (التِّرْمِذِيّ) encadre les vies de la communauté entre soixante et soixante-dix ans."
+   },
+   {
+    "cible": "Les vies de ma communauté sont entre soixante et soixante-dix ans",
+    "note": "Les avis divergents sont restitués : quarante ans, terme de la maturité de l’intellect ; la puberté ; et l’avertisseur lu comme les cheveux blancs, chīb (الشيب), qui avertissent de la mort. La clôture cite Ibn Kathīr (كثير) : goûtez, nul secoureur pour les injustes, châtiment sans allègement ni achèvement."
+   }
+  ],
+  "points": [
+   "fayamūtū (فَيَمُوتُوا۟) : accusatif par un an sous-entendu.",
+   "yaṣṭarikhūna (يَصْطَرِخُونَ) : le cri du secours vain.",
+   "Soixante ans : l’excuse divine pleinement faite valoir.",
+   "chīb (الشيب) : les cheveux blancs, avertisseurs de la mort."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "yuqḍā",
+    "ar": "يقضى",
+    "fr": "il est décrété, jugé"
+   },
+   {
+    "translit": "kafūr",
+    "ar": "كَفُورٍ",
+    "fr": "négateur obstiné dans l’ingratitude"
+   },
+   {
+    "translit": "fayamūtū",
+    "ar": "فَيَمُوتُوا۟",
+    "fr": "pour qu’ils meurent"
+   },
+   {
+    "translit": "tawbīkh",
+    "ar": "توبيخ",
+    "fr": "le reproche"
+   },
+   {
+    "translit": "yaṣṭarikhūna",
+    "ar": "يَصْطَرِخُونَ",
+    "fr": "ils hurlent au secours"
+   },
+   {
+    "translit": "chīb",
+    "ar": "الشيب",
+    "fr": "les cheveux blancs"
+   },
+   {
+    "translit": "jawāb",
+    "ar": "الجواب",
+    "fr": "la réponse, l’apodose"
+   }
+  ],
+  "auteur": "IA-1, tour R882 (24/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h33-567": {
+  "resume": "Fatir (فَاطِرٌ) 38-40 : Dieu connaît l’inconnaissable des cieux et de la terre et le contenu des poitrines ; les hommes successeurs sur terre, la mécréance retombant sur son auteur ; puis le défi aux associateurs : montrez ce que vos associés ont créé, ont-ils partagé la création des cieux ?",
+  "notes": [
+   {
+    "cible": "Dieu connaît tout ce qui est caché dans l’univers",
+    "note": "Le verset 38 répond à l’objection possible sur l’éternité du châtiment : rien de l’inconnaissable des cieux et de la terre n’échappe à Dieu, ni ce que les poitrines dissimulent. Al-Zamakhcharī explicite dhāt (ذات) comme le féminin de dhū au sens de ṣāḥib (صاحب), possesseur, les choses dissimulées accompagnant les poitrines."
+   },
+   {
+    "cible": "les hommes se succèdent les uns aux autres dans l’habitation de la terre",
+    "note": "Le verset 39 et les khalāʾif (خَلَائِف) : pluriel de khalīfa (خليفة), hommes qui se succèdent dans l’habitation de la terre, ou lieutenants tenant lieu de Dieu ; l’interlocution vise tous les hommes, dit aussi la communauté de Muḥammad (مُحَمَّدٌ) qui a pris la suite des communautés antérieures, selon le Tashīl (التَّسْهِيل)."
+   },
+   {
+    "cible": "la rétribution de sa mécréance retombe sur lui seul",
+    "note": "Le commentaire poursuit : la mécréance n’ajoute aux mécréants qu’opprobre auprès de leur Seigneur, et que perte au détriment de leurs vies. La persistance dans la mécréance n’ajoute à son auteur qu’éloignement de la miséricorde et intensité de la colère, parmi les finalités éducatives de la leçon."
+   },
+   {
+    "cible": "informez-moi au sujet de ces associés",
+    "note": "Le verset 40 déroule le triple défi : montrez ce qu’ils ont créé de la terre, ont-ils une part aux cieux, leur a-t-on apporté un Livre ? Al-Nasafī explicite arūnī (أروني) en apposition de araytum, au sens de akhbirūnī (أخبروني), informez-moi ; et la clôture dévoile la tromperie des promesses réciproques des injustes."
+   }
+  ],
+  "points": [
+   "dhāt (ذات) : possesseur, les secrets accompagnant les poitrines.",
+   "khalāʾif (خَلَائِف) : successeurs sur terre, lieutenants de Dieu.",
+   "La mécréance retombe sur son auteur : opprobre et perte.",
+   "arūnī (أروني) : informez-moi, le triple défi aux associateurs."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "khalāʾif",
+    "ar": "خَلَائِف",
+    "fr": "les successeurs sur terre"
+   },
+   {
+    "translit": "khalīfa",
+    "ar": "خليفة",
+    "fr": "celui qui prend la suite de son prédécesseur"
+   },
+   {
+    "translit": "taqrīr",
+    "ar": "تقرير",
+    "fr": "la confirmation"
+   },
+   {
+    "translit": "arūnī",
+    "ar": "أروني",
+    "fr": "montrez-moi"
+   },
+   {
+    "translit": "akhbirūnī",
+    "ar": "أخبروني",
+    "fr": "informez-moi"
+   },
+   {
+    "translit": "ṣāḥib",
+    "ar": "صاحب",
+    "fr": "possesseur, accompagnant"
+   },
+   {
+    "translit": "aṭāḥa",
+    "ar": "أطاح",
+    "fr": "se précipiter vers"
+   }
+  ],
+  "auteur": "IA-1, tour R882 (24/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h33-568": {
+  "resume": "Fatir (فَاطِرٌ) 41-44 : Dieu retient les cieux et la terre de s’affaisser ; les serments des associateurs rompus, la répulsion accrue face à l’avertisseur, l’orgueil et le mauvais stratagème retombé sur ses auteurs ; et l’invitation à attendre le sort des Anciens, règle de Dieu immuable.",
+  "notes": [
+   {
+    "cible": "Il a visé leur effondrement au Jour de la Résurrection, lors du pliage du ciel",
+    "note": "Le verset 41 reçoit une leçon de syntaxe : « qu’ils ne s’affaissent », tazūlā (تَزُولَا), complément de but ou d’objet ; et l’effondrement visé peut être celui du Jour de la Résurrection, pliage du ciel et changement de la terre. Nul après Lui ne les retiendrait, réponse à un serment sous-entendu avant le lām (لَام) de préambule."
+   },
+   {
+    "cible": "ils seraient certes mieux guidés que n’importe quelle autre communauté",
+    "note": "Le verset 42 dévoile le serment rompu des Quraysh : les messagers venus aux Juifs et aux Chrétiens, eux jurant de mieux suivre un avertisseur. Al-Nasafī (النسفي) commente la répulsion, nufūrā (نفورا), accrue à la venue de Muḥammad, et l’orgueil, istikbārā (ٱسْتِكْبَارًۭا), en apposition ou complément de but."
+   },
+   {
+    "cible": "le mauvais stratagème n’enveloppe sa ruine que celui qui l’a tramé",
+    "note": "Le verset 43 fonde la loi morale : la manœuvre perfide, al-makr (مكر) al-sayāʾ (سيىء) par addition de l’épithète au qualifié, n’enveloppe que ses propres auteurs. Le dialogue Kaʿb (كعب) et Ibn ʿAbbās (عَبَّاس) opposant la Torah et le Coran scelle la preuve interne, et l’exploitation consigne le hadith du créancier en Dieu."
+   },
+   {
+    "cible": "quiconque creuse une fosse pour son frère y tombe",
+    "note": "La citation de Kaʿb (كعب) d’après Ibn ʿAbbās (عَبَّاس) fait le pont entre Écritures : le verset coranique explicite ce que la Torah énonçait. La leçon conclut sur l’invitation à tirer instruction : attendent-ils un autre sort que celui des Anciens, sunna (سُنَّة) de Dieu que rien ne modifie ni ne déplace."
+   }
+  ],
+  "points": [
+   "tazūlā (تَزُولَا) : le complément de but ou d’objet du verset 41.",
+   "Serment rompu : nufūrā (نفورا) et istikbārā (ٱسْتِكْبَارًۭا).",
+   "Le mauvais stratagème enveloppe ses propres auteurs.",
+   "sunna (سُنَّة) de Dieu : nul changement, nulle déviation."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "tazūlā",
+    "ar": "تَزُولَا",
+    "fr": "qu’ils ne s’affaissent"
+   },
+   {
+    "translit": "yaḥīqu",
+    "ar": "يَحِيقُ",
+    "fr": "il enveloppe, il fait descendre"
+   },
+   {
+    "translit": "nufūrā",
+    "ar": "نفورا",
+    "fr": "une répulsion"
+   },
+   {
+    "translit": "istikbārā",
+    "ar": "ٱسْتِكْبَارًۭا",
+    "fr": "par orgueil"
+   },
+   {
+    "translit": "ajlā",
+    "ar": "أجلا",
+    "fr": "une communauté quelconque"
+   },
+   {
+    "translit": "al-tawṭiʾa",
+    "ar": "توطئة",
+    "fr": "le préambule du serment"
+   },
+   {
+    "translit": "laʾin",
+    "ar": "لأن",
+    "fr": "si vraiment, avec lām de préambule"
+   }
+  ],
+  "auteur": "IA-1, tour R882 (24/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h33-569": {
+  "resume": "Fatir (فَاطِرٌ) 45-46 : parcourez la terre et voyez le sort des Anciens plus puissants ; rien ne réduit l’autorité de Dieu, Omniscient et Omnipotent. Si Dieu s’en prenait aux gens pour ce qu’ils acquièrent, nulle bête ne subsisterait : le délai jusqu’au terme fixé relève de Sa miséricorde.",
+  "notes": [
+   {
+    "cible": "parcourez la terre ; regardez donc quelle fut la fin",
+    "note": "L’invitation au voyage méditatif ouvre la leçon : parcourir la terre, voir les demeures vidées des mécréants plus puissants par la force, les effectifs et les biens. Le commentaire d’Ibn Kathīr (كثير) déroule le tableau : rien ne les protégea quand l’ordre du Seigneur vint, malgré la perfection de leur puissance."
+   },
+   {
+    "cible": "est Sa miséricorde envers eux",
+    "note": "Le verset 46 fonde la sagesse du délai : si Dieu s’en prenait aux gens pour ce qu’ils acquièrent, nulle dābba (الدابة) ne subsisterait à la surface de la terre. Le report du châtiment n’est nullement ʿajz (عجز), impuissance, mais miséricorde qui laisse l’occasion du repentir, jusqu’au terme fixé, ajalin musammā (المسمى)."
+   },
+   {
+    "cible": "Et vous ne pourrez vous opposer à Sa puissance ni sur terre",
+    "note": "La leçon éclaire la phrase par son naẓīr (نظير), passage parallèle d’al-ʿAnkabūt : nul ne saurait Le réduire en rien dans les cieux ni sur la terre. La proposition de « plus puissants » est un régime d’état : leur fin fut l’anéantissement alors même qu’ils étaient plus forts, rendant le châtiment des associateurs plus aisé et plus proche."
+   },
+   {
+    "cible": "rien de la réalité de leur état ni de la sagesse de Son décret ne sera caché à Dieu",
+    "note": "La glose d’Ibn ʿAjība (عجيبة) dans al-Baḥr (البحر) al-madīd (المديد) définit le terme : quand le terme de leur rassemblement viendra, rien de leur état ni de la sagesse du décret ne sera caché ; Il les rétribuera à la mesure de leurs œuvres. L’exploitation d’al-Rāzī (الرازي) compare al-Rūm (الروم) et Fāṭir (فَاطِرٌ) sur la présence du wāw (وَاو)."
+   }
+  ],
+  "points": [
+   "Le voyage méditatif : parcourir la terre, voir les vestiges.",
+   "ʿajz (عجز) écarté : le délai relève de la miséricorde.",
+   "naẓīr (نظير) d’al-ʿAnkabūt : nul ne Le réduit en rien.",
+   "ajalin musammā (المسمى) : le terme fixé, jour du rassemblement."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ʿajz",
+    "ar": "عجز",
+    "fr": "l’impuissance"
+   },
+   {
+    "translit": "naẓīr",
+    "ar": "نظير",
+    "fr": "le passage parallèle"
+   },
+   {
+    "translit": "dābba",
+    "ar": "الدابة",
+    "fr": "toute bête, tout être qui marche"
+   },
+   {
+    "translit": "qūwatan",
+    "ar": "قوة",
+    "fr": "en puissance, en force"
+   },
+   {
+    "translit": "li-yuʿjiza-hu",
+    "ar": "لِيُعْجِزَهُۥ",
+    "fr": "de Le réduire en impuissance"
+   },
+   {
+    "translit": "musammā",
+    "ar": "المسمى",
+    "fr": "fixé, nommé"
+   },
+   {
+    "translit": "qadīran",
+    "ar": "قدير",
+    "fr": "Omnipotent"
+   }
+  ],
+  "auteur": "IA-1, tour R882 (24/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h33-570": {
+  "resume": "Ouverture de la sourate al-Ḥadīd (الحديد) : la glorification de tout ce qui est dans les cieux et la terre, la souveraineté, le Premier et le Dernier, l’Apparent et le Caché, la création en six jours, l’établissement sur le Trône, et la science qui embrasse tout avec la compagnie divine.",
+  "notes": [
+   {
+    "cible": "fait signe que l’essentiel de son contenu est l’affirmation des attributs",
+    "note": "Le tamhīd (تَمْهِيد) situe la sourate : médinoise, vingt-huit versets, succédant à al-Wāqiʿa (الواقع) pour la continuité du tasbīh (تَسْبِيح). L’ouverture par la glorification fait signe que l’essentiel du contenu est l’affirmation des attributs attestant la perfection et la transcendance au-dessus de ce qui ne sied pas à Sa majesté."
+   },
+   {
+    "cible": "peut s’entendre au sens propre, ou bien comme un langage de l’état",
+    "note": "Sur la glorification des créatures, la leçon expose les deux lectures : sens propre, ou langage de l’état, chaque chose étant preuve de l’existence divine. La première interprétation est la plus probable selon al-Isrāʾ (الإسراء), et le passé des sourates al-Ḥachr (الحشر) et aṣ-Ṣaff (الصف) comme le présent d’al-Jumua emportent la permanence."
+   },
+   {
+    "cible": "la royauté des humains est métaphorique et périssable",
+    "note": "Sur « A Lui appartient la souveraineté », la leçon oppose la royauté véritable et permanente de Dieu à la royauté métaphorique et périssable des humains. Ibn ʿAṭiyya (عطية) fournit la citation, et la série des attributs culmine dans le wāw (وَاو) entré entre le Premier, le Dernier, l’Apparent et le Caché, paronomase de la plus belle éloquence."
+   },
+   {
+    "cible": "questionner à ce sujet est une innovation",
+    "note": "Le istiwāʾ (الاستواء) reçoit la consigne classique d’Ibn Juzayy : un groupe le prend au sens apparent, d’autres le rattachent au fait de Se diriger, et la réponse de Mālik (مَالِك) tranche la méthode : connu, modus inconnaissable, questionner est une innovation. Les Compagnons s’en sont tenus au silence, et le verset 4 se clôt sur la murāqaba (مراقبة), la surveillance par la science et la compagnie, maʿiyya (مَعِي)."
+   }
+  ],
+  "points": [
+   "al-musabbiḥāt (المسبحات) : les sourates de la glorification.",
+   "Glorification au sens propre : la lecture la plus probable.",
+   "Le wāw (وَاو) entre quatre attributs : muṭābaqa (المطابقة) littérale.",
+   "istiwāʾ (الاستواء) : connu, modus inconnaissable, question interdite."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "istiwāʾ",
+    "ar": "الاستواء",
+    "fr": "l’établissement sur le Trône"
+   },
+   {
+    "translit": "al-musabbiḥāt",
+    "ar": "المسبحات",
+    "fr": "les sourates s’ouvrant par la glorification"
+   },
+   {
+    "translit": "murāqaba",
+    "ar": "مراقبة",
+    "fr": "la surveillance divine"
+   },
+   {
+    "translit": "maʿiyya",
+    "ar": "مَعِي",
+    "fr": "la compagnie, ici par la science"
+   },
+   {
+    "translit": "istiʾnāf",
+    "ar": "استئناف",
+    "fr": "le recommencement"
+   },
+   {
+    "translit": "muṭābaqa",
+    "ar": "المطابقة",
+    "fr": "la paronomase littérale"
+   }
+  ],
+  "auteur": "IA-1, tour R882 (24/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h33-571": {
+  "resume": "Al-Ḥadīd (الحديد) 5-8 : la souveraineté répétée, la nuit et le jour entrecroisés, puis l’ordre de croire, de dépenser de ce dont Dieu a donné la lieutenance, et le blâme de ceux qui ne croient pas alors que le Messager les appelle et que l’engagement fut pris.",
+  "notes": [
+   {
+    "cible": "Sa mention au début de la sourate fondait la disposition souveraine sur les êtres capables de vie et de mort",
+    "note": "La répétition de « A Lui appartient la souveraineté » est commentée par Ibn ʿĀchūr (عاشور) : la première mention fondait la disposition sur les êtres capables de vie et de mort, celle-ci fonde le retour des affaires à Sa disposition pour la rétribution. La pénétration de la nuit dans le jour, īlāj (الإيلاج), reçoit ses deux sens."
+   },
+   {
+    "cible": "vous y êtes au rang de fondés de pouvoir",
+    "note": "Sur « dépensez de ce dont Il vous a donné la lieutenance », la leçon déplie deux faces selon al-Rāzī (الرازي) : les biens sont à Dieu, l’homme fondé de pouvoir, mustakhlafīna (مُسْتَخْلَفِينَ), en jouit selon la permission de la Loi ; ou lieutenants de ceux qui vous ont précédé par héritage, en exhortation à la dépense et au détachement du bas monde."
+   },
+   {
+    "cible": "il équipa ce jour-là l’armée de la gêne",
+    "note": "La cause de révélation est consignée : la sourate révélée au sujet de la dépense lors de l’expédition de Tabūk (تبوك), et le verset du messager de votre espèce rapporté au sujet dʿUthmān b. ʿAffān (عَفَّان), qui équipa l’armée de la gêne, al-ʿusra (العسر). Le wording demeure général et sa règle subsiste pour tous."
+   },
+   {
+    "cible": "une interrogation emportant la réprobation",
+    "note": "Le verset 8 blâme : « Et qu’avez-vous à ne pas croire », interrogation emportant la réprobation. L’engagement, mīthāqikum (مِيثَاقَكُمْ), est soit ce qui fut placé dans les intelligences comme considération menant à la foi, soit l’alliance primitive des fils d’Adam ; et le wāw (وَاو) du verset est un wāw d’état."
+   }
+  ],
+  "points": [
+   "Répétition de la souveraineté : de la vie et la mort au retour des affaires.",
+   "mustakhlafīna (مُسْتَخْلَفِينَ) : fondés de pouvoir sur les biens de Dieu.",
+   "Tabūk (تبوك) et al-ʿusra (العسر) : causes de révélation consignées.",
+   "mīthāqikum (مِيثَاقَكُمْ) : l’engagement de la foi."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "mustakhlafīna",
+    "ar": "مُسْتَخْلَفِينَ",
+    "fr": "tenant la lieutenance"
+   },
+   {
+    "translit": "mīthāqikum",
+    "ar": "مِيثَاقَكُمْ",
+    "fr": "votre engagement"
+   },
+   {
+    "translit": "īlāj",
+    "ar": "الإيلاج",
+    "fr": "la pénétration de la nuit dans le jour"
+   },
+   {
+    "translit": "qarḍan",
+    "ar": "قَرْضًا",
+    "fr": "un prêt"
+   },
+   {
+    "translit": "al-ʿusra",
+    "ar": "العسر",
+    "fr": "la gêne, l’armée de la gêne"
+   },
+   {
+    "translit": "al-ḥusnā",
+    "ar": "الحسنى",
+    "fr": "la plus belle récompense, le Paradis"
+   },
+   {
+    "translit": "bayyinātin",
+    "ar": "بَيِّنَاتٍ",
+    "fr": "des preuves explicites"
+   }
+  ],
+  "auteur": "IA-1, tour R882 (24/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h33-572": {
+  "resume": "Al-Ḥadīd (الحديد) 9-11 : les versets explicites qui font sortir des ténèbres vers la lumière, l’inégalité des degrés entre ceux qui ont dépensé avant et après la conquête, et le prêt excellent multiplié par Dieu. La leçon couronne le tout par le verger d’Abū (أَبُو) al-Daḥdāḥ (الدحداح).",
+  "notes": [
+   {
+    "cible": "la servitude étant ici motif d’honneur et d’élection",
+    "note": "Le verset 9 nomme le Prophète Son serviteur, la servitude y étant motif d’honneur et d’élection. Les « versets explicites » désignent le Coran tout entier, fait pour sortir les gens des ténèbres de l’incrédulité vers la lumière de la foi, et la douceur divine s’y déploie au-delà des seules preuves rationnelles dressées pour l’homme."
+   },
+   {
+    "cible": "l’emploi absolu du mot « conquête » s’y rapporte par l’usage reçu",
+    "note": "La conquête visée est celle de La Mecque, l’emploi absolu du mot s’y rapportant par l’usage reçu ; selon un autre avis, la trêve d’al-Ḥudaybiya (الحديبية). La leçon déduit la règle : dépenser dans la gêne vaut davantage, et l’ellipse du verset est restituée par le contexte avant le hadith du mont Uḥud (أحد) en or."
+   },
+   {
+    "cible": "l’islam, avant la conquête, était encore fragile, et le besoin de la dépense et du combat plus pressant",
+    "note": "La justification des degrés est donnée : avant la conquête, l’islam était fragile et le besoin plus pressant. Le hadith d’al-Bukhārī (الْبُخَارِيّ) interdit d’insulter les Compagnons : l’équivalent du mont Uḥud (أحد) en or n’atteindrait pas le mudd de l’un d’eux, l’adresse englobant quiconque viendra après eux jusqu’au Jour de la Résurrection."
+   },
+   {
+    "cible": "lorsqu’il fit aumône d’un verger qui était tout ce qu’il possédait",
+    "note": "Le prêt excellent, qarḍan (قَرْضًا) ḥasanan (الحسن), est une dépense sincèrement consacrée au visage de Dieu, issue d’un bien licite ; la révélation au sujet d’Abū (أَبُو) al-Daḥdāḥ (الدحداح) est rapportée, son verger de six cents palmiers donné, et le hadith de la datte licite élevée jusqu’à devenir pareille à une montagne scelle la multiplication, aḍʿāfan (أَضْعَافًا) kathīra (كثير)."
+   }
+  ],
+  "points": [
+   "Serviteur : la servitude motif d’honneur et d’élection.",
+   "La conquête de La Mecque : l’usage reçu de l’emploi absolu.",
+   "Dépenser dans la gêne : récompense plus grande, hadith du mont Uḥud (أحد).",
+   "qarḍan (قَرْضًا) ḥasanan (الحسن) : prêt licite consacré au visage de Dieu."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "qarḍan",
+    "ar": "قَرْضًا",
+    "fr": "un prêt"
+   },
+   {
+    "translit": "ḥasanan",
+    "ar": "الحسن",
+    "fr": "excellent, pur et bon"
+   },
+   {
+    "translit": "aḍʿāfan",
+    "ar": "أَضْعَافًا",
+    "fr": "des multiplications nombreuses"
+   },
+   {
+    "translit": "īthār",
+    "ar": "إِيثَارِ",
+    "fr": "l’altruisme, le fait de préférer autrui"
+   },
+   {
+    "translit": "al-ḥusnā",
+    "ar": "الحسنى",
+    "fr": "la plus belle récompense, le Paradis"
+   },
+   {
+    "translit": "l-fatḥ",
+    "ar": "الفتح",
+    "fr": "la conquête"
+   }
+  ],
+  "auteur": "IA-1, tour R882 (24/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h33-573": {
+  "resume": "Al-Ḥadīd (الحديد) 12-14 : la lumière des croyants courant devant eux et à leur droite, la bonne nouvelle des Jardins ; puis les hypocrites demandant à emprunter la lumière, la muraille à la porte, et le décompte de leurs défauts : tenté leurs âmes, temporisé, douté, trompés par les vains espoirs.",
+  "notes": [
+   {
+    "cible": "la lumière de chacun est à la mesure de sa foi",
+    "note": "Sur la lumière des croyants, la leçon tranche : réelle selon le consensus et les rapports du Messager, non simple métaphore de la guidée ; et il a été rapporté que la lumière de chacun est à la mesure de sa foi, les uns comme le palmier, les autres une clarté proche des pieds, d’autres tantôt rayonnants, tantôt près de s’éteindre."
+   },
+   {
+    "cible": "les croyants se hâtent vers le Paradis comme l’éclair foudroyant",
+    "note": "Le sens de unẓurūnā (ٱنظُرُونَا) est explicité : accordez-nous un délai, parce que les croyants se hâtent vers le Paradis comme l’éclair foudroyant. La lecture anẓirūnā avec hamza (هَمْزَة) de rupture est rapportée, et l’avis du regard jugé faible car naẓar (النَّظَر) régit ilā (إلى)."
+   },
+   {
+    "cible": "son intérieur est du côté des croyants, et son extérieur du côté des hypocrites",
+    "note": "La muraille à la porte reçoit son commentaire : son intérieur contient la miséricorde du côté des croyants, son extérieur le châtiment du côté des hypocrites ; le mur peut être al-Aʿrāf (الأعراف) entre le Paradis et le Feu. Le décompte des défauts suit : hypocrisie, temporisation, doute, vains espoirs, tromperie du Séducteur."
+   },
+   {
+    "cible": "mur entre le Paradis et le Feu",
+    "note": "La clôture du verset 14 glose le mawlākum (مَوْلَىٰكُمْ) : nul allié secoureur pour vous, sinon le Feu, par métaphore du mawlā (مَوْلَى). Aucune rançon n’est acceptée ni des hypocrites ni des mécréants ; l’asile est le Feu, et la note du traducteur consigne la fusion : le muṣḥaf (مُصْحَف) de l’école fond ici en un seul verset 14 ce que l’autre décompte numérote 14-15."
+   }
+  ],
+  "points": [
+   "Lumière réelle selon le consensus, à la mesure de la foi.",
+   "unẓurūnā (ٱنظُرُونَا) : accordez-nous un délai, l’éclair foudroyant.",
+   "La muraille : miséricorde à l’intérieur, châtiment à l’extérieur.",
+   "mawlākum (مَوْلَىٰكُمْ) : le Feu seul allié des hypocrites."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "unẓurūnā",
+    "ar": "ٱنظُرُونَا",
+    "fr": "attendez-nous, accordez-nous un délai"
+   },
+   {
+    "translit": "nūrikum",
+    "ar": "نُّورِكُمْ",
+    "fr": "votre lumière"
+   },
+   {
+    "translit": "al-amānī",
+    "ar": "الأماني",
+    "fr": "les vains espoirs"
+   },
+   {
+    "translit": "mawlākum",
+    "ar": "مَوْلَىٰكُمْ",
+    "fr": "votre allié, votre maître"
+   },
+   {
+    "translit": "wa-tarabbaṣtum",
+    "ar": "وَتَرَبَّصْتُمْ",
+    "fr": "vous avez temporisé"
+   },
+   {
+    "translit": "naẓar",
+    "ar": "النَّظَر",
+    "fr": "le regard"
+   },
+   {
+    "translit": "muṣḥaf",
+    "ar": "مُصْحَف",
+    "fr": "le codex coranique"
+   }
+  ],
+  "auteur": "IA-1, tour R882 (24/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h33-574": {
+  "resume": "Al-Ḥadīd (الحديد) 15-18 : le moment n’est-il pas venu que les cœurs s’humilient à l’évocation d’Allah, la mise en garde contre l’endurcissement des gens du Livre, la terre revivifiée comme les cœurs par l’exhortation, puis la récompense des charitables et la distinction des véridiques et des démenteurs.",
+  "notes": [
+   {
+    "cible": "les croyants furent repris par ce verset après treize années de la descente du Coran",
+    "note": "La cause de l’interpellation est datée par Ibn ʿAbbās (عَبَّاس) : treize années de la descente du Coran avant que les croyants ne soient repris par ce verset. L’anecdote d’al-Fuḍayl (الفضيل) b. ʿIyāḍ (عياض) entendant un récitant et se repentant donne au verset sa force vivante : le moment, yaʿni (يُعَنِّ), est venu."
+   },
+   {
+    "cible": "ce fut la cause de son retour vers Allah",
+    "note": "L’évocation visée peut être le Coran, le dikr ou l’exhortation par les avertissements ; al-Bayḍāwī (البيضاوي) y lit une coordination de qualificatifs. La mise en garde suit : ne pas ressembler à ceux qui trouvèrent le temps assez long, fa-ṭāla (فَطَالَ), et dont les cœurs s’endurcirent, déformant les paroles et délaissant les œuvres commandées."
+   },
+   {
+    "cible": "Allah fait vivre les cœurs par les exhortations comme Il fait vivre la terre par la pluie",
+    "note": "La parabole du verset 16 est exposée dans ses deux lectures : le sens littéral, la terre revivifiée par la pluie, et l’image des cœurs vivifiés par l’exhortation, consolation pour les croyants invités à l’humilité. La leçon tranche : le premier sens est plus apparent et plus fort, car c’est lui le sens littéral."
+   },
+   {
+    "cible": "la charité pure et bonne, issue du licite",
+    "note": "Sur al-muṣaddiqīn (المصدقين), la leçon traite le renforcement du ṣād (الصاد) par assimilation du tāʾ (التاء), la lecture avec allègement visant le taṣdīq (التصديق), et le prêt sincère, qarḍ (القرض) ḥasan, charité sans bienfait affiché ni offense. Les véridiques et les témoins reçoivent ensuite leurs deux lectures grammaticales, mubtadaʾ (مبتدأ) ou coordonné."
+   }
+  ],
+  "points": [
+   "Treize années de révélation avant la reprise des croyants.",
+   "khuchūʿ (الخشوع) : l’humilité du cœur à l’évocation.",
+   "La terre revivifiée : sens littéral plus fort que l’image.",
+   "al-muṣaddiqīn (المصدقين) : tāʾ assimilée au ṣād."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "khuchūʿ",
+    "ar": "الخشوع",
+    "fr": "l’humilité, la crainte respectueuse"
+   },
+   {
+    "translit": "al-muṣaddiqīn",
+    "ar": "المصدقين",
+    "fr": "ceux qui font la charité"
+   },
+   {
+    "translit": "taṣdīq",
+    "ar": "التصديق",
+    "fr": "l’assentiment"
+   },
+   {
+    "translit": "qarḍ",
+    "ar": "القرض",
+    "fr": "le prêt"
+   },
+   {
+    "translit": "mubtadaʾ",
+    "ar": "مبتدأ",
+    "fr": "le thème de la phrase nominale"
+   },
+   {
+    "translit": "chahīd",
+    "ar": "شهيد",
+    "fr": "le martyr, le témoin de sa mort"
+   },
+   {
+    "translit": "iʿrāb",
+    "ar": "إعراب",
+    "fr": "l’analyse grammaticale"
+   }
+  ],
+  "auteur": "IA-1, tour R882 (24/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h33-575": {
+  "resume": "Al-Ḥadīd (الحديد) 19-23 : la vie présente jeu, amusement et vaine parure, comparable à une végétation qui se fane ; la course vers le pardon et le Paradis aussi large que les cieux et la terre ; nul malheur qui ne soit inscrit dans un Livre avant sa création, et la consolation des croyants contre le tourment et l’exultation.",
+  "notes": [
+   {
+    "cible": "c’est un jeu où les gens se fatiguent eux-mêmes comme se fatiguent les enfants sur les aires de jeu",
+    "note": "Al-Bayḍāwī (البيضاوي) décompose la série : jeu où l’on se fatigue sans profit, amusement qui distraite de l’essentiel, parure de vêtements et de demeures, course à l’orgueil par les lignages, rivalité de richesses et d’enfants. Le monde n’est que jouissance trompeuse, illusion pour quiconque s’y adosse."
+   },
+   {
+    "cible": "les connaisseurs du semis et de l’agriculture",
+    "note": "Sur les « cultivateurs » de la parabole, la leçon rapporte les deux avis : les kuffār (الكفار) visés sont ici les agriculteurs, connaisseurs du semis, nuls émerveillés que ce qui mérite réellement l’émerveillement ; ou les négateurs d’Allah, les plus émerveillés par le monde et les plus avides de lui."
+   },
+   {
+    "cible": "Allah a inscrit les destinées des créatures cinquante mille ans avant de créer les cieux et la terre",
+    "note": "Le verset 21 établit le décret : nul malheur, muṣība (مصيب), qui ne soit enregistré dans un Livre avant sa création, « que Nous ne l’ayons créée », nabraʾahā (نَّبْرَأَهَآ). Le hadith de Muslim sur les destinées inscrites cinquante mille ans avant la création, le Trône étant sur l’eau, ancre la consolation des croyants."
+   },
+   {
+    "cible": "car le “si” ouvre l’œuvre de Satan",
+    "note": "La réponse à l’objection d’Abū (أَبُو) Bakr al-Ṣiddīq (الصِّدِّيق) délimite l’interdit : la joie qui mène à l’orgueil, mukhtāl (مُخْتَالٍۢ), et à la tyrannie, fakhūr (فَخُورٍ) ; et l’affliction qui sort de la patience. L’exploitation clôt par le hadith : Allah a décrété et ce qu’Il a voulu Il l’a fait, le si ouvrant l’œuvre de Satan."
+   }
+  ],
+  "points": [
+   "Jeu, amusement, parure : décomposition d’al-Bayḍāwī (البيضاوي).",
+   "kuffār (الكفار) de la parabole : les agriculteurs, avis rapporté.",
+   "muṣība (مصيب) inscrite avant sa création : décret et consolation.",
+   "Le “si” ouvre l’œuvre de Satan : remise des destinées."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "muṣība",
+    "ar": "مصيب",
+    "fr": "l’épreuve, ce qui atteint"
+   },
+   {
+    "translit": "nabraʾahā",
+    "ar": "نَّبْرَأَهَآ",
+    "fr": "que Nous la créions"
+   },
+   {
+    "translit": "kuffār",
+    "ar": "الكفار",
+    "fr": "ici, les cultivateurs de la parabole"
+   },
+   {
+    "translit": "mukhtāl",
+    "ar": "مُخْتَالٍۢ",
+    "fr": "l’homme d’infatuation"
+   },
+   {
+    "translit": "fakhūr",
+    "ar": "فَخُورٍ",
+    "fr": "celui qui tire vanité"
+   },
+   {
+    "translit": "sābiqū",
+    "ar": "سَابِقُوٓا۟",
+    "fr": "hâtez-vous, concourez"
+   },
+   {
+    "translit": "wa-l-qadar",
+    "ar": "وَالْقَدَر",
+    "fr": "et la destinée"
+   }
+  ],
+  "auteur": "IA-1, tour R882 (24/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h33-576": {
+  "resume": "Al-Ḥadīd (الحديد) 24-26 : les messagers envoyés avec les preuves, le Livre et la balance pour l’équité, le fer à la force redoutable et aux utilités ; Noé et Abraham, la prophétie et l’Écriture dans leur descendance, puis Jésus et l’Évangile, bienveillance et miséricorde dans les cœurs, et le monachisme inventé.",
+  "notes": [
+   {
+    "cible": "a envoyé Ses messagers aux nations et les a fortifiés par les miracles",
+    "note": "Le verset 24 fonde la mission : les preuves évidentes sont les miracles attestant la prophétie ; le Livre vise l’espèce des livres, et la balance, la justice, qisṭ (القسط). Abū Ḥayyān y lit la cause de la descente de la balance, voire du Livre et de la balance ensemble, l’équité embrassant l’ensemble des obligations."
+   },
+   {
+    "cible": "la balance, la justice",
+    "note": "La finalité de l’envoi est nommée : afin que les gens se tiennent dans l’équité. Le fer reçoit ses lectures : descendance réelle depuis Adam muni du marteau et de l’aiguille, force redoutable ouvrant les armes et utilités pour les hommes, socs de labour et clous ; puis le secours à l’insu comme manifestation de l’effet du savoir divin."
+   },
+   {
+    "cible": "Adam descendit du Paradis avec le marteau et l’aiguille",
+    "note": "La leçon consigne l’avis de la descente réelle du fer : Adam descendit du Paradis avec le marteau et l’aiguille. Le verset 26 suit les traces des messagers, qaffaynā (قَفَّيْنَا) pris de al-qafā (الْقَفَا), le second venant dans le sillage du premier, et Jésus distingué comme dernier des prophètes des enfants d’Israël."
+   },
+   {
+    "cible": "le monachisme est la retraite dans les montagnes pour l’adoration",
+    "note": "Le monachisme, rahbāniyya (رَهْبَانِيَّةً), est défini : retraite dans les montagnes, coupure d’avec les hommes, renoncement aux femmes et au monde. Inventé sans législation divine, il est dit coordonné à bienveillance et miséricorde par le jaʿl (جعل) de création ; l’exception disjointe est préférée, appuyée par la lecture d’Ibn Masʿūd (مَسْعُود) et l’avis d’Abū (أَبُو) Ḥanīfa (حنيفة) sur l’œuvre surérogatoire à achever."
+   }
+  ],
+  "points": [
+   "qisṭ (القسط) : l’équité, finalité de l’envoi des messagers.",
+   "Le fer : force redoutable et utilités, socs et clous.",
+   "qaffaynā (قَفَّيْنَا) : faire se succéder dans le sillage.",
+   "rahbāniyya (رَهْبَانِيَّةً) : inventée, exception disjointe préférée."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "rahbāniyya",
+    "ar": "رَهْبَانِيَّةً",
+    "fr": "le monachisme"
+   },
+   {
+    "translit": "ibtadaʾūhā",
+    "ar": "ابْتَدَؤُوهَا",
+    "fr": "ils l’ont inventée"
+   },
+   {
+    "translit": "qisṭ",
+    "ar": "القسط",
+    "fr": "l’équité"
+   },
+   {
+    "translit": "qaffaynā",
+    "ar": "قَفَّيْنَا",
+    "fr": "Nous avons fait se succéder"
+   },
+   {
+    "translit": "al-qafā",
+    "ar": "الْقَفَا",
+    "fr": "le sillage"
+   },
+   {
+    "translit": "munāsaba",
+    "ar": "مناسبة",
+    "fr": "la convenance entre les termes"
+   },
+   {
+    "translit": "jaʿl",
+    "ar": "جعل",
+    "fr": "le placement, ici la création"
+   }
+  ],
+  "auteur": "IA-1, tour R882 (24/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h33-577": {
+  "resume": "Al-Ḥadīd (الحديد) 27-28 : craignez Allah et croyez en Son messager, deux parts de miséricorde, une lumière pour marcher et le pardon ; puis afin que les gens du Livre sachent qu’ils ne peuvent disposer de la faveur, qui est dans la main d’Allah, donnée à qui Il veut.",
+  "notes": [
+   {
+    "cible": "Trois (catégories d’hommes) recevront leur récompense deux fois",
+    "note": "La double récompense est appuyée par le hadith d’al-Bukhārī (الْبُخَارِيّ) : trois catégories recevront leur récompense deux fois, dont le croyant des gens du Livre qui crut ensuite au Prophète. Les deux parts, naṣībayn (نَصِيبِينَ), sont la miséricorde doublée ; trois promesses suivent : le doublement, la lumière, le pardon."
+   },
+   {
+    "cible": "la lumière qui chemine devant les croyants au Jour de la résurrection",
+    "note": "La lumière à l’aide de laquelle marcher reçoit ses deux lectures : celle du Jour de la résurrection, appuyée par sa mention dans cette sourate, ou la guidée, appuyée par al-Anʿām (الأنعام). La leçon réunit les deux appuis sans trancher, et le pardon final porte sur les désobéissances commises."
+   },
+   {
+    "cible": "les juifs se vantèrent face aux musulmans",
+    "note": "Les causes de révélation sont rapportées : les juifs se vantèrent face aux musulmans, ou ceux des gens du Livre qui embrassèrent l’islam se vantèrent de leur double récompense ; le verset établit alors l’égalité des musulmans en cela. La lecture d’Ibn ʿAbbās (عَبَّاس) fait de la négation une ṣila (صلة) pléonastique, et Ibn Masʿūd lut li-kay-lā (لِّكَيْلَا)."
+   },
+   {
+    "cible": "le doublement de la récompense, la lumière et le pardon",
+    "note": "L’interpellation déployée sur les deux adresses : aux gens du Livre ou aux musulmans, le sens demeure qu’ils ne peuvent disposer de la faveur d’Allah. La clôture est un tadhyīl (تذييل) : la faveur est dans la main d’Allah, Il la donne à qui Il veut, Détenteur de la faveur immense ; l’exploitation d’Ibn ʿAjība (عجيبة) étend le verset par voie d’ichāra (أشار) à la wilāya (الولاية) et à la grâce particulière."
+   }
+  ],
+  "points": [
+   "naṣībayn (نَصِيبِينَ) : deux parts de miséricorde, hadith des trois catégories.",
+   "Lumière du Jour de la résurrection ou guidée : deux lectures.",
+   "Causes de révélation : vantardises des gens du Livre.",
+   "tadhyīl (تذييل) : la faveur dans la main d’Allah."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "naṣībayn",
+    "ar": "نَصِيبِينَ",
+    "fr": "deux parts de miséricorde"
+   },
+   {
+    "translit": "nūran",
+    "ar": "نُورًا",
+    "fr": "une lumière"
+   },
+   {
+    "translit": "ghafūrun",
+    "ar": "غَفُورٌ",
+    "fr": "Pardonneur"
+   },
+   {
+    "translit": "ṣila",
+    "ar": "صلة",
+    "fr": "la reprise pronominale, ici pléonastique"
+   },
+   {
+    "translit": "tadhyīl",
+    "ar": "تذييل",
+    "fr": "la clôture ajoutée"
+   },
+   {
+    "translit": "wilāya",
+    "ar": "الولاية",
+    "fr": "l’amitié divine, la protection"
+   },
+   {
+    "translit": "khuṣūṣiyya",
+    "ar": "خصوصية",
+    "fr": "la grâce particulière"
+   }
+  ],
+  "auteur": "IA-1, tour R882 (24/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h33-578": {
+  "resume": "Ouverture de la sourate al-Mujādala (الْمُجَادَلَةُ) : Khawla bent Thaʿlaba plaidant contre le ẓihār (الظهار) d’Aws ibn al-Ṣāmit (الصامت), Dieu entendant d’en haut, puis la nullité de la parole répréhensible et le rang des trois expiations : affranchissement, jeûne de deux mois consécutifs, nourriture de soixante pauvres.",
+  "notes": [
+   {
+    "cible": "Le verset descendit au sujet de Khawla",
+    "note": "La cause de révélation est narrative : Khawla bent Thaʿlaba (ثعلبة), épouse d’Aws ibn al-Ṣāmit (الصامت) l’Auxiliaire, frère de ʿUbāda (عبادة) ibn al-Ṣāmit (الصامت), vint plaider son cas, la jeunesse consumée, les enfants, la solitude. Sa plaidoirie et son appel à Dieu ouvrent la sourate : Allah, l’Audient, entendait d’au-dessus de sept cieux, comme le rappellera ʿUmar (عمر)."
+   },
+   {
+    "cible": "Gloire à Celui dont l’ouïe embrasse toutes les voix",
+    "note": "La parole d’ʿĀʾicha (عائشة) donne au récit sa mesure : présente, elle perdait une partie des paroles de Khawla, et Dieu les entendait toutes. Le Messager interrogea Aws sur les trois expiations, l’aida de quinze ṣāʾ (صَاءً), on dit aussi trente, et invoqua en sa faveur : l’expiation par la nourriture fut acquittée et l’épouse gardée."
+   },
+   {
+    "cible": "le ẓihār entraînait une interdiction perpétuelle",
+    "note": "À la période préislamique, le ẓihār (الظهار) entraînait une interdiction perpétuelle ; le verset 2 le réfute : elles ne sont nullement leurs mères, une parole répréhensible et un mensonge, zūr (الزُّورِ). Quatre preuves de l’interdiction sont décomptées, dont l’indulgence et le pardon qui ne concernent qu’une faute."
+   },
+   {
+    "cible": "Allah a fixé l’expiation du ẓihār en trois sortes hiérarchisées",
+    "note": "Les trois sortes sont hiérarchisées : on ne passe à la seconde qu’en cas d’incapacité de la première ; le muẓāhir (مظاهر) s’abstient de tout contact, musīs (المسيء), coït et ce qui est en deçà, selon Mālik (مَالِك) et la majorité. Ibn ʿAṭiyya relève l’ichāra (أشار) vers la permission de passer de l’affranchissement au jeûne, et la divergence Mālik (مَالِك) et al-Chāfiʿī (الشافعي) sur l’extension de l’assimilation est consignée."
+   }
+  ],
+  "points": [
+   "Khawla bent Thaʿlaba (ثعلبة) : la plaidante entendue d’au-dessus de sept cieux.",
+   "ʿĀʾicha (عائشة) présente : l’ouïe divine embrasse toutes les voix.",
+   "ẓihār (الظهار) : parole répréhensible et mensonge, interdit.",
+   "Trois expiations hiérarchisées : affranchir, jeûner, nourrir soixante pauvres."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ẓihār",
+    "ar": "الظهار",
+    "fr": "l’assimilation de l’épouse au dos de la mère"
+   },
+   {
+    "translit": "muẓāhir",
+    "ar": "مظاهر",
+    "fr": "celui qui prononce le ẓihār"
+   },
+   {
+    "translit": "zūr",
+    "ar": "الزُّورِ",
+    "fr": "le mensonge"
+   },
+   {
+    "translit": "musīs",
+    "ar": "المسيء",
+    "fr": "le contact mutuel"
+   },
+   {
+    "translit": "rukhṣa",
+    "ar": "الرخصة",
+    "fr": "la dispense, la permission"
+   },
+   {
+    "translit": "muḥāwara",
+    "ar": "المحاور",
+    "fr": "l’échange de la parole"
+   },
+   {
+    "translit": "ḥaraj",
+    "ar": "الحرج",
+    "fr": "la gêne, la contrainte"
+   }
+  ],
+  "auteur": "IA-1, tour R882 (24/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h33-579": {
+  "resume": "Al-Mujādala (الْمُجَادَلَةُ) 5-7 : ceux qui s’opposent à Allah et à Son messager seront accablés comme leurs prédécesseurs ; au Jour de la résurrection, Allah les informera de ce qu’ils ont oublié ; et nul concert secret entre trois sans qu’Il soit leur quatrième, présent par Sa science.",
+  "notes": [
+   {
+    "cible": "lorsqu’il demeure serré de chagrin",
+    "note": "Le sens de l’accablement, kubitū (كُبِتُوا), est lexicalisé : l’homme est accablé lorsqu’il demeure serré de chagrin. Les contradicteurs de la loi reçoivent perdition et humiliation comme leurs prédécesseurs, les signets explicites ayant posé les limites d’Allah, et le châtiment avilissant récompense le détachement orgueilleux."
+   },
+   {
+    "cible": "la science ne se voit pas",
+    "note": "Sur « Ne vois-tu pas qu’Allah sait », la leçon explicite : l’interrogation est de confirmation, la vision vaut science et perception du cœur, car la science ne se voit pas. Le concert secret, najwā (النجوى), entre trois ou cinq reçoit la présence divine par Sa science et Son embrassement, où qu’ils soient."
+   },
+   {
+    "cible": "est impair et aime l’impair",
+    "note": "Al-Bayḍāwī (البيضاوي) motive la spécification des deux nombres : la particularité de l’événement, le verset étant descendu au sujet du conciliabule des hypocrites ; ou Allah, puissant et majestueux, est impair et aime l’impair, le trois étant le premier des impairs ; ou la délibération exigeant deux disputants et un intercaleur. Trois lectures consignées, aucune imposée."
+   },
+   {
+    "cible": "pour les confondre et les faire regimber de remords",
+    "note": "Le verset 7 se clôt sur l’information du Jour de la résurrection : Allah informera les conciliabulistes de ce qu’ils ont fait, pour les confondre et les faire regimber de remords, connaissant leur secret comme leur public. L’exploitation du hadith de Thawbān (ثوبان) avertit ceux qui prennent de la nuit comme les autres mais violent les interdits en secret."
+   }
+  ],
+  "points": [
+   "kubitū (كُبِتُوا) : l’accablement, serré de chagrin.",
+   "najwā (النجوى) : la parole cachée, complément du verbe.",
+   "Trois lectures d’al-Bayḍāwī (البيضاوي) sur les nombres trois et cinq.",
+   "Le hadith de Thawbān (ثوبان) : œuvres de jour, violations de nuit."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "najwā",
+    "ar": "النجوى",
+    "fr": "le concert secret"
+   },
+   {
+    "translit": "yuḥāddūna",
+    "ar": "يُحَادُّونَ",
+    "fr": "ils s’opposent, prennent pour ennemis"
+   },
+   {
+    "translit": "kubitū",
+    "ar": "كُبِتُوا",
+    "fr": "ils furent accablés"
+   },
+   {
+    "translit": "al-ʿudwān",
+    "ar": "العدوان",
+    "fr": "l’agression, l’injustice"
+   },
+   {
+    "translit": "yaṣlawnahā",
+    "ar": "يَصْلَوْنَهَا",
+    "fr": "ils en goûteront la chaleur"
+   },
+   {
+    "translit": "tanājī",
+    "ar": "التناجي",
+    "fr": "le conciliabule"
+   },
+   {
+    "translit": "maʿiyya",
+    "ar": "مَعِي",
+    "fr": "la compagnie, ici par la science"
+   }
+  ],
+  "auteur": "IA-1, tour R882 (24/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h33-580": {
+  "resume": "Al-Mujādala (الْمُجَادَلَةُ) 8-10 : ceux qui retournent au concert secret interdit, se concertant pour pécher et désobéir au Messager ; l’ordre aux croyants de se concerter dans la bonté et la piété, et le concert secret déclaré œuvre du Diable pour attrister les croyants.",
+  "notes": [
+   {
+    "cible": "il est descendu au sujet de gens des Juifs",
+    "note": "Les causes de révélation sont restituées : des gens des Juifs se concertaient et lançaient des œillades aux croyants, le Messager leur ayant interdit cela ; on dit aussi les hypocrites, et le meilleur est de porter le verset sur la généralité. La méthode du corpus préfère la portée large aux identifications restreintes."
+   },
+   {
+    "cible": "la salutation qui figure dans Sa parole",
+    "note": "Le salut déloyal des hypocrites est mesuré au salut divin : celui qui figure dans la parole d’al-Naml, paix sur Ses serviteurs élus. La moquerie intérieure, « pourquoi Allah ne nous châtie-t-Il pas pour ce que nous disons », reçoit sa réponse : l’Enfer leur suffira, pire des issues et des séjours."
+   },
+   {
+    "cible": "il la mentionne en dédain des hypocrites",
+    "note": "Sur la spécification des trois torts, la leçon suit Ibn ʿAṭiyya (عطية) : le péché mentionné pour sa généralité, l’agression pour sa grandeur, la désobéissance au Messager mentionnée en dédain des hypocrites dont le conciliabule portait là-dessus. L’ordre de se concerter dans la bonté et la piété vaut l’ensemble des gens jusqu’au Jour de la Résurrection."
+   },
+   {
+    "cible": "qu’il cherche refuge auprès d’Allah et s’en remette à Allah",
+    "note": "Ibn Kathīr (كثير) commente le verset 10 : le concert secret destiné à attrister les croyants ne provient que de la sollicitation du Diable, mais il ne peut leur nuire sans la permission d’Allah ; quiconque en ressent quelque chose, qu’il cherche refuge et s’en remette à Allah. L’exploitation d’Ibn al-ʿArabī (الْعَرَبِيّ) relie l’interdit à l’ikhlāṣ (الإخلاص) et à la naṣīḥa (النصيحة)."
+   }
+  ],
+  "points": [
+   "Portée générale préférée aux identifications restreintes.",
+   "Le salut déloyal mesuré au salut d’al-Naml.",
+   "Trois torts spécifiés : péché, agression, désobéissance au Messager.",
+   "Le Diable embellit, la nuisance n’advent sans permission d’Allah."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "tafassaḥū",
+    "ar": "تَفَسَّحُوا۟",
+    "fr": "faites place, écartez-vous"
+   },
+   {
+    "translit": "unchuzū",
+    "ar": "ٱنشُزُوا۟",
+    "fr": "levez-vous, mettez-vous debout"
+   },
+   {
+    "translit": "ikhlāṣ",
+    "ar": "الإخلاص",
+    "fr": "la sincérité, l’apparent semblable au secret"
+   },
+   {
+    "translit": "naṣīḥa",
+    "ar": "النصيحة",
+    "fr": "le conseil sincère"
+   },
+   {
+    "translit": "al-najwā",
+    "ar": "النجوى",
+    "fr": "la conversation secrète"
+   },
+   {
+    "translit": "darajāt",
+    "ar": "درجات",
+    "fr": "les degrés"
+   }
+  ],
+  "auteur": "IA-1, tour R882 (24/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h33-581": {
+  "resume": "Al-Mujādala (الْمُجَادَلَةُ) 11-13 : faire place dans les assemblées et se lever quand on le demande, Allah élèvant en degrés les croyants et les savants ; puis l’aumône préalable à la confidence avec le Messager, verset abrogé par la dispense qui suit, et l’ordre d’accomplir la prière et la zakāt (زَكَاة).",
+  "notes": [
+   {
+    "cible": "la presse des gens dans la séance du messager d’Allah",
+    "note": "Les causes de révélation sont rapportées : la presse des gens dans la séance du Messager et leur empressement à se tenir près de lui, ou les anciens des gens de Badr mis à leur place. La divergence sur la portée suit : la lecture au singulier restreint, la majorité, jumhūr (الجمهور), lit le pluriel des majālis et généralise, le singulier valant pour le genre."
+   },
+   {
+    "cible": "le singulier « majlis » vaut alors pour le genre",
+    "note": "La règle stylistique est posée : le singulier valant pour le genre, l’avis le plus juste généralise le verset à toutes les assemblées. L’élargissement ordonné est l’écartement sans se lever, appuyé par le hadith du Musnad d’Aḥmad (أَحْمَد), et la divergence sur son statut, taḥrīm (تحريم) ou karāha (كراهة), est restituée."
+   },
+   {
+    "cible": "multipliaient les entretiens confidentiels avec le Prophète",
+    "note": "La cause du verset 12 est rapportée d’Ibn ʿAbbās (عَبَّاس) : des jeunes gens multipliaient les confidences sans nécessité pour étaler leur rang, le Messager étant indulgent et ne repoussant personne ; on dit aussi les riches prenant le pas sur les pauvres. L’aumône préalable excite le désir des désireux, et l’incapable est excusé avec la récompense de l’intention."
+   },
+   {
+    "cible": "ce verset est abrogé (mansūkh منسوخ) par consensus",
+    "note": "Le verset 13 abroge le précédent : Allah leur rend licite la confidence sans aumône préalable. La question de l’application est consignée : personne ne l’appliqua, ou ʿAlī changea un dīnār (دينار) en dix dirhams et conversa dix fois en particulier ; la rukhṣa (الرخصة) demeure fondée pour l’incapable, et l’ordre de la prière et de la zakāt (زَكَاة) conclut."
+   }
+  ],
+  "points": [
+   "jumhūr (الجمهور) : la portée générale des majālis (المَجَالِس).",
+   "Élargissement sans se lever : hadith du Musnad d’Aḥmad (أَحْمَد).",
+   "Aumône préalable à la confidence : exciter le désir des désireux.",
+   "naskh (النسخ) par consensus : le verset 12 abrogé."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "nuchūz",
+    "ar": "النشوز",
+    "fr": "l’élévation ordonnée dans la séance"
+   },
+   {
+    "translit": "naskh",
+    "ar": "النسخ",
+    "fr": "l’abrogation"
+   },
+   {
+    "translit": "mansūkh",
+    "ar": "منسوخ",
+    "fr": "abrogé"
+   },
+   {
+    "translit": "rukhṣa",
+    "ar": "الرخصة",
+    "fr": "la dispense"
+   },
+   {
+    "translit": "karāha",
+    "ar": "كراهة",
+    "fr": "la réprobation"
+   },
+   {
+    "translit": "jumhūr",
+    "ar": "الجمهور",
+    "fr": "la majorité des savants"
+   },
+   {
+    "translit": "dīnār",
+    "ar": "دينار",
+    "fr": "la pièce d’or"
+   }
+  ],
+  "auteur": "IA-1, tour R882 (24/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h33-582": {
+  "resume": "Al-Mujādala (الْمُجَادَلَةُ) 14-19 : les hypocrites alliés des gens contre qui Allah S’est courroucé, ni des vôtres ni des leurs, jurant mensongèrement ; serments utilisés comme boucliers, biens et enfants inutiles au Jour de la résurrection, et le diable dominant le parti qui oublie le rappel d’Allah.",
+  "notes": [
+   {
+    "cible": "témoignaient extérieurement allégeance aux musulmans, et intérieurement aux non-musulmans",
+    "note": "Le verset 14 fut révélé au sujet d’un peuple d’hypocrites qui témoignaient extérieurement allégeance aux musulmans et intérieurement aux non-musulmans, les juifs. Leur état double est commenté par al-Nisāʾ (النساء) : oscillant entre les deux, sans être de ceux-ci ni de ceux-là, et les serments mensongers sortaient d’eux à maintes reprises."
+   },
+   {
+    "cible": "oscillant entre les deux, sans être de ceux-ci ni de ceux-là",
+    "note": "Le commentaire installe la citation coranique comme clef de lecture : les hypocrites n’appartiennent ni aux musulmans ni aux juifs auxquels ils se rattachent en secret. Le dur châtiment préparé est motivé par la mauvaiseté de leurs actes, et le châtiment avilissant sanctionne l’usage des serments comme bouclier."
+   },
+   {
+    "cible": "ils affichaient l’islam et cachaient en dedans la mécréance",
+    "note": "Le bouclier, junna, est expliqué par métaphore : ce dont on se couvre du danger redouté ; ici ils affichaient l’islam et cachaient en dedans la mécréance, par sauvegarde. La lecture īmānahum (إيمانهم) avec kasra de l’initiale est consignée, aux côtés des autres lectures grammaticales du corpus."
+   },
+   {
+    "cible": "quiconque vit sur une chose meurt sur elle et est ressuscité sur elle",
+    "note": "Le verset 18 dévoile le serment final des hypocrites, pensant s’appuyer sur quelque chose de solide : mais les vrais menteurs sont eux. La règle énoncée, quiconque vit sur une chose meurt sur elle et est ressuscité sur elle, éclaire le verset 19 : le diable les a dominés et leur a fait oublier le rappel d’Allah, ils forment son ḥizb (الحزب), parti des perdants."
+   }
+  ],
+  "points": [
+   "Allégeance extérieure aux musulmans, intérieure aux non-musulmans.",
+   "Al-Nisāʾ (النساء) : oscillant entre les deux, sans être de ceux-ci ni de ceux-là.",
+   "īmānahum (إيمانهم) avec kasra : lecture consignée.",
+   "Le ḥizb (الحزب) du diable : oubli du rappel d’Allah."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "īmānahum",
+    "ar": "إيمانهم",
+    "fr": "leurs serments, leur foi affichée"
+   },
+   {
+    "translit": "ḥizb",
+    "ar": "الحزب",
+    "fr": "le parti, les soldats et partisans"
+   },
+   {
+    "translit": "kataba",
+    "ar": "كَتَبَ",
+    "fr": "a décrété, a ordonné et prédestiné"
+   },
+   {
+    "translit": "bi-rūḥin",
+    "ar": "بِرُوحٍ",
+    "fr": "par un esprit venant de Lui"
+   },
+   {
+    "translit": "sīra",
+    "ar": "سِيرَة",
+    "fr": "les recueils de la vie prophétique"
+   },
+   {
+    "translit": "al-adhallīn",
+    "ar": "ٱلْأَذَلِّينَ",
+    "fr": "les plus humiliés"
+   }
+  ],
+  "auteur": "IA-1, tour R882 (24/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h33-583": {
+  "resume": "Al-Mujādala (الْمُجَادَلَةُ) 20-21 : les réfractaires parmi les plus humiliés, Allah ayant décrété Sa victoire et celle de Ses messagers ; aucun croyant n’aime celui qui s’oppose à Allah et à Son messager, fussent-ils ses pères ou ses fils : la foi inscrite dans les cœurs, un esprit venant de Lui, le parti d’Allah prospère.",
+  "notes": [
+   {
+    "cible": "Allah a décrété et prédestiné que la victoire appartient à Allah et à Son messager",
+    "note": "Le verset 20 pose le décret : les opposants, muḥāda (محادة), sont au nombre des plus humiliés, et Allah a décrété et prédestiné que la victoire Lui appartient ainsi qu’à Ses messagers. La kataba (كَتَبَ) du texte porte l’ordre et la prédestination à la fois, selon la glose des lemmes."
+   },
+   {
+    "cible": "tel est l’état du croyant véridique dans sa foi",
+    "note": "Le verset 21 établit le trait du croyant véridique : nulle affection pour l’opposant à Allah, fussent-ils ses pères, ses fils, ses frères ou son clan ; tel est l’état du croyant véridique dans sa foi. Le verset est dit révélé au sujet de Ḥāṭib (حاطب) ibn Abī (أَبِي) Baltaʿa (بلتعة), mais l’avis le plus juste lui donne une portée générale."
+   },
+   {
+    "cible": "dérivée de l’affection, qui suppose l’affection des deux côtés",
+    "note": "Une leçon de morphologie : yuwāddūna (يُوَآدُّونَ) est une forme réciproque, mufāʿala (مفاعلة), dérivée de l’affection qui suppose l’affection des deux côtés ; et ḥādda (حَآدَّ) signifie faire opposition et contredire. Al-Rāzī (الرازي) déplie ensuite les deux faces de la cohabitation impossible entre foi et affection des ennemis d’Allah."
+   },
+   {
+    "cible": "lorsqu’il écrivit aux polythéistes pour les informer des nouvelles du messager d’Allah",
+    "note": "Le dossier de Ḥāṭib (حاطب) ibn Abī (أَبِي) Baltaʿa (بلتعة) est consigné : l’écriture aux polythéistes pour les informer des nouvelles du Messager. La leçon prolonge par al-Rāzī (الرازي) : l’affection proscrite est l’envie de rivaliser en religion, tout le reste n’est pas proscrit ; et l’exploitation confronte al-Mumtaḥana (الْمُمْتَحَنَةُ), bienfaisance et équité envers les non-combattants."
+   }
+  ],
+  "points": [
+   "muḥāda (محادة) : l’opposition à Allah et à Son messager.",
+   "Ḥāṭib (حاطب) ibn Abī (أَبِي) Baltaʿa (بلتعة) : cause de révélation, portée générale préférée.",
+   "mufāʿala (مفاعلة) : la forme réciproque de l’affection.",
+   "bi-rūḥin (بِرُوحٍ) : bienveillance, guidée et réussite."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "muḥāda",
+    "ar": "محادة",
+    "fr": "l’opposition à Allah et à Son messager"
+   },
+   {
+    "translit": "mufāʿala",
+    "ar": "مفاعلة",
+    "fr": "la forme réciproque du verbe"
+   },
+   {
+    "translit": "ḥādda",
+    "ar": "حَآدَّ",
+    "fr": "faire opposition, contredire"
+   },
+   {
+    "translit": "yuwāddūna",
+    "ar": "يُوَآدُّونَ",
+    "fr": "ils aiment"
+   },
+   {
+    "translit": "bi-rūḥin",
+    "ar": "بِرُوحٍ",
+    "fr": "par un esprit venant de Lui"
+   },
+   {
+    "translit": "kataba",
+    "ar": "كَتَبَ",
+    "fr": "a décrété"
+   },
+   {
+    "translit": "al-adhallīn",
+    "ar": "ٱلْأَذَلِّينَ",
+    "fr": "les plus humiliés des créatures"
+   }
+  ],
+  "auteur": "IA-1, tour R882 (24/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h33-584": {
+  "resume": "Fihris al-aʿlām (الأَعْلَام) : les personnalités citées dans le livre, d’Ibn Juzayy à al-Qāḍī (الْقَاضِي) ʿIyāḍ (عياض). La page guide l’élève dans l’identification des exégètes et des imams mobilisés par les leçons, avec leurs œuvres, leurs écoles et leurs dates de mort consignées en hégire.",
+  "notes": [
+   {
+    "cible": "il a laissé de nombreux ouvrages dans les diverses disciplines du savoir",
+    "note": "La notice d’Ibn Juzayy ouvre l’index : Muḥammad (مُحَمَّدٌ) ibn Aḥmad (أَحْمَد) ibn ʿAbd (عبد) Allāh (اللَّه) al-Kalbī (الكلبي) al-Andalusī (الْأَنْدَلُسِيّ), auteur d’ouvrages en droit, hadith, soufisme et lectures coraniques, dont al-Qawānīn (القوانين) al-fiqhiyya et le Tashīl (التَّسْهِيل) li-ʿulūm al-tanzīl, mort en 741 H. C’est la clé de voûte du manuel entier."
+   },
+   {
+    "cible": "l’interprète de la communauté",
+    "note": "La notice d’Ibn ʿAbbās (عَبَّاس) rassemble les repères : le noble compagnon dit ḥibr (حبر) al-umma, l’interprète de la communauté, né à La Mecque, rapporteur d’environ 1660 hadiths dans les deux Ṣaḥīḥ (صحيح) et ailleurs, ayant perdu la vue dans ses dernières années et mort à Ṭāʾif (الطائف) en 68 H. Les élèves y retrouvent le commentateur cité dans presque chaque leçon."
+   },
+   {
+    "cible": "atteignit le rang de l’ijtihād",
+    "note": "La notice d’Abū (أَبُو) Bakr Ibn al-ʿArabī (الْعَرَبِيّ) signale le rang atteint : l’ijtihād (اجتهاد) dans les sciences religieuses, avec ses œuvres majeures, al-ʿAwāṣim (العواصم), ʿĀriḍat (عارضة) al-aḥwadhī (الأحوذي), Aḥkām (أحكام) al-Qurʾān (القرآن) et al-Qabas sur le Muwaṭṭaʾ (الْمُوَطَّأ). Né à Séville, judicature exercée, mort en 543 H."
+   },
+   {
+    "cible": "assuma la charge de la fatwā",
+    "note": "La notice d’al-Ālūsī (الآلُوسِي) consigne la charge assumée : la fatwā (الفتوى) à Bagdad en 1248 H, puis la destitution et le retour à la science, jusqu’à la mort en 1270 H, auteur du Rūḥ (رُوح) al-maʿānī. L’index réunit ainsi andalous, orientaux et contemporains : Qurṭubī (القرطبي), Ibn Kathīr (كثير), Ibn ʿĀshūr (عاشور), al-Zamakhcharī (الزمخشري), Fakhr al-Dīn (الدِّين) al-Rāzī (الرازي), Ibn ʿAjība (عجيبة), Ibn ʿAṭiyya (عطية), Abū (أَبُو) Ḥayyān (حيان), Ibn Abī (أَبِي) Ḥātim (حاتم), Ibn Jarīr (جرير) al-Ṭabarī (الطبري) et al-Qāḍī (الْقَاضِي) ʿIyāḍ (عياض)."
+   }
+  ],
+  "points": [
+   "Ibn Juzayy : l’auteur de base, mort en 741 H.",
+   "Ibn ʿAbbās (عَبَّاس) : ḥibr (حبر) al-umma, environ 1660 hadiths, mort en 68 H.",
+   "Abū (أَبُو) Bakr Ibn al-ʿArabī : ijtihād (اجتهاد) et judicature, mort en 543 H.",
+   "al-Ālūsī : fatwā (الفتوى) à Bagdad, puis la science, mort en 1270 H."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "Muwaṭṭaʾ",
+    "ar": "الْمُوَطَّأ",
+    "fr": "le Muwaṭṭaʾ de l’imam Mālik, La Voie aplanie"
+   },
+   {
+    "translit": "al-Kashshāf",
+    "ar": "الكشاف",
+    "fr": "l’exégèse d’al-Zamakhcharī, Le Découvreur"
+   },
+   {
+    "translit": "Mafātīḥ",
+    "ar": "مفاتيح",
+    "fr": "les Clefs du mystère, le Grand Tafsīr d’al-Rāzī"
+   },
+   {
+    "translit": "Rūḥ",
+    "ar": "رُوح",
+    "fr": "l’Esprit des sens d’al-Ālūsī"
+   },
+   {
+    "translit": "al-Jarḥ",
+    "ar": "الجرح",
+    "fr": "l’appréciation critique des rapporteurs"
+   },
+   {
+    "translit": "Maghreb",
+    "ar": "المغرب",
+    "fr": "l’Occident musulman"
+   }
+  ],
+  "auteur": "IA-1, tour R882 (24/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h33-585": {
+  "resume": "Fihris al-maṣādir (المصادر) : les sources et références du manuel. La page ouvre sur le muṣḥaf de l’école, riwāya (رِوَايَة) de Warsh d’après Nāfiʿ, puis énumère les exégèses mobilisées, les recueils de hadith et les outils, avec leurs éditeurs et leurs dates d’édition consignées.",
+  "notes": [
+   {
+    "cible": "selon la transmission (riwāya رِوَايَة) de Warsh",
+    "note": "La première source est le Coran noble selon la transmission (riwāya رِوَايَة) de Warsh (ورش) d’après Nāfiʿ (نافع), édition de la Fondation Muḥammad (مُحَمَّدٌ) VI pour l’impression du Noble Muṣḥaf (المصحف), troisième édition de 2012. Ce choix documente la lectio du corpus entier, base de toutes les notes de traduction savante."
+   },
+   {
+    "cible": "al-Aʿlām [Les personnalités éminentes]",
+    "note": "Parmi les outils, la page cite al-Aʿlām (الأَعْلَام) de Khayr al-Dīn (الدِّين) al-Ziriklī (الزركلي), dictionnaire biographique des personnalités éminentes, mort en 1396 H : c’est lui qui sert à l’établissement des notices d’auteurs. La liste des exégèses couvre tout l’éventail mobilisé par les leçons, du Jāmiʿ (الْجَامِع) de Qurṭubī au Madārik (مدارك) d’al-Nasafī."
+   },
+   {
+    "cible": "L’Excellent abrégé, en exégèse du Livre puissant",
+    "note": "Chaque source est donnée avec son établissement de texte et son éditeur : ainsi le al-Muḥarrar al-wajīz (المُحَرَّر الوَجِيز) d’Ibn ʿAṭiyya, l’Excellent abrégé en exégèse du Livre puissant, mort en 542 H, établi par ʿAbd (عبد) al-Salām (السَّلَام) ʿAbd (عبد) al-Shāfī (الشافي), Dār (دَار) al-Kutub al-ʿIlmiyya (العلمية). La méthode documentaire du livre se lit dans ces références complètes."
+   },
+   {
+    "cible": "al-Muwaṭṭaʾ (الْمُوَطَّأ) [La Voie aplanie]",
+    "note": "Les recueils de hadith accompagnent les exégèses : les deux Ṣaḥīḥ (صحيح) d’al-Bukhārī (الْبُخَارِيّ) et de Muslim (مسلم), les Sunan d’Abū Dāwūd, d’al-Tirmidhī (التِّرْمِذِيّ) et d’Ibn Mājah, le Musnad d’Aḥmad (أَحْمَد) et les Sunan al-Kubrā d’al-Bayhaqī (الْبَيْهَقِيّ). La liste se clôt sur le Muwaṭṭaʾ (الْمُوَطَّأ) de l’imam Mālik (مَالِك), annoté par Muḥammad Fuʾād ʿAbd (عبد) al-Bāqī (الْبَاقِي), et l’arsenal s’achève avec les Anwār (أنوار) d’al-Bayḍāwī et le Tashīl (التَّسْهِيل) d’Ibn Juzayy établi par le docteur al-Khālidī (الخالدي)."
+   }
+  ],
+  "points": [
+   "Le muṣḥaf de référence : Warsh (ورش) d’après Nāfiʿ (نافع).",
+   "al-Aʿlām (الأَعْلَام) d’al-Ziriklī (الزركلي) : l’outil des notices biographiques.",
+   "Ibn ʿAṭiyya (عطية) : al-Muḥarrar (المُحَرَّر) al-wajīz (الوَجِيز), l’Excellent abrégé.",
+   "Recueils de hadith : les deux Ṣaḥīḥ (صحيح), les Sunan, le Musnad d’Aḥmad (أَحْمَد)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "Nāfiʿ",
+    "ar": "نافع",
+    "fr": "le lecteur médinois, source de la riwāya de Warsh"
+   },
+   {
+    "translit": "Muṣḥaf",
+    "ar": "المصحف",
+    "fr": "le codex coranique imprimé"
+   },
+   {
+    "translit": "Dār",
+    "ar": "دَار",
+    "fr": "maison d’édition"
+   },
+   {
+    "translit": "Anwār",
+    "ar": "أنوار",
+    "fr": "les Lumières de la révélation d’al-Bayḍāwī"
+   },
+   {
+    "translit": "Madārik",
+    "ar": "مدارك",
+    "fr": "les Lieux de la révélation, tafsīr d’al-Nasafī"
+   },
+   {
+    "translit": "Mafātīḥ",
+    "ar": "مفاتيح",
+    "fr": "les Clefs du mystère d’al-Rāzī"
+   }
+  ],
+  "auteur": "IA-1, tour R882 (24/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ }
+}
