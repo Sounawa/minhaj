@@ -1,0 +1,162 @@
+{
+ "14780": {
+  "auteur": "IA-1, tour R879 (24/12/2026)",
+  "resume": "Cinq mois après l’arrivée à Médine, le Messager institue la muʾākhāt (المؤاخاة) entre Émigrants et Anṣār (الأنصار) pour écarter le dépaysement de l’exil : Saʿd (سعد) b. al-Rabīʿ (ربيع) offre la moitié de sa fortune à ʿAbd (عبد) al-Raḥmān (الرَّحْمَن) b. ʿAwf (عَوْفٍ). La fraternité devient la morale de la nouvelle société, ajustée après Badr par al-Anfāl (الْأَنْفَال) 75.",
+  "notes": [
+   {
+    "cible": "afin d’écarter d’eux le dépaysement de l’exil, de leur tenir compagnie dans la séparation d’avec la famille et la tribu",
+    "note": "Le texte d’al-Suhaylī (السهيلي) donne les raisons de l’institution : le dépaysement (waḥshat وحشة) de l’exil, la séparation d’avec les familles, l’appui mutuel. La fraternité naît d’un besoin concret et se déploie comme politique sociale : les Émigrants, arrivés sans biens, sont portés par des Anṣār (الأنصار) aisés, sans que naisse dépendance ni abus."
+   },
+   {
+    "cible": "Je suis le plus fortuné des Anṣār: je partage avec toi ma fortune.",
+    "note": "Le modèle d’al-Bukhārī (الْبُخَارِيّ) montre la générosité sans pédanterie : Saʿd (سعد) b. al-Rabīʿ (ربيع) propose la fortune, l’autre préfère indiquer le marché où gagner sa vie. Le second ḥadīth (حَدِيث) sur les palmiers fixe la limite : le don ne transforme pas le propriétaire en dépendant ; l’entretien contre une part de récolte, tel est le métayage (muzāraʿa الْمُزَارِعِ)."
+   },
+   {
+    "cible": "ils n’en abusèrent pas et n’en prirent que ce qui suffisait à couvrir leurs besoins",
+    "note": "La dignité des Émigrants complète le tableau : ils n’abusent pas du don, prennent le nécessaire et reprennent le travail libre et honorable, comme le souligne al-Ghazālī (الغزالي) dans l’exploitation. La fraternisation est ainsi un contrat à deux versants : générosité d’un côté, application et refus de l’assistanat de l’autre."
+   }
+  ],
+  "points": [
+   "Sagesse politique : la fraternité désarme le dépaysement et soude la cité naissante.",
+   "ʿAbd (عبد) al-Raḥmān (الرَّحْمَن) b. ʿAwf (عَوْفٍ) et Saʿd (سعد) b. al-Rabīʿ (ربيع) : moitié de fortune offerte, marché indiqué.",
+   "Palmiers : entretien contre part de récolte ; Ṣaḥīḥ (صحيح) al-Bukhārī (الْبُخَارِيّ) 2200 ; le don n’abolit pas la propriété.",
+   "Après Badr, al-Anfāl (الْأَنْفَال) 75 rend aux proches parents la priorité en héritage."
+  ],
+  "vocabulaire": [
+   {"translit": "muʾākhāt", "ar": "المؤاخاة", "fr": "fraternisation instituée"},
+   {"translit": "waḥshat", "ar": "وحشة", "fr": "dépaysement de l’exil"},
+   {"translit": "īthār", "ar": "إِيثَارِ", "fr": "préférence donnée à autrui"},
+   {"translit": "muzāraʿa", "ar": "الْمُزَارِعِ", "fr": "métayage"},
+   {"translit": "al-Raḥīq", "ar": "الرحيق", "fr": "le Nectar scellé (ouvrage d’al-Mubārakfūrī)"}
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "14781": {
+  "auteur": "IA-1, tour R879 (24/12/2026)",
+  "resume": "Le document médinois organise la vie commune entre Émigrants, Anṣār (الأنصار) et Juifs de Qaynuqāʿ (قينقاع), Qurayẓa (قريظة) et al-Naḍīr (النضير) : sécurité, prix du sang, liberté de croyance, défense commune et arbitrage confié à Dieu et à Son Messager. La Charte fonde une citoyenneté à droits et devoirs.",
+  "notes": [
+   {
+    "cible": "ils forment une communauté unique à l’exclusion des autres gens",
+    "note": "L’ouverture du texte pose le principe : une communauté unique rassemblant croyants, musulmans de Quraysh (قريش) et de Yathrib (يثرب) et quiconque les suit. La Charte ne dissout pas les appartenances ; elle les encadre par un engagement commun de sécurité, de défense et de justice, signé en la première année de l’Hégire après la fraternisation."
+   },
+   {
+    "cible": "aux Juifs leur religion, aux musulmans leur religion",
+    "note": "La formule consacre la liberté de croyance : chaque communauté garde son culte, ses clients (mawālī الموالي) et son droit interne, l’exclusion ne frappant que l’oppresseur. Le manuel y joint la sauvegarde une de tous les musulmans, exprimée par le ḥadīth (حَدِيث) de Bukhārī, et la justice dont la source reste le Livre de Dieu et la Sunna (سُنَّة)."
+   },
+   {
+    "cible": "la sauvegarde du musulman, quel qu’il soit, est respectée et sa protection inviolable",
+    "note": "La valeur d’égalité découle de cette règle : le moindre des musulmans engage la sauvegarde (dhimma ذمة) de tous, et la femme n’y diffère en rien de l’homme. L’allégeance (walāʾ ولا) quitte la tribu pour Dieu et Son Messager ; le lien de la religion l’emporte sur le sang, sans abolir la priorité familiale redite en héritage."
+   }
+  ],
+  "points": [
+   "Trois composantes : Émigrants, Anṣār (الأنصار) des Aws et des Khazraj (الْخَزْرَجِ), Juifs des trois clans.",
+   "Contenus : sécurité pour tous, prix du sang partagé, défense commune, indépendance financière, soutien de l’opprimé.",
+   "« La sauvegarde des musulmans est une » : égalité et dhimma (ذمة) inviolables.",
+   "La citoyenneté exige acceptation de la différence, respect des lois et accomplissement des devoirs."
+  ],
+  "vocabulaire": [
+   {"translit": "dhimma", "ar": "ذمة", "fr": "sauvegarde et protection garanties"},
+   {"translit": "mawālī", "ar": "الموالي", "fr": "clients, alliés rattachés"},
+   {"translit": "maqāṣid", "ar": "مقاصد", "fr": "finalités de la Loi"},
+   {"translit": "Qaynuqāʿ", "ar": "قينقاع", "fr": "clan juif médinois allié"},
+   {"translit": "Qurayẓa", "ar": "قريظة", "fr": "clan juif du voisinage de Médine"}
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "14782": {
+  "auteur": "IA-1, tour R879 (24/12/2026)",
+  "resume": "Les activités rapprochent les textes d’Ibn Sayyid al-Nās et d’al-Ghazālī (الغزالي) sur la fraternité : héritage entre frères de pacte abrogé à Badr par al-Anfāl (الْأَنْفَال) 75, tirage au sort des logements, dissolution des solidarités claniques. Un troisième texte d’al-Sibāʿī (السباعي) élargit à la justice sociale et aux non-musulmans.",
+  "notes": [
+   {
+    "cible": "Ils héritaient ainsi entre eux, à l’exclusion des parents de sang",
+    "note": "La fraternité allait jusqu’à l’héritage : les liens de pacte primaient, à Médine, ceux du sang entre Émigrants. Le verset d’al-Anfāl (الْأَنْفَال) 75, descendu au moment de Badr, rétablit la priorité des parents en matière d’héritage sans abolir la fraternité de foi : l’activité apprend à dater une règle et à distinguer son objet."
+   },
+   {
+    "cible": "aucun Émigrant ne descendit chez un Anṣārī",
+    "note": "Al-Ghazālī (الغزالي) décrit la mise en œuvre : tirage au sort des maisons, préférence donnée à autrui (īthār إِيثَارِ), et estime réciproque qui garde le don pur de tout abus. La ferveur clanique se dissout ; nul avantage de lignage, de couleur ou de patrie ne subsiste devant la noblesse de caractère et la piété."
+   },
+   {
+    "cible": "L’islam ne nuit pas aux non-musulmans dans la patrie islamique, ne persécute pas leurs croyances et ne rogne pas leurs droits.",
+    "note": "Al-Sibāʿī (السباعي) tire du document médinois les principes de l’État naissant : justice sociale, paix tant que l’autre demeure en paix, coopération dans la piété et protection de la société contre les malfaiteurs. L’activité classe ensuite droits et devoirs de citoyenneté en un tableau, à partir des leçons 4 à 6 du manuel."
+   }
+  ],
+  "points": [
+   "Badr abroge l’héritage entre frères de pacte ; la fraternité de foi demeure, al-Anfāl (الْأَنْفَال) 75.",
+   "Tirage au sort et īthār (إِيثَارِ) : le don pur sans abus ni assistanat.",
+   "Paix par défaut avec les non-musulmans : justice sociale fondée sur le document médinois."
+  ],
+  "vocabulaire": [
+   {"translit": "ḥamiyya", "ar": "الْحَمِيَّةَ", "fr": "ferveur, ici ferveur clanique"},
+   {"translit": "ʿUyūn", "ar": "عيون", "fr": "les Sources (titre d’Ibn Sayyid al-Nās)"},
+   {"translit": "al-athar", "ar": "أثر", "fr": "la tradition rapportée"},
+   {"translit": "durūs", "ar": "الدُّرُوس", "fr": "leçons tirées de la Sīra"},
+   {"translit": "ʿibar", "ar": "عبر", "fr": "leçons et avertissements"}
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "14785": {
+  "auteur": "IA-1, tour R879 (24/12/2026)",
+  "resume": "Les Anṣār (الأنصار) saisissent la bride de la monture ; la chamelle s’agenouille aux côtés des Banū (بَنُو) al-Najjār (النجار), et Abū (أَبُو) Ayyūb (أيوب) al-Anṣārī (الْأَنْصَارِيّ) héberge le Messager sept mois durant. La leçon tire du geste l’étage cédé, l’éloge coranique des Anṣār et l’amour du Prophète comme signe de foi.",
+  "notes": [
+   {
+    "cible": "Laissez-la libre, car elle a reçu ordre.",
+    "note": "La chamelle guidée donne le premier enseignement : le lieu de séjour est choisi par révélation, non par négociation. « L’homme est avec sa selle », dit le Prophète à celui qui devance tous les autres : Abū Ayyūb (أيوب) obtient l’honneur, et le manuel y lit la règle du mérite précédé par l’initiative loyale."
+   },
+   {
+    "cible": "je crains d’avoir lésé ma personne en demeurant au-dessus de la tête du Prophète",
+    "note": "La nuit sans sommeil d’Abū (أَبُو) Ayyūb (أيوب) illustre la vénération vécue : ne pas marcher au-dessus de la tête du Prophète, jusqu’à l’échange des étages consenti après supplication. Le Coran y descendait, note le texte : la maison devient le premier foyer de la révélation médinoise avant la mosquée et les demeures attenantes."
+   },
+   {
+    "cible": "qui aiment ceux qui émigrent vers eux, et ne ressentent dans leurs cœurs aucune envie",
+    "note": "Le verset d’al-Ḥashr (الحشر) 9 décrit les Anṣār (الأنصار) préférant les Émigrants malgré la pénurie ; la coquille du manuel au verset de l’éloge est signalée : c’est al-Tawba (التوبة) 100 qui les agrée. Aimer les Anṣār (الأنصار), ajoute le ḥadīth (حَدِيث), est signe de foi : la leçon transforme l’histoire en éducation de l’affection."
+   }
+  ],
+  "points": [
+   "« L’homme est avec sa selle » : l’hospitalité d’Abū Ayyūb (أيوب) précédée par l’initiative.",
+   "Étage cédé : vénération sans superstition, jusqu’à l’aménagement consenti.",
+   "Éloges coraniques : al-Tawba (التوبة) 100 (le manuel imprime 101, coquille signalée) et al-Ḥashr (الحشر) 9.",
+   "Exploitation d’al-Ghazālī (الغزالي) : la compagnie prophétique purifie les âmes comme la lampe allumée éclaire."
+  ],
+  "vocabulaire": [
+   {"translit": "raḥl", "ar": "رحل", "fr": "la selle posée sur le dos de la chamelle"},
+   {"translit": "khiṭām", "ar": "خطام", "fr": "le licol de la monture"},
+   {"translit": "Dalāʾil", "ar": "دلائل", "fr": "les Preuves de la prophétie (al-Bayhaqī)"},
+   {"translit": "al-Shifāʾ", "ar": "الشَّفَاء", "fr": "l’ouvrage du juge ʿIyāḍ sur les droits du Muṣṭafā"},
+   {"translit": "ʿIyāḍ", "ar": "عياض", "fr": "le juge auteur d’al-Shifāʾ"}
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "14786": {
+  "auteur": "IA-1, tour R879 (24/12/2026)",
+  "resume": "La permission défensive descendue, la caravane d’Abū (أَبُو) Sufyān (سُفْيَان) déclenche la rencontre de Badr (البدر) : trois cent quatorze musulmans face à mille associateurs, le dix-sept ramaḍān (رمضان) an 2. Consultation, avis d’al-Ḥubāb (الحباب) sur l’eau et invocation en la hutte (ʿarīsh العريش) précèdent la victoire.",
+  "notes": [
+   {
+    "cible": "afin de récupérer les biens des musulmans que Quraysh avait confisqués aux Émigrants",
+    "note": "La sortie vise la caravane, non la guerre d’agression : couper la route et reprendre les biens confisqués aux Émigrants. Abū Sufyān (سُفْيَان) sauve sa caravane ; Quraysh (قريش), blessée dans son prestige, choisit l’affrontement sur l’instigation d’Abū Jahl (أبو جهل). Le manuel installe ainsi le cadre défensif du jihād (الجهاد) légiféré après l’Hégire."
+   },
+   {
+    "cible": "nous ne te dirons pas ce que dirent les enfants d’Israël à Moïse",
+    "note": "La consultation progresse par étapes : Abū (أَبُو) Bakr et ʿUmar (عمر) parlent, al-Miqdād (المقداد) parle au nom des Émigrants, et Saʿd (سعد) b. Muʿādh (معاذ) engage les Anṣār (الأنصار) au-delà du pacte d’al-ʿAqaba (العقبة) : traverser la mer si le Messager le veut. Le manuel y lit l’union de la parole comme facteur de victoire."
+   },
+   {
+    "cible": "que nous enfouisions, c’est-à-dire comblions, les puits (qulub) qui sont derrière",
+    "note": "Al-Ḥubāb (الحباب) b. al-Mundhir (المنذر) interroge la nature du campement et propose la maîtrise de l’eau : occuper le point d’eau proche, combler les autres, bâtir un bassin. La réponse « tu as donné un avis avisé » consacre la consultation ; la hutte (ʿarīsh العريش) voit ensuite l’invocation prolongée avant une bataille qui ne dura qu’une heure."
+   }
+  ],
+  "points": [
+   "Jihād (الجهاد) défensif : al-Ḥajj (حَجٌّ) 39-40 (le manuel imprime 37-38, coquille signalée).",
+   "Consultation : al-Miqdād (المقداد) pour les Émigrants, Saʿd (سعد) b. Muʿādh (معاذ) pour les Anṣār (الأنصار).",
+   "Stratégie de l’eau d’al-Ḥubāb (الحباب) : l’avis accepté sans réticence.",
+   "Exploitation (al-Mumtaḥana الْمُمْتَحَنَةُ 8-9) : bienfaisance et équité envers les non-combattants pacifiques."
+  ],
+  "vocabulaire": [
+   {"translit": "al-Miqdād", "ar": "المقداد", "fr": "premier Émigrant à s’engager verbalement"},
+   {"translit": "al-Ḥubāb", "ar": "الحباب", "fr": "l’homme d’avis du campement"},
+   {"translit": "ʿarīsh", "ar": "العريش", "fr": "la hutte d’invocation"},
+   {"translit": "ramaḍān", "ar": "رمضان", "fr": "le mois de la victoire de Badr"},
+   {"translit": "al-Mumtaḥana", "ar": "الْمُمْتَحَنَةُ", "fr": "sourate du traitement des pacifiques"}
+  ],
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ }
+}
+
