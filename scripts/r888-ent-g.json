@@ -1,0 +1,358 @@
+{
+ "pdf-hadtan2-25": {
+  "resume": "Trois contrats voisins composent cette leçon du fiqh de la vente : la société, la tawliya et l’iqāla (الإقالة). Le cours pose leurs définitions, licite leur conclusion sur les denrées en numéraire sans profit, perte ni différé, puis traite la garantie entre associés. Sources : le matn du Muwaṭṭaʾ (مُوَطَّأ) de Mālik (مَالِك), les définitions d’Ibn ʿArafa (عرفة), l’al-Muntaqā (الْمُنْتَقَى) d’al-Bāǧī (الباجي).",
+  "notes": [
+   {
+    "cible": "« il n’y a point de mal à la société, à la tawliya et à l’iqāla sur les denrées et autres, lorsque cela est une prise de possession en numéraire, sans profit ni perte ni différé; si profit, perte ou différé d’un des deux y entre, il interdit la part et la société et la tawliya, et non l’iqāla» [Muwaṭṭaʾ (مُوَطَّأ) n° 2088]",
+    "note": "Règle-mère du chapitre : la société, la tawliya et l’iqāla (الإقالة) demeurent licites sur les denrées et autres tant que l’opération se dénoue en numéraire, sans accroissement du prix, sans diminution ni différé. Que l’un de ces trois éléments entre, et l’association comme la tawliya retournent à la vente interdite avant réception pleine ; seule l’iqāla échappe alors à l’interdit, nuance à relever en classe. Le cours s’ouvre ainsi sur le matn du Muwaṭṭaʾ (مُوَطَّأ) lui-même : Mālik (مَالِك) y code la doctrine, sous le n° 2088."
+   },
+   {
+    "cible": "« rendre acquéreur, de ce qu’il a acheté, un autre que le vendeur, pour son prix», la mise en acquéreur y suppose son choix, sans contrainte; c’est une concession sur la nourriture avant mesure, à condition que le prix soit un corps",
+    "note": "La définition de la tawliya par Ibn ʿArafa (عرفة), que Dieu lui fasse miséricorde, sert d’outil d’analyse : rendre acquéreur, de ce qu’il a acheté, un autre que le vendeur, pour son prix. Le commentateur ar-Raṣṣāʿ (الرَّصَّاع) déplie chaque borne dans son Šarḥ (الشرح) des ḥudūd (حدود) : le choix suppose la liberté, sans contrainte ; la concession ne vaut que sur la nourriture avant mesure ; le prix doit rester un corps. Le manuel apprend à borner les concepts avant d’en déduire les cas pratiques."
+   },
+   {
+    "cible": "« le bailleur prend de celui qui l’a associé le prix, et celui qui l’a associé réclame la vente par laquelle il lui vendit la marchandise pour tout le bien, sauf à ce que le bailleur stipule sur celui qui l’a associé, en présence de la vente et au moment du contrat avec le premier vendeur, avant le dénouement : que ta garantie est sur celui duquel j’ai acheté»",
+    "note": "La garantie règle le cas délicat de l’association conclue sur une marchandise déjà achetée : si le bailleur a stipulé, au moment du contrat primitif, que la garantie resterait sur le premier vendeur, il est déchargé ; sans stipulation, il répond devant celui qu’il a associé. Aṣbaġ (أصبغ) concorde avec l’émir Mālik (مَالِك), et ʿĪsā (عِيسَى) transmet d’al-Qāsim (الْقَاسِم) la doctrine : la garantie, présente à la vente, est toujours sur le premier vendeur. Le n° 2091 du Muwaṭṭaʾ (مُوَطَّأ) fournit au chapitre sa matière."
+   },
+   {
+    "cible": "La jonction de la vente et de la location licite chez Mālik et ses compagnons, deux contrats fondés sur l’obligation, ils ne s’excluent pas. Interdit chez aš-Šāfiʿī (الشافعي) et les Kūfiens, le prix chez eux est inconnu : on ne sait son montant par rapport au prix de la location au moment du contrat; et la location est vente d’usus.",
+    "note": "Dernier cas de l’analyse : demander à être associé à la moitié d’une marchandise déjà due, à charge de la vendre tout entière. Mālik (مَالِك) y reconnaît une vente neuve : la moitié est aliénée à condition de vendre l’autre. La jonction de la vente et de la location passe chez lui et ses compagnons, deux contrats d’obligation qui ne s’excluent pas ; aš-Šāfiʿī (الشافعي) et les juristes de Kūfa (الكوفة) la refusent, le prix leur paraissant inconnu au contrat. La doctrine de Mālik sert de fil conducteur."
+   }
+  ],
+  "points": [
+   "La leçon enracine trois contrats de magnanimité dans le matn du Muwaṭṭaʾ (مُوَطَّأ) : société, tawliya et iqāla (الإقالة) demeurent licites tant que le dénouement reste en numéraire, sans profit, perte ni différé.",
+   "Les définitions d’Ibn ʿArafa (عرفة), dépliées par ar-Raṣṣāʿ (الرَّصَّاع) dans son Šarḥ (الشرح) des ḥudūd (حدود), bornent chaque concept : choix sans contrainte, même prix, prix demeuré un corps.",
+   "La garantie entre associés se règle par la stipulation : conclue en présence de la vente primitive, elle maintient la charge sur le premier vendeur, comme l’attestent Aṣbaġ (أصبغ) et la transmission d’al-Qāsim (الْقَاسِم).",
+   "L’istiṯmār (الاستثمار) consulte l’al-Muṣannaf (المصنف) de Mālik (مَالِك) sur l’option non stipulée dans la société d’étoffes, et renvoie aux commentaires d’az-Zarqānī (الزَّرْقَانِيّ) et d’al-Bāǧī (الباجي) sur le Muwaṭṭaʾ (مُوَطَّأ)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "l’iqāla",
+    "ar": "الإقالة",
+    "fr": "la résiliation de la vente par accord des deux parties"
+   },
+   {
+    "translit": "l’iqlāl",
+    "ar": "الإقلال",
+    "fr": "le dénouement de l’achat au prix même"
+   },
+   {
+    "translit": "tamhīd",
+    "ar": "تَمْهِيد",
+    "fr": "l’introduction pédagogique de la leçon"
+   },
+   {
+    "translit": "ḥadīṯ",
+    "ar": "حَدِيث",
+    "fr": "le propos prophétique rapporté"
+   },
+   {
+    "translit": "Muwaṭṭaʾ",
+    "ar": "مُوَطَّأ",
+    "fr": "le recueil de Mālik, matn de l’année"
+   },
+   {
+    "translit": "ʿArafa",
+    "ar": "عرفة",
+    "fr": "le juriste auteur des définitions du cours"
+   },
+   {
+    "translit": "al-Muntaqā",
+    "ar": "الْمُنْتَقَى",
+    "fr": "la sélection du Muwaṭṭaʾ par al-Bāǧī"
+   },
+   {
+    "translit": "al-Muṣannaf",
+    "ar": "المصنف",
+    "fr": "le recueil classé cité en approfondissement"
+   },
+   {
+    "translit": "aš-Šāfiʿī",
+    "ar": "الشافعي",
+    "fr": "l’imam fondateur de l’école chāfiʿite"
+   },
+   {
+    "translit": "bi-š-šark",
+    "ar": "بالشرك",
+    "fr": "par l’association d’un autre à l’achat"
+   },
+   {
+    "translit": "al-waḍīʿa",
+    "ar": "وَضِيعَةٌ",
+    "fr": "la diminution du prix primitif"
+   },
+   {
+    "translit": "al-ʿahda",
+    "ar": "عهد",
+    "fr": "l’engagement de garantie de l’acheteur"
+   }
+  ]
+ },
+ "pdf-hadtan2-26": {
+  "resume": "Le cours traite la faillite du débiteur acheteur : quand le vendeur retrouve sa marchandise intacte chez le failli, il en est le plus digne. La leçon distingue faillite et mort, expose l’avis de Mālik (مَالِك) et du ǧumhūr (الجمهور) contre les juristes de Kūfa (الكوفة), et tire du ḥadīth (حَدِيث) n° 2092 du Muwaṭṭaʾ (مُوَطَّأ) une défense de la Sunna (سُنَّة) contre les rejets abusifs.",
+  "notes": [
+   {
+    "cible": "« tout homme qui fait faillite et que l’homme retrouve, son bien à son corps, il en est le plus digne hors les autres» [Muwaṭṭaʾ (مُوَطَّأ) n° 2092]",
+    "note": "Le ḥadīth (حَدِيث) fondateur du chapitre, n° 2092 du Muwaṭṭaʾ (مُوَطَّأ), remonte de Mālik (مَالِك) à Ibn Šihāb (شهاب), puis à Abū (أَبُو) Bakr b. ʿAbd (عبد) ar-Raḥmān (الرَّحْمَٰنُ), rapporteur médinois. Sa règle est simple : le créancier qui retrouve chez le failli son bien intact en est le plus digne. Le cours fait immédiatement suivre la traduction des rapporteurs, méthode constante du manuel : identifier la chaîne avant d’exploiter le contenu légal du texte."
+   },
+   {
+    "cible": "l’imam, un des sept juristes de la noble Médine, le correct est que son nom est sa kunya, des notables de Qurayš (قريش), on dit de lui : le moine de Qurayš pour la multitude de ses prières; il était aveugle",
+    "note": "La notice du rapporteur instruit la science des hommes : Abū (أَبُو) Bakr b. ʿAbd (عبد) ar-Raḥmān (الرَّحْمَٰنُ), un des sept juristes de Médine, portait sa kunya comme nom propre, appartenait aux notables de Qurayš (قريش), fut surnommé le moine de Qurayš pour la multitude de ses prières, et mourut aveugle en l’an 44 ou 45 de l’Hégire. De telles notices apprennent à l’élève la prudence critique : connaître la chaîne, c’est déjà peser la force du ḥadīth (حَدِيث)."
+   },
+   {
+    "cible": "Cette Sunna est un principe entier; il n’y a nul moyen de la rejeter vers d’autres, les principes ne se mesurent pas, seules les branches se mesurent sur les principes.",
+    "note": "La défense de la Sunna (سُنَّة) vaut leçon de méthode : si l’on pouvait rejeter une tradition célèbre par conjecture, tous les rejets deviendraient licites et ne demeurerait de Sunna que le peu sur quoi l’unanimité s’est faite ; or cette tradition est un principe entier, et les principes ne se mesurent pas, seules les branches se mesurent sur eux. Ibn ʿAbd (عبد) al-Barr refoule ainsi le rejet des juristes de Kūfa (الكوفة), dont les voies faibles de Ḫallād (خلاد) et d’an-Naḫʿī (النخعي) ne font pas preuve."
+   },
+   {
+    "cible": "si le débiteur achète une bête qui met bas chez lui puis que le débiteur fasse faillite, la bête et son petit reviennent au vendeur, tant que les créanciers ne désirent pas cela; s’ils désirent cela, ils lui paient son droit et retiennent cela, cela tant que le petit ne se vende pas ou autre.",
+    "note": "La bête qui met bas chez l’acheteur failli montre la souplesse du droit : la bête et son petit reviennent au vendeur tant que les créanciers n’en veulent pas ; s’ils le désirent, ils paient son droit et retiennent le tout. Mālik (مَالِك) précise, n° 2093 à 2095 : si le petit s’est vendu, le vendeur prend la mère pour tout le prix ou se partage avec les créanciers ; si le prix a baissé, l’option lui revient de prendre sa marchandise ou d’être créancier parmi les créanciers."
+   }
+  ],
+  "points": [
+   "Le ḥadīth (حَدِيث) du corps intact donne au créancier vendeur la priorité sur les autres créanciers du vivant du failli, tandis que la mort éteint la dette et ramène le vendeur au rang de créancier ordinaire.",
+   "La tarǧama (ترجمة) d’Abū (أَبُو) Bakr b. ʿAbd (عبد) ar-Raḥmān (الرَّحْمَٰنُ), juriste médinois aveugle surnommé le moine de Qurayš (قريش), mort en l’an 44 ou 45 de l’Hégire, fait pratiquer la notice des rapporteurs.",
+   "La divergence s’instruit en procès : rejeter une Sunna (سُنَّة) célèbre ouvrirait la porte à tous les rejets ; les principes ne se mesurent pas, seules les branches se mesurent sur les principes, répond d’Ibn ʿAbd (عبد) al-Barr aux juristes de Kūfa (الكوفة).",
+   "Les dispositions du failli s’ordonnent par cas : accroissement du prix partagé entre vendeur et créanciers, vente avec hausse laissant l’option aux créanciers, vente avec baisse laissant l’option au vendeur, bête qui met bas."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ayyimā",
+    "ar": "أَيُّمَا",
+    "fr": "le composé conditionnel expliqué en cours"
+   },
+   {
+    "translit": "ḥadīṯ",
+    "ar": "حَدِيث",
+    "fr": "le propos prophétique rapporté"
+   },
+   {
+    "translit": "danānīr",
+    "ar": "دنانير",
+    "fr": "les pièces d’or possédées par le failli"
+   },
+   {
+    "translit": "al-Muʿtamir",
+    "ar": "مُعْتَمِرٍ",
+    "fr": "le rapporteur d’état inconnu, non citable"
+   },
+   {
+    "translit": "Sunna",
+    "ar": "سُنَّة",
+    "fr": "la tradition célèbre défendue en leçon"
+   },
+   {
+    "translit": "ṣaḥīḥ",
+    "ar": "صحيح",
+    "fr": "le texte établi par la lecture des savants"
+   },
+   {
+    "translit": "ǧumhūr",
+    "ar": "الجمهور",
+    "fr": "la majorité des juristes"
+   },
+   {
+    "translit": "Qatāda",
+    "ar": "قتادة",
+    "fr": "le transmetteur basrien des voies anciennes"
+   },
+   {
+    "translit": "Ḫallād",
+    "ar": "خلاد",
+    "fr": "le rapporteur faible, aux voies non probantes"
+   },
+   {
+    "translit": "an-Naḫʿī",
+    "ar": "النخعي",
+    "fr": "le traditionniste au dire non probant"
+   },
+   {
+    "translit": "Madanī",
+    "ar": "المدني",
+    "fr": "le rapporteur de la noble Médine"
+   },
+   {
+    "translit": "Qurayš",
+    "ar": "قريش",
+    "fr": "la tribu à laquelle appartient le rapporteur"
+   }
+  ]
+ },
+ "pdf-hadtan2-27": {
+  "resume": "La leçon pose les règles du salam, l’avance sur denrées : licite pour la nécessité de l’emprunteur, souhaitable pour le donateur, elle interdit de stipuler un accroissement, qui bascule dans le ribā (الربا). Le ḥadīth (حَدِيث) d’Abū (أَبُو) Rāfiʿ (رَافِعٍ) sur le bel acquittement du salam passé avec Abū (أَبُو) Bakr fonde l’éthique du paiement ; ʿUmar (عمر) réprouve le transport stipulé vers un autre pays.",
+  "notes": [
+   {
+    "cible": "« acquitte-le (aġṭihi أَغْطِهِ) (أَغْطِهِ); la meilleure qualité des hommes est le meilleur acquittement»",
+    "note": "Le salam du Prophète lui-même fonde l’éthique du chapitre : il avait pris en avance des chameaux auprès d’Abū (أَبُو) Bakr, et Abū Rāfiʿ (رَافِعٍ), son mawlā (مَوْلَى), acquitta le prêt d’un chamelon de haute qualité. L’ordre prophétique aġṭihi (أَغْطِهِ) porte la règle : la meilleure qualité des hommes est le meilleur acquittement. La lecture longue citée en marge précise qu’une part de l’aumône fut remise à l’homme ; acquitter de mieux que le dû devient ainsi vertu et générosité sociale."
+   },
+   {
+    "cible": "que Ḥammād (حماد) b. aṭ-Ṭāwī a dit au sujet d’un homme [qui fit un salam] à un homme pour de la nourriture à condition qu’il la [porte] dans un autre pays, ʿUmar (عمر) b. al-Ḫaṭṭāb (الخطاب) réprouva cela et dit : le port (al-ḥaml حمل) (الحمل)? c’est-à-dire ses fardeaux»",
+    "note": "Le second texte montre la place des paroles des Compagnons : Ḥammād (حماد) transmet la réprouvation d’ʿUmar (عمر) b. al-Ḫaṭṭāb (الخطاب) contre le salam de nourriture à condition de la porter dans un autre pays. Le port stipulé, al-ḥaml (حمل), alourdit la dette et expose la marchandise aux aléas des routes ; ʿUmar (عمر) y voit un risque, non un service. Le cours apprend à peser chaque condition avant de la déclarer licite."
+   },
+   {
+    "cible": "Aslam, ou Ibrāhīm (إِبْرَاهِيمُ), ou Ṯābit (ثابت), ou Hurmuz, ou Sinnān (سنان), ou Ṣāliḥ (صَالِح), ou Yasār, ou ʿAbd (عبد) ar-Raḥmān (الرَّحْمَٰنُ), ou Yazīd (يَزِيد), ou Qazmān قزمان : dix opinions",
+    "note": "La notice d’Abū (أَبُو) Rāfiʿ (رَافِعٍ) modèle l’exercice attendu : dix opinions courent sur son nom, Ibrāhīm (إِبْرَاهِيمُ), Ṯābit (ثابت), Sinnān (سنان), Ṣāliḥ (صَالِح), Yazīd (يَزِيد) ou Qazmān (قزمان) ; Ibn ʿAbd (عبد) al-Barr retient Aslam le Copte, islamisé avant Badr (البدر), présent à Uḥūd (الأحود), mort au début du califat de ʿAlī (عَلِيّ). Le manuel forme ainsi l’œil critique : la multiplicité des noms n’empêche pas d’identifier le rapporteur fiable du ḥadīth (حَدِيث)."
+   },
+   {
+    "cible": "« il n’y a point de mal que celui qui a pris en salam quelque chose d’or [ou d’]argent, ou de nourriture, ou d’animal, reçoive de celui qui le lui avait pris quelque chose de plus éminent que ce qu’il lui avait pris, sauf si cela était stipulé par l’un des deux, ou [relevait d’un] usage»",
+    "note": "La règle finale borne le licite : acquitter par meilleur que le prêt se tient si l’usage courant le porte, si aucun pacte ne l’a ravi, et si aucune corruption ne s’y dresse par ailleurs. Mālik (مَالِك) l’énonce pour l’or, l’argent, la nourriture et l’animal, sauf stipulation de l’un des deux. Le ḥadīth (حَدِيث) d’Ibn Masʿūd (مَسْعُود) fixe la limite opposée : stipuler le supplément, fût-ce une poignée de fourrage, est du ribā (الربا) ; sans stipulation, il devient faveur et récompense."
+   }
+  ],
+  "points": [
+   "Le jugement du salam varie selon les parties : licite à l’emprunteur, al-mustaslif (المُسْتسلِف), pour la nécessité, souhaitable du côté du donateur comme aide au bien ; la dette d’ʿUmar (عمر) s’explique par le besoin, jamais par le goût.",
+   "Le bel acquittement dépasse le prêt reçu : un chamelon de haute qualité pour les chameaux de l’aumône, des dirhams plus pesants pour d’anciennes pièces, si l’usage courant le porte et qu’aucune stipulation ni corruption ne s’y mêle.",
+   "La borne du ribā (الربا) est fixée par Ibn Masʿūd (مَسْعُود) : stipuler de plus éminent que ce qu’on a reçu, fût-ce une poignée de fourrage, est usure ; sans stipulation, le supplément devient faveur recommandée.",
+   "La tarǧama (ترجمة) d’Abū (أَبُو) Rāfiʿ (رَافِعٍ), Aslam le Copte selon Ibn ʿAbd (عبد) al-Barr, islamisé avant Badr (البدر), présent à Uḥūd (الأحود), mort au début du califat de ʿAlī (عَلِيّ), modèle la notice attendue des élèves."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "aġṭihi",
+    "ar": "أَغْطِهِ",
+    "fr": "acquitte le prêt, dit le Prophète"
+   },
+   {
+    "translit": "mawlā",
+    "ar": "مَوْلَى",
+    "fr": "le client affranchi du Prophète"
+   },
+   {
+    "translit": "ribā",
+    "ar": "الربا",
+    "fr": "l’accroissement prohibé sur le prêt"
+   },
+   {
+    "translit": "al-mustaslif",
+    "ar": "المُسْتسلِف",
+    "fr": "l’emprunteur qui reçoit l’avance"
+   },
+   {
+    "translit": "al-ḥaml",
+    "ar": "حمل",
+    "fr": "le port stipulé vers un autre pays"
+   },
+   {
+    "translit": "ḥumlātihi",
+    "ar": "حُمْلَاتِهِ",
+    "fr": "son fardeau transporté de pays en pays"
+   },
+   {
+    "translit": "rubāʿiyyan",
+    "ar": "رْبَاعِينَ",
+    "fr": "le chamelon dans sa quatrième année"
+   },
+   {
+    "translit": "Ṣaḥīḥ",
+    "ar": "صحيح",
+    "fr": "le recueil authentique d’al-Buḫārī"
+   },
+   {
+    "translit": "sīn",
+    "ar": "سِين",
+    "fr": "la lettre porteuse de demande"
+   },
+   {
+    "translit": "Badr",
+    "ar": "البدر",
+    "fr": "la bataille antérieure à l’islam d’Aslam"
+   },
+   {
+    "translit": "Uḥūd",
+    "ar": "الأحود",
+    "fr": "la bataille à laquelle il assista"
+   },
+   {
+    "translit": "Masʿūd",
+    "ar": "مَسْعُود",
+    "fr": "le Compagnon qui fixa la borne de l’usure"
+   }
+  ]
+ },
+ "pdf-hadtan2-28": {
+  "resume": "Dernier cours du bloc de la vente : les interdits et les ordres de la Loi. Sont prohibés la vente sur la vente d’un autre et la surenchère, le naǧš (النجش) ; sont ordonnés la mesure et le poids, la formule contre la tromperie, et la générosité, s-samāḥa (السماحة), dans l’achat, la vente, l’acquittement et la réclamation. Sources : le Muwaṭṭaʾ (مُوَطَّأ) de Mālik (مَالِك), jusqu’au n° 2109, avec le commentaire d’az-Zarqānī (الزَّرْقَانِيّ).",
+  "notes": [
+   {
+    "cible": "« ne surenchérissez pas (tatarājašū تَتَرَاجَشُوا) (تَتَرَاجَشُوا), ni …, et que nul d’entre vous n’excède sur l’autre, [couche : « n’achetez pas les chameaux...»] les chameaux [vivant sur] leur lait; quiconque les achète après cela a l’option de deux regards après les avoir traites : s’il les agrée, il les retient; s’il les réprouve, il rend un ṣāʿ (صاع) de dattes»",
+    "note": "Le naǧš (النجش), surenchère concertée pour écarter l’acheteur, ouvre les interdits du marché, avec l’ordre tatarājašū (تَتَرَاجَشُوا) répété par le texte. Suivent les chameaux vivant sur leur lait : quiconque les achète dispose de deux regards pour les agréer ou les rendre contre un ṣāʿ (صاع) de dattes. Le commentaire de Mālik (مَالِك) déplie la formule : l’interdit vise le frère vendeur déjà incliné vers l’achat, non la négociation loyale."
+   },
+   {
+    "cible": "« lorsque tu viens à un pays où l’on honore la mesure et le poids, prolonge ton séjour», « et le poids où l’on y faillit, raccourcis ton séjour», [Muwaṭṭaʾ n° 2108]",
+    "note": "La parole de ʿAbdallāh (عَبْدَاللَّه) b. ʿUmar (عمر) érige l’honnêteté métrologique en signe de salut : séjourner longuement dans le pays où l’on honore la mesure et le poids, le quitter vite où l’on y faillit. Le cours y lit la finalité de la Loi : sauvegarder le bien d’autrui, ce que le verset d’an-Nisāʾ (النِّسَاء) proclamait en ouverture. Le n° 2108 du Muwaṭṭaʾ (مُوَطَّأ) rattache cet enseignement moral au chapitre des ventes."
+   },
+   {
+    "cible": "ainsi le rapportèrent Yaḥyā et Ibn ابن al-Qāsim (الْقَاسِم), « et ne recevez pas les marchandises avant qu’elles soient descendues aux marchés». Il dit : et c’est une addition conservée du ḥadīṯ de Mālik et d’autres; al-Buḫārī (البخاري) le rapporta d-Ismāʿīl, et Muslim مسلم de Yaḥyā at-Taymī (التيمي) de Mālik en abrégé; et al-Buḫārī le rapporta d-ʿAbdallāh b. Yūsuf (يُوسُفُ) de Mālik au complet.",
+    "note": "La science du ḥadīth (حَدِيث) s’exerce sur l’addition conservée : « ne recevez pas les marchandises avant qu’elles soient descendues aux marchés ». Yaḥyā (يَحْيَى) et al-Qāsim (الْقَاسِم) la rapportent ; al-Buḫārī (البخاري) la transmet par deux voies, Muslim (مسلم) par Yaḥyā at-Taymī (التيمي) en abrégé et par ʿAbdallāh (عَبْدَاللَّه) b. Yūsuf (يُوسُفُ) au complet. Le cours initie aux voies de transmission : une addition confirmée par les recueils authentiques ne saurait être soupçonnée."
+   },
+   {
+    "cible": "qu’il entendit Muḥammad b. al-Munkadir dire : sois généreux si tu achètes, généreux si tu vends, généreux si tu acquittes, généreux si tu réclames». La générosité est recherchée en toute chose; car elle est cause [d’accès] au mérite de l’amour",
+    "note": "La recommandation de la générosité, s-samāḥa (السماحة), couvre les quatre moments du marché : acheter, vendre, acquitter, réclamer, selon les paroles de Muḥammad (مُحَمَّدٌ) b. al-Munkadir rapportées par Yaḥyā (يَحْيَى) b. Saʿīd (سَعِيد). Le récit de Ḥuḏayfa (حذيفة) sur l’homme pardonné par Dieu couronne l’indulgence, et al-Wāḍiḥa (واضحة) la borne : être indulgent n’abolit ni la mesure, ni la pesée, ni la négociation légitime. Éthique du marché et rigueur du juste prix avancent ensemble."
+   }
+  ],
+  "points": [
+   "L’interdiction de vendre sur la vente vise la surenchère du frère incliné vers l’achat : le yabiʿ (يَبِعْ) apocopé porte l’interdit, et Muslim (مسلم) l’atteste par le ḥadīth (حَدِيث) du musulman qui ne surenchérit pas sur l’enchère du musulman.",
+   "L’addition « ne recevez pas les marchandises avant qu’elles soient descendues aux marchés » est conservée par Yaḥyā (يَحْيَى) et al-Qāsim (الْقَاسِم), rapportée par al-Buḫārī (البخاري) et Muslim (مسلم) : le cours montre comment les voies de transmission consolident le texte.",
+   "La générosité est ordonnée aux quatre moments du marché, et le récit de Ḥuḏayfa (حذيفة) sur l’homme pardonné par Dieu récompense l’indulgence ; al-Wāḍiḥa (واضحة) précise qu’elle n’abolit ni la mesure ni la pesée.",
+   "Les textes de préparation préalable ouvrent le ǧaʿl (جعل), la récompense promise pour une tâche, contre le gharar (الغرر) du salaire incertain, et refusent la re-location plus chère : transition vers les contrats de location."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "tatarājašū",
+    "ar": "تَتَرَاجَشُوا",
+    "fr": "ne surenchérissez pas les uns sur les autres"
+   },
+   {
+    "translit": "naǧš",
+    "ar": "النجش",
+    "fr": "la surenchère concertée, effarouchement du gibier"
+   },
+   {
+    "translit": "ḫilāba",
+    "ar": "خِلاَبَةَ",
+    "fr": "la tromperie dénoncée au moment du contrat"
+   },
+   {
+    "translit": "s-samāḥa",
+    "ar": "السماحة",
+    "fr": "la générosité établie du marchand"
+   },
+   {
+    "translit": "gharar",
+    "ar": "الغرر",
+    "fr": "l’aléa du salaire qu’on ne sait"
+   },
+   {
+    "translit": "ǧaʿl",
+    "ar": "جعل",
+    "fr": "la récompense nommée pour une tâche"
+   },
+   {
+    "translit": "ṣāʿ",
+    "ar": "صاع",
+    "fr": "la mesure de dattes rendue en option"
+   },
+   {
+    "translit": "yabiʿ",
+    "ar": "يَبِعْ",
+    "fr": "qu’il ne vende pas, apocopée porteuse d’interdit"
+   },
+   {
+    "translit": "ǧazm",
+    "ar": "الجزم",
+    "fr": "l’apocopée qui porte la prohibition"
+   },
+   {
+    "translit": "Ḥuḏayfa",
+    "ar": "حذيفة",
+    "fr": "le Compagnon du récit des anges"
+   },
+   {
+    "translit": "al-Wāḍiḥa",
+    "ar": "واضحة",
+    "fr": "l’ouvrage qui borne l’indulgence"
+   },
+   {
+    "translit": "an-Nisāʾ",
+    "ar": "النِّسَاء",
+    "fr": "la sourate du verset ouvrant le cours"
+   }
+  ]
+ }
+}

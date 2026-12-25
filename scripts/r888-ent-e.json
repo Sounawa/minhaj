@@ -1,0 +1,358 @@
+{
+ "pdf-hadtan2-16": {
+  "resume": "Leçon sur ce qui n’est pas licite dans la vente du bétail : après les objectifs et le tamhīd (تَمْهِيد), quatre ḥadīṯs (الحديث) du Muwaṭṭaʾ (مُوَطَّأ) de Mālik (مَالِك) fixent l’interdit : vente de ḥabl (حبل) ḥabla (حبل), des maḍāmīn (المضامين), des mulāqiḥ (ملقح) et du chien. L’analyse déplie le gharar, l’achat d’animal absent, la divergence sur le chien, puis l’approfondissement d’Ibn al-ʿArabī (الْعَرَبِيّ) prépare la leçon sur animal et viande contre viande.",
+  "notes": [
+   {
+    "cible": "Parmi les ventes interdites : la vente de ḥabl (حبل) ḥabla (حبل), la vente des mulāqiḥ (ملقح) et des maḍāmīn (المضامين), et la vente des chiens",
+    "note": "Le tamhīd (تَمْهِيد) pose la balance légale de la leçon : la vente a été légiférée pour l’échange des utilités, mais l’Islam interdit celles qui recèlent le gharar et dilapident les biens d’autrui. La phrase annonce le plan du cours : concept puis jugement de ḥabl (حبل) ḥabla (حبل), des maḍāmīn (المضامين), des mulāqiḥ (ملقح), et enfin la vente du chien. L’élève saisit qu’à chaque interdit répond une cause que le fiqh dégage."
+   },
+   {
+    "cible": "cela fut réprouvé parce que le vendeur profite du prix sans savoir si la marchandise se trouvera telle qu’il l’a vue ou non, pour cela cela fut réprouvé; et il n’y a point de mal si elle est garantie et décrite» [Muwaṭṭaʾ n° 2031]",
+    "note": "La parole de Mālik (مَالِك) sur l’animal acheté à son corps alors qu’il est absent livre la cause de la réprouvation : le vendeur jouit du prix sans savoir si la marchandise demeure semblable à ce qu’il a vue et agréée. L’excuse finale, la marchandise garantie et décrite, montre la méthode du madhhab : derrière l’interdit absolu, une exception écarte le soupçon et prépare l’élève au raisonnement sur les causes."
+   },
+   {
+    "cible": "Le madhhab مذهب des attentifs parmi les fondamentalistes est de privilégier l’explication du rapporteur lorsqu’elle ne contredit point l’apparent, aṭ-Ṭībī (الطيبي) dit : si l’on dit que son explication contredit l’apparent du ḥadīṯ, comment donc dire qu’elle ne le contredit point?",
+    "note": "Règle de méthode des spécialistes des fondements : l’explication donnée par le compagnon rapporteur, ici Ibn (ابن) ʿUmar (عمر) au sujet de ḥabl (حبل) ḥabla (حبل), vaut tant qu’elle ne heurte pas l’apparent du texte. La réponse d’aṭ-Ṭībī (الطيبي) instruit : l’explication ne dénoue pas la lettre, elle expose la réalité d’une vente pratiquée dans la Ǧāhiliyya (الجاهلية) avec ce même terme; le visé par l’apparent est la réalité."
+   },
+   {
+    "cible": "Le ḥadīṯ fut rapporté par al-Buḫārī (البخاري) ici d-ʿAbdallāh b. Yūsuf (يُوسُفُ), et dans le chapitre de l’iǧāra (الإجارة) de Quṭayba b. Saʿīd, dans al-Bayʿ (بيع) de Yaḥyā (يَحْيَى), les trois de Mālik ainsi",
+    "note": "Notice de science du ḥadīṯ (حَدِيث) : le manuel suit les voies d’al-Buḫārī (البخاري), qui reçoit le Muwaṭṭaʾ (مُوَطَّأ) de Mālik (مَالِك) par trois transmetteurs distincts selon les chapitres du Ṣaḥīḥ (صحيح), ici ʿAbdallāh (عَبْدَاللَّه) b. Yūsuf (يُوسُفُ), là Qutayba b. Saʿīd (سَعِيد), puis Yaḥyā (يَحْيَى). Un même matn circule par plusieurs chaînes; l’élève apprend que la place du texte dans le recueil dépend de la voie par laquelle chaque traditionniste l’a reçue de Mālik."
+   }
+  ],
+  "points": [
+   "Les quatre ventes interdites du bétail reposent sur le gharar : la vente de ḥabl (حبل) ḥabla (حبل), celle des maḍāmīn (المضامين), celle des mulāqiḥ (ملقح), et celle du chien dont le prix même est interdit.",
+   "L’achat d’un animal déterminé mais absent de son corps est réprouvé : le vendeur profite du prix sans savoir si la marchandise demeure telle qu’il l’a vue, sauf si elle est garantie et décrite.",
+   "Le madhhab des fondamentalistes privilégie l’explication du rapporteur du ḥadīṯ (حَدِيث) lorsqu’elle ne contredit point l’apparent, règle de méthode illustrée par aṭ-Ṭībī (الطيبي) au sujet de la vente des gens de la Ǧāhiliyya (الجاهلية).",
+   "La vente du chien divise : le célèbre du madhhab interdit le prix du chien même dressé à la chasse ou à la garde, mais Ibn al-ʿArabī (الْعَرَبِيّ) authentifie dans son commentaire la licence de vendre et la licéité du prix."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ḥabl",
+    "ar": "حبل",
+    "fr": "la grossesse de la chamelle, nom de la vente prohibée"
+   },
+   {
+    "translit": "ḥabla",
+    "ar": "حبل",
+    "fr": "la chamelle pleine visée par l’interdit"
+   },
+   {
+    "translit": "mulāqiḥ",
+    "ar": "ملقح",
+    "fr": "le mâle fécondant des chamelles, dont la vente est interdite"
+   },
+   {
+    "translit": "maḍāmīn",
+    "ar": "المضامين",
+    "fr": "les embryons des chamelles, objet d’une vente interdite"
+   },
+   {
+    "translit": "maḍmūn",
+    "ar": "مضمون",
+    "fr": "le singulier désignant l’embryon vendu"
+   },
+   {
+    "translit": "ǧazūr",
+    "ar": "الجَزُورَ",
+    "fr": "le chameau acheté jusqu’à la mise bas, vente interdite"
+   },
+   {
+    "translit": "gharar",
+    "ar": "الغرر",
+    "fr": "le risque et l’incertitude qui vicient la vente"
+   },
+   {
+    "translit": "ribā",
+    "ar": "الربا",
+    "fr": "l’usure que la Loi interdit dans les échanges"
+   },
+   {
+    "translit": "mahr",
+    "ar": "مهر",
+    "fr": "le prix de la fornication, gain illicite"
+   },
+   {
+    "translit": "ḥulwān",
+    "ar": "حُلْوَانُ",
+    "fr": "le présent offert au devin, gain illicite"
+   },
+   {
+    "translit": "isnād",
+    "ar": "إِسْنَاد",
+    "fr": "la chaîne des transmetteurs du ḥadīṯ"
+   },
+   {
+    "translit": "az-Zarqānī",
+    "ar": "الزَّرْقَانِيّ",
+    "fr": "le commentateur du Muwaṭṭaʾ suivi par le manuel"
+   }
+  ]
+ },
+ "pdf-hadtan2-17": {
+  "resume": "Leçon sur le jugement de la vente d’animal et de viande contre viande : après les objectifs et le tamhīd (تَمْهِيد), le Muwaṭṭaʾ (مُوَطَّأ) fournit trois ḥadīṯs (الحديث) et des dires de Mālik (مَالِك). L’analyse établit l’interdit d’animal contre viande, examine les voies du texte, puis règle la viande contre viande : pareil contre pareil dans l’espèce unique, licence des poissons contre le bétail en munāǧaza (مناجزة), interdit du différé qui advient au ribā (الربا).",
+  "notes": [
+   {
+    "cible": "Ibn ʿAbd (عبد) al-Barr البر a dit de ce ḥadīṯ : je ne le connais point relié par une voie authentique, sa meilleure chaîne est suspendue (mursal); il rapporte de Saʿīd cela, et nulle divergence chez Mālik sur sa suspension",
+    "note": "La critique des voies occupe ici la première place : le rapport d’Ibn ʿAbd (عبد) al-Barr avoue que la meilleure chaîne du texte est suspendue, sans lien direct jusqu’à Mālik (مَالِك), et que nulle divergence ne s’élève chez lui sur cette suspension. La suspension ne rejette pas le contenu, car Saʿīd (سَعِيد) b. al-Musayyab reste tenu pour rapporteur certain de la règle; l’élève découvre la nuance entre la force de la chaîne et la force de l’attribution."
+   },
+   {
+    "cible": "vois-tu un homme qui achète un bélier contre dix agneaux? Saʿīd dit : s’il l’acheta pour l’abattre, nul bien en cela",
+    "note": "L’interrogation d’Abū (أَبُو) az-Zinād (الزناد) à Saʿīd (سَعِيد) b. al-Musayyab fait entrer l’intention dans le jugement : un bélier contre dix agneaux ne redevient illicite que si l’acheteur vise l’abattre, car alors il achète en réalité de la viande contre viande sans égalité. Si la visée d’abattre disparaît, la vente vaut comme animal contre animal; Ismāʿīl (إِسْمَاعِيل) al-Qāḍī (الْقَاضِي) retient cette lecture, fidèle au principe que l’apparent se rapporte à l’intention."
+   },
+   {
+    "cible": "la viande où l’égalité ou le profit inégal se considèrent est la viande dans sa forme usuelle de vente, de cuisson et autres, avec son os et autres, tant que l’os n’y est pas ajouté",
+    "note": "La définition d’al-Bāǧī (الباجي) dans al-Muntaqā (الْمُنْتَقَى) cerne l’objet sur lequel l’égalité se considère : la viande dans sa forme usuelle de vente et de cuisson, l’os compris tant qu’il n’est pas ajouté à part. L’exemple du noyau de datte, jugé comme la datte elle-même, montre la méthode : le jugement suit la réalité usuelle, non le nom; l’élève retient aussi la prudence finale du savant, et Dieu est plus savant."
+   },
+   {
+    "cible": "je vois que les chairs des oiseaux, toutes, diffèrent des chairs du bétail et des poissons, je ne vois point de mal à ce qu’une partie de cela s’achète contre une autre avec profit inégal, main contre main; rien de cela ne se vend à terme» [Muwaṭṭaʾ n° 2037]",
+    "note": "Le dire final de Mālik (مَالِك) sur les chairs des oiseaux complète la carte des espèces : leurs chairs forment un genre autre que celles du bétail et des poissons, de sorte que le profit inégal y passe main contre main. Le différé demeure pourtant interdit sans aucune exception; l’approfondissement renvoie l’élève au commentaire d’az-Zarqānī (الزَّرْقَانِيّ) pour trancher les lectures du madhhab sur ces ventes de chairs."
+   }
+  ],
+  "points": [
+   "La vente d’animal contre viande est interdite : le profit y est inégal dans une espèce unique, nul ne sait si l’animal égale la viande donnée, et le ḥadīṯ (حَدِيث) du Prophète l’atteste.",
+   "La critique des voies instruit : Ibn ʿAbd (عبد) al-Barr ne connaît le texte que suspendu, la voie de Yazīd (يَزِيد) b. Marwān (مروان) est fabriquée, et le recueil al-Marāsīl (مراسيل) en garde une version qu’al-Ḥākim (الحاكم) authentifie avec l’appui d’al-Bazzār (البزار).",
+   "La doctrine de Mālik (مَالِك) sur la viande : dans l’espèce unique, pareil contre pareil, poids contre poids, main contre main; il n’y a point de mal à ne pas peser lorsque l’égalité demeure entière.",
+   "La viande des poissons licite contre celle du bétail, deux contre un, main contre main; mais si un délai entre dans l’échange, le ribā (الربا) du différé interdit la vente, ainsi que le texte le formule."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "muzābana",
+    "ar": "المزابنة",
+    "fr": "la vente prohibée que le cours compare au jeu"
+   },
+   {
+    "translit": "munāǧaza",
+    "ar": "مناجزة",
+    "fr": "la vente comptant, reçue sur le champ"
+   },
+   {
+    "translit": "ribā",
+    "ar": "الربا",
+    "fr": "l’usure du profit inégal ou du différé"
+   },
+   {
+    "translit": "mursal",
+    "ar": "مرسل",
+    "fr": "le texte suspendu, sans lien direct avec Mālik"
+   },
+   {
+    "translit": "al-Marāsīl",
+    "ar": "مراسيل",
+    "fr": "le recueil des textes suspendus cité par le cours"
+   },
+   {
+    "translit": "waḥš",
+    "ar": "وحش",
+    "fr": "la bête sauvage non domestiquée"
+   },
+   {
+    "translit": "Al-waḥūš",
+    "ar": "الوحوش",
+    "fr": "le pluriel désignant les bêtes sauvages"
+   },
+   {
+    "translit": "al-Bāǧī",
+    "ar": "الباجي",
+    "fr": "le commentateur du Muwaṭṭaʾ cité dans l’analyse"
+   },
+   {
+    "translit": "al-Muntaqā",
+    "ar": "الْمُنْتَقَى",
+    "fr": "le commentaire d’al-Bāǧī sur le Muwaṭṭaʾ"
+   },
+   {
+    "translit": "Ǧāhiliyya",
+    "ar": "الجاهلية",
+    "fr": "l’ère d’ignorance antérieure à l’Islam"
+   },
+   {
+    "translit": "ʿurūḍ",
+    "ar": "عروض",
+    "fr": "les marchandises, objet des règles d’avance de la leçon suivante"
+   },
+   {
+    "translit": "Muwaṭṭaʾ",
+    "ar": "مُوَطَّأ",
+    "fr": "le recueil de Mālik, source de la leçon"
+   }
+  ]
+ },
+ "pdf-hadtan2-18": {
+  "resume": "Leçon sur l’avance sur les marchandises (ʿurūḍ عروض) et leur vente une partie contre une autre : le tamhīd (تَمْهِيد) pose la question de la jonction de la vente et de l’avance, puis quatre textes du Muwaṭṭaʾ (مُوَطَّأ) règlent l’interdit de la vente stipulée avec avance, l’échange des étoffes d’espèces différentes, la revente avant prise de possession, avec la tarǧamat (ترجمة) ar-rāwī (الرَّاوِي) d’al-Qāsim (القاسم) b. Muḥammad (مُحَمَّدٌ).",
+  "notes": [
+   {
+    "cible": "son exposition : que l’homme dise à l’homme : je prends ta marchandise pour tel et tel prix, à condition que tu me fasses une avance de tel et tel, s’ils contractent leur vente sur cela, cela n’est point licite; s’il délaisse ce que stipule celui qui conditionne l’avance, cette vente est licite» [Muwaṭṭaʾ (مُوَطَّأ) n° 2040]",
+    "note": "L’exposition de Mālik (مَالِك) déplie l’interdit du texte premier : la vente se corrompt lorsque l’acheteur ou le vendeur conditionne le contrat à une avance, car chacun vise alors un excès sur le prix ou sur la marchandise. La seconde branche enseigne la licence : si le conditionneur délaisse sa stipulation, la vente redevient pure; l’élève voit que l’interdit porte sur la jonction, non sur la vente ni sur l’avance prises séparément."
+   },
+   {
+    "cible": "Al-Qāsim (القاسم) b. Muḥammad : Abū (أَبُو) Muḥammad, fils d’Abū Bakr aṣ-Ṣiddīq (الصديق), Madanī (المدني), imam, modèle, mémorisant, preuve; mémorisant du Livre de Dieu le Très-Haut; élevé chez sa tante ʿĀʾiša (عائشة) mère des croyants que Dieu l’agrée, il y fit son droit et y puisa surtout la transmission du ḥadīṯ (حَدِيث)",
+    "note": "La tarǧamat (ترجمة) ar-rāwī (الرَّاوِي) présente le garant du texte sur les turbans : al-Qāsim (القاسم) b. Muḥammad (مُحَمَّدٌ), fils d’Abū (أَبُو) Bakr aṣ-Ṣiddīq (الصديق), élevé chez ʿĀʾiša (عائشة), tante et mère des croyants, où il puisa la transmission. La notice énumère ses titres, imam, modèle, preuve, Madanī (المدني), cite le témoignage d’Ibn Saʿd (سعد) et fixe son décès en l’an 106; l’élève apprend qu’un āṯar (أثر) se mesure à la biographie de son porteur."
+   },
+   {
+    "cible": "mais l’argument de Mālik et de ceux qui le suivent, comme Aḥmad (أَحْمَد) et Dāwūd (دَاوُدُ) : le Prophète, que la prière et la paix de Dieu soient sur lui, a spécifié la nourriture; introduire d’autres dans son sens n’a ni origine ni analogie, c’est un accroissement du texte sans texte",
+    "note": "La discussion sur l’étendue du ḥadīṯ (حَدِيث) de Ḥakīm (الحكيم), élevé, oppose deux méthodes : Ibn ʿAbbās (عَبَّاس) étend à toute chose le rang de la nourriture, tandis que Mālik (مَالِك), Aḥmad (أَحْمَد) et Dāwūd (دَاوُدُ) s’arrêtent à la spécification prophétique. L’argument est de méthode : introduire au texte ce qu’il ne porte point est un accroissement sans origine ni analogie; la licence demeure générale, sauf interdit établi par le Livre ou la Sunna."
+   },
+   {
+    "cible": "car s’il le diffère, ce qui est réprouvé du kāliʾ (كل) contre kāliʾ y entre, et le kāliʾ contre kāliʾ est que l’homme vende une dette qu’il détient sur un homme vers un autre homme» [Muwaṭṭaʾ n° 2045]",
+    "note": "Mālik (مَالِك) nomme la cause de la revente sans différé : différer le prix transformerait la marchandise en dette vendue, ce que le cours appelle le kāliʾ (كل) contre kāliʾ, l’homme y vendant une créance qu’il détient sur un homme vers un autre homme. La règle ferme la porte aux deux remises de dette et enseigne que la main contre main demeure la garantie contre l’usure cachée dans les échanges."
+   }
+  ],
+  "points": [
+   "La vente stipulée avec avance est interdite : le vendeur ou l’acheteur qui exige l’avance vise un excès sur le prix, et le contrat se compromet sur la visée d’avance avec excès.",
+   "Les étoffes d’espèces différentes, comme aš-šaṭawī (الشَّطَوِيُّ), al-qaṣabī (القَصَبي) ou az-zayqa (الزَّيِقَةِ), se vendent l’une contre deux ou trois, main contre main; l’espèce unique ne passe qu’en munāǧaza (مناجزة).",
+   "Revendre ce que l’on a acheté avant de l’avoir reçu pleinement est licite à un autre que son propriétaire lorsque le prix s’est dénoué, mais interdit au propriétaire même, ainsi qu’Ibn ʿAbbās (عَبَّاس) l’atteste pour les sabāʾib (سَبَائِبَ).",
+   "La revente au vendeur pour plus que le prix conduit à l’usure, avance et excès s’y trouvant; contre une marchandise au comptant elle passe, hormis la nourriture et hormis la dette différée, le kāliʾ (كل) contre kāliʾ."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ʿurūḍ",
+    "ar": "عروض",
+    "fr": "les marchandises mises en avance puis revendues"
+   },
+   {
+    "translit": "sabāʾib",
+    "ar": "سَبَائِبَ",
+    "fr": "les turbans de lin, objet de l’avance du cours"
+   },
+   {
+    "translit": "sibāʾ",
+    "ar": "سبأ",
+    "fr": "le singulier désignant le morceau de lin"
+   },
+   {
+    "translit": "milḥafa",
+    "ar": "ملحفة",
+    "fr": "la couverture dont on s’enveloppe"
+   },
+   {
+    "translit": "aš-šaṭawī",
+    "ar": "الشَّطَوِيُّ",
+    "fr": "l’étoffe relative au village de Šaṭā en Égypte"
+   },
+   {
+    "translit": "al-qaṣabī",
+    "ar": "القَصَبي",
+    "fr": "l’étoffe fine de lin"
+   },
+   {
+    "translit": "az-zayqa",
+    "ar": "الزَّيِقَةِ",
+    "fr": "l’étoffe relative au quartier de Zayq"
+   },
+   {
+    "translit": "kāliʾ",
+    "ar": "كل",
+    "fr": "celui qui diffère, d’où la vente de dette prohibée"
+   },
+   {
+    "translit": "tarǧamat",
+    "ar": "ترجمة",
+    "fr": "la notice biographique du rapporteur"
+   },
+   {
+    "translit": "ar-rāwī",
+    "ar": "الرَّاوِي",
+    "fr": "celui qui rapporte le ḥadīṯ"
+   },
+   {
+    "translit": "Al-Qāsim",
+    "ar": "القاسم",
+    "fr": "fils d’Abū Bakr, rapporteur du Muwaṭṭaʾ"
+   },
+   {
+    "translit": "ʿĀʾiša",
+    "ar": "عائشة",
+    "fr": "la mère des croyants, tante et maîtresse d’al-Qāsim"
+   }
+  ]
+ },
+ "pdf-hadtan2-19": {
+  "resume": "Leçon sur la vente du cuivre et du fer, et de leurs semblables, au poids : un texte du Muwaṭṭaʾ (مُوَطَّأ) fixe la doctrine de Mālik (مَالِك) sur tout ce qui se pèse hors or et argent. L’analyse distingue la vente en munāǧaza (مناجزة), licite deux contre un, de la vente à terme, interdite dans l’espèce unique, puis règle la revente avant prise de possession selon l’achat au mesure, au poids ou au gros.",
+  "notes": [
+   {
+    "cible": "notre doctrine pour ce qui se pèse, hors or et argent, du cuivre, du šabbah (شبه), du plomb",
+    "note": "Le texte inaugural pose le genre visé : tout ce qui se pèse hors or et argent, du šabbah (شبه) au plomb, à l’aṯk (الآَثُك), au fer, au qaḍb (الْقَضْبُ), à la paille et au kursuf. La règle première licite le deux contre un dans une même espèce, main contre main. L’exclusion de l’or et de l’argent signale que ces deux métaux suivent des règles plus rigoureuses, parce qu’ils servent eux-mêmes de prix."
+   },
+   {
+    "cible": "car le mesuré et le pesé qui ne sont ni comestible ni prix, comme la henné, le fer, le plomb et le cuivre, admettent le profit inégal main contre main; et l’interdit avec un terme dans leur espèce unique",
+    "note": "L’analyse donne ici la cause du jugement : le mesuré et le pesé qui ne sont ni comestible ni prix, comme le henné, le fer, le plomb et le cuivre, ne subissent pas l’égalité imposée aux nourritures; le profit inégal passe donc main contre main. L’interdit ne revient qu’avec le terme dans l’espèce unique, où le différé ouvre le ribā (الربا); l’élève relie la cause à la règle, comme le veut la méthode du madhhab."
+   },
+   {
+    "cible": "hormis ce que nos compagnons ont mentionné de Mālik sur l’interdiction du profit inégal dans les fulūs (فلو); ils ont divergé dans son interprétation : certains disent une réprouvation, d’autres un interdit",
+    "note": "L’exception des fulūs (فلو) expose la finesse du madhhab : la frappe du cuivre en monnaie est une fabrication qui ne sort pas le métal de son origine, d’où la divergence entre réprouvation et interdit. Le second motif d’al-Bāǧī (الباجي) dans al-Muntaqā (الْمُنْتَقَى) leur oppose la frappe comme espèce propre aux prix, semblable au genre de l’or et de l’argent; l’élève apprend que la transformation d’un bien peut, ou non, créer une espèce nouvelle."
+   },
+   {
+    "cible": "si tu achètes les espèces précédentes au gros, il te licite de les vendre avant la prise de possession, à un autre que son propriétaire duquel tu les as achetées, au comptant ou à terme; il est entré dans ta propriété par le contrat",
+    "note": "La vente au gros obéit à une logique propre : la marchandise entre en propriété par le contrat, de sorte que la revente passe avant la prise de possession, au comptant ou à terme. La garantie demeure sur l’acheteur, et le prix ne vient pas de lui tant qu’il n’a pas pesé et reçu pleinement au mesure ou au poids; l’élève distingue deux régimes de propriété, celui du contrat et celui de la réception pleine."
+   }
+  ],
+  "points": [
+   "Tout ce qui se pèse hors or et argent, du cuivre au šabbah (شبه), du plomb à l’aṯk (الآَثُك), admet le profit inégal main contre main dans une même espèce, deux contre un.",
+   "À terme, la règle s’inverse : l’espèce unique ne licite pas deux contre un, les deux espèces différentes le licitent lorsque leur différence se montre, et les noms seuls différents retombent dans l’espèce unique, ainsi que Mālik (مَالِك) l’explique pour le plomb et le ṣufr (صفر).",
+   "La doctrine des fulūs (فلو), monnaies de cuivre frappées, fait diverger les compagnons du madhhab entre réprouvation et interdit, la frappe étant une fabrication qui ne change point l’origine du métal.",
+   "La revente avant prise de possession varie avec l’achat : au mesure ou au poids, elle exige le dénouement du prix; au gros, la vente au comptant ou à terme passe, la marchandise étant entrée en propriété par le contrat, sa garantie demeurant sur l’acheteur."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "šabbah",
+    "ar": "شبه",
+    "fr": "le cuivre le plus haut, ressemblant à l’or, dit laiton"
+   },
+   {
+    "translit": "al-aṯk",
+    "ar": "الآَثُك",
+    "fr": "le plomb pur, dit aussi le noir"
+   },
+   {
+    "translit": "qaḍb",
+    "ar": "الْقَضْبُ",
+    "fr": "la plante que chameaux et chevaux broutent"
+   },
+   {
+    "translit": "raṭl",
+    "ar": "رطل",
+    "fr": "la mesure de pesée, variable selon les pays"
+   },
+   {
+    "translit": "ṣufr",
+    "ar": "صفر",
+    "fr": "le cuivre de qualité"
+   },
+   {
+    "translit": "l’uṣfur",
+    "ar": "الأصفر",
+    "fr": "la plante d’été dont la fleur sert de teinture"
+   },
+   {
+    "translit": "ḫabaṭ",
+    "ar": "الخَبَطِ",
+    "fr": "la plante du même genre, mesurée ou pesée"
+   },
+   {
+    "translit": "fulūs",
+    "ar": "فلو",
+    "fr": "les monnaies de cuivre frappées, prix usuels"
+   },
+   {
+    "translit": "ribā",
+    "ar": "الربا",
+    "fr": "l’usure de l’accroissement à terme"
+   },
+   {
+    "translit": "al-Muntaqā",
+    "ar": "الْمُنْتَقَى",
+    "fr": "le commentaire d’al-Bāǧī sur le Muwaṭṭaʾ"
+   },
+   {
+    "translit": "Al-Bāǧī",
+    "ar": "الباجي",
+    "fr": "le commentateur andalou du Muwaṭṭaʾ"
+   },
+   {
+    "translit": "Muwaṭṭaʾ",
+    "ar": "مُوَطَّأ",
+    "fr": "le recueil de Mālik, source de la leçon"
+   }
+  ]
+ }
+}

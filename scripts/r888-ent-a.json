@@ -1,0 +1,358 @@
+{
+ "muqaddima": {
+  "resume": "Présentation du manuel de ḥadīth (حَدِيث) de deuxième année du cycle secondaire traditionnel : le Muwaṭṭaʾ (الْمُوَطَّأ) de l’imam Mālik (مَالِك) y est poursuivi avec le commentaire d’al-Zarqānī (الزَّرْقَانِيّ), après les chapitres du mariage et de la répudiation étudiés en première année. La page annonce les leçons de l’année, mêlant actes d’adoration et transactions, et signale l’état de publication du corpus numérique.",
+  "notes": [
+   {
+    "cible": "Le programme de la discipline du ḥadīth (حَدِيث) poursuit, à ce niveau, l’étude du Muwaṭṭaʾ (الْمُوَطَّأ) de l’imam Mālik (مَالِك) ibn (ابن) Anas al-Aṣbaḥī (الأصبحي) (mort en 179/795), avec le commentaire de l’éminent savant Muḥammad (مُحَمَّدٌ) ibn ʿAbd (عبد) al-Bāqī (الْبَاقِي) al-Zarqānī (الزَّرْقَانِيّ) (mort en 1122/1710)",
+    "note": "L’ouvrage se donne comme la poursuite du Muwaṭṭaʾ (الْمُوَطَّأ) entamée l’année précédente : le texte de Mālik (مَالِك), mort en 179 de l’Hégire, soit 795, demeure l’objet de l’étude, et al-Zarqānī (الزَّرْقَانِيّ), mort en 1122, soit 1710, en fournit le commentaire. Cette chronologie apprend à l’élève la distance entre le recueil du deuxième siècle et sa glose tardive, et fixe la méthode du cours : lire chaque tradition avec son commentateur."
+   },
+   {
+    "cible": "après que les élèves ont étudié, en première année de ce cycle, les chapitres du mariage, de la répudiation, de la viduité et de l’allaitement tirés du même ouvrage",
+    "note": "La progression annuelle est explicite : les chapitres du mariage, de la répudiation, de la viduité et de l’allaitement, étudiés l’an dernier, préparaient le passage aux transactions (muʿāmalāt المعاملات) de cette année. Le Muwaṭṭaʾ (الْمُوَطَّأ) sert ainsi de fil conducteur sur les deux années, méthode qui habitue l’élève à lire un même recueil dans des sections différentes et à situer chaque chapitre dans l’architecture d’ensemble de l’ouvrage."
+   },
+   {
+    "cible": "avec le soin de fortifier chez l’élève la maîtrise de la discipline du ḥadīth: la fixation des textes (mutūn المُتُون), la chaîne de transmission (isnād إِسْنَاد), l’intelligence juridique de leurs sens et leur mise en rapport avec les questions du réel.",
+    "note": "Triple exigence de la science du ḥadīth (حَدِيث) : la fixation des mutūn (المُتُون), qui suppose la mémorisation exacte des textes; la chaîne de transmission (isnād إِسْنَاد), critère d’authenticité propre à cette discipline; enfin l’intelligence juridique des sens, qui relie le texte aux questions du réel. Le cours articule ainsi mémoire, critique et compréhension, conformément à la double matière de l’année, adoration et transactions."
+   },
+   {
+    "cible": "le ministère des Habous et des Affaires islamiques n’avait pas publié, à la date d’élaboration du présent muṣḥaf (مُصْحَف) numérique, les leçons de ce niveau sur le portail du site officiel",
+    "note": "La page s’achève sur une note éditoriale : à la date d’élaboration du muṣḥaf (مُصْحَف) numérique, le ministère des Habous n’avait pas mis les leçons de ce niveau en ligne, à la différence des autres années du cycle. Ce signalement apprend à l’élève la prudence documentaire : le contenu sera inséré dès sa publication officielle, et la source demeure le portail du ministère, garant du cursus modèle."
+   }
+  ],
+  "points": [
+   "Le Muwaṭṭaʾ (الْمُوَطَّأ) de l’imam Mālik (مَالِك) demeure le texte de deuxième année, lu avec le commentaire d’al-Zarqānī (الزَّرْقَانِيّ), après les chapitres familiaux de première année.",
+   "Les leçons de l’année réunissent actes d’adoration (ʿibādāt عِبَادَاتٍ) et transactions (muʿāmalāt المعاملات), conformément au cursus modèle de l’enseignement traditionnel.",
+   "La maîtrise visée touche la fixation des textes (mutūn المُتُون), la chaîne de transmission (isnād إِسْنَاد) et l’intelligence juridique des sens face au réel.",
+   "Une note éditoriale précise que le muṣḥaf (مُصْحَف) numérique de ce niveau n’était pas encore publié en ligne et sera inséré dès sa sortie officielle."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ḥadīth",
+    "ar": "حَدِيث",
+    "fr": "le récit prophétique transmis avec sa chaîne"
+   },
+   {
+    "translit": "Muwaṭṭaʾ",
+    "ar": "الْمُوَطَّأ",
+    "fr": "le recueil de l’imam Mālik"
+   },
+   {
+    "translit": "Mālik",
+    "ar": "مَالِك",
+    "fr": "l’imam de Médine, auteur du recueil"
+   },
+   {
+    "translit": "al-Zarqānī",
+    "ar": "الزَّرْقَانِيّ",
+    "fr": "le commentateur du Muwaṭṭaʾ"
+   },
+   {
+    "translit": "taʿlīm",
+    "ar": "تَعْلِيم",
+    "fr": "l’enseignement traditionnel"
+   },
+   {
+    "translit": "ʿatīq",
+    "ar": "عَتِيق",
+    "fr": "le qualificatif du cycle ancien"
+   },
+   {
+    "translit": "isnād",
+    "ar": "إِسْنَاد",
+    "fr": "la chaîne des garants du récit"
+   },
+   {
+    "translit": "mutūn",
+    "ar": "المُتُون",
+    "fr": "les textes condensés à fixer"
+   },
+   {
+    "translit": "muʿāmalāt",
+    "ar": "المعاملات",
+    "fr": "les transactions"
+   },
+   {
+    "translit": "ʿibādāt",
+    "ar": "عِبَادَاتٍ",
+    "fr": "les actes d’adoration"
+   },
+   {
+    "translit": "muṣḥaf",
+    "ar": "مُصْحَف",
+    "fr": "le corpus numérique des leçons"
+   },
+   {
+    "translit": "al-Aṣbaḥī",
+    "ar": "الأصبحي",
+    "fr": "la nisba de l’imam Mālik"
+   }
+  ]
+ },
+ "pdf-hadtan2-1": {
+  "resume": "Leçon sur la vente à arrhes (bayʿ بيع al-ʿurbūn العربون) : objectifs, introduction sur l’homme manqueux d’autrui, puis deux textes du Muwaṭṭaʾ (مُوَطَّأ) n° 1919 avec la notice de ʿAbdallāh (عَبْدَاللَّه) b. ʿAmr b. al-ʿĀṣ (العاص). L’analyse traite le concept et la licéité de la vente, les six prononciations de l’ʿarabūn (عَرَبون), puis la divergence entre ǧumhūr (الجمهور) et hanbalites.",
+  "notes": [
+   {
+    "cible": "Mālik (مَالِك), de l’homme de confiance (aṯ-ṯiqa ثقة) (الثقة), de ʿAmr (عمر) b. Šaʿyab (شعيب), de son père, de son aïeul",
+    "note": "Voici l’architecture de l’isnād (إِسْنَاد) du rapport : Mālik (مَالِك) reçoit de l’homme de confiance (aṯ-ṯiqa ثقة), c’est-à-dire d’un garant fiable de son entourage, le récit de la famille de ʿAmr (عمر) b. Šaʿyab (شعيب), remontant de père en aïeul jusqu’au Compagnon ʿAbdallāh (عَبْدَاللَّه) b. ʿAmr b. al-ʿĀṣ (العاص). La mention de l’« homme de confiance» signale la rigueur malikite dans le choix des garants."
+   },
+   {
+    "cible": "c’est ʿAbdallāh (عَبْدَاللَّه) b. ʿAmr b. al-ʿĀṣ (العاص) b. Wāʾil (وائل) as-Sahmī (السهمي); il s’islamisa avant son père; il était vertueux et savant; il lut le Coran et les Écritures antérieures",
+    "note": "Notice de rapporteur (tarǧamat ترجمة ar-rāwī الرَّاوِي) modèle : l’aïeul de la chaîne est ʿAbdallāh (عَبْدَاللَّه) b. ʿAmr b. al-ʿĀṣ (العاص) b. Wāʾil (وائل) as-Sahmī (السهمي), Compagnon qui s’islamisa avant son propre père et lut le Coran comme les Écritures antérieures. La tarǧama (ترجمة) prépare l’élève à la critique des garants : vertu, science et précocité dans l’Islam pèsent dans l’appréciation du rapport."
+   },
+   {
+    "cible": "b, selon la Loi : Ibn ابن ʿArafa (عرفة) l’a défini par deux définitions : générale, sa parole : « contrat d’échange hors profits ni plaisir jouissif», et particulière, sa parole : « à double contrepartie mesurable dont l’une n’est ni or ni argent, corps déterminé non remis sur place» [Šarḥ (الشرح) ḥudūd (حدود) Ibn ʿArafa li-r-Raṣṣāʿ].",
+    "note": "Définition juridique de la vente par Ibn (ابن) ʿArafa (عرفة) : contrat d’échange, hors profits et hors plaisir jouissif, à double contrepartie mesurable, dont aucune n’est or ni argent, corps déterminé et remis sur place. Chaque terme écarte un contrat voisin, du waqf (وَقْف) au ṣarf (الصرف) et à la murāṭala (المراطلة), jusqu’à la vente salam. Le procédé enseigne la méthode malikite : cerner un contrat par ses exclusions, selon le Šarḥ (الشرح) ḥudūd (حدود) d’Ibn ʿArafa par ar-Raṣṣāʿ (الرَّصَّاع)."
+   },
+   {
+    "cible": "la vente à arrhes a contenu le gharar du contrat et le gharar du délai. Quant au gharar du contrat, ni le vendeur ni l’acheteur ne sait si la vente s’accomplira ou non.",
+    "note": "L’argument massif contre la vente à arrhes est le gharar (الغرر), double ici : aléa du contrat, car nul ne sait si la vente s’accomplira, et aléa du délai, la restitution étant stipulée sans durée. Ibn Rušd (رشد) le rapproche de deux ventes en une vente dans al-Muqaddimāt (المقدمات); Ibn (ابن) ʿAbd (عبد) al-Barr (البر) y ajoute le manger du bien sans contrepartie dans at-Tamhīd (تَمْهِيد), cause retenue de la corruption du contrat."
+   }
+  ],
+  "points": [
+   "La vente est licite par le Coran (al-Baqara 275), la Sunna (سُنَّة) et le consensus; sa sagesse est l’accès au bien d’autrui par consentement, sans contest ni ruse.",
+   "Le terme ʿarabūn (عَرَبون) offre six prononciations; son sens de « arabisation» du contrat en fait une rectification visant à écarter la corruption du marché.",
+   "Sur son jugement, le ǧumhūr (الجمهور), malikites, chaféites et hanafites, l’interdit pour gharar (الغرر) et conditions corrompues, tandis que les hanbalites s’appuient sur un āṯar (أثر) rapporté de Zayd b. Aslam.",
+   "Le cours associe l’interdiction prophétique rapportée par ʿAmr (عمر) b. Šaʿyab (شعيب) au commentaire de Mālik (مَالِك) sur le louage, puis prépare la leçon suivante avec les textes du Muwaṭṭaʾ (مُوَطَّأ) n° 1922 et n° 1923 remanié."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "bayʿ",
+    "ar": "بيع",
+    "fr": "la vente"
+   },
+   {
+    "translit": "al-ʿurbūn",
+    "ar": "العربون",
+    "fr": "les arrhes versées en tête du contrat"
+   },
+   {
+    "translit": "ʿarabūn",
+    "ar": "عَرَبون",
+    "fr": "la prononciation la plus éloquente des arrhes"
+   },
+   {
+    "translit": "gharar",
+    "ar": "الغرر",
+    "fr": "l’aléa qui vicie la vente"
+   },
+   {
+    "translit": "aṯ-ṯiqa",
+    "ar": "ثقة",
+    "fr": "l’homme de confiance de l’isnād"
+   },
+   {
+    "translit": "ǧumhūr",
+    "ar": "الجمهور",
+    "fr": "la majorité des juristes"
+   },
+   {
+    "translit": "madhhab",
+    "ar": "مذهب",
+    "fr": "l’école juridique"
+   },
+   {
+    "translit": "ṣarf",
+    "ar": "الصرف",
+    "fr": "l’échange de l’or contre l’argent"
+   },
+   {
+    "translit": "murāṭala",
+    "ar": "المراطلة",
+    "fr": "la vente différée entre deux espèces pareilles"
+   },
+   {
+    "translit": "āṯar",
+    "ar": "أثر",
+    "fr": "le propos remontant à un Compagnon"
+   },
+   {
+    "translit": "at-Tamhīd",
+    "ar": "تَمْهِيد",
+    "fr": "le livre d’Ibn ʿAbd al-Barr"
+   },
+   {
+    "translit": "Muwaṭṭaʾ",
+    "ar": "مُوَطَّأ",
+    "fr": "le recueil de Mālik"
+   }
+  ]
+ },
+ "pdf-hadtan2-2": {
+  "resume": "Leçon sur les règles de la vente des fruits : les textes du Muwaṭṭaʾ (مُوَطَّأ) sur le palmier pollinisé, l’interdiction avant la maturité, la calamité et le gharar (الغرر), avec les notices d’Ibn (ابن) ʿUmar (عمر) et d’Abū (أَبُو) r-Riǧāl. L’analyse traite les fruits honorés ou non, la maturité de chaque essence, puis la vente avec conservation (ibqāʾ إبقاء) ou coupe (qaṭʿ قطع).",
+  "notes": [
+   {
+    "cible": "a interdit la vente des fruits avant l’apparition de leur maturité, interdiction adressée au vendeur et à l’acheteur [Muwaṭṭaʾ (مُوَطَّأ) n° 1944].",
+    "note": "Le rapport d’Ibn (ابن) ʿUmar (عمر) par Nāfiʿ (نافع) fixe la règle : l’interdiction de vendre les fruits avant la maturité frappe le vendeur et l’acheteur, donc les deux contractants, chacun pour un motif propre, manger le bien en pure perte pour l’un, perdre son prix pour l’autre. Le cours y lit la confirmation que la maturité levée rend la vente licite, conservation sur l’arbre ou coupe sur l’heure."
+   },
+   {
+    "cible": "« Ḥāriba/ʿUmāra» lu de l’édition; le Muwaṭṭaʾ célèbre porte « Ḥāriṯa (الحارث)/ʿUrwa (عُرْوَةَ)»",
+    "note": "Le cours initie ici à la critique textuelle : l’édition du manuel lit « Ḥāriba (حارب)/ʿUmāra (عمارة)», tandis que le Muwaṭṭaʾ (مُوَطَّأ) célèbre porte « Ḥāriṯa (الحارث)/ʿUrwa (عُرْوَةَ)». La notice d’Abū (أَبُو) r-Riǧāl (الرجال) appuie la version éditoriale, la mère du rapporteur étant dite juriste; le doute consigné apprend que la transmission se vérifie d’une édition à l’autre, chaîne contre chaîne."
+   },
+   {
+    "cible": "Les ḥanafites ont tenu que les fruits appartiennent au vendeur de toute manière, qu’ils soient honorés ou non honorés; l’exigence de leur valeur sur l’heure est admise; il n’est point tenu de patienter jusqu’à la maturation; s’il stipule leur remise à l’acheteur, la vente se corrompt, car c’est une condition que le contrat n’exécute pas, sauf si l’acheteur la stipule.",
+    "note": "La divergence s’articule sur les fruits honorés : pour les malikites, le fruit honoré (muwaqqar) reste au vendeur sauf stipulation de l’acheteur, tandis que le fruit non honoré suit l’acheteur comme l’enfant suit la mère vendue; pour les hanafites, il revient au vendeur de toute manière, et la remise stipulée corrompt la vente. Le cours y montre comment une même parole prophétique reçoit deux lectures de l’exception."
+   },
+   {
+    "cible": "selon le ḥadīṯ d’Ibn ʿUmar que Dieu l’agrée : « on a interdit la vente des fruits avant qu’on soit garanti de l’affection; on dit : et qu’est-ce que cela, ô Abū ʿAbd ar-Raḥmān? Il dit : lorsque les Pléiades se lèvent» [as-Sunan السنن الكبرى al-kubrā (الْكُبْرَى) d’al-Bayhaqī (الْبَيْهَقِيّ)]",
+    "note": "La maturité se lit aussi au ciel : le ḥadīṯ (حَدِيث) des Pléiades, rapporté par Ibn (ابن) ʿUmar (عمر) et pareillement par Zayd b. Ṯābit (ثابت), donne un critère astronomique de la saison où l’affection (al-ġāma الْغَامَةُ) n’est plus redoutée. Le cours joint ainsi l’agronomie et l’observation des étoiles à la science du ḥadīṯ, la citation d’al-Bayhaqī (الْبَيْهَقِيّ) dans as-Sunan (السنن الكبرى) prolongeant le Muwaṭṭaʾ (مُوَطَّأ)."
+   }
+  ],
+  "points": [
+   "Les fruits du palmier vendu restent au vendeur lorsqu’ils sont honorés (muwaqqar), sauf stipulation contraire de l’acheteur agréée par lui; non honorés, ils suivent la souche vendue.",
+   "La maturité, condition de licéité, varie par essence : rougeur et sucré du dattier, douceur de la figue, croissance achevée du raisin, séchage de l’orge, mesure de la banane.",
+   "L’interdiction avant maturité vise le gharar (الغرر) et la perte du prix; le cours en excepte, pour le besoin, la vente en coupe (qaṭʿ قطع) sous trois conditions tenues ensemble.",
+   "L’approfondissement donne la doctrine de Mālik (مَالِك) sur le melon d’eau, le melon et le ḫurbuz (الخُرْبِز), la calamité de trois jours consécutifs levant le fruit du vendeur [Muwaṭṭaʾ (مُوَطَّأ) n° 1950]."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "taʾbīr",
+    "ar": "التأبير",
+    "fr": "la pollinisation du palmier"
+   },
+   {
+    "translit": "al-ġāma",
+    "ar": "الْغَامَةُ",
+    "fr": "l’affection qui détruit semaille et fruit"
+   },
+   {
+    "translit": "gharar",
+    "ar": "الغرر",
+    "fr": "l’aléa interdit dans la vente"
+   },
+   {
+    "translit": "ibqāʾ",
+    "ar": "إبقاء",
+    "fr": "la conservation du fruit sur l’arbre"
+   },
+   {
+    "translit": "qaṭʿ",
+    "ar": "قطع",
+    "fr": "la coupe du fruit"
+   },
+   {
+    "translit": "ḫurbuz",
+    "ar": "الخُرْبِز",
+    "fr": "une espèce de melon"
+   },
+   {
+    "translit": "ḥadīṯ",
+    "ar": "حَدِيث",
+    "fr": "le récit prophétique"
+   },
+   {
+    "translit": "Nāfiʿ",
+    "ar": "نافع",
+    "fr": "le client d’Ibn ʿUmar"
+   },
+   {
+    "translit": "ʿUmāra",
+    "ar": "عمارة",
+    "fr": "la mère juriste du rapporteur"
+   },
+   {
+    "translit": "Ḥāriṯa",
+    "ar": "الحارث",
+    "fr": "la lecture du Muwaṭṭaʾ célèbre"
+   },
+   {
+    "translit": "al-Bahīya",
+    "ar": "البهية",
+    "fr": "le manuel malikite cité"
+   },
+   {
+    "translit": "as-Sunan",
+    "ar": "السنن الكبرى",
+    "fr": "le grand recueil d’al-Bayhaqī"
+   }
+  ]
+ },
+ "pdf-hadtan2-3": {
+  "resume": "Leçon sur la vente de l-ʿariyya (العرية), le fruit donné sur pied : deux textes du Muwaṭṭaʾ (مُوَطَّأ) sur la concession (arraḫaṣa أَرْخَصَ) au poids estimé sous les cinq wasq, notices de Zayd b. Ṯābit (ثابت) et d’Abū (أَبُو) Hurayra. L’analyse donne le concept, l’exception aux quatre souches interdites selon ʿIyāḍ (عياض), les cinq conditions, puis la sagesse de l’interdiction.",
+  "notes": [
+   {
+    "cible": "Mālik, de Dāwūd (دَاوُدُ) b. al-Ḥuṣayn (حصين), d’Abū (أَبُو) Sufyān (سُفْيَان) mawlā (مَوْلَى) d’Ibn Abī (أَبِي) Aḥmad (أَحْمَد), d’Abū Hurayra هريرة",
+    "note": "L’isnād (إِسْنَاد) du second texte descend de Mālik (مَالِك) par Dāwūd (دَاوُدُ) b. al-Ḥuṣayn (حصين) et par Abū (أَبُو) Sufyān (سُفْيَان), client (mawlā مَوْلَى) d’Ibn Abī (أَبِي) Aḥmad (أَحْمَد), jusqu’à Abū Hurayra هريرة, compagnon entré tard dans l’Islam à Ḫaybar (خيبر) et le plus mémorisant des Compagnons. La chaîne illustre la place des clients dans la transmission et la fidélité du Muwaṭṭaʾ (مُوَطَّأ) aux rapporteurs médinois."
+   },
+   {
+    "cible": "Zayd b. Ṯābit b. aḍ-Ḍaḥḥāk (الضحاك) al-Anṣārī (الْأَنْصَارِيّ) Madanī (المدني), Abū أَبُو Saʿīd (سَعِيد), on dit aussi Abū Ḫāriǧa (الخارج); un des scribes de la Révélation; l’un de ceux qui recueillirent le Coran à l’époque du Prophète",
+    "note": "Notice de Zayd b. Ṯābit (ثابت) : le cours le présente comme l’un des scribes de la Révélation, recueilleur du Coran du vivant de l’Envoyé, et le plus versé en successions selon le Ṣaḥīḥ (صحيح) d’Ibn (ابن) Ḥibbān (حبان); ses dates de mort divergent entre 45 et 51. La tarǧamat (ترجمة) ar-rāwī (الرَّاوِي) apprend ainsi à dater les garants et à pondérer leur autorité selon leur service auprès du Prophète."
+   },
+   {
+    "cible": "al-ʿariyya (العرية) sur le modèle faʿīla (فعيل); le ǧumhūr (الجمهور) dit : au sens de faʿʿāla (فعال); car elle « s’est empruntée», ʿariyat (عَرِيَتْ), par le prêt de son maître, c’est-à-dire qu’elle fut isolée pour lui du reste du palmier",
+    "note": "La lexicographie du mot fait leçon : ʿariyya (العرية) se décline sur faʿīla (فعيل), faʿʿāla (فعال) et mafʿūla (مفعول), toutes les voies convergeant vers l’idée de prêt, puisque ʿariyat (عَرِيَتْ) signifie qu’elle fut isolée pour son maître du reste du palmier. Le ǧumhūr (الجمهور) retient le sens d’emprunt, d’où le dérivé ʿāriya (عَارِيَةً); le cours montre ainsi que la morphologie fonde le jugement de la vente."
+   },
+   {
+    "cible": "c, elle relève de la vente de nourriture contre nourriture avec retard et profit inégal, dans le ḥadīṯ : « l’orge contre les dattes, et les dattes contre les dattes, pareil contre pareil; le sel contre le sel, pareil contre pareil; et l’égal contre l’égal, main contre main» [Ṣaḥīḥ Muslim].",
+    "note": "ʿIyāḍ (عياض) inscrit la concession dans la science de l’usure (ribā الربا) : l-ʿariyya (العرية) touche l’échange de l’humide contre le sec, la muzābana (المزابنة) du fruit contre fruit et l’échange différé à profit inégal des nourritures, condamné par le ḥadīṯ (حَدِيث) de l’orge et des dattes dans le Ṣaḥīḥ (صحيح) de Muslim. La vente au poids estimé n’échappe à ces vices que comme raḫṣa (الرخصة) exceptionnelle."
+   }
+  ],
+  "points": [
+   "L-ʿariyya (العرية) est le fruit que son maître donne sans la souche, humide sur les têtes des arbres, dans la noix, l’amande, le raisin ou le palmier.",
+   "La vente en est une concession (arraḫaṣa أَرْخَصَ) dont l’origine demeure l’interdiction : elle se dit par le mot de l-ʿariyya (العرية), après maturité, sous les cinq wasq estimés.",
+   "Sur les cinq wasq, le célèbre chez Mālik (مَالِك) comprend les cinq et au-dessous, la concession cessant au-delà où s’impose le takṯīr (تكثير) du bien abondant.",
+   "La sagesse de l’interdiction tient à la bonté : alléger la charge du bénéficiaire qui garde le fruit, et ménager l’intimité du donateur lorsque le palmier touche son logis."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "l-ʿariyya",
+    "ar": "العرية",
+    "fr": "le fruit donné sur pied sans sa souche"
+   },
+   {
+    "translit": "arraḫaṣa",
+    "ar": "أَرْخَصَ",
+    "fr": "il a adouci, accordé une concession"
+   },
+   {
+    "translit": "al-ḫarṣ",
+    "ar": "خَرَصُ",
+    "fr": "l’estimation conjecturale du fruit"
+   },
+   {
+    "translit": "ṣāʿ",
+    "ar": "صاع",
+    "fr": "la mesure de capacité du fruit"
+   },
+   {
+    "translit": "muzābana",
+    "ar": "المزابنة",
+    "fr": "la vente du fruit contre fruit au comptant"
+   },
+   {
+    "translit": "ribā",
+    "ar": "الربا",
+    "fr": "l’usure prohibée dans les ventes"
+   },
+   {
+    "translit": "takṯīr",
+    "ar": "تكثير",
+    "fr": "l’exigence d’accroissement du bien abondant"
+   },
+   {
+    "translit": "l-iqāla",
+    "ar": "الإقالة",
+    "fr": "la reprise consentie de la vente"
+   },
+   {
+    "translit": "š-širka",
+    "ar": "الشركة",
+    "fr": "la société entre associés"
+   },
+   {
+    "translit": "t-tawābila",
+    "ar": "التوابل",
+    "fr": "l’autorisation de revendre au prix semblable"
+   },
+   {
+    "translit": "mawlā",
+    "ar": "مَوْلَى",
+    "fr": "le client dans la chaîne"
+   },
+   {
+    "translit": "ǧāʾiḥa",
+    "ar": "الجائحة",
+    "fr": "la calamité qui frappe les fruits"
+   }
+  ]
+ }
+}

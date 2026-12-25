@@ -1,0 +1,348 @@
+{
+ "pdf-hadtan2-8": {
+  "resume": "Deuxième leçon sur les règles du ṣarf (الصرف), le change : le tamhīd (تَمْهِيد) présente la mumāṯala (المماثلة), parité exigée d’une espèce contre son semblable. Trois textes du Muwaṭṭaʾ (مُوَطَّأ) fondent la règle, suivis des notices des rapporteurs, de l’explication des mots, du dégagement des contenus, puis d’une analyse qui délimite la parité dans la propre espèce, le profit inégal licite entre espèces différentes et la ʿilla (العلة) de l’interdiction.",
+  "notes": [
+   {
+    "cible": "ne vendez pas l’or contre l’or sinon pareil contre pareil, et ne l’emportez pas en excès l’un sur l’autre; ne vendez pas l’argent contre l’argent sinon pareil contre pareil, et ne l’emportez pas en excès l’un sur l’autre; et n’en vendez rien à distance contre du comptant",
+    "note": "Matn capital du chapitre, Muwaṭṭaʾ (مُوَطَّأ) n° 1976 : trois interdits formulés dans le ḥadīṯ (حَدِيث) d’Abū (أَبُو) Saʿīd (سَعِيد) al-Ḫudrī (الخدري), l’or contre l’or et l’argent contre l’argent sans excès, puis nulle vente à distance contre du comptant. La leçon y lit le ribā (الربا) de l’excès, le faḍl (فضل), et celui du délai, double appui de la mumāṯala (المماثلة) exigée dans la propre espèce."
+   },
+   {
+    "cible": "je façonne l’or, puis j’en vends une part contre plus qu’elle; et lorsque j’en tire (astafuḍtu أَسْتَفُضْتُ) (أستفضتُ) cela à la mesure du travail de ma main",
+    "note": "Cas concret rapporté par Muǧāhid (مجاهد), Muwaṭṭaʾ (مُوَطَّأ) n° 1977, et transmis par un rapporteur que la notice présente comme un des célèbres Suivants et imams des exégètes : l’orfèvre vend le façonné contre plus que son équivalent, en tirant du travail de sa main un accroissement. Ibn ʿUmar (عمر) s’en étonne, l’homme fait pénitence, puis le Compagnon pose la formule testamentaire : dinar contre dinar, dirham contre dirham, nul excès entre eux."
+   },
+   {
+    "cible": "la vente du numéraire dans sa propre espèce, or contre or, argent contre argent, monnaies contre monnaies, exige la parité entre les deux contreparties : ne se vend point deux dinars contre deux dinars, ni un dirham contre deux dirhams",
+    "note": "Règle d’école dégagée par l’analyse : quand l’espèce demeure une, la parité s’impose et l’accroissement, même minime, tombe sous le ribā (الربا) de l’excès; quand les espèces diffèrent, le profit inégal redevient licite, comme un kilogramme d’argent contre dix grammes d’or. La leçon fixe ainsi le champ exact de la mumāṯala (المماثلة) avant d’examiner sa cause légale, la thésaurité retenue par Mālik (مَالِك)."
+   },
+   {
+    "cible": "est leur thésaurité; c’est-à-dire qu’ils sont les sources des prix et la valeur des biens utiles, ainsi dit Mālik",
+    "note": "La recherche de la cause ouvre la comparaison des écoles : pour Mālik (مَالِك), les deux numéraires valent par leur thésaurité, sources des prix et valeur des biens utiles; aš-Šāfiʿī (الشافعي) range le fer et ses semblables parmi les corps soumis au ribā (الربا); la remarque sur le poids prépare l’examen du salam, car deux essences que réunit une même ʿilla (العلة) s’échangent l’une dans l’autre."
+   }
+  ],
+  "points": [
+   "Les objectifs de la leçon visent la connaissance de la mumāṯala (المماثلة) et de son jugement, le discernement du licite dans le ṣarf (الصرف), puis l’incarnation de ses règles dans les transactions numéraires des élèves.",
+   "Trois textes légaux fondent le cours : l’ordre donné aux deux Saʿd (سعد) de vendre le récipient d’or ou d’argent au comptant, l’interdit d’Abū (أَبُو) Saʿīd (سَعِيد) al-Ḫudrī (الخدري), puis l’étonnement d’Ibn ʿUmar (عمر) devant l’orfèvre.",
+   "L’analyse oppose la propre espèce, où la parité est exigée, aux espèces différentes, où le profit inégal redevient licite, avant de discuter la cause de l’interdiction, thésaurité des numéraires selon Mālik (مَالِك), position élargie chez aš-Šāfiʿī (الشافعي).",
+   "Les textes de fin de leçon rapportent de ʿUmar (عمر) l’interdit de vendre le dinar contre deux dinars et le dirham contre deux dirhams, puis les mots d’Ibn ʿUmar entendus par ʿAbdallāh (عَبْدَاللَّه) b. Dīnār (دِينَار) : j’ai séparé l’or et l’argent de la corruption."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ṣarf",
+    "ar": "الصرف",
+    "fr": "le change du numéraire contre du numéraire"
+   },
+   {
+    "translit": "mumāṯala",
+    "ar": "المماثلة",
+    "fr": "la parité exigée entre les deux contreparties"
+   },
+   {
+    "translit": "ribā",
+    "ar": "الربا",
+    "fr": "l’excès interdit dans l’échange du numéraire"
+   },
+   {
+    "translit": "faḍl",
+    "ar": "فضل",
+    "fr": "le surplus d’une contrepartie sur l’autre"
+   },
+   {
+    "translit": "Sunna",
+    "ar": "سُنَّة",
+    "fr": "la tradition prophétique, source de la Loi"
+   },
+   {
+    "translit": "munāǧaza",
+    "ar": "مناجزة",
+    "fr": "la compensation de contrepartie à contrepartie"
+   },
+   {
+    "translit": "farridūhu",
+    "ar": "فَرُدُّوهُ",
+    "fr": "vendez-le au comptant, dit du récipient"
+   },
+   {
+    "translit": "ṣāʿ",
+    "ar": "صاع",
+    "fr": "la mesure de capacité des denrées"
+   },
+   {
+    "translit": "murāṭala",
+    "ar": "المراطلة",
+    "fr": "l’échange du numéraire fait au poids"
+   },
+   {
+    "translit": "mubādala",
+    "ar": "المبادلة",
+    "fr": "l’échange du numéraire fait au compte"
+   },
+   {
+    "translit": "tamhīd",
+    "ar": "تَمْهِيد",
+    "fr": "l’introduction qui ouvre la leçon"
+   }
+  ]
+ },
+ "pdf-hadtan2-9": {
+  "resume": "Leçon consacrée à la murāṭala (المراطلة) et à la mubādala (المبادلة), ventes du numéraire dans son espèce, au poids pour l’une, au compte pour l’autre. Le tamhīd (تَمْهِيد) explique que le Muwaṭṭaʾ (مُوَطَّأ) se borne au chapitre de la murāṭala, les deux formes se ressemblant. Trois textes, dont une doctrine de Mālik (مَالِك), fondent la leçon, suivis de la notice du rapporteur, de l’explication des mots, puis de l’analyse menée par l’exemple des dattes.",
+  "notes": [
+   {
+    "cible": "qu’il se vende au poids, c’est la murāṭala, ou au compte, c’est la mubādala",
+    "note": "Définition qui ouvre l’analyse : la même espèce numéraire se vend au poids, c’est la murāṭala (المراطلة), ou au compte, c’est la mubādala (المبادلة). Le Muwaṭṭaʾ (مُوَطَّأ) ne consacre de chapitre qu’à la première, les deux formes se ressemblant; les juristes malikites les détaillent et les joignent. L’élève retient que la dénomination suit le mode de la remise, non la nature du numéraire échangé."
+   },
+   {
+    "cible": "on vend l’or contre l’or et l’argent contre l’argent, numéraire en murāṭala, et il n’y a point de mal que l’on prenne; lorsque la langue de la balance s’incline, on prend ou on couvre",
+    "note": "Matn rapporté de Yazīd (يَزِيد) b. ʿAbdallāh (عَبْدَاللَّه) b. Qusayṭ (قُسَيْطٍ) al-Layṯī (الليثي), transmetteur médinois mort en 122 selon la notice : l’or se pèse dans le plateau de la balance et, lorsque la langue s’incline, on prend ou on couvre. La minime inclinaison du fléau n’empêche point la prise ni la couverture, tolérance propre au pesage de main à main; le texte figure au Muwaṭṭaʾ (مُوَطَّأ) n° 1989."
+   },
+   {
+    "cible": "il n’y a point de mal que l’on prenne onze dinars contre dix dinars, main contre main, lorsque le poids de l’or est entre parité, face à face",
+    "note": "Doctrine de Mālik (مَالِك) au chapitre de la murāṭala (المراطلة) : onze dinars contre dix ne constituent point d’excès lorsque le poids de l’or demeure en parité, face à face, et les dirhams suivent le même rang. La parité s’apprécie donc au pesage du métal, non au seul décompte des pièces; l’explication du livre l’appuie en fixant le poids du dirham, 2,97 grammes, on dit 2,13."
+   },
+   {
+    "cible": "cela ne se tient point; car le propriétaire de l-ʿaǧwa (العجوة) ne lui aurait point donné un ṣāʿ d-ʿaǧwa et une charge de ḥašaf; il ne lui a donné cela que pour l’excès de la sèche",
+    "note": "Argument par analogie au chapitre de la murāṭala (المراطلة), Muwaṭṭaʾ (مُوَطَّأ) n° 1992 : qui adjoint un ṣāʿ (صاع) d’orge à deux ṣāʿ de blé syrien ne le fait que pour dissimuler un excès sur autre chose, comme le ḥašaf (حَشَفٍ) livré avec la ʿaǧwa (عَجْوَةٍ) trahit le surplus recherché. La méthode démonte les montages qui masquent le profit inégal sous une marchandise de moindre prix."
+   }
+  ],
+  "points": [
+   "Les objectifs demandent de connaître les deux concepts et leurs jugements, de discerner le licite et l’illicite dans l’échange du numéraire dans sa propre espèce, puis d’incarner ces règles dans les transactions personnelles.",
+   "Le matn d’al-Layṯī (الليثي) décrit le pesage de l’or dans le plateau de la balance, avec la faculté de prendre ou de couvrir lorsque la langue s’incline, au chapitre du Muwaṭṭaʾ (مُوَطَّأ) n° 1989.",
+   "La doctrine de Mālik (مَالِك) place le critère dans le poids de l’or, face à face, onze dinars contre dix n’étant point un excès en parité, les dirhams étant au même rang que les dinars.",
+   "L’exemple des dattes enseigne à démasquer l’excès caché : le ḥašaf (حَشَفٍ) adjoint à la ʿaǧwa (عَجْوَةٍ) révèle le surplus recherché, méthode d’analogie déployée au chapitre de la murāṭala (المراطلة), Muwaṭṭaʾ (مُوَطَّأ) n° 1992."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "murāṭala",
+    "ar": "المراطلة",
+    "fr": "vente du numéraire dans son espèce faite au poids"
+   },
+   {
+    "translit": "mubādala",
+    "ar": "المبادلة",
+    "fr": "vente du numéraire dans son espèce faite au compte"
+   },
+   {
+    "translit": "miṯqāl",
+    "ar": "مثقال",
+    "fr": "le poids de l’or, égal au dinar chez les juristes"
+   },
+   {
+    "translit": "ad-dīnār",
+    "ar": "دينار",
+    "fr": "la pièce d’or frappée, mot persan arabisé"
+   },
+   {
+    "translit": "ṣāʿ",
+    "ar": "صاع",
+    "fr": "la mesure de capacité des denrées"
+   },
+   {
+    "translit": "ʿaǧwa",
+    "ar": "عَجْوَةٍ",
+    "fr": "les dattes de qualité supérieure"
+   },
+   {
+    "translit": "ḥašaf",
+    "ar": "حَشَفٍ",
+    "fr": "les dattes de qualité inférieure"
+   },
+   {
+    "translit": "bayḍāʾ",
+    "ar": "البيضاء",
+    "fr": "la blanche, nom de blé dans l’exemple"
+   },
+   {
+    "translit": "tamhīd",
+    "ar": "تَمْهِيد",
+    "fr": "l’introduction qui ouvre la leçon"
+   },
+   {
+    "translit": "istiḫlāṣ",
+    "ar": "استخلاص",
+    "fr": "le dégagement des contenus de la leçon"
+   },
+   {
+    "translit": "Muwaṭṭaʾ",
+    "ar": "مُوَطَّأ",
+    "fr": "le recueil d’al-Imām Mālik"
+   }
+  ]
+ },
+ "pdf-hadtan2-10": {
+  "resume": "Leçon sur la revente de nourriture avant prise de possession, fondée sur les ḥadīṯs (الحديث) du Muwaṭṭaʾ (مُوَطَّأ) rapportés de Nāfiʿ (نافع) et d’Ibn ʿUmar (عمر). L’analyse distingue la revente contre contrepartie, interdite avant l’istīfāʾ (استيفاء), de la revente sans contrepartie, licite après don, aumône ou prêt; elle discute la cause de l’interdiction, la vente au gros, la vente avant achat, puis les finalités de sécurité nourricière recherchées par la Loi.",
+  "notes": [
+   {
+    "cible": "quiconque achète de la nourriture ne la revende pas avant de l’avoir reçue pleinement",
+    "note": "Matn fondateur, Muwaṭṭaʾ (مُوَطَّأ) n° 1994, rapporté de Nāfiʿ (نافع) d’après ʿAbdallāh (عَبْدَاللَّه) b. ʿUmar (عمر) : la nourriture, indéterminée dans la phrase conditionnelle, est généralisée à toute denrée, du ribawī (الربوي) comme la farine à l’autre comme les fruits et les légumes. La seconde lecture consignée par Mālik (مَالِك), n° 1995, identifie la réception pleine à la prise de possession."
+   },
+   {
+    "cible": "il ne licite point que deux contrats de vente se succèdent sur la nourriture sans que la prise de possession s’y intercale",
+    "note": "Règle condensée des juristes : deux contrats de vente ne se succèdent point sur la nourriture sans que la prise de possession s’y intercale. Le concept contraire de la parole prophétique rend licite la revente de la nourriture obtenue par don, aumône ou prêt, contrats de bienfaisance voués à la facilité; le critère demeure la succession de deux contrats d’échange sans réception, la location y étant comprise."
+   },
+   {
+    "cible": "Ḥakīm vendit la nourriture avant de l’avoir reçue pleinement; ʿUmar b. al-Ḫaṭṭāb le réprouva, la lui retourna et dit : ne vends pas de nourriture que tu as achetée avant de l’avoir reçue pleinement",
+    "note": "L’āṯar (أثر) de Ḥakīm (الحكيم) b. Ḥizām (حزام), Muwaṭṭaʾ (مُوَطَّأ) n° 1997, prolonge le ḥadīṯ (حَدِيث) du Prophète, paix sur lui : le Compagnon achète de la nourriture ordonnée en aumône aux gens et la revend avant pleine réception; ʿUmar (عمر) le réprouve et la lui retourne. La leçon en tire la pérennité du jugement après la mort du Prophète, sa continuité et l’absence d’abrogation."
+   },
+   {
+    "cible": "La prise de possession, pour ce qui se vend de nourriture par mesure, poids ou nombre, se fait en mesurant, pesant ou comptant la nourriture, et en la remettant à l’acheteur, qu’il la transporte de son lieu ou non",
+    "note": "Définition opératoire de l’istīfāʾ (استيفاء) : mesurer, peser ou compter, puis remettre à l’acheteur, le bien entrant aussitôt dans sa garantie quand la responsabilité du vendeur se lève. Le texte apparent de Nāfiʿ (نافع), qui ordonnait le transport avant revente, est rattaché au cas ordinaire de l’achat hors de son lieu; sinon la mesure, le poids et le nombre suffisent à posséder."
+   }
+  ],
+  "points": [
+   "Le madhhab (مذهب) malikite distingue la revente contre contrepartie, interdite avant la pleine réception, de la revente sans contrepartie, licite après don, aumône ou prêt, car la Loi protège les contrats de bienfaisance.",
+   "Les ʿilla (العلة) discutées comprennent la présence de la nourriture sur les marchés pour rassurer les cœurs en temps de disette, la fécondation de l’activité économique par sa circulation, la voie d’accès au ribā (الربا) du délai, et l’acte cultuel au sens inaccessible.",
+   "Sur la vente au gros, deux opinions se partagent les lectures de Mālik (مَالِك) : interdite comme le mesuré et le pesé, ou licite selon la doctrine célèbre, la marchandise possédée juridiquement dès le contrat, appui apporté par az-Zarqānī (الزَّرْقَانِيّ).",
+   "Vendre la nourriture avant son achat relève de la vente de ce qu’on ne détient pas, chargée de gharar (الغرر); le récit des tas montrés au marché fixe le double conseil de ne point acheter ni vendre ce qui n’est pas chez soi."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "istīfāʾ",
+    "ar": "استيفاء",
+    "fr": "la réception pleine de la nourriture achetée"
+   },
+   {
+    "translit": "maqbūḍ",
+    "ar": "المقبوض",
+    "fr": "détenu par le droit dès le contrat"
+   },
+   {
+    "translit": "gharar",
+    "ar": "الغرر",
+    "fr": "l’incertitude d’une livraison impossible au vendeur"
+   },
+   {
+    "translit": "ribawī",
+    "ar": "الربوي",
+    "fr": "soumis aux règles du ribā"
+   },
+   {
+    "translit": "aṣ-ṣubbur",
+    "ar": "الصبر",
+    "fr": "les tas de nourriture entassée au marché"
+   },
+   {
+    "translit": "ibtaʿa",
+    "ar": "ابْتَعْ",
+    "fr": "il acheta, premier mot du texte"
+   },
+   {
+    "translit": "yastawfīhi",
+    "ar": "يَسْتَوْفِيَهُ",
+    "fr": "il en prend la réception pleine"
+   },
+   {
+    "translit": "madhhab",
+    "ar": "مذهب",
+    "fr": "la doctrine de l’école juridique"
+   },
+   {
+    "translit": "Ṣaḥīḥ",
+    "ar": "صحيح",
+    "fr": "le recueil authentique d-al-Buḫārī"
+   },
+   {
+    "translit": "sulṭ",
+    "ar": "سَلَّطَ",
+    "fr": "le blé mondé cité dans la liste des aliments"
+   },
+   {
+    "translit": "šubraq",
+    "ar": "الشُّبْرَق",
+    "fr": "la préparation de lait citée dans la liste"
+   },
+   {
+    "translit": "duḫn",
+    "ar": "دَخَنٍ",
+    "fr": "le millet cité dans la liste des aliments"
+   }
+  ]
+ },
+ "pdf-hadtan2-11": {
+  "resume": "Leçon sur la vente ʿīna (عين), montage qui sert de voie au prêt usuraire. Le tamhīd (تَمْهِيد) la range parmi les causes d’interdiction de la vente; trois textes du Muwaṭṭaʾ (مُوَطَّأ), dont l’épisode des reconnaissances au temps de Marwān (مروان) b. al-Ḥakam (حكم), fondent le jugement. L’analyse délimite le concept, dénombre les formes interdites puis les formes licites, et dégage deux finalités : délaisser l’apparence soupçonnable et juger par les finalités de la Loi.",
+  "notes": [
+   {
+    "cible": "et lui dirent : rends-tu licite la vente du ribā (الربا), ô Marwān? Il dit : je cherche refuge auprès de Dieu! Et qu’est-ce donc? Ils dirent : ces reconnaissances, les gens se les sont vendues, puis les ont vendues avant de les avoir reçues pleinement",
+    "note": "Scène du Muwaṭṭaʾ (مُوَطَّأ) n° 1989 : des ṣukūk (الصكوك) émis pour la nourriture des dépôts circulent avant pleine réception; Zayd b. Ṯābit (ثابت) et un homme des Compagnons nomment ribā (الربا) cette vente devant Marwān (مروان) b. al-Ḥakam (حكم), qui envoie les gardes arracher les écrits et les rendre à leurs propriétaires. La leçon distingue la première vente, libéralité licite, de la revente, illicite."
+   },
+   {
+    "cible": "Abū Zurʿa (الزرع) a dit de lui : homme de confiance, digne de foi, vertueux et dévot. Mort en l’an لَن 107, à 73 ans",
+    "note": "Notice de Sulaymān (سُلَيْمَانُ) b. Yasār (يسار), un des savants des Suivants : le jugement d’Abū (أَبُو) Zurʿa (الزرع), homme de confiance, digne de foi, vertueux et dévot, mort en 107 à 73 ans, affermit l’autorité de l’interdit qu’il transmet avec Saʿīd (سَعِيد) b. al-Musayyab (المسيب) contre le blé vendu à terme puis l’achat du fruit avant dénouement. De lui rapportèrent son fils ʿAbdallāh (عَبْدَاللَّه), Qatāda (قتادة) et az-Zuhrī (الزهري)."
+   },
+   {
+    "cible": "la vente par laquelle on se détourne vers le versement d’un corps dans plus que son semblable; c’est une vente de forme dont on veut qu’elle soit une voie vers le prêt avec usure",
+    "note": "Définition technique appuyée sur le Muḫtār (المختار) aṣ-ṣaḥāḥ (الصحاح) d’ar-Rāzī (الرازي) : la langue donne à l-ʿīna (العين) le sens d’avance. Le montage type vend une marchandise à un prix différé, puis la rachète au comptant à un prix moindre avant l’échéance; la différence entre les deux prix est comptée usure au premier vendeur, sans que l’apparent du contrat en laisse rien paraître."
+   },
+   {
+    "cible": "Qui achète de la nourriture à un prix à terme, puis achète avec ce prix de la nourriture d’une autre personne et transfère le prix sur le premier acheteur, cela est licite; car la ʿilla, vente de nourriture contre nourriture à terme, n’existe pas ici",
+    "note": "Forme licite au sein des apparents de l-ʿīna (العين) : le prix différé s’emploie auprès d’un autre vendeur, ou se transfère sur le débiteur du blé, ce qui se réduit à une ḥawāla (الحوالة), contrat licite. La cause qui fondait l’interdiction, vente de nourriture contre nourriture à terme entre le vendeur et l’acheteur d’un même homme, fait défaut; Mālik (مَالِك) dit avoir interrogé plus d’un homme de science sans y voir de mal."
+   }
+  ],
+  "points": [
+   "Le concept technique s’appuie sur la langue : al-ʿīna (العين) y signifie l’avance, d’où iʿtāna (اعتان), l’homme s’est avancé, lorsqu’il achète la chose contre la chose à terme, selon le dictionnaire d’ar-Rāzī (الرازي).",
+   "Le ḥadīṯ (حَدِيث) d’Ibn ʿUmar (عمر) rapporté par Abū (أَبُو) Dāwūd (دَاوُدُ) avertit que la diffusion de la vente ʿīna (عين), le délaissement du ǧihād (الجهاد) et la suite des queues de vaches appellent une épreuve que Dieu ne lèvera pas avant le retour à la religion.",
+   "Parmi les formes interdites : exiger du prix d’une nourriture vendue à terme une autre nourriture du même homme, racheter la marchandise avant l’échéance pour un prêt déguisé, et vendre les reconnaissances avant réception, comme au temps de Marwān (مروان) b. al-Ḥakam (حكم).",
+   "Restent licites l’achat fait à un autre vendeur avant d’avoir dénoué l’or, avec transfert du prix qui revient à une ḥawāla (الحوالة), et la prise de nourriture après la dilapidation du prix par le représentant, le soupçon y demeurant absent ou très faible."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ʿīna",
+    "ar": "عين",
+    "fr": "la vente d’apparence qui sert de voie à l’usure"
+   },
+   {
+    "translit": "ṣukūk",
+    "ar": "الصكوك",
+    "fr": "les reconnaissances de subsistances distribuées"
+   },
+   {
+    "translit": "ṣakk",
+    "ar": "الصَّكِّ",
+    "fr": "la reconnaissance, écrit de droit à nourriture"
+   },
+   {
+    "translit": "ḥawāla",
+    "ar": "الحوالة",
+    "fr": "le transfert de dette sur un autre débiteur"
+   },
+   {
+    "translit": "ʿilla",
+    "ar": "العلة",
+    "fr": "la cause légale qui fonde le jugement"
+   },
+   {
+    "translit": "as-salaf",
+    "ar": "السلف",
+    "fr": "l’avance, sens du mot dans la langue"
+   },
+   {
+    "translit": "iʿtāna",
+    "ar": "اعتان",
+    "fr": "il s’est avancé, dit de l’acheteur à terme"
+   },
+   {
+    "translit": "ribā",
+    "ar": "الربا",
+    "fr": "l’excès usuraire interdit par la Loi"
+   },
+   {
+    "translit": "ǧihād",
+    "ar": "الجهاد",
+    "fr": "l’effort dans la voie de Dieu"
+   },
+   {
+    "translit": "al-Mudawwana",
+    "ar": "المدونة",
+    "fr": "l’ouvrage de référence du fiqh malikite"
+   },
+   {
+    "translit": "al-ʿaṭāʾ",
+    "ar": "عطاء",
+    "fr": "l’attente, le terme fixé au paiement"
+   },
+   {
+    "translit": "l’iqāla",
+    "ar": "الإقالة",
+    "fr": "la résiliation consentie du contrat"
+   }
+  ]
+ }
+}

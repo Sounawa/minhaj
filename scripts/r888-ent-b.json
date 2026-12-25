@@ -1,0 +1,348 @@
+{
+ "pdf-hadtan2-4": {
+  "resume": "Leçon sur la jāʾiḥa (الجائحة), calamité frappant les fruits vendus sur racines, d’après le Muwaṭṭaʾ (مُوَطَّأ) de Mālik (مَالِك) commenté par al-Zarqānī (الزَّرْقَانِيّ). Quatre textes légaux, dont celui de ʿAmra (عمر) bint ʿAbd (عبد) ar-Raḥmān (الرَّحْمَٰنُ) avec sa notice et les gloses lexicales. L’analyse statue le jugement de la jāʾiḥa et ses conditions, puis les trois figures de vente avec exception d’une part; suivent évaluation, approfondissement et préparation sur la vente de dattes.",
+  "notes": [
+   {
+    "cible": "la jāʾiḥa mise à la charge de l’acheteur est du tiers et au-delà; en dessous de cela, ce n’est pas une jāʾiḥa»",
+    "note": "Le texte de Mālik (مَالِك) fixe le seuil de la jāʾiḥa (الجائحة) au tiers du rendement; en dessous, la perte reste à l’acheteur, le peu étant pardonnable selon la règle juridique que l’insignifiant est excusé. Ce seuil s’accorde au ḥadīth (حَدِيث) de Muslim (مسلم) par Ǧābir (جابر) sur la décharge (waḍʿ وضع) des ǧawābiḥ (الْجَوَابِحِ) au profit de l’acheteur: du tiers atteint jusqu’à la totalité, le vendeur restitue à proportion."
+   },
+   {
+    "cible": "ʿAmra bint ʿAbd ar-Raḥmān: fille d’Asʿad (أسعد) b.Zurāra (زرارة) b. ʿAdas (عدة), des Banū (بَنُو) an-Naǧǧār (النجار); dame des femmes des Tābiʿūn (التابعون); juriste versée dans le ḥadīth (حَدِيث), fiable, médinoise",
+    "note": "Notice de rapportrice: ʿAmra (عمر) bint ʿAbd (عبد) ar-Raḥmān (الرَّحْمَٰنُ), des Banū (بَنُو) an-Naǧǧār (النجار), compagne de ʿĀʾiša (عائشة), parmi les plus versés en ḥadīth (حَدِيث), morte en 98 de l’Hégire. Le Muwaṭṭaʾ (مُوَطَّأ) s’appuie sur son autorité pour l’épisode du verger, chaîne courte de l’école de Médine. Le livre glose ensuite tāllā (تَألَّى), le serment, et l’iʾqāla (الإقالة), restitution du bien vendu contre son prix."
+   },
+   {
+    "cible": "d) les fruits doivent être vendus sans leurs racines, s’ils sont vendus avec leurs racines et que la jāʾiḥa les frappe, elle est pour l’acheteur, aucune garantie à la charge du vendeur",
+    "note": "La quatrième condition lie la jāʾiḥa (الجائحة) au fruit vendu sans racines: vendus avec racines, les fruits relèvent de l’acheteur, sans garantie à la charge du vendeur; le fruit séché sur ses racines suit le même sort, le retard de la cueillette étant de son fait. Le régime demeure propre aux végétaux, à l’exclusion des ʿurūḍ (عروض), des aliments et des animaux, jusqu’au seuil du tiers."
+   },
+   {
+    "cible": "1) exception d’une part indivise (mušāʿ مشاع) (مُشاع): la moitié, le tiers ou le quart; licite sans réserve tant que le vendeur n’en détermine pas la mesure au volume ou au poids; au fond, le vendeur rend alors l’acheteur associé aux fruits",
+    "note": "Première des trois figures: la part indivise (mušāʿ مشاع), moitié, tiers ou quart, licite sans réserve car le vendeur rend l’acheteur associé aux fruits. La deuxième, mesurée au volume ou au poids, est bornée au tiers par Mālik (مَالِك) d’après M1960, la majorité des juristes la refusant pour préserver le jugé; la troisième, fruits d’arbres nommés en nombre, vaut sans réserve, l’excepté demeurant en propriété du vendeur."
+   }
+  ],
+  "points": [
+   "La jāʾiḥa (الجائحة) n’est statuée que pour les fruits et végétaux, frappe avant récolte et cueillette, et n’est mise à la charge du vendeur qu’à partir du tiers du rendement atteint.",
+   "La vente des fruits sur racines se fait au jugé (ǧuzāf الجزاف), la méconnaissance de la quantité y étant excusée pour épargner la peine de la mesure au vendeur.",
+   "Trois figures d’exception sont licites: la part indivise, la part mesurée dans la limite du tiers, les fruits d’arbres nommés; l’exception de l’inconnu reste interdite par l’interdit prophétique sur les ṯanāyā (الثَّنَايَا).",
+   "L’approfondissement confirme la doctrine: ʿUmar (عمر) b. ʿAbd (عبد) al-ʿAzīz (العزيز) a statué la décharge (waḍʿ وضع) de la jāʾiḥa (الجائحة), et la vente du verger al-Afrāḥ (الْأَفْرَاحُ) avec exception de palmes illustre la figure nommée."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ǧāʾiḥa",
+    "ar": "الجائحة",
+    "fr": "calamité naturelle qui frappe les fruits"
+   },
+   {
+    "translit": "waḍʿ",
+    "ar": "وضع",
+    "fr": "décharge du fruit atteint au profit de l’acheteur"
+   },
+   {
+    "translit": "l’iʾqāla",
+    "ar": "الإقالة",
+    "fr": "restitution du bien vendu contre son prix"
+   },
+   {
+    "translit": "tāllā",
+    "ar": "تَألَّى",
+    "fr": "il a prêté serment, forme de réprobation"
+   },
+   {
+    "translit": "ǧawābiḥ",
+    "ar": "الْجَوَابِحِ",
+    "fr": "fruits frappés que le vendeur doit décharger"
+   },
+   {
+    "translit": "ʿurūḍ",
+    "ar": "عروض",
+    "fr": "marchandises et denrées exclues du régime de la jāʾiḥa"
+   },
+   {
+    "translit": "mušāʿ",
+    "ar": "مشاع",
+    "fr": "part indivise, comme la moitié ou le quart"
+   },
+   {
+    "translit": "ǧuzāf",
+    "ar": "الجزاف",
+    "fr": "vente au jugé, sans mesure ni pesée"
+   },
+   {
+    "translit": "ṯanāyā",
+    "ar": "الثَّنَايَا",
+    "fr": "fruits d’espèces diverses, interdits avant connaissance"
+   },
+   {
+    "translit": "ǧawḥ",
+    "ar": "الجوح",
+    "fr": "la perdition, racine de jāʾiḥa"
+   }
+  ]
+ },
+ "pdf-hadtan2-5": {
+  "resume": "Leçon du bloc de la vente portant sur les dattes contre dattes et le salaf (سلف) dans les fruits, d’après le Muwaṭṭaʾ (مُوَطَّأ) de Mālik (مَالِك) commenté par al-Zarqānī (الزَّرْقَانِيّ). Deux textes (M1962, M1970), la notice de ʿAṭāʾ (عَطَاء) b. Yasār (يسار), des gloses lexicales. L’analyse statue la vente du bon contre le mauvais mesure pour mesure, refuse la surévaluation, puis traite le salaf et l’exception d’une part parmi des espèces inégales.",
+  "notes": [
+   {
+    "cible": "quiconque achète des fruits d’un palmier ou d’un verger nommés, ou du lait d’une brebis nommée, cela ne pose pas de mal pourvu que la prise soit immédiate et commence au paiement du prix",
+    "note": "Texte fondateur du salaf (سلف) dans les fruits: fruits d’un verger nommé, lait d’une brebis nommée, à condition d’une prise immédiate commençant au paiement du prix. Mālik (مَالِك) ajoute la figure de la cuve à huile (rāwiya الراوي): si la cuve se fend et que l’huile se perd, l’acheteur ne perd que son or, il n’y a plus vente. Si le tout périt avant réception, le vendeur rend le prix au prorata, sauf accord sur une marchandise comptante, sans délai."
+   },
+   {
+    "cible": "ʿAṭāʾ b. Yasār : al-Hilālī (الهلالي), Abū (أَبُو) Muḥammad (مُحَمَّدٌ) al-Madanī (الْمَدَنِيّ), juge, Tābiʿī (تابعي); il a rapporté d’Ibn Masʿūd (مَسْعُود), Zayd b. Ṯābit (ثابت), Ibn (ابن) ʿUmar (عمر), Abū Hurayra (هريرة) et ʿĀʾiša (عائشة)",
+    "note": "La chaîne de M1962 descend de Mālik (مَالِك) par Zayd b. Aslam jusqu’à ʿAṭāʾ (عَطَاء) b. Yasār (يسار), al-Hilālī (الهلالي), juge des Tābiʿī (تابعي), mort en 103 ou en 94 de l’Hégire, déclaré fiable par Ibn Maʿīn (المعين), Abū (أَبُو) Zurʿa (الزرع) et an-Nasāʾī (النسائي). Cette notice prépare la lecture de l’épisode de l’employé de Ḫaybar (خيبر) qui échelonnait un ṣāʿ (صاع) contre deux."
+   },
+   {
+    "cible": "les dattes contre les dattes, le sel contre le sel, mesure pour mesure, main contre main; qui surcharge ou se fait surcharger commet le ribā (الربا), preneur et donneur égaux à ce titre",
+    "note": "Le ḥadīth (حَدِيث) de Muslim (مسلم) énumère les matières ribawiyya (ربوي) échangées à mesure pour mesure: toute espèce forme un seul ǧins (الجن) malgré la pluralité de ses types, aucune différence entre bon et mauvais. L’édition consigne ici une formule propre, les éditions courantes de Muslim comptant six items; la règle demeure: qui surcharge ou se fait surcharger commet le ribā (الربا), preneur et donneur égaux à ce titre."
+   },
+   {
+    "cible": "cela ne va pas; s’il agissait ainsi, il abandonnerait le fruit de la palme de ʿaǧwa mesurant quinze ṣāʿ, prendrait à sa place une palme de kabīs mesurant dix uṣʿ, quinze ṣāʿ, et abandonnerait celle qui a dix uṣʿ de kabīs : comme s’il avait acheté la ʿaǧwa contre le kabīs avec surévaluation»",
+    "note": "Réponse de Mālik (مَالِك) au cas du palmier à choisir: abandonner la palme de ʿaǧwa (عَجْوَةٍ) mesurant quinze ṣāʿ (صاع) pour une palme de kabīs (كَابِس) mesurant dix uṣʿ (أَصْعَ), soit quinze ṣāʿ, revient à acheter la ʿaǧwa contre le kabīs avec surévaluation, ribā (الربا) illicite. La règle posée par le livre: le mis en option est réputé s’être transféré, ce qui vicie toute exception non déterminée parmi des espèces inégales."
+   }
+  ],
+  "points": [
+   "La vente du bon contre son semblable exige la mesure pour mesure, d’après le ḥadīth (حَدِيث) saḥīḥ (صحيح) de Muslim (مسلم), toute espèce formant un seul ǧins (الجن) malgré la pluralité de ses types.",
+   "La surévaluation entre bon et mauvais est refusée: qualifier inégalement ne crée pas d’inégalité coutumière, et la prendre en compte ruinerait le chapitre des ventes, deux contreparties étant rarement sans différence.",
+   "Vendre les dattes communes contre des dirhams, puis acheter du ǧanīb (جنيب) avec ces dirhams: deux ventes successives où le ribā (الربا) n’entre pas, et qui ne sont pas une ḥīla (حيلة) pour surévaluer.",
+   "Le crédit ne doit pas entrer dans le crédit: la résolution avant la prise est blâmée, le kālāʾ (الْكَالَاءِ) contre kālāʾ étant interdit, et le louage suit la même règle de restitution au prorata."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ḍiyāfa",
+    "ar": "ضيافة",
+    "fr": "surévaluation du bon contre le mauvais"
+   },
+   {
+    "translit": "ṣāʿ",
+    "ar": "صاع",
+    "fr": "mesure de capacité pour grains et fruits secs"
+   },
+   {
+    "translit": "aǧnīb",
+    "ar": "أَجْنِيبٌ",
+    "fr": "espèce de dattes de qualité"
+   },
+   {
+    "translit": "ǧanīb",
+    "ar": "جنيب",
+    "fr": "dattes nobles citées à Ḫaybar"
+   },
+   {
+    "translit": "rāwiya",
+    "ar": "الراوي",
+    "fr": "cuve à huile servant au salaf"
+   },
+   {
+    "translit": "ruṭab",
+    "ar": "الرطب",
+    "fr": "dattes fraîches encore sur l’arbre"
+   },
+   {
+    "translit": "kālāʾ",
+    "ar": "الْكَالَاءِ",
+    "fr": "crédit contre crédit, échange interdit"
+   },
+   {
+    "translit": "ḫunaybur",
+    "ar": "خُنَيْبُرَ",
+    "fr": "bourg de palmiers au nord de Médine"
+   },
+   {
+    "translit": "uṣʿ",
+    "ar": "أَصْعَ",
+    "fr": "pluriel de ṣāʿ, mesure de capacité"
+   },
+   {
+    "translit": "ṣubr",
+    "ar": "الصبر",
+    "fr": "sac de dattes encore sur le palmier"
+   },
+   {
+    "translit": "bayḍāʾ",
+    "ar": "البيضاء",
+    "fr": "l’orge selon la glose du livre"
+   },
+   {
+    "translit": "aynaquṣ",
+    "ar": "أَيْنَقُصُ",
+    "fr": "forme rare du ḥadīth: s’est-il desséché"
+   }
+  ]
+ },
+ "pdf-hadtan2-6": {
+  "resume": "Leçon sur la muzābana (المزابنة) et la muḥāqala (المحاقلة) d’après le Muwaṭṭaʾ (مُوَطَّأ) de Mālik (مَالِك): trois textes numérotés 1965 à 1967, la notice de Saʿīd (سَعِيد) b. al-Musayyab (المسيب), des gloses. L’analyse définit la muzābana, vente du fruit humide sur pied contre du sec à mesurer, interdite par le gharar (الغرر) et le ribā (الربا), puis la muḥāqala, céréale en épi contre son semblable, et le fermage de la terre contre du blé.",
+  "notes": [
+   {
+    "cible": "… la muḥāqala : acheter le fruit contre le fruit avec plus-value (tafāḍul التفاضل) (تفاضل), et la muzābana : acheter la céréale contre du blé et le fermage de la terre contre du blé» [n° 1967]",
+    "note": "Définitions croisées du texte 1967, transmis de Ibn Šihāb (شهاب) par Saʿīd (سَعِيد) b. al-Musayyab (المسيب): la muḥāqala (المحاقلة) est l’achat du fruit contre le fruit avec tafāḍul (التفاضل), plus-value; la muzābana (المزابنة) est l’achat de la céréale contre du blé ou le fermage de la terre contre du blé. Les numéros 1965 à 1967 du Muwaṭṭaʾ (مُوَطَّأ) dessinent les contours des deux figures."
+   },
+   {
+    "cible": "Saʿīd b. al-Musayyab : Abū أَبُو Muḥammad (مُحَمَّدٌ) al-Maḫzūmī (المخزومي) al-Madanī (الْمَدَنِيّ), maître des fuqahāʾ des Tābiʿūn (التابعون); tous s’accordent à dire que ses rapports mursal مرسل sont les plus authentiques des mursal; il ne prenait pas de cadeau (ʿaṭāʾ عَطَاء) (عطاء)",
+    "note": "Notice du grand maître médinois: Abū (أَبُو) Muḥammad (مُحَمَّدٌ) al-Maḫzūmī (المخزومي) al-Madanī (الْمَدَنِيّ), maître des fuqahāʾ (فُقَهَاء) des Tābiʿūn (التابعون), né en l’an 15 ou 21, mort en 93 ou 94 de l’Hégire. Ses rapports mursal (مرسل) sont tenus pour les plus authentiques; il refusait le cadeau (ʿaṭāʾ عَطَاء). Mālik (مَالِك) puise chez lui les définitions du chapitre, gage d’authenticité de la tarǧamat (ترجمة) ar-rāwī (الرَّاوِي)."
+   },
+   {
+    "cible": "vente corrompue par le gharar الغرر et le risque; si les deux contreparties sont ribawiyya ربوي la cause est le ribā (الربا) et le gharar, sinon le gharar seul",
+    "note": "L’interdiction fait l’unanimité: la muzābana (المزابنة) est vente corrompue par le gharar (الغرر) et le risque. La cause se dédouble: ribā (الربا) quand les deux contreparties sont ribawiyya (ربوي), le doute sur la plus-value valant certitude; gharar (الغرر) seul sinon, aucun contractant ne sachant s’il sera gagnant ou perdant. Le livre en tire des formes élargies, jusqu’aux habits garantis contre un nombre nommé de qamīṣ (القميص), spéculation et pari."
+   },
+   {
+    "cible": "quiconque possède une terre la cultive ou la fait cultiver par son frère, sans la donner à métayage pour un tiers, un quart ou une nourriture déterminée",
+    "note": "La muḥāqala (المحاقلة) au second sens, fermage de la terre contre ce qui en sort, demeure non licite dans le madhhab (مذهب) de Mālik (مَالِك), d’après le ḥadīth (حَدِيث) de Rāfiʿ (رَافِعٍ) b. Ḫadīj (خديج) rapporté par Abū (أَبُو) Dāwūd (دَاوُدُ) et Ibn Māǧah (ماجه). Le livre rappelle toutefois le chapitre propre du kirāʾ (كراء) al-arḍ (الأرض) renvoyé à la troisième année du cycle secondaire."
+   }
+  ],
+  "points": [
+   "La muzābana (المزابنة) est la vente du humide sur les têtes des arbres contre du sec récolté, à mesurer ou au ḫars (خَرَّ), l’estimation; tous les savants l’interdisent comme vente corrompue par le gharar (الغرر).",
+   "La muḥāqala (المحاقلة) couvre au premier sens la céréale en épi contre grain pur à l’estime, visée par l’interdiction; au second sens, le fermage de la terre, Mālik (مَالِك) lui consacre un chapitre propre.",
+   "Saʿīd (سَعِيد) b. al-Musayyab (المسيب), maître des fuqahāʾ (فُقَهَاء) des Tābiʿūn (التابعون), fournit les chaînes les plus sûres; ses rapports mursal (مرسل) sont jugés les plus authentiques des mursal.",
+   "Le texte 1969 étend la muzābana (المزابنة) aux baies de genévrier, au ḫabaṭ (الخَبَطِ), au nawā (نوى), au kattān (الكتان) et au qaḍb (الْقَضْبُ); les questions renvoient au commentaire d’az-Zarqānī (الزَّرْقَانِيّ)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "muzābana",
+    "ar": "المزابنة",
+    "fr": "vente du fruit humide sur pied contre du sec à mesurer"
+   },
+   {
+    "translit": "muḥāqala",
+    "ar": "المحاقلة",
+    "fr": "grain en épi contre grain pur, ou fermage de la terre contre du blé"
+   },
+   {
+    "translit": "tafāḍul",
+    "ar": "التفاضل",
+    "fr": "plus-value entre les deux contreparties"
+   },
+   {
+    "translit": "ḫars",
+    "ar": "خَرَّ",
+    "fr": "estimation à vue, sans mesure ni pesée"
+   },
+   {
+    "translit": "al-karm",
+    "ar": "كرم",
+    "fr": "la vigne, désignant ici le raisin"
+   },
+   {
+    "translit": "az-zabīb",
+    "ar": "الزبيب",
+    "fr": "raisins secs"
+   },
+   {
+    "translit": "qamīṣ",
+    "ar": "القميص",
+    "fr": "chemise, habit garanti contre un nombre nommé"
+   },
+   {
+    "translit": "ḥaql",
+    "ar": "الحقل",
+    "fr": "le labour, racine de muḥāqala"
+   },
+   {
+    "translit": "mursal",
+    "ar": "مرسل",
+    "fr": "rapport dont le Compagnon intermédiaire n’est pas nommé"
+   },
+   {
+    "translit": "ḫabaṭ",
+    "ar": "الخَبَطِ",
+    "fr": "produit cité parmi les formes élargies de la muzābana"
+   },
+   {
+    "translit": "sāʿ",
+    "ar": "ساع",
+    "fr": "mesure de capacité"
+   },
+   {
+    "translit": "kirāʾ",
+    "ar": "كراء",
+    "fr": "louage, ici de la terre"
+   }
+  ]
+ },
+ "pdf-hadtan2-7": {
+  "resume": "Première leçon sur le ṣarf (الصرف), vente de l’or contre l’argent, d’après le Muwaṭṭaʾ (مُوَطَّأ) de Mālik (مَالِك) commenté par al-Zarqānī (الزَّرْقَانِيّ): l’āṯar (أثر) d’ʿUmar (عمر) b. al-Ḫaṭṭāb (الخطاب), le rapport de Ṭalḥa (طلحة) par Mālik b. Aws, l’avis sur le dirham falsifié. L’analyse définit le ṣarf, porte étroite du ribā (الربا), exige la munāǧaza (مناجزة), puis statue le change de la dette et la promesse de change.",
+  "notes": [
+   {
+    "cible": "et n’en vendez rien à distance contre du comptant; s’il te demande un délai jusqu’à rentrer chez lui, ne le lui accorde pas; je crains pour vous le ramāʾ (رَمَى), et le ramāʾ est le ribā (الربا)",
+    "note": "L’āṯar (أثر) d’ʿUmar (عمر) b. al-Ḫaṭṭāb (الخطاب) fonde le chapitre: pareil contre pareil pour l’or et l’argent, rien à distance contre du comptant. Le livre glose ramāʾ (رَمَى) comme le ribā (الربا), accroissement et délai, et explique la crainte du calife: le retard ouvre la porte à la plus-value dissimulée. Le texte n° 1981 fournit la preuve première de l’école de Mālik (مَالِك) sur l’interdiction de tout ṣarf (الصرف) différé."
+   },
+   {
+    "cible": "Ṭalḥa (طلحة) b. ʿUbaydallāh عُبَيْد الله m’a convié, nous nous sommes éprouvés l’un l’autre (fatarāwaḍnā فَتَرَاوَضْنَا) (فَتَرَاوَضْنَا) jusqu’au change achevé, et il prit l’or tout entier dans sa main, puis il dit : jusqu’à ce que me vienne mon trésorier (ḫāzin خازن) (خازن) de la Ġāʾba (الغائب), pendant que ʿUmar b. al-Ḫaṭṭāb écoutait. ʿUmar dit : par Dieu, ne t’en sépare pas avant de l’avoir pris de lui",
+    "note": "L’épisode de Ṭalḥa (طلحة) b. ʿUbaydallāh (عُبَيْد الله) illustre la munāǧaza (مناجزة): le change achevé, le rapporteur voulut attendre son ḫāzin (خازن) de la Ġāʾba (الغائب); ʿUmar (عمر), qui écoutait, l’en empêcha puis rappela le ḥadīth (حَدِيث) du Prophète: or contre argent, ribā (الربا) sauf haʾ (هاء) et haʾ. Le n° 1987 du Muwaṭṭaʾ (مُوَطَّأ) le conserve par la voie de Mālik (مَالِك) b. Aws."
+   },
+   {
+    "cible": "Mālik b. Aws b. al-Ḥadatān que Dieu l’agrée : Madanī (المدني); sa Compagnie est discutée; il a rapporté de ʿUmar, ʿUṯmān (عثمان), ʿAlī (عَلِيّ), al-ʿAbbās (عباس), Ṭalḥa, az-Zubayr الزبير, Saʿd (سعد) et un groupe; az-Zuhrī (الزهري), Muḥammad (مُحَمَّدٌ) b. al-Munkadir et d’autres ont rapporté de lui; mort en l’an 92, âgé de 94 ans.",
+    "note": "Notice du rapporteur du ḥadīth (حَدِيث) de Ṭalḥa (طلحة): Mālik (مَالِك) b. Aws b. al-Ḥadatān, Madanī (المدني), sa Compagnie est discutée, mort en l’an 92 à l’âge de 94 ans. Il rapporte d’ʿUmar (عمر), d’ʿUṯmān (عثمان), d’ʿAlī (عَلِيّ), de Ṭalḥa et d’az-Zubayr (الزبير); az-Zuhrī (الزهري) rapporte de lui. La réserve relevée sur sa fiabilité donne la mesure de l’exigence critique sur l’isnād (إِسْنَاد) dans le commentaire d’al-Zarqānī (الزَّرْقَانِيّ)."
+   },
+   {
+    "cible": "sa sagesse apparaît à l’époque moderne sous les mutations rapides d’instant en instant sur les marchés (la Bourse) et la vente de l’or et des devises : un léger retard y entraîne parfois des écarts pouvant atteindre des millions",
+    "note": "La munāǧaza (مناجزة) fait l’unanimité des savants; sa sagesse éclate aujourd’hui: sur les marchés, un léger retard dans la prise de l’or ou des devises engendre des écarts de cours immenses, portes ouvertes au différend, à la fraude et à la dévoration illégale des biens. Le livre prolonge la règle du ṣarf (الصرف) jusqu’aux transactions contemporaines et rappelle la promesse de change (mawāʿada مواعدة), non permise par le retard qu’elle porte."
+   }
+  ],
+  "points": [
+   "Le ṣarf (الصرف) porte sur l’or et l’argent et sur ce qui tient leur lieu dans la thésaurisation (ṯamaniyya الثمنية), comme les papiers-monnaie; il est l’une des plus étroites portes du ribā (الربا), selon Ibn Rušd (رشد).",
+   "La munāǧaza (مناجزة), prise des deux contreparties dans la séance du contrat, est veillée par ʿUmar (عمر) b. al-Ḫaṭṭāb (الخطاب) lui-même dans l’épisode de Ṭalḥa (طلحة), aucun retard n’étant toléré.",
+   "Aucun ṣarf (الصرف) différé n’est permis, ni entre monnaies locales ni étrangères; la sagesse de la condition éclate à l’époque moderne, les écarts de cours sur les marchés pouvant atteindre des millions.",
+   "Les écoles divergent sur le change de la dette: Abū (أَبُو) Ḥanīfa (حنيفة) permet les deux formes, aš-Šāfiʿī (الشافعي) une seule, et le madhhab (مذهب) de Mālik (مَالِك) est le plus pesant sur la munāǧaza (مناجزة)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ṣarf",
+    "ar": "الصرف",
+    "fr": "vente de l’or contre l’argent"
+   },
+   {
+    "translit": "munāǧaza",
+    "ar": "مناجزة",
+    "fr": "échange séance tenante des deux contreparties"
+   },
+   {
+    "translit": "murāṭala",
+    "ar": "المراطلة",
+    "fr": "échange au poids entre espèces semblables"
+   },
+   {
+    "translit": "mubādala",
+    "ar": "المبادلة",
+    "fr": "échange au compte entre espèces semblables"
+   },
+   {
+    "translit": "ramāʾ",
+    "ar": "رَمَى",
+    "fr": "le ribā, entendu comme accroissement et délai"
+   },
+   {
+    "translit": "fatarāwaḍnā",
+    "ar": "فَتَرَاوَضْنَا",
+    "fr": "nous nous sommes éprouvés à l’allée et venue du marchandage"
+   },
+   {
+    "translit": "ḫāzin",
+    "ar": "خازن",
+    "fr": "trésorier"
+   },
+   {
+    "translit": "Ġāʾba",
+    "ar": "الغائب",
+    "fr": "lieu proche de Médine où se trouvent des biens"
+   },
+   {
+    "translit": "taqābuḍ",
+    "ar": "التقابض",
+    "fr": "prise des deux contreparties avant séparation"
+   },
+   {
+    "translit": "mawāʿada",
+    "ar": "مواعدة",
+    "fr": "promesse de change, non permise"
+   },
+   {
+    "translit": "ṯamaniyya",
+    "ar": "الثمنية",
+    "fr": "qualité de prix et de thésaurisation"
+   },
+   {
+    "translit": "naqāʾ",
+    "ar": "نقاء",
+    "fr": "or affiné"
+   }
+  ]
+ }
+}

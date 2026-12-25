@@ -1,0 +1,358 @@
+{
+ "pdf-hadtan2-12": {
+  "resume": "Leçon du fiqh (فِقْه) de la vente consacrée au salam sur les denrées : concept dans la langue et la Loi, licéité prouvée par le Coran, la Sunna (سُنَّة) et le consensus, six conditions du salam sur les denrées, puis l-iqāla (الإقالة) à l’échéance : ses cas, son fondement de bonté, et l’interdiction de tout accroissement de prix ou de terme.",
+  "notes": [
+   {
+    "cible": "« il n’y a point de mal que l’homme fasse une avance (yusallifa) (يُسلِّف) à l’homme en nourriture décrite, à un prix connu, à un terme nommé, pour autant qu’elle ne soit pas dans une culture dont la maturité n’est pas apparue, ni des dattes dont la maturité n’est pas apparue»",
+    "note": "Texte ouvert du cours : Mālik (مَالِك) rapporte par Nāfiʿ (نافع) de ʿAbdallāh (عَبْدَاللَّه) b. ʿUmar (عمر) cette concession sous le numéro 2005 du Muwaṭṭaʾ (مُوَطَّأ). Toutes les conditions du salam s’y trouvent déjà : nourriture décrite, prix connu, terme nommé. L’exclusion de la culture et des dattes dont la maturité n’est pas apparue frappe un corps déterminé qui peut périr, où la vente ne s’accomplit pas, contrairement au décrit dont le semblable tient lieu."
+   },
+   {
+    "cible": "« notre doctrine pour celui qui a fait une avance en nourriture à un prix connu, à un terme nommé : l’échéance arrive et l’acheteur ne trouve pas chez le vendeur l’équivalent de ce qu’il avait acheté, et il l-iqāl (أقال), il ne lui convient alors de n’en prendre que du numéraire, de l’or ou un équivalent (ḍimma الضم) (ذمة) de ce qu’il lui avait versé au corps;",
+    "note": "Doctrine de l’école sur l-iqāla (الإقالة) à l’échéance : si le vendeur manque du délivré, l’acheteur ne prend que du numéraire, de l’or, ou un équivalent en ḍimma (الضم) de son capital. Toute autre marchandise, ou toute conversion en nourriture différente, tombe sous la vente de nourriture avant réception pleine, interdite par la Sunna (سُنَّة). L’édition imprime le numéro 2006 pour les quatre textes, duplicata consigné dans le cours : une initiation discrète à la critique d’édition."
+   },
+   {
+    "cible": "« contrat d’échange qui engendre l’occupation d’une dette, hors corps et hors usufruit, contreparties non équivalentes»",
+    "note": "Définition technique d’Ibn ʿArafa (عرفة), glosée par ar-Raṣṣāʿ (الرَّصَّاع) dans ses ḥudūd (حدود) : la méthode du manuel consiste à démonter chaque membre. « contrat d’échange» vise tout échange ; « occupation d’une dette» exclut les corps déterminés ; « hors corps» écarte la vente à terme, contraire du salam ; « hors usufruit» écarte le louage garanti ; « contreparties non équivalentes» sépare le salam du salaf (سلف) où l’équivalence est exigée."
+   },
+   {
+    "cible": "quand il l-iqāl et lui rend son prix, c’est comme s’il lui avait acheté la denrée qu’il ne lui avait point délivrée ni point reçue, la Loi y a concédé une facilité pour les gens et une miséricorde envers eux; le but de l-iqāla est la bonté et la bienfaisance.",
+    "note": "Le fondement de l-iqāla (الإقالة) : la bonté et la bienfaisance, non le rang de la vente. Le cours l’atteste : l-iqāla est licite à l’unanimité de Mālik (مَالِك), d’Abū (أَبُو) Ḥanīfa (حنيفة) et d’aš-Šāfiʿī (الشافعي), mais sans aucun accroissement de prix ni de terme, ni diminution ; sinon elle devient vente de denrée avant réception pleine. La distinction entre concession fondée sur la bonté et vente fondée sur la mesure structure tout le chapitre des denrées."
+   }
+  ],
+  "points": [
+   "Le salam repose sur l’idée d’origine : le paiement comptant est l’origine des ventes, et la Loi n’admet le différé du délivré que pour l’usage des gens et leur besoin, en concession exceptionnelle.",
+   "La licéité du salam s’appuie sur trois preuves conjointes : le verset de la dette de la sourate al-Baqara (الْبَقَرَة), la parole du Prophète arrivant à Médine rapportée par al-Buḫārī (البخاري), et le consensus consigné par al-Qurṭubī (القرطبي).",
+   "Les six conditions du salam sur les denrées, paiement comptant du capital, terme connu, quantité mesurée par mesure, poids ou nombre, description selon les besoins, dette dans le patrimoine, absence de réciprocité, forment une grille de lecture de tous les contrats différés.",
+   "L-iqāla (الإقالة) sur la denrée, concédée pour la bonté et la bienfaisance, ne tient qu’à l’échéance et sans accroissement de prix ni de terme ; cette mesure protège l’acheteur comme le vendeur et interdit de déguiser une vente en résiliation."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "tamhīd",
+    "ar": "تَمْهِيد",
+    "fr": "exposé liminaire de la leçon"
+   },
+   {
+    "translit": "al-aḥādīṯ",
+    "ar": "الأَحَادِيث",
+    "fr": "les textes prophétiques qui ouvrent le cours"
+   },
+   {
+    "translit": "Muwaṭṭaʾ",
+    "ar": "مُوَطَّأ",
+    "fr": "recueil de Mālik, source des textes du cours"
+   },
+   {
+    "translit": "l-iqāla",
+    "ar": "الإقالة",
+    "fr": "délaissement du bien vendu à son vendeur contre son prix"
+   },
+   {
+    "translit": "ḍimma",
+    "ar": "الضم",
+    "fr": "dette portée au patrimoine au lieu du corps"
+   },
+   {
+    "translit": "gharar",
+    "ar": "الغرر",
+    "fr": "aléa qui conduit à contest et querelle"
+   },
+   {
+    "translit": "Sunna",
+    "ar": "سُنَّة",
+    "fr": "tradition prophétique, seconde preuve de la licéité"
+   },
+   {
+    "translit": "al-Baqara",
+    "ar": "الْبَقَرَة",
+    "fr": "sourate des versets cités sur la dette et la vente"
+   },
+   {
+    "translit": "ʿaǧwa",
+    "ar": "عَجْوَةٍ",
+    "fr": "variété réputée de dattes"
+   },
+   {
+    "translit": "ṣayḥānī",
+    "ar": "الصَّيْحَانِيَ",
+    "fr": "autre variété de dattes citée en équivalent"
+   },
+   {
+    "translit": "kālāʾ",
+    "ar": "الْكَالَاءِ",
+    "fr": "vente d’une dette contre une dette, interdite"
+   },
+   {
+    "translit": "ribawī",
+    "ar": "الربوي",
+    "fr": "sujet au ribā, où la parité est exigée"
+   }
+  ]
+ },
+ "pdf-hadtan2-13": {
+  "resume": "Leçon sur la vente de nourriture contre nourriture : espèces de nourriture, catégories ribawī (الربوي), et règles de la munāǧaza (مناجزة) et de la mumāṯala (المماثلة). Trois textes du Muwaṭṭaʾ (مُوَطَّأ), la notice de Saʿd (سعد) b. Abī (أَبِي) Waqqāṣ (وقاص), puis l’exposé de la ʿilla (العلة) du ribā (الربا) et des jugements de la vente au gros.",
+  "notes": [
+   {
+    "cible": "on dit qu’un âne de Saʿd (سعد) b. Abī (أَبِي) Waqqāṣ (وقاص) avait brouté; il dit à son serviteur : « prends de la farine de ta famille et achète avec elle de l’orge, et ne prends que son équivalent»",
+    "note": "Le cours ouvre sur un rapport de compagnon, non sur une parole prophétique : la formule « on dit » signale la transmission par renommée, sous le numéro 2007 du Muwaṭṭaʾ (مُوَطَّأ). Sulaymān (سُلَيْمَانُ) b. Yasār (يسار) rapporte l’ordre de Saʿd (سعد) à son serviteur : échanger la farine contre l’orge à l’équivalent. Mālik (مَالِك) y fonde la parité exigée dans l’espèce unique, et rappelle plus loin une version par Ṭāwūs (طَاوُوس) avec « c’est la doctrine chez nous»."
+   },
+   {
+    "cible": "« la doctrine commune chez nous : le blé ne se vend pas contre blé, ni les dattes contre dattes, ni le blé contre le fruit, ni le fruit contre les raisins secs, ni le blé contre les raisins secs, ni rien de toute la nourriture, sinon main contre main; si quelque délai entre dans cela, cela ne se tient point et devient illicite, et rien de toute l’aumône sinon main contre main»",
+    "note": "Mālik (مَالِك) énonce ici la doctrine médinoise consignée au numéro 2010 : toute nourriture, espèce unie ou différente, exige la munāǧaza (مناجزة), l’échange main contre main ; le délai invalide. Le cours lit cette doctrine à la lumière du ḥadīth (حَدِيث) de Muslim (مسلم) sur l’or contre l’or et le blé contre le blé : la munāǧaza y est stipulée de toute manière, et le ǧumhūr (الجمهور) tient blé, orge, dattes et sel pour autant d’espèces indépendantes."
+   },
+   {
+    "cible": "L’alimentation (al-iqtāt) (القوت) : ce par quoi se tient la structure de l’homme et se nourrissent les corps de façon durable; entre dans l’alimentation ce qui tient lieu de nourriture, comme le sel et l’ail.",
+    "note": "Le cours déplie la ʿilla (العلة) de l’interdiction chez Mālik (مَالِك) : alimentation, conservation, transformation. Cette définition de l’alimentation, ce qui soutient durablement les corps, avec al-idḫār (الادخار), le stockage sans corruption, explique pourquoi le Prophète a désigné le blé comme aliment le plus élevé et l’orge comme le plus humble : l’espèce du milieu s’y introduit à plus forte raison, quatre mentions suffisent à embrasser toute nourriture."
+   },
+   {
+    "cible": "que ni l’un des deux contractants ne connaisse la quantité de sa nourriture; la vente de nourriture contre nourriture au gros n’est pas licite si l’un des deux connaît la quantité de sa nourriture, pour la tromperie et la fourberie qu’il contient.",
+    "note": "Condition du gros : l’ignorance réciproque des quantités. Le cours cite la doctrine de Mālik (مَالِك) : qui vend au gros une nourriture dont il connaît la quantité en cachant celle de l’acheteur, la vente ne se tient point ; l’acheteur peut ratifier ou rendre la nourriture. Cette règle rejoint la protection de l’assentiment de l’acheteur et prépare la question du monopole et de la muzābana (المزابنة) traitée plus loin."
+   }
+  ],
+  "points": [
+   "La vente de nourriture contre nourriture tourne autour de deux notions complémentaires : la munāǧaza (مناجزة) toujours exigée, et la mumāṯala (المماثلة) qui varie selon que l’espèce est unique ou différente.",
+   "La ʿilla (العلة) de l’interdiction chez Mālik (مَالِك) réunit alimentation, conservation et transformation ; la nourriture ribawī (الربوي) exige la parité dans l’espèce unique, tandis que le profit inégal devient licite lorsque les espèces diffèrent.",
+   "Les espèces se comptent par l’unité des utilités : la farine compte avec le blé, toutes les sortes de dattes comptent pour une espèce, ce qui fonde la parité et interdit le profit inégal entre elles.",
+   "Le cours s’achève sur la vente au gros, licite entre espèces différentes à condition d’ignorance mutuelle des quantités, et annonce la leçon suivante sur la ḥawāla (الحوالة) et le monopole sur les denrées."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "mumāṯala",
+    "ar": "المماثلة",
+    "fr": "parité des deux contreparties dans l’espèce unique"
+   },
+   {
+    "translit": "munāǧaza",
+    "ar": "مناجزة",
+    "fr": "échange main contre main, sans aucun délai"
+   },
+   {
+    "translit": "ribawī",
+    "ar": "الربوي",
+    "fr": "nourriture soumise au ribā de l’excès"
+   },
+   {
+    "translit": "ribā",
+    "ar": "الربا",
+    "fr": "accroissement interdit dans l’échange des espèces"
+   },
+   {
+    "translit": "ʿilla",
+    "ar": "العلة",
+    "fr": "cause légale qui fonde le jugement"
+   },
+   {
+    "translit": "al-idḫār",
+    "ar": "الادخار",
+    "fr": "acceptation du stockage sans corruption"
+   },
+   {
+    "translit": "ṣāʿ",
+    "ar": "صاع",
+    "fr": "mesure de capacité des denrées"
+   },
+   {
+    "translit": "ḥašaf",
+    "ar": "حَشَفٍ",
+    "fr": "variété de dattes citée dans l’approfondissement"
+   },
+   {
+    "translit": "ʿaǧwa",
+    "ar": "عَجْوَةٍ",
+    "fr": "variété réputée de dattes"
+   },
+   {
+    "translit": "ǧumhūr",
+    "ar": "الجمهور",
+    "fr": "le plus grand nombre des savants"
+   },
+   {
+    "translit": "Ṭāwūs",
+    "ar": "طَاوُوس",
+    "fr": "transmetteur d’une version du récit rapporté par Mālik"
+   },
+   {
+    "translit": "Ṣaḥīḥ",
+    "ar": "صحيح",
+    "fr": "recueil authentique de Muslim cité par le cours"
+   }
+  ]
+ },
+ "pdf-hadtan2-14": {
+  "resume": "Chapitre de questions diverses sur la nourriture : la vente contre une partie du numéraire non autonome jugée par Saʿīd (سَعِيد) b. al-Musayyab المسيب, la ḥawāla (الحوالة) des denrées licite si la nourriture est une avance, interdite si c’est un achat, puis le monopole iḥtikār (الاحتكار) défini par al-Bāǧī (الباجي) et Ibn ʿArafa (عرفة), ses quatre conditions et le marché d-ʿUmar (عمر) b. al-Ḫaṭṭāb (الخطاب).",
+  "notes": [
+   {
+    "cible": "« qu’il interrogea Saʿīd (سَعِيد) b. al-Musayyab المسيب et dit : je suis un homme qui achète de la nourriture provenant des reconnaissances du Ǧār (جار); parfois j’achète pour un dinar et un demi-dirham, puis-je prendre, pour la moitié, de la nourriture? Saʿīd dit : non; mais acquitte un dirham entier et prends de sa main la nourriture»",
+    "note": "Premier texte, numéro 2012 : Mālik (مَالِك) rapporte de Muḥammad (مُحَمَّدٌ) b. ʿAbdallāh (عَبْدَاللَّه) b. Abī (أَبِي) Maryam une consultation du savant Saʿīd (سَعِيد) b. al-Musayyab المسيب. Les reconnaissances du Ǧār (جار) sont des papiers donnant droit à nourriture; le demandeur achète pour un dinar et un demi-dirham. La réponse tranche : verser le dirham entier et prendre, en vente autonome, de la nourriture pour le surplus ; la partie non autonome du numéraire ne peut servir de prix."
+   },
+   {
+    "cible": "« si celui qui détient la nourriture ne détient qu’une nourriture achetée et veut transférer son débiteur contre une nourriture achetée, cela ne se tient point : c’est une vente de nourriture avant réception pleine; si la nourriture est une avance (salaf) (السلف) à terme, il n’y a point de mal à transférer son débiteur contre elle; car cela n’est point une vente»",
+    "note": "Texte du numéro 2015 sur la ḥawāla (الحوالة) des denrées : Mālik (مَالِك) distingue selon l’origine de la nourriture transférée. Née d’un achat, la ḥawāla tombe sous la revente de nourriture avant réception pleine ; née d’une avance (salaf) (السلف) à terme, elle est licite, car l’avance se fonde sur la bonté, non sur la mesure. Le cours tire la règle : la ḥawāla n’est point une vente, elle décharge la dette par son semblable, comme la société, la tawliya et l-iqāla (الإقالة)."
+   },
+   {
+    "cible": "« le monopole : le stockage du bien vendu et la recherche du profit par le maniement des marchés»",
+    "note": "Double définition du monopole : al-Bāǧī (الباجي) dans al-Muntaqā (الْمُنْتَقَى) vise le stockage du bien vendu et la quête du profit par le maniement des marchés ; Ibn ʿArafa (عرفة) précise ce qui est détenu par contrepartie, or ou argent, retenu pour la hausse du prix. Ses membres excluent le détenu par agriculture ou don, et la retenue pour la subsistance de la famille. La définition technique prépare les quatre conditions posées ensuite par le cours."
+   },
+   {
+    "cible": "« pas de monopole sur notre marché : que nul ne vienne, de sa propre main, avec le surplus de ce qu’il détient, vers une subsistance parmi les subsistances de Dieu le Très-Haut sur notre place, pour la monopoliser contre nous; mais tout importateur qui apporte sur son dos, en hiver comme en été, est l’invité de ʿUmar : qu’il vende comme Dieu veut et retienne comme Dieu veut»",
+    "note": "Parole d-ʿUmar (عمر) b. al-Ḫaṭṭāb (الخطاب), numéro 2020 du Muwaṭṭaʾ (مُوَطَّأ) : la politique du calife sur le marché médinois. L’iḥtikār (الاحتكار) est réprimé : nul ne réserve une subsistance des subsistances de Dieu pour en attendre la hausse ; l’importateur qui porte sa marchandise sur son dos, hiver et été, reste libre de vendre et de retenir, honoré du titre d’invité. Le cours y raccroche la règle de la considération de l’intérêt public et l’épisode de Ḥāṭib (حاطب) b. Abī (أَبِي) Baltaʿa (بلتعة)."
+   }
+  ],
+  "points": [
+   "La vente de nourriture contre une partie du numéraire non autonome se résout par une vente autonome : verser la pièce entière et prendre du surplus une marchandise distincte, solution donnée par Saʿīd (سَعِيد) b. al-Musayyab المسيب.",
+   "La ḥawāla (الحوالة) sur les denrées suit l’origine de la nourriture : interdite si elle vient d’un achat, licite si elle vient d’une avance à terme, car l’achat relève de la mesure et l’avance de la bonté.",
+   "Le monopole iḥtikār (الاحتكار) se définit par le stockage du bien vendu pour la hausse du prix ; ses conditions, acheté du marché, besoin des gens, visée commerciale, nuisance effective, excluent l’agriculteur et le père de famille.",
+   "Le récit d-ʿUmar (عمر) b. al-Ḫaṭṭāb (الخطاب) montre la sauvegarde des besoins des gens : l’importateur est l’invité du calife, le monopolisateur est contraint de vendre selon la considération de l’intérêt public."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ḥawāla",
+    "ar": "الحوالة",
+    "fr": "transfert de la dette d’une dette vers une autre"
+   },
+   {
+    "translit": "iḥtikār",
+    "ar": "الاحتكار",
+    "fr": "stockage du bien vendu pour la hausse du prix"
+   },
+   {
+    "translit": "aṣ-ṣukūk",
+    "ar": "الصكوك",
+    "fr": "papiers donnant droit à une nourriture"
+   },
+   {
+    "translit": "ṣakk",
+    "ar": "الصَّكِّ",
+    "fr": "papier où le gouvernant écrit un droit à nourriture"
+   },
+   {
+    "translit": "al-Ǧār",
+    "ar": "جار",
+    "fr": "lieu littoral où la nourriture se répartit par reconnaissances"
+   },
+   {
+    "translit": "al-ḥakar",
+    "ar": "حكر",
+    "fr": "stockage de nourriture dans l’attente de la cherté"
+   },
+   {
+    "translit": "muzābana",
+    "ar": "المزابنة",
+    "fr": "vente réprouvée au rang de la mesure"
+   },
+   {
+    "translit": "salaf",
+    "ar": "سلف",
+    "fr": "avance à terme sur les denrées"
+   },
+   {
+    "translit": "al-Bāǧī",
+    "ar": "الباجي",
+    "fr": "commentateur du Muwaṭṭaʾ, auteur d’al-Muntaqā"
+   },
+   {
+    "translit": "al-Muntaqā",
+    "ar": "الْمُنْتَقَى",
+    "fr": "glose d’al-Bāǧī sur le Muwaṭṭaʾ"
+   },
+   {
+    "translit": "Ḫālid",
+    "ar": "خالد",
+    "fr": "débiteur intermédiaire dans l’exemple de la ḥawāla"
+   },
+   {
+    "translit": "mawlā",
+    "ar": "مَوْلَى",
+    "fr": "lien de clientèle cité dans le récit du marché"
+   }
+  ]
+ },
+ "pdf-hadtan2-15": {
+  "resume": "Leçon sur ce qui est licite dans la vente du bétail et l’avance sur lui : trois ḥadīth (حَدِيث) du Muwaṭṭaʾ (مُوَطَّأ), dont la vente par ʿAlī (عَلِيّ) d’un chameau contre vingt, les quatre formes de l’échange d’un animal contre son semblable avec accroissement de dirhams, la divergence des écoles sur la vente à terme, puis la licence de vendre l’animal avant réception lorsque le prix est comptant.",
+  "notes": [
+   {
+    "cible": "« vendit un chameau à lui, nommé ʿUṣayfir, contre vingt chameaux, à terme»",
+    "note": "Le cours s’ouvre sur la vente d-ʿAlī (عَلِيّ) b. Abī (أَبِي) Ṭālib (طَالِب), rapportée par Ṣāliḥ (صَالِح) b. Kaysān (كيسان), de Ḥasan (الحسن) b. Muḥammad (مُحَمَّدٌ) b. ʿAlī (عَلِيّ), petit-fils du rapporteur : un chameau nommé Usayfir contre vingt, à terme. La ʿilla (فالعلة) de la licence est la différence des utilités : le grand chameau ne vaut pas le petit, l’espèce unique devient deux espèces et l’accroissement ne relève plus du ribā (الربا)."
+   },
+   {
+    "cible": "Ses mérites sont nombreux; un des scribes de la Révélation; parmi les annoncés du Paradis; connu pour l’ascèse, le courage et l’éloquence.",
+    "note": "Notice du rapporteur, pièce de la science des hommes : ʿAlī (عَلِيّ) b. Abī (أَبِي) Ṭālib (طَالِب), cousin et gendre du Messager de Dieu, scribe de la Révélation, quatrième calife, mort en l’an 40 de l’Hégire. Scribes et annoncés du Paradis, ascèse, courage et éloquence : les mérites rassemblés fondent l’autorité du rapport sur la vente du chameau contre vingt, et donnent aux élèves un modèle de tarǧamat (ترجمة) ar-rāwī (الرَّاوِي)."
+   },
+   {
+    "cible": "L’interdiction sans réserve, que les qualités s’accordent ou diffèrent : madhhab مذهب d’Abū Ḥanīfa (حنيفة), par la parole du Très-Haut : « Dieu a licencié la vente et interdit l’usure» [sūrat (سورة) al-Baqara (البقرة) : 275], le ribā est l’accroissement, et ceci est un accroissement.",
+    "note": "La divergence sur la vente d’animal contre animal à terme : aš-Šāfiʿī (الشافعي) l’autorise sans réserve, Abū (أَبُو) Ḥanīfa (حنيفة) l’interdit par le verset du licencié de la vente, l’émir Mālik (مَالِك) retient la licence dès que les utilités diffèrent. Le cours rapporte les réponses de l’école et tranche : l’avis prépondérant est la licence conditionnée, et l’abrogation ne s’établit pas par une conjecture. Le motif est clair : la différence d’utilités fait de l’espèce unique deux espèces."
+   },
+   {
+    "cible": "« il n’y a point de mal à vendre ce que tu as acheté à son semblable, ni à vendre de ce que tu as acheté avant de l’avoir reçu pleinement, à un autre que celui duquel tu l’as acheté, lorsque son prix s’est compté»",
+    "note": "La vente de l’animal avant réception pleine demeure licite, à l’opposé de la nourriture : l’interdiction est spécifique aux denrées, et le prix doit être comptant, non différé. Le cours y lit une finalité : l’échange des utilités généralisé entre les membres de l’humanité, la levée du besoin, marque de la facilité de la Loi ; l’interdiction de certaines formes vise le ribā (الربا) et l’exploitation des besoins."
+   }
+  ],
+  "points": [
+   "La vente d’un animal unique contre un groupe à terme est licite pour la différence des utilités : la monture contre quatre petits chameaux, le chameau de race noble an-naǧīb (نجيب) contre deux chameaux, attestent cette ʿilla (فالعلة).",
+   "Les quatre formes de l’échange animal contre son semblable avec accroissement de dirhams se classent selon le comptant et le différé : deux sont licites, la munāǧaza (مناجزة) et le bétail sur place avec dirhams à terme, deux sont interdites.",
+   "La vente d’animal à terme sans différence d’utilités est réprouvée : avancer le moindre relève de l’avance avec accroissement, avancer le plus grand devient garantie par ǧaʿl (جعل), et la doctrine ramène les textes à l’espèce unifiée.",
+   "Les finalités se dégagent du chapitre entier : sauvegarde des biens, échange des utilités, levée du besoin, interdiction du ribā (الربا) qui exploiterait le besoin de l’homme ; la préparation invite à l’étude du mulāqiḥ (ملقح) et de la gestante al-ḥubla (حبل)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "Abiʿra",
+    "ar": "أَبْعِرَةَ",
+    "fr": "pluriel du chameau, mâle et femelle"
+   },
+   {
+    "translit": "baʿīr",
+    "ar": "البعير",
+    "fr": "le chameau, nom du mâle et de la femelle"
+   },
+   {
+    "translit": "an-naǧīb",
+    "ar": "نجيب",
+    "fr": "chameau de race noble"
+   },
+   {
+    "translit": "ʿilla",
+    "ar": "فالعلة",
+    "fr": "cause légale de la licence ou de l’interdiction"
+   },
+   {
+    "translit": "ribā",
+    "ar": "الربا",
+    "fr": "accroissement interdit dans l’échange"
+   },
+   {
+    "translit": "madhhab",
+    "ar": "مذهب",
+    "fr": "doctrine d’une école juridique"
+   },
+   {
+    "translit": "aš-Šāfiʿī",
+    "ar": "الشافعي",
+    "fr": "imam fondateur d’une école de droit"
+   },
+   {
+    "translit": "ṣaḥīḥ",
+    "ar": "صحيح",
+    "fr": "qualité d’authenticité d’un rapport"
+   },
+   {
+    "translit": "ḥasan",
+    "ar": "الحسن",
+    "fr": "qualité bonne d’un rapport selon at-Tirmiḏī"
+   },
+   {
+    "translit": "al-ḥubla",
+    "ar": "حبل",
+    "fr": "femelle gestante, thème de la leçon suivante"
+   },
+   {
+    "translit": "mulāqiḥ",
+    "ar": "ملقح",
+    "fr": "concept annoncé dans la préparation de la leçon suivante"
+   },
+   {
+    "translit": "Šihāb",
+    "ar": "شهاب",
+    "fr": "nom du maître rapporteur Ibn Šihāb"
+   }
+  ]
+ }
+}
