@@ -1,0 +1,358 @@
+{
+ "pdf-13": {
+  "resume": "Douzième leçon du cours d’al-Ḥadīth (حَدِيث) : les prières surérogatoires après l’aube et l’après-midi. Le Muwaṭṭaʾ (الْمُوَطَّأ) fournit le ḥadīth (حَدِيث) du pair du démon (n° 587), les interdictions d’Abū (أَبُو) Hurayra (هريرة) (n° 591) et le récit des hypocrites (n° 589) ; le corps sépare heures interdites et déconseillées, excepte les rakʿas (رَكْعَةً) de l’aube, la part nocturne, le chafʿ (الشَّفْعِ) et le witr ; l’exploitation ouvre sur le ṭawāf (طَوَاف).",
+  "notes": [
+   {
+    "cible": "En vérité, le soleil se lève avec le pair du démon (qarn ach-chayṭān) ; lorsqu’il s’élève, celui-ci le quitte ; puis lorsqu’il atteint le zénith, il s’y accouple ; lorsqu’il décline, il le quitte ; lorsqu’il s’approche du couchant, il s’y accouple",
+    "note": "Le matn (مَتْن) déroule cinq phases du soleil, chacune ouvrant ou fermant l’heure interdite : le cours glose le pair du démon comme « sa force ». L’isnād (إِسْنَاد) court de Mālik (مَالِك) à Zayd b. Aslam, ʿAṭāʾ (عطاء) b. Yasār (يسار) et ʿAbdallāh (عَبْد الله) aṣ-Ṣanābiḥī (الصنابحي), porté au n° 587 du Muwaṭṭaʾ (الْمُوَطَّأ)."
+   },
+   {
+    "cible": "Dès donc que le bord du soleil paraît, c’est-à-dire sa partie supérieure de son disque, il appartient de retarder la prière jusqu’à ce qu’elle devienne saillante et apparente",
+    "note": "La règle tire du ḥadīth (حَدِيث) du bord du soleil (n° 588) une exigence pratique : attendre que le disque soit tout entier saillant, et à son coucher qu’il ait disparu. Le manuel cite Hichām (هشام) b. ʿUrwa (عُرْوَةَ), et l’ajout d’al-Bukhārī (الْبُخَارِيّ) : « elle se lève entre les deux paires du démon », qui fonde la cause de l’empêchement."
+   },
+   {
+    "cible": "Voilà la prière des hypocrites, voilà la prière des hypocrites, voilà la prière des hypocrites : l’un d’eux s’assoit jusqu’à ce que le soleil jaunisse, et qu’elle se trouve entre les deux paires du démon, ou sur la paire du démon ; puis il se lève et récite quatre rakʿas (رَكْعَةً), sans y évoquer Dieu qu’un peu",
+    "note": "Rapporté d’al-ʿAlāʾ (الْعَلَاء) b. ʿAbd (عبد) ar-Raḥmān (الرَّحْمَٰنُ), entrant chez Anas b. Mālik (مَالِك) après le midi (n° 589) : la triple répétition frappe la négligence, et le cours en tire le statut de la prière obligatoire rattrapée avec excuse, valable même au couchant. La formule « sans y évoquer Dieu qu’un peu » peint l’assiduité sans présence du cœur."
+   },
+   {
+    "cible": "Yaḥyā (يَحْيَى) b. Maʿīn (المعين) dit : ʿAbdallāh aṣ-Ṣanābiḥī, les Médinois rapportent de lui, il ressemble qu’il eut la Compagnie ; les historiens ne portèrent pas de date déterminée pour sa mort",
+    "note": "La rubrique des traductions des transmetteurs forme la science des hommes : Yaḥyā (يَحْيَى) b. Maʿīn (المعين), autorité de la critique, établit la Compagnie probable d’ʿAbdallāh (عَبْد الله) aṣ-Ṣanābiḥī (الصنابحي), et le siège sur la plateforme d’honneur, as-sarīr (السرير), auprès de ʿAbd (عبد) al-Malik (ملك) b. Marwān (مروان) inscrit la transmission dans l’histoire vivante de Médine."
+   }
+  ],
+  "points": [
+   "La leçon distingue deux régimes : le lever et le coucher du soleil rendent la prière surérogatoire interdite, tandis que la suite de l’aube et de l’après-midi ne la rend que déconseillée, distinction demandée par les objectifs mêmes du cours.",
+   "La prière obligatoire demeure valable à toute heure, même au lever et au coucher du soleil ; l’empêchement ne frappe que la surérogatoire, sauf le fidèle sans excuse, que le récit d’Anas sur l’ʿaṣr (عصر) retardée blâme.",
+   "Plusieurs surérogatoires échappent à la déconvenue après l’aube : les deux rakʿas (رَكْعَةً) de l’aube, la part de nuit habituelle, al-ward (ورد), accomplie après le lever, et le chafʿ (الشَّفْعِ) et le witr, sauf si le ṣubḥ (صُبْح) en commun risque d’échapper.",
+   "L’exploitation tire du ḥadīth (حَدِيث) d’at-Tirmidhī (الترمذي) le statut des deux rakʿas (رَكْعَةً) du ṭawāf (طَوَاف) après l’aube et l’après-midi, précédé par la préparation qui annonce déjà les rites funéraires de la leçon treize."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "faǧr",
+    "ar": "الفجر",
+    "fr": "l’aube et sa prière"
+   },
+   {
+    "translit": "ʿaṣr",
+    "ar": "عصر",
+    "fr": "l’après-midi et sa prière"
+   },
+   {
+    "translit": "ach-chayṭān",
+    "ar": "الشيطان",
+    "fr": "le démon"
+   },
+   {
+    "translit": "rakʿa",
+    "ar": "رَكْعَةً",
+    "fr": "l’unité de prière"
+   },
+   {
+    "translit": "maghrib",
+    "ar": "المغرب",
+    "fr": "le coucher du soleil et sa prière"
+   },
+   {
+    "translit": "al-ward",
+    "ar": "ورد",
+    "fr": "la part de prière nocturne habituelle"
+   },
+   {
+    "translit": "ach-chafʿ",
+    "ar": "الشَّفْعِ",
+    "fr": "la prière de deux rakʿas qui précède le witr"
+   },
+   {
+    "translit": "al-witr",
+    "ar": "الوتر",
+    "fr": "la prière impaire qui clôt la nuit"
+   },
+   {
+    "translit": "al-munāfiqīn",
+    "ar": "المنافقين",
+    "fr": "les hypocrites"
+   },
+   {
+    "translit": "ṭawāf",
+    "ar": "طَوَاف",
+    "fr": "la circumambulation de la Maison"
+   },
+   {
+    "translit": "isnād",
+    "ar": "إِسْنَاد",
+    "fr": "la chaîne des garants du récit"
+   },
+   {
+    "translit": "matn",
+    "ar": "مَتْن",
+    "fr": "le texte du ḥadīth, corps du récit"
+   }
+  ]
+ },
+ "pdf-14": {
+  "resume": "Treizième leçon du cours d’al-Ḥadīth (حَدِيث) : les rites funéraires, janāʾiz (الجنائز), du lavage du défunt à la prière. Umm ʿAṭiyya (عطية), n° 595, ʿĀʾicha (عائشة), n° 599, et Ibn ʿUmar (عمر), n° 620, portent lavage, linceul et salām (سَلَام) ; le corps traite l’obligation de suffisance, les trois aspersions, le linceul blanc, puis les quatre takbīr (تَكْبِير) du Najāchī (النجاشي) et l’invocation d’Abū (أَبُو) Hurayra (هريرة).",
+  "notes": [
+   {
+    "cible": "au moment où sa fille fut prise par la mort, et il dit : « Lavez-la trois fois, ou cinq fois, ou davantage encore, avec de l’eau et du sidr ; mettez du camphre, ou quelque chose de camphre, dans la dernière ; et quand vous aurez achevé, avertissez-moi.",
+    "note": "Chaîne médinoise : Ayyūb (أيوب) b. Abī (أَبِي) Tamīma (تميم) as-Sakhtiyānī (السختياني), de Muḥammad (مُحَمَّدٌ) b. Sīrīn (سيرين), d’Umm ʿAṭiyya (عطية) (n° 595). La gradation « trois, cinq, davantage » ouvre la tolérance, l’eau au sidr purifie, le camphre parfume ; le ḥuqq (حق) remis comme étoffe contre la peau porte la bénédiction du vêtement qui touche le corps."
+   },
+   {
+    "cible": "on commence par son flanc droit pour laver ensuite son flanc gauche, on le protège avec l’eau de la tête aux pieds, et l’on a ainsi achevé la première aspersion, qui est faite à l’eau pure",
+    "note": "La description procède par aspersions et par membres : couvrir d’abord la pudeur, commencer par le flanc droit, laver de la tête aux pieds. Le cours appuie cet ordre sur le Ṣaḥīḥ (صحيح) d’al-Bukhārī (الْبُخَارِيّ) : « Commencez par son côté droit et par les membres des ablutions », parole adressée à la laveuse même de la fille du Prophète."
+   },
+   {
+    "cible": "annonça la mort d’an-Najāchī aux gens, le jour même où il mourut, et sortit avec eux jusqu’au lieu de prière",
+    "note": "Le cours commente : le Najāchī (النجاشي) mourut en terre chrétienne où nul ne priait sur lui, la prière du Prophète fut une particularité, et nul autre absent, ghāʾib (الغائب), ne fut pris dans la prière. Le corps du cours tire de ce récit la forme : rangs, quatre takbīr (تَكْبِير), l’imam placé devant le mort présent, aligné devant les priants."
+   },
+   {
+    "cible": "Ô Dieu, il est Ton serviteur, le fils de Ton serviteur, le fils de Ta servante ; il attestait qu’il n’est de dieu que Toi, et que Muḥammad (مُحَمَّدٌ) est Ton serviteur et Ton envoyé, et Tu le sais mieux que nous ; Ô Dieu, s’il a bien agi, accrois son bien ; s’il a mal agi, passe sur ses fautes ; Ô Dieu, ne nous prive pas de sa récompense et ne nous éprouve pas après lui",
+    "note": "Modèle transmis par Saʿīd (سَعِيد) b. Abī (أَبِي) Saʿīd (سَعِيد) al-Maqburī (المَقْبُرِيّ), que Mālik (مَالِك) recommande : l’invocation y atteste la foi du mort avant de demander pardon et récompense. Le cours en tire la règle : qui se détourne entre les takbīr (تَكْبِير) refait sa prière, et les pronoms s’ajustent au pluriel, au duel et au féminin."
+   }
+  ],
+  "points": [
+   "Le lavage du mort est une obligation de suffisance, farḍ (فرض) kifāya (كفاية), comme la prière sur la funéraille : si quelques-uns l’accomplissent, elle tombe du reste, règle que le premier ḥadīth (حَدِيث) d’Umm ʿAṭiyya (عطية) atteste.",
+   "Trois aspersions structurent la description : la première à l’eau pure, la seconde avec du savon ou du sidr, la troisième parfumée au camphre, toujours commencée par le côté droit et par les membres des ablutions, d’après l’ordre donné à Umm ʿAṭiyya (عطية).",
+   "L’époux passe avant les parents pour laver son épouse, d’après Asmāʾ (أسماء) bint Umayss lavant Abū (أَبُو) Bakr ; et sans laveuse possible, le tayammum (تَيَمُّم) de terre pure supplée l’eau sur le visage et les paumes du défunt.",
+   "La prière sur la funéraille est aussi une obligation de suffisance : quatre takbīr (تَكْبِير) d’après le Najāchī (النجاشي), l’imām (إِمَام) aligné sur le corps de l’homme et face aux épaules de la femme, l’invocation sincère pour le mort, dont le modèle d’Abū (أَبُو) Hurayra (هريرة) est recommandé par Mālik (مَالِك)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "janāʾiz",
+    "ar": "الجنائز",
+    "fr": "les rites funéraires"
+   },
+   {
+    "translit": "farḍ",
+    "ar": "فرض",
+    "fr": "l’obligation prescrite par la Loi"
+   },
+   {
+    "translit": "kifāya",
+    "ar": "كفاية",
+    "fr": "le suffisant, charge acquittée par quelques-uns"
+   },
+   {
+    "translit": "tayammum",
+    "ar": "تَيَمُّم",
+    "fr": "l’ablution sèche de terre pure"
+   },
+   {
+    "translit": "ṣaʿīd",
+    "ar": "صَعِيد",
+    "fr": "la terre pure de l’essuyage"
+   },
+   {
+    "translit": "ḥuqq",
+    "ar": "حق",
+    "fr": "le pagne remis à la laveuse"
+   },
+   {
+    "translit": "izār",
+    "ar": "إِزَارَ",
+    "fr": "le pagne entourant le corps"
+   },
+   {
+    "translit": "qamīṣ",
+    "ar": "القميص",
+    "fr": "la chemise"
+   },
+   {
+    "translit": "ʿimāma",
+    "ar": "عِمَامَةٍ",
+    "fr": "le turban"
+   },
+   {
+    "translit": "takbīr",
+    "ar": "تَكْبِير",
+    "fr": "la formule de grandeur de Dieu ouvrant la prière"
+   },
+   {
+    "translit": "muṣallā",
+    "ar": "الْمُصَلَّى",
+    "fr": "le lieu de prière"
+   },
+   {
+    "translit": "qīrāṭ",
+    "ar": "قيراط",
+    "fr": "la grande unité de récompense"
+   }
+  ]
+ },
+ "pdf-15": {
+  "resume": "Quatorzième leçon du cours d’al-Ḥadīth (حَدِيث) : tombe, inhumation et bienséances de la funéraille. Le Muwaṭṭaʾ (الْمُوَطَّأ) rapporte le transfert de Saʿd (سعد) et Saʿīd (سَعِيد) vers Médine (n° 627), les trois enfants rempart du Feu (n° 635), la malédiction du profanateur (n° 640) ; le corps décrit la fosse latérale, laḥd (الحد), les briques crues, puis les bienséances : pleurs, patience d’Umm Salama (سَلَمَةَ), hâte du pas, respect de la tombe.",
+  "notes": [
+   {
+    "cible": "Quiconque prie sur une funéraille obtient un qirāṭ ; et quiconque assiste à son ensevelissement obtient deux qirāṭ : le qirāṭ équivaut au mont Uḥud.",
+    "note": "Le tamhīd (تَمْهِيد) ouvre par ce hadith de récompense, porté par le Muṣannaf (المصنف) d’Ibn Abī (أَبِي) Chayba, livre des funérailles : prier donne un qīrāṭ (قيراط), accompagner jusqu’à l’ensevelissement en donne deux, chaque qīrāṭ pesant comme le mont Uḥud (أحد). L’immensité mesurée au massif prépare les objectifs : reconnaître les règles, saisir les finalités, s’empresser au mérite."
+   },
+   {
+    "cible": "Il ne meurt pour aucun musulman trois enfants qu’il considère en récompense (fa-yaḥtasibuhum), sans qu’ils ne lui soient un rempart contre le Feu.",
+    "note": "Texte n° 635, transmis par Muḥammad (مُحَمَّدٌ) b. Abī (أَبِي) Bakr b. Ḥazm (حزم) : la glose du manuel déplie fa-yaḥtasibuhum (يحتسب), patienter satisfait du décret en espérant la récompense. La question d’une femme, « ou deux ? », reçoit « ou deux » : la promesse s’élargit, et le rempart (junna) contre le Feu nomme une préservation du châtiment."
+   },
+   {
+    "cible": "Saʿd b. Abī (أَبِي) Waqqāṣ dit, dans la maladie dont il mourut : « Creusez-moi une fosse latérale (laḥd الحد), et dressez sur moi les briques en assemblage (naṣban)",
+    "note": "Rapporté dans le Ṣaḥīḥ (صحيح) de Muslim (مسلم) par ʿĀmir (عَامِر) b. Saʿd (سعد) rapportant de son père Saʿd b. Abī (أَبِي) Waqqāṣ (وقاص) : la fosse latérale, laḥd (الحد), et les briques crues, al-labin (اللبن), fixent la sépulture médinoise. Le corps du cours y greffe la descente depuis la tête, le flanc droit vers la qibla, la terre par apports graduels, taqrīb (تقريب), puis l’invocation du pardon au moment de l’interrogatoire."
+   },
+   {
+    "cible": "Laissez-les ; mais lorsque la mort surviendra, qu’aucune pleureuse ne pleure sur lui (tubakkina bākiyatan, graphie imprimée portée telle quelle). » Ils dirent : « Ô Envoyé de Dieu, et qu’est-ce que la survenance (al-wujūb وجوب) ? » Il dit : « Lorsqu’il meurt.",
+    "note": "Récit de Jābir (جَابِر) b. ʿAtīk (عتيك) rendant visite à ʿAbdallāh (عَبْد الله) b. Thābit (ثابت) (n° 632) : l’interdit ne frappe pas la larme, mais la pleureuse qui élève la voix, le giflage et le déchirement des cols ; « Laissez-les » mesure la douceur du Prophète, et la survenance, al-wujūb (وجوب), précise l’heure de l’interdit, dès la mort même."
+   }
+  ],
+  "points": [
+   "L’ensevelissement se prend en charge par les proches ; pour une femme, ses maḥārim (الْمَحَارِمُ) s’en chargent, la tombe voilée d’un drap, le défunt glissé depuis le côté de la tête, posé sur le flanc droit tourné vers la qibla.",
+   "Le transfert du défunt avant l’ensevelissement est permis lorsqu’il en résulte un intérêt, comme le portage de Saʿd (سعد) et Saʿīd (سَعِيد) d’al-ʿAqīq (العَقِيق) à Médine ; sans objectif prépondérant, il est interdit.",
+   "Les bienséances couvrent le silence des pleureuses, la patience formulée par le verset du retour, la hâte légère du pas, l’interdit de s’asseoir sur la tombe et de la profaner, chaque règle appuyée sur un ḥadīth (حَدِيث) du cours.",
+   "L’exploitation rouvre le Charḥ (الشرح) az-Zarqānī (الزَّرْقَانِيّ) sur la station debout pour la funéraille (n° 651), et la préparation annonce la zakāt (زَكَاة), notion et conditions, matière de la leçon quinze."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "janāʾiz",
+    "ar": "الجنائز",
+    "fr": "les funérailles et leurs rites"
+   },
+   {
+    "translit": "al-ʿAqīq",
+    "ar": "العَقِيق",
+    "fr": "le wadi proche de Médine"
+   },
+   {
+    "translit": "laḥd",
+    "ar": "الحد",
+    "fr": "la fosse latérale de la tombe"
+   },
+   {
+    "translit": "al-labin",
+    "ar": "اللبن",
+    "fr": "les briques crues d’argile"
+   },
+   {
+    "translit": "maḥārim",
+    "ar": "الْمَحَارِمُ",
+    "fr": "les proches parents prohibés en mariage"
+   },
+   {
+    "translit": "taqrīb",
+    "ar": "تقريب",
+    "fr": "l’apport graduel de la terre"
+   },
+   {
+    "translit": "khafīfa",
+    "ar": "خفيفة",
+    "fr": "légère, la marche avec le défunt"
+   },
+   {
+    "translit": "al-wujūb",
+    "ar": "وجوب",
+    "fr": "la survenance, le moment où la mort arrive"
+   },
+   {
+    "translit": "al-mukhtafī",
+    "ar": "المختفي",
+    "fr": "le profanateur des tombes, maudit"
+   },
+   {
+    "translit": "al-qubūr",
+    "ar": "القبور",
+    "fr": "les tombes"
+   },
+   {
+    "translit": "qīrāṭ",
+    "ar": "قيراط",
+    "fr": "l’unité de récompense égale au mont Uḥud"
+   },
+   {
+    "translit": "yaḥtasibu",
+    "ar": "يحتسب",
+    "fr": "considérer en récompense, patienter en espérant"
+   }
+  ]
+ },
+ "pdf-16": {
+  "resume": "Quinzième leçon du cours d’al-Ḥadīth (حَدِيث) : la zakāt (زَكَاة), notion et conditions. Abū (أَبُو) Saʿīd (سَعِيد) al-Khuḍrī (الْخُضْرِيّ) rapporte les seuils : cinq dhūd (ذَوْدٍ), cinq ouqiyyas, cinq wasuq (n° 655) ; Mālik (مَالِك) règle les associés en indivision (n° 668). Le corps déplie le nom, croissance et pureté, le troisième pilier, puis les conditions : le niṣāb (النصاب) de vingt dīnārs (دينار) et l’écoulement de l’année, ḥawl (حول).",
+  "notes": [
+   {
+    "cible": "Pas d’aumône (ṣadaqa صدق) sur ce qui est en deçà de cinq dhūd (ذَوْدٍ) (têtes de bétail camelin) ; pas d’aumône sur ce qui est en deçà de cinq ouqiyyas (d’argent) ; pas d’aumône sur ce qui est en deçà de cinq wasuq (de mesure).",
+    "note": "Trois seuils fixés par un seul ḥadīth (حَدِيث) (n° 655), transmis par ʿAmr (عمر) b. Yaḥyā (يَحْيَى) al-Māzinī (الْمَازِنِيِّ), par son père, d’Abū (أَبُو) Saʿīd (سَعِيد) al-Khuḍrī (الْخُضْرِيّ) : le camelin dès cinq têtes, l’argent dès cinq ouqiyyas, les grains dès cinq wasuq. Les définitions du cours chiffrent : le wasuq de soixante ṣāʾ (صَاءً), l’ouqiyya de quarante dirhams."
+   },
+   {
+    "cible": "Celui des associés dont la part atteint vingt dīnārs (دينار) en espèces (ʿaynan عين) ou deux cents dirhams, la zakāt (زَكَاة) lui est due dessus",
+    "note": "Texte n° 668 sur l’indivision : la part de chaque associé se mesure à elle-même, et le prélèvement se fait au prorata lorsque les parts réunies atteignent le seuil, preuve tirée du même seuil d’argent. Mālik (مَالِك) clôt : « C’est là ce que j’ai entendu de mieux », formule qui scelle la matn (مَتْن) du Muwaṭṭaʾ (الْمُوَطَّأ) comme témoignage direct de l’imam."
+   },
+   {
+    "cible": "La sunna (سُنَّة) sur laquelle il n’y a pas de divergence chez nous : la zakāt (زَكَاة) est due sur vingt dīnārs en espèces, comme elle est due sur deux cents dirhams.",
+    "note": "Sunna (سُنَّة) sans divergence chez Mālik (مَالِك) (n° 662), que suivent les quatre imāms (الإمام) : le cours la chiffre, cinq ouqiyyas égalent quatre-vingt-cinq grammes, le dīn (دِين) pesant 4,25 grammes. Le n° 664 en tire la règle : cent soixante dirhams échangés à huit pour un dīnār (دينار) n’obligent pas, chaque bien portant son propre seuil."
+   },
+   {
+    "cible": "il dépêchait avec l’allocation de chaque homme un demandeur : « As-tu un bien sur lequel la zakāt (زَكَاة) t’est due ? » S’il répondait oui, il prélevait de son allocation la zakāt (زَكَاة) de ce bien ; s’il répondait non, il lui remettait son allocation sans rien en prélever",
+    "note": "Le cours illustre l’année de l’acquisition par ce récit d’Al-Qāsim (القاسم) b. Muḥammad (مُحَمَّدٌ) sur la conduite d’Abū (أَبُو) Bakr distribuant les ʿaṭāʾ (عطاء) : la question posée à chacun au versement, la zakāt (زَكَاة) prélevée aussitôt si le bien y oblige. La pratique d’Abū Bakr incarne la règle du ḥawl (حول) partant du jour de la perception."
+   }
+  ],
+  "points": [
+   "En langue, la zakāt (زَكَاة) porte deux sens, croissance et pureté : son prélèvement fait croître le bien et purifie l’âme de l’avarice, définition légale appuyée sur le seuil atteint.",
+   "Troisième pilier de l’islam, la zakāt (زَكَاة) fut prescrite la deuxième année après l’Émigration, sur des biens déterminés et sous conditions déterminées, pour la justice sociale et la stabilité économique, d’après le tamhīd (تَمْهِيد).",
+   "La première condition est la possession du seuil : vingt dīnārs (دينار) ou deux cents dirhams pour les espèces, chaque bien apprécié par son propre seuil, l’argent ne s’évaluant ni par l’or ni l’or par l’argent, avis que suivent les quatre imāms (الإمام).",
+   "La deuxième condition est l’écoulement de l’année ḥawl (حول) sur les bestiaux et le numéraire, à l’exclusion des grains et des fruits ; l’année de l’acquisition court depuis la perception, celle du profit oblige dès l’atteinte du seuil."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "zakāt",
+    "ar": "زَكَاة",
+    "fr": "la part prescrite du bien"
+   },
+   {
+    "translit": "ṣadaqa",
+    "ar": "صدق",
+    "fr": "l’aumône nommée par le hadith des seuils"
+   },
+   {
+    "translit": "dhūd",
+    "ar": "ذَوْدٍ",
+    "fr": "les têtes de bétail camelin"
+   },
+   {
+    "translit": "dīnārs",
+    "ar": "دينار",
+    "fr": "les pièces d’or du seuil"
+   },
+   {
+    "translit": "ṣāʾ",
+    "ar": "صَاءً",
+    "fr": "la mesure de quatre mudd"
+   },
+   {
+    "translit": "an-namāʾ",
+    "ar": "النَّمَاءِ",
+    "fr": "la croissance, premier sens du nom"
+   },
+   {
+    "translit": "aṭ-ṭuhra",
+    "ar": "الطهر",
+    "fr": "la pureté, second sens du nom"
+   },
+   {
+    "translit": "niṣāb",
+    "ar": "النصاب",
+    "fr": "le seuil rendant la zakāt due"
+   },
+   {
+    "translit": "marūr",
+    "ar": "المرور",
+    "fr": "l’écoulement de l’année"
+   },
+   {
+    "translit": "al-ḥawl",
+    "ar": "حول",
+    "fr": "l’année qui tourne sur le bien"
+   },
+   {
+    "translit": "ʿaṭāʾ",
+    "ar": "عطاء",
+    "fr": "l’allocation versée aux gens"
+   },
+   {
+    "translit": "rikāz",
+    "ar": "ركاز",
+    "fr": "le trésor enfoui, matière suivante"
+   }
+  ]
+ }
+}

@@ -1,0 +1,2818 @@
+{
+ "10960": {
+  "resume": "Présentation liminaire du manuel de ḥadīth (حَدِيث) de deuxième année du cycle intermédiaire de l’enseignement traditionnel, qui étudie la prière, le jeûne et la zakāt (زَكَاة) d’après le Muwaṭṭaʾ (مُوَطَّأ) de l’imam Mālik (مَالِك) avec le commentaire d’al-Zarqānī (الزَّرْقَانِيّ). Elle annonce une méthode scientifique et pédagogique à cinq visées, puis déroule le sommaire en vingt-huit leçons, de l’abrègement des prières au jeûne, jusqu’aux index et à la liste des sources.",
+  "notes": [
+   {
+    "cible": "est un livre scolaire qui aborde les chapitres de la prière, du jeûne et de la zakāt (زَكَاة) à travers les plus importantes sources du ḥadīth et du fiqh (فِقْه) chez les mālikites, à l’intention des élèves de la deuxième année du cycle intermédiaire de l’enseignement traditionnel (taʿlīm تَعْلِيم ʿatīq عَتِيق).",
+    "note": "La présentation identifie d’emblée le livre et son public : un manuel scolaire construit sur le Muwaṭṭaʾ (مُوَطَّأ) de l’imam Mālik (مَالِك) et le commentaire d’al-Zarqānī (الزَّرْقَانِيّ), doublet du texte et de sa glose qui portera toute l’année. Les chapitres au programme, prière, jeûne et zakāt (زَكَاة), sont puisés aux plus importantes sources du ḥadīth (حَدِيث) et du fiqh (فِقْه) chez les malikites, pour la deuxième année du cycle intermédiaire de l’enseignement traditionnel (taʿlīm تَعْلِيم ʿatīq عَتِيق)."
+   },
+   {
+    "cible": "est un livre scolaire qui traite des chapitres de la prière, et de ce qui s’y rattache: la qibla, la purification, l’évocation (dhikr ذكر) et l’invocation (duʿāʾ الدعاء), le mérite de la prière dans la mosquée du Prophète",
+    "note": "La cartographie des chapitres révèle la cohérence du programme : autour de la prière gravitent la qibla, la purification, l’évocation (dhikr ذكر) et l’invocation (duʿāʾ الدعاء), jusqu’au mérite de la prière dans la mosquée du Prophète, tandis que jeûne, zakāt (زَكَاة) et rites funéraires ferment le programme. La méthode déclarée scientifique et pédagogique veut que l’élève apprenne d’où viennent les règles qu’il pratique, du ḥadīth (حَدِيث) au fiqh (فِقْه) de son école."
+   },
+   {
+    "cible": "développer leurs compétences dans l’enracinement (taʾsīl تَسِيلُ) et l’argumentation (istidlāl الاستدلال) des positions de l’école mālikite;",
+    "note": "Parmi les cinq visées de la méthode, celle-ci engage la formation savante : développer les compétences dans l’enracinement (taʾsīl تَسِيلُ) et l’argumentation (istidlāl الاستدلال) des positions de l’école malikite. Il ne suffit plus de retenir le jugement rapporté : l’adolescent apprend à le fonder et à le défendre par la preuve, ce qui rejoint la visée voisine, initier aux fondements de la méthode de l’imam Mālik (مَالِك) dans le fiqh (فِقْه) du ḥadīth (حَدِيث)."
+   },
+   {
+    "cible": "1.Les règles de l’abrègement et du regroupement des prières, en voyage et à domicile",
+    "note": "Le sommaire s’ouvre sur la leçon même qui inaugure le cours de l’année : les règles de l’abrègement et du regroupement des prières, en voyage et à domicile. La liste déroule ensuite vingt-huit titres, des deux fêtes (ʿīdayn عيدين), de la prière du danger (ḫawf خوف) et de la demande de pluie (istisqāʾ اسْتِسْقَاء) aux rites funéraires (ǧanāʾiz الجنائز), à la zakāt (زَكَاة) et au jeûne, avant les index et la liste des sources qui achèvent l’ouvrage. L’élève lit d’emblée la carte complète de son année."
+   }
+  ],
+  "points": [
+   "Le manuel s’adresse aux élèves de la deuxième année du cycle intermédiaire de l’enseignement traditionnel (taʿlīm تَعْلِيم ʿatīq عَتِيق) et puise aux plus importantes sources du ḥadīth (حَدِيث) et du fiqh (فِقْه) chez les malikites.",
+   "La méthode affiche cinq visées : renforcer la connaissance juridique selon le madhhab (مذهب) de l’imam Mālik (مَالِك), initier aux fondements de sa méthode dans le fiqh du ḥadīth (حَدِيث), développer l’enracinement (taʾsīl تَسِيلُ) et l’argumentation (istidlāl الاستدلال), relier les savoirs à leurs sagesses et élever les capacités.",
+   "Le sommaire déroule vingt-huit leçons, de l’abrègement et du regroupement des prières aux rites funéraires (ǧanāʾiz الجنائز), à la zakāt (زَكَاة) sous toutes ses espèces et aux trois séries des règles du jeûne, jusqu’au rattrapage (qaḍāʾ قَضَاء) et à la compensation.",
+   "Le livre s’achève par un index des figures présentées et une liste des sources et références, dispositifs de contrôle documentaire qui outillent l’élève et le maître au fil de l’année."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ḥadīth",
+    "ar": "حَدِيث",
+    "fr": "le dire prophétique rapporté, objet du cours"
+   },
+   {
+    "translit": "Muwaṭṭaʾ",
+    "ar": "مُوَطَّأ",
+    "fr": "le recueil de l’imam Mālik, base du manuel"
+   },
+   {
+    "translit": "Mālik",
+    "ar": "مَالِك",
+    "fr": "l’imam fondateur de l’école malikite"
+   },
+   {
+    "translit": "fiqh",
+    "ar": "فِقْه",
+    "fr": "la discipline du droit musulman"
+   },
+   {
+    "translit": "zakāt",
+    "ar": "زَكَاة",
+    "fr": "l’aumône légale prescrite sur les biens"
+   },
+   {
+    "translit": "madhhab",
+    "ar": "مذهب",
+    "fr": "l’école juridique de référence"
+   },
+   {
+    "translit": "taʾsīl",
+    "ar": "تَسِيلُ",
+    "fr": "l’enracinement des positions de l’école"
+   },
+   {
+    "translit": "istidlāl",
+    "ar": "الاستدلال",
+    "fr": "l’argumentation par la preuve"
+   },
+   {
+    "translit": "muṣḥaf",
+    "ar": "مُصْحَف",
+    "fr": "le codex du Coran touché en état de pureté"
+   },
+   {
+    "translit": "ǧanāʾiz",
+    "ar": "الجنائز",
+    "fr": "les rites funéraires"
+   },
+   {
+    "translit": "ḫawf",
+    "ar": "خوف",
+    "fr": "la prière du danger et de la crainte"
+   },
+   {
+    "translit": "istisqāʾ",
+    "ar": "اسْتِسْقَاء",
+    "fr": "la prière de demande de pluie"
+   }
+  ],
+  "auteur": "IA-1, tour R887 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-2": {
+  "resume": "Première leçon du livre : les règles de l’abrègement et du regroupement des prières, en voyage et à domicile. Cinq textes du Muwaṭṭaʾ (الْمُوَطَّأ), numéros 384, 393, 396, 401 et 402 tels qu’imprimés, nourrissent les notices d’al-Aʿraj (الأعرج) et d’Ibn ʿUmar (عمر). Le corps du cours déroule trois motifs de réunion, voyage, pluie et maladie, puis cinq règles de l’abrègement, de la distance de quatre bured à la durée de quatre jours.",
+  "notes": [
+   {
+    "cible": "Mālik (مَالِك), d’après Dāwūd (دَاوُدُ) b. al-Ḥuṣayn (حصين), d’après al-Aʿraj (الأعرج), a dit : « Le Messager de Dieu, que la bénédiction et la paix de Dieu soient sur lui, réunissait ẓuhr (ظُهْر) et ʿaṣr (عصر) en son voyage vers Tābūk. »",
+    "note": "Le premier texte fonde la réunion pour cause de voyage : la chaîne de transmission remonte de Mālik (مَالِك) à Dāwūd (دَاوُدُ) b. al-Ḥuṣayn (حصين), puis à al-Aʿraj (الأعرج), qui rapporte que le Prophète réunissait ẓuhr (ظُهْر) et ʿaṣr (عصر) au voyage de Tabuk. La leçon consigne le numéro du Muwaṭṭaʾ (الْمُوَطَّأ) tel qu’imprimé, 384, là où sa couche texte porte 483 : l’inversion des paires de chiffres fut tranchée par preuve image, discipline valable pour toute la série."
+   },
+   {
+    "cible": "Mālik (مَالِك) dit : « Ne raccourcit point la prière celui qui intend le voyage jusqu’à ce qu’il sorte des maisons du village ; et ne la complète point jusqu’à ce qu’il entre les premières maisons du village, ou qu’il en approche. »",
+    "note": "Ce dictum de Mālik (مَالِك) fixe les deux bornes de l’abrègement : le voyageur ne raccourcit qu’une fois sorti des maisons du village, et il reprend la prière complète en entrant les premières maisons ou en les approchant. Le cours l’appuie d’al-Bukhārī (الْبُخَارِيّ) d’Anas, qui pria ẓuhr (ظُهْر) quatre puis deux rakʿa (رَكْعَةً) à Dhū (ذو) l-Ḥulayfa (حليف), et d’Ibn al-Mundhir (المنذر) en son al-Awsaṭ (الأوسط) : le Prophète n’abrégait qu’après sa sortie de Médine."
+   },
+   {
+    "cible": "Les savants sont en accord qu’il n’est point permis de réunir aṣ-Ṣubḥ (الصبح) et ẓuhr (ظُهْر), ni al-ʿAṣr (العصر) et al-Maghrib, ni al-ʿIchāʾ (العشاء) et aṣ-Ṣubḥ ; et il est permis de réunir ẓuhr (ظُهْر) et ʿaṣr, et al-Maghrib et al-ʿIchāʾ, si se présente l’un des motifs suivants.",
+    "note": "Règle-cadre du chapitre : seules les prières adjacentes se réunissent, ẓuhr (ظُهْر) avec ʿaṣr (عصر) et al-Maghrib (المغرب) avec al-ʿIchāʾ (العشاء), l’accord des savants interdisant de joindre aṣ-Ṣubḥ (الصبح) à ẓuhr, al-ʿAṣr (العصر) à al-Maghrib ou al-ʿIchāʾ à aṣ-Ṣubḥ. Sur cette base, le corps du cours déploie les trois motifs légaux, voyage, pluie de la nuit et maladie, l’objet de la permission étant de lever la gêne de la communauté ou d’atteindre le mérite de la congrégation."
+   },
+   {
+    "cible": "La durée de l’abrègement est quatre jours ; quiconque intend de résider quatre nuits se voit retirer la permission de l’abrègement, et il lui incombe de compléter ; d’après ce que rapporte le Muwaṭṭaʾ de Mālik (مَالِك), d’après ʿAṭāʾ (عطاء) al-Khurāsānī (الْخُرَاسَانِيّ), qu’il a entendu Saʿīd b. al-Musayyab (المسيب) dire : « Quiconque réside quatre nuits en tant que voyageur complète la prière. » Mālik (مَالِك) dit : « Et c’est le plus aimé de ce que j’ai entendu. »",
+    "note": "La durée borne la permission : quatre jours ; qui intend de résider quatre nuits complète la prière, d’après le rapport de ʿAṭāʾ (عطاء) al-Khurāsānī (الْخُرَاسَانِيّ) entendant Saʿīd (سَعِيد) b. al-Musayyab (المسيب), que Mālik (مَالِك) approuve comme le plus aimé de ce qu’il a entendu. Le cours nuance ensuite : si l’intention de résider ne se tient pas et qu’un empêchement retienne le voyageur, la permission de l’abrègement demeure, en appui de la parole d’Ibn ʿUmar (عمر) que le fascicule imprime en sa page 10."
+   }
+  ],
+  "points": [
+   "Trois motifs ouvrent la réunion des deux prières : le voyage, avec la réunion d’avance (jamʿ جمع taqdīm تقديم) ou la réunion en retard (jamʿ taʾkhīr تأخير), la pluie tombée ou attendue la nuit à la mosquée, et la maladie qui menace le temps de la prière d’obligation.",
+   "Les numéros du Muwaṭṭaʾ (الْمُوَطَّأ) sont consignés tels qu’imprimés, 384, 393, 396, 401, 402 et 406, contre les formes inversées des couches texte du miroir, et le fascicule tronqué est rendu par convergence avec la livraison R535, jamais reconstitué.",
+   "L’abrègement est une permission (rukhṣ رخص), non une règle ferme (ʿazīma عَزِيمَةٍ) ; sa distance vaut quatre bured, d’après le parcours de Dhāt (ذات) an-Nuṣub (نصب) à Médine, et sa durée quatre jours au plus.",
+   "Les notices des transmetteurs dressent al-Aʿraj (الأعرج), successeur (tābiʿī تابعي) de confiance, ḥāfiẓ (حَافِظ) et preuve (ḥujja حَجٌّ) mort en l’an 117, et ʿAbd (عبد) Allāh (اللَّه) b. ʿUmar (عمر), premier né en l’islam, mort en l’an 73 ou 74."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ḥadīth",
+    "ar": "حَدِيث",
+    "fr": "le dire prophétique rapporté"
+   },
+   {
+    "translit": "Muwaṭṭaʾ",
+    "ar": "الْمُوَطَّأ",
+    "fr": "le recueil de l’imam Mālik"
+   },
+   {
+    "translit": "jamʿ",
+    "ar": "جمع",
+    "fr": "la réunion de deux prières en un temps"
+   },
+   {
+    "translit": "taqdīm",
+    "ar": "تقديم",
+    "fr": "la réunion d’avance, seconde prière avancée"
+   },
+   {
+    "translit": "taʾkhīr",
+    "ar": "تأخير",
+    "fr": "la réunion en retard, première prière retardée"
+   },
+   {
+    "translit": "rukhṣ",
+    "ar": "رخص",
+    "fr": "les permissions accordées par la loi"
+   },
+   {
+    "translit": "ʿazīma",
+    "ar": "عَزِيمَةٍ",
+    "fr": "la règle ferme, exigence originelle"
+   },
+   {
+    "translit": "rakʿa",
+    "ar": "رَكْعَةً",
+    "fr": "l’unité de prière"
+   },
+   {
+    "translit": "tamhīd",
+    "ar": "تَمْهِيد",
+    "fr": "l’introduction qui ouvre la leçon"
+   },
+   {
+    "translit": "maqāṣid",
+    "ar": "مقاصد",
+    "fr": "les finalités de la charia"
+   },
+   {
+    "translit": "rājiḥ",
+    "ar": "الراجح",
+    "fr": "l’opinion prévalente de l’école"
+   },
+   {
+    "translit": "tābiʿī",
+    "ar": "تابعي",
+    "fr": "le successeur, après la génération des compagnons"
+   }
+  ],
+  "auteur": "IA-1, tour R887 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-3": {
+  "resume": "Deuxième leçon, publiée au titre « Règlement sur les prières volontaires et le passage devant le fidèle » mais portant la matière développée de l’abrègement et du regroupement : les trois motifs de la réunion et les cinq règles de l’abrègement. Cinq textes du Muwaṭṭaʾ (الْمُوَطَّأ) s’y ouvrent, dont les numéros 483 et 393 reprennent la première leçon, la āya (أي) 101 d’an-Nisāʾ (النِّسَاء) y est rendue, et la préparation préalable annonce la leçon suivante.",
+  "notes": [
+   {
+    "cible": "Mālik (مَالِك), d’après Dāwūd (دَاوُدُ) b. al-Ḥuṣayn (حصين), d’après al-Aʿraj (الأعرج), a dit : « Le Messager de Dieu, que la bénédiction et la paix de Dieu soient sur lui, réunissait ẓuhr (ظُهْر) et ʿaṣr (عصر) en son voyage vers Tābūk. » [Muwaṭṭaʾ n° 483]",
+    "note": "Le cours rouvre sur les textes mêmes de la première leçon, l’imprimé rétablissant les ḥadīth (حَدِيث) numéros 483 et 393 en textes d’ouverture. La chaîne de transmission passe de Mālik (مَالِك) à Dāwūd (دَاوُدُ) b. al-Ḥuṣayn (حصين), puis à al-Aʿraj (الأعرج) : le Prophète réunissait ẓuhr (ظُهْر) et ʿaṣr (عصر) au voyage de Tabuk. Le numéro 483 est consigné tel qu’imprimé à cette page, conformément à l’imprimé du fascicule."
+   },
+   {
+    "cible": "« Et quand vous parcourez la terre, ce n’est pas un péché pour vous de raccourcir la Salât, si vous craignez que les mécréants ne vous mettent à l’épreuve, car les mécréants demeurent pour vous un ennemi déclaré. » [an-Nisāʾ (النِّسَاء), āya (أي) 101, rendue du cache de référence ; renvoi imprimé altéré, déclaré]",
+    "note": "La leçon rend ici la preuve scripturaire de la masse des savants : l’abrègement en voyage est une permission (rukhṣ رخص), non une règle ferme (ʿazīma عَزِيمَةٍ), car la négation de la contrainte n’indique point l’établissement de la règle ferme. La āya (أي) 101 d’an-Nisāʾ (النِّسَاء) est rendue du cache de référence, procédé du livre pour les citations coraniques internes ; la sagesse de la prescription demeure l’allègement et la facilité du voyage."
+   },
+   {
+    "cible": "Il y est de condition qu’une pluie tombe effectivement au moment de la prière d’al-Maghrib, ou que sa chute soit attendue, ou qu’il y ait là de la boue et de la gadoue, avec l’obscurité accompagnant les chemins ; en le Muwaṭṭaʾ, d’après Nāfiʿ : ʿAbd Allāh (اللَّه) b. ʿUmar, lorsque les émirs réunissaient al-Maghrib et al-ʿIchāʾ dans la pluie, [en faisait autant, fragment imprimé altéré, déclaré]. [Muwaṭṭaʾ n° 883]",
+    "note": "Les conditions de la réunion pour cause de pluie sont posées avec précision : pluie effective au moment d’al-Maghrib (المغرب), chute attendue, ou boue et gadoue avec l’obscurité des chemins. L’exemple du Muwaṭṭaʾ (الْمُوَطَّأ) vient de Nāfiʿ (نافع) : ʿAbd (عبد) Allāh (اللَّه) b. ʿUmar (عمر) imitait les émirs réunissant al-Maghrib et al-ʿIchāʾ (العشاء) dans la pluie. Le cours rappelle le but visé, atteindre le mérite de la congrégation, et consigne le numéro 883 tel qu’imprimé."
+   },
+   {
+    "cible": "Mālik (مَالِك), d’après Ibn Chihāb, d’après Sālim b. ʿAbd Allāh (اللَّه), d’après son père : « ʿUmar b. al-Khaṭṭāb, lorsqu’il arrivait à Makka, priait avec eux deux rakʿa, puis disait : Nous sommes des gens en voyage [fragment imprimé altéré, déclaré]. » [Muwaṭṭaʾ n° 604]",
+    "note": "La rubrique de l’écoute rapporte la pratique d’ʿUmar (عمر) b. al-Khaṭṭāb (الخطاب) : arrivant à Makka, il priait deux rakʿa (رَكْعَةً) avec les habitants, puis disait : nous sommes des gens en voyage. Le ḥadīth (حَدِيث), rapporté par Ibn Chihāb (شهاب) de Sālim (سَالِم) b. ʿAbd (عبد) Allāh (اللَّه), nourrit l’inférence demandée aux élèves et la recherche en le Charḥ az-Zarqānī (الزَّرْقَانِيّ) de l’opinion prévalente (rājiḥ الراجح) sur l’imamat du voyageur conduit par l’habitant, et l’inverse."
+   }
+  ],
+  "points": [
+   "Cinq textes ouvrent le fascicule, numéros 483, 393, 693, 104 et 204 consignés tels qu’imprimés, les deux premiers rétablissant les ḥadīth (حَدِيث) déjà portés en la première leçon d’après l’imprimé.",
+   "Le corps du cours déploie les trois motifs de la réunion, voyage, pluie et maladie, puis les cinq règles de l’abrègement, du concept de quatre rakʿa (رَكْعَةً) menées à deux jusqu’au moment où le voyageur commence à raccourcir.",
+   "La distance de l’abrègement vaut quatre bured, d’après les parcours d’Ibn ʿUmar (عمر) à Dhāt (ذات) an-Nuṣub (نصب) et d’Ibn ʿAbbās (عَبَّاس) entre Makka et aṭ-Ṭāʾif (الطائف), et la durée vaut quatre jours, d’après Saʿīd (سَعِيد) b. al-Musayyab (المسيب).",
+   "Les définitions situent Tabuk à sept cents kilomètres au nord de Médine, Dhāt (ذات) al-Jaych (جيش) à quarante kilomètres, al-ʿAqīq (العَقِيق) en oued au bord de Médine, et Dhāt an-Nuṣub (نصب) à quatre-vingt-quatre kilomètres."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ḥadīth",
+    "ar": "حَدِيث",
+    "fr": "le dire prophétique rapporté"
+   },
+   {
+    "translit": "Muwaṭṭaʾ",
+    "ar": "الْمُوَطَّأ",
+    "fr": "le recueil de l’imam Mālik"
+   },
+   {
+    "translit": "jamʿ",
+    "ar": "جمع",
+    "fr": "la réunion de deux prières en un temps"
+   },
+   {
+    "translit": "taqdīm",
+    "ar": "تقديم",
+    "fr": "la réunion d’avance, seconde prière avancée"
+   },
+   {
+    "translit": "taʾkhīr",
+    "ar": "تأخير",
+    "fr": "la réunion en retard, première prière retardée"
+   },
+   {
+    "translit": "rukhṣ",
+    "ar": "رخص",
+    "fr": "les permissions accordées par la loi"
+   },
+   {
+    "translit": "ʿazīma",
+    "ar": "عَزِيمَةٍ",
+    "fr": "la règle ferme, exigence originelle"
+   },
+   {
+    "translit": "an-Nisāʾ",
+    "ar": "النِّسَاء",
+    "fr": "la sourate d’où vient l’āya de l’abrègement"
+   },
+   {
+    "translit": "āya",
+    "ar": "أي",
+    "fr": "le verset du Coran"
+   },
+   {
+    "translit": "rakʿa",
+    "ar": "رَكْعَةً",
+    "fr": "l’unité de prière"
+   },
+   {
+    "translit": "rājiḥ",
+    "ar": "الراجح",
+    "fr": "l’opinion prévalente de l’école"
+   },
+   {
+    "translit": "maqāṣid",
+    "ar": "مقاصد",
+    "fr": "les finalités de la charia"
+   }
+  ],
+  "auteur": "IA-1, tour R887 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-4": {
+  "resume": "Troisième leçon, double à l’imprimé : un premier cours sur le jugement de la volontaire en voyage, la prière sur l’attelage, le mérite du ḍuḥā (ضُحَى) et le passage entre les mains de l’orant ; un second sur les actes recommandés et les bienséances de la prière, suture, essuyage de la gravelle, alignement des rangs, qunūt (قُنُوت) de aṣ-Ṣubḥ (الصبح), attente de la prière et marche vers elle, couronnés du ribāṭ (الرباط).",
+  "notes": [
+   {
+    "cible": "Mālik (مَالِك), d’après Nāfiʿ (نافع), d’après ʿAbd (عبد) Allāh (اللَّه) b. ʿUmar (عمر) : « Il ne se tenait point à prier, avec la prière d’obligation, en voyage, quoi que ce soit avant elle ni après elle, sinon du creux de la nuit ; il priait alors sur [mot imprimé altéré, non restitué, déclaré], et sur son attelage, où qu’il se dirigeât. » [Muwaṭṭaʾ n° 014]",
+    "note": "Le cours tire de ce texte la réserve d’Ibn ʿUmar (عمر) : en voyage, nulle volontaire de jour avant ou après l’obligation, si ce n’est du creux de la nuit, sur sa monture (raḥila رحلة) et sur son attelage. Le corps du cours confronte cette réserve aux traditions du Prophète priant volontairement en voyage, d’al-Barāʾ (البراء) b. ʿĀzib (عازب) sur dix-huit voyages, puis établit la position répandue chez les prédécesseurs et les quatre imām (إِمَام), Mālik (مَالِك) voyant cela de nuit comme de jour."
+   },
+   {
+    "cible": "le Messager de Dieu a dit : « Si le passant entre les mains de l’orant savait ce qui lui incombe, il lui serait, [fragment imprimé altéré, déclaré], de demeurer debout quarante [fragments imprimés altérés, déclarés] plutôt que de passer entre ses mains. » [Muwaṭṭaʾ n° 424]",
+    "note": "Le cours commente la mesure prophétique : le passant ignorerait ce qui lui incombe en traversant l’orant, et demeurer debout quarante lui serait préférable. Le commentaire distingue deux espèces : l’orant qui prie sans suture en un lieu de passage fréquent s’expose lui-même, si bien que passant et orant pèchent tous deux ; celui qui prie vers une suture, ou en plaine et désert où nul ne passe, reste à l’abri. De là la conclusion : la loi magnifie la prière, car l’orant s’entretient en confidence avec son Seigneur."
+   },
+   {
+    "cible": "La prière du ḍuḥā est d’entre les volontaires où l’on est invité à la convoitise ; son temps commence après le lever du soleil et son élévation d’une hauteur d’homme [fragment imprimé « qadr (قَدْرَ) al-qāma (قام) », consigné tel qu’imprimé], et il se poursuit jusqu’au déclin.",
+    "note": "La fenêtre du ḍuḥā (ضُحَى) est précisée : après le lever du soleil et son élévation d’une hauteur d’homme, jusqu’au déclin. Le mérite et l’invitation s’appuient sur ʿĀʾicha (عائشة), mère des croyants, priant le ḍuḥā huit rakʿa (رَكْعَةً), et sur le rapport d’Umm Hani, tante du Prophète, qui informa de huit rakʿa priées l’an de la Conquête. Le cours fixe la mesure : le moindre de la prière du ḍuḥā est deux rakʿa, et son plus grand nombre huit."
+   },
+   {
+    "cible": "Indique le mérite de l’attente de la prière sa parole « cela est pour vous le ribāṭ », il est d’entre le ribāṭ convoité, car il a attaché son âme à cette œuvre et l’y a retenue. Sa parole « cela est le ribāṭ » admet la préférence de ce ribāṭ sur l’autre ribāṭ des confins, c’est pourquoi il dit « cela est le ribāṭ », voulant qu’il est le meilleur ; et elle admet qu’il veut le ribāṭ possible, le plus aisé, il est d’entre les formes d’exclusion. Et s’il se répéta trois fois, c’est pour la magnification, l’intelligence et l’attestation.",
+    "note": "Le commentaire déplie la parole d’Abū (أَبُو) Hurayra (هريرة) répétée trois fois : « cela est pour vous le ribāṭ (الرباط) ». L’attente de la prière après la prière est un ribāṭ convoité, l’âme attachée à l’œuvre et retenue ; la formule préfère ce ribāṭ à celui des confins, tout en admettant le ribāṭ possible, le plus aisé. La triple répétition vise la magnification, l’intelligence et l’attestation, et la définition du cours donne la clé : la fréquentation de la mosquée en l’incessance de la prière."
+   }
+  ],
+  "points": [
+   "La fente du portail se révèle double : le manuel imprimé ouvre un premier cours à la page 21 et un second à la page 28, tous deux portés intégralement en leur ordre, la segmentation du portail demeurant plus large que les ruptures de chapitre de l’imprimé.",
+   "La prière sur l’attelage demeure du ressort de la volontaire, l’obligation y étant interdite par consensus hors excuse : le cavalier s’assied dans la posture de sa monture, oriente son visage où la monture s’oriente et fait signe de la tête, d’après les numéros 414 et 514 du Muwaṭṭaʾ (الْمُوَطَّأ).",
+   "Le passage entre les mains du conduit (maʾmūm مَأْمُوم) reste admis : Saʿd (سعد) b. Abī (أَبِي) Waqqāṣ (وقاص) passait entre les rangs, et Ibn ʿAbbās (عَبَّاس) fit de même et nul ne l’en désapprouva, le délaissement de la désapprobation emportant le plus d’utilité, d’après Ibn Diqīq (دقيق) al-ʿĪd (العيد).",
+   "Les bienséances défilent : suture recommandée mais non obligatoire, essuyage léger de la gravelle délaissé par humilité, alignement des rangs sous menace divine, qunūt (قُنُوت) constant de aṣ-Ṣubḥ (الصبح), et l’écoute érige l’apprentissage du bien à la mosquée en retour pareil au mujāhid (مجاهد)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ḍuḥā",
+    "ar": "ضُحَى",
+    "fr": "la prière volontaire du matin"
+   },
+   {
+    "translit": "rakʿa",
+    "ar": "رَكْعَةً",
+    "fr": "l’unité de prière"
+   },
+   {
+    "translit": "mawlā",
+    "ar": "مَوْلَى",
+    "fr": "le client, allié par pacte de patronage"
+   },
+   {
+    "translit": "maʾmūm",
+    "ar": "مَأْمُوم",
+    "fr": "le fidèle conduit en la prière"
+   },
+   {
+    "translit": "ribāṭ",
+    "ar": "الرباط",
+    "fr": "la fréquentation de la mosquée en l’incessance de la prière"
+   },
+   {
+    "translit": "qunūt",
+    "ar": "قُنُوت",
+    "fr": "l’invocation en la fin de la prière"
+   },
+   {
+    "translit": "al-ḥaṣbāʾ",
+    "ar": "الحصباء",
+    "fr": "les cailloux menus"
+   },
+   {
+    "translit": "al-atān",
+    "ar": "آتَانِ",
+    "fr": "la femelle de l’âne"
+   },
+   {
+    "translit": "raḥila",
+    "ar": "رحلة",
+    "fr": "la monture de noble race"
+   },
+   {
+    "translit": "al-milḥafa",
+    "ar": "ملحفة",
+    "fr": "le vêtement porté sur tous les autres"
+   },
+   {
+    "translit": "tayammum",
+    "ar": "تَيَمُّم",
+    "fr": "l’ablution sèche"
+   },
+   {
+    "translit": "mujāhid",
+    "ar": "مجاهد",
+    "fr": "celui qui s’efforce en la voie de Dieu"
+   }
+  ],
+  "auteur": "IA-1, tour R887 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-5": {
+  "resume": "Quatrième leçon de ḥadīth (حَدِيث) : le jugement du fait de se tourner et du fait d’applaudir dans la prière, puis celui de la parole pour la réparer. Le cours s’appuie sur le Muwaṭṭaʾ (الْمُوَطَّأ) de l’imām (إِمَام) Mālik (مَالِك) avec le Charḥ (الشرح) az-Zarqānī (الزَّرْقَانِيّ), porte le ḥadīth n° 453 et la notice de Sahl b. Saʿd (سعد), définit l’applaudissement, puis oppose la parole réparatrice à la parole invalidante (mubṭila مبطل).",
+  "points": [
+   "La leçon ordonne trois jugements : se tourner est détesté par consensus, applaudir l’est également au droit des hommes comme des femmes, et la parole non délibérée reste tolérée si elle ne prolonge pas la prière.",
+   "Au droit des hommes, l’orant surpris glorifie : « Subḥāna-llāh (سُبْحَانَ الله) » ; l’école interprète la réserve du frappement des mains comme propre aux femmes hors la prière.",
+   "L’exploration d’ʿAlī (عَلِيّ) b. Abī (أَبِي) Ṭālib (طَالِب) relie le khushūʿ (خُشُوع) du cœur au comportement visible : ne point se tourner en prière est discipline intérieure autant qu’extérieure.",
+   "La préparation préalable annonce la suite : sunnas rātiba (الرَّاتِبِ), prière par geste (al-īmāʾ أَيُّمَا), prière en équitation et en abreuvement des bêtes, matière que la leçon suivante reprend et déploie."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ḥadīth",
+    "ar": "حَدِيث",
+    "fr": "le propos rapporté du Prophète"
+   },
+   {
+    "translit": "Muwaṭṭaʾ",
+    "ar": "الْمُوَطَّأ",
+    "fr": "le recueil de traditions de l’imam Mālik"
+   },
+   {
+    "translit": "al-iltifāt",
+    "ar": "التفات",
+    "fr": "le fait de se tourner dans la prière"
+   },
+   {
+    "translit": "khushūʿ",
+    "ar": "خُشُوع",
+    "fr": "l’humilité du cœur en la prière"
+   },
+   {
+    "translit": "ikhtilās",
+    "ar": "الاختلاس",
+    "fr": "le vol subtilisé par le démon"
+   },
+   {
+    "translit": "makrūh",
+    "ar": "مكروه",
+    "fr": "ce que la Loi déteste sans l’interdire"
+   },
+   {
+    "translit": "karāha",
+    "ar": "كراهة",
+    "fr": "la détestation légale"
+   },
+   {
+    "translit": "al-jumhūr",
+    "ar": "الجمهور",
+    "fr": "la masse des savants"
+   },
+   {
+    "translit": "rakʿa",
+    "ar": "رَكْعَةً",
+    "fr": "l’unité de la prière"
+   },
+   {
+    "translit": "Subḥāna-llāh",
+    "ar": "سُبْحَانَ الله",
+    "fr": "la formule de glorification"
+   },
+   {
+    "translit": "najāsa",
+    "ar": "نَجَاسَة",
+    "fr": "l’impureté légale"
+   },
+   {
+    "translit": "isnād",
+    "ar": "إِسْنَاد",
+    "fr": "la chaîne des garants du propos"
+   }
+  ],
+  "notes": [
+   {
+    "cible": "Abū (أَبُو) Bakr dit : « Il ne m’était point donné de prier devant le Messager de Dieu, que la bénédiction et la paix de Dieu soient sur lui. » Le Messager de Dieu dit : « Qu’ai-je donc vu de vous multipliant les frappements de mains ? Celui que surprend quelque chose dans sa prière qu’il glorifie (yusabbiḥ يسبح), car lorsqu’il glorifie, on se tourne vers lui ; et le frappement des mains n’est que pour les femmes. »",
+    "note": "Le ḥadīth (حَدِيث) n° 453 remonte à Mālik (مَالِك) par Abū (أَبُو) Ḥāzim (حَازِمِ) b. Dīnār (دِينَار) et Sahl b. Saʿd (سعد) : chaîne brève, de deux garants, qui rattache le propos au Compagnon. Le matn (مَتْن) livre la règle qui gouverne la leçon : l’orant que surprend un événement glorifie au lieu de frapper des mains, geste que le cours réserve aux femmes hors la prière, et le refus d’Abū (أَبُو) Bakr d’aller prier devant le Prophète enseigne l’adab de l’orant."
+   },
+   {
+    "cible": "il avait pour nom Ḥuzn (الحزن) (le chagrin), et le Messager de Dieu, que la bénédiction et la paix de Dieu soient sur lui, le nomma Sahl (la facilité) ; il était âgé de quinze ans lorsque le Messager de Dieu, que la bénédiction et la paix de Dieu soient sur lui, mourut ; il mourut en l’an (لَن) quatre-vingt-huit, ou, dit-on, quatre-vingt-onze",
+    "note": "La notice du transmetteur instruit la science des hommes : Sahl b. Saʿd (سعد), al-Anṣārī (الْأَنْصَارِيّ), porte d’abord le nom de Ḥuzn (الحزن), le chagrin, avant que le Prophète ne le nomme Sahl, la facilité : présage favorable gardé par la critique des noms. Compagnon adolescent, âgé de quinze ans à la mort du Prophète, il meurt en 88 ou en 91 : la fourchette des dates, honnêtement posée, date une transmission qui couvre toute une vie."
+   },
+   {
+    "cible": "Le fait de se tourner dans la prière est détesté (makrūh مكروه) par consensus, la masse (al-jumhūr الجمهور) tenant que sa détestation est de dissuasion (karāha كراهة tanzīhiyya) ; le témoignage en est ce que rapporte le Muwaṭṭaʾ, de Mālik (مَالِك), d’après Nāfiʿ (نافع) : « qu’Ibn ʿUmar (عمر) ne se tournait point dans sa prière »",
+    "note": "La doctrine se fixe en trois gestes : le consensus rend le fait de se tourner détestable, la masse (al-jumhūr الجمهور) le tient pour détestation de simple dissuasion, et la pratique d’Ibn ʿUmar (عمر), rapportée par Nāfiʿ (نافع), l’atteste. Le cours adjoint ensuite le Ṣaḥīḥ (صحيح) d’al-Bukhārī (الْبُخَارِيّ), où ʿĀʾicha (عائشة) entend du Prophète que le détour est un vol (ikhtilās الاختلاس) que le démon subtilise de la prière : la gravité dépasse la simple détestation."
+   },
+   {
+    "cible": "sache que la parole pour réparer la prière ne comporte point de prosternation et n’entraîne point d’invalidation par elle, qu’elle survienne après le salut ou avant",
+    "note": "La ḥāshiya (حاشية) d’ad-Dasūqī (الدَّسُوقِيُّ) sur d-Dardīr (الدردير), citée en 1/282, fixe l’école : la parole pour réparer la prière reste permise après le salut, sans prosternation ni invalidation, et le ḥadīth (حَدِيث) de Dhū (ذو) l-Yadayn, rapporté par Dāwūd (دَاوُدُ) b. al-Ḥuṣayn (حصين), ne saurait être tenu pour abrogé (mansūkh منسوخ). Le commentaire réfute ainsi ceux qui l’abrogent : la méthode avance par la permission établie, non par la négation."
+   }
+  ],
+  "auteur": "IA-1, tour R887 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-6": {
+  "resume": "Cinquième leçon de ḥadīth (حَدِيث) : les sunan rātiba (الرَّاتِبِ), la soustraction dans la prière, la prière par geste (al-īmāʾ أَيُّمَا) et les lieux des bêtes. Le cours déroule cinq textes du Muwaṭṭaʾ (الْمُوَطَّأ), du n° 461 au n° 471, la notice d’ʿAbd (عبد) Allāh (اللَّه) b. ʿAmr (عمر) b. al-ʿĀṣ (العاص), auteur de la Ṣaḥīfa (الصحيفة) ṣādiqa (الصادق), puis les règles de l’ordre dans la prière et du détournement après le salut.",
+  "points": [
+   "L’ordre observé prime : celui qui se souvient d’une prière obligatoire derrière l’imām (إِمَام) suit son rythme, prie ensuite l’oubliée, puis refait la première, et c’est l’école (al-madhhab مذهب).",
+   "La prière dans le lieu d’agenouillement (burūk بروك) des dromadaires est détestée pour l’impureté (najāsa نَجَاسَة) probable et l’agitation des bêtes, tandis que l’abreuvement des brebis demeure permis.",
+   "Le détournement après le salut est libre, à droite ou à gauche, mais la droite demeure le plus parfait d’après le ḥadīth (حَدِيث) d’Anas rapporté par Muslim (مسلم).",
+   "L’exploration rapporte l’aveugle qui dirigeait sa gens en prière et reçut le Prophète chez lui ; le cours demande d’en tirer, par le Charḥ (الشرح) az-Zarqānī (الزَّرْقَانِيّ), la dispense de la prière en la mosquée."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "sunna",
+    "ar": "سُنَّة",
+    "fr": "la voie du Prophète, recommandation légale"
+   },
+   {
+    "translit": "rātiba",
+    "ar": "الرَّاتِبِ",
+    "fr": "la surérogatoire rattachée à l’obligatoire"
+   },
+   {
+    "translit": "al-īmāʾ",
+    "ar": "أَيُّمَا",
+    "fr": "le geste par la tête en lieu de prosternation"
+   },
+   {
+    "translit": "maʿāṭin",
+    "ar": "مُعَاطَاة",
+    "fr": "le lieu d’agenouillement des dromadaires"
+   },
+   {
+    "translit": "burūk",
+    "ar": "بروك",
+    "fr": "l’agenouillement des bêtes près de l’eau"
+   },
+   {
+    "translit": "al-ibil",
+    "ar": "الإبل",
+    "fr": "les dromadaires"
+   },
+   {
+    "translit": "al-ghanam",
+    "ar": "الغنم",
+    "fr": "les brebis"
+   },
+   {
+    "translit": "khiyāna",
+    "ar": "الخيانة",
+    "fr": "la trahison du dépôt confié"
+   },
+   {
+    "translit": "dhikr",
+    "ar": "ذكر",
+    "fr": "l’évocation de Dieu"
+   },
+   {
+    "translit": "qudsī",
+    "ar": "قُدْسِيّ",
+    "fr": "le propos divin rapporté par le Prophète"
+   },
+   {
+    "translit": "Ṣaḥīfa",
+    "ar": "الصحيفة",
+    "fr": "le feuillet écrit des premiers temps"
+   },
+   {
+    "translit": "ṣādiqa",
+    "ar": "الصادق",
+    "fr": "le qualificatif du feuillet véridique"
+   }
+  ],
+  "notes": [
+   {
+    "cible": "que le Messager de Dieu, que la bénédiction et la paix de Dieu soient sur lui, priait deux rakʿa avant aẓ-Ẓuhr (ظُهْر) et deux après elle, deux après al-Maghrib (المغرب) et deux après la prière de al-ʿIchāʾ (العشاء) ; et il ne priait point après la prière du vendredi (al-jumuʿa جمع) jusqu’à ce qu’il se fût retiré, puis il en accomplit deux.",
+    "note": "Ce ḥadīth (حَدِيث) n° 461, remontant à Ibn ʿUmar (عمر) par Nāfiʿ (نافع), fixe le catalogue des sunan rātiba (الرَّاتِبِ) : deux rakʿa (رَكْعَةً) avant et après aẓ-Ẓuhr (ظُهْر), deux après al-Maghrib (المغرب) et deux après al-ʿIchāʾ (العشاء). L’exception du vendredi, où il n’en accomplit qu’après s’être retiré, enseigne la hiérarchie : la surérogatoire cède devant l’assemblée ; le cours y ajoute les dix rakʿa retenues dans le Ṣaḥīḥ (صحيح) d’al-Bukhārī (الْبُخَارِيّ)."
+   },
+   {
+    "cible": "Ils dirent : et comment dérobe-t-on sa prière, ô Messager de Dieu ? Il dit : « Il n’en accomplit point complètement l’inclinaison ni la prosternation. »",
+    "note": "La soustraction de la prière est nommée comme le vol : le cours explique que la défaillance dans l’inclinaison et la prosternation est une trahison (khiyāna الخيانة) du dépôt, et que le Prophète a spécifié ces deux piliers parce que la négligence y tombe le plus souvent. Le tamhīd (تَمْهِيد) du cours l’inscrivait déjà dans le ḥadīth (حَدِيث) qudsī (قُدْسِيّ) de la proximité croissante par les surérogatoires."
+   },
+   {
+    "cible": "le compagnon auteur de la Ṣaḥīfa (الصحيفة) ṣādiqa (الصادق) (feuillet véridique), où il rassembla du Prophète, que la bénédiction et la paix de Dieu soient sur lui, un très grand nombre de ḥadīth (حَدِيث), après avoir demandé la permission au Prophète, que la bénédiction et la paix de Dieu soient sur lui, d’écrire d’après lui ; Abū (أَبُو) Hurayra, que Dieu soit satisfait de lui, en fut pour lui le témoin",
+    "note": "Notice précieuse pour l’histoire du ḥadīth (حَدِيث) écrit : ʿAbd (عبد) Allāh (اللَّه) b. ʿAmr (عمر) b. al-ʿĀṣ (العاص) obtint du Prophète l’autorisation d’écrire, et Abū (أَبُو) Hurayra (هريرة) témoigna du feuillet. Sa mort en Égypte en l’an 63 encadre une longue transmission : la Ṣaḥīfa (الصحيفة) ṣādiqa (الصادق) atteste que la consignation par écrit accompagna l’oral dès la première génération."
+   },
+   {
+    "cible": "Quand l’orant ne peut la prosternation ni l’inclinaison par indigence des membres, alors il prie par geste, en signe de sa tête, sans rien porter à son front",
+    "note": "La règle du geste (īmāʾ أَيُّمَا) hiérarchise les incapacités : le signe de la tête remplace inclinaison et prosternation, sans rien porter au front, et la lexie imprimée akhfaḍ (أَخْفَضَ) demande un geste de prosternation plus bas que celui de l’inclinaison de station. Ibn ʿUmar (عمر) en est la source au n° 466 du Muwaṭṭaʾ (الْمُوَطَّأ), et le cours prolonge par les positions du malade couché, tourné vers la qibla (قبل)."
+   }
+  ],
+  "auteur": "IA-1, tour R887 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-7": {
+  "resume": "Sixième leçon : les règles des deux fêtes, ʿīdayn (عيدين) de al-Fiṭr (الْفِطْرِ) et de al-Aḍḥā (الأضحى). Statut, temps et lieu de la prière de l’ʿĪd (عيد), mœurs du jour, bain, parfum, repas et takbīr (تَكْبِير) du chemin, puis description : sept takbīr en la première rakʿa (رَكْعَةً), cinq en la seconde, sermon à la manière du vendredi, d’après le Muwaṭṭaʾ (الْمُوَطَّأ) et le Charḥ (الشرح) az-Zarqānī (الزَّرْقَانِيّ).",
+  "points": [
+   "Le temps de la prière s’ouvre après le lever du soleil d’environ une demi-heure et s’étend jusqu’à ẓuhr (ظُهْر), l’imām (إِمَام) choisissant l’heure qui réunit le plus de gens.",
+   "Les mœurs du jour forment un programme : bain avant la sortie, parfum et parure au droit des hommes, repas pris en al-Fiṭr (الْفِطْرِ) avant la prière et retardé en al-Aḍḥā (الأضحى) jusqu’au retour du muṣallā (الْمُصَلَّى).",
+   "Le takbīr (تَكْبِير) audible accompagne le chemin vers le lieu de prière, d’après ad-Dāraquṭnī (الدارقطني), et la formule proclame la grandeur de Dieu jusqu’à l’arrivée auprès de l’imām (إِمَام).",
+   "L’exploration garde un fragment du sermon d’ʿUthmān (عثمان) b. ʿAffān (عَفَّان) unissant les deux fêtes en un jour ; le cours demande d’y distinguer le recommandé du détesté par le Charḥ (الشرح) az-Zarqānī (الزَّرْقَانِيّ)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ʿīdayn",
+    "ar": "عيدين",
+    "fr": "les deux fêtes canoniques"
+   },
+   {
+    "translit": "ʿĪd",
+    "ar": "عيد",
+    "fr": "la fête, solennité annuelle"
+   },
+   {
+    "translit": "al-Fiṭr",
+    "ar": "الْفِطْرِ",
+    "fr": "la fête de la rupture du jeûne"
+   },
+   {
+    "translit": "al-Aḍḥā",
+    "ar": "الأضحى",
+    "fr": "la fête du sacrifice"
+   },
+   {
+    "translit": "al-muṣallā",
+    "ar": "الْمُصَلَّى",
+    "fr": "le lieu de prière hors de l’habitat"
+   },
+   {
+    "translit": "muʾakkada",
+    "ar": "مؤكدة",
+    "fr": "la sunna confirmée par l’insistance"
+   },
+   {
+    "translit": "sunna",
+    "ar": "سُنَّة",
+    "fr": "la voie du Prophète"
+   },
+   {
+    "translit": "takbīr",
+    "ar": "تَكْبِير",
+    "fr": "la formule de grandeur de Dieu"
+   },
+   {
+    "translit": "adhān",
+    "ar": "الأذان",
+    "fr": "l’appel à la prière"
+   },
+   {
+    "translit": "iqāma",
+    "ar": "إِقَامَة",
+    "fr": "l’établissement de la prière"
+   },
+   {
+    "translit": "iḥrām",
+    "ar": "إِحْرَام",
+    "fr": "l’entrée en état de prière"
+   },
+   {
+    "translit": "uḍḥiyya",
+    "ar": "الأضحية",
+    "fr": "l’offrande sacrificielle de la fête"
+   }
+  ],
+  "notes": [
+   {
+    "cible": "qu’Ibn ʿUmar disait : « j’ai assisté à al-Aḍḥā et à al-Fiṭr avec Abū (أَبُو) Hurayra (هريرة) : il prononçait à la première rakʿa (رَكْعَةً) sept takbīr (تَكْبِير) avant la récitation, et à la dernière cinq takbīr avant la récitation. »",
+    "note": "Le ḥadīth (حَدِيث) n° 497 unit deux garants : Ibn ʿUmar (عمر) rapporte ce qu’il vit avec Abū (أَبُو) Hurayra (هريرة). Sept takbīr (تَكْبِير) avant la récitation en la première rakʿa (رَكْعَةً), cinq avant la récitation en la seconde : la distribution retenue par l’école, le takbīr d’entrée en état (iḥrām إِحْرَام) compté parmi les sept, et point d’appel (adhān الأذان) ni d’établissement (iqāma إِقَامَة) pour cette prière."
+   },
+   {
+    "cible": "qu’ʿUmar b. al-Khaṭṭāb (الخطاب) interrogea Abū (أَبُو) Wāqid al-Laythī (الليثي) sur ce que le Messager de Dieu, que la bénédiction et la paix de Dieu soient sur lui, récitait le jour de al-Fiṭr et le jour de al-Aḍḥā.",
+    "note": "L’interrogation d’ʿUmar (عمر) b. al-Khaṭṭāb (الخطاب) auprès d’Abū (أَبُو) Wāqid (وَاقِدٍ) al-Laythī (الليثي) conserve la mémoire du matn (مَتْن) : la récitation de la sūrat (سورة) Qāf (قَاف) au jour de al-Fiṭr (الْفِطْرِ), celle de al-Qamar (الْقَمَرُ) au jour de al-Aḍḥā (الأضحى). Compagnon de Badr (البدر) établi à La Mecque, Abū Wāqid transmet de vive voix le contenu même du culte, que l’interrogation du calife fixe pour l’école."
+   },
+   {
+    "cible": "l’un des savants fermes, des grands jurisconsultes, parmi les grands des Suivants ; son père et son aïeul furent compagnons, et il fait accord que ses rapports mursil sont les plus fermes des rapports mursil ; et ʿAlī (عَلِيّ) b. al-Madīnī (المديني) dit : je ne connais point parmi les Suivants plus vaste que lui en science ; il mourut l’an (لَن) quatre-vingt-treize, on dit quatre-vingt-quatorze.",
+    "note": "Le cours érige Saʿīd (سَعِيد) b. al-Musayyab (المسيب) en modèle du Suivant savant : fils et petit-fils de Compagnons, ses rapports mursil, portés sans intermédiaire depuis son père et son aïeul, passent pour les plus fermes ; ʿAlī (عَلِيّ) b. al-Madīnī (المديني), maître de la critique des garants, n’en connaît point de plus vaste en science. Mort vers 93 ou 94, il ouvre les chaînes du fiqh (فِقْه) madanine."
+   },
+   {
+    "cible": "La prière de l’ʿĪd est une sunna (سُنَّة) confirmée (sunna muʾakkada مؤكدة) en al-Fiṭr et en al-Aḍḥā au droit de quiconque sur elle la prière du vendredi est obligatoire ; quant à celui sur qui elle ne l’est point, tels le voyageur et l’enfant, elle est recommandée en son droit ; et la prière de l’ʿĪd de al-Aḍḥā ne se prescrit point aux pèlerins.",
+    "note": "La qualification juridique donne à la prière de l’ʿĪd (عيد) le rang de sunna (سُنَّة) confirmée, muʾakkada (مؤكدة) : celui que le vendredi astreint y est tenu, le voyageur et l’enfant la reçoivent en recommandation, et le pèlerin, au jour de al-Aḍḥā (الأضحى), n’en reçoit point la prescription. La gradation des statuts apprend à l’élève la précision du raisonnement malikite."
+   }
+  ],
+  "auteur": "IA-1, tour R887 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-8": {
+  "resume": "Septième leçon : la prière de la peur, al-khawf (خوف), et les prières des éclipses, al-kasūf (الكسوف) et al-khusūf (الخسوف). Le Muwaṭṭaʾ (الْمُوَطَّأ) porte le mécanisme des deux ṭāʾifa (الطائف) devant l’ennemi et le récit d’ʿĀʾicha (عائشة) sur l’éclipse de soleil ; le cours en déduit les descriptions, le sermon après la prière et la sagesse qui dissipe les croyances de la jāhiliyya (جَاهِلِيَّة).",
+  "points": [
+   "La prière de la peur est une sunna (سُنَّة) prescrite en tout combat régulier, en résidence comme en voyage, d’après la généralité de la parole de Dieu en an-Nisāʾ (النِّسَاء).",
+   "Le récit d’ʿĀʾicha (عائشة) fixe la description : station prolongée, inclinaison longue, seconde inclinaison moindre que la première station, deux inclinaisons par rakʿa (رَكْعَةً), la première sunna (سُنَّة) et la seconde obligation.",
+   "Le sermon après la prière exhorte et effraie, défend la turpitude, ordonne le takbīr (تَكْبِير), l’invocation et l’aumône, et rappelle le jour de la Résurrection, les délices, le châtiment du feu et la recherche d’asile contre le châtiment de la tombe.",
+   "L’exploration d’Abū (أَبُو) Hurayra (هريرة) rapportée par an-Nasāʾī (النسائي) campe le Prophète entre Dhijnan et ʿUsfān (عسفان) et détaille rakʿa (رَكْعَةً) pour rakʿa le partage entre les deux groupes."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "al-khawf",
+    "ar": "خوف",
+    "fr": "la prière de la crainte en temps de danger"
+   },
+   {
+    "translit": "al-kasūf",
+    "ar": "الكسوف",
+    "fr": "le retrait de la lumière du soleil"
+   },
+   {
+    "translit": "al-khusūf",
+    "ar": "الخسوف",
+    "fr": "le retrait de la lumière de la lune"
+   },
+   {
+    "translit": "ṭāʾifa",
+    "ar": "الطائف",
+    "fr": "le groupe, fraction de l’armée en prière"
+   },
+   {
+    "translit": "thunāʾiyya",
+    "ar": "الثَّنَايَا",
+    "fr": "la prière double, telle celle du voyage"
+   },
+   {
+    "translit": "sujūd",
+    "ar": "سُجُود",
+    "fr": "la prosternation"
+   },
+   {
+    "translit": "rakʿa",
+    "ar": "رَكْعَةً",
+    "fr": "l’unité de la prière"
+   },
+   {
+    "translit": "takbīr",
+    "ar": "تَكْبِير",
+    "fr": "la formule de grandeur de Dieu"
+   },
+   {
+    "translit": "farḍ",
+    "ar": "فرض",
+    "fr": "l’obligation légale"
+   },
+   {
+    "translit": "an-Nisāʾ",
+    "ar": "النِّسَاء",
+    "fr": "la sourate fondant la prière de la crainte"
+   },
+   {
+    "translit": "jāhiliyya",
+    "ar": "جَاهِلِيَّة",
+    "fr": "le temps d’ignorance antérieur à l’islam"
+   },
+   {
+    "translit": "ʿĀʾicha",
+    "ar": "عائشة",
+    "fr": "la mère des croyants, transmetteuse du récit"
+   }
+  ],
+  "notes": [
+   {
+    "cible": "que la prière de la peur consiste à ce que l’imām (إِمَام) se dresse, une ṭāʾifa de ses compagnons avec lui, et une ṭāʾifa face à l’ennemi ; l’imām (إِمَام) s’incline en une rakʿa (رَكْعَةً) et se prosterne bi-t-thalāthīna avec eux",
+    "note": "Le ḥadīth (حَدِيث) n° 506 remonte par Yaḥyā (يَحْيَى) b. Saʿīd (سَعِيد) et al-Qāsim (الْقَاسِم) b. Muḥammad (مُحَمَّدٌ) jusqu’au récit de Sahl b. Abī (أَبِي) Ḥathama (حَثْمَةَ) : chaîne madanine classique du Muwaṭṭaʾ (الْمُوَطَّأ). Le corps du cours déplie le mécanisme : l’imām (إِمَام) prie une rakʿa (رَكْعَةً) avec la première ṭāʾifa (الطائف), demeure debout pendant qu’elle achève, puis reçoit la seconde, la garde ayant tenu son rang face à l’ennemi."
+   },
+   {
+    "cible": "« le soleil et la lune sont deux āyāt des āyāt de Dieu : elles ne s’éclipsent ni pour la mort de quelqu’un ni pour sa vie ; quand vous voyez cela, invoquez Dieu, magnifiez-Le et donnez l’aumône »",
+    "note": "Le sermon de l’éclipse répond aux croyances de la jāhiliyya (جَاهِلِيَّة) : le cours explique que certains vénéraient le soleil et la lune, et qu’une éclipse passait pour présager mort ou dommage. Le Prophète rétablit le signe : deux āyāt (الآيات) créées, soumises comme toute créature au changement ; il ordonne l’invocation, la magnification par le takbīr (تَكْبِير) et l’aumône, gestes de crainte pieuse opposés à la superstition."
+   },
+   {
+    "cible": "la Taymiyya la Quraychite, la juriste, parmi les plus abondants des gens en transmission ; ʿUrwa dit : je n’ai point vu personne plus savante en fiqh (فِقْه) et en poésie que ʿĀʾicha ; elle mourut, que Dieu soit satisfait d’elle, l’an 57 ou 58 de l’hégire",
+    "note": "Notice de transmetteuse : ʿĀʾicha (عائشة), fille d’Abū (أَبُو) Bakr aṣ-Ṣiddīq (الصديق), juriste parmi les plus abondantes en transmission ; ʿUrwa (عُرْوَةَ) atteste n’avoir point vu de personne plus savante en fiqh (فِقْه) et en poésie. Sa mort en 57 ou 58 de l’hégire, consignée par le manuel, date une chaîne longue : c’est elle qui porte le récit complet de l’éclipse de soleil."
+   },
+   {
+    "cible": "la prière est recommandée pendant la survenance de ce signe cosmique ; et il est recommandé qu’elle ait lieu dans les maisons plutôt que dans les mosquées, à cause de la peine de sortir vers elles de nuit. Elle est de deux rakʿa comme le reste des prières surérogatoires, les gens la priant individuellement",
+    "note": "La comparaison des deux éclipses structure le jugement : l’éclipse de soleil, al-kasūf (الكسوف), se prie en assemblée à la mosquée, deux rakʿa (رَكْعَةً) comptant chacune deux inclinaisons, la première sunna (سُنَّة) et la seconde obligation ; l’éclipse de lune, al-khusūf (الخسوف), se prie individuellement, de préférence dans les maisons à cause de la peine de la sortie nocturne, récitation à voix haute selon le principe de la prière de nuit, et l’on peut la répéter jusqu’au dégagement de la lune."
+   }
+  ],
+  "auteur": "IA-1, tour R887 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-9": {
+  "resume": "Leçon 8 du cours de ḥadīth (حَدِيث) sur le Muwaṭṭaʾ (الْمُوَطَّأ) de l’imām (الإمام) Mālik (مَالِك) avec le Charḥ (الشرح) az-Zarqānī (الزَّرْقَانِيّ), consacrée à la prière de la demande de pluie (istisqāʾ اسْتِسْقَاء) : le tamhīd (تَمْهِيد) rapporte l’invocation du Prophète, trois textes fixent la manière, deux rakʿa (رَكْعَةً) avant la khutba et le manteau retourné, le corps déroule causes, jugement et bienséances, puis évaluation, exploration et préparation.",
+  "notes": [
+   {
+    "cible": "Deux rakʿa (رَكْعَةً) (rakʿatān رَكْعَتَانِ) ; mais l’imām (إِمَام) commence par la prière avant la khutba, debout, puis il fait la khutba debout et invoque, se tourne vers la qibla et retourne son manteau au moment où il se tourne vers la qibla, et il récite à voix haute dans les deux rakʿa",
+    "note": "Réponse de Mālik (مَالِك) à la question que Yaḥyā (يَحْيَى) lui transmit, scène typique du Muwaṭṭaʾ (الْمُوَطَّأ) où le matn (مَتْن) naît de l’interrogation du disciple : le maître fixe la règle, deux rakʿa (رَكْعَةً) récitées à voix haute et priées avant la khutba, puis détaille le retournement du manteau face à la qibla, geste qui devient l’empreinte rituelle de l’istisqāʾ (اسْتِسْقَاء) et l’objet du débat d’interprétation sur le tafāʾul (التفاؤل)."
+   },
+   {
+    "cible": "sa description est que les gens sortent au matin, à pied, pour la prière de la demande de pluie, qu’ils la prient dans l’espace ouvert (al-faḍāʾ فضاء), que l’imām (إِمَام) prie avec eux deux rakʿa sans appel à la prière ni appel solennel (bi-lā بلا adhān الأذان wa-lā ولا iqāma إِقَامَة)",
+    "note": "Règle du corps du cours : la prière de la demande de pluie est sunna (سُنَّة) confirmée par le geste du Prophète, priée au matin dans l’espace ouvert (al-faḍāʾ فضاء), sans adhān (الأذان) ni iqāma (إِقَامَة) ; ce silence liturgique la distingue des prières à heures fixes et lui donne le visage d’une supplication collective, appuyée par le ḥadīth (حَدِيث) d’Abū (أَبُو) Hurayra chez al-Bayhaqī (الْبَيْهَقِيّ) rapportant deux rakʿa (رَكْعَةً) priées sans appel."
+   },
+   {
+    "cible": "l’imām (إِمَام) fait aux gens deux khutbas, debout sur la terre, et les gens assis ; il s’assoit au début de la première khutba, et entre les deux khutbas ; il multiplie dans les deux la supplication instante, l’imploration du pardon et l’invocation, et il ordonne aux gens le jeûne, l’aumône et le repentir des fautes",
+    "note": "La khutba de l’istisqāʾ (اسْتِسْقَاء) inverse l’usage du vendredi : l’imām (إِمَام) prêche debout sur la terre, les gens assis, et il s’assoit entre les deux discours ; il y multiplie la supplication instante et l’imploration du pardon, et ordonne le jeûne, l’aumône et le repentir : la sécheresse est traitée comme une faute collective à expier, dimension morale que le commentaire d’az-Zarqānī (الزَّرْقَانِيّ) relit et développe."
+   },
+   {
+    "cible": "rapporte dans son Ṣaḥīḥ d’après Anas b. Mālik (مَالِك), que ʿUmar b. al-Khaṭṭāb, que Dieu soit satisfait de lui, lorsque la sécheresse (al-faḥaṭ) s’installait, implorait la pluie par al-ʿAbbās (عباس) b. ʿAbd al-Muṭṭalib",
+    "note": "Témoignage conservé par al-Bukhārī (الْبُخَارِيّ) d’après Anas : après la disparition du Prophète, ʿUmar (عمر) b. al-Khaṭṭāb (الخطاب) implorait la pluie par ʿAbbās (عَبَّاس) b. ʿAbd al-Muṭṭalib (الْمُطَّلِب), dont la formule invoque Dieu par le lien privilégié du parent prophétique ; le passage fonde la quatrième bienséance du cours, la priorité aux gens de droiture dans la demande de pluie, et nourrit chez az-Zarqānī (الزَّرْقَانِيّ) la réflexion sur l’entremise du juste."
+   }
+  ],
+  "points": [
+   "Le cours établit que l’istisqāʾ (اسْتِسْقَاء) est une sunna (سُنَّة) confirmée par le geste du Prophète, priée au matin dans l’espace ouvert (al-faḍāʾ فضاء), sans appel à la prière ni appel solennel, ce qui la distingue de toutes les autres prières.",
+   "Le retournement du manteau, qu’al-Muhallab explique comme une recherche de bon augure (tafāʾul التفاؤل), retient la préférence du cours et montre comment le commentaire d’az-Zarqānī (الزَّرْقَانِيّ) arbitre entre plusieurs exégèses d’un même geste prophétique.",
+   "Les bienséances du solliciteur de l’abreuvement (ṭālib الطالب as-saqy) ordonnent le jeûne de trois jours, l’aumône, le repentir et la manifestation de l’humilité, faisant de la demande de pluie un rituel collectif de retour vers Dieu, à l’image de ʿUmar (عمر) recourant à ʿAbbās (عَبَّاس).",
+   "L’exploration rapporte l’invocation du Prophète sur les sommets des montagnes (ẓuhūr ظهور al-jibāl الجبال), les profondeurs des vallées (buṭūn بطون) et les lieux de croissance des arbres (manābit منابت), puis la règle de celui qui a manqué la prière mais atteint la khutba."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "istisqāʾ",
+    "ar": "اسْتِسْقَاء",
+    "fr": "la prière de la demande de pluie"
+   },
+   {
+    "translit": "ṣalāt",
+    "ar": "صَلَاة",
+    "fr": "la prière rituelle"
+   },
+   {
+    "translit": "rakʿa",
+    "ar": "رَكْعَةً",
+    "fr": "l’unité de prière"
+   },
+   {
+    "translit": "rakʿatān",
+    "ar": "رَكْعَتَانِ",
+    "fr": "deux unités de prière"
+   },
+   {
+    "translit": "adhān",
+    "ar": "الأذان",
+    "fr": "l’appel à la prière"
+   },
+   {
+    "translit": "iqāma",
+    "ar": "إِقَامَة",
+    "fr": "l’appel solennel"
+   },
+   {
+    "translit": "al-muṣallā",
+    "ar": "الْمُصَلَّى",
+    "fr": "le lieu de prière en plein air"
+   },
+   {
+    "translit": "duʿāʾ",
+    "ar": "الدعاء",
+    "fr": "l’invocation, la supplication"
+   },
+   {
+    "translit": "al-jadab",
+    "ar": "جدب",
+    "fr": "la sécheresse"
+   },
+   {
+    "translit": "tafāʾul",
+    "ar": "التفاؤل",
+    "fr": "la recherche de bon augure"
+   },
+   {
+    "translit": "tamhīd",
+    "ar": "تَمْهِيد",
+    "fr": "l’introduction du cours"
+   }
+  ],
+  "auteur": "IA-1, tour R887 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-10": {
+  "resume": "Leçon 9 du cours de ḥadīth (حَدِيث) sur le Muwaṭṭaʾ (الْمُوَطَّأ) de l’imām (الإمام) Mālik (مَالِك) avec le Charḥ (الشرح) az-Zarqānī (الزَّرْقَانِيّ), consacrée aux règles de la qibla et au mérite de la mosquée du Prophète : le tamhīd (تَمْهِيد) ouvre sur l’āya (أي) d’al-Baqara (الْبَقَرَة), quatre textes portent la qibla au besoin naturel, le crachat, le retournement de Jérusalem et le mérite de la prière dans la mosquée médinoise.",
+  "notes": [
+   {
+    "cible": "Quand l’un de vous va s’acquitter du besoin naturel (al-ghāʾiṭ الغائط) ou uriner, qu’il ne fasse pas face à la qibla et ne lui tourne pas le dos en découvrant sa nudité (bi-farjihi)",
+    "note": "Matn (مَتْن) du premier texte, entendu d’Abū (أَبُو) Ayyūb (أيوب) al-Anṣārī (الْأَنْصَارِيّ) en Égypte, par l’isnād (إِسْنَاد) Mālik (مَالِك) d’après Isḥāq (إِسْحَاقُ) b. ʿAbdallāh (عَبْد الله) b. Abī (أَبِي) Ṭalḥa (طلحة), d’après Rāfiʿ (رَافِعٍ) b. Isḥāq, l’affranchi (mawlā مَوْلَى) des gens d’ash-Shifāʾ (الشفا) : devant des latrines mal orientées, le compagnon invoque la parole qui interdit de faire face à la qibla ; la glose du cours déplie al-karāyīs (الكِرَائِيِ) et le numéro 125 du Muwaṭṭaʾ (الْمُوَطَّأ) ouvre la série basse du livre de la purification."
+   },
+   {
+    "cible": "« Quand l’un de vous se tient en prière, il confère avec son Seigneur, et son Seigneur est entre lui et la qibla : que nul de vous ne crache donc en direction de sa qibla, mais vers sa gauche ou sous ses pieds »",
+    "note": "La parole d’Ibn ʿUmar (عمر), que Mālik (مَالِك) rapporte d’après ʿAbdallāh (عَبْد الله) b. Dīnār (دِينَار), change un geste personnel, gratter un crachat du mur de la qibla, en leçon d’adab de la mosquée : l’orant y confère avec son Seigneur, d’où l’interdiction de cracher vers la qibla, l’orientation vers la gauche ou sous les pieds, ou le repli du manteau ; le numéro 425 du Muwaṭṭaʾ (الْمُوَطَّأ) est imprimé en ordre direct."
+   },
+   {
+    "cible": "pria, après son arrivée à Médine, seize mois en direction de Jérusalem (bayt al-maqdis) ; puis la qibla fut retournée deux mois avant Badr (البدر)",
+    "note": "Le rapport de Saʿīd (سَعِيد) b. al-Musayyab (المسيب) consigne la chronologie médinoise : seize mois de prière vers Jérusalem après l’émigration, puis le retournement deux mois avant Badr ; le corps du cours ajoute « dit-on dix-sept » et appuie le récit sur l’āya (أي) d’al-Baqara (الْبَقَرَة), dont le rendu du cache ḥafṣ (حفص) numérote 144 quand l’édition warch (وَرْشٍ) imprimée porte 143, décalage d’une unité déclaré."
+   },
+   {
+    "cible": "« Une prière dans cette mosquée mienne vaut mieux que mille prières dans toute autre, hormis la Mosquée sacrée »",
+    "note": "Le hadith du mérite, numéro 529 du Muwaṭṭaʾ (الْمُوَطَّأ) tranché sur couche « 925 » inversée, hiérarchise les mosquées : la prière médinoise vaut mille prières ailleurs, hormis la Mosquée sacrée ; le Musnad d’Aḥmad (أَحْمَد), rapporté par ʿAbdallāh (عَبْد الله) b. az-Zubayr (الزبير) b. al-ʿAwwām (العوام), ajoute la seconde marche, cent prières dans celle-ci ; le commentaire d’az-Zarqānī (الزَّرْقَانِيّ) en tire le rang immense de la mosquée du Prophète."
+   }
+  ],
+  "points": [
+   "Faire face à la qibla pour satisfaire le besoin est interdit hors des édifices par révérence (ikrām إكرام), tandis que l’intérieur des lieux bâtis l’autorise, l’abandon demeurant ce qu’il y a de préférable (tark al-ūlā الأولى).",
+   "Le hadith d’Ibn ʿUmar (عمر) vu sur deux briques tournées vers Jérusalem pour son besoin équilibre l’interdiction et montre comment le Muwaṭṭaʾ (الْمُوَطَّأ) articule règle générale et exception rapportée, avant de préférer encore l’abandon dans les lieux d’aisance bâtis.",
+   "Le retournement de la qibla, seize mois après l’émigration et deux mois avant Badr, répond à l’āya (أي) d’al-Baqara (الْبَقَرَة) et réunit pour le Prophète les deux qiblas, privilège compté parmi les siens (khawāṣiṣ خواص).",
+   "La prière dans la mosquée du Prophète vaut mille prières dans toute autre hormis la Mosquée sacrée, où elle vaut cent prières, hiérarchie portée par le Muwaṭṭaʾ (الْمُوَطَّأ) et complétée par le Musnad d’Aḥmad (أَحْمَد)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "Kaʿba",
+    "ar": "كعب",
+    "fr": "le sanctuaire de La Mecque"
+   },
+   {
+    "translit": "al-ghāʾiṭ",
+    "ar": "الغائط",
+    "fr": "le besoin naturel"
+   },
+   {
+    "translit": "ikrām",
+    "ar": "إكرام",
+    "fr": "la révérence"
+   },
+   {
+    "translit": "khawāṣiṣ",
+    "ar": "خواص",
+    "fr": "les privilèges"
+   },
+   {
+    "translit": "maqṣid",
+    "ar": "المقصد",
+    "fr": "le dessein"
+   },
+   {
+    "translit": "ḥawḍ",
+    "ar": "حوض",
+    "fr": "le bassin"
+   },
+   {
+    "translit": "mawlā",
+    "ar": "مَوْلَى",
+    "fr": "l’affranchi, le client"
+   },
+   {
+    "translit": "kunyā",
+    "ar": "كُنْيَة",
+    "fr": "la surnomination honorifique"
+   },
+   {
+    "translit": "al-Qurʾān",
+    "ar": "القرآن",
+    "fr": "le Coran"
+   },
+   {
+    "translit": "sujūd",
+    "ar": "سُجُود",
+    "fr": "la prosternation"
+   },
+   {
+    "translit": "ṭīb",
+    "ar": "الطيب",
+    "fr": "le parfum"
+   },
+   {
+    "translit": "al-ʿishāʾ",
+    "ar": "العشاء",
+    "fr": "la prière du soir"
+   }
+  ],
+  "auteur": "IA-1, tour R887 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-11": {
+  "resume": "Leçon 10 du cours de ḥadīth (حَدِيث) sur le Muwaṭṭaʾ (الْمُوَطَّأ) de l’imām (الإمام) Mālik (مَالِك) avec le Charḥ (الشرح) az-Zarqānī (الزَّرْقَانِيّ), consacrée à la pureté requise pour toucher le muṣḥaf (مُصْحَف) et à la prosternation de récitation : la lettre à ʿAmr (عمر) b. Ḥazm (حزم) fonde l’interdiction du toucher, le cours expose les exceptions, la lecture de mémoire, puis les onze prosternations fermes (ʿazāʾim عزائم), leurs sièges et leurs temps.",
+  "notes": [
+   {
+    "cible": "« Que nul ne touche le Coran sans être en état de pureté »",
+    "note": "Matn (مَتْن) bref qui condense la règle entière du toucher : la lettre que l’Envoyé de Dieu écrivit à ʿAmr (عمر) b. Ḥazm (حزم), établi sur les gens de Najrān (نجران) pour y enseigner le Coran, parvient à Mālik (مَالِك) par ʿAbdallāh (عَبْد الله) b. Abī (أَبِي) Bakr b. Ḥazm (حزم) ; le numéro 536 du Muwaṭṭaʾ (الْمُوَطَّأ), lu sur couche « 635 » inversée, et la notice biographique du destinataire ferment le dossier de la leçon."
+   },
+   {
+    "cible": "établit qu’il n’est pas permis de toucher le Coran en état de grande impureté rituelle (muḥdath مُحَدِّث), et c’est l’école de Mālik (مَالِك), que Dieu lui fasse miséricorde ; en cela statuèrent aussi les jurisconsultes parmi les Compagnons et les Suivants après eux, ainsi qu’Abū (أَبُو) Ḥanīfa (حنيفة) et ach-Chāfiʿī (الشافعي)",
+    "note": "La glose juridique tire de la lettre une interdiction : toucher le Coran en état de grande impureté rituelle (muḥdath مُحَدِّث) n’est pas permis, école de Mālik (مَالِك) que partagent les jurisconsultes parmi les Compagnons et les Suivants, puis Abū (أَبُو) Ḥanīfa (حنيفة) et ach-Chāfiʿī (الشافعي) ; l’argument remonte à la parole « que seuls les purifiés touchent » d’al-Wāqiʿa (الواقع), énoncé informatif dont la visée est l’ordre, règle d’interprétation soigneusement exposée."
+   },
+   {
+    "cible": "Les Mālikītes ont divergé sur le statut de la prosternation de récitation : est-elle sunna (سُنَّة) ou grâce (faḍīla فضيلة) ? Ce sont là deux dires célèbres dans l’école, et l’on argumenta par ce qu’al-Bukhārī rapporte",
+    "note": "Point doctrinal où l’école s’est divisée : la prosternation de récitation est-elle sunna (سُنَّة) ou faḍīla (فضيلة) ? Le cours déroule l’argument d’al-Bukhārī (الْبُخَارِيّ) par ʿAṭāʾ (عطاء) b. Yasār (يسار) : Zayd b. Thābit (ثابت) récita devant le Prophète sans y prosterner, et le mot d’ʿUmar (عمر), « pas de péché sur lui », assouplit l’obligation ; le fragment imprimé du récit demeure partiellement élucidé, porté tel qu’imprimé sans reconstitution."
+   },
+   {
+    "cible": "la première, établie de lui dans le Muwaṭṭaʾ, qu’il dit : « Il n’appartient pas à qui récite de faire une prosternation du Coran après la prière de l’aube, ni après la prière de l’après-midi",
+    "note": "Le temps de la prosternation oppose deux transmissions de Mālik (مَالِك) : celle du Muwaṭṭaʾ (الْمُوَطَّأ), numéro 556, qui l’interdit après l’aube et l’après-midi parce qu’elle est une prière surérogatoire délaissée après ces heures, et celle d’Ibn al-Qāsim (الْقَاسِم) dans la Mudawwana (المدونة الكبرى), qui la tolère tant que le soleil n’a pas blanchi puis n’a pas jauni ; le cours apprend ainsi à lire l’école dans sa pluralité raisonnée."
+   }
+  ],
+  "points": [
+   "Toucher le muṣḥaf (مُصْحَف) sans pureté est interdit d’après la lettre à ʿAmr (عمر) b. Ḥazm (حزم), avec exception de l’enseignant et de l’apprenant, et des livres de sciences où des āyāt (الآيات) dispersées ne visent que la signification.",
+   "La lecture du Coran de mémoire n’exige pas l’ablution, ainsi qu’établit le récit d’Ibn ʿAbbās (عَبَّاس) rapporté par al-Bukhārī (الْبُخَارِيّ), où l’Envoyé de Dieu fait une belle ablution depuis la besace suspendue (muʿallaqa المعلق) avant de se lever pour prier.",
+   "Les prosternations de récitation sont onze selon l’école, rien dans le Mufaṣṣal (المفصل), décompte rapporté par Ibn ʿAbbās (عَبَّاس) et Ibn ʿUmar (عمر) et consigné par ʿAbd ar-Razzāq (الرَّزَّاقُ) d’après Ibn Jurayj.",
+   "Sur les heures où la prière est déconseillée, deux transmissions se partagent l’école : l’interdiction après l’aube et l’après-midi dans le Muwaṭṭaʾ (الْمُوَطَّأ), la tolérance temporaire rapportée par Ibn al-Qāsim (الْقَاسِم) dans la Mudawwana (المدونة الكبرى)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "muṣḥaf",
+    "ar": "مُصْحَف",
+    "fr": "le codex du Coran"
+   },
+   {
+    "translit": "sujūd",
+    "ar": "سُجُود",
+    "fr": "la prosternation"
+   },
+   {
+    "translit": "al-Qurʾān",
+    "ar": "القرآن",
+    "fr": "le Coran"
+   },
+   {
+    "translit": "ʿazāʾim",
+    "ar": "عزائم",
+    "fr": "les prosternations fermes"
+   },
+   {
+    "translit": "muḥdath",
+    "ar": "مُحَدِّث",
+    "fr": "en état d’impureté rituelle"
+   },
+   {
+    "translit": "sunna",
+    "ar": "سُنَّة",
+    "fr": "la pratique prophétique recommandée"
+   },
+   {
+    "translit": "faḍīla",
+    "ar": "فضيلة",
+    "fr": "l’acte méritoire, la grâce"
+   },
+   {
+    "translit": "Mufaṣṣal",
+    "ar": "المفصل",
+    "fr": "la dernière section du Coran"
+   },
+   {
+    "translit": "Mudawwana",
+    "ar": "المدونة الكبرى",
+    "fr": "le grand recueil mālikite"
+   },
+   {
+    "translit": "nāfilatan",
+    "ar": "النَّافِلَةِ",
+    "fr": "une prière surérogatoire"
+   },
+   {
+    "translit": "taliḥaqhā",
+    "ar": "تلحقها",
+    "fr": "la contrainte qui s’attache à elle"
+   },
+   {
+    "translit": "muʿallaqa",
+    "ar": "المعلق",
+    "fr": "suspendue"
+   }
+  ],
+  "auteur": "IA-1, tour R887 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-12": {
+  "resume": "Leçon 11 du cours de ḥadīth (حَدِيث) sur le Muwaṭṭaʾ (الْمُوَطَّأ) de l’imām (الإمام) Mālik (مَالِك) avec le Charḥ (الشرح) az-Zarqānī (الزَّرْقَانِيّ), consacrée au mérite du dhikr (ذكر) et du duʿāʾ (الدعاء) : deux textes d’Abū (أَبُو) Hurayra portent la formule répétée cent fois et la descente nocturne ; le cours ordonne le mérite de l’évocation, ses moments, les meilleures invocations et leurs temps, du jour de ʿArafa (عرفة) au tiers dernier de la nuit.",
+  "notes": [
+   {
+    "cible": "celui qui dit : il n’y a de dieu que Dieu, Seul, sans associé ; à Lui la royauté, à Lui la louange, et Il est sur toute chose puissant, en une journée cent fois, eut l’équivalent de dix affranchissements d’esclaves, cent bonnes actions furent inscrites pour lui, cent mauvaises actions furent effacées de lui, et il eut un rempart contre le démon le jour de ce fait jusqu’au soir",
+    "note": "Premier texte du cours, par l’isnād (إِسْنَاد) de Mālik (مَالِك) d’après Sumayy, le mawlā (مَوْلَى) d’Abū (أَبُو) Bakr, d’après Abū (أَبُو) Ṣāliḥ (صَالِح) as-Samman, d’après Abū (أَبُو) Hurayra : la formule dite cent fois chaque jour engrange l’équivalent de dix affranchissements d’esclaves (riqāb رقاب), cent bonnes actions inscrites, cent fautes effacées et un rempart (ḥirzan حِرْزًا) contre le démon jusqu’au soir, biens que la leçon glose ensuite terme à terme."
+   },
+   {
+    "cible": "notre Seigneur, béni et élevé soit-Il, descend chaque nuit vers le ciel d’ici-bas, au tiers dernier de la nuit restant, et dit : qui M’invoque, Je lui répondrai ; qui Me demande, Je lui donnerai ; qui Me demande pardon, Je lui pardonnerai",
+    "note": "Deuxième texte du cours, clef des moments privilégiés du duʿāʾ (الدعاء) : l’isnād (إِسْنَاد) y porte un double chemin, Ibn Shihāb (شِهَاب) d’après Abū (أَبُو) ʿAbdallāh (عَبْد الله) al-Agharr (الأغر), et Abū Salama, lecture d’image primant la couche ; le matn (مَتْن) déploie la descente du Seigneur au tiers dernier de la nuit et la triple promesse, répondre, donner, pardonner, fondement de l’exposé du cours sur les temps favorables à l’invocation."
+   },
+   {
+    "cible": "ne vais-je pas vous informer de vos oeuvres, de la plus pure d’entre elles dans vos rangs, de la plus élevée auprès de votre Roi, meilleure pour vous que la dépense de l’or et de l’argent, et meilleure pour vous que d’aller au-devant de vos ennemis pour frapper leurs cous et qu’ils frappent vos cous",
+    "note": "Hadith d’Abū (أَبُو) ad-Dardāʾ (الدرداء), numéro 566 du Muwaṭṭaʾ (الْمُوَطَّأ) : le dhikr (ذكر) y surpasse la dépense de l’or et de l’argent et l’affrontement des ennemis ; le cours l’insère sous le titre « plus grand que la prière, l’aumône et l’effort », appuyé sur l’āya (أي) d’al-ʿAnkabūt (العنكبوت) où l’évocation est dite plus grande, et le commentaire d’az-Zarqānī (الزَّرْقَانِيّ) relit la comparaison des rangs auprès du Roi."
+   },
+   {
+    "cible": "« la meilleure invocation est celle du jour de ʿArafa, et la meilleure parole que j’ai dite, moi et les prophètes avant moi, est : il n’y a de dieu que Dieu, Seul, sans associé à Lui »",
+    "note": "L’invocation du jour de ʿArafa (عرفة) tient le premier rang des duʿāʾ (الدعاء) : Mālik (مَالِك) la rapporte de Zayd b. Abī (أَبِي) Zayd, d’après Ṭalḥa (طلحة) b. ʿUbaydallāh (عُبَيْد الله) b. Karīz (كُرَيْزٍ), et la meilleure parole que le Prophète ait dite avec les prophètes avant lui est la formule d’unicité ; le cours y joint l’invocation de la santé et du refuge contre le châtiment, enseignée comme une sūra (سورة)."
+   }
+  ],
+  "points": [
+   "Le dhikr (ذكر) efface les fautes comme l’écume de la mer, surpasse l’aumône et l’effort d’après Abū (أَبُو) ad-Dardāʾ (الدرداء), et attire les anges qui se disputent l’inscription de la parole évoquée, trente-sept d’entre eux au témoignage du ḥadīth (حَدِيث) de Rāfiʿa (رَافِعٍ).",
+   "Les moments privilégiés du dhikr (ذكر) encadrent la journée : après chaque prière obligatoire, avec la formule scellée par l’unicité qui obtient la rémission, et pendant la prière elle-même, lorsque l’orant loue son Seigneur entre les mains du Maître.",
+   "Le tiers dernier de la nuit, où le Seigneur descend et répond à qui L’invoque, fonde le temps royal du duʿāʾ (الدعاء), attesté par le deuxième texte du cours d’après Abū (أَبُو) Hurayra, et complété par l’invocation d’ʿĀʾicha (عائشة) prosternée.",
+   "L’invocation d’autrui ne diminue rien aux salaires : celui qui appelle vers la guidance reçoit le salaire de ceux qui le suivent, règle portée par l’exploitation qui fonde la valeur de l’enseignement et de l’appel vers le bien."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "dhikr",
+    "ar": "ذكر",
+    "fr": "l’évocation de Dieu"
+   },
+   {
+    "translit": "duʿāʾ",
+    "ar": "الدعاء",
+    "fr": "l’invocation, la supplication"
+   },
+   {
+    "translit": "faḍlu",
+    "ar": "فضل",
+    "fr": "le mérite"
+   },
+   {
+    "translit": "ʿArafa",
+    "ar": "عرفة",
+    "fr": "la plaine du pèlerinage"
+   },
+   {
+    "translit": "riqāb",
+    "ar": "رقاب",
+    "fr": "les affranchissements d’esclaves"
+   },
+   {
+    "translit": "ḥirzan",
+    "ar": "حِرْزًا",
+    "fr": "un rempart"
+   },
+   {
+    "translit": "ḥiṣnun",
+    "ar": "حصن",
+    "fr": "une forteresse"
+   },
+   {
+    "translit": "wasāwisi",
+    "ar": "وساوس",
+    "fr": "les suggestions du démon"
+   },
+   {
+    "translit": "ʿachru",
+    "ar": "عشر",
+    "fr": "dix"
+   },
+   {
+    "translit": "mawlā",
+    "ar": "مَوْلَى",
+    "fr": "l’affranchi"
+   },
+   {
+    "translit": "faqīh",
+    "ar": "فَقِيه",
+    "fr": "le jurisconsulte"
+   },
+   {
+    "translit": "ʿaṣr",
+    "ar": "عصر",
+    "fr": "la prière de l’après-midi"
+   }
+  ],
+  "auteur": "IA-1, tour R887 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-13": {
+  "resume": "Douzième leçon du cours d’al-Ḥadīth (حَدِيث) : les prières surérogatoires après l’aube et l’après-midi. Le Muwaṭṭaʾ (الْمُوَطَّأ) fournit le ḥadīth (حَدِيث) du pair du démon (n° 587), les interdictions d’Abū (أَبُو) Hurayra (هريرة) (n° 591) et le récit des hypocrites (n° 589) ; le corps sépare heures interdites et déconseillées, excepte les rakʿas (رَكْعَةً) de l’aube, la part nocturne, le chafʿ (الشَّفْعِ) et le witr ; l’exploitation ouvre sur le ṭawāf (طَوَاف).",
+  "notes": [
+   {
+    "cible": "En vérité, le soleil se lève avec le pair du démon (qarn ach-chayṭān) ; lorsqu’il s’élève, celui-ci le quitte ; puis lorsqu’il atteint le zénith, il s’y accouple ; lorsqu’il décline, il le quitte ; lorsqu’il s’approche du couchant, il s’y accouple",
+    "note": "Le matn (مَتْن) déroule cinq phases du soleil, chacune ouvrant ou fermant l’heure interdite : le cours glose le pair du démon comme « sa force ». L’isnād (إِسْنَاد) court de Mālik (مَالِك) à Zayd b. Aslam, ʿAṭāʾ (عطاء) b. Yasār (يسار) et ʿAbdallāh (عَبْد الله) aṣ-Ṣanābiḥī (الصنابحي), porté au n° 587 du Muwaṭṭaʾ (الْمُوَطَّأ)."
+   },
+   {
+    "cible": "Dès donc que le bord du soleil paraît, c’est-à-dire sa partie supérieure de son disque, il appartient de retarder la prière jusqu’à ce qu’elle devienne saillante et apparente",
+    "note": "La règle tire du ḥadīth (حَدِيث) du bord du soleil (n° 588) une exigence pratique : attendre que le disque soit tout entier saillant, et à son coucher qu’il ait disparu. Le manuel cite Hichām (هشام) b. ʿUrwa (عُرْوَةَ), et l’ajout d’al-Bukhārī (الْبُخَارِيّ) : « elle se lève entre les deux paires du démon », qui fonde la cause de l’empêchement."
+   },
+   {
+    "cible": "Voilà la prière des hypocrites, voilà la prière des hypocrites, voilà la prière des hypocrites : l’un d’eux s’assoit jusqu’à ce que le soleil jaunisse, et qu’elle se trouve entre les deux paires du démon, ou sur la paire du démon ; puis il se lève et récite quatre rakʿas (رَكْعَةً), sans y évoquer Dieu qu’un peu",
+    "note": "Rapporté d’al-ʿAlāʾ (الْعَلَاء) b. ʿAbd (عبد) ar-Raḥmān (الرَّحْمَٰنُ), entrant chez Anas b. Mālik (مَالِك) après le midi (n° 589) : la triple répétition frappe la négligence, et le cours en tire le statut de la prière obligatoire rattrapée avec excuse, valable même au couchant. La formule « sans y évoquer Dieu qu’un peu » peint l’assiduité sans présence du cœur."
+   },
+   {
+    "cible": "Yaḥyā (يَحْيَى) b. Maʿīn (المعين) dit : ʿAbdallāh aṣ-Ṣanābiḥī, les Médinois rapportent de lui, il ressemble qu’il eut la Compagnie ; les historiens ne portèrent pas de date déterminée pour sa mort",
+    "note": "La rubrique des traductions des transmetteurs forme la science des hommes : Yaḥyā (يَحْيَى) b. Maʿīn (المعين), autorité de la critique, établit la Compagnie probable d’ʿAbdallāh (عَبْد الله) aṣ-Ṣanābiḥī (الصنابحي), et le siège sur la plateforme d’honneur, as-sarīr (السرير), auprès de ʿAbd (عبد) al-Malik (ملك) b. Marwān (مروان) inscrit la transmission dans l’histoire vivante de Médine."
+   }
+  ],
+  "points": [
+   "La leçon distingue deux régimes : le lever et le coucher du soleil rendent la prière surérogatoire interdite, tandis que la suite de l’aube et de l’après-midi ne la rend que déconseillée, distinction demandée par les objectifs mêmes du cours.",
+   "La prière obligatoire demeure valable à toute heure, même au lever et au coucher du soleil ; l’empêchement ne frappe que la surérogatoire, sauf le fidèle sans excuse, que le récit d’Anas sur l’ʿaṣr (عصر) retardée blâme.",
+   "Plusieurs surérogatoires échappent à la déconvenue après l’aube : les deux rakʿas (رَكْعَةً) de l’aube, la part de nuit habituelle, al-ward (ورد), accomplie après le lever, et le chafʿ (الشَّفْعِ) et le witr, sauf si le ṣubḥ (صُبْح) en commun risque d’échapper.",
+   "L’exploitation tire du ḥadīth (حَدِيث) d’at-Tirmidhī (الترمذي) le statut des deux rakʿas (رَكْعَةً) du ṭawāf (طَوَاف) après l’aube et l’après-midi, précédé par la préparation qui annonce déjà les rites funéraires de la leçon treize."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "faǧr",
+    "ar": "الفجر",
+    "fr": "l’aube et sa prière"
+   },
+   {
+    "translit": "ʿaṣr",
+    "ar": "عصر",
+    "fr": "l’après-midi et sa prière"
+   },
+   {
+    "translit": "ach-chayṭān",
+    "ar": "الشيطان",
+    "fr": "le démon"
+   },
+   {
+    "translit": "rakʿa",
+    "ar": "رَكْعَةً",
+    "fr": "l’unité de prière"
+   },
+   {
+    "translit": "maghrib",
+    "ar": "المغرب",
+    "fr": "le coucher du soleil et sa prière"
+   },
+   {
+    "translit": "al-ward",
+    "ar": "ورد",
+    "fr": "la part de prière nocturne habituelle"
+   },
+   {
+    "translit": "ach-chafʿ",
+    "ar": "الشَّفْعِ",
+    "fr": "la prière de deux rakʿas qui précède le witr"
+   },
+   {
+    "translit": "al-witr",
+    "ar": "الوتر",
+    "fr": "la prière impaire qui clôt la nuit"
+   },
+   {
+    "translit": "al-munāfiqīn",
+    "ar": "المنافقين",
+    "fr": "les hypocrites"
+   },
+   {
+    "translit": "ṭawāf",
+    "ar": "طَوَاف",
+    "fr": "la circumambulation de la Maison"
+   },
+   {
+    "translit": "isnād",
+    "ar": "إِسْنَاد",
+    "fr": "la chaîne des garants du récit"
+   },
+   {
+    "translit": "matn",
+    "ar": "مَتْن",
+    "fr": "le texte du ḥadīth, corps du récit"
+   }
+  ],
+  "auteur": "IA-1, tour R887 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-14": {
+  "resume": "Treizième leçon du cours d’al-Ḥadīth (حَدِيث) : les rites funéraires, janāʾiz (الجنائز), du lavage du défunt à la prière. Umm ʿAṭiyya (عطية), n° 595, ʿĀʾicha (عائشة), n° 599, et Ibn ʿUmar (عمر), n° 620, portent lavage, linceul et salām (سَلَام) ; le corps traite l’obligation de suffisance, les trois aspersions, le linceul blanc, puis les quatre takbīr (تَكْبِير) du Najāchī (النجاشي) et l’invocation d’Abū (أَبُو) Hurayra (هريرة).",
+  "notes": [
+   {
+    "cible": "au moment où sa fille fut prise par la mort, et il dit : « Lavez-la trois fois, ou cinq fois, ou davantage encore, avec de l’eau et du sidr ; mettez du camphre, ou quelque chose de camphre, dans la dernière ; et quand vous aurez achevé, avertissez-moi.",
+    "note": "Chaîne médinoise : Ayyūb (أيوب) b. Abī (أَبِي) Tamīma (تميم) as-Sakhtiyānī (السختياني), de Muḥammad (مُحَمَّدٌ) b. Sīrīn (سيرين), d’Umm ʿAṭiyya (عطية) (n° 595). La gradation « trois, cinq, davantage » ouvre la tolérance, l’eau au sidr purifie, le camphre parfume ; le ḥuqq (حق) remis comme étoffe contre la peau porte la bénédiction du vêtement qui touche le corps."
+   },
+   {
+    "cible": "on commence par son flanc droit pour laver ensuite son flanc gauche, on le protège avec l’eau de la tête aux pieds, et l’on a ainsi achevé la première aspersion, qui est faite à l’eau pure",
+    "note": "La description procède par aspersions et par membres : couvrir d’abord la pudeur, commencer par le flanc droit, laver de la tête aux pieds. Le cours appuie cet ordre sur le Ṣaḥīḥ (صحيح) d’al-Bukhārī (الْبُخَارِيّ) : « Commencez par son côté droit et par les membres des ablutions », parole adressée à la laveuse même de la fille du Prophète."
+   },
+   {
+    "cible": "annonça la mort d’an-Najāchī aux gens, le jour même où il mourut, et sortit avec eux jusqu’au lieu de prière",
+    "note": "Le cours commente : le Najāchī (النجاشي) mourut en terre chrétienne où nul ne priait sur lui, la prière du Prophète fut une particularité, et nul autre absent, ghāʾib (الغائب), ne fut pris dans la prière. Le corps du cours tire de ce récit la forme : rangs, quatre takbīr (تَكْبِير), l’imam placé devant le mort présent, aligné devant les priants."
+   },
+   {
+    "cible": "Ô Dieu, il est Ton serviteur, le fils de Ton serviteur, le fils de Ta servante ; il attestait qu’il n’est de dieu que Toi, et que Muḥammad (مُحَمَّدٌ) est Ton serviteur et Ton envoyé, et Tu le sais mieux que nous ; Ô Dieu, s’il a bien agi, accrois son bien ; s’il a mal agi, passe sur ses fautes ; Ô Dieu, ne nous prive pas de sa récompense et ne nous éprouve pas après lui",
+    "note": "Modèle transmis par Saʿīd (سَعِيد) b. Abī (أَبِي) Saʿīd (سَعِيد) al-Maqburī (المَقْبُرِيّ), que Mālik (مَالِك) recommande : l’invocation y atteste la foi du mort avant de demander pardon et récompense. Le cours en tire la règle : qui se détourne entre les takbīr (تَكْبِير) refait sa prière, et les pronoms s’ajustent au pluriel, au duel et au féminin."
+   }
+  ],
+  "points": [
+   "Le lavage du mort est une obligation de suffisance, farḍ (فرض) kifāya (كفاية), comme la prière sur la funéraille : si quelques-uns l’accomplissent, elle tombe du reste, règle que le premier ḥadīth (حَدِيث) d’Umm ʿAṭiyya (عطية) atteste.",
+   "Trois aspersions structurent la description : la première à l’eau pure, la seconde avec du savon ou du sidr, la troisième parfumée au camphre, toujours commencée par le côté droit et par les membres des ablutions, d’après l’ordre donné à Umm ʿAṭiyya (عطية).",
+   "L’époux passe avant les parents pour laver son épouse, d’après Asmāʾ (أسماء) bint Umayss lavant Abū (أَبُو) Bakr ; et sans laveuse possible, le tayammum (تَيَمُّم) de terre pure supplée l’eau sur le visage et les paumes du défunt.",
+   "La prière sur la funéraille est aussi une obligation de suffisance : quatre takbīr (تَكْبِير) d’après le Najāchī (النجاشي), l’imām (إِمَام) aligné sur le corps de l’homme et face aux épaules de la femme, l’invocation sincère pour le mort, dont le modèle d’Abū (أَبُو) Hurayra (هريرة) est recommandé par Mālik (مَالِك)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "janāʾiz",
+    "ar": "الجنائز",
+    "fr": "les rites funéraires"
+   },
+   {
+    "translit": "farḍ",
+    "ar": "فرض",
+    "fr": "l’obligation prescrite par la Loi"
+   },
+   {
+    "translit": "kifāya",
+    "ar": "كفاية",
+    "fr": "le suffisant, charge acquittée par quelques-uns"
+   },
+   {
+    "translit": "tayammum",
+    "ar": "تَيَمُّم",
+    "fr": "l’ablution sèche de terre pure"
+   },
+   {
+    "translit": "ṣaʿīd",
+    "ar": "صَعِيد",
+    "fr": "la terre pure de l’essuyage"
+   },
+   {
+    "translit": "ḥuqq",
+    "ar": "حق",
+    "fr": "le pagne remis à la laveuse"
+   },
+   {
+    "translit": "izār",
+    "ar": "إِزَارَ",
+    "fr": "le pagne entourant le corps"
+   },
+   {
+    "translit": "qamīṣ",
+    "ar": "القميص",
+    "fr": "la chemise"
+   },
+   {
+    "translit": "ʿimāma",
+    "ar": "عِمَامَةٍ",
+    "fr": "le turban"
+   },
+   {
+    "translit": "takbīr",
+    "ar": "تَكْبِير",
+    "fr": "la formule de grandeur de Dieu ouvrant la prière"
+   },
+   {
+    "translit": "muṣallā",
+    "ar": "الْمُصَلَّى",
+    "fr": "le lieu de prière"
+   },
+   {
+    "translit": "qīrāṭ",
+    "ar": "قيراط",
+    "fr": "la grande unité de récompense"
+   }
+  ],
+  "auteur": "IA-1, tour R887 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-15": {
+  "resume": "Quatorzième leçon du cours d’al-Ḥadīth (حَدِيث) : tombe, inhumation et bienséances de la funéraille. Le Muwaṭṭaʾ (الْمُوَطَّأ) rapporte le transfert de Saʿd (سعد) et Saʿīd (سَعِيد) vers Médine (n° 627), les trois enfants rempart du Feu (n° 635), la malédiction du profanateur (n° 640) ; le corps décrit la fosse latérale, laḥd (الحد), les briques crues, puis les bienséances : pleurs, patience d’Umm Salama (سَلَمَةَ), hâte du pas, respect de la tombe.",
+  "notes": [
+   {
+    "cible": "Quiconque prie sur une funéraille obtient un qirāṭ ; et quiconque assiste à son ensevelissement obtient deux qirāṭ : le qirāṭ équivaut au mont Uḥud.",
+    "note": "Le tamhīd (تَمْهِيد) ouvre par ce hadith de récompense, porté par le Muṣannaf (المصنف) d’Ibn Abī (أَبِي) Chayba, livre des funérailles : prier donne un qīrāṭ (قيراط), accompagner jusqu’à l’ensevelissement en donne deux, chaque qīrāṭ pesant comme le mont Uḥud (أحد). L’immensité mesurée au massif prépare les objectifs : reconnaître les règles, saisir les finalités, s’empresser au mérite."
+   },
+   {
+    "cible": "Il ne meurt pour aucun musulman trois enfants qu’il considère en récompense (fa-yaḥtasibuhum), sans qu’ils ne lui soient un rempart contre le Feu.",
+    "note": "Texte n° 635, transmis par Muḥammad (مُحَمَّدٌ) b. Abī (أَبِي) Bakr b. Ḥazm (حزم) : la glose du manuel déplie fa-yaḥtasibuhum (يحتسب), patienter satisfait du décret en espérant la récompense. La question d’une femme, « ou deux ? », reçoit « ou deux » : la promesse s’élargit, et le rempart (junna) contre le Feu nomme une préservation du châtiment."
+   },
+   {
+    "cible": "Saʿd b. Abī (أَبِي) Waqqāṣ dit, dans la maladie dont il mourut : « Creusez-moi une fosse latérale (laḥd الحد), et dressez sur moi les briques en assemblage (naṣban)",
+    "note": "Rapporté dans le Ṣaḥīḥ (صحيح) de Muslim (مسلم) par ʿĀmir (عَامِر) b. Saʿd (سعد) rapportant de son père Saʿd b. Abī (أَبِي) Waqqāṣ (وقاص) : la fosse latérale, laḥd (الحد), et les briques crues, al-labin (اللبن), fixent la sépulture médinoise. Le corps du cours y greffe la descente depuis la tête, le flanc droit vers la qibla, la terre par apports graduels, taqrīb (تقريب), puis l’invocation du pardon au moment de l’interrogatoire."
+   },
+   {
+    "cible": "Laissez-les ; mais lorsque la mort surviendra, qu’aucune pleureuse ne pleure sur lui (tubakkina bākiyatan, graphie imprimée portée telle quelle). » Ils dirent : « Ô Envoyé de Dieu, et qu’est-ce que la survenance (al-wujūb وجوب) ? » Il dit : « Lorsqu’il meurt.",
+    "note": "Récit de Jābir (جَابِر) b. ʿAtīk (عتيك) rendant visite à ʿAbdallāh (عَبْد الله) b. Thābit (ثابت) (n° 632) : l’interdit ne frappe pas la larme, mais la pleureuse qui élève la voix, le giflage et le déchirement des cols ; « Laissez-les » mesure la douceur du Prophète, et la survenance, al-wujūb (وجوب), précise l’heure de l’interdit, dès la mort même."
+   }
+  ],
+  "points": [
+   "L’ensevelissement se prend en charge par les proches ; pour une femme, ses maḥārim (الْمَحَارِمُ) s’en chargent, la tombe voilée d’un drap, le défunt glissé depuis le côté de la tête, posé sur le flanc droit tourné vers la qibla.",
+   "Le transfert du défunt avant l’ensevelissement est permis lorsqu’il en résulte un intérêt, comme le portage de Saʿd (سعد) et Saʿīd (سَعِيد) d’al-ʿAqīq (العَقِيق) à Médine ; sans objectif prépondérant, il est interdit.",
+   "Les bienséances couvrent le silence des pleureuses, la patience formulée par le verset du retour, la hâte légère du pas, l’interdit de s’asseoir sur la tombe et de la profaner, chaque règle appuyée sur un ḥadīth (حَدِيث) du cours.",
+   "L’exploitation rouvre le Charḥ (الشرح) az-Zarqānī (الزَّرْقَانِيّ) sur la station debout pour la funéraille (n° 651), et la préparation annonce la zakāt (زَكَاة), notion et conditions, matière de la leçon quinze."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "janāʾiz",
+    "ar": "الجنائز",
+    "fr": "les funérailles et leurs rites"
+   },
+   {
+    "translit": "al-ʿAqīq",
+    "ar": "العَقِيق",
+    "fr": "le wadi proche de Médine"
+   },
+   {
+    "translit": "laḥd",
+    "ar": "الحد",
+    "fr": "la fosse latérale de la tombe"
+   },
+   {
+    "translit": "al-labin",
+    "ar": "اللبن",
+    "fr": "les briques crues d’argile"
+   },
+   {
+    "translit": "maḥārim",
+    "ar": "الْمَحَارِمُ",
+    "fr": "les proches parents prohibés en mariage"
+   },
+   {
+    "translit": "taqrīb",
+    "ar": "تقريب",
+    "fr": "l’apport graduel de la terre"
+   },
+   {
+    "translit": "khafīfa",
+    "ar": "خفيفة",
+    "fr": "légère, la marche avec le défunt"
+   },
+   {
+    "translit": "al-wujūb",
+    "ar": "وجوب",
+    "fr": "la survenance, le moment où la mort arrive"
+   },
+   {
+    "translit": "al-mukhtafī",
+    "ar": "المختفي",
+    "fr": "le profanateur des tombes, maudit"
+   },
+   {
+    "translit": "al-qubūr",
+    "ar": "القبور",
+    "fr": "les tombes"
+   },
+   {
+    "translit": "qīrāṭ",
+    "ar": "قيراط",
+    "fr": "l’unité de récompense égale au mont Uḥud"
+   },
+   {
+    "translit": "yaḥtasibu",
+    "ar": "يحتسب",
+    "fr": "considérer en récompense, patienter en espérant"
+   }
+  ],
+  "auteur": "IA-1, tour R887 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-16": {
+  "resume": "Quinzième leçon du cours d’al-Ḥadīth (حَدِيث) : la zakāt (زَكَاة), notion et conditions. Abū (أَبُو) Saʿīd (سَعِيد) al-Khuḍrī (الْخُضْرِيّ) rapporte les seuils : cinq dhūd (ذَوْدٍ), cinq ouqiyyas, cinq wasuq (n° 655) ; Mālik (مَالِك) règle les associés en indivision (n° 668). Le corps déplie le nom, croissance et pureté, le troisième pilier, puis les conditions : le niṣāb (النصاب) de vingt dīnārs (دينار) et l’écoulement de l’année, ḥawl (حول).",
+  "notes": [
+   {
+    "cible": "Pas d’aumône (ṣadaqa صدق) sur ce qui est en deçà de cinq dhūd (ذَوْدٍ) (têtes de bétail camelin) ; pas d’aumône sur ce qui est en deçà de cinq ouqiyyas (d’argent) ; pas d’aumône sur ce qui est en deçà de cinq wasuq (de mesure).",
+    "note": "Trois seuils fixés par un seul ḥadīth (حَدِيث) (n° 655), transmis par ʿAmr (عمر) b. Yaḥyā (يَحْيَى) al-Māzinī (الْمَازِنِيِّ), par son père, d’Abū (أَبُو) Saʿīd (سَعِيد) al-Khuḍrī (الْخُضْرِيّ) : le camelin dès cinq têtes, l’argent dès cinq ouqiyyas, les grains dès cinq wasuq. Les définitions du cours chiffrent : le wasuq de soixante ṣāʾ (صَاءً), l’ouqiyya de quarante dirhams."
+   },
+   {
+    "cible": "Celui des associés dont la part atteint vingt dīnārs (دينار) en espèces (ʿaynan عين) ou deux cents dirhams, la zakāt (زَكَاة) lui est due dessus",
+    "note": "Texte n° 668 sur l’indivision : la part de chaque associé se mesure à elle-même, et le prélèvement se fait au prorata lorsque les parts réunies atteignent le seuil, preuve tirée du même seuil d’argent. Mālik (مَالِك) clôt : « C’est là ce que j’ai entendu de mieux », formule qui scelle la matn (مَتْن) du Muwaṭṭaʾ (الْمُوَطَّأ) comme témoignage direct de l’imam."
+   },
+   {
+    "cible": "La sunna (سُنَّة) sur laquelle il n’y a pas de divergence chez nous : la zakāt (زَكَاة) est due sur vingt dīnārs en espèces, comme elle est due sur deux cents dirhams.",
+    "note": "Sunna (سُنَّة) sans divergence chez Mālik (مَالِك) (n° 662), que suivent les quatre imāms (الإمام) : le cours la chiffre, cinq ouqiyyas égalent quatre-vingt-cinq grammes, le dīn (دِين) pesant 4,25 grammes. Le n° 664 en tire la règle : cent soixante dirhams échangés à huit pour un dīnār (دينار) n’obligent pas, chaque bien portant son propre seuil."
+   },
+   {
+    "cible": "il dépêchait avec l’allocation de chaque homme un demandeur : « As-tu un bien sur lequel la zakāt (زَكَاة) t’est due ? » S’il répondait oui, il prélevait de son allocation la zakāt (زَكَاة) de ce bien ; s’il répondait non, il lui remettait son allocation sans rien en prélever",
+    "note": "Le cours illustre l’année de l’acquisition par ce récit d’Al-Qāsim (القاسم) b. Muḥammad (مُحَمَّدٌ) sur la conduite d’Abū (أَبُو) Bakr distribuant les ʿaṭāʾ (عطاء) : la question posée à chacun au versement, la zakāt (زَكَاة) prélevée aussitôt si le bien y oblige. La pratique d’Abū Bakr incarne la règle du ḥawl (حول) partant du jour de la perception."
+   }
+  ],
+  "points": [
+   "En langue, la zakāt (زَكَاة) porte deux sens, croissance et pureté : son prélèvement fait croître le bien et purifie l’âme de l’avarice, définition légale appuyée sur le seuil atteint.",
+   "Troisième pilier de l’islam, la zakāt (زَكَاة) fut prescrite la deuxième année après l’Émigration, sur des biens déterminés et sous conditions déterminées, pour la justice sociale et la stabilité économique, d’après le tamhīd (تَمْهِيد).",
+   "La première condition est la possession du seuil : vingt dīnārs (دينار) ou deux cents dirhams pour les espèces, chaque bien apprécié par son propre seuil, l’argent ne s’évaluant ni par l’or ni l’or par l’argent, avis que suivent les quatre imāms (الإمام).",
+   "La deuxième condition est l’écoulement de l’année ḥawl (حول) sur les bestiaux et le numéraire, à l’exclusion des grains et des fruits ; l’année de l’acquisition court depuis la perception, celle du profit oblige dès l’atteinte du seuil."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "zakāt",
+    "ar": "زَكَاة",
+    "fr": "la part prescrite du bien"
+   },
+   {
+    "translit": "ṣadaqa",
+    "ar": "صدق",
+    "fr": "l’aumône nommée par le hadith des seuils"
+   },
+   {
+    "translit": "dhūd",
+    "ar": "ذَوْدٍ",
+    "fr": "les têtes de bétail camelin"
+   },
+   {
+    "translit": "dīnārs",
+    "ar": "دينار",
+    "fr": "les pièces d’or du seuil"
+   },
+   {
+    "translit": "ṣāʾ",
+    "ar": "صَاءً",
+    "fr": "la mesure de quatre mudd"
+   },
+   {
+    "translit": "an-namāʾ",
+    "ar": "النَّمَاءِ",
+    "fr": "la croissance, premier sens du nom"
+   },
+   {
+    "translit": "aṭ-ṭuhra",
+    "ar": "الطهر",
+    "fr": "la pureté, second sens du nom"
+   },
+   {
+    "translit": "niṣāb",
+    "ar": "النصاب",
+    "fr": "le seuil rendant la zakāt due"
+   },
+   {
+    "translit": "marūr",
+    "ar": "المرور",
+    "fr": "l’écoulement de l’année"
+   },
+   {
+    "translit": "al-ḥawl",
+    "ar": "حول",
+    "fr": "l’année qui tourne sur le bien"
+   },
+   {
+    "translit": "ʿaṭāʾ",
+    "ar": "عطاء",
+    "fr": "l’allocation versée aux gens"
+   },
+   {
+    "translit": "rikāz",
+    "ar": "ركاز",
+    "fr": "le trésor enfoui, matière suivante"
+   }
+  ],
+  "auteur": "IA-1, tour R887 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-17": {
+  "resume": "Seizième leçon du livre d’al-Ḥadīth (حَدِيث) de deuxième année collégiale, consacrée à la zakāt (زَكَاة) des minerais, du trésor enfoui (rikāz ركاز), des parures et des biens des orphelins, tirée du Muwaṭṭaʾ (الْمُوَطَّأ) avec le commentaire d’az-Zarqānī (الزَّرْقَانِيّ) : hadiths d’Abū (أَبُو) Hurayra et d’ʿĀʾicha (عائشة), définitions du maʿdan (معدن), taux du cinquième et du quart du dixième, doctrine du commerce des orphelins.",
+  "notes": [
+   {
+    "cible": "ʿĀʾicha (عائشة) bint Ṭalḥa (طلحة) me nourrissait de son lait (talbanī تلبني), moi et mon frère, nous deux orphelins, dans son giron ; et elle sortait de nos biens la zakāt (زَكَاة).",
+    "note": "Le quatrième texte du cours, al-Muwaṭṭaʾ (الْمُوَطَّأ) n° 681, remonte à Mālik (مَالِك) d’après ʿAbd ar-Raḥmān (الرَّحْمَٰنُ) b. al-Qāsim (الْقَاسِم), d’après son père : la nourrice ʿĀʾicha (عائشة) bint Ṭalḥa (طلحة) acquittait la zakāt (زَكَاة) des deux orphelins qu’elle allaitait dans son giron, preuve que la fortune du mineur demeure zakatable."
+   },
+   {
+    "cible": "quand ce seuil (niṣāb النصاب) est atteint, il y a là-dessus le quart du dixième (rubʿ رُبْع al-ʿuchr عشر), et l’excédent sur le seuil s’apprécie au prorata tant que cela demeure établi dans le minerai",
+    "note": "Cœur de la doctrine malikite sur les minerais : le niṣāb (النصاب) se fixe à vingt dīnārs (دينار) d’or ou deux cents dirhams d’argent, et le taux demeure le quart du dixième (rubʿ رُبْع al-ʿuchr عشر), plus léger que le dixième du semis. L’excédent se prélève au prorata tant que le filon (ʿaraq عِرْقٌ) est établi ; l’apport nouveau (nīl نيل) après coupure recommence le décompte à zéro."
+   },
+   {
+    "cible": "Le minerai est au rang du semis : on en prélève ce qu’on prélève du semis ; on le prélève quand il sort du minerai, dès son jour même, sans considération de l’année (ḥawl), comme on prélève du semis lorsque l’on moissonne le champ",
+    "note": "Citation de Mālik (مَالِك) au Muwaṭṭaʾ (الْمُوَطَّأ) n° 673, convoquée pour asseoir la règle : la zakāt (زَكَاة) du minerai sort sur place, sans attendre le ḥawl (حول), à l’image du semis (zarʿ الزرع) dû dès sa salubrité. La comparaison agricole ancre la doctrine malikite du prélèvement immédiat et prépare la question d’évaluation sur la différence entre minerais et trésor enfoui."
+   },
+   {
+    "cible": "Il appartient au tuteur, le père ou le waṣī (الوصي), de faire commerce dans les biens des orphelins et de les faire prospérer pour eux, lorsqu’il est mandaté (maʾmūn المأمون)",
+    "note": "Le cours déduit de la parole d’ʿUmar (عمر) b. al-Khaṭṭāb (الخطاب) au Muwaṭṭaʾ (الْمُوَطَّأ) n° 680, « faites travailler dans les biens des orphelins », l’obligation de faire fructifier leur fortune. Le waṣī (الوصي) mandaté (maʾmūn المأمون) qui perd les biens n’encourt pas de ḍamān (ضمان), ainsi que le rapporte Mālik (مَالِك) au n° 684 : la dignité de confiance du tuteur prémunit contre toute responsabilité."
+   }
+  ],
+  "points": [
+   "La leçon ouvre le dossier de la zakāt (زَكَاة) des biens cachés : minerais, trésor enfoui (rikāz ركاز) et parures, sous le cadre coranique de l’āya (أي) d’at-Tawba (التوبة).",
+   "Le cinquième (khums خُمْ) pour le rikāz (ركاز) et le quart du dixième pour les minerais structurent la doctrine, avec la comparaison du minerai au semis, sans attendre le ḥawl (حول).",
+   "La parure portée en ornement licite échappe à la zakāt (زَكَاة), tandis que les biens des orphelins y demeurent passibles et doivent être placés dans le commerce par le tuteur.",
+   "Le fascicule déclare chaque écart d’imprimé sans jamais le corriger, des numéros du Muwaṭṭaʾ (الْمُوَطَّأ) aux micro-vocalisations, méthodologie constante du corpus hadith-2es."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "zakāt",
+    "ar": "زَكَاة",
+    "fr": "l’aumône légale obligatoire sur certains biens"
+   },
+   {
+    "translit": "rikāz",
+    "ar": "ركاز",
+    "fr": "le trésor enfoui soumis au cinquième"
+   },
+   {
+    "translit": "al-maʿdan",
+    "ar": "معدن",
+    "fr": "le minerai, filon que Dieu fait pousser en terre"
+   },
+   {
+    "translit": "khums",
+    "ar": "خُمْ",
+    "fr": "le cinquième prélevé sur le trésor enfoui"
+   },
+   {
+    "translit": "niṣāb",
+    "ar": "النصاب",
+    "fr": "le seuil qui déclenche l’obligation"
+   },
+   {
+    "translit": "rubʿ",
+    "ar": "رُبْع",
+    "fr": "le quart du dixième, taux des minerais"
+   },
+   {
+    "translit": "al-ʿuchr",
+    "ar": "عشر",
+    "fr": "le dixième, taux du semis"
+   },
+   {
+    "translit": "ḥawl",
+    "ar": "حول",
+    "fr": "l’année écoulée sur la détention du bien"
+   },
+   {
+    "translit": "ḥalī",
+    "ar": "الحلي",
+    "fr": "la parure en or et en argent"
+   },
+   {
+    "translit": "ʿanbar",
+    "ar": "عَنبر",
+    "fr": "l’ambre sorti du ventre du cétacé"
+   },
+   {
+    "translit": "waṣī",
+    "ar": "الوصي",
+    "fr": "le tuteur chargé du bien de l’orphelin"
+   },
+   {
+    "translit": "ḍamān",
+    "ar": "ضمان",
+    "fr": "la responsabilité des dommages causés"
+   }
+  ],
+  "auteur": "IA-1, tour R887 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-18": {
+  "resume": "Dix-septième leçon du livre d’al-Ḥadīth (حَدِيث) collégial, consacrée à la zakāt (زَكَاة) des héritages, des créances et des marchandises : hadiths de Mālik (مَالِك) sur la succession et le testament, lettre d’ʿUmar (عمر) b. ʿAbd (عبد) al-ʿAzīz (العزيز) au percepteur d’Égypte, gloses du jawāz (جواز), du ḍimār (الضمائر), du mudīr (الْمُدِيرِ) et du muḥtakir (المحتكر).",
+  "notes": [
+   {
+    "cible": "Le cas de l’homme qui meurt sans avoir acquitté la zakāt (زَكَاة) de son bien : j’estime qu’elle est prélevée du tiers de son bien, et qu’on n’excède pas par elle le tiers",
+    "note": "Premier texte du cours, al-Muwaṭṭaʾ (الْمُوَطَّأ) n° 685 : Mālik (مَالِك) juge que la zakāt (زَكَاة) oubliée du défunt se prélève du tiers de la succession, plafond protecteur des héritiers, et il la met au rang de la dette pesant sur le mort. Le fascicule signale que la clausule sur les exécuteurs testamentaires fut portée sous réserve, le squelette consonantique du verbe demeurant non tranché."
+   },
+   {
+    "cible": "La sunna (سُنَّة) chez nous : qu’aucune zakāt (زَكَاة) n’est due à l’héritier sur un bien dont il a hérité, jusqu’à ce que le ḥawl (حول) se passe sur lui.",
+    "note": "Deuxième texte, al-Muwaṭṭaʾ (الْمُوَطَّأ) n° 687 : aucune zakāt (زَكَاة) n’est due à l’héritier avant que le ḥawl (حول) ne s’écoule depuis la prise en main (qabḍ قبض). Le corps du cours motive la règle : le bien hérité est un fruit (fāʾida فؤاد) que l’année consume, doctrine rapportée comme la sunna (سُنَّة) médinoise de Mālik (مَالِك)."
+   },
+   {
+    "cible": "Voici le mois de votre zakāt (زَكَاة) : que celui qui a une dette acquitte sa dette, jusqu’à ce que nous fassions le recensement de vos biens, et vous en acquittez alors la zakāt (زَكَاة).",
+    "note": "Troisième texte, al-Muwaṭṭaʾ (الْمُوَطَّأ) n° 688, transmis d’après Ibn Shihāb (شِهَاب) d’après as-Sāʾib (السائب) b. Yazīd (يَزِيد) : la parole d’ʿUthmān (عثمان) b. ʿAffān (عَفَّان) instaurait un délai de grâce aux débiteurs avant le recensement. La notice du fascicule le présente comme dhū (ذو) an-nūrayn (النورين), celui aux deux lumières, mort martyr l’an 35, gage d’autorité pour la règle du débiteur."
+   },
+   {
+    "cible": "al-mudīr (الْمُدِيرِ), le marchand qui vend en tout temps sans attendre le marché, si bien que rien de son capital ni de ses marchandises n’y demeure stable",
+    "note": "Les définitions du cours nomment les deux espèces du commerce : le mudīr (الْمُدِيرِ) zakate chaque année au début du ḥawl (حول), le muḥtakir (المحتكر) affûte les marchés. Le Muwaṭṭaʾ (الْمُوَطَّأ) n° 694 ne rend la zakāt (زَكَاة) du monopolisateur qu’à la vente, une seule année, quand le n° 696 annualise celle du marchand tournant."
+   }
+  ],
+  "points": [
+   "La zakāt (زَكَاة) testamentée du défunt sort du tiers de la succession et prend précédence sur les legs ; faute de testament, son acquittement n’est pas imposé aux héritiers.",
+   "Aucune zakāt (زَكَاة) n’est due sur l’héritage reçu avant l’écoulement du ḥawl (حول), et le débiteur ne zakate que ce qui demeure après acquittement de sa dette.",
+   "La lettre d’ʿUmar (عمر) b. ʿAbd (عبد) al-ʿAzīz (العزيز) au percepteur du jawāz (جواز) fixe un dinar par quarante chez les musulmans et zakate les marchandises fructifiées.",
+   "Le commerce tournant et le monopole reçoivent des régimes distincts : décompte annuel au début du ḥawl (حول) pour le marchand stable, zakāt (زَكَاة) unique à la vente pour le monopolisateur."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "zakāt",
+    "ar": "زَكَاة",
+    "fr": "l’aumône légale obligatoire"
+   },
+   {
+    "translit": "ḥawl",
+    "ar": "حول",
+    "fr": "l’année écoulée sur la détention du bien"
+   },
+   {
+    "translit": "niṣāb",
+    "ar": "النصاب",
+    "fr": "le seuil minimum zakatable"
+   },
+   {
+    "translit": "al-jawāz",
+    "ar": "جواز",
+    "fr": "le poste de perception de la zakāt en Égypte"
+   },
+   {
+    "translit": "aḍ-ḍimāʾr",
+    "ar": "الضمائر",
+    "fr": "le bien disparu, hors de toute prise"
+   },
+   {
+    "translit": "al-mudīr",
+    "ar": "الْمُدِيرِ",
+    "fr": "le marchand tournant, aux ventes sans attendre le marché"
+   },
+   {
+    "translit": "al-muḥtakir",
+    "ar": "المحتكر",
+    "fr": "le monopolisateur qui affûte les marchés"
+   },
+   {
+    "translit": "ad-dayn",
+    "ar": "الدين",
+    "fr": "la dette pesant sur le patrimoine"
+   },
+   {
+    "translit": "ʿayn",
+    "ar": "عين",
+    "fr": "le capital numéraire présent en main"
+   },
+   {
+    "translit": "qabḍ",
+    "ar": "قبض",
+    "fr": "la prise en main qui ouvre le décompte"
+   },
+   {
+    "translit": "sunna",
+    "ar": "سُنَّة",
+    "fr": "la tradition prophétique normative"
+   },
+   {
+    "translit": "ar-Risāla",
+    "ar": "الرِّسَالَة",
+    "fr": "l’épitre de fiqh d’Ibn Abī Zayd al-Qayrawānī"
+   }
+  ],
+  "auteur": "IA-1, tour R887 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-19": {
+  "resume": "Dix-huitième leçon du livre d’al-Ḥadīth (حَدِيث) collégial, sur la zakāt (زَكَاة) du cheptel (al-māchiya الماشية) : hadiths du serpent au Jour de la Résurrection et de Muʿādh (معاذ) b. Jabal, barèmes (maqādīr مقادير) des chameaux, du petit bétail et des bovins, classes d’âge (asnān الأسنان), statuts du cheptel de travail et des bêtes de rebut.",
+  "notes": [
+   {
+    "cible": "il lui fut représenté (muththila مثل lahu), au Jour de la Résurrection, un serpent (chujāʾ) à tête chauve (aqraʾ أقرأ) portant deux marques (zabībatān)",
+    "note": "Premier texte du cours, al-Muwaṭṭaʾ (الْمُوَطَّأ) n° 699, remonte à Mālik (مَالِك) d’après ʿAbd (عبد) Allāh (اللَّه) b. Dīnār (دِينَار) et Abū (أَبُو) Ṣāliḥ (صَالِح) as-Samman, d’après Abū (أَبُو) Hurayra : au Jour de la Résurrection, le bien laissé sans zakāt (زَكَاة) se dresse en reptile chauve qui traque son maître et dit « je suis ton trésor », vision qui dissuade la thésaurisation."
+   },
+   {
+    "cible": "Muʿādh (معاذ) b. Jabal al-Anṣārī (الْأَنْصَارِيّ) préleva (akhadha أخذ min) trente bovins, un tābiʿ (تابع) (veau d’un an), et sur quarante bovins une musinna (vache de deux ans)",
+    "note": "Deuxième texte, al-Muwaṭṭaʾ (الْمُوَطَّأ) n° 701, par Ḥumayd (الحميد) b. Qays al-Makkī (المكي), d’après Ṭāwūs (طَاوُوس) al-Yamānī (اليماني) : Muʿādh (معاذ) b. Jabal prélève un tābiʿ (تابع) sur trente bovins, une musinna sur quarante, et refuse ce qui est en deçà, n’ayant rien entendu de l’Envoyé de Dieu ; le récit fonde le barème bovin par l’audition."
+   },
+   {
+    "cible": "De soixante-et-un à soixante-quinze, une jadhaʿa, celle qui est entrée dans la cinquième année, ainsi nommée parce qu’elle a perdu ses dents de devant (asqaṭat muqaddama asnānihā) ; et elle est la limite des âges de la zakāt (زَكَاة) (ghāyat الغاية asnān الأسنان az-zakāt زَكَاة).",
+    "note": "La série des barèmes camélins du livre d’ʿUmar (عمر) b. al-Khaṭṭāb (الخطاب), rapporté au Muwaṭṭaʾ (الْمُوَطَّأ) n° 700, culmine avec la jadhaʿa (جذع) de la cinquième année, limite des âges exigibles (asnān الأسنان). Au-delà de cent-vingt, le prélèvement se fait par tranches d’ibnat labūn (لَبُونٍ) et de ḥaqqa (حق)."
+   },
+   {
+    "cible": "Il n’y a pas de divergence sur l’obligation de la zakāt (زَكَاة) du cheptel en pâture (as-sāʾima السائمة, « la broutante ») ; on a divergé sur le cheptel d’étable (al-maʿlūfa معلوفة) et le cheptel de travail (al-ʿāmila الْعَامِلُ), d’entre chameaux et bovins : Mālik (مَالِك) y rendit obligatoire la zakāt (زَكَاة), qu’ils broutent ou non",
+    "note": "Le cours tranche la divergence sur le cheptel d’étable (al-maʿlūfa معلوفة) et de travail (al-ʿāmila الْعَامِلُ) : Mālik (مَالِك) y rend la zakāt (زَكَاة) obligatoire, qu’ils broutent ou non, car tout cheptel est broutant (as-sāʾima السائمة) par qualification, selon le fameux hadith (حَدِيث) du seuil camelin « pas de ṣadaqa (صدق) sur ce qui est en deçà de cinq doublés-chamelons »."
+   }
+  ],
+  "points": [
+   "Le seuil (niṣāb النصاب) camelin court de cinq chameaux à cent-vingt, puis par tranches de quarante et de cinquante, selon le livre de la ṣadaqa (صدق) d’ʿUmar (عمر) b. al-Khaṭṭāb (الخطاب).",
+   "Chameaux arabes (al-ʿirāb الْعِرَابِ) et chameaux de Bactriane (al-bukht بُخْـتٌ) se comptent ensemble, comme les chèvres (al-maʿz المعز) avec les moutons, à la charge du détenteur.",
+   "Sur trente bovins un tābiʿ (تابع), sur quarante une musinna : la voie de Ṭāwūs (طَاوُوس) al-Yamānī (اليماني) ancre le barème bovin dans l’audition rapportée par Muʿādh (معاذ) b. Jabal.",
+   "Mālik (مَالِك) oblige le cheptel d’étable et de travail, et le collecteur (al-muṣaddiq مصدق) ne prélève ni bête de rebut ni au-delà de la classe exigible, selon le récit de l’al-ʿUtbiyya (العتبية)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "zakāt",
+    "ar": "زَكَاة",
+    "fr": "l’aumône légale obligatoire"
+   },
+   {
+    "translit": "al-māchiya",
+    "ar": "الماشية",
+    "fr": "le cheptel des bêtes soumises à l’aumône"
+   },
+   {
+    "translit": "niṣāb",
+    "ar": "النصاب",
+    "fr": "le seuil déclenchant l’obligation"
+   },
+   {
+    "translit": "asnān",
+    "ar": "الأسنان",
+    "fr": "les classes d’âge exigibles du prélèvement"
+   },
+   {
+    "translit": "maqādīr",
+    "ar": "مقادير",
+    "fr": "les barèmes fixés pour chaque espèce"
+   },
+   {
+    "translit": "tābiʿ",
+    "ar": "تابع",
+    "fr": "le bovin entré dans sa deuxième année"
+   },
+   {
+    "translit": "labūn",
+    "ar": "لَبُونٍ",
+    "fr": "le chamelon entré dans sa troisième année"
+   },
+   {
+    "translit": "ḥaqqa",
+    "ar": "حق",
+    "fr": "la chamelle entrée dans sa quatrième année"
+   },
+   {
+    "translit": "jadhaʿa",
+    "ar": "جذع",
+    "fr": "la chamelle entrée dans sa cinquième année"
+   },
+   {
+    "translit": "as-sāʾima",
+    "ar": "السائمة",
+    "fr": "le cheptel broutant libre en pâture"
+   },
+   {
+    "translit": "al-maʿlūfa",
+    "ar": "معلوفة",
+    "fr": "le cheptel d’étable nourri par l’homme"
+   },
+   {
+    "translit": "al-muṣaddiq",
+    "ar": "مصدق",
+    "fr": "le collecteur officiel de la zakāt"
+   }
+  ],
+  "auteur": "IA-1, tour R887 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-20": {
+  "resume": "Leçon du cours d’al-Ḥadīth (حَدِيث) de deuxième année, ouvrant la zakāt (زَكَاة) du cheptel en association, la khalṭa (خلط). Après un tamhīd (تَمْهِيد) sur la modération, trois textes du Muwaṭṭaʾ (الْمُوَطَّأ), n° 713, 718 et 715, déroulent l’association, la brebis ḥāfila (حافلة) devant ʿUmar (عمر) et le prélèvement du milieu ; le corps du cours expose les associés, le seuil (naṣāb النصاب) et l’interdit de regrouper ou de séparer par crainte de la zakāt.",
+  "notes": [
+   {
+    "cible": "« La sunna (سُنَّة) chez nous, et ce sur quoi j’ai trouvé les gens de science, c’est qu’on ne doit pas être sévère envers les musulmans dans leur zakāt (زَكَاة), et qu’on accepte d’eux ce qu’ils ont versé de leurs biens. »",
+    "note": "Le tamhīd (تَمْهِيد) installe la tonalité du cours : la sunna (سُنَّة) malikite refuse la sévérité dans le prélèvement de la zakāt (زَكَاة) et accepte ce que les gens ont versé de leurs biens. La parole ouvre sur les deux questions du cours, les règles de la khalṭa (خلط) et le sens de la modération, et elle prépare la lettre d’ʿUmar (عمر) sur le troupeau mené en pâture (sāʾimat السائمة)."
+   },
+   {
+    "cible": "il y vit une brebis pleine de lait (ḥāfila حافلة) aux immenses mamelles (dhāta ذات ḍarʿ الضِّرْع ʿaẓīm عظيم). ʿUmar dit : “Qu’est donc cette brebis ?” Ils dirent : “Une brebis de la zakāt (زَكَاة).” ʿUmar dit : “Qu’ont donc donné ses maîtres pour [qu’on prenne] celle-ci, alors qu’ils y consentaient [maturūʾūn, le verbe “ mā (مَا) aʿṭā (أَعْطَى) ” tranché à 2 400 dpi sur trois passes concordantes, contre la couche décodée “ mā aghaṭṭā (أَغْطَى) ”, écart de consonne déclaré] ? Ne mettez pas les gens à l’épreuve, ne prenez pas les bêtes de cour (ḥaẓīrāt) des musulmans : elles vous dispenseront de la nourriture.” »",
+    "note": "Rapporté d’après ʿĀʾicha (عائشة) au n° 718, ce récit fonde le machhūr (المشهور) de l’école : la zakāt (زَكَاة) ne se prélève pas sur les bêtes de cour, l’élite de chaque troupeau (khiyār الخيار). Le collecteur doit viser la bête moyenne, celle qui dispense de nourriture sans humilier le propriétaire ; ʿUmar (عمر) fait de la ḥāfila (حافلة) aux grandes mamelles un repoussoir pédagogique pour les muṣaddiq (مصدق)."
+   },
+   {
+    "cible": "ʿUmar b. al-Khaṭṭāb dit : « Oui : nous comptons sur eux la bête laitière que le berger emporte [avec le troupeau] sans la prendre [“ nāʾukhudhuhā ” tranché à la couche 1 200 dpi contre “ tāʾukhudhuhā (تَأْخُذْهَا) ”, désinence déclarée] ; nous ne prenons ni l’akūla, ni la rubā (الربا), ni la mākhiḍ (الماخض), ni l’étalon du troupeau  ; et nous prenons la jadhaʿa (جذع) et la thaniyya.",
+    "note": "La réponse d’ʿUmar (عمر) au collecteur Sufyān (سُفْيَان) b. ʿAbd Allāh (اللَّه) ath-Thaqafī (الثقفي) fixe le principe du milieu : on compte la bête laitière sans la prendre, et on n’enlève ni la rubā (الربا), ni la mākhiḍ (الماخض), ni l’étalon ; on prend la jadhaʿa (جذع) et la thaniyya. Ce juste milieu entre la pâture du troupeau et ses meilleures bêtes éclaire le hadith adressé à Muʿādh (معاذ), tiré du Sunan Abī (أَبِي) Dāwūd (دَاوُدُ)."
+   },
+   {
+    "cible": "« On ne regroupe pas entre séparés, et on ne sépare pas entre groupés, par crainte de la zakāt (زَكَاة) (ḥachyata ṣ-ṣadaqa صدق). »",
+    "note": "La lettre d’ʿUmar (عمر), rapportée au n° 714, interdit de regrouper les troupeaux des séparés ou de séparer les groupés par crainte de la zakāt (زَكَاة) ; Mālik (مَالِك) en donne les deux explications : trois hommes de quarante brebis réunis ne doivent qu’une seule bête, deux associés de cent une séparés n’en doivent qu’une chacun. La règle protège le droit du ṣadaqa (صدق) et ferme toute astuce, prolongeant la sunna (سُنَّة) de la modération."
+   }
+  ],
+  "points": [
+   "La khalṭa (خلط) se définit par l’intention d’association et la reconnaissance du bien de l’autre, sans quoi les deux hommes restent de simples copropriétaires (charīkān الشريكان).",
+   "La zakāt (زَكَاة) n’incombe aux associés que si chacun atteint le seuil (naṣāb النصاب) de quarante brebis, et le surplus (al-faḍl فضل) se répartit à proportion du nombre des bêtes.",
+   "Le prélèvement exige la bête moyenne (al-wasaṭ وسط) : ni les bêtes de cour, ni le médiocre, une modération que fixent ʿUmar (عمر) et Mālik (مَالِك) d’après la guidance prophétique.",
+   "L’interdit de regrouper ou de séparer par crainte de la zakāt (زَكَاة) montre que l’allègement du cours obéit à la sunna (سُنَّة), jamais à une stratégie d’évitement du prélèvement."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "zakāt",
+    "ar": "زَكَاة",
+    "fr": "l’aumône obligatoire sur les biens"
+   },
+   {
+    "translit": "khalṭa",
+    "ar": "خلط",
+    "fr": "l’association du cheptel entre deux propriétaires"
+   },
+   {
+    "translit": "charīk",
+    "ar": "شريك",
+    "fr": "le copropriétaire qui ne reconnaît pas son bien"
+   },
+   {
+    "translit": "naṣāb",
+    "ar": "النصاب",
+    "fr": "le seuil d’assujettissement du troupeau"
+   },
+   {
+    "translit": "muṣaddiq",
+    "ar": "مصدق",
+    "fr": "le collecteur chargé du prélèvement de la zakāt"
+   },
+   {
+    "translit": "ḥāfila",
+    "ar": "حافلة",
+    "fr": "la brebis dont le lait s’est rassemblé dans la mamelle"
+   },
+   {
+    "translit": "ḍarʿ",
+    "ar": "الضِّرْع",
+    "fr": "la mamelle de la brebis"
+   },
+   {
+    "translit": "jadhaʿa",
+    "ar": "جذع",
+    "fr": "la brebis d’un an admise au prélèvement"
+   },
+   {
+    "translit": "rubā",
+    "ar": "الربا",
+    "fr": "la brebis qui a mis bas et élève son petit"
+   },
+   {
+    "translit": "mākhiḍ",
+    "ar": "الماخض",
+    "fr": "la brebis gestante"
+   },
+   {
+    "translit": "al-wasaṭ",
+    "ar": "وسط",
+    "fr": "le milieu du troupeau exigé dans le prélèvement"
+   },
+   {
+    "translit": "al-faḍl",
+    "ar": "فضل",
+    "fr": "le surplus réparti entre les associés"
+   }
+  ],
+  "auteur": "IA-1, tour R887 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-21": {
+  "resume": "Leçon du cours d’al-Ḥadīth (حَدِيث) sur la zakāt (زَكَاة) des fruits et des grains : sept textes du Muwaṭṭaʾ (الْمُوَطَّأ) fixent le ʿuchr (عشر) et son demi, le seuil de cinq awsuq, le khars du palmier et de la vigne, la zakāt de l’olive et la réunion des espèces ; les notices de Busr b. Saʿīd (سَعِيد) et de Sulaymān (سُلَيْمَانُ) b. Yasār (يسار) servent l’isnād (إِسْنَاد) du hadith sur l’arrosage.",
+  "notes": [
+   {
+    "cible": "Mālik (مَالِك) a dit : « et la Chadaka n’est prise que du milieu du bien » [al-Muwaṭṭaʾ (الْمُوَطَّأ) n° 728, numéro et matn (مَتْن) à la convergence couche-image des pages 139 et 142], et cela en réalisation d’un ensemble de finalités.",
+    "note": "Le tamhīd (تَمْهِيد) présente la zakāt (زَكَاة) de la moisson comme une loi d’équilibre : la Chadaka se prend du milieu du bien, sans toucher à l’excellent ni reprendre avec le mauvais. La parole du n° 728, confirmée par la convergence des pages 139 et 142, engage tout le cours : préserver à la fois le droit des pauvres et celui des détenteurs de biens."
+   },
+   {
+    "cible": "« De ce que le ciel, les sources et le baʿl (بَعْلٍ) (culture sèche) arrosent, le ʿathr (عَثَرَ) [mot imprimé porté tel quel, écart déclaré] ; et de ce qui est arrosé au naḍḥ (نَضْح) (l’égouttage), le demi-ʿuchr. »",
+    "note": "Le hadith du troisième texte, porté par Busr b. Saʿīd (سَعِيد) et Sulaymān (سُلَيْمَانُ) b. Yasār (يسار), établit la règle fondamentale du rapport entre effort et prélèvement : ce que le ciel, les sources ou la culture sèche (baʿl بَعْلٍ) arrosent paie le ʿuchr (عشر), et ce qui exige l’arrosage au naḍḥ (نَضْح) paie le demi. La mesure découle du coût de l’effort humain."
+   },
+   {
+    "cible": "Mālik (مَالِك) a dit : « Les grains qui portent la zakāt (زَكَاة) : le blé, l’orge, le sult, la dhurra (maïs-sorgho), le mil [imprimé “ ad-dukhu ”, le nān final du mot probable non restituable à l’image composite, écart déclaré], le riz, la lentille, le jalbān (الجلبان) (la gesse chiche), le lūbiyāʾ (اللوبيا) (le dolique), le jaljalān (الجلجلان) [forme imprimée non identifiée, portée telle quelle dans le manuel, jamais corrigée, écart déclaré], et ce qui ressemble à cela parmi les grains qui deviennent nourriture. » [al-Muwaṭṭaʾ n° 737, numéro et matn à la convergence couche-image de la page 142.] Ce sont dix espèces que Mālik (مَالِك) a portées dans le Muwaṭṭaʾ, et l’on vise par elles leurs semblables parmi les grains qui deviennent nourriture. La zakāt (زَكَاة) s’en prélève après la moisson, quand elles sont devenues grain.",
+    "note": "La liste du n° 737 énumère dix espèces zakatables, du blé au riz en passant par le sult, la lentille, le jalbān (الجلبان) et le lūbiyāʾ (اللوبيا) ; le cours précise que leurs semblables destinés à la nourriture sont visés par l’analogie, et que la zakāt (زَكَاة) se prélève après la moisson, quand le produit est devenu grain. Le Muwaṭṭaʾ (الْمُوَطَّأ) donne ainsi le socle de la définition des grains."
+   },
+   {
+    "cible": "Le Médinois de la tribu des ʿAbd (عبد) ad-Dār (دار), client des Banū (بَنُو) l-Ḥaḍramī (الحضرمي), jeune Successeur, fiable, conservateur (ḥāfiẓ حَافِظ) ; mort à Médine l’an (لَن) 100 ou 101 de l’Hégire",
+    "note": "La notice de Busr b. Saʿīd (سَعِيد) rattache le troisième texte à la génération des Successeurs médinois : client des Banū (بَنُو) l-Ḥaḍramī (الحضرمي), jeune, fiable et conservateur (ḥāfiẓ حَافِظ), mort à Médine vers l’an 100 ou 101 de l’Hégire. Sa chaîne commune avec Sulaymān (سُلَيْمَانُ) b. Yasār (يسار) illustre la méthode du Muwaṭṭaʾ (الْمُوَطَّأ) : les traditions de Médine servent d’abord la pratique juridique malikite."
+   }
+  ],
+  "points": [
+   "Le ʿuchr (عشر) ou son demi dépendent de l’eau : pluie, sources ou culture sèche (baʿl بَعْلٍ) paient le dixième, l’arrosage au naḍḥ (نَضْح) paie la moitié.",
+   "La zakāt (زَكَاة) devient due à la maturité du fruit et au séchage de la récolte, et le seuil (niṣāb النصاب) de cinq awsuq s’apprécie au sein de chaque espèce indivisible.",
+   "Le khars estime le palmier et la vigne avant la récolte, mais aucun autre fruit n’est estimé, et l’olive ne se zakate qu’après le pressurage, sur son huile ou son prix.",
+   "La réunion distingue ce qui compte comme une seule espèce, le blé, la qoṭṭāniyya (القطاني) et le zaybīb (الزبيب), de ce qui reste séparé comme l’olive et le sésame, pour sauvegarder le droit des pauvres."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "zakāt",
+    "ar": "زَكَاة",
+    "fr": "l’aumône obligatoire sur les récoltes"
+   },
+   {
+    "translit": "ʿuchr",
+    "ar": "عشر",
+    "fr": "le dixième prélevé sur ce que l’eau du ciel a arrosé"
+   },
+   {
+    "translit": "ṣāʾ",
+    "ar": "صَاءً",
+    "fr": "la mesure de capacité prophétique"
+   },
+   {
+    "translit": "al-baʿl",
+    "ar": "بَعْلٍ",
+    "fr": "la culture sèche qui se passe d’arrosage"
+   },
+   {
+    "translit": "an-naḍḥ",
+    "ar": "النَّضْحِ",
+    "fr": "l’arrosage par égouttage avec machine"
+   },
+   {
+    "translit": "ḥarth",
+    "ar": "الْحَرْثِ",
+    "fr": "la moisson soumise à la zakāt"
+   },
+   {
+    "translit": "niṣāb",
+    "ar": "النصاب",
+    "fr": "le seuil de cinq awsuq de la récolte"
+   },
+   {
+    "translit": "qoṭṭāniyya",
+    "ar": "القطاني",
+    "fr": "les légumineuses comptées comme une seule espèce"
+   },
+   {
+    "translit": "az-zabīb",
+    "ar": "الزبيب",
+    "fr": "les raisins secs zakatables"
+   },
+   {
+    "translit": "yukhriṣu",
+    "ar": "يخرص",
+    "fr": "il estime le fruit au volume avant la récolte"
+   },
+   {
+    "translit": "ḥajr",
+    "ar": "الحجر",
+    "fr": "la mesure de capacité servant à l’estimation"
+   },
+   {
+    "translit": "jalbān",
+    "ar": "الجلبان",
+    "fr": "la gesse chiche zakatable"
+   }
+  ],
+  "auteur": "IA-1, tour R887 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-22": {
+  "resume": "Leçon du cours d’al-Ḥadīth (حَدِيث) sur ce qui n’est pas zakatable et sur les ayants droit : sept textes du Muwaṭṭaʾ (الْمُوَطَّأ) exemptent les fruits, le quḍḍ (قض), les légumes (buqūl بقول), les chevaux et le miel, puis fixent les huit catégories de l’āya (أي) des ṣadaqāt (الصَّدَقَاتِ) et les cinq situations où la zakāt (زَكَاة) devient licite au riche, sous l’effort d’interprétation du gouverneur.",
+  "notes": [
+   {
+    "cible": "Ce qui ne rapporte pas la richesse n’est donc pas un réceptacle de la zakāt (زَكَاة), comme les légumes verts, les fruits, le miel et les chevaux, et ce qui leur ressemble de ce qui entre dans la couverture des besoins de la personne elle-même",
+    "note": "Le tamhīd (تَمْهِيد) tire du hadith de l’envoi de Muʿādh (معاذ) au Yémen un critère général : la zakāt (زَكَاة) ne s’attache qu’à ce qui rapporte la richesse. Les légumes verts, les fruits, le miel et les chevaux n’en sont pas des réceptacles, facilité légale qui allège le propriétaire ; en regard, le but de la zakāt reste de remplir le besoin des pauvres et des démunis."
+   },
+   {
+    "cible": "« La sunna (سُنَّة) au sujet de laquelle il n’y a pas de divergence chez nous, et ce que j’ai entendu des gens de la science : il n’y a pas de zakāt (زَكَاة) dans rien de ce qui est parmi les fruits, toutes espèces ensemble : la grenade, le fūrusk, la figue, et ce qui leur ressemble, et ce qui ne leur ressemble pas, lorsqu’il s’agit de fruits. »",
+    "note": "Le premier texte fixe l’exemption des fruits toutes espèces ensemble : grenade, pêche, figue et leurs semblables, humides ou secs. Le cours y ajoute la raison : les légumes verts existaient à Médine du temps du Prophète sans qu’un prélèvement ait été rapporté, et le n° 753 étend l’exemption au quḍḍ (قض) et aux légumes (buqūl بقول) ; l’usage alimentaire quotidien, même mis en réserve, reste hors de la zakāt (زَكَاة)."
+   },
+   {
+    "cible": "« La zakāt (زَكَاة) n’est licite [ouverture imprimée “ lā (لا بد منه) taḥillu (تحل) aṣ-ṣadaqa (صدق) illā (إلى) ; inna la-khamsa ”, portée telle qu’imprimée à la double couche OCR, écart déclaré] qu’à cinq : à un combattant dans le chemin de Dieu, ou à un agent chargé d’elle, ou à un débiteur, ou à un homme qui l’a achetée avec son bien, ou à un homme qui a un voisin indigent, l’aumône est alors donnée au voisin indigent, et l’indigent en fait présent au riche. »",
+    "note": "Le deuxième texte, rapporté d’après ʿAṭāʾ (عطاء) b. Yasār (يسار), énumère les cinq cas où la zakāt (زَكَاة) rejoint un riche : le combattant dans le chemin de Dieu, l’agent chargé du prélèvement, le débiteur (al-ghārim الغارم), l’acheteur de la zakāt avec son bien, et celui qui la donne à un voisin indigent. Le commentaire du cours précise que le riche la prend alors à un autre titre, la zakāt ayant atteint sa place."
+   },
+   {
+    "cible": "« Les ṣadaqāt ne sont destinées que pour les pauvres, les indigents, ceux qui y travaillent, ceux dont les cœurs sont à gagner (à l’Islam), l’affranchissement des jougs, ceux qui sont lourdement endettés, dans le sentier d’Allah, et pour le voyageur (en détresse). Et Allah est Omniscient et Sage. »",
+    "note": "L’āya (أي) des ṣadaqāt (الصَّدَقَاتِ), sourate 9, verset 60, nomme huit postes dans l’ordre : pauvres, indigents, agents chargés des aumônes, cœurs à gagner, affranchissement des jougs, endettés, sentier de Dieu, fils du chemin. Le cours en déduit que l’āya détermine à qui la zakāt (زَكَاة) est licite, non la mesure ni la priorité, lesquelles reviennent à l’effort d’interprétation du gouverneur, d’après le n° 722."
+   }
+  ],
+  "points": [
+   "Ce dont la zakāt (زَكَاة) est sortie puis gardé une année ne se zakate pas deux fois, et le prix de la vente n’est zakatable qu’après le passage du ḥawl (حول).",
+   "Les fruits, le quḍḍ (قض), les légumes (buqūl بقول), les chevaux et le miel restent exemptés, car ils couvrent les besoins de la personne et ne rapportent pas la richesse.",
+   "Les ayants droit sont les huit catégories de l’āya (أي) des ṣadaqāt (الصَّدَقَاتِ), complétées par les cinq situations licites au riche énumérées par le deuxième texte.",
+   "La répartition s’effectue par l’effort d’interprétation du gouverneur, qui privilégie la catégorie au besoin le plus pressant et peut la faire varier avec les années selon le nombre."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "zakāt",
+    "ar": "زَكَاة",
+    "fr": "l’aumône obligatoire dont certains biens sont exemptés"
+   },
+   {
+    "translit": "ṣadaqāt",
+    "ar": "الصَّدَقَاتِ",
+    "fr": "les aumônes destinées aux huit catégories d’ayants droit"
+   },
+   {
+    "translit": "al-ghārim",
+    "ar": "الغارم",
+    "fr": "le débiteur au bénéfice de la zakāt"
+   },
+   {
+    "translit": "ʿāmil",
+    "ar": "عامل",
+    "fr": "l’agent chargé de collecter et de distribuer la zakāt"
+   },
+   {
+    "translit": "ḥawl",
+    "ar": "حول",
+    "fr": "l’année lunaire qui conditionne la zakāt du prix"
+   },
+   {
+    "translit": "quḍḍ",
+    "ar": "قض",
+    "fr": "l’espèce végétale exemptée avec les légumes"
+   },
+   {
+    "translit": "buqūl",
+    "ar": "بقول",
+    "fr": "les légumes verts exemptés de zakāt"
+   },
+   {
+    "translit": "al-qunya",
+    "ar": "القَنِيَّةِ",
+    "fr": "le bien gardé en vue du commerce"
+   },
+   {
+    "translit": "at-Tawba",
+    "ar": "التوبة",
+    "fr": "la sourate du verset des ayants droit"
+   },
+   {
+    "translit": "āya",
+    "ar": "أي",
+    "fr": "le verset coranique qui fixe les ayants droit"
+   },
+   {
+    "translit": "matn",
+    "ar": "مَتْن",
+    "fr": "le texte du Muwaṭṭaʾ cité par le cours"
+   },
+   {
+    "translit": "tamhīd",
+    "ar": "تَمْهِيد",
+    "fr": "l’introduction argumentative du cours"
+   }
+  ],
+  "auteur": "IA-1, tour R887 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-23": {
+  "resume": "Leçon du cours d’al-Ḥadīth (حَدِيث) sur la zakāt (زَكَاة) de la rupture (fiṭr الْفِطْرِ) : après le tamhīd (تَمْهِيد), quatre textes du Muwaṭṭaʾ (الْمُوَطَّأ) fixent qui s’en acquitte pour ses dépendants, son obligation sur les gens de la campagne (ahl al-bādiya الْبَادِيَةِ) comme des villes, sa mesure d’un ṣāʾ (صَاءً) et son versement avant la fête ; le corps du cours déroule ses noms, sa sagesse et son moment.",
+  "notes": [
+   {
+    "cible": "La zakāt (زَكَاة) est de deux sortes : la zakāt (زَكَاة) des biens (māl مال) et la zakāt (زَكَاة) des corps (badan), et la zakāt (زَكَاة) des corps, c’est la zakāt (زَكَاة) de la rupture de Ramaḍān (رَمَضَان).",
+    "note": "Le tamhīd (تَمْهِيد) partage la zakāt (زَكَاة) en deux sortes, celle des biens (māl مال) et celle des corps, et il rattache la seconde à la rupture de Ramaḍān (رَمَضَان). La citation d’ouverture, portée par livre et chapitre du Muwaṭṭaʾ (الْمُوَطَّأ) sans numéro, rappelle qu’après l’ordonnance du ṣāʾ (صَاءً) de dattes ou d’orge, chaque musulman libre ou esclave, mâle ou femelle, est concerné."
+   },
+   {
+    "cible": "« L’homme s’en acquitte (yuʾaddī يؤدي dhālikā ذالــكــا) pour quiconque il garantit la subsistance (ʿan عن kulli كُلِّ man yaḍmanu يضمن nafaqatahu) [verbe “ yaḍmanu ” tranché à la double convergence OCR 300 dpi sur ses deux occurrences, pages 152 et 155, contre une lecture dégradée “ yaṣmanu ”], s’il est tenu de dépenser pour lui (wa-lā ولا budda بد lahu له min مِنْ an yunfiqa ʿalayhi عليه), et l’homme s’en acquitte pour son esclave à contrat (mukātabuhu), son mudabbar et son esclave ordinaire (raqīquhā رقيقها), tous, absents et présents (ghāʾibuhum wa-chāhiduhum) : celui d’entre eux qui est musulman, et celui d’entre eux qui est affecté au commerce ou à autre chose que le commerce (li-t-tijārati ʾaw أو li-ghayri tijāratin التجارة) ; et celui d’entre eux qui n’est pas musulman, pas de zakāt (زَكَاة) sur lui en cela. »",
+    "note": "Le premier texte, n° 773, délimite les personnes concernées : l’homme s’acquitte pour quiconque il garantit la subsistance et qu’il est tenu de dépenser, pour son esclave à contrat, son mudabbar et son esclave ordinaire (raqīquhā رقيقها), présents ou absents. Seul le musulman y est visé ; le cours reprendra la matière à la rubrique de qui doit la zakāt (زَكَاة) de la rupture."
+   },
+   {
+    "cible": "a prescrit la zakāt (زَكَاة) de la rupture comme purité (ṭuhra الطهر) pour le jeûneur des propos vains et indécents (mina l-laghwi wa-r-rafth), et comme nourriture (ṭuʾma طم) pour les miséreux (li-l-masākīn) [membre “ wa-ṭuʾmatan li-l-masākīn ” tranché au micro-recadrage 1 200 dpi, resté bruité aux passes 300 et 900 dpi]",
+    "note": "La sagesse première de la zakāt (زَكَاة) de la rupture est purificatrice : le hadith d’Ibn ʿAbbās (عَبَّاس), tiré du Sunan Abī (أَبِي) Dāwūd (دَاوُدُ) hors du Muwaṭṭaʾ (الْمُوَطَّأ), la nomme purité (ṭuhra الطهر) du jeûneur contre les propos vains et indécents, et nourriture des miséreux. Le cours y ajoute la manifestation de la grâce divine, l’enrichissement des pauvres le jour de la fête et la culture du karam (كرم) et du partage."
+   },
+   {
+    "cible": "La zakāt (زَكَاة) de la rupture sort de l’aliment de fond (ghālib غالب quwwi ahl أهل al-balad بلد) des habitants du pays, à condition qu’il soit l’un de cinq choses (khamsati achyāʾ الأشياء) : le froment (al-ḥinṭa الحنطة), les dattes (at-tamr التمر), l’orge (ach-chaʿīr الشعير), les raisins secs (az-zabīb الزبيب) et l’aqṭ (أَقْطُ) (fromage frais de babeurre, imprimé « labn fīhi فيه zibda », lait contenant du beurre)",
+    "note": "La zakāt (زَكَاة) de la rupture sort du froment (al-ḥinṭa الحنطة), des dattes (at-tamr التمر), de l’orge (ach-chaʿīr الشعير), des raisins secs (az-zabīb الزبيب) et de l’aqṭ (أَقْطُ), aliment dominant du pays ; la mesure est un ṣāʾ (صَاءً) au ṣāʾ du Prophète, remplissage de quatre mudd. Le n° 777 d’Abū (أَبُو) Saʿīd (سَعِيد) al-Khuḍrī (الْخُضْرِيّ) confirme les cinq espèces du temps du Prophète."
+   }
+  ],
+  "points": [
+   "La zakāt (زَكَاة) de la rupture est obligatoire depuis la deuxième année de l’Hégire sur tout musulman possédant un excédent sur la subsistance de son jour et de sa famille.",
+   "Elle se sort pour soi et pour quiconque on garantit la subsistance, mais non pour les enfants riches, les parents à l’aise ou le salarié, même loué contre sa nourriture.",
+   "Sa sagesse purifie le jeûneur (ṣ-ṣāʾim الصائم) des propos vains, nourrit les miséreux et fait participer les pauvres à l’allégresse de la fête (ʿīd عيد).",
+   "Le versement se fait la nuit de la rupture ou au matin avant la place de prière (l-muṣallā الْمُصَلَّى), et la zakāt (زَكَاة) ne s’annule jamais, même différée par excuse."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "zakāt",
+    "ar": "زَكَاة",
+    "fr": "l’aumône obligatoire, celle des biens et celle des corps"
+   },
+   {
+    "translit": "al-fiṭr",
+    "ar": "الْفِطْرِ",
+    "fr": "la rupture du jeûne de Ramaḍān"
+   },
+   {
+    "translit": "ṣāʾ",
+    "ar": "صَاءً",
+    "fr": "la mesure prophétique de la zakāt de la rupture"
+   },
+   {
+    "translit": "makīla",
+    "ar": "المكيل",
+    "fr": "la mesure citée dans le titre du chapitre"
+   },
+   {
+    "translit": "al-ḥinṭa",
+    "ar": "الحنطة",
+    "fr": "le froment, premier des cinq aliments admis"
+   },
+   {
+    "translit": "at-tamr",
+    "ar": "التمر",
+    "fr": "les dattes sorties en zakāt de la rupture"
+   },
+   {
+    "translit": "ach-chaʿīr",
+    "ar": "الشعير",
+    "fr": "l’orge ordonnée par le hadith d’Ibn ʿUmar"
+   },
+   {
+    "translit": "az-zabīb",
+    "ar": "الزبيب",
+    "fr": "les raisins secs admis au prélèvement"
+   },
+   {
+    "translit": "aqṭ",
+    "ar": "أَقْطُ",
+    "fr": "le fromage frais de babeurre admis"
+   },
+   {
+    "translit": "ṣadaqa",
+    "ar": "صدق",
+    "fr": "l’aumône, premier des noms de la zakāt de la rupture"
+   },
+   {
+    "translit": "Ramaḍān",
+    "ar": "رَمَضَان",
+    "fr": "le mois auquel la zakāt de la rupture se rattache"
+   },
+   {
+    "translit": "miqdār",
+    "ar": "مقدار",
+    "fr": "la quantité de bien que sort le musulman capable"
+   }
+  ],
+  "auteur": "IA-1, tour R887 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-24": {
+  "resume": "Leçon du cours d’al-Ḥadīth (حَدِيث) ouvrant les règles du jeûne (aṣ-ṣiyām الصيام) : concept, finalités et intention nouée avant l’aube (nīya النية), régime du croissant (al-hilāl الهلال) de Ramaḍān (رَمَضَان) et de Chawwāl (شوال), empressement à rompre (taʿjīl تعجيل) et jeûne de celui qui se réveille en état d’impureté majeure, d’après les textes du Muwaṭṭaʾ (الْمُوَطَّأ) n° 784 à 799.",
+  "notes": [
+   {
+    "cible": "Le jeûne de Ramaḍān (رَمَضَان) a été prescrit en Chaʿbān (شعبان) de la deuxième année de l’Hégire ; le Livre, la Sunna et le consensus attestent que son jeûne est un pilier des piliers de l’islam : il fait partie de ce qui est su de la religion d’office (mimmā مِمَّا ʿulima علم mina d-dīni الدين bi-ḍ-ḍarūra بضرورة).",
+    "note": "Le tamhīd (تَمْهِيد) ancre le jeûne de Ramaḍān (رَمَضَان) dans ce qui est su de la religion d’office : prescrit en Chaʿbān (شعبان) de la deuxième année de l’Hégire, il est pilier des piliers de l’islam selon le Livre, la Sunna (سُنَّة) et le consensus. La leçon y ajoute sa finalité spirituelle, entraînement à la patience (ṣ-ṣabr الصبر) et retenue de l’âme contre les passions."
+   },
+   {
+    "cible": "« Le mois fait vingt-neuf jours ; ne jeûnez donc pas jusqu’à voir le croissant, et ne rompez pas jusqu’à le voir ; si l’obscurité vous en empêche, alors estimez-le. »",
+    "note": "Le n° 785, cité dans le corps du cours, fixe la limite du mois : vingt-neuf jours au minimum, trente au maximum ; la majorité entend l’estimation comme l’accomplissement complet de trente jours. Le cours en déduit que le musulman ne se prend ni au plus grand nombre par précaution, ni au moindre par allègement (takhfīfan تَخْفِيفًا) : l’adoration reste liée au croissant à son début comme à sa fin, selon le n° 786."
+   },
+   {
+    "cible": "Le jeûne de Ramaḍān, pas plus que tout autre jeûne, n’est valide qu’avec une intention nouée la nuit, avant l’aube (nīya النية mubīta الْمَبِيتِ mina مِنَ l-layli qabla قَبْلَ l-fajr) ; et l’ajournement de l’intention après l’aube ne suffit pas.",
+    "note": "L’intention fait partie des conditions de validité : le jeûne, obligatoire ou surérogatoire, exige une résolution nouée avant l’aube, d’après la parole d’ʿUmar (عمر) rapportée au n° 791. Le cours admet toutefois, d’après ʿĀʾicha (عائشة) et le Sunan ad-Dāraquṭnī (الدارقطني), que le nafl (النَّفْلِ) reste permis avant le déclin du soleil quand le Prophète trouvait de la nourriture du matin."
+   },
+   {
+    "cible": "« Par Dieu, j’espère bien être celui d’entre vous qui craint le plus Dieu, et le plus savant de ce qui est le plus pur (bimā بما ʿanqā). »",
+    "note": "Le troisième texte tranche le cas de celui qui se réveille en état d’impureté majeure et désire jeûner : le Prophète répondit par son acte, se lavant puis jeûnant, réponse jugée plus éloquente qu’un ordre. Le cours en tire la règle, confirmée par ʿĀʾicha (عائشة) et Umm Salama au n° 799, et par le consensus des savants sur la validité de ce jeûne ; l’acte prophétique ne se particularise pas sans preuve."
+   }
+  ],
+  "points": [
+   "Le jeûne (ṣawm الصوم) est l’abstention des deux passions, celle du ventre (al-baṭn بطن) et celle du sexe, du lever de l’aube au coucher du soleil, avec intention de recherche de Dieu.",
+   "Le jeûne et la rupture se lient à la vision du croissant de Ramaḍān (رَمَضَان) et de Chawwāl (شوال), le mois comptant vingt-neuf jours au minimum et trente au maximum.",
+   "Celui qui voit seul le croissant de Ramaḍān (رَمَضَان) doit jeûner, tandis que celui qui voit seul le croissant de Chawwāl (شوال) ne rompt pas, pour écarter le soupçon.",
+   "L’empressement à rompre est recommandé (istiḥbāb استحباب) après la certitude du coucher du soleil, et le jeûneur en état d’impureté majeure se lave et jeûne selon l’acte prophétique."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "aṣ-ṣiyām",
+    "ar": "الصيام",
+    "fr": "le jeûne, abstention religieuse de l’aube au coucher du soleil"
+   },
+   {
+    "translit": "ṣawm",
+    "ar": "الصوم",
+    "fr": "le second nom du jeûne dans la langue des Arabes"
+   },
+   {
+    "translit": "al-hilāl",
+    "ar": "الهلال",
+    "fr": "le croissant qui établit le jeûne et la rupture"
+   },
+   {
+    "translit": "ghumma",
+    "ar": "غُمَّ",
+    "fr": "l’obscurité du nuage qui empêche la vision du croissant"
+   },
+   {
+    "translit": "nīya",
+    "ar": "النية",
+    "fr": "l’intention nouée la nuit avant l’aube"
+   },
+   {
+    "translit": "as-suḥūr",
+    "ar": "السحور",
+    "fr": "le repas de l’aube que l’on reporte"
+   },
+   {
+    "translit": "taʿjīl",
+    "ar": "تعجيل",
+    "fr": "l’empressement à rompre le jeûne"
+   },
+   {
+    "translit": "Chawwāl",
+    "ar": "شوال",
+    "fr": "le mois dont le croissant ouvre la rupture"
+   },
+   {
+    "translit": "Chaʿbān",
+    "ar": "شعبان",
+    "fr": "le mois de la prescription du jeûne"
+   },
+   {
+    "translit": "Ramaḍān",
+    "ar": "رَمَضَان",
+    "fr": "le mois du jeûne obligatoire"
+   },
+   {
+    "translit": "an-nafl",
+    "ar": "النَّفْلِ",
+    "fr": "le jeûne surérogatoire permis avant le déclin du soleil"
+   },
+   {
+    "translit": "kaffāra",
+    "ar": "الكفار",
+    "fr": "l’expiation du jeûne rompu délibérément"
+   }
+  ],
+  "auteur": "IA-1, tour R887 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-25": {
+  "resume": "Vingt-cinquième leçon du livre d’al-Ḥadīth (حَدِيث) de deuxième année collégiale, pages 165 à 170 du manuel : trois objectifs, le baiser du jeûneur et le jeûne du voyageur ; tamhīd (تَمْهِيد) sur la maîtrise de soi ; récits de ʿĀʾicha (عائشة), de l’affligé qui embrassa son épouse, et de Ḥamza (حمزة) al-Aslamī (الأسلمي) ; notice d’ʿUrwa (عُرْوَةَ) b. az-Zubayr ; corps du cours en deux parties, exploitation sur le jeûne sans fin.",
+  "notes": [
+   {
+    "cible": "et les gens s’y tiennent par degrés (darajāt درجات) : tel maîtrise sa personne et embrasse sans tomber dans l’interdit",
+    "note": "Le tamhīd (تَمْهِيد) établit d’emblée une gradation des personnes : le baiser est prélude de l’appétit sexuel, et l’endurance se distribue par degrés, tel le jeûneur qui embrasse sans tomber dans l’interdit, tel l’autre que l’on craint de voir céder. Ce gradisme annonce la règle du cours, et Mālik (مَالِك) l’appuie sur ʿĀʾicha (عائشة) louant la maîtrise prophétique, modèle du croyant qui tient sa personne."
+   },
+   {
+    "cible": "Il n’y a pas de divergence sur le fait que le baiser n’empêche pas la validité du jeûne et qu’aucun rattrapage (qaḍāʾ قَضَاء) n’en est dû par le jeûneur",
+    "note": "Règle de base du chapitre : le baiser n’annule ni la validité du jeûne ni le devoir de rattrapage (qaḍāʾ قَضَاء), position d’Abū (أَبُو) Hurayra, de Saʿd (سعد) b. Waqqāṣ (وقاص), d’ʿUmar (عمر), d’Ibn ʿAbbās (عَبَّاس) et d’ʿĀʾicha (عائشة), que Dieu soit satisfait d’eux. Le cours tranche ensuite l’avis retenu : baiser interdit à qui redoute l’éjaculation ou le rapport, réprouvé à qui maîtrise sa personne, double mesure qui protège l’acte d’adoration."
+   },
+   {
+    "cible": "Une fois la validité du jeûne [en voyage] établie, jeûner [en voyage] est meilleur que rompre pour qui en a la force, selon Sa parole, exalté soit-Il : « …et il est mieux pour vous de jeûner (wa-ʿan وعن taṣūmū تَصُومُوا khayrun lakum) »",
+    "note": "Sur le voyage, le cours fonde la validité du jeûne puis sa préférence : jeûner en voyage est meilleur pour qui a la force, rompre sied à la faiblesse, selon al-Baqara (الْبَقَرَة) et le Ṣaḥīḥ (صحيح) Muslim. Le Muwaṭṭaʾ (الْمُوَطَّأ) en tire les sentences du rapport 816 : recommandé de jeûner pour qui rentre auprès des siens, obligatoire pour qui sort après le lever de l’aube, règles que l’évaluation interroge."
+   },
+   {
+    "cible": "Digne de confiance (thiqa ثقة), très abondant en hadith, faqīh (فَقِيه) et savant, fermement établi (thabt ثبت), sûr et vertueux (maʾmūnun مَأْمُونٌ ṣāliḥ الصالح), il n’entra dans aucune des dissensions",
+    "note": "Notice type du livre : ʿUrwa (عُرْوَةَ) b. az-Zubayr, Médinois, successeur (tābiʿī تابعي) de premier rang, compté par Ibn ʿUyayna (عين) parmi les trois plus savants du hadith d’ʿĀʾicha (عائشة) avec al-Qāsim (الْقَاسِم) et ʿAmra (عمر) bt. ʿAbd (عبد) ar-Raḥmān (الرَّحْمَٰنُ). Ses titres de thiqa (ثقة), de thabt (ثبت), de faqīh (فَقِيه) et de maʾmūn (مَأْمُونٌ) ṣāliḥ (الصالح) fondent l’acceptation de sa transmission ; il jeûnait l’année entière et mourut en 94."
+   }
+  ],
+  "points": [
+   "La leçon articule deux applications du jeûne de Ramaḍān (رَمَضَان) : le statut du baiser pour le jeûneur, affaire d’endurance et de maîtrise de soi, puis le jeûne du voyageur confronté à la dispense divine.",
+   "Le Muwaṭṭaʾ (الْمُوَطَّأ) fournit la matière authentique : le 805 tranché contre la lecture OCR « 305 », le 812 de Ḥamza (حمزة) confirmé au recadrage, le 815 d’ʿUmar (عمر) entrant à Médine en jeûnant, le 816 porté deux fois.",
+   "La notice d’ʿUrwa (عُرْوَةَ) b. az-Zubayr, thiqa (ثقة), faqīh (فَقِيه), thabt (ثبت), maʾmūn (مَأْمُونٌ) ṣāliḥ (الصالح), mort en 94 de l’Hégire, instruit l’élève aux qualifications classiques des transmetteurs.",
+   "L’exploitation clôt sur l’interdit du jeûne sans fin : jours de Minā (مِنىً) et deux fêtes d’après le Muwaṭṭaʾ (الْمُوَطَّأ) n° 829, puis le Ṣaḥīḥ (صحيح) Muslim contre le jeûneur perpétuel, préparant le statut du jeûne en série."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "qaḍāʾ",
+    "ar": "قَضَاء",
+    "fr": "le rattrapage d’un jeûne manqué"
+   },
+   {
+    "translit": "ḥijāma",
+    "ar": "الحجامة",
+    "fr": "la saignée du jeûneur"
+   },
+   {
+    "translit": "Ramaḍān",
+    "ar": "رَمَضَان",
+    "fr": "le mois où le jeûne est prescrit"
+   },
+   {
+    "translit": "ʿĀchūrāʾ",
+    "ar": "عاشوراء",
+    "fr": "le dix du mois de Muḥarram"
+   },
+   {
+    "translit": "tamhīd",
+    "ar": "تَمْهِيد",
+    "fr": "l’exorde qui ouvre la leçon"
+   },
+   {
+    "translit": "thiqa",
+    "ar": "ثقة",
+    "fr": "transmetteur digne de confiance"
+   },
+   {
+    "translit": "faqīh",
+    "ar": "فَقِيه",
+    "fr": "le juriste, maître du droit"
+   },
+   {
+    "translit": "thabt",
+    "ar": "ثبت",
+    "fr": "la fermeté d’un transmetteur"
+   },
+   {
+    "translit": "tābiʿī",
+    "ar": "تابعي",
+    "fr": "le successeur, disciple des Compagnons"
+   },
+   {
+    "translit": "jumhūru",
+    "ar": "الجمهور",
+    "fr": "la majorité des savants"
+   },
+   {
+    "translit": "fiṭra",
+    "ar": "الْفِطْرِ",
+    "fr": "la rupture du jeûne"
+   },
+   {
+    "translit": "jimāʾ",
+    "ar": "الجَمَاء",
+    "fr": "le rapport sexuel"
+   }
+  ],
+  "auteur": "IA-1, tour R887 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-26": {
+  "resume": "Leçon des pages 171 à 176 : l’expiation de la rupture volontaire en Ramaḍān (رَمَضَان), ses trois types, sa sagesse, la saignée (ḥijāma الحجامة) du jeûneur et le jeûne du jour de ʿĀchūrāʾ (عاشوراء). Tamhīd (تَمْهِيد) sur la sacralité du mois ; récits d’Abū (أَبُو) Hurayra sur la hotte de dattes, d’Ibn ʿUmar (عمر) sur la saignée, de Muʿāwiya (مُعَاوِيَة) en chaire ; notice du calife omeyyade, définition de la hotte, exploitation sur la désapprobation.",
+  "notes": [
+   {
+    "cible": "L’expiation du jeûne est du propre de Ramaḍān ; car sa sacralité (ḥurma حرمة) est surajoutée à celle de tout autre (mois) ; elle est ce par quoi l’on recherche la proximité de Dieu le Très-Haut, en aumône ou en jeûne, en raison de la violation de la sacralité de Ramaḍān à dessein ; et elle relève du chapitre des barrages (az-zawājir زواجر) : ainsi l’expiation est requise du riche comme de l’indigent",
+    "note": "Le tamhīd (تَمْهِيد) fonde la doctrine dans le chapitre des barrages (az-zawājir زواجر) : violer la sacralité de Ramaḍān (رَمَضَان) à dessein appelle une expiation requise du riche comme de l’indigent, celle-ci demeurant à la charge de l’indigent jusqu’à capacité. Cette montée en généralité prépare les trois types énumérés par le hadith d’Abū (أَبُو) Hurayra et explique pourquoi l’incapacité ne fait pas tomber la charge."
+   },
+   {
+    "cible": "de s’acquitter de l’expiation par l’affranchissement d’un esclave (ʿitq عِتْقُ raqaba الرقبة), ou le jeûne de deux mois consécutifs (ṣawm الصوم chahrayn mutatābiʿayn مُتَتَابِعَيْنِ), ou la nourriture de soixante pauvres",
+    "note": "Le récit du Muwaṭṭaʾ (الْمُوَطَّأ) n° 818 porte la chaîne Mālik (مَالِك), Ibn Chihāb (شهاب), Ḥumayd (الحميد) b. ʿAbd (عبد) ar-Raḥmān (الرَّحْمَٰنُ) b. ʿAwf (عَوْفٍ), Abū (أَبُو) Hurayra ; la hotte (ʿirq عِرْقٌ) de dattes vaut de quinze à vingt ṣāʾ (صَاءً) selon ʿAṭāʾ (عطاء), mesure qui instruit le montant de l’iṭʿām (إطعام). Le sourire jusqu’aux canines puis « mange » montre la miséricorde envers l’indigent sans abolir la charge."
+   },
+   {
+    "cible": "La rupture qui impose l’expiation s’accomplit par la nourriture, ou la boisson, ou le coït, ou la sortie du sperme avec plaisir habituel (bi-khurūji بِالخُرُوجِ l-manīy مني bid-daʾa بد muʿtāda مُعْتَادَة), ou l’élévation de l’intention en plein jour, selon l’avis le plus sûr (ʿalā على l-aṣaḥḥ أصح). Et l’expiation est propre au délibéré (khāṣṣa خاصة bil-ʿamd) dans le dire célèbre de l’imām (إِمَام) Mālik (مَالِك) et du consensus",
+    "note": "Le cours énumère les annulatifs qui imposent l’expiation : nourriture, boisson, coït, sortie de sperme avec plaisir habituel, élévation de l’intention en plein jour selon l’avis le plus sûr ; puis il la réserve au délibéré dans le dire célèbre de l’imām (إِمَام) Mālik (مَالِك) et du consensus. La distinction prépare la leçon suivante : l’expiation châtie le délibéré, le rattrapage répare l’excuse."
+   },
+   {
+    "cible": "Les tenants du consensus (al-jumhūr الجمهور) jugent licite la saignée du jeûneur sans réprobution (bidūn بدون karāha كراهة), tant qu’elle ne le contraint pas à la rupture",
+    "note": "La saignée (ḥijāma الحجامة) ne rompt pas le jeûne chez la majorité, tant qu’elle ne contraint pas à la rupture ; Ibn ʿUmar (عمر) se faisait saigner en jeûnant puis abandonna, et Saʿd (سعد) b. Waqqāṣ (وقاص) en faisait autant, d’après le rapport 822. La déclaration finale de Mālik (مَالِك) limite la réprobation à la crainte de faiblesse : règle pratique attendue des élèves."
+   }
+  ],
+  "points": [
+   "L’expiation (kaffāra الكفار) est propre au délibéré dans Ramaḍān (رَمَضَان) : affranchissement (ʿitq عِتْقُ) d’une personne (raqaba الرقبة), jeûne de deux mois consécutifs (mutatābiʿayn مُتَتَابِعَيْنِ), nourriture de soixante pauvres, le tout laissé au choix.",
+   "La saignée du jeûneur est licite sans réprobution chez la majorité (al-jumhūr الجمهور), tant qu’elle ne contraint pas à la rupture ; la parole du Prophète sur ʿĀchūrāʾ (عاشوراء) laisse jeûner ou rompre qui veut.",
+   "ʿĀchūrāʾ (عاشوراء) est le dix de Muḥarram (المحرم), jeûne sunna (سُنَّة) recommandé en le joignant au neuvième afin de ne pas s’assimiler aux Juifs ; les Qurayshites le jeûnaient en jāhiliyya (جَاهِلِيَّة).",
+   "La notice de Muʿāwiya (مُعَاوِيَة) b. Abī (أَبِي) Sufyān (سُفْيَان), rallié à l’islam le jour de la Conquête, gouverneur d’ach-Chām (الشام), calife dix-neuf ans et demi, mort en Rajab 60, prolonge la formation historique des élèves."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "kaffāra",
+    "ar": "الكفار",
+    "fr": "l’expiation légale d’une violation"
+   },
+   {
+    "translit": "ḥurma",
+    "ar": "حرمة",
+    "fr": "la sacralité inviolable du mois"
+   },
+   {
+    "translit": "az-zawājir",
+    "ar": "زواجر",
+    "fr": "les barrages légaux qui imposent la sanction"
+   },
+   {
+    "translit": "ʿitq",
+    "ar": "عِتْقُ",
+    "fr": "l’affranchissement d’un esclave"
+   },
+   {
+    "translit": "raqaba",
+    "ar": "الرقبة",
+    "fr": "la personne esclave à affranchir"
+   },
+   {
+    "translit": "ṣāʾ",
+    "ar": "صَاءً",
+    "fr": "la mesure de capacité des grains"
+   },
+   {
+    "translit": "al-iṭʿām",
+    "ar": "إطعام",
+    "fr": "l’acte de nourrir des pauvres"
+   },
+   {
+    "translit": "t-takhyīr",
+    "ar": "تخير",
+    "fr": "le choix laissé entre les trois charges"
+   },
+   {
+    "translit": "ḥijāma",
+    "ar": "الحجامة",
+    "fr": "la saignée pratiquée en jeûnant"
+   },
+   {
+    "translit": "sunna",
+    "ar": "سُنَّة",
+    "fr": "l’acte recommandé sans être obligatoire"
+   },
+   {
+    "translit": "an-nadhir",
+    "ar": "النذر",
+    "fr": "celui qui a fait un vœu"
+   },
+   {
+    "translit": "jāhiliyya",
+    "ar": "جَاهِلِيَّة",
+    "fr": "l’époque antérieure à l’islam"
+   }
+  ],
+  "auteur": "IA-1, tour R887 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-27": {
+  "resume": "Leçon des pages 177 à 183 : jeûnes proscrits, jour de la Rupture et du Sacrifice, jours de tachrīq (التَّشْرِيقِ) et wiṣāl (الوصال) ; jeûnes obligatoires : expiations (kaffāras الكفار) et vœu (an-nadhr النذر) ; statut du malade pour qui jeûner est pénible. Trois textes, définitions du wiṣāl, notice écourtée de Saʿīd (سَعِيد) b. al-Musayyib (المسيب), exploitation sur la substitution (niyāba نيابة).",
+  "notes": [
+   {
+    "cible": "Il est interdit de jeûner le jour de la Rupture et le jour du Sacrifice à quiconque : jeûneur surérogatoire (mutawaʿʿiʿ), vouant (nādhir الناذر), rattrapant (qāḍin قَاضٍ)",
+    "note": "L’interdiction vaut à quiconque, surérogatoire, vouant, rattrapant ou autre : la fête n’est pas un jour de faim, conformément au hadith d’Abū (أَبُو) Hurayra rapporté par Muḥammad (مُحَمَّدٌ) b. Yaḥyā (يَحْيَى) b. Ḥibbān (حبان) et al-Aʿraj (الأعرج), al-Muwaṭṭaʾ (الْمُوَطَّأ) n° 828. Le cours y adjoint les jours de tachrīq (التَّشْرِيقِ), réservés au manger et au boire sauf pour le pèlerin sans offrande."
+   },
+   {
+    "cible": "il dit : « Je ne suis pas comme vous (innī lastu ka-hayʾatikum (كَهَيْئَتِكُمْ)) : moi, je suis nourri et abreuvé (innī ʾuṭʾamu (طم) wa-ʿusqā). »",
+    "note": "Le wiṣāl (الوصال), jeûner un jour sur l’autre sans rupture ni repas de l’aube, est désapprouvé selon Mālik (مَالِك) et la majorité, même jusqu’au suḥūr (السحور). La réponse « je suis nourri et abreuvé » se lit en trois sens : métonymie de la force, nourriture reçue de Dieu à titre de karāma (الكرام), ou amour divin occupant le jeûneur, lecture d’an-Nawawī (النَّوَوِيّ) suivie par Ibn al-Qayyim."
+   },
+   {
+    "cible": "c’est que le malade frappé d’une maladie qui rend le jeûne pénible avec elle, qui l’épuise et l’atteint à ce point, la rupture lui est permise (fa-ʾinna lahu (له) ʿan yufṭira (يُفْطِرَ)) ; de même le malade pour qui se tenir debout dans la prière est devenu extrêmement pénible et qui en est atteint à ce point, s’il en est atteint, qu’il prie assis (fa-ʾidhā فإذا balagha dhālikā (ذالــكــا) minhu ṣallā (صلى) wa-huwa jālisun (جَالَ)), car la religion de Dieu est aisance",
+    "note": "Fatwa médinoise rapportée par Yaḥyā (يَحْيَى) d’après son maître, portée au n° 835 contre une couche inversée : la maladie qui épuise autorise la rupture, comme la fatigue en prière autorise à prier assis, car la religion de Dieu est aisance ; la dispense du voyageur en témoigne, lui qui est plus fort que le malade. L’avis est dit convenu entre gens de science, modèle d’istidlāl (الاستدلال)."
+   },
+   {
+    "cible": "Si l’on a fait vœu de jeûner puis veut jeûner surérogatoirement, on fait passer le vœu (yuqaddamu n-nadhr), selon ce qui est rapporté de Saʿīd b. al-Musayyib, interrogé au sujet d’un homme qui avait fait vœu de jeûner un mois et [demandait] s’il lui était permis de jeûner surérogatoirement",
+    "note": "Le vœu engage par la parole, le surérogatoire seulement en entamant l’acte : d’où la règle de commencer par le vœu, rapportée de Saʿīd (سَعِيد) b. al-Musayyib (المسيب) sous le n° 836, appuyée du verset d’al-Mā-ida (الْمَائِدَة) sur l’acquittement des engagements. Le cours y voit choix et empressement recommandable, matière posée pour l’évaluation de la leçon."
+   }
+  ],
+  "points": [
+   "L’interdit couvre les deux fêtes à quiconque, surérogatoire, vouant (nādhir الناذر) ou rattrapant (qāḍin قَاضٍ) : les jeûner est une désobéissance (maʿṣiya معصية), les jours de tachrīq (التَّشْرِيقِ) étant réservés au manger et au boire.",
+   "Le wiṣāl (الوصال) est désapprouvé chez Mālik (مَالِك) et la majorité, capable ou incapable ; la parole « je suis nourri et abreuvé » se lit comme métonymie de la force, comme faveur divine (karāma الكرام) ou comme amour de Dieu occupant le cœur, selon an-Nawawī (النَّوَوِيّ).",
+   "Le jeûne obligatoire se bâtit sur ce qui s’est écoulé quand la maladie ou les règles (ḥayḍatin حَيْضَة) l’interrompent : la continuité conditionne l’expiation du ẓihār (الظهار) et de l’homicide par erreur, d’après an-Nisāʾ (النِّسَاء) et al-Mujādala (الْمُجَادَلَةُ).",
+   "Le vœu (an-nadhr النذر) engage par la parole et passe avant le surérogatoire, qui n’engage qu’en entamant l’acte : Saʿīd (سَعِيد) b. al-Musayyib (المسيب) ordonne de commencer par le vœu, le verset d’al-Mā-ida (الْمَائِدَة) appuyant l’acquittement des engagements."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "wiṣāl",
+    "ar": "الوصال",
+    "fr": "le jeûne continué sans rupture"
+   },
+   {
+    "translit": "nādhir",
+    "ar": "الناذر",
+    "fr": "celui qui a fait un vœu"
+   },
+   {
+    "translit": "qāḍin",
+    "ar": "قَاضٍ",
+    "fr": "celui qui rattrape un jeûne dû"
+   },
+   {
+    "translit": "maʿṣiya",
+    "ar": "معصية",
+    "fr": "la désobéissance à la Loi"
+   },
+   {
+    "translit": "t-tachrīq",
+    "ar": "التَّشْرِيقِ",
+    "fr": "les jours qui suivent la fête du Sacrifice"
+   },
+   {
+    "translit": "ẓihār",
+    "ar": "الظهار",
+    "fr": "formule d’impudicité entre époux"
+   },
+   {
+    "translit": "kaffāras",
+    "ar": "الكفار",
+    "fr": "les expiations légales du jeûne"
+   },
+   {
+    "translit": "an-nadhr",
+    "ar": "النذر",
+    "fr": "le vœu engageant de jeûner"
+   },
+   {
+    "translit": "niyāba",
+    "ar": "نيابة",
+    "fr": "la substitution d’une personne à une autre"
+   },
+   {
+    "translit": "maqāṣidu",
+    "ar": "مقاصد",
+    "fr": "les finalités que vise la Loi"
+   },
+   {
+    "translit": "ḥayḍatin",
+    "ar": "حَيْضَة",
+    "fr": "les règles menstruelles de la femme"
+   },
+   {
+    "translit": "muʿtamir",
+    "ar": "المُعْتَمِرُ",
+    "fr": "celui qui accomplit le pèlerinage mineur"
+   }
+  ],
+  "auteur": "IA-1, tour R887 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-28": {
+  "resume": "Leçon des pages 184 à 191 : règles du rattrapage (qaḍāʾ قَضَاء) et de la compensation (fidya) du jeûne. Tamhīd (تَمْهِيد) sur la femme enceinte ; récits d’ʿUmar (عمر) rompant sous le nuage, d’ʿĀʾicha (عائشة) et Ḥafṣa (حفص), d’Anas vieillard se faisant consacrer la compensation ; notice d’Anas b. Mālik (مَالِك) ; corps du cours : oubli, vomissement, jours suivis, jour du doute, fidya du vieillard, de la femme enceinte, du négligent.",
+  "notes": [
+   {
+    "cible": "Elle rompt, et elle nourrit pour chaque jour un pauvre d’une mudd de blé (tufruṭu wa-tuṭʿimu وتطعم makāna مَكَانَة kulli كُلِّ yawmin miskīnan مِسْكِينٍ muddan min ḥinṭatin الحنطة)",
+    "note": "Le tamhīd (تَمْهِيد) pose le conflit : Ibn ʿUmar (عمر) accorde à la femme enceinte rupture et nourriture d’un mudd (مَدًّا) de blé (الحنطة) par jour, Mālik (مَالِك) rapporte des gens de science le seul rattrapage, appuyé du verset de la compensation, avec l’écart de libellé entre lecture warch (وَرْشٍ) et lecture ḥafṣ (حفص) consigné. L’élève apprend ainsi à situer une divergence avant d’entrer dans le corps du cours."
+   },
+   {
+    "cible": "ʿUmar b. al-Khaṭṭāb (الخطاب) rompit un jour de Ramaḍān, un jour couvert de nuages, et s’imagina que la nuit était tombée, le soleil étant couché",
+    "note": "Rapport sans crochet dans le fascicule : ce récit d’ʿUmar (عمر) b. al-Khaṭṭāb (الخطاب) porte la règle de l’ignorance excusable en apparence seulement, car rompre en croyant la nuit tombée n’excuse pas, le rattrapage demeurant dû. Mālik (مَالِك) explique au n° 840 le « bois facile à ramasser » comme la légèreté de la dépense ; la couche inversée du PDF a imposé la lecture d’image, méthode du corpus."
+   },
+   {
+    "cible": "Quiconque mange ou boit en Ramaḍān par étourderie, ou par oubli, ou en ce qui est jeûne obligatoire lui incombant, qu’il rattrape un jour à sa place (an ʿalayhi qaḍāʾu القضاء yawmin makānah مكانه)",
+    "note": "Sentence de Mālik (مَالِك) au n° 846 : l’oubli n’excuse pas le jeûne obligatoire, car le jeûne a perdu son pilier et relève des ordonnances où l’oubli produit effet. Le hadith de Bukhārī (الْبُخَارِيّ) et Muslim, « qu’il complète son jeûne, car c’est Dieu qui l’a nourri et abreuvé », est récolté sur le volontaire : l’élève voit ici la conciliation des preuves en marche."
+   },
+   {
+    "cible": "La fidya n’est pas obligatoire pour l’incapable de jeûner par vieillesse (kibir wa-haram) ou par maladie sans espoir de guérison (maraḍ المرض lā لا بد منه yurjaw maʿahu معه chafāʾ الشفا), elle est recommandée pour qui en a la force, chez Mālik (مَالِك)",
+    "note": "Doctrine propre de l’école : la compensation n’est pas obligatoire pour le vieillard ni pour le malade sans espoir de guérison (chafāʾ الشفا), elle est recommandée à qui en a la force ; Anas la pratiquait devenu vieux, se faisant consacrer la fidya. Mālik (مَالِك) argumente par l’absence de prescription par Écriture, sunna (سُنَّة) authentique ou unanimité (ijmāʿ الإجماع) : nulle obligation sans voie légale."
+   }
+  ],
+  "points": [
+   "Qui rompt sans savoir que le temps est jeûne, comme ʿUmar (عمر) sous le nuage, rattrape à l’unanimité ; l’oubli et l’étourderie n’excusent pas le jeûne obligatoire, car le jeûne a perdu son pilier et relève des ordonnances.",
+   "Le jeûne volontaire engage dès l’entrée en acte : rompre sans excuse impose le rattrapage, comme pour ʿĀʾicha (عائشة) et Ḥafṣa (حفص) ; rompre pour excuse n’impose rien, le hadith de l’oubli étant concilié sur le volontaire.",
+   "La fidya du vieillard et du malade sans espoir de guérison (chafāʾ الشفا) est recommandée et non obligatoire chez Mālik (مَالِك) : Anas se faisait consacrer la compensation ; la femme enceinte nourrit un mudd (مَدًّا) par jour chez Ibn ʿUmar (عمر), rattrape chez Mālik (مَالِك).",
+   "Différer le rattrapage jusqu’au Ramaḍān (رَمَضَان) suivant en étant en force impose la fidya selon la majorité, le rattrapage demeurant dû ; l’excuse licite de maladie ou de voyage la lève, le rattrapage étant alors le plus juste."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "qaḍāʾ",
+    "ar": "قَضَاء",
+    "fr": "le rattrapage du jeûne manqué"
+   },
+   {
+    "translit": "kaffāra",
+    "ar": "الكفار",
+    "fr": "l’expiation légale"
+   },
+   {
+    "translit": "muddā",
+    "ar": "مَدًّا",
+    "fr": "la mesure d’un mudd de grain"
+   },
+   {
+    "translit": "ḥinṭatin",
+    "ar": "الحنطة",
+    "fr": "le blé, denrée de la compensation"
+   },
+   {
+    "translit": "iṭʿāmu",
+    "ar": "إطعام",
+    "fr": "l’acte de nourrir"
+   },
+   {
+    "translit": "masākīn",
+    "ar": "مَسَاكِينَ",
+    "fr": "les pauvres nourris en expiation"
+   },
+   {
+    "translit": "istaqāʾa",
+    "ar": "اسْتَقَاءَ",
+    "fr": "se provoquer le vomissement en jeûnant"
+   },
+   {
+    "translit": "ijmāʿ",
+    "ar": "الإجماع",
+    "fr": "l’unanimité des savants"
+   },
+   {
+    "translit": "Chaʿbān",
+    "ar": "شعبان",
+    "fr": "le mois qui précède Ramaḍān"
+   },
+   {
+    "translit": "hilālu",
+    "ar": "الهلال",
+    "fr": "le croissant qui ouvre le mois"
+   },
+   {
+    "translit": "nāfila",
+    "ar": "النَّافِلَةِ",
+    "fr": "l’acte surérogatoire volontaire"
+   },
+   {
+    "translit": "siwāk",
+    "ar": "سِوَاك",
+    "fr": "le frotte-dents du jeûneur"
+   }
+  ],
+  "auteur": "IA-1, tour R887 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-29": {
+  "resume": "Leçon des pages 192 à 197 : mérite du jeûne (faḍl فضل) et rang des jeûneurs, statut du vendredi et des six jours de Chawwāl (شوال). Récits : ʿĀʾicha (عائشة) sur l’alternance prophétique ; le hadith qudsī (قُدْسِيّ) de l’haleine et de la récompense ; Mālik (مَالِك) contre les six jours rattachés à Ramaḍān (رَمَضَان) et sur le vendredi licite ; glose de l’haleine ; exploitation sur le siwāk (سِوَاك) du jeûneur par az-Zarqānī (الزَّرْقَانِيّ).",
+  "notes": [
+   {
+    "cible": "l’haleine de la bouche du jeûneur est plus agréable à Dieu que l’odeur du musc (la-khulūfu fami ṣ-ṣāʾimi الصائم ʿaṭyabuʿindallāhi min rīḥi الريح l-misk) ; il ne cesse sa passion, sa nourriture et sa boisson que pour Moi (innamā إنما yanhai chahwatahū wa-ṭaʿāmahū wa-charābahū min ʿajlī). Le jeûne est à Moi, et c’est Moi qui en récompense (fa-ṣ-ṣiyāmu فَصِيَامُ lī فَلاَ يَسْتَبِينُ لِي wa-ʾanā وَأَنَا ʿajzī bih) : chaque bonne action vaut dix fois son pareil, jusqu’à sept cents",
+    "note": "Sommet doctrinal du chapitre : le serment « par Celui qui tient mon âme en Sa main », l’haleine du jeûneur plus agréable à Dieu que l’odeur du musc, le jeûne à Dieu qui seul en récompense, la bonne action multipliée dix fois jusqu’à sept cents. La chaîne passe par az-Zinād (الزناد), al-Aʿraj (الأعرج) et Abū (أَبُو) Hurayra ; le cours explique la spécification comme honneur et magnification."
+   },
+   {
+    "cible": "Quand entre Ramaḍān, les portes du Paradis sont ouvertes, les portes du Feu fermées, et les démons enchaînés (ʾidhā إذا dakhala Ramaḍān رَمَضَان, fu-ttiḥat فُتِحَتْ ʿabwābu l-jann, wa-ghulliqat ʿabwābu n-nār النار, wa-ṣuffidati",
+    "note": "Le cours médite le hadith d’Abū (أَبُو) Hurayra au n° 865 : portes du Paradis ouvertes, portes du Feu fermées, démons enchaînés. Il distingue le signe pour les anges, la réalité de la fermeture, et la portée limitée des entraves : l’enchaîné, main liée au cou, garde parole et opinion. Une démonstration typique du Charḥ (الشرح) az-Zarqānī (الزَّرْقَانِيّ), qui apprête l’élève à la lecture critique des gloses."
+   },
+   {
+    "cible": "les gens de science désapprouvent cela et craignent l’innovation (wa-ʿinn وعن ʿahla l-ʿilmi yakrahūna يكرهون dhālika ذالــكــا, wa-yakhāfūna ويخافون bid’atahū), et que l’on joigne à Ramaḍān ce qui n’en est pas, les gens de l’ignorance et de la médiocrité",
+    "note": "Position réformatrice de Mālik (مَالِك) : il n’a vu personne des gens de science et du fiqh (فِقْه) jeûner les six jours après la rupture de Ramaḍān (رَمَضَان), rien ne lui en est parvenu des anciens ; il redoute l’innovation et que la masse ne confonde avec l’obligation. Le cours relève que leur jeûne selon ce que la Loi en a voulu demeure sans réprobution."
+   },
+   {
+    "cible": "Je n’ai pas entendu quelqu’un des gens de science et du fiqh (فِقْه), ni de ceux qu’on prend pour modèles, interdire le jeûne du jour de vendredi (lam لَمْ يُقْرَبْهَا ʾasmāʾ أسماء ʾaḥadan min مِنْ ʾahli أهل l-ʿilmi wa-l-fiqh, wa-man yuqattadā يقتدى bih, yanhai ʿan ṣiyāmi الصيام yawmi يوم l-jumuʿa جمع), et son jeûne est beau (wa-ṣiyāmih وَصِيَامُهُ ḥasan الحسن), j’ai vu certains des gens de science le jeûner (wa-qad raʾaytu baʿḍ بعض ʾahli أهل l-ʿilmi yaṣūmuh يَصُومُهُ), et je le voyais le rechercher",
+    "note": "Contre l’usage d’interdire le vendredi isolé, Mālik (مَالِك) n’a entendu aucun des gens de science et du fiqh (فِقْه), ni de ceux qu’on prend pour modèles, l’interdire ; il a vu des savants le jeûner et le rechercher. Le cours tempère par le rapport d’Ibn al-Qāsim (الْقَاسِم) portant la désapprobation du jeûne d’un jour déterminé (muʾaqqat مؤقت) et par le deux Ṣaḥīḥ (صحيح) : que nul ne jeûne le vendredi sans le joindre à un jour avant ou après."
+   }
+  ],
+  "points": [
+   "ʿĀʾicha (عائشة) décrit l’alternance prophétique : jeûner au point qu’on le dise jamais rompant, rompre au point qu’on le dise jamais jeûnant, ne mener à terme aucun mois entier si ce n’est Ramaḍān (رَمَضَان), jeûner plus en Chaʿbān (شعبان) qu’ailleurs.",
+   "Le hadith qudsī (قُدْسِيّ) magnifie le jeûneur : haleine plus agréable que le musc, jeûne à Dieu qui seul en récompense, chaque bonne action multipliée dix fois jusqu’à sept cents ; az-Zayn b. al-Munayyir lit la spécification comme honneur et magnification.",
+   "Les six jours de Chawwāl (شوال) ne furent pas jeûnés à dessein par les anciens : Mālik (مَالِك) désapprouve de joindre à Ramaḍān (رَمَضَان) ce qui n’en est pas, par crainte d’innovation ; leur jeûne selon la Loi reste sans réprobution.",
+   "Le vendredi est licite isolé ou rattaché : aucun des gens de science et du fiqh (فِقْه) ne l’a interdit selon Mālik (مَالِك), et le deux Ṣaḥīḥ (صحيح) recommande de le précéder ou de le suivre d’un jour."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "Chawwāl",
+    "ar": "شوال",
+    "fr": "le mois qui suit Ramaḍān"
+   },
+   {
+    "translit": "faḍla",
+    "ar": "فضل",
+    "fr": "le mérite, la vertu d’une œuvre"
+   },
+   {
+    "translit": "qudsī",
+    "ar": "قُدْسِيّ",
+    "fr": "le hadith où le Prophète rapporte de Dieu"
+   },
+   {
+    "translit": "ḥasanatin",
+    "ar": "حَسَنَةٌ",
+    "fr": "la bonne action récompensée"
+   },
+   {
+    "translit": "ḍiʿf",
+    "ar": "ضِعْفٌ",
+    "fr": "le multiple accordé à l’œuvre"
+   },
+   {
+    "translit": "mīzāni",
+    "ar": "الميزان",
+    "fr": "la balance des œuvres au Jour dernier"
+   },
+   {
+    "translit": "siwāk",
+    "ar": "سِوَاك",
+    "fr": "le frotte-dents recommandé au jeûneur"
+   },
+   {
+    "translit": "rukhṣatan",
+    "ar": "الرخصة",
+    "fr": "la dispense accordée par la Loi"
+   },
+   {
+    "translit": "muʾaqqat",
+    "ar": "مؤقت",
+    "fr": "déterminé, fixé à un jour précis"
+   },
+   {
+    "translit": "jāʾizun",
+    "ar": "جَائِزٍ",
+    "fr": "licite, permis"
+   },
+   {
+    "translit": "wiqāyatun",
+    "ar": "الْوِقَايَةِ",
+    "fr": "la protection contre le mal"
+   },
+   {
+    "translit": "l-jumuʿati",
+    "ar": "جمعت",
+    "fr": "le jour du vendredi"
+   }
+  ],
+  "auteur": "IA-1, tour R887 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-30": {
+  "resume": "Première annexe du livre, pages 199 à 200 : l’index des figures traduites au fil des vingt-huit leçons, sous les colonnes du nom (al-ʿalam علم) et de la page (aṣ-ṣafḥa صفحة). Vingt-huit entrées en ordre alphabétique arabe : formule d’hommage pour les Compagnons, aucune pour les grands successeurs ; d’al-Aʿraj (الأعرج) en page 15 à Anas ibn Mālik (مَالِك) en page 185, chaque renvoi pointant la notice du fascicule.",
+  "notes": [
+   {
+    "cible": "Le livre donne, au fil des vingt-huit leçons, la traduction des transmetteurs (tarjamat ar-ruwāh رواه) à la première occurrence de chaque figure dans les chaînes de transmission du Muwaṭṭaʾ et des citations du Charḥ az-Zarqānī (الزَّرْقَانِيّ)",
+    "note": "L’annexe matérialise la méthode biographique du livre : chaque figure des chaînes du Muwaṭṭaʾ (الْمُوَطَّأ) et des citations du Charḥ (الشرح) az-Zarqānī (الزَّرْقَانِيّ) reçut sa traduction à sa première occurrence ; l’index en conserve la mémoire et renvoie, nom par nom, à la page du fascicule. L’élève y trouve un instrument de révision des vingt-huit leçons, le nom (al-ʿalam علم) suivi de la page (aṣ-ṣafḥa صفحة)."
+   },
+   {
+    "cible": "Les Compagnons y portent la formule d’hommage « que Dieu soit satisfait de lui (d’elle) » (radïyAllāhu ʿanhu عنه / ʿanhā عنها), telle qu’imprimée après leur nom, tandis que les grands successeurs de Médine, Bisr ibn Saʿīd (سَعِيد), Sulaymān (سُلَيْمَانُ) ibn Yasār (يسار), ʿAṭāʾ (عطاء) ibn Yasār et ʿUrwa (عُرْوَةَ) ibn az-Zubayr (الزبير), en sont imprimés sans formule, conformément à leur rang de disciples non compagnons",
+    "note": "La typographie de l’index encode les rangs : après leur nom, les Compagnons reçoivent « que Dieu soit satisfait de lui ou d’elle » (ʿanhu عنه, ʿanhā عنها), tandis que Bisr ibn Saʿīd (سَعِيد), Sulaymān (سُلَيْمَانُ) ibn Yasār (يسار), ʿAṭāʾ (عطاء) ibn Yasār et ʿUrwa (عُرْوَةَ) ibn az-Zubayr, grands disciples de Médine, en sont imprimés sans formule. Une initiation muette à la hiérarchie des générations."
+   },
+   {
+    "cible": "La cohérence interne du livre se vérifie sur l’index lui-même : la notice d’al-Aʿraj (الأعرج) renvoyée en page 15 éclaire la formule de renvoi « siqqat tarjamatuh » (« sa notice a été donnée plus tôt ») portée par le fascicule à sa rubrique de la leçon 28, et les renvois d’ʿĀʾicha (عائشة) (page 54), d’Abū (أَبُو) Hurayra (هريرة) (page 68), d’Abū (أَبُو) Salama (سَلَمَةَ) ibn ʿAbd (عبد) ar-Raḥmān (الرَّحْمَٰنُ) (page 80) ou d’Umm ʿAṭiyya (عطية) (page 92) croisent les figures rapportées",
+    "note": "L’index confirme la cohérence du livre : la notice d’al-Aʿraj (الأعرج) en page 15 explique le renvoi « sa notice a été donnée plus tôt » porté à sa rubrique de la leçon 28 ; les renvois d’ʿĀʾicha (عائشة) en 54, d’Abū (أَبُو) Hurayra en 68, d’Abū (أَبُو) Salama (سَلَمَةَ) ibn ʿAbd (عبد) ar-Raḥmān (الرَّحْمَٰنُ) en 80 et d’Umm ʿAṭiyya (عطية) en 92 croisent les figures effectivement rapportées au fil des leçons."
+   },
+   {
+    "cible": "les pages 80 à 126 couvrent les leçons de la pureté, des funérailles et du début de la zakāt (زَكَاة) (Abū أَبُو Salama سَلَمَةَ ibn ابن ʿAbd ar-Raḥmān الرَّحْمَٰنُ ibn ابن ʿAwf عَوْفٍ en page 80, ʿAbdallāh عَبْدَاللَّه aṣ-Ṣanābiḥī الصنابحي en page 87, Umm ʿAṭiyya عطية al-Anṣāriyya الأنصاري en page 92, ʿAmra عمر bint بِنْتُ مَخَاضٍ ʿAbd ar-Raḥmān الرَّحْمَٰنُ en page 99, Abū أَبُو Saʿīd سَعِيد al-Khuḍrī الْخُضْرِيّ en page 106, ʿUthmān عثمان ibn ʿAffān عَفَّان en page 119, Muʿādh معاذ ibn ابن Jabal en page 126",
+    "note": "La distribution des pages trace la carte du livre : les notices de la prière occupent les pages 15 à 74, celles de la pureté, des funérailles et du début de la zakāt (زَكَاة) les pages 80 à 126, celles de la zakāt (زَكَاة) et du jeûne de 140 à 185, de Bisr ibn Saʿīd (سَعِيد) en 140 à Anas ibn Mālik (مَالِك) en 185. L’index sert ainsi d’image inversée du parcours pédagogique."
+   }
+  ],
+  "points": [
+   "La traduction des transmetteurs (ar-ruwāh رواه) est donnée à la première occurrence de chaque figure dans les chaînes du Muwaṭṭaʾ (الْمُوَطَّأ) et du Charḥ (الشرح) az-Zarqānī (الزَّرْقَانِيّ) ; l’index final en rassemble les noms et renvoie à la page du fascicule.",
+   "Les Compagnons portent « que Dieu soit satisfait de lui ou d’elle » (ʿanhu عنه, ʿanhā عنها) ; Bisr ibn Saʿīd (سَعِيد), Sulaymān (سُلَيْمَانُ) ibn Yasār (يسار), ʿAṭāʾ (عطاء) ibn Yasār et ʿUrwa (عُرْوَةَ) ibn az-Zubayr n’en portent pas, en rang de disciples.",
+   "La cohérence interne se vérifie : la notice d’al-Aʿraj (الأعرج) renvoyée en page 15 éclaire la formule « sa notice a été donnée plus tôt » portée à la leçon 28 ; ʿĀʾicha (عائشة) en 54 et Abū (أَبُو) Hurayra en 68 croisent les leçons livrées.",
+   "Les renvois se distribuent en trois blocs : pages 15 à 74 pour la prière, 80 à 126 pour la pureté, les funérailles et la zakāt (زَكَاة), 140 à 185 pour la zakāt (زَكَاة) et le jeûne, jusqu’à la notice d’Anas ibn Mālik (مَالِك) en 185."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "al-ʿalam",
+    "ar": "علم",
+    "fr": "le nom propre de la figure"
+   },
+   {
+    "translit": "aṣ-ṣafḥa",
+    "ar": "صفحة",
+    "fr": "la page du renvoi"
+   },
+   {
+    "translit": "ar-ruwāh",
+    "ar": "رواه",
+    "fr": "les transmetteurs des chaînes"
+   },
+   {
+    "translit": "ʿanhu",
+    "ar": "عنه",
+    "fr": "formule d’hommage au Compagnon"
+   },
+   {
+    "translit": "ʿanhā",
+    "ar": "عنها",
+    "fr": "formule d’hommage à la Compagne"
+   },
+   {
+    "translit": "al-Aʿraj",
+    "ar": "الأعرج",
+    "fr": "figure rapporteure, notice en page 15"
+   },
+   {
+    "translit": "al-Musayyib",
+    "ar": "المسيب",
+    "fr": "figure médinoise, notice en page 47"
+   },
+   {
+    "translit": "Hurayra",
+    "ar": "هريرة",
+    "fr": "Compagnon abondant en hadith"
+   },
+   {
+    "translit": "ʿĀʾicha",
+    "ar": "عائشة",
+    "fr": "épouse du Prophète, notice en page 54"
+   },
+   {
+    "translit": "Muʿādh",
+    "ar": "معاذ",
+    "fr": "Compagnon, notice en page 126"
+   },
+   {
+    "translit": "zakāt",
+    "ar": "زَكَاة",
+    "fr": "l’aumône légale, thème des notices médianes"
+   },
+   {
+    "translit": "ibn",
+    "ar": "ابن",
+    "fr": "le fils, dans les noms composés"
+   }
+  ],
+  "auteur": "IA-1, tour R887 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-31": {
+  "resume": "Seconde annexe, pages 201 à 208 : la liste des sources (al-maṣādir المصادر) et références (wa-l-marājiʿ والمراجع) s’ouvre sur le Coran de Warch (وَرْشٍ) par ṭarīq (طريق) al-Azraq (الأزرق), puis énumère vingt-sept entrées en quatre rubriques : quatorze livres de hadith, cinq commentaires (churūḥ الشروح), cinq livres de fiqh (فِقْه), trois recueils de biographies (at-tarājim تراجم) ; suit l’index des thèmes (al-mawḍūʿāt الموضوعات) en trente-six rangées.",
+  "notes": [
+   {
+    "cible": "selon la lecture de Warch (وَرْشٍ) ʿan (عن) Nāfiʿ (نافع) par le ṭarīq (طريق) al-Azraq (الأزرق) (bi-riwāyat برواية Warch وَرْشٍ ʿan Nāfiʿ نافع min ṭarīq طريق al-ʿAzraq)",
+    "note": "La liste s’ouvre sur l’édition coranique du manuel : lecture de Warch (وَرْشٍ) transmise par Nāfiʿ (نافع) selon la voie d’al-Azraq (الأزرق), publiée par la fondation pour la publication du Muṣḥaf (المصحف) noble. Cette entrée confirme au sein du fascicule la doctrine du corpus : les citations coraniques du livre suivent Warch (وَرْشٍ) quand le cache du portail porte Ḥafṣ (حفص), écart de lecture documenté au fil des leçons."
+   },
+   {
+    "cible": "al-Muwaṭṭaʾ (الْمُوَطَّأ) : de l’ʾimām (إِمَام) Mālik (مَالِك) b. ʿAnas (عن), riwāyat (رواية) Yaḥyā (يَحْيَى) b. Yaḥyā (يَحْيَى) al-Laythī (الليثي) ; édition al-Majlis al-ʿIlmī (العلمي) al-ʿAʿlā (على), première édition 1434 H, 2013.",
+    "note": "Entrée matricielle de la liste : le Muwaṭṭaʾ (الْمُوَطَّأ) de l’imām (إِمَام) Mālik (مَالِك) b. Anas, dans la riwāyat (رواية) de Yaḥyā (يَحْيَى) b. Yaḥyā al-Laythī (الليثي), première édition 1434 H. Le livre étudié toute l’année trouve ici son imprimé de référence, la transmission médinoise qui fait autorité dans l’école, et l’élève relie cette rubrique aux chaînes entendues depuis la première leçon."
+   },
+   {
+    "cible": "Charḥ az-Zarqānī (الزَّرْقَانِيّ) ʿalā Muwaṭṭaʾ al-ʾimām (إِمَام) Mālik (مَالِك) : de Muḥammad (مُحَمَّدٌ) b. ʿAbd al-Bāqī b. Yūsuf (يُوسُفُ) az-Zarqānī (الزَّرْقَانِيّ) al-Miṣrī (الْمِصْرِيّ) al-ʿAzharī ; taḥqīq Ṭāhā (طه) ʿAbd ar-Raʾūf (الرَّءُوف) Saʿd (سعد) ; éditeur : Maktabat ath-Thaqāfa (الثقافة) ad-Dīniyya (الدينية) – le Caire, première édition, 1424 H.",
+    "note": "Le commentaire qui porte tout le cours figure en rubrique propre : le Charḥ (الشرح) az-Zarqānī (الزَّرْقَانِيّ) sur le Muwaṭṭaʾ (الْمُوَطَّأ) de l’imām (إِمَام) Mālik (مَالِك), œuvre de Muḥammad (مُحَمَّدٌ) b. ʿAbd (عبد) al-Bāqī (الْبَاقِي) b. Yūsuf (يُوسُفُ) az-Zarqānī, révisée par Ṭāhā (طه) ʿAbd ar-Raʾūf (الرَّءُوف) Saʿd (سعد), éditée au Caire en 1424 H. L’élève sait ainsi d’où vient chaque citation entendue."
+   },
+   {
+    "cible": "Le même fascicule se clôt sur un troisième index, imprimé sous la bannière rouge « fihrist al-mawāḍīʾ » à la page 207 et poursuivi jusqu’à la dernière page du manuel (208) : trente-six rangées relient chaque thème à sa page du fascicule",
+    "note": "Découverte de la passe : un troisième index relie chaque thème à sa page en trente-six rangées, sous les colonnes du thème (al-mawḍūʿ المَوْضُوع) et de la page (aṣ-ṣafḥa صفحة) ; les rangées 6 à 33 nomment les vingt-huit leçons, les rangées 34 à 36 recensent les annexes aux pages 199, 201 et 207. Cet inventaire confirme les bornes corrigées de l’annexe et ferme le livre."
+   }
+  ],
+  "points": [
+   "La ligne d’ouverture confirme la doctrine du corpus : le manuel cite le Coran selon la lecture de Warch (وَرْشٍ) par Nāfiʿ (نافع) et la voie d’al-Azraq (الأزرق), publiée par la fondation Mohammed VI pour la publication du Muṣḥaf (المصحف) noble, là où le cache canonique porte la lecture de Ḥafṣ (حفص).",
+   "Les livres de hadith dominent la liste : Ṣaḥīḥ (صحيح) al-Bukhārī (الْبُخَارِيّ), Sunan d’Abū (أَبُو) Dāwūd (دَاوُدُ) et d’at-Tirmidhī (الترمذي), as-Sunan al-Kubrā (الكبرى), le Musnad d’Aḥmad (أَحْمَد) b. Ḥanbal (حنبل), le Ṣaḥīḥ Muslim, et le Muwaṭṭaʾ (الْمُوَطَّأ) selon la riwāyat (رواية) de Yaḥyā (يَحْيَى) al-Laythī (الليثي).",
+   "Les commentaires (churūḥ الشروح) servent le takhrīj (تخريج) des hadiths et l’intelligence du corpus : l’œuvre d’Ibn ʿAbd (عبد) al-Barr (البر) sur le Muwaṭṭaʾ (الْمُوَطَّأ), le Charḥ (الشرح) az-Zarqānī (الزَّرْقَانِيّ), le Fatḥ (الفتح) al-Bārī (الباري), al-Muntaqā (الْمُنْتَقَى) et le Naṣb (نصب) ar-Rāya (الرأي) d’az-Zaylaʿī (الزيلعي).",
+   "Les livres de fiqh (فِقْه) fixent les textes de l’école : al-Bayān (الْبَيَان) wa-t-Taḥṣīl (والتحصيل), le Mukhtaṣar (مختصر) de Khalīl (خَلِيل) commenté, la Risāla (الرِّسَالَة) d’Ibn Abī (أَبِي) Zayd al-Qayrawānī (الْقَيْرَوَانِيّ), l’ach-Charḥ (الشرح) al-Kabīr (الكبير) du Dardīr (الدردير) avec la Ḥāchiyat (حاشية) ad-Dasūqī (الدَّسُوقِيُّ)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "lāʾiḥat",
+    "ar": "لائحة",
+    "fr": "la liste, la table"
+   },
+   {
+    "translit": "al-maṣādir",
+    "ar": "المصادر",
+    "fr": "les sources du livre"
+   },
+   {
+    "translit": "wa-l-marājiʿ",
+    "ar": "والمراجع",
+    "fr": "et les références citées"
+   },
+   {
+    "translit": "al-Qurʾān",
+    "ar": "القرآن",
+    "fr": "le Coran généreux"
+   },
+   {
+    "translit": "al-Muṣḥaf",
+    "ar": "المصحف",
+    "fr": "le codex coranique imprimé"
+   },
+   {
+    "translit": "Warch",
+    "ar": "وَرْشٍ",
+    "fr": "lecteur médinois, lecture du manuel"
+   },
+   {
+    "translit": "Ḥafṣ",
+    "ar": "حفص",
+    "fr": "lecteur du cache canonique du portail"
+   },
+   {
+    "translit": "riwāyat",
+    "ar": "رواية",
+    "fr": "la transmission d’un recueil"
+   },
+   {
+    "translit": "taḥqīq",
+    "ar": "تَحْقِيق",
+    "fr": "la révision critique d’une édition"
+   },
+   {
+    "translit": "ḥāchiya",
+    "ar": "حاشية",
+    "fr": "la glose marginale d’un commentaire"
+   },
+   {
+    "translit": "takhrīj",
+    "ar": "تخريج",
+    "fr": "la référence critique des hadiths"
+   },
+   {
+    "translit": "al-mawḍūʿāt",
+    "ar": "الموضوعات",
+    "fr": "l’index des thèmes du manuel"
+   }
+  ],
+  "auteur": "IA-1, tour R887 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ }
+}

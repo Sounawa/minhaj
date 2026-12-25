@@ -1,0 +1,269 @@
+{
+ "pdf-17": {
+  "resume": "Seizième leçon du livre d’al-Ḥadīth (حَدِيث) de deuxième année collégiale, consacrée à la zakāt (زَكَاة) des minerais, du trésor enfoui (rikāz ركاز), des parures et des biens des orphelins, tirée du Muwaṭṭaʾ (الْمُوَطَّأ) avec le commentaire d’az-Zarqānī (الزَّرْقَانِيّ) : hadiths d’Abū (أَبُو) Hurayra et d’ʿĀʾicha (عائشة), définitions du maʿdan (معدن), taux du cinquième et du quart du dixième, doctrine du commerce des orphelins.",
+  "notes": [
+   {
+    "cible": "ʿĀʾicha (عائشة) bint Ṭalḥa (طلحة) me nourrissait de son lait (talbanī تلبني), moi et mon frère, nous deux orphelins, dans son giron ; et elle sortait de nos biens la zakāt (زَكَاة).",
+    "note": "Le quatrième texte du cours, al-Muwaṭṭaʾ (الْمُوَطَّأ) n° 681, remonte à Mālik (مَالِك) d’après ʿAbd ar-Raḥmān (الرَّحْمَٰنُ) b. al-Qāsim (الْقَاسِم), d’après son père : la nourrice ʿĀʾicha (عائشة) bint Ṭalḥa (طلحة) acquittait la zakāt (زَكَاة) des deux orphelins qu’elle allaitait dans son giron, preuve que la fortune du mineur demeure zakatable."
+   },
+   {
+    "cible": "quand ce seuil (niṣāb النصاب) est atteint, il y a là-dessus le quart du dixième (rubʿ رُبْع al-ʿuchr عشر), et l’excédent sur le seuil s’apprécie au prorata tant que cela demeure établi dans le minerai",
+    "note": "Cœur de la doctrine malikite sur les minerais : le niṣāb (النصاب) se fixe à vingt dīnārs (دينار) d’or ou deux cents dirhams d’argent, et le taux demeure le quart du dixième (rubʿ رُبْع al-ʿuchr عشر), plus léger que le dixième du semis. L’excédent se prélève au prorata tant que le filon (ʿaraq عِرْقٌ) est établi ; l’apport nouveau (nīl نيل) après coupure recommence le décompte à zéro."
+   },
+   {
+    "cible": "Le minerai est au rang du semis : on en prélève ce qu’on prélève du semis ; on le prélève quand il sort du minerai, dès son jour même, sans considération de l’année (ḥawl), comme on prélève du semis lorsque l’on moissonne le champ",
+    "note": "Citation de Mālik (مَالِك) au Muwaṭṭaʾ (الْمُوَطَّأ) n° 673, convoquée pour asseoir la règle : la zakāt (زَكَاة) du minerai sort sur place, sans attendre le ḥawl (حول), à l’image du semis (zarʿ الزرع) dû dès sa salubrité. La comparaison agricole ancre la doctrine malikite du prélèvement immédiat et prépare la question d’évaluation sur la différence entre minerais et trésor enfoui."
+   },
+   {
+    "cible": "Il appartient au tuteur, le père ou le waṣī (الوصي), de faire commerce dans les biens des orphelins et de les faire prospérer pour eux, lorsqu’il est mandaté (maʾmūn المأمون)",
+    "note": "Le cours déduit de la parole d’ʿUmar (عمر) b. al-Khaṭṭāb (الخطاب) au Muwaṭṭaʾ (الْمُوَطَّأ) n° 680, « faites travailler dans les biens des orphelins », l’obligation de faire fructifier leur fortune. Le waṣī (الوصي) mandaté (maʾmūn المأمون) qui perd les biens n’encourt pas de ḍamān (ضمان), ainsi que le rapporte Mālik (مَالِك) au n° 684 : la dignité de confiance du tuteur prémunit contre toute responsabilité."
+   }
+  ],
+  "points": [
+   "La leçon ouvre le dossier de la zakāt (زَكَاة) des biens cachés : minerais, trésor enfoui (rikāz ركاز) et parures, sous le cadre coranique de l’āya (أي) d’at-Tawba (التوبة).",
+   "Le cinquième (khums خُمْ) pour le rikāz (ركاز) et le quart du dixième pour les minerais structurent la doctrine, avec la comparaison du minerai au semis, sans attendre le ḥawl (حول).",
+   "La parure portée en ornement licite échappe à la zakāt (زَكَاة), tandis que les biens des orphelins y demeurent passibles et doivent être placés dans le commerce par le tuteur.",
+   "Le fascicule déclare chaque écart d’imprimé sans jamais le corriger, des numéros du Muwaṭṭaʾ (الْمُوَطَّأ) aux micro-vocalisations, méthodologie constante du corpus hadith-2es."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "zakāt",
+    "ar": "زَكَاة",
+    "fr": "l’aumône légale obligatoire sur certains biens"
+   },
+   {
+    "translit": "rikāz",
+    "ar": "ركاز",
+    "fr": "le trésor enfoui soumis au cinquième"
+   },
+   {
+    "translit": "al-maʿdan",
+    "ar": "معدن",
+    "fr": "le minerai, filon que Dieu fait pousser en terre"
+   },
+   {
+    "translit": "khums",
+    "ar": "خُمْ",
+    "fr": "le cinquième prélevé sur le trésor enfoui"
+   },
+   {
+    "translit": "niṣāb",
+    "ar": "النصاب",
+    "fr": "le seuil qui déclenche l’obligation"
+   },
+   {
+    "translit": "rubʿ",
+    "ar": "رُبْع",
+    "fr": "le quart du dixième, taux des minerais"
+   },
+   {
+    "translit": "al-ʿuchr",
+    "ar": "عشر",
+    "fr": "le dixième, taux du semis"
+   },
+   {
+    "translit": "ḥawl",
+    "ar": "حول",
+    "fr": "l’année écoulée sur la détention du bien"
+   },
+   {
+    "translit": "ḥalī",
+    "ar": "الحلي",
+    "fr": "la parure en or et en argent"
+   },
+   {
+    "translit": "ʿanbar",
+    "ar": "عَنبر",
+    "fr": "l’ambre sorti du ventre du cétacé"
+   },
+   {
+    "translit": "waṣī",
+    "ar": "الوصي",
+    "fr": "le tuteur chargé du bien de l’orphelin"
+   },
+   {
+    "translit": "ḍamān",
+    "ar": "ضمان",
+    "fr": "la responsabilité des dommages causés"
+   }
+  ]
+ },
+ "pdf-18": {
+  "resume": "Dix-septième leçon du livre d’al-Ḥadīth (حَدِيث) collégial, consacrée à la zakāt (زَكَاة) des héritages, des créances et des marchandises : hadiths de Mālik (مَالِك) sur la succession et le testament, lettre d’ʿUmar (عمر) b. ʿAbd (عبد) al-ʿAzīz (العزيز) au percepteur d’Égypte, gloses du jawāz (جواز), du ḍimār (الضمائر), du mudīr (الْمُدِيرِ) et du muḥtakir (المحتكر).",
+  "notes": [
+   {
+    "cible": "Le cas de l’homme qui meurt sans avoir acquitté la zakāt (زَكَاة) de son bien : j’estime qu’elle est prélevée du tiers de son bien, et qu’on n’excède pas par elle le tiers",
+    "note": "Premier texte du cours, al-Muwaṭṭaʾ (الْمُوَطَّأ) n° 685 : Mālik (مَالِك) juge que la zakāt (زَكَاة) oubliée du défunt se prélève du tiers de la succession, plafond protecteur des héritiers, et il la met au rang de la dette pesant sur le mort. Le fascicule signale que la clausule sur les exécuteurs testamentaires fut portée sous réserve, le squelette consonantique du verbe demeurant non tranché."
+   },
+   {
+    "cible": "La sunna (سُنَّة) chez nous : qu’aucune zakāt (زَكَاة) n’est due à l’héritier sur un bien dont il a hérité, jusqu’à ce que le ḥawl (حول) se passe sur lui.",
+    "note": "Deuxième texte, al-Muwaṭṭaʾ (الْمُوَطَّأ) n° 687 : aucune zakāt (زَكَاة) n’est due à l’héritier avant que le ḥawl (حول) ne s’écoule depuis la prise en main (qabḍ قبض). Le corps du cours motive la règle : le bien hérité est un fruit (fāʾida فؤاد) que l’année consume, doctrine rapportée comme la sunna (سُنَّة) médinoise de Mālik (مَالِك)."
+   },
+   {
+    "cible": "Voici le mois de votre zakāt (زَكَاة) : que celui qui a une dette acquitte sa dette, jusqu’à ce que nous fassions le recensement de vos biens, et vous en acquittez alors la zakāt (زَكَاة).",
+    "note": "Troisième texte, al-Muwaṭṭaʾ (الْمُوَطَّأ) n° 688, transmis d’après Ibn Shihāb (شِهَاب) d’après as-Sāʾib (السائب) b. Yazīd (يَزِيد) : la parole d’ʿUthmān (عثمان) b. ʿAffān (عَفَّان) instaurait un délai de grâce aux débiteurs avant le recensement. La notice du fascicule le présente comme dhū (ذو) an-nūrayn (النورين), celui aux deux lumières, mort martyr l’an 35, gage d’autorité pour la règle du débiteur."
+   },
+   {
+    "cible": "al-mudīr (الْمُدِيرِ), le marchand qui vend en tout temps sans attendre le marché, si bien que rien de son capital ni de ses marchandises n’y demeure stable",
+    "note": "Les définitions du cours nomment les deux espèces du commerce : le mudīr (الْمُدِيرِ) zakate chaque année au début du ḥawl (حول), le muḥtakir (المحتكر) affûte les marchés. Le Muwaṭṭaʾ (الْمُوَطَّأ) n° 694 ne rend la zakāt (زَكَاة) du monopolisateur qu’à la vente, une seule année, quand le n° 696 annualise celle du marchand tournant."
+   }
+  ],
+  "points": [
+   "La zakāt (زَكَاة) testamentée du défunt sort du tiers de la succession et prend précédence sur les legs ; faute de testament, son acquittement n’est pas imposé aux héritiers.",
+   "Aucune zakāt (زَكَاة) n’est due sur l’héritage reçu avant l’écoulement du ḥawl (حول), et le débiteur ne zakate que ce qui demeure après acquittement de sa dette.",
+   "La lettre d’ʿUmar (عمر) b. ʿAbd (عبد) al-ʿAzīz (العزيز) au percepteur du jawāz (جواز) fixe un dinar par quarante chez les musulmans et zakate les marchandises fructifiées.",
+   "Le commerce tournant et le monopole reçoivent des régimes distincts : décompte annuel au début du ḥawl (حول) pour le marchand stable, zakāt (زَكَاة) unique à la vente pour le monopolisateur."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "zakāt",
+    "ar": "زَكَاة",
+    "fr": "l’aumône légale obligatoire"
+   },
+   {
+    "translit": "ḥawl",
+    "ar": "حول",
+    "fr": "l’année écoulée sur la détention du bien"
+   },
+   {
+    "translit": "niṣāb",
+    "ar": "النصاب",
+    "fr": "le seuil minimum zakatable"
+   },
+   {
+    "translit": "al-jawāz",
+    "ar": "جواز",
+    "fr": "le poste de perception de la zakāt en Égypte"
+   },
+   {
+    "translit": "aḍ-ḍimāʾr",
+    "ar": "الضمائر",
+    "fr": "le bien disparu, hors de toute prise"
+   },
+   {
+    "translit": "al-mudīr",
+    "ar": "الْمُدِيرِ",
+    "fr": "le marchand tournant, aux ventes sans attendre le marché"
+   },
+   {
+    "translit": "al-muḥtakir",
+    "ar": "المحتكر",
+    "fr": "le monopolisateur qui affûte les marchés"
+   },
+   {
+    "translit": "ad-dayn",
+    "ar": "الدين",
+    "fr": "la dette pesant sur le patrimoine"
+   },
+   {
+    "translit": "ʿayn",
+    "ar": "عين",
+    "fr": "le capital numéraire présent en main"
+   },
+   {
+    "translit": "qabḍ",
+    "ar": "قبض",
+    "fr": "la prise en main qui ouvre le décompte"
+   },
+   {
+    "translit": "sunna",
+    "ar": "سُنَّة",
+    "fr": "la tradition prophétique normative"
+   },
+   {
+    "translit": "ar-Risāla",
+    "ar": "الرِّسَالَة",
+    "fr": "l’épitre de fiqh d’Ibn Abī Zayd al-Qayrawānī"
+   }
+  ]
+ },
+ "pdf-19": {
+  "resume": "Dix-huitième leçon du livre d’al-Ḥadīth (حَدِيث) collégial, sur la zakāt (زَكَاة) du cheptel (al-māchiya الماشية) : hadiths du serpent au Jour de la Résurrection et de Muʿādh (معاذ) b. Jabal, barèmes (maqādīr مقادير) des chameaux, du petit bétail et des bovins, classes d’âge (asnān الأسنان), statuts du cheptel de travail et des bêtes de rebut.",
+  "notes": [
+   {
+    "cible": "il lui fut représenté (muththila مثل lahu), au Jour de la Résurrection, un serpent (chujāʾ) à tête chauve (aqraʾ أقرأ) portant deux marques (zabībatān)",
+    "note": "Premier texte du cours, al-Muwaṭṭaʾ (الْمُوَطَّأ) n° 699, remonte à Mālik (مَالِك) d’après ʿAbd (عبد) Allāh (اللَّه) b. Dīnār (دِينَار) et Abū (أَبُو) Ṣāliḥ (صَالِح) as-Samman, d’après Abū (أَبُو) Hurayra : au Jour de la Résurrection, le bien laissé sans zakāt (زَكَاة) se dresse en reptile chauve qui traque son maître et dit « je suis ton trésor », vision qui dissuade la thésaurisation."
+   },
+   {
+    "cible": "Muʿādh (معاذ) b. Jabal al-Anṣārī (الْأَنْصَارِيّ) préleva (akhadha أخذ min) trente bovins, un tābiʿ (تابع) (veau d’un an), et sur quarante bovins une musinna (vache de deux ans)",
+    "note": "Deuxième texte, al-Muwaṭṭaʾ (الْمُوَطَّأ) n° 701, par Ḥumayd (الحميد) b. Qays al-Makkī (المكي), d’après Ṭāwūs (طَاوُوس) al-Yamānī (اليماني) : Muʿādh (معاذ) b. Jabal prélève un tābiʿ (تابع) sur trente bovins, une musinna sur quarante, et refuse ce qui est en deçà, n’ayant rien entendu de l’Envoyé de Dieu ; le récit fonde le barème bovin par l’audition."
+   },
+   {
+    "cible": "De soixante-et-un à soixante-quinze, une jadhaʿa, celle qui est entrée dans la cinquième année, ainsi nommée parce qu’elle a perdu ses dents de devant (asqaṭat muqaddama asnānihā) ; et elle est la limite des âges de la zakāt (زَكَاة) (ghāyat الغاية asnān الأسنان az-zakāt زَكَاة).",
+    "note": "La série des barèmes camélins du livre d’ʿUmar (عمر) b. al-Khaṭṭāb (الخطاب), rapporté au Muwaṭṭaʾ (الْمُوَطَّأ) n° 700, culmine avec la jadhaʿa (جذع) de la cinquième année, limite des âges exigibles (asnān الأسنان). Au-delà de cent-vingt, le prélèvement se fait par tranches d’ibnat labūn (لَبُونٍ) et de ḥaqqa (حق)."
+   },
+   {
+    "cible": "Il n’y a pas de divergence sur l’obligation de la zakāt (زَكَاة) du cheptel en pâture (as-sāʾima السائمة, « la broutante ») ; on a divergé sur le cheptel d’étable (al-maʿlūfa معلوفة) et le cheptel de travail (al-ʿāmila الْعَامِلُ), d’entre chameaux et bovins : Mālik (مَالِك) y rendit obligatoire la zakāt (زَكَاة), qu’ils broutent ou non",
+    "note": "Le cours tranche la divergence sur le cheptel d’étable (al-maʿlūfa معلوفة) et de travail (al-ʿāmila الْعَامِلُ) : Mālik (مَالِك) y rend la zakāt (زَكَاة) obligatoire, qu’ils broutent ou non, car tout cheptel est broutant (as-sāʾima السائمة) par qualification, selon le fameux hadith (حَدِيث) du seuil camelin « pas de ṣadaqa (صدق) sur ce qui est en deçà de cinq doublés-chamelons »."
+   }
+  ],
+  "points": [
+   "Le seuil (niṣāb النصاب) camelin court de cinq chameaux à cent-vingt, puis par tranches de quarante et de cinquante, selon le livre de la ṣadaqa (صدق) d’ʿUmar (عمر) b. al-Khaṭṭāb (الخطاب).",
+   "Chameaux arabes (al-ʿirāb الْعِرَابِ) et chameaux de Bactriane (al-bukht بُخْـتٌ) se comptent ensemble, comme les chèvres (al-maʿz المعز) avec les moutons, à la charge du détenteur.",
+   "Sur trente bovins un tābiʿ (تابع), sur quarante une musinna : la voie de Ṭāwūs (طَاوُوس) al-Yamānī (اليماني) ancre le barème bovin dans l’audition rapportée par Muʿādh (معاذ) b. Jabal.",
+   "Mālik (مَالِك) oblige le cheptel d’étable et de travail, et le collecteur (al-muṣaddiq مصدق) ne prélève ni bête de rebut ni au-delà de la classe exigible, selon le récit de l’al-ʿUtbiyya (العتبية)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "zakāt",
+    "ar": "زَكَاة",
+    "fr": "l’aumône légale obligatoire"
+   },
+   {
+    "translit": "al-māchiya",
+    "ar": "الماشية",
+    "fr": "le cheptel des bêtes soumises à l’aumône"
+   },
+   {
+    "translit": "niṣāb",
+    "ar": "النصاب",
+    "fr": "le seuil déclenchant l’obligation"
+   },
+   {
+    "translit": "asnān",
+    "ar": "الأسنان",
+    "fr": "les classes d’âge exigibles du prélèvement"
+   },
+   {
+    "translit": "maqādīr",
+    "ar": "مقادير",
+    "fr": "les barèmes fixés pour chaque espèce"
+   },
+   {
+    "translit": "tābiʿ",
+    "ar": "تابع",
+    "fr": "le bovin entré dans sa deuxième année"
+   },
+   {
+    "translit": "labūn",
+    "ar": "لَبُونٍ",
+    "fr": "le chamelon entré dans sa troisième année"
+   },
+   {
+    "translit": "ḥaqqa",
+    "ar": "حق",
+    "fr": "la chamelle entrée dans sa quatrième année"
+   },
+   {
+    "translit": "jadhaʿa",
+    "ar": "جذع",
+    "fr": "la chamelle entrée dans sa cinquième année"
+   },
+   {
+    "translit": "as-sāʾima",
+    "ar": "السائمة",
+    "fr": "le cheptel broutant libre en pâture"
+   },
+   {
+    "translit": "al-maʿlūfa",
+    "ar": "معلوفة",
+    "fr": "le cheptel d’étable nourri par l’homme"
+   },
+   {
+    "translit": "al-muṣaddiq",
+    "ar": "مصدق",
+    "fr": "le collecteur officiel de la zakāt"
+   }
+  ]
+ }
+}

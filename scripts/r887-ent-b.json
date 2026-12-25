@@ -1,0 +1,358 @@
+{
+ "pdf-5": {
+  "resume": "Quatrième leçon de ḥadīth (حَدِيث) : le jugement du fait de se tourner et du fait d’applaudir dans la prière, puis celui de la parole pour la réparer. Le cours s’appuie sur le Muwaṭṭaʾ (الْمُوَطَّأ) de l’imām (إِمَام) Mālik (مَالِك) avec le Charḥ (الشرح) az-Zarqānī (الزَّرْقَانِيّ), porte le ḥadīth n° 453 et la notice de Sahl b. Saʿd (سعد), définit l’applaudissement, puis oppose la parole réparatrice à la parole invalidante (mubṭila مبطل).",
+  "points": [
+   "La leçon ordonne trois jugements : se tourner est détesté par consensus, applaudir l’est également au droit des hommes comme des femmes, et la parole non délibérée reste tolérée si elle ne prolonge pas la prière.",
+   "Au droit des hommes, l’orant surpris glorifie : « Subḥāna-llāh (سُبْحَانَ الله) » ; l’école interprète la réserve du frappement des mains comme propre aux femmes hors la prière.",
+   "L’exploration d’ʿAlī (عَلِيّ) b. Abī (أَبِي) Ṭālib (طَالِب) relie le khushūʿ (خُشُوع) du cœur au comportement visible : ne point se tourner en prière est discipline intérieure autant qu’extérieure.",
+   "La préparation préalable annonce la suite : sunnas rātiba (الرَّاتِبِ), prière par geste (al-īmāʾ أَيُّمَا), prière en équitation et en abreuvement des bêtes, matière que la leçon suivante reprend et déploie."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ḥadīth",
+    "ar": "حَدِيث",
+    "fr": "le propos rapporté du Prophète"
+   },
+   {
+    "translit": "Muwaṭṭaʾ",
+    "ar": "الْمُوَطَّأ",
+    "fr": "le recueil de traditions de l’imam Mālik"
+   },
+   {
+    "translit": "al-iltifāt",
+    "ar": "التفات",
+    "fr": "le fait de se tourner dans la prière"
+   },
+   {
+    "translit": "khushūʿ",
+    "ar": "خُشُوع",
+    "fr": "l’humilité du cœur en la prière"
+   },
+   {
+    "translit": "ikhtilās",
+    "ar": "الاختلاس",
+    "fr": "le vol subtilisé par le démon"
+   },
+   {
+    "translit": "makrūh",
+    "ar": "مكروه",
+    "fr": "ce que la Loi déteste sans l’interdire"
+   },
+   {
+    "translit": "karāha",
+    "ar": "كراهة",
+    "fr": "la détestation légale"
+   },
+   {
+    "translit": "al-jumhūr",
+    "ar": "الجمهور",
+    "fr": "la masse des savants"
+   },
+   {
+    "translit": "rakʿa",
+    "ar": "رَكْعَةً",
+    "fr": "l’unité de la prière"
+   },
+   {
+    "translit": "Subḥāna-llāh",
+    "ar": "سُبْحَانَ الله",
+    "fr": "la formule de glorification"
+   },
+   {
+    "translit": "najāsa",
+    "ar": "نَجَاسَة",
+    "fr": "l’impureté légale"
+   },
+   {
+    "translit": "isnād",
+    "ar": "إِسْنَاد",
+    "fr": "la chaîne des garants du propos"
+   }
+  ],
+  "notes": [
+   {
+    "cible": "Abū (أَبُو) Bakr dit : « Il ne m’était point donné de prier devant le Messager de Dieu, que la bénédiction et la paix de Dieu soient sur lui. » Le Messager de Dieu dit : « Qu’ai-je donc vu de vous multipliant les frappements de mains ? Celui que surprend quelque chose dans sa prière qu’il glorifie (yusabbiḥ يسبح), car lorsqu’il glorifie, on se tourne vers lui ; et le frappement des mains n’est que pour les femmes. »",
+    "note": "Le ḥadīth (حَدِيث) n° 453 remonte à Mālik (مَالِك) par Abū (أَبُو) Ḥāzim (حَازِمِ) b. Dīnār (دِينَار) et Sahl b. Saʿd (سعد) : chaîne brève, de deux garants, qui rattache le propos au Compagnon. Le matn (مَتْن) livre la règle qui gouverne la leçon : l’orant que surprend un événement glorifie au lieu de frapper des mains, geste que le cours réserve aux femmes hors la prière, et le refus d’Abū (أَبُو) Bakr d’aller prier devant le Prophète enseigne l’adab de l’orant."
+   },
+   {
+    "cible": "il avait pour nom Ḥuzn (الحزن) (le chagrin), et le Messager de Dieu, que la bénédiction et la paix de Dieu soient sur lui, le nomma Sahl (la facilité) ; il était âgé de quinze ans lorsque le Messager de Dieu, que la bénédiction et la paix de Dieu soient sur lui, mourut ; il mourut en l’an (لَن) quatre-vingt-huit, ou, dit-on, quatre-vingt-onze",
+    "note": "La notice du transmetteur instruit la science des hommes : Sahl b. Saʿd (سعد), al-Anṣārī (الْأَنْصَارِيّ), porte d’abord le nom de Ḥuzn (الحزن), le chagrin, avant que le Prophète ne le nomme Sahl, la facilité : présage favorable gardé par la critique des noms. Compagnon adolescent, âgé de quinze ans à la mort du Prophète, il meurt en 88 ou en 91 : la fourchette des dates, honnêtement posée, date une transmission qui couvre toute une vie."
+   },
+   {
+    "cible": "Le fait de se tourner dans la prière est détesté (makrūh مكروه) par consensus, la masse (al-jumhūr الجمهور) tenant que sa détestation est de dissuasion (karāha كراهة tanzīhiyya) ; le témoignage en est ce que rapporte le Muwaṭṭaʾ, de Mālik (مَالِك), d’après Nāfiʿ (نافع) : « qu’Ibn ʿUmar (عمر) ne se tournait point dans sa prière »",
+    "note": "La doctrine se fixe en trois gestes : le consensus rend le fait de se tourner détestable, la masse (al-jumhūr الجمهور) le tient pour détestation de simple dissuasion, et la pratique d’Ibn ʿUmar (عمر), rapportée par Nāfiʿ (نافع), l’atteste. Le cours adjoint ensuite le Ṣaḥīḥ (صحيح) d’al-Bukhārī (الْبُخَارِيّ), où ʿĀʾicha (عائشة) entend du Prophète que le détour est un vol (ikhtilās الاختلاس) que le démon subtilise de la prière : la gravité dépasse la simple détestation."
+   },
+   {
+    "cible": "sache que la parole pour réparer la prière ne comporte point de prosternation et n’entraîne point d’invalidation par elle, qu’elle survienne après le salut ou avant",
+    "note": "La ḥāshiya (حاشية) d’ad-Dasūqī (الدَّسُوقِيُّ) sur d-Dardīr (الدردير), citée en 1/282, fixe l’école : la parole pour réparer la prière reste permise après le salut, sans prosternation ni invalidation, et le ḥadīth (حَدِيث) de Dhū (ذو) l-Yadayn, rapporté par Dāwūd (دَاوُدُ) b. al-Ḥuṣayn (حصين), ne saurait être tenu pour abrogé (mansūkh منسوخ). Le commentaire réfute ainsi ceux qui l’abrogent : la méthode avance par la permission établie, non par la négation."
+   }
+  ]
+ },
+ "pdf-6": {
+  "resume": "Cinquième leçon de ḥadīth (حَدِيث) : les sunan rātiba (الرَّاتِبِ), la soustraction dans la prière, la prière par geste (al-īmāʾ أَيُّمَا) et les lieux des bêtes. Le cours déroule cinq textes du Muwaṭṭaʾ (الْمُوَطَّأ), du n° 461 au n° 471, la notice d’ʿAbd (عبد) Allāh (اللَّه) b. ʿAmr (عمر) b. al-ʿĀṣ (العاص), auteur de la Ṣaḥīfa (الصحيفة) ṣādiqa (الصادق), puis les règles de l’ordre dans la prière et du détournement après le salut.",
+  "points": [
+   "L’ordre observé prime : celui qui se souvient d’une prière obligatoire derrière l’imām (إِمَام) suit son rythme, prie ensuite l’oubliée, puis refait la première, et c’est l’école (al-madhhab مذهب).",
+   "La prière dans le lieu d’agenouillement (burūk بروك) des dromadaires est détestée pour l’impureté (najāsa نَجَاسَة) probable et l’agitation des bêtes, tandis que l’abreuvement des brebis demeure permis.",
+   "Le détournement après le salut est libre, à droite ou à gauche, mais la droite demeure le plus parfait d’après le ḥadīth (حَدِيث) d’Anas rapporté par Muslim (مسلم).",
+   "L’exploration rapporte l’aveugle qui dirigeait sa gens en prière et reçut le Prophète chez lui ; le cours demande d’en tirer, par le Charḥ (الشرح) az-Zarqānī (الزَّرْقَانِيّ), la dispense de la prière en la mosquée."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "sunna",
+    "ar": "سُنَّة",
+    "fr": "la voie du Prophète, recommandation légale"
+   },
+   {
+    "translit": "rātiba",
+    "ar": "الرَّاتِبِ",
+    "fr": "la surérogatoire rattachée à l’obligatoire"
+   },
+   {
+    "translit": "al-īmāʾ",
+    "ar": "أَيُّمَا",
+    "fr": "le geste par la tête en lieu de prosternation"
+   },
+   {
+    "translit": "maʿāṭin",
+    "ar": "مُعَاطَاة",
+    "fr": "le lieu d’agenouillement des dromadaires"
+   },
+   {
+    "translit": "burūk",
+    "ar": "بروك",
+    "fr": "l’agenouillement des bêtes près de l’eau"
+   },
+   {
+    "translit": "al-ibil",
+    "ar": "الإبل",
+    "fr": "les dromadaires"
+   },
+   {
+    "translit": "al-ghanam",
+    "ar": "الغنم",
+    "fr": "les brebis"
+   },
+   {
+    "translit": "khiyāna",
+    "ar": "الخيانة",
+    "fr": "la trahison du dépôt confié"
+   },
+   {
+    "translit": "dhikr",
+    "ar": "ذكر",
+    "fr": "l’évocation de Dieu"
+   },
+   {
+    "translit": "qudsī",
+    "ar": "قُدْسِيّ",
+    "fr": "le propos divin rapporté par le Prophète"
+   },
+   {
+    "translit": "Ṣaḥīfa",
+    "ar": "الصحيفة",
+    "fr": "le feuillet écrit des premiers temps"
+   },
+   {
+    "translit": "ṣādiqa",
+    "ar": "الصادق",
+    "fr": "le qualificatif du feuillet véridique"
+   }
+  ],
+  "notes": [
+   {
+    "cible": "que le Messager de Dieu, que la bénédiction et la paix de Dieu soient sur lui, priait deux rakʿa avant aẓ-Ẓuhr (ظُهْر) et deux après elle, deux après al-Maghrib (المغرب) et deux après la prière de al-ʿIchāʾ (العشاء) ; et il ne priait point après la prière du vendredi (al-jumuʿa جمع) jusqu’à ce qu’il se fût retiré, puis il en accomplit deux.",
+    "note": "Ce ḥadīth (حَدِيث) n° 461, remontant à Ibn ʿUmar (عمر) par Nāfiʿ (نافع), fixe le catalogue des sunan rātiba (الرَّاتِبِ) : deux rakʿa (رَكْعَةً) avant et après aẓ-Ẓuhr (ظُهْر), deux après al-Maghrib (المغرب) et deux après al-ʿIchāʾ (العشاء). L’exception du vendredi, où il n’en accomplit qu’après s’être retiré, enseigne la hiérarchie : la surérogatoire cède devant l’assemblée ; le cours y ajoute les dix rakʿa retenues dans le Ṣaḥīḥ (صحيح) d’al-Bukhārī (الْبُخَارِيّ)."
+   },
+   {
+    "cible": "Ils dirent : et comment dérobe-t-on sa prière, ô Messager de Dieu ? Il dit : « Il n’en accomplit point complètement l’inclinaison ni la prosternation. »",
+    "note": "La soustraction de la prière est nommée comme le vol : le cours explique que la défaillance dans l’inclinaison et la prosternation est une trahison (khiyāna الخيانة) du dépôt, et que le Prophète a spécifié ces deux piliers parce que la négligence y tombe le plus souvent. Le tamhīd (تَمْهِيد) du cours l’inscrivait déjà dans le ḥadīth (حَدِيث) qudsī (قُدْسِيّ) de la proximité croissante par les surérogatoires."
+   },
+   {
+    "cible": "le compagnon auteur de la Ṣaḥīfa (الصحيفة) ṣādiqa (الصادق) (feuillet véridique), où il rassembla du Prophète, que la bénédiction et la paix de Dieu soient sur lui, un très grand nombre de ḥadīth (حَدِيث), après avoir demandé la permission au Prophète, que la bénédiction et la paix de Dieu soient sur lui, d’écrire d’après lui ; Abū (أَبُو) Hurayra, que Dieu soit satisfait de lui, en fut pour lui le témoin",
+    "note": "Notice précieuse pour l’histoire du ḥadīth (حَدِيث) écrit : ʿAbd (عبد) Allāh (اللَّه) b. ʿAmr (عمر) b. al-ʿĀṣ (العاص) obtint du Prophète l’autorisation d’écrire, et Abū (أَبُو) Hurayra (هريرة) témoigna du feuillet. Sa mort en Égypte en l’an 63 encadre une longue transmission : la Ṣaḥīfa (الصحيفة) ṣādiqa (الصادق) atteste que la consignation par écrit accompagna l’oral dès la première génération."
+   },
+   {
+    "cible": "Quand l’orant ne peut la prosternation ni l’inclinaison par indigence des membres, alors il prie par geste, en signe de sa tête, sans rien porter à son front",
+    "note": "La règle du geste (īmāʾ أَيُّمَا) hiérarchise les incapacités : le signe de la tête remplace inclinaison et prosternation, sans rien porter au front, et la lexie imprimée akhfaḍ (أَخْفَضَ) demande un geste de prosternation plus bas que celui de l’inclinaison de station. Ibn ʿUmar (عمر) en est la source au n° 466 du Muwaṭṭaʾ (الْمُوَطَّأ), et le cours prolonge par les positions du malade couché, tourné vers la qibla (قبل)."
+   }
+  ]
+ },
+ "pdf-7": {
+  "resume": "Sixième leçon : les règles des deux fêtes, ʿīdayn (عيدين) de al-Fiṭr (الْفِطْرِ) et de al-Aḍḥā (الأضحى). Statut, temps et lieu de la prière de l’ʿĪd (عيد), mœurs du jour, bain, parfum, repas et takbīr (تَكْبِير) du chemin, puis description : sept takbīr en la première rakʿa (رَكْعَةً), cinq en la seconde, sermon à la manière du vendredi, d’après le Muwaṭṭaʾ (الْمُوَطَّأ) et le Charḥ (الشرح) az-Zarqānī (الزَّرْقَانِيّ).",
+  "points": [
+   "Le temps de la prière s’ouvre après le lever du soleil d’environ une demi-heure et s’étend jusqu’à ẓuhr (ظُهْر), l’imām (إِمَام) choisissant l’heure qui réunit le plus de gens.",
+   "Les mœurs du jour forment un programme : bain avant la sortie, parfum et parure au droit des hommes, repas pris en al-Fiṭr (الْفِطْرِ) avant la prière et retardé en al-Aḍḥā (الأضحى) jusqu’au retour du muṣallā (الْمُصَلَّى).",
+   "Le takbīr (تَكْبِير) audible accompagne le chemin vers le lieu de prière, d’après ad-Dāraquṭnī (الدارقطني), et la formule proclame la grandeur de Dieu jusqu’à l’arrivée auprès de l’imām (إِمَام).",
+   "L’exploration garde un fragment du sermon d’ʿUthmān (عثمان) b. ʿAffān (عَفَّان) unissant les deux fêtes en un jour ; le cours demande d’y distinguer le recommandé du détesté par le Charḥ (الشرح) az-Zarqānī (الزَّرْقَانِيّ)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ʿīdayn",
+    "ar": "عيدين",
+    "fr": "les deux fêtes canoniques"
+   },
+   {
+    "translit": "ʿĪd",
+    "ar": "عيد",
+    "fr": "la fête, solennité annuelle"
+   },
+   {
+    "translit": "al-Fiṭr",
+    "ar": "الْفِطْرِ",
+    "fr": "la fête de la rupture du jeûne"
+   },
+   {
+    "translit": "al-Aḍḥā",
+    "ar": "الأضحى",
+    "fr": "la fête du sacrifice"
+   },
+   {
+    "translit": "al-muṣallā",
+    "ar": "الْمُصَلَّى",
+    "fr": "le lieu de prière hors de l’habitat"
+   },
+   {
+    "translit": "muʾakkada",
+    "ar": "مؤكدة",
+    "fr": "la sunna confirmée par l’insistance"
+   },
+   {
+    "translit": "sunna",
+    "ar": "سُنَّة",
+    "fr": "la voie du Prophète"
+   },
+   {
+    "translit": "takbīr",
+    "ar": "تَكْبِير",
+    "fr": "la formule de grandeur de Dieu"
+   },
+   {
+    "translit": "adhān",
+    "ar": "الأذان",
+    "fr": "l’appel à la prière"
+   },
+   {
+    "translit": "iqāma",
+    "ar": "إِقَامَة",
+    "fr": "l’établissement de la prière"
+   },
+   {
+    "translit": "iḥrām",
+    "ar": "إِحْرَام",
+    "fr": "l’entrée en état de prière"
+   },
+   {
+    "translit": "uḍḥiyya",
+    "ar": "الأضحية",
+    "fr": "l’offrande sacrificielle de la fête"
+   }
+  ],
+  "notes": [
+   {
+    "cible": "qu’Ibn ʿUmar disait : « j’ai assisté à al-Aḍḥā et à al-Fiṭr avec Abū (أَبُو) Hurayra (هريرة) : il prononçait à la première rakʿa (رَكْعَةً) sept takbīr (تَكْبِير) avant la récitation, et à la dernière cinq takbīr avant la récitation. »",
+    "note": "Le ḥadīth (حَدِيث) n° 497 unit deux garants : Ibn ʿUmar (عمر) rapporte ce qu’il vit avec Abū (أَبُو) Hurayra (هريرة). Sept takbīr (تَكْبِير) avant la récitation en la première rakʿa (رَكْعَةً), cinq avant la récitation en la seconde : la distribution retenue par l’école, le takbīr d’entrée en état (iḥrām إِحْرَام) compté parmi les sept, et point d’appel (adhān الأذان) ni d’établissement (iqāma إِقَامَة) pour cette prière."
+   },
+   {
+    "cible": "qu’ʿUmar b. al-Khaṭṭāb (الخطاب) interrogea Abū (أَبُو) Wāqid al-Laythī (الليثي) sur ce que le Messager de Dieu, que la bénédiction et la paix de Dieu soient sur lui, récitait le jour de al-Fiṭr et le jour de al-Aḍḥā.",
+    "note": "L’interrogation d’ʿUmar (عمر) b. al-Khaṭṭāb (الخطاب) auprès d’Abū (أَبُو) Wāqid (وَاقِدٍ) al-Laythī (الليثي) conserve la mémoire du matn (مَتْن) : la récitation de la sūrat (سورة) Qāf (قَاف) au jour de al-Fiṭr (الْفِطْرِ), celle de al-Qamar (الْقَمَرُ) au jour de al-Aḍḥā (الأضحى). Compagnon de Badr (البدر) établi à La Mecque, Abū Wāqid transmet de vive voix le contenu même du culte, que l’interrogation du calife fixe pour l’école."
+   },
+   {
+    "cible": "l’un des savants fermes, des grands jurisconsultes, parmi les grands des Suivants ; son père et son aïeul furent compagnons, et il fait accord que ses rapports mursil sont les plus fermes des rapports mursil ; et ʿAlī (عَلِيّ) b. al-Madīnī (المديني) dit : je ne connais point parmi les Suivants plus vaste que lui en science ; il mourut l’an (لَن) quatre-vingt-treize, on dit quatre-vingt-quatorze.",
+    "note": "Le cours érige Saʿīd (سَعِيد) b. al-Musayyab (المسيب) en modèle du Suivant savant : fils et petit-fils de Compagnons, ses rapports mursil, portés sans intermédiaire depuis son père et son aïeul, passent pour les plus fermes ; ʿAlī (عَلِيّ) b. al-Madīnī (المديني), maître de la critique des garants, n’en connaît point de plus vaste en science. Mort vers 93 ou 94, il ouvre les chaînes du fiqh (فِقْه) madanine."
+   },
+   {
+    "cible": "La prière de l’ʿĪd est une sunna (سُنَّة) confirmée (sunna muʾakkada مؤكدة) en al-Fiṭr et en al-Aḍḥā au droit de quiconque sur elle la prière du vendredi est obligatoire ; quant à celui sur qui elle ne l’est point, tels le voyageur et l’enfant, elle est recommandée en son droit ; et la prière de l’ʿĪd de al-Aḍḥā ne se prescrit point aux pèlerins.",
+    "note": "La qualification juridique donne à la prière de l’ʿĪd (عيد) le rang de sunna (سُنَّة) confirmée, muʾakkada (مؤكدة) : celui que le vendredi astreint y est tenu, le voyageur et l’enfant la reçoivent en recommandation, et le pèlerin, au jour de al-Aḍḥā (الأضحى), n’en reçoit point la prescription. La gradation des statuts apprend à l’élève la précision du raisonnement malikite."
+   }
+  ]
+ },
+ "pdf-8": {
+  "resume": "Septième leçon : la prière de la peur, al-khawf (خوف), et les prières des éclipses, al-kasūf (الكسوف) et al-khusūf (الخسوف). Le Muwaṭṭaʾ (الْمُوَطَّأ) porte le mécanisme des deux ṭāʾifa (الطائف) devant l’ennemi et le récit d’ʿĀʾicha (عائشة) sur l’éclipse de soleil ; le cours en déduit les descriptions, le sermon après la prière et la sagesse qui dissipe les croyances de la jāhiliyya (جَاهِلِيَّة).",
+  "points": [
+   "La prière de la peur est une sunna (سُنَّة) prescrite en tout combat régulier, en résidence comme en voyage, d’après la généralité de la parole de Dieu en an-Nisāʾ (النِّسَاء).",
+   "Le récit d’ʿĀʾicha (عائشة) fixe la description : station prolongée, inclinaison longue, seconde inclinaison moindre que la première station, deux inclinaisons par rakʿa (رَكْعَةً), la première sunna (سُنَّة) et la seconde obligation.",
+   "Le sermon après la prière exhorte et effraie, défend la turpitude, ordonne le takbīr (تَكْبِير), l’invocation et l’aumône, et rappelle le jour de la Résurrection, les délices, le châtiment du feu et la recherche d’asile contre le châtiment de la tombe.",
+   "L’exploration d’Abū (أَبُو) Hurayra (هريرة) rapportée par an-Nasāʾī (النسائي) campe le Prophète entre Dhijnan et ʿUsfān (عسفان) et détaille rakʿa (رَكْعَةً) pour rakʿa le partage entre les deux groupes."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "al-khawf",
+    "ar": "خوف",
+    "fr": "la prière de la crainte en temps de danger"
+   },
+   {
+    "translit": "al-kasūf",
+    "ar": "الكسوف",
+    "fr": "le retrait de la lumière du soleil"
+   },
+   {
+    "translit": "al-khusūf",
+    "ar": "الخسوف",
+    "fr": "le retrait de la lumière de la lune"
+   },
+   {
+    "translit": "ṭāʾifa",
+    "ar": "الطائف",
+    "fr": "le groupe, fraction de l’armée en prière"
+   },
+   {
+    "translit": "thunāʾiyya",
+    "ar": "الثَّنَايَا",
+    "fr": "la prière double, telle celle du voyage"
+   },
+   {
+    "translit": "sujūd",
+    "ar": "سُجُود",
+    "fr": "la prosternation"
+   },
+   {
+    "translit": "rakʿa",
+    "ar": "رَكْعَةً",
+    "fr": "l’unité de la prière"
+   },
+   {
+    "translit": "takbīr",
+    "ar": "تَكْبِير",
+    "fr": "la formule de grandeur de Dieu"
+   },
+   {
+    "translit": "farḍ",
+    "ar": "فرض",
+    "fr": "l’obligation légale"
+   },
+   {
+    "translit": "an-Nisāʾ",
+    "ar": "النِّسَاء",
+    "fr": "la sourate fondant la prière de la crainte"
+   },
+   {
+    "translit": "jāhiliyya",
+    "ar": "جَاهِلِيَّة",
+    "fr": "le temps d’ignorance antérieur à l’islam"
+   },
+   {
+    "translit": "ʿĀʾicha",
+    "ar": "عائشة",
+    "fr": "la mère des croyants, transmetteuse du récit"
+   }
+  ],
+  "notes": [
+   {
+    "cible": "que la prière de la peur consiste à ce que l’imām (إِمَام) se dresse, une ṭāʾifa de ses compagnons avec lui, et une ṭāʾifa face à l’ennemi ; l’imām (إِمَام) s’incline en une rakʿa (رَكْعَةً) et se prosterne bi-t-thalāthīna avec eux",
+    "note": "Le ḥadīth (حَدِيث) n° 506 remonte par Yaḥyā (يَحْيَى) b. Saʿīd (سَعِيد) et al-Qāsim (الْقَاسِم) b. Muḥammad (مُحَمَّدٌ) jusqu’au récit de Sahl b. Abī (أَبِي) Ḥathama (حَثْمَةَ) : chaîne madanine classique du Muwaṭṭaʾ (الْمُوَطَّأ). Le corps du cours déplie le mécanisme : l’imām (إِمَام) prie une rakʿa (رَكْعَةً) avec la première ṭāʾifa (الطائف), demeure debout pendant qu’elle achève, puis reçoit la seconde, la garde ayant tenu son rang face à l’ennemi."
+   },
+   {
+    "cible": "« le soleil et la lune sont deux āyāt des āyāt de Dieu : elles ne s’éclipsent ni pour la mort de quelqu’un ni pour sa vie ; quand vous voyez cela, invoquez Dieu, magnifiez-Le et donnez l’aumône »",
+    "note": "Le sermon de l’éclipse répond aux croyances de la jāhiliyya (جَاهِلِيَّة) : le cours explique que certains vénéraient le soleil et la lune, et qu’une éclipse passait pour présager mort ou dommage. Le Prophète rétablit le signe : deux āyāt (الآيات) créées, soumises comme toute créature au changement ; il ordonne l’invocation, la magnification par le takbīr (تَكْبِير) et l’aumône, gestes de crainte pieuse opposés à la superstition."
+   },
+   {
+    "cible": "la Taymiyya la Quraychite, la juriste, parmi les plus abondants des gens en transmission ; ʿUrwa dit : je n’ai point vu personne plus savante en fiqh (فِقْه) et en poésie que ʿĀʾicha ; elle mourut, que Dieu soit satisfait d’elle, l’an 57 ou 58 de l’hégire",
+    "note": "Notice de transmetteuse : ʿĀʾicha (عائشة), fille d’Abū (أَبُو) Bakr aṣ-Ṣiddīq (الصديق), juriste parmi les plus abondantes en transmission ; ʿUrwa (عُرْوَةَ) atteste n’avoir point vu de personne plus savante en fiqh (فِقْه) et en poésie. Sa mort en 57 ou 58 de l’hégire, consignée par le manuel, date une chaîne longue : c’est elle qui porte le récit complet de l’éclipse de soleil."
+   },
+   {
+    "cible": "la prière est recommandée pendant la survenance de ce signe cosmique ; et il est recommandé qu’elle ait lieu dans les maisons plutôt que dans les mosquées, à cause de la peine de sortir vers elles de nuit. Elle est de deux rakʿa comme le reste des prières surérogatoires, les gens la priant individuellement",
+    "note": "La comparaison des deux éclipses structure le jugement : l’éclipse de soleil, al-kasūf (الكسوف), se prie en assemblée à la mosquée, deux rakʿa (رَكْعَةً) comptant chacune deux inclinaisons, la première sunna (سُنَّة) et la seconde obligation ; l’éclipse de lune, al-khusūf (الخسوف), se prie individuellement, de préférence dans les maisons à cause de la peine de la sortie nocturne, récitation à voix haute selon le principe de la prière de nuit, et l’on peut la répéter jusqu’au dégagement de la lune."
+   }
+  ]
+ }
+}
