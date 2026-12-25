@@ -1,0 +1,2037 @@
+{
+ "20297": {
+  "resume": "Présentation du manuel de lectures coraniques de la deuxième année du secondaire traditionnel : la matière est tirée du matn (مَتْن) de la Shāṭibiyya (الشاطبي) et de son commentaire Sirāj (سراج) al-qāriʾ (القارئ) d’Ibn al-Qāṣiḥ (القاصح). La préface pose la nature double de la discipline, transmission reçue et science raisonnée, et annonce la spécificité marocaine de la pratique retenue.",
+  "notes": [
+   {
+    "cible": "Le livre tire sa matière scientifique du matn (مَتْن) de la Shāṭibiyya (الشاطبي), intitulé Ḥirz (حرز) al-amānī (الأماني)",
+    "note": "La source du cours est le poème d’ash-Shāṭibī (الشاطبي), Ḥirz (حرز) al-amānī (الأماني), un « matn » poétique qui condense les lectures sous forme de vers scannés pour la mémorisation. L’école de ce lecteur andalou mort en 590 H. est celle qui sous-tend tout le programme ; l’élève doit savoir que chaque leçon du manuel expose un bāb (باب) de ce poème, et que les gestes techniques, adoucir, substituer, supprimer, sont d’abord ceux de son école avant d’ouvrir sur les transmetteurs voisins."
+   },
+   {
+    "cible": "une science qui repose sur la transmission (riwāya رِوَايَة), la réception orale (talaqqي تلقي) et l’exécution (adāʾ أَدَاء), auxquelles s’ajoutent la science raisonnée (dirāya الدراية)",
+    "note": "La préface définit l’équilibre propre aux lectures coraniques : la riwāya (رِوَايَة) (transmission), la réception orale talaqqī (تلقي) et l’exécution adāʾ (أَدَاء), auxquelles s’ajoutent la science raisonnée dirāya (الدراية), l’examen naẓar (النَّظَر) et la justification taʿlīl (التعليل). Pour l’élève, cela signifie qu’aucune règle du manuel n’est une déduction libre : chaque conduite citée est portée par une chaîne nommée, et le raisonnement vient expliquer la transmission, jamais la remplacer."
+   },
+   {
+    "cible": "tout en signalant expressément ce sur quoi la pratique est établie dans notre pays, le Maroc",
+    "note": "Le manuel s’ancre dans sa propre tradition : sur les questions disputées, il signale expressément la pratique établie au Maroc, où la lecture retenue est celle de Warsh (ورش) via Nāfiʿ (نافع). Ce repère protège l’élève d’une confusion entre le débat savant des écoles et la lecture effective réellement enseignée en classe ; dans chaque chapitre, il faut donc distinguer la conduite marocaine de référence des autres lectures étudiées pour l’érudition."
+   }
+  ],
+  "points": [
+   "Le programme suit le Ḥirz (حرز) al-amānī bāb (باب) par bāb (باب), avec le commentaire Sirāj (سراج) al-qāriʾ comme appoint.",
+   "La discipline unit transmission, réception orale et exécution, puis examen raisonné et justification.",
+   "La spécificité marocaine, lecture de Warsh (ورش), est signalée sur chaque question disputée."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "matn",
+    "fr": "le texte-poème condensé",
+    "ar": "مَتْن"
+   },
+   {
+    "translit": "Shāṭibiyya",
+    "fr": "le poème d’ash-Shāṭibī",
+    "ar": "الشاطبي"
+   },
+   {
+    "translit": "Ḥirz",
+    "fr": "la protection des espérances",
+    "ar": "حرز"
+   },
+   {
+    "translit": "Sirāj",
+    "fr": "la lampe du récitant débutant",
+    "ar": "سراج"
+   },
+   {
+    "translit": "riwāya",
+    "fr": "la transmission",
+    "ar": "رِوَايَة"
+   },
+   {
+    "translit": "talaqqī",
+    "fr": "la réception orale",
+    "ar": "تلقي"
+   },
+   {
+    "translit": "adāʾ",
+    "fr": "l’exécution de la lecture",
+    "ar": "أَدَاء"
+   },
+   {
+    "translit": "dirāya",
+    "fr": "la science raisonnée",
+    "ar": "الدراية"
+   },
+   {
+    "translit": "taʿlīl",
+    "fr": "la justification des règles",
+    "ar": "التعليل"
+   }
+  ],
+  "auteur": "IA-1, tour R889 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2v-282": {
+  "resume": "Première leçon du chapitre des deux hamza en un seul mot chez l’école de Ḥamza (حمزة) : la seconde hamza s’adoucit, l’élision reste exception nominée. Le texte du poème expose le tri des gestes, la substitution égyptienne par alif (أَلِف) pure, les compagnons qui réalisent les deux hamza, puis la hamza de adhhabtum (أَذْهَبْتُمْ) régie par la loi de la jonction.",
+  "notes": [
+   {
+    "cible": "Le bay 184 donne le premier cas nominé : chez les lecteurs égyptiens de la lignée de Warsh (ورش), la seconde hamza devient alif (أَلِف) pure",
+    "note": "Le bay 184 nomme la première divergence interne : la lignée égyptienne de Warsh (ورش) remplace la seconde hamza par un alif (أَلِف) pure, substitution complète, tandis que Bagdad se contente de l’adoucir. La substitution est un geste plus fort que le tashīl (التسهيل) : elle supprime la consonne laryngale pour poser une lettre de prolongation. L’élève retient l’axe géographique, Bagdad adoucit, Égypte substitue, sans généraliser hâtivement à tout le bāb (باب)."
+   },
+   {
+    "cible": "des compagnons de Ḥamza (حمزة) réalisent les deux hamza, et l’école supprime parfois la première pour adoucir la seconde",
+    "note": "Le bay 185 montre que la conduite du maître n’est pas uniforme : une troupe de ses compagnons réalise les deux hamza sur fuṣṣilat (فصلت), et l’école supprime parfois la première pour adoucir la seconde. La transmission des lectures est donc interne à l’école : le même mot peut porter deux conduites attestées. La méthode de la leçon impose de nommer chaque fois le lecteur et la voie avant d’arrêter la lecture retenue."
+   },
+   {
+    "cible": "Le bay 186 traite la hamza de adhhabtum dans al-Aḥqāf (الْأَحْقَافُ) : elle est remplacée par une hamza allogène à la jonction",
+    "note": "Le bay 186 conclut sur la hamza de adhhabtum (أَذْهَبْتُمْ) en al-Aḥqāf (الْأَحْقَافُ) : à la jonction, elle est remplacée par une hamza allogène, car la loi de la jonction prime sur la lettre du mot isolé. C’est la première apparition du principe directeur du chapitre : le contexte gouverne le geste, le mot ne se lit jamais coupé de son voisin. Ce principe reviendra dans tout le livre."
+   }
+  ],
+  "points": [
+   "La seconde hamza d’un même mot s’adoucit chez Ḥamza (حمزة), l’élision reste exception nominée.",
+   "Bagdad adoucit, la lignée égyptienne de Warsh (ورش) substitue un alif (أَلِف) pure.",
+   "La hamza de adhhabtum (أَذْهَبْتُمْ) suit la loi de la jonction en al-Aḥqāf (الْأَحْقَافُ)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "hamza",
+    "fr": "la consonne laryngale",
+    "ar": "هَمْزَة"
+   },
+   {
+    "translit": "tashīl",
+    "fr": "l’adoucissement de la hamza",
+    "ar": "التسهيل"
+   },
+   {
+    "translit": "alif",
+    "fr": "la lettre de prolongation en a",
+    "ar": "أَلِف"
+   },
+   {
+    "translit": "adhhabtum",
+    "fr": "vous êtes partis",
+    "ar": "أَذْهَبْتُمْ"
+   },
+   {
+    "translit": "al-Aḥqāf",
+    "fr": "la sourate 46",
+    "ar": "الْأَحْقَافُ"
+   },
+   {
+    "translit": "fuṣṣilat",
+    "fr": "la sourate 41",
+    "ar": "فصلت"
+   }
+  ],
+  "auteur": "IA-1, tour R889 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2v-283": {
+  "resume": "La leçon poursuit le chapitre par le mot-test āmantum (ءامنتم) et ses substitutions : adoucissement dans « in kāna » chez Ḥamza (حمزة) et Shuʿba (شعب), règle générale du troisième élément remplacé, réalisation chez une troupe, suppression de la première chez Qunbul (قُنْبُلٌ), puis cas de la wāw (وَاو) chez ce dernier avec Ḥafṣ (حفص) qui généralise.",
+  "notes": [
+   {
+    "cible": "Ḥamza (حمزة) adoucit également dans la forme «  in kāna (كان)  » et dans ansām ; Shuʿba (شعب) fait de même",
+    "note": "Le bay 187 étend l’adoucissement à deux sites précis : la forme « in kāna (كان) » et le mot cité du même verset. Shuʿba (شعب), transmetteur de Nāfiʿ (نافع), suit le même geste, et le Damascène s’y accorde. L’élève note la convergence des écoles sur un site nommé : le chapitre se garde par dictionnaire, mais certains cas font l’objet d’un accord qui dépasse l’école du maître."
+   },
+   {
+    "cible": "Le bay 189 fixe la règle générale du mot āmantum (ءامنتم) : dans ṭā-hā (طه), al-Aʿrāf (الأعراف) et ash-Shuʿarāʾ (الشعراء), le troisième élément (la seconde hamza هَمْزَة) est remplacé",
+    "note": "Le bay 189 fixe la règle mère du mot āmantum (ءامنتم) : dans ṭā-hā (طه), al-Aʿrāf (الأعراف) et ash-Shuʿarāʾ (الشعراء), le troisième élément, la seconde hamza, est remplacé pour tous. L’aiguillage se fait par sourate : chaque site coranique a sa conduite propre. Ce découpage par verset montre que la mémoire de la lecture se construit sur le texte coranique lui-même, site par site, et non sur une formule abstraite."
+   },
+   {
+    "cible": "Le bay 191 : Ḥafṣ (حفص) généralise à tous ces sites ; Qunbul y remplace par la wāw (وَاو) dans al-Aʿrāf et la joint au mot al-mulk (ملك)",
+    "note": "Le bay 191 oppose les deux transmetteurs de Médine : Ḥafṣ (حفص) généralise la substitution à tous les sites du mot, tandis que Qunbul (قُنْبُلٌ) remplace par la wāw (وَاو) en al-Aʿrāf (الأعراف) et joint le mot suivant. La leçon enseigne ainsi la hiérarchie entre le maître et ses transmetteurs : le maître pose le cadre, ses rapporteurs portent des variantes bordées que l’élève doit savoir nommer avant de choisir la conduite de sa tradition."
+   }
+  ],
+  "points": [
+   "Ḥamza (حمزة) et Shuʿba (شعب) adoucissent dans « in kāna (كان) » et le mot cité du bay 187.",
+   "āmantum (ءامنتم) : le troisième élément est remplacé en ṭā-hā (طه), al-Aʿrāf (الأعراف) et ash-Shuʿarāʾ (الشعراء).",
+   "Qunbul (قُنْبُلٌ) supprime la première en ṭā-hā (طه) et remplace par la wāw (وَاو) en al-Aʿrāf (الأعراف)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "āmantum",
+    "fr": "vous avez cru",
+    "ar": "ءامنتم"
+   },
+   {
+    "translit": "ṭā-hā",
+    "fr": "la sourate 20",
+    "ar": "طه"
+   },
+   {
+    "translit": "al-Aʿrāf",
+    "fr": "la sourate 7",
+    "ar": "الأعراف"
+   },
+   {
+    "translit": "ash-Shuʿarāʾ",
+    "fr": "la sourate 26",
+    "ar": "الشعراء"
+   },
+   {
+    "translit": "Shuʿba",
+    "fr": "transmetteur de Nāfiʿ",
+    "ar": "شعب"
+   },
+   {
+    "translit": "Qunbul",
+    "fr": "transmetteur de Nāfiʿ",
+    "ar": "قُنْبُلٌ"
+   },
+   {
+    "translit": "wāw",
+    "fr": "la lettre de prolongation en ou",
+    "ar": "وَاو"
+   }
+  ],
+  "auteur": "IA-1, tour R889 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2v-284": {
+  "resume": "Troisième volet du chapitre : la hamza de liaison tombée entre un lām (لَام) quiescent et la hamza d’interrogation reçoit une prolongation obligatoire pour tous. Le texte pose ensuite les trois modèles mémoriels du bay 195, borne les sites sans prolongation, et rapporte la divergence avant la kasra, fermeture du dossier par le dictionnaire des cas.",
+  "notes": [
+   {
+    "cible": "Quand une hamza de liaison tombe entre un lām quiescent et la hamza d’interrogation, on allonge, la hamza est remplacée par sa voyelle de support",
+    "note": "Le bay 192 pose le cas structural du leçon : entre un lām (لَام) quiescent et une hamza d’interrogation, la hamza de liaison est remplacée par sa voyelle de support et la prolongation devient obligatoire pour tous. La lettre quiescente reçoit la voyelle, la laryngale disparaît : c’est le geste d’allègement le plus complet du chapitre, appliqué ici sans restriction posée par le poème."
+   },
+   {
+    "cible": "Le bay 195 donne le trépied mémoriel du chapitre : a-andhartahum, am lam (لَمْ يُقْرَبْهَا), aʾinnā (أَنَا), trois modèles d’une même loi",
+    "note": "Le bay 195 fournit le trépied mémoriel : trois modèles d’une même loi, la formule interrogative longue, la séquence avec lām (لَام) quiescent, et le mot du verset cité. La méthode du poème est ici manifeste : la règle technique s’incarne dans des exemples scannés que l’élève retient par cœur, puis projette sur les autres occurrences du Coran au fil de la révision."
+   },
+   {
+    "cible": "Le bay 196 : la prolongation avant l’ouverture et la kasra fait preuve ; avant la kasra, la divergence est rapportée",
+    "note": "Le bay 196 borde la portée de la prolongation : elle fait preuve avant l’ouverture et avant la kasra, mais cette dernière admet une divergence rapportée. La leçon habitue l’élève à la gradation des assurances : règle unanime, conduite d’école, transmission bordée. Le même schéma des trois niveaux de preuve traversera tous les chapitres de l’année."
+   }
+  ],
+  "points": [
+   "Lām (لَام) quiescent et hamza d’interrogation : prolongation obligatoire pour tous.",
+   "Trois modèles mémoriels posés par le bay 195 du poème.",
+   "Pas de prolongation entre deux hamza ni au site de trois hamza ; avant la kasra, divergence rapportée."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "lām",
+    "fr": "la lettre l",
+    "ar": "لَام"
+   },
+   {
+    "translit": "ālāna",
+    "fr": "le mot du site coranique cité",
+    "ar": "الن"
+   },
+   {
+    "translit": "aʾinnā",
+    "fr": "le modèle interrogatif du bay 195",
+    "ar": "أَنَا"
+   },
+   {
+    "translit": "fatḥa",
+    "fr": "la voyelle ouverte",
+    "ar": "الفتح"
+   },
+   {
+    "translit": "Ḥamza",
+    "fr": "le lecteur koufien",
+    "ar": "حمزة"
+   }
+  ],
+  "auteur": "IA-1, tour R889 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2v-285": {
+  "resume": "Clôture du chapitre des deux hamza en un seul mot : sept sites unanimes dans Maryam, les recueils d’al-Aʿrāf (الأعراف) et d’ash-Shuʿarāʾ (الشعراء), la prolongation unanimement transmise avant le ḍamm (الضم), et la loi de Hishām (هشام) qui suit Ḥafṣ (حفص) en Āl (آل) ʿImrān (عمران) puis Qālūn (قالون) pour le reste du dossier.",
+  "notes": [
+   {
+    "cible": "Sept endroits sont sans partage dans Maryam, plus les deux recueils d’al-Aʿrāf (الأعراف) et d’ash-Shuʿarāʾ (الشعراء)",
+    "note": "Le bay 197 ouvre le verdict de clôture : sept sites sans partage dans la sourate de Maryam, plus les recueils d’al-Aʿrāf (الأعراف) et d’ash-Shuʿarāʾ (الشعراء). L’unanimité se construit site par site, mot par mot : aʾinnaka (إنك) et son voisin portent la même conduite au-dessus de la lettre ṣād (الصاد). L’élève comprend que le dictionnaire du poème est un inventaire contradictoire, où l’accord se constate plus qu’il ne se décrète."
+   },
+   {
+    "cible": "La prolongation avant le ḍamm (الضم) a été acceptée à l’unanimité, Labbay, compagnon de Ḥamza (حمزة), l’a transmise dans les deux rangs",
+    "note": "La prolongation avant le ḍamm (الضم) est acceptée à l’unanimité et Labbay, compagnon de Ḥamza (حمزة), la transmet dans les deux rangs de rapporteurs. La mention d’un compagnon nommé ancre la règle dans la chaîne : la prolongation n’est pas une licence moderne mais une conduite ancienne, soutenue par les deux lignées de transmission de l’école koufienne du lecteur."
+   },
+   {
+    "cible": "Dans Āl (آل) ʿImrān (عمران), la loi se lit (لِي تُحْصَى) chez Hishām (هشام) comme chez Ḥafṣ (حفص), et dans le reste comme chez Qālūn (قالون)",
+    "note": "Le bay 201 règle la conduite de Hishām (هشام), second transmetteur de Médine : en Āl (آل) ʿImrān (عمران), il lit comme Ḥafṣ (حفص), et pour le reste du dossier comme Qālūn (قالون). La répartition par verset des conduites entre transmetteurs achève de démontrer la leçon du chapitre : la règle générale se plie au détail des transmissions, et la mémoire se garde par sourate et par nom."
+   }
+  ],
+  "points": [
+   "Sept sites unanimes dans Maryam, plus al-Aʿrāf (الأعراف) et ash-Shuʿarāʾ (الشعراء).",
+   "La prolongation avant le ḍamm (الضم) est transmise à l’unanimité par les deux rangs.",
+   "Hishām (هشام) suit Ḥafṣ (حفص) en Āl (آل) ʿImrān (عمران), puis Qālūn (قالون) pour le reste."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "aʾinnaka",
+    "fr": "le site interrogatif du bay 197",
+    "ar": "إنك"
+   },
+   {
+    "translit": "ṣād",
+    "fr": "la lettre s sourde",
+    "ar": "الصاد"
+   },
+   {
+    "translit": "ḍamm",
+    "fr": "la voyelle fermée en ou",
+    "ar": "الضم"
+   },
+   {
+    "translit": "Ḥafṣ",
+    "fr": "transmetteur de Médine",
+    "ar": "حفص"
+   },
+   {
+    "translit": "Qālūn",
+    "fr": "transmetteur de Médine",
+    "ar": "قالون"
+   },
+   {
+    "translit": "Hishām",
+    "fr": "second transmetteur de Médine",
+    "ar": "هشام"
+   }
+  ],
+  "auteur": "IA-1, tour R889 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2v-286": {
+  "resume": "Le chapitre passe aux deux hamza en deux mots : quand elles s’accordent, le groupe des lecteurs supprime la première. Qālūn (قالون) et al-Bazzī (الْبَزِّي) adoucissent hors de l’ouverture, Warsh (ورش) et Qunbul (قُنْبُلٌ) lisent la hamza restante comme une prolongation, et certains adoucissent aux cas nommés avec un yāʾ (يَا) léger de kasra.",
+  "notes": [
+   {
+    "cible": "Lorsque les deux hamza de même nature appartiennent à deux mots, le groupe des lecteurs supprime la première, comme dans jaʾa (جاء) amrunā (أمرنا)",
+    "note": "Le bay 202 pose la loi d’ensemble : deux hamza de même nature réparties sur deux mots, la première est supprimée par le groupe des lecteurs, comme dans les exemples cités du poème. En deux mots, la première hamza est plus faible : la chaîne des lecteurs la rabat. L’élève compare ce geste à l’élision nominée d’un seul mot, où la suppression reste exception."
+   },
+   {
+    "cible": "Qālūn (قالون) et al-Bazzī (الْبَزِّي) s’accordent dans la forme ouverte et adoucissent ailleurs",
+    "note": "Le bay 204 introduit la conduite des transmetteurs médinois : Qālūn (قالون) et al-Bazzī (الْبَزِّي) s’accordent dans la forme ouverte et adoucissent ailleurs, avec la substitution puis la fusion dans le cas nommé du poème. La divergence n’oppose pas écoles mais transmetteurs d’une même école ; le poème la borde cas par cas, et l’élève retient le triplet geste, voyelle, transmetteur."
+   },
+   {
+    "cible": "Chez Warsh, aux cas hāʾulāʾi (حالا) in et al-bighāʾi (بغى) in, certains adoucissent avec un yāʾ léger de kasra",
+    "note": "Le bay 207 nomme deux cas où certains adoucissent avec un yāʾ (يَا) léger de kasra chez Warsh (ورش). La voyelle qui appelle la lettre de substitution commande sa qualité : le détail phonétique se loge dans la scansion du vers. L’élève observe encore une fois que les exceptions sont nommées mot à mot, jamais laissées à l’analogie."
+   }
+  ],
+  "points": [
+   "Deux hamza de même nature en deux mots : la première est supprimée chez tous.",
+   "Qālūn (قالون) et al-Bazzī (الْبَزِّي) s’accordent à l’ouverture et adoucissent ailleurs.",
+   "Warsh (ورش) et Qunbul (قُنْبُلٌ) lisent la hamza restante comme une prolongation."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "amrunā",
+    "fr": "notre ordre",
+    "ar": "أمرنا"
+   },
+   {
+    "translit": "as-samāʾi",
+    "fr": "du ciel",
+    "ar": "السماء"
+   },
+   {
+    "translit": "awliyāʾa",
+    "fr": "des protecteurs",
+    "ar": "الأولياء"
+   },
+   {
+    "translit": "al-Bazzī",
+    "fr": "transmetteur de Médine",
+    "ar": "الْبَزِّي"
+   },
+   {
+    "translit": "al-bighāʾi",
+    "fr": "le cas nommé du bay 207",
+    "ar": "بغى"
+   },
+   {
+    "translit": "hāʾulāʾi",
+    "fr": "ces-ci, mot du bay 207",
+    "ar": "هَؤُلَاءِ"
+   }
+  ],
+  "auteur": "IA-1, tour R889 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2v-287": {
+  "resume": "Fin du chapitre des deux hamza en deux mots quand leurs natures diffèrent : l’école de Ḥamza (حمزة) adoucit la seconde vers le yāʾ (يَا) ou vers la wāw (وَاو) selon la voyelle. Le bay 213 pose enfin la gradation du bāb (باب) entier, l’ibdāl (الإبدال) substitution pure, le tashīl (التسهيل) réduction en demi-force.",
+  "notes": [
+   {
+    "cible": "Lorsque les deux hamza diffèrent de nature, des voyelles différentes, l’école de Ḥamza (حمزة) adoucit la seconde : tafīʾu (تفي) ilā (إلى), jāʾa (جاء) ummatun",
+    "note": "Le bay 209 règle le cas des natures différentes : l’école de Ḥamza (حمزة) adoucit la seconde hamza, et les exemples du poème déroulent les modèles. La règle d’ensemble reste le dictionnaire : chaque groupe nommé porte ses exemples scannés, et l’élève projette ensuite la loi sur les autres sites du Coran rencontrés dans la révision annuelle."
+   },
+   {
+    "cible": "Deux types d’adoucissement : vers le yāʾ (يَا) ou vers la wāw (وَاو) selon la voyelle appelée, le yāʾ étant ici la forme la plus conforme (al-aqyas الآقِي)",
+    "note": "Le bay 210 distingue les deux directions de l’adoucissement : vers le yāʾ (يَا) ou vers la wāw (وَاو) selon la voyelle appelée, la première étant la plus conforme, comme le nomme le poème. La terminologie technique du chapitre s’apprend avec ses exemples ; la wāw (وَاو) remplacée chez la plupart des lecteurs ouvre la discussion des conduites par groupe nommé."
+   },
+   {
+    "cible": "Verdict du bay 213 : l’ibdāl (الإبدال) est une substitution pure, la hamza devient une lettre de prolongation ; le tashīl (التسهيل) est l’adoucissement qui laisse la hamza exister en demi-force",
+    "note": "Le bay 213 pose le verdict qui clôt le chapitre : l’ibdāl (الإبدال) abolit la hamza en la remplaçant par une lettre de prolongation, le tashīl (التسهيل) la réduit sans la supprimer, entre la laryngale et la lettre dont elle est issue. Cette gradation des gestes est la clef de lecture du bāb (باب) entier : l’élève la retiendra avant les listes de mots."
+   }
+  ],
+  "points": [
+   "Deux hamza de natures différentes en deux mots : la seconde s’adoucit chez Ḥamza (حمزة).",
+   "Deux directions : vers le yāʾ (يَا) ou vers la wāw (وَاو) selon la voyelle appelée.",
+   "Ibdāl (الإبدال) substitution pure, tashīl (التسهيل) réduction en demi-force : la gradation qui clôt le bāb (باب)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "tafīʾu",
+    "fr": "le modèle du bay 209",
+    "ar": "تفي"
+   },
+   {
+    "translit": "ilā",
+    "fr": "vers, la particule",
+    "ar": "إلى"
+   },
+   {
+    "translit": "nashāʾu",
+    "fr": "le modèle du bay 209",
+    "ar": "نشأ"
+   },
+   {
+    "translit": "aṣabnā",
+    "fr": "nous avons atteint",
+    "ar": "أَصَبْنَا"
+   },
+   {
+    "translit": "al-aqyas",
+    "fr": "la forme la plus conforme",
+    "ar": "الآقِي"
+   },
+   {
+    "translit": "ibdāl",
+    "fr": "la substitution pure",
+    "ar": "الإبدال"
+   },
+   {
+    "translit": "tashīl",
+    "fr": "l’adoucissement en demi-force",
+    "ar": "التسهيل"
+   }
+  ],
+  "auteur": "IA-1, tour R889 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2v-288": {
+  "resume": "Ouverture du chapitre du hamza (هَمْزَة) unique : chez Warsh (ورش), la hamza fāʾ (فِى) du verbe quiescente est substituée par une lettre de prolongation selon sa voyelle, avec le groupe nommé du poème qui garde la hamza. Le texte pose ensuite le dictionnaire des dix-sept mots nommés et les conduites propres à chacun chez les lecteurs.",
+  "notes": [
+   {
+    "cible": "quand la hamza est la fāʾ (فِى) du verbe quiescente, Warsh (ورش) la substitue par une lettre de prolongation selon sa voyelle, wāw (وَاو) après ḍamma (الضم), yāʾ (يَا) après kasra",
+    "note": "Le bay 214 pose la doctrine-mère du chapitre : chez Warsh (ورش), la hamza fāʾ (فِى) du verbe quiescente est remplacée par une lettre de prolongation accordée à sa voyelle, wāw (وَاو) après ḍamma (الضم), yāʾ (يَا) après kasra. Le corps du verbe s’allège sans changer le sens ; l’élève associe chaque voyelle à sa lettre de prolongation, la règle phonétique précédant le dictionnaire des cas."
+   },
+   {
+    "cible": "Chez as-Sūsī (السوسي), toute hamza quiescente pure est remplacée par la prolongation, sauf au jussif",
+    "note": "Le bay 216 cite as-Sūsī (السوسي), transmetteur andalou : chez lui, toute hamza quiescente pure devient lettre de prolongation, sauf au jussif. La conduite montre l’extension possible du geste de substitution au-delà de la fāʾ (فِى) du verbe, toujours bordée par un temps verbal précis. La liste des transmetteurs s’enrichit au fil du poème, chaque nom portant sa conduite propre."
+   },
+   {
+    "cible": "Les bays 217-218 closent le dictionnaire des mots à lire : dix-sept noms et verbes nommés (tasūʾu تُسَوِّ, nashaʾa نشأ, yashāʾ يشاء, ḥayāʾ الحياء, anbiʾhum انْبهم, nabbiʾ النبأ, arjiʾ إرجاء...)",
+    "note": "Les bays 217-218 closent le dictionnaire du chapitre : dix-sept noms et verbes nommés, chacun avec sa conduite propre, du verbe de tristesse aux formes du verbe donner la nouvelle. L’élève retient d’abord la loi de la fāʾ (فِى) quiescente, puis range ce dictionnaire mot par mot ; la révision le relira avant chaque évaluation de l’année."
+   }
+  ],
+  "points": [
+   "Warsh (ورش) substitue la hamza fāʾ (فِى) quiescente selon sa voyelle, wāw (وَاو) après ḍamma (الضم), yāʾ (يَا) après kasra.",
+   "L’exception du poème garde la hamza au groupe nommé ; as-Sūsī (السوسي) substitue toute quiescente pure hors jussif.",
+   "Dix-sept mots nommés closent le dictionnaire du chapitre."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "fāʾ",
+    "fr": "la lettre f, ici la racine du verbe",
+    "ar": "فِى"
+   },
+   {
+    "translit": "muʾajjala",
+    "fr": "ajourné, exemple de la substitution par la wāw",
+    "ar": "مؤجل"
+   },
+   {
+    "translit": "as-Sūsī",
+    "fr": "transmetteur andalou",
+    "ar": "السوسي"
+   },
+   {
+    "translit": "tasūʾu",
+    "fr": "le premier cas du dictionnaire",
+    "ar": "تُسَوِّ"
+   },
+   {
+    "translit": "nashaʾa",
+    "fr": "il est apparu",
+    "ar": "نشأ"
+   },
+   {
+    "translit": "yashāʾ",
+    "fr": "il veut",
+    "ar": "يشاء"
+   },
+   {
+    "translit": "ḥayāʾ",
+    "fr": "la pudeur",
+    "ar": "الحياء"
+   },
+   {
+    "translit": "anbiʾhum",
+    "fr": "informez-les",
+    "ar": "انْبهم"
+   },
+   {
+    "translit": "nabbiʾ",
+    "fr": "informe",
+    "ar": "النبأ"
+   }
+  ],
+  "auteur": "IA-1, tour R889 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2v-289": {
+  "resume": "Clôture du hamza (هَمْزَة) unique par son dictionnaire de cas nominés : la lecture allégée du mot du sceau choisie par toute l’école, la hamza gardée en bāriʾakum (بارئْكم), les substitutions de Warsh (ورش) dans les mots nommés, puis la seconde substitution valable chez tous quand une ʿazm (عزم) quiescente précède, comme dans le nom du premier homme.",
+  "notes": [
+   {
+    "cible": "bāriʾakum (بارئْكم) garde sa hamza à la quiescence ; Ibn (ابن) Ġalbūn (غَلْبُونٍ) la substitue par un yāʾ (يَا)",
+    "note": "Le bay 221 départage les conduites sur le verbe du Seigneur créateur : la hamza reste gardée à la quiescence chez la plupart, tandis qu’Ibn (ابن) Ġalbūn (غَلْبُونٍ) la substitue par un yāʾ (يَا). Le nom du transmetteur cordouan entre dans la mémoire du chapitre ; la divergence est rapportée et bordée, non tranchée par analogie."
+   },
+   {
+    "cible": "dans adh-dhiʾb (الذئب), Warsh et al-Kisāʾī (الكِسَائِيّ) la substituent, la voyelle du mot règle la lettre de substitution",
+    "note": "Le bay 223 étudie le nom du loup : Warsh (ورش) et al-Kisāʾī (الكِسَائِيّ) substituent la hamza, la voyelle interne du mot réglant la lettre choisie. La règle phonétique de la voyelle continue de gouverner le geste, même dans le dictionnaire nominal ; le mot se retient avec sa conduite et celle de ses lecteurs."
+   },
+   {
+    "cible": "Le bay 225 pose une seconde substitution valable chez tous : quand une ʿazm (عزم) quiescente précède, comme ādam (آدم)",
+    "note": "Le bay 225 établit une seconde substitution valable chez tous : quand une ʿazm (عزم) quiescente précède la hamza, comme dans le nom du premier homme. La règle s’étend ici sans partage, signe que le poème distingue les conduites d’école des lois communes. L’élève classe les gestes du dictionnaire en trois niveaux, unanime, école, transmission nommée."
+   }
+  ],
+  "points": [
+   "La lecture allégée du mot du sceau est choisie par toute l’école.",
+   "bāriʾakum (بارئْكم) garde la hamza ; Ibn (ابن) Ġalbūn (غَلْبُونٍ) la substitue par un yāʾ (يَا).",
+   "Warsh (ورش) substitue dans adh-dhiʾb (الذئب) et les mots nommés ; réalise dans biʾr (البر) et biʾsa (بَأْسَ).",
+   "ʿazm (عزم) quiescente devant la hamza : substitution valable chez tous, modèle ādam (آدم)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "awṣadat",
+    "fr": "le mot du sceau",
+    "ar": "أَوْصَدَتْ"
+   },
+   {
+    "translit": "adāʾ",
+    "fr": "l’exécution de la lecture",
+    "ar": "أَدَاء"
+   },
+   {
+    "translit": "bāriʾakum",
+    "fr": "votre Créateur",
+    "ar": "بارئْكم"
+   },
+   {
+    "translit": "Ġalbūn",
+    "fr": "transmetteur cordouan de Warsh",
+    "ar": "غَلْبُونٍ"
+   },
+   {
+    "translit": "biʾr",
+    "fr": "le puits",
+    "ar": "البر"
+   },
+   {
+    "translit": "biʾsa",
+    "fr": "le malheur",
+    "ar": "بَأْسَ"
+   },
+   {
+    "translit": "adh-dhiʾb",
+    "fr": "le loup",
+    "ar": "الذئب"
+   },
+   {
+    "translit": "luʾluʾ",
+    "fr": "la perle",
+    "ar": "لُؤْلُؤٍ"
+   },
+   {
+    "translit": "yaʾtikum",
+    "fr": "vient à vous",
+    "ar": "يُؤْتِكُمْ"
+   },
+   {
+    "translit": "an-nasīʾ",
+    "fr": "le mot du mois intercalé",
+    "ar": "نَسِيَا"
+   },
+   {
+    "translit": "ādam",
+    "fr": "Adam, modèle du bay 225",
+    "ar": "آدم"
+   }
+  ],
+  "auteur": "IA-1, tour R889 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2v-290": {
+  "resume": "Le chapitre du naql (النقل) : chez Warsh (ورش), toute quiescente originale qui précède une hamza reçoit sa voyelle, et la hamza disparaît avec adoucissement. Le texte borde le transfert par ses exceptions, le mot du site médinois, les conduites de Qālūn (قالون) et d’al-Baṣrī (البصري), puis statue sur la hamza de liaison et sur la conduite la plus correcte à retenir.",
+  "notes": [
+   {
+    "cible": "Chez Warsh (ورش), toute quiescente originale qui précède une hamza reçoit la voyelle de la hamza, et la hamza est supprimée avec adoucissement, c’est le naql",
+    "note": "Le bay 226 pose la loi du naql (النقل) : la voyelle voyage de la hamza à la quiescente précédente, la laryngale disparaît avec adoucissement, et le mot gagne en légèreté. Le geste ne vaut que pour une quiescente originale ; l’élève distingue d’emblée l’original de l’arabe écrit de la quiescente accidentelle introduite par le geste lui-même."
+   },
+   {
+    "cible": "Le mot ālāna (الن) se lit (لِي تُحْصَى) au naql selon Nāfiʿ (نافع) dans al-Anbiyāʾ (الأنبياء)",
+    "note": "Le poème nomme son premier exemple : le mot du site médinois se lit au naql (النقل) selon Nāfiʿ (نافع) dans al-Anbiyāʾ (الأنبياء). La doctrine des bordures suit : chez Ḥamza (حمزة), deux conduites à l’arrêt, et Khalaf (خلف) rapporte le silence à la jonction. Les exceptions se posent mot par mot, jamais par analogie étendue."
+   },
+   {
+    "cible": "Le naql est un rejet chez Nāfiʿ et son scribe ; l’assourdissement selon Warsh est plus correct à accepter",
+    "note": "Le poème statue en fin de chapitre : le naql (النقل) est un rejet chez Nāfiʿ (نافع) et son scribe, et l’assourdissement selon Warsh (ورش) est plus correct à accepter. La leçon enseigne ainsi la hiérarchie des preuves : la conduite du maître l’emporte sur celle de ses rapporteurs pour l’école qui porte son nom, et le manuel la signale à l’élève comme conduite de référence."
+   }
+  ],
+  "points": [
+   "Warsh (ورش) : la quiescente originale prend la voyelle de la hamza, la laryngale disparaît, c’est le naql (النقل).",
+   "Le mot du site médinois se lit au naql (النقل) selon Nāfiʿ (نافع) dans al-Anbiyāʾ (الأنبياء).",
+   "La hamza de liaison s’emploie dans tout le naql (النقل), sauf appui sur la voyelle accidentelle."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "naql",
+    "fr": "le transfert de la voyelle",
+    "ar": "النقل"
+   },
+   {
+    "translit": "ālāna",
+    "fr": "le mot du site médinois",
+    "ar": "الن"
+   },
+   {
+    "translit": "Nāfiʿ",
+    "fr": "le lecteur médinois",
+    "ar": "نافع"
+   },
+   {
+    "translit": "al-Anbiyāʾ",
+    "fr": "la sourate 21",
+    "ar": "الأنبياء"
+   },
+   {
+    "translit": "Khalaf",
+    "fr": "le dixième lecteur",
+    "ar": "خلف"
+   },
+   {
+    "translit": "al-Baṣrī",
+    "fr": "transmetteur de Warsh@@Warsh@@",
+    "ar": "البصري"
+   },
+   {
+    "translit": "ʿāʾd",
+    "fr": "le mot du bay cité",
+    "ar": "عائد"
+   },
+   {
+    "translit": "al-ūlā",
+    "fr": "la première",
+    "ar": "الأولى"
+   }
+  ],
+  "auteur": "IA-1, tour R889 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2v-291": {
+  "resume": "Premier volet de l’arrêt de Ḥamza (حمزة) et Hišām (هشام) sur le hamza (هَمْزَة) : à l’arrêt, la laryngale médiale ou finale s’adoucit. Le texte trie les gestes disponibles, substitution par lettre de prolongation ou transfert de la voyelle avec suppression totale, puis borde l’exception de l’alif (أَلِف) précédent chez le maître koufien.",
+  "notes": [
+   {
+    "cible": "Chez Ḥamza à l’arrêt, la hamza est adoucie (tashīl التسهيل) qu’elle soit médiale ou finale",
+    "note": "Le bay 235 pose la signature de l’école à l’arrêt : la hamza (هَمْزَة) est adoucie qu’elle soit médiale ou finale. L’arrêt est un site de réglage : la laryngale perd le droit d’être pleine quand le lecteur se tait. L’élève relie cette loi à celle de la jonction étudiée aux chapitres précédents pour mesurer ce que le silence change au mot."
+   },
+   {
+    "cible": "substitution par une lettre de prolongation quiescente (alif أَلِف, wāw وَاو, yāʾ يَا) selon la voyelle précédente ; ou transfert de la voyelle à la lettre précédente avec suppression totale de la hamza",
+    "note": "Le bay 236 trie les gestes disponibles : substitution par une lettre de prolongation quiescente, alif (أَلِف), wāw (وَاو) ou yāʾ (يَا) selon la voyelle précédente, ou transfert de la voyelle à la lettre précédente avec suppression totale, jusqu’à ce que le mot revienne au plus léger. La gradation des gestes, adoucir, substituer, supprimer, est ici explicite."
+   },
+   {
+    "cible": "Le bay 238 borde une exception : quand la hamza suit un alif, Ḥamza l’adoucit quelle que soit sa position médiale",
+    "note": "Le bay 238 borde l’exception : quand la hamza suit un alif (أَلِف), Ḥamza (حمزة) l’adoucit quelle que soit sa position médiale. L’exception se retient par la lettre qui précède, non par la position dans le mot ; le poème l’incarne dans ses exemples scannés, et la révision l’associera au dictionnaire des cas nommés des leçons suivantes."
+   }
+  ],
+  "points": [
+   "Ḥamza (حمزة) à l’arrêt : la hamza (هَمْزَة) médiale ou finale s’adoucit.",
+   "Deux gestes : substitution par lettre de prolongation, ou transfert de la voyelle avec suppression.",
+   "Exception bordée : après un alif (أَلِف), Ḥamza (حمزة) adoucit quelle que soit la position."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "tashīl",
+    "fr": "l’adoucissement à l’arrêt",
+    "ar": "التسهيل"
+   },
+   {
+    "translit": "alif",
+    "fr": "la lettre de prolongation en a",
+    "ar": "أَلِف"
+   },
+   {
+    "translit": "wāw",
+    "fr": "la lettre de prolongation en ou",
+    "ar": "وَاو"
+   },
+   {
+    "translit": "yāʾ",
+    "fr": "la lettre de prolongation en i",
+    "ar": "يَا"
+   },
+   {
+    "translit": "Ḥamza",
+    "fr": "le lecteur koufien",
+    "ar": "حمزة"
+   },
+   {
+    "translit": "Hišām",
+    "fr": "le second transmetteur de Médine",
+    "ar": "هشام"
+   }
+  ],
+  "auteur": "IA-1, tour R889 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2v-292": {
+  "resume": "Second volet de l’arrêt : la hamza finale se substitue avec choix entre abrègement et prolongation longue, les lettres ajoutées fusionnent jusqu’à complète distinction, et la conduite médiane est posée. Hishām (هشام) adoucit la hamza (هَمْزَة) finale, et le cas nommé du poème se lit en réalisation ou en fusion selon les voies.",
+  "notes": [
+   {
+    "cible": "La hamza finale se substitue, avec choix entre l’abréviation et la prolongation la plus longue selon la règle",
+    "note": "Le bay 239 ouvre sur la hamza finale : la substitution s’accompagne d’un choix entre l’abréviation et la prolongation la plus longue, selon la règle du mot. L’arrêt ne supprime pas la mesure : l’élève apprend que la fin du mot reste régulée, et que la lettre substituée porte la longueur prescrite par la conduite du lecteur."
+   },
+   {
+    "cible": "La wāw (وَاو) et le yāʾ (يَا) substitués fusionnent quand elles sont ajoutées, jusqu’à complète distinction",
+    "note": "Le bay 240 règle les lettres substituées ajoutées : la wāw (وَاو) et le yāʾ (يَا) fusionnent jusqu’à complète distinction. Après kasra ou ḍamma (الضم) la hamza s’entend, et à son ouverture elle se convertit en yāʾ (يَا) ou wāw (وَاو), geste retourné selon la voyelle qui commande. Le poème garde le reste du cas en conduite médiane."
+   },
+   {
+    "cible": "Dans le reste du cas, la conduite est médiane ; Hishām adoucit la hamza finale",
+    "note": "La signature de Hishām (هشام) est posée : adoucir la hamza (هَمْزَة) finale. Le cas nommé du poème se lit en réalisation ou en fusion selon les voies, certains convertissant en yāʾ (يَا) par la kasra de la lettre finale. L’élève retient l’alignement des gestes de l’arrêt, substituer, fusionner, entendre, convertir, chacun avec sa voyelle directrice."
+   }
+  ],
+  "points": [
+   "Hamza finale : substitution avec choix entre abrègement et prolongation longue.",
+   "La wāw (وَاو) et le yāʾ (يَا) ajoutées fusionnent jusqu’à complète distinction.",
+   "Hishām (هشام) adoucit la hamza (هَمْزَة) finale, sa signature à l’arrêt."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "Hishām",
+    "fr": "second transmetteur de Médine",
+    "ar": "هشام"
+   },
+   {
+    "translit": "wajhaha",
+    "fr": "le cas du poème à deux lectures",
+    "ar": "وِجْهَهْ"
+   },
+   {
+    "translit": "anbiʾhum",
+    "fr": "informez-les",
+    "ar": "انْبهم"
+   },
+   {
+    "translit": "nabbiʾhum",
+    "fr": "le modèle du bay cité",
+    "ar": "نبأهم"
+   },
+   {
+    "translit": "ḍamm",
+    "fr": "la voyelle fermée",
+    "ar": "الضم"
+   },
+   {
+    "translit": "yāʾ",
+    "fr": "la lettre de prolongation en i",
+    "ar": "يَا"
+   }
+  ],
+  "auteur": "IA-1, tour R889 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2v-293": {
+  "resume": "Clôture de l’arrêt : la hamza (هَمْزَة) se règle selon le rasm, al-Akhfash (الأخفش) porte ses substitutions rapportées, la hamza médiale portée par les lettres ajoutées admet deux lectures, et le rawm avec l’ishmām (الإشمام) sont réservés à la laryngale non substituée. Le verdict final loue la croissance de la science quand les thèmes s’assemblent.",
+  "notes": [
+   {
+    "cible": "La hamza se règle selon le rasm après yāʾ (يَا), wāw (وَاو) et dans la suppression ; al-Akhfash (الأخفش) la substitue après kasra et ḍamma (الضم)",
+    "note": "Le bay 245 soumet la hamza (هَمْزَة) au rasm après yāʾ (يَا), wāw (وَاو) et dans la suppression, tandis qu’al-Akhfash (الأخفش) porte ses substitutions rapportées après kasra et ḍamma (الضم), en yāʾ (يَا) puis en wāw (وَاو) dans le cas inverse. Les divergences nommées enseignent la mesure : le grammairien cite, le lecteur tranche selon sa voie."
+   },
+   {
+    "cible": "La hamza médiale emportée d’lettres ajoutées, hāʾ (هاء), yāʾ, lām (لَام), bāʾ (الباء) et les lām de définition, admet deux lectures",
+    "note": "Le bay 248 traite la hamza médiale portée par les lettres ajoutées, hāʾ (هاء), yāʾ (يَا), lām (لَام), bāʾ (الباء) et les lām (لَام) de définition : deux lectures admises. La graphie du muṣḥaf (مُصْحَف) entre ici dans le raisonnement de la lecture ; l’élève relie le rasm du mot à la conduite de l’arrêt, sans jamais confondre écriture et récitation."
+   },
+   {
+    "cible": "Instruction du bay 250 : le rawm et l’ishmām (الإشمام) ne s’appliquent qu’à la hamza non substituée par une lettre de prolongation",
+    "note": "Le bay 250 donne l’instruction de clôture : le rawm et l’ishmām (الإشمام) ne s’appliquent qu’à la hamza (هَمْزَة) non substituée par une lettre de prolongation. Les deux gestes d’arrêt commandent la fin du mot, l’un en rapprochant la voyelle, l’autre en esquissant la fermée ; ils ne sont jamais des gestes de jonction, et le poème les exclut du champ substitué."
+   }
+  ],
+  "points": [
+   "La hamza (هَمْزَة) suit le rasm après yāʾ (يَا), wāw (وَاو) et suppression ; al-Akhfash (الأخفش) substitue après kasra et ḍamma (الضم).",
+   "Hamza médiale portée par les lettres ajoutées : deux lectures admises.",
+   "rawm et ishmām (الإشمام) : réservés à la hamza (هَمْزَة) non substituée, verdict des bays 250-253."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "rasm",
+    "fr": "l’écriture du muṣḥaf@@muṣḥaf@@",
+    "ar": "رسم"
+   },
+   {
+    "translit": "al-Akhfash",
+    "fr": "le grammairien cité",
+    "ar": "الأخفش"
+   },
+   {
+    "translit": "hāʾ",
+    "fr": "la lettre h aspirée",
+    "ar": "هاء"
+   },
+   {
+    "translit": "bāʾ",
+    "fr": "la lettre b",
+    "ar": "الباء"
+   },
+   {
+    "translit": "ishmām",
+    "fr": "l’esquisse de la voyelle fermée",
+    "ar": "الإشمام"
+   },
+   {
+    "translit": "muṣḥaf",
+    "fr": "la copie du Coran",
+    "ar": "مُصْحَف"
+   }
+  ],
+  "auteur": "IA-1, tour R889 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2v-294": {
+  "resume": "Séance de consolidation de la première moitié de l’année : les deux hamza (هَمْزَة) d’un seul mot et de deux mots, le hamza (هَمْزَة) unique, le naql (النقل) et l’arrêt de Ḥamza (حمزة) et Hishām (هشام). Le travail porte sur l’identification des trois gestes, tashīl (التسهيل), ibdāl (الإبدال) et isqāṭ (إسقاط), sur des listes contrôlées, puis sur leur application à des versets.",
+  "notes": [
+   {
+    "cible": "Cette séance consolide les chapitres de la première moitié de l’année : les deux hamza d’un seul mot et de deux mots , le hamza unique, le transfert de la voyelle de la hamza, et l’arrêt de Ḥamza (حمزة) et Hishām (هشام)",
+    "note": "La séance relie les quatre bāb (باب) de la première moitié : les deux hamza (هَمْزَة) d’un seul mot et de deux mots, le hamza (هَمْزَة) unique, le transfert de la voyelle, et l’arrêt de Ḥamza (حمزة) et Hishām (هشام). La révision ne redit pas les règles : elle fait rouler les gestes sur des listes contrôlées, où chaque mot doit retrouver son chapitre d’origine et sa conduite nommée."
+   },
+   {
+    "cible": "Le travail porte sur l’identification des gestes (tashīl التسهيل, ibdāl الإبدال, isqāṭ إسقاط) sur des listes contrôlées, puis sur leur application à des versets",
+    "note": "Les trois gestes à identifier sont nommés : tashīl (التسهيل) l’adoucissement, ibdāl (الإبدال) la substitution pure, isqāṭ (إسقاط) la suppression. L’élève les distingue sur des listes puis les applique à des versets entiers ; la séance d’activités est composée à partir des chapitres du cours, et les énoncés exacts du fascicule officiel restent à recopier quand le portail sera de retour."
+   },
+   {
+    "cible": "appliquer le naql (النقل) aux mots du cours, dont ālāna (آلان)",
+    "note": "Parmi les familles d’exercices, le naql (النقل) est appliqué aux mots du cours, dont le mot du site médinois cité sous sa forme vocalisée du chapitre neuf. L’élève montre l’effet du silence sur le choix du geste à l’arrêt chez Ḥamza (حمزة) et Hishām (هشام) ; la conduite de chaque mot se nomme avec son lecteur, conformément à la méthode du manuel."
+   }
+  ],
+  "points": [
+   "La séance relie les quatre bāb (باب) de la première moitié de l’année.",
+   "Trois gestes à identifier : tashīl (التسهيل), ibdāl (الإبدال), isqāṭ (إسقاط), sur listes contrôlées.",
+   "Les énoncés officiels du fascicule restent à recopier quand le portail sera rétabli."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "isqāṭ",
+    "fr": "la suppression de la hamza",
+    "ar": "إسقاط"
+   },
+   {
+    "translit": "ibdāl",
+    "fr": "la substitution pure",
+    "ar": "الإبدال"
+   },
+   {
+    "translit": "tashīl",
+    "fr": "l’adoucissement",
+    "ar": "التسهيل"
+   },
+   {
+    "translit": "naql",
+    "fr": "le transfert de la voyelle",
+    "ar": "النقل"
+   },
+   {
+    "translit": "ālāna",
+    "fr": "le mot du chapitre neuf",
+    "ar": "الن"
+   }
+  ],
+  "auteur": "IA-1, tour R889 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2v-295": {
+  "resume": "Ouverture du bāb (باب) de l’iẓhār (الإظهار) et de l’idghām (إدغام) : le poème annonce ses motifs, le mot iḏ (إِذْ), les lettres après la wāw (وَاو), le dāl (دَال) de qad (قد قامت الصلاة), le tāʾ (التاء) du féminin, hal (هَلْ) et bal (بَلْ رَانَ). Premier cas : le ḏāl (ذَال) du mot iḏ (إِذْ) se dévoile en règle, la fusion restant une transmission bordée.",
+  "notes": [
+   {
+    "cible": "Le poème annonce les motifs du chapitre : le mot iḏ, les lettres après le wāw (وَاو), le dāl (دَال) de qad (قد قامت الصلاة), le tāʾ (التاء) du féminin, hal (هَلْ) et bal (بَلْ رَانَ)",
+    "note": "Les bays 255-258 annoncent les motifs du bāb (باب) : le mot iḏ (إِذْ), les lettres après la wāw (وَاو), le dāl (دَال) de qad (قد قامت الصلاة), le tāʾ (التاء) du féminin, hal (هَلْ) et bal (بَلْ رَانَ). Chacun sera nommé et restreint : l’ouverture pose la méthode de tout le bāb (باب), chaque mot suivi des conduites des lecteurs, dévoilement ou fusion selon les chaînes."
+   },
+   {
+    "cible": "Le dévoilement est la règle continue chez les lecteurs nommés",
+    "note": "Pour le ḏāl (ذَال) du mot iḏ (إِذْ), le dévoilement est la règle continue chez les lecteurs nommés, et la transmission célèbre la conduite du dévoilement comme une brise qui court sans interruption. La fusion est rapportée chez des transmetteurs précis, l’un la fuse dans les attaches, l’autre de façon constante : la doctrine borde la fusion comme transmission de spécialistes."
+   },
+   {
+    "cible": "Doctrine : le ḏāl de iḏ se dévoile en règle, la fusion reste une transmission de spécialistes, bordée par ses chaînes",
+    "note": "La doctrine du chapitre donne le schéma de lecture de toute la seconde moitié de l’année : règle continue d’un côté, conduite de voies nommées de l’autre. L’élève apprend à distinguer la loi du bāb (باب) des fusions rapportées ; cette grille s’appliquera aux cas suivants, dāl (دَال) de qad (قد قامت الصلاة), tāʾ (التاء) du féminin, lām (لَام) des deux particules."
+   }
+  ],
+  "points": [
+   "Le bāb (باب) annonce ses motifs : iḏ (إِذْ), lettres après wāw (وَاو), qad (قد قامت الصلاة), tāʾ (التاء) du féminin, hal (هَلْ) et bal (بَلْ رَانَ).",
+   "Le ḏāl (ذَال) de iḏ (إِذْ) se dévoile en règle, fusion rapportée chez des transmetteurs nommés.",
+   "Méthode du bāb (باب) : chaque mot suivi des conduites selon les chaînes."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "iẓhār",
+    "fr": "le dévoilement",
+    "ar": "أَظْهِرْ"
+   },
+   {
+    "translit": "idghām",
+    "fr": "la fusion",
+    "ar": "إدغام"
+   },
+   {
+    "translit": "ḏāl",
+    "fr": "la lettre d sonore",
+    "ar": "ذَال"
+   },
+   {
+    "translit": "iḏ",
+    "fr": "le mot du temps passé",
+    "ar": "إِذْ"
+   },
+   {
+    "translit": "qad",
+    "fr": "la particule du passé",
+    "ar": "قد قامت الصلاة"
+   },
+   {
+    "translit": "tāʾ",
+    "fr": "la lettre t, ici le féminin",
+    "ar": "التاء"
+   },
+   {
+    "translit": "hal",
+    "fr": "la particule interrogative",
+    "ar": "هَلْ"
+   },
+   {
+    "translit": "bal",
+    "fr": "la particule corrective",
+    "ar": "بَلْ رَانَ"
+   }
+  ],
+  "auteur": "IA-1, tour R889 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2v-296": {
+  "resume": "Le dāl (دَال) de qad (قد قامت الصلاة) et le tāʾ (التاء) du féminin au dévoilement et à la fusion : conduite de référence dévoilée chez les lecteurs nommés, fusions rapportées chez Warsh (ورش) et les chaînes nommées. Le cas du mot de la sourate de la parabole porte une divergence avec décision chez Hishām (هشام), et le verbe du devoir fixe la loi chez la chaîne d’Ibn Dhakwān (ذكوان).",
+  "notes": [
+   {
+    "cible": "Le dāl de qad : dévoilé en règle chez les lecteurs nommés ; la fusion est rapportée chez Warsh (ورش) et d’autres lecteurs",
+    "note": "Le dāl (دَال) de qad (قد قامت الصلاة) se dévoile en règle chez les lecteurs nommés ; la fusion est rapportée chez Warsh (ورش) et d’autres, les chaînes nommées la portent. Chaque cas fait une loi : le dévoilement reste la conduite de référence, la fusion une transmission bordée. L’élève nomme les deux niveaux avant de juger un site coranique donné."
+   },
+   {
+    "cible": "Le cas du mot zayyanā (زَيَّنَا) porte une divergence avec décision chez Hishām (هشام), qui dévoile en se chargeant de la lettre",
+    "note": "Le mot zayyanā (زَيَّنَا) porte une divergence avec décision : Hishām (هشام) dévoile en se chargeant de la lettre. La série nominée du tāʾ (التاء) du féminin se dévoile chez les lecteurs cités, la fusion étant rapportée chez Warsh (ورش) ; le cas de la sourate de la Caverne fait règle pour la conduite médinoise du poème."
+   },
+   {
+    "cible": "la transmission de Hishām dévoile, et wajabat fixe la loi chez la chaîne d’Ibn Dhakwān (ذكوان)",
+    "note": "Le verbe du devoir accompli fixe la loi chez la chaîne d’Ibn Dhakwān (ذكوان) avec divergence rapportée : la transmission de Hishām (هشام) dévoile. La leçon confirme la doctrine générale du bāb (باب) : dévoilement en règle pour les deux motifs, dāl (دَال) et tāʾ (التاء), la fusion restant la conduite de quelques voies nommées."
+   }
+  ],
+  "points": [
+   "Le dāl (دَال) de qad (قد قامت الصلاة) se dévoile en règle ; fusion rapportée chez Warsh (ورش) et des chaînes nommées.",
+   "zayyanā (زَيَّنَا) : divergence avec décision chez Hishām (هشام), dévoilement chargé.",
+   "Le tāʾ (التاء) du féminin se dévoile en règle ; le verbe du devoir fixe la loi chez la chaîne d’Ibn Dhakwān (ذكوان)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "dāl",
+    "fr": "la lettre d",
+    "ar": "دَال"
+   },
+   {
+    "translit": "qad",
+    "fr": "la particule du passé",
+    "ar": "قد قامت الصلاة"
+   },
+   {
+    "translit": "tāʾ",
+    "fr": "le suffixe du féminin",
+    "ar": "التاء"
+   },
+   {
+    "translit": "zayyanā",
+    "fr": "le mot-test du bay 265",
+    "ar": "زَيَّنَا"
+   },
+   {
+    "translit": "Dhakwān",
+    "fr": "le maître d’Ibn Dhakwān",
+    "ar": "ذكوان"
+   },
+   {
+    "translit": "Warsh",
+    "fr": "le transmetteur d’Égypte",
+    "ar": "ورش"
+   }
+  ],
+  "auteur": "IA-1, tour R889 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2v-297": {
+  "resume": "Le lām (لَام) de hal (هَلْ) et de bal (بَلْ رَانَ), puis l’accord des lecteurs sur la fusion des voisines quiescentes : le lām (لَام) se dévoile en règle, les fusions sont rapportées par des chaînes nommées, et le bāb (باب) pose le principe unanime qui servira de fond aux cas nommés suivants.",
+  "notes": [
+   {
+    "cible": "Le lām de hal et de bal : fusion rapportée par des chaînes nommées, bal dans an-Nisāʾ (النِّسَاء) tranche pour les khallād (خلاد) selon la divergence, hal dans ar-Raʿd (الرعد) fixe le dévoilement",
+    "note": "Les bays 270-273 traitent le lām (لَام) des deux particules : la fusion est rapportée par des chaînes nommées, le cas de bal (بَلْ رَانَ) dans an-Nisāʾ (النِّسَاء) tranche pour les khallād (خلاد) selon la divergence, et hal (هَلْ) dans ar-Raʿd (الرعد) fixe le dévoilement, l’accomplissement n’y étant pas empêché. La doctrine reste celle du bāb (باب) : dévoilement en règle, fusion de voies nommées."
+   },
+   {
+    "cible": "partout où la lettre entrante est quiescente, la fusion est la loi commune sans partage, y compris pour le couple de mots identiques dont la première lettre est quiescente",
+    "note": "Le bay 274 pose l’accord des lecteurs : partout où la lettre entrante est quiescente, la fusion est la loi commune sans partage, y compris pour le couple de mots identiques dont la première lettre est quiescente. Ce principe unanime servira de fond aux paires de voisines articulatoires étudiées aux deux leçons suivantes."
+   },
+   {
+    "cible": "Le bāb (باب) s’ouvre ainsi sur le principe unanime qui servira de fond aux cas nommés suivants",
+    "note": "Le bāb (باب) s’ouvre sur son principe unanime avant d’entrer dans le détail : l’accord des lecteurs sur les voisines quiescentes précède les divergences nommées. L’ordre du poème est lui-même une leçon de méthode ; l’élève retient la loi commune d’abord, puis les exceptions cas par cas, chaîne par chaîne, dans les deux leçons suivantes."
+   }
+  ],
+  "points": [
+   "Le lām (لَام) de hal (هَلْ) et bal (بَلْ رَانَ) se dévoile en règle ; fusions rapportées chez des chaînes nommées.",
+   "bal (بَلْ رَانَ) dans an-Nisāʾ (النِّسَاء) et hal (هَلْ) dans ar-Raʿd (الرعد) : cas fixés par le poème.",
+   "Lettre entrante quiescente : fusion unanime, principe commun du bāb (باب)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "lām",
+    "fr": "la lettre l",
+    "ar": "لَام"
+   },
+   {
+    "translit": "hal",
+    "fr": "l’interrogation",
+    "ar": "هَلْ"
+   },
+   {
+    "translit": "bal",
+    "fr": "la correction",
+    "ar": "بَلْ رَانَ"
+   },
+   {
+    "translit": "an-Nisāʾ",
+    "fr": "la sourate 4",
+    "ar": "النِّسَاء"
+   },
+   {
+    "translit": "khallād",
+    "fr": "la voie de transmission",
+    "ar": "خلاد"
+   },
+   {
+    "translit": "ar-Raʿd",
+    "fr": "la sourate 13",
+    "ar": "الرعد"
+   },
+   {
+    "translit": "idghām",
+    "fr": "la fusion unanime des quiescentes",
+    "ar": "إدغام"
+   }
+  ],
+  "auteur": "IA-1, tour R889 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2v-298": {
+  "resume": "Première moitié des lettres de voisinage articulatoire : chaque paire de voisines fait une loi nommée, le bāʾ (الباء) du jussif fusionne dans le fāʾ (فِى) chez Ḥamza (حمزة), les cas cités du poème portent leurs témoins, et la sourate Yā-Sīn (يَاسِيْنَ) fixe le dévoilement en règle avec une divergence rapportée de Warsh (ورش).",
+  "notes": [
+   {
+    "cible": "le bāʾ (الباء) du jussif fusionne dans le fāʾ (فِى) chez Ḥamza (حمزة), avec une alternative dans yatub",
+    "note": "Le bay 277 ouvre les paires nommées : le bāʾ (الباء) du jussif fusionne dans le fāʾ (فِى) chez Ḥamza (حمزة), avec une alternative rapportée sur le verbe du repentir. Le poème nomme le mot, la conduite et la chaîne ; l’élève retient la paire articulatoire de base, les deux lèvres et les deux lettres bilabiales, puis le cas de dérogation mot à mot."
+   },
+   {
+    "cible": "ʿūdhtu sur la fusion, avec des témoins de Ḥammād (حماد) devant lesquels certains refusent",
+    "note": "Le bay 279 porte le cas de la formule de refuge : la fusion y est soutenue avec des témoins de Ḥammād (حماد) devant lesquels certains refusent. La leçon montre la preuve par témoins dans les lectures : la conduite se soutient par la nomination de ceux qui la portent, et le refus est lui-même attribué à des transmetteurs identifiés."
+   },
+   {
+    "cible": "dans Yā-Sīn (يَاسِيْنَ), le dévoilement fait règle, divergence rapportée de Warsh (ورش)",
+    "note": "Le bay 281 fixe la règle de la sourate Yā-Sīn (يَاسِيْنَ) : le dévoilement fait règle, avec une divergence rapportée de Warsh (ورش). La leçon de méthode est constante : la loi du bāb (باب) se retient avec son exception nommée, et l’élève pourra réviser chaque paire par sourate au fil de l’année, en associant mot, lecteur et chaîne."
+   }
+  ],
+  "points": [
+   "Le bāʾ (الباء) du jussif fusionne dans le fāʾ (فِى) chez Ḥamza (حمزة) ; alternative dans le verbe du repentir.",
+   "Le cas de la formule de refuge : fusion soutenue, témoins de Ḥammād (حماد), refus nommé.",
+   "Dans Yā-Sīn (يَاسِيْنَ) le dévoilement fait règle, divergence rapportée de Warsh (ورش)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "bāʾ",
+    "fr": "la lettre bilabiale",
+    "ar": "الباء"
+   },
+   {
+    "translit": "fāʾ",
+    "fr": "la lettre labiodentale",
+    "ar": "فِى"
+   },
+   {
+    "translit": "Ḥammād",
+    "fr": "le témoin nommé du bay 279",
+    "ar": "حماد"
+   },
+   {
+    "translit": "Yā-Sīn",
+    "fr": "la sourate 36",
+    "ar": "يَاسِيْنَ"
+   },
+   {
+    "translit": "Ḥamza",
+    "fr": "le lecteur koufien",
+    "ar": "حمزة"
+   },
+   {
+    "translit": "Warsh",
+    "fr": "le transmetteur d’Égypte",
+    "ar": "ورش"
+   }
+  ],
+  "auteur": "IA-1, tour R889 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2v-299": {
+  "resume": "Seconde moitié des lettres de voisinage articulatoire : le mot de Maryam où le singulier se lit comme le pluriel par chaîne, les formes du verbe prendre dans les sourates à lettres inaugurales, le cas du verbe de l’ascension avec division rapportée, puis le verdict de Qālūn (قالون) et la chaîne généreuse de la sourate de la Vache.",
+  "notes": [
+   {
+    "cible": "Le mot de Maryam (ḥirmiyy حرمي) où le singulier se lit (لِي تُحْصَى) comme le pluriel par chaîne",
+    "note": "Le bay 282 ouvre par le mot de la sourate de Maryam : le singulier se lit comme le pluriel par chaîne. La conduite s’apprend avec sa sourate et sa chaîne, conformément à la méthode du bāb (باب) ; l’élève associe le mot, sa forme et sa voie de transmission, sans extrapoler le cas au-delà de son site."
+   },
+   {
+    "cible": "dans ṭā-sīn-mīm, les formes ittakhadhtum et akhadhtum, plus le cas du singulier avec une chaîne rapportée",
+    "note": "Le bay 283 nomme les sourates à lettres inaugurales et les formes du verbe prendre, ittakhadhtum (اتَّخَذْتُمْ) et akhadhtum (أَخَذْتُمْ), plus le cas du singulier avec une chaîne rapportée. Les voisines articulatoires se retiennent aussi par leurs morphologies : les formes du verbe donnent à l’élève des points de repère récurrents dans la récitation."
+   },
+   {
+    "cible": "arkab hudā (الهدى) avec division rapportée, comme ḍāʿa (ضاع) jāʾa (جاء) yalhath",
+    "note": "Le bay 284 cite le verbe de l’ascension avec sa division rapportée, comme les trois autres cas nommés du poème. Le verdict final ouvre sur la divergence de Qālūn (قالون) et la chaîne rapportée avec générosité dans la sourate de la Vache. Le bāb (باب) se referme comme une guirlande : chaque paire de voisines fait loi, et la mémoire des chaînes fait partie de la maîtrise."
+   }
+  ],
+  "points": [
+   "ḥirmiyy (حرمي) dans Maryam : le singulier se lit comme le pluriel par chaîne.",
+   "ittakhadhtum (اتَّخَذْتُمْ) et akhadhtum (أَخَذْتُمْ) : les formes du verbe prendre aux sourates inaugurales.",
+   "arkab (ارْكَبْ) : division rapportée, verdict de Qālūn (قالون), chaîne généreuse dans al-Baqara (الْبَقَرَة)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ḥirmiyy",
+    "fr": "le mot du bay 282",
+    "ar": "حرمي"
+   },
+   {
+    "translit": "ittakhadhtum",
+    "fr": "vous avez pris",
+    "ar": "اتَّخَذْتُمْ"
+   },
+   {
+    "translit": "akhadhtum",
+    "fr": "vous avez pris",
+    "ar": "أَخَذْتُمْ"
+   },
+   {
+    "translit": "arkab",
+    "fr": "le verbe de l’ascension",
+    "ar": "ارْكَبْ"
+   },
+   {
+    "translit": "ḍāʿa",
+    "fr": "le premier cas du bay 284",
+    "ar": "ضاع"
+   },
+   {
+    "translit": "yalhath",
+    "fr": "le cas du bay 284",
+    "ar": "يَلْهَثْ"
+   },
+   {
+    "translit": "Qālūn",
+    "fr": "transmetteur de Médine",
+    "ar": "قالون"
+   }
+  ],
+  "auteur": "IA-1, tour R889 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2v-300": {
+  "resume": "Les règles communes du nūn (نُون) quiescent et du tanwīn (التَّنْوِينِ) chez les sept lecteurs : fusion sèche dans le lām (لَام) et le rāʾ (الراء), fusion nasalée dans le groupe yarmalūn (يرملون), dévoilement devant l’identique et les lettres de la gorge, conversion en mīm (مِيم) devant le bāʾ (الباء), dissimulation avec ġunna (الغنى) devant le reste.",
+  "notes": [
+   {
+    "cible": "fusion sans nasalisation dans le lām (لَام) et le rāʾ (الراء), unanimité",
+    "note": "Le bay 286 pose le premier carré de la règle : fusion sèche dans le lām (لَام) et le rāʾ (الراء), unanimité des sept lecteurs. La lettre nasale disparaît dans sa voisine dentale ou vibrante sans ġunna (الغنى) ; l’élève mémorise le geste sec avant d’aborder la fusion nasalée du groupe nommé du poème."
+   },
+   {
+    "cible": "fusion avec ġunna (الغنى) dans les lettres dites yarmalūn (يرملون), avec divergence rapportée dans la wāw (وَاو) et le yāʾ (يَا)",
+    "note": "Le bay 287 donne la fusion avec ġunna (الغنى) dans les lettres dites yarmalūn (يرملون), avec divergence rapportée dans la wāw (وَاو) et le yāʾ (يَا). Les disputes ne portent que sur ces deux cas nommés : le carré de la règle est assimilé d’une traite chez les sept, et les exceptions se rangent dans la mémoire par le mot du poème."
+   },
+   {
+    "cible": "conversion en mīm (مِيم) devant le bāʾ (الباء), et dissimulation (ikhfāʾ الإخفاء) devant le reste des lettres, avec ġunna",
+    "note": "Les bays 289-290 complètent le carré : dévoilement devant une lettre identique du même mot et devant les lettres de la gorge, conversion en mīm (مِيم) devant le bāʾ (الباء), dissimulation ikhfāʾ (الإخفاء) avec ġunna (الغنى) devant le reste. L’élève retient le tableau complet, chacun des cinq gestes commandé par la lettre qui suit la nasale."
+   }
+  ],
+  "points": [
+   "Lām (لَام) et rāʾ (الراء) : fusion sans ġunna (الغنى), unanimité des sept.",
+   "yarmalūn (يرملون) : fusion avec ġunna (الغنى), divergence rapportée sur wāw (وَاو) et yāʾ (يَا).",
+   "Identique du même mot et gorge : dévoilement ; bāʾ (الباء) : conversion en mīm (مِيم) ; le reste : ikhfāʾ (الإخفاء) avec ġunna (الغنى)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "nūn",
+    "fr": "la lettre nasale",
+    "ar": "نُون"
+   },
+   {
+    "translit": "tanwīn",
+    "fr": "la nasale finale indéfinie",
+    "ar": "التَّنْوِينِ"
+   },
+   {
+    "translit": "ġunna",
+    "fr": "la nasalisation",
+    "ar": "الغنى"
+   },
+   {
+    "translit": "yarmalūn",
+    "fr": "le groupe des cinq lettres",
+    "ar": "يرملون"
+   },
+   {
+    "translit": "mīm",
+    "fr": "la lettre m",
+    "ar": "مِيم"
+   },
+   {
+    "translit": "ikhfāʾ",
+    "fr": "la dissimulation",
+    "ar": "الإخفاء"
+   },
+   {
+    "translit": "rāʾ",
+    "fr": "la lettre vibrante",
+    "ar": "الراء"
+   }
+  ],
+  "auteur": "IA-1, tour R889 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2v-301": {
+  "resume": "Ouverture du grand bāb (باب) de l’imāla (إمالة) : les deux inclinateurs sont Ḥamza (حمزة) et al-Kisāʾī (الكِسَائِيّ), qui inclinent les alifs (أَلِف) d’origine yāʾ (يَا). Le test du duel et du passé restaure la lettre originelle ; les mots d’école nommés du poème et les mots d’interrogation reçoivent l’inclinaison chez les deux maîtres koufiens.",
+  "notes": [
+   {
+    "cible": "Les deux inclinateurs sont Ḥamza et al-Kisāʾī (الكِسَائِيّ) : ils inclinent les alifs (أَلِف) issus du yāʾ (يَا) là où il est originel (aṣāla أصالة)",
+    "note": "Les bays 291-292 nomment les deux inclinateurs : Ḥamza (حمزة) et al-Kisāʾī (الكِسَائِيّ) inclinent les alifs (أَلِف) issus du yāʾ (يَا) là où la lettre est originelle, selon le principe du poème. L’imāla (إمالة) est le geste koufien par excellence ; elle ne s’applique jamais à un alif (أَلِف) quelconque, mais à celui qui cache une lettre de prolongation d’origine."
+   },
+   {
+    "cible": "Le test du duel : le féminin des noms au duel lève le yāʾ originel ; et chez le verbe, là où le passé portait un yāʾ, on incline",
+    "note": "Le test du duel et du passé restaure la lettre originelle : si la yāʾ (يَا) ressort au duel ou au passé, l’alif (أَلِف) s’incline. Les mots d’école nommés, le verbe guider, le verbe acheter et le mot du désir, servent d’ancres mémoriels ; l’élève apprend à dériver la conduite du mot par sa morphologie, puis à la vérifier dans les listes du poème."
+   },
+   {
+    "cible": "Les mots d’interrogation annā (أَنَا), matā (متى), ʿasā (عسى) sont inclinés par les deux maîtres",
+    "note": "Le bay 295 incline les mots d’interrogation par les deux maîtres, annā (أَنَا), matā (متى) et ʿasā (عسى), avec la règle de la forme verbale posée au bay 294 et ses cas de ḍamm (الضم) et d’ouverture. Le grand bāb (باب) s’ouvre ainsi sur sa méthode : origine d’abord, listes ensuite, sites coraniques enfin."
+   }
+  ],
+  "points": [
+   "Deux inclinateurs : Ḥamza (حمزة) et al-Kisāʾī (الكِسَائِيّ), l’imāla (إمالة) des alifs (أَلِف) d’origine yāʾ (يَا).",
+   "Test du duel et du passé : là où la yāʾ (يَا) ressort, l’alif (أَلِف) s’incline.",
+   "Mots d’interrogation inclinés : annā (أَنَا), matā (متى), ʿasā (عسى)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "imāla",
+    "fr": "l’inclinaison de l’alif",
+    "ar": "إمالة"
+   },
+   {
+    "translit": "aṣāla",
+    "fr": "l’origine de la lettre",
+    "ar": "أصالة"
+   },
+   {
+    "translit": "al-Kisāʾī",
+    "fr": "le lecteur koufien",
+    "ar": "الكِسَائِيّ"
+   },
+   {
+    "translit": "hadā",
+    "fr": "il a guidé",
+    "ar": "الهدى"
+   },
+   {
+    "translit": "hudā",
+    "fr": "la guidance",
+    "ar": "الهدى"
+   },
+   {
+    "translit": "al-hawā",
+    "fr": "le désir",
+    "ar": "الْهَوَى"
+   },
+   {
+    "translit": "hudāhum",
+    "fr": "leur guidance",
+    "ar": "هَـدَاهُـــــمُ"
+   },
+   {
+    "translit": "annā",
+    "fr": "le mot d’interrogation du bay 295",
+    "ar": "أَنَا"
+   },
+   {
+    "translit": "matā",
+    "fr": "quand",
+    "ar": "متى"
+   },
+   {
+    "translit": "ʿasā",
+    "fr": "peut-être",
+    "ar": "عسى"
+   }
+  ],
+  "auteur": "IA-1, tour R889 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2v-302": {
+  "resume": "L’imāla (إمالة) des alifs (أَلِف) écrits yāʾ (يَا) dans le muṣḥaf (مُصْحَف) : la liste closée du poème, la règle du trilitère augmenté qui incline sa finale, l’exception du verbe de la vie après sa wāw (وَاو), puis la famille miroir de la vision et les cas nommés jusqu’au site du verbe s’abaisser dans la sourate de la Caverne.",
+  "notes": [
+   {
+    "cible": "Les alifs écrits yāʾ dans le muṣḥaf s’inclinent chez les deux maîtres, la liste closée du poème : ladā (لدى), zakā (زَكَّى), ilā (إلى), baʿdu (بعد), ḥattā (حتى), ʿalā (على)",
+    "note": "Les bays 296-297 closent la liste des alifs (أَلِف) écrits yāʾ (يَا) dans le muṣḥaf (مُصْحَف) : les six mots nommés du poème s’inclinent chez les deux maîtres. La liste se tient par la mémoire verbale ; l’élève la relit à voix haute, chaque mot avec son site coranique d’attache."
+   },
+   {
+    "cible": "Tout verbe trilitère auquel s’ajoute une lettre voit sa finale inclinée : zakkāhā (زكاها), anjā (أَنْجَى), ibtalā (الابتلاء), sauf les cas rapportés",
+    "note": "Le bay 299 pose la règle du trilitère augmenté : toute racine à trois lettres qui reçoit une addition voit sa finale inclinée, avec les exemples du poème, sauf les cas rapportés. Le verbe de la vie fait exception après sa wāw (وَاو) chez les deux ; dans le reste, al-Kisāʾī (الكِسَائِيّ) incline. La règle et son exception se retiennent ensemble."
+   },
+   {
+    "cible": "La famille miroir de la vision : ruʾyāya, ar-ruʾyā (الرؤيا), marḍāti (مَرْضَاتِ), comme khaṭāyā (الْخَطَايَا)",
+    "note": "Le bay 301 déroule la famille miroir de la vision : ar-ruʾyā (الرؤيا) et sa forme déclinée, le mot du contentement, comme le mot des fautes. Suivent les cas nommés du poème jusqu’au site du verbe s’abaisser dans les deux sourates citées. L’élève relie chaque cas à sa sourate ; la liste est dense et nominée, la révision la parcourra par bays."
+   }
+  ],
+  "points": [
+   "Les alifs (أَلِف) écrits yāʾ (يَا) s’inclinent : ladā (لدى), zakā (زَكَّى), ilā (إلى), baʿdu (بعد), ḥattā (حتى), ʿalā (على).",
+   "Tout trilitère augmenté s’incline ; le verbe de la vie échappe après sa wāw (وَاو) chez les deux.",
+   "Cas nommés : ar-ruʾyā (الرؤيا), marḍāti (مَرْضَاتِ), khaṭāyā (الْخَطَايَا), maḥyāhum (مَّحْيَاهُمْ), ātānī (أَتَانِي)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ladā",
+    "fr": "auprès de",
+    "ar": "لدى"
+   },
+   {
+    "translit": "zakā",
+    "fr": "le mot du bay 296",
+    "ar": "زَكَّى"
+   },
+   {
+    "translit": "ilā",
+    "fr": "vers",
+    "ar": "إلى"
+   },
+   {
+    "translit": "baʿdu",
+    "fr": "après",
+    "ar": "بعد"
+   },
+   {
+    "translit": "ḥattā",
+    "fr": "jusqu’à",
+    "ar": "حتى"
+   },
+   {
+    "translit": "ʿalā",
+    "fr": "sur",
+    "ar": "على"
+   },
+   {
+    "translit": "zakkāhā",
+    "fr": "il l’a purifiée",
+    "ar": "زكاها"
+   },
+   {
+    "translit": "anjā",
+    "fr": "il a délivré",
+    "ar": "أَنْجَى"
+   },
+   {
+    "translit": "ibtalā",
+    "fr": "il a éprouvé",
+    "ar": "الابتلاء"
+   },
+   {
+    "translit": "aḥyā",
+    "fr": "il a donné la vie",
+    "ar": "إحياء"
+   },
+   {
+    "translit": "ar-ruʾyā",
+    "fr": "la vision",
+    "ar": "الرؤيا"
+   },
+   {
+    "translit": "marḍāti",
+    "fr": "le contentement",
+    "ar": "مَرْضَاتِ"
+   },
+   {
+    "translit": "khaṭāyā",
+    "fr": "les fautes",
+    "ar": "الْخَطَايَا"
+   },
+   {
+    "translit": "maḥyāhum",
+    "fr": "leur vie",
+    "ar": "مَّحْيَاهُمْ"
+   },
+   {
+    "translit": "ātānī",
+    "fr": "il m’est venu",
+    "ar": "أَتَانِي"
+   }
+  ],
+  "auteur": "IA-1, tour R889 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2v-303": {
+  "resume": "Troisième volet de l’imāla (إمالة) : les cas du wāw (وَاو) au répertoire, les fins de versets nommées qui s’inclinent sourate après sourate, puis le dossier de la sourate du voyage nocturne avec ses mots rapportés à l’arrêt. La leçon rassemble le site naturel de l’inclinaison, le mot final, et la loi qui diffère à l’arrêt de la jonction.",
+  "notes": [
+   {
+    "cible": "Cas au répertoire : talāhā (تَلَاهَا), ṭaḥāhā (طَحَاهَا), sajā (سَجَى) ; daḥāhā (دَحَاهَا) et ses semblables, cas rapportés au wāw",
+    "note": "Le bay 303 ouvre le répertoire des cas au wāw (وَاو) : les mots du poème s’inclinent chez les maîtres, avec divergence au wāw (وَاو) pour certains. L’élève range ces cas par famille de lettre finale, wāw (وَاو) d’abord, puis alif (أَلِف) des fins de versets."
+   },
+   {
+    "cible": "Les fins (يَفْنَى الْمَاءُ) de versets nommées s’inclinent : ṭā-hā (طه), an-Najm (النجم), puis ash-Shams, al-Aʿlā (أعلى), al-Layl (الليل), aḍ-Ḍuḥā (الضحى), iqraʾ (أقرأ), an-Nāziʿāt (النازعات)",
+    "note": "Les bays 307-309 déroulent les fins de versets nommées qui s’inclinent, de ṭā-hā (طه) et an-Najm (النجم) jusqu’à al-Qiyāma (الْقِيَامَةُ) et al-Maʿārij (المعارج). Le mot final est le site naturel de l’imāla (إمالة) ; l’élève retient la liste des sourates citées, la loi du mot final différant à l’arrêt de la jonction selon les voies."
+   },
+   {
+    "cible": "Dans al-Isrāʾ (الإسراء), ramā (رَمَى) chez les compagnons (aʿmā الْأَعْمَى thāniyan ثَانِيًا سُوًى), suwā (سواء) et sudā (سُدىً) à l’arrêt",
+    "note": "Le bay 310 borde le dossier de la sourate du voyage nocturne : le verbe jeter chez les compagnons, les mots de l’aveugle et du second rapportés, puis les deux mots de l’égalité et du chemin à l’arrêt. Le cas du verbe voir de la sourate des poètes et le jugement des compagnons premiers achèvent le répertoire de la leçon."
+   }
+  ],
+  "points": [
+   "Cas du wāw (وَاو) : talāhā (تَلَاهَا), ṭaḥāhā (طَحَاهَا), sajā (سَجَى), daḥāhā (دَحَاهَا), ḍuḥāhā (ضُحَاهَا), ar-ribā (الربا), inclinés chez les maîtres.",
+   "Fins de versets inclinées de ṭā-hā (طه) et an-Najm (النجم) jusqu’à al-Qiyāma (الْقِيَامَةُ) et al-Maʿārij (المعارج).",
+   "al-Isrāʾ (الإسراء) : ramā (رَمَى) chez les compagnons ; suwā (سواء) et sudā (سُدىً) à l’arrêt."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "talāhā",
+    "fr": "le cas du bay 303",
+    "ar": "تَلَاهَا"
+   },
+   {
+    "translit": "ṭaḥāhā",
+    "fr": "le cas du bay 303",
+    "ar": "طَحَاهَا"
+   },
+   {
+    "translit": "sajā",
+    "fr": "la nuit s’est couverte",
+    "ar": "سَجَى"
+   },
+   {
+    "translit": "daḥāhā",
+    "fr": "il l’a étendue",
+    "ar": "دَحَاهَا"
+   },
+   {
+    "translit": "ḍuḥāhā",
+    "fr": "le cas du bay 305",
+    "ar": "ضُحَاهَا"
+   },
+   {
+    "translit": "aḍ-Ḍuḥā",
+    "fr": "le jour montant",
+    "ar": "الضحى"
+   },
+   {
+    "translit": "ar-ribā",
+    "fr": "l’usure",
+    "ar": "الربا"
+   },
+   {
+    "translit": "ruʾyāka",
+    "fr": "ta vision",
+    "ar": "رؤياك"
+   },
+   {
+    "translit": "mathwāya",
+    "fr": "mon refuge",
+    "ar": "مَثْوَايَ"
+   },
+   {
+    "translit": "mishkāh",
+    "fr": "la niche",
+    "ar": "مِشْكَاةٍ"
+   },
+   {
+    "translit": "an-Najm",
+    "fr": "l’étoile",
+    "ar": "النجم"
+   },
+   {
+    "translit": "al-Layl",
+    "fr": "la nuit",
+    "ar": "الليل"
+   },
+   {
+    "translit": "iqraʾ",
+    "fr": "lis",
+    "ar": "أقرأ"
+   },
+   {
+    "translit": "an-Nāziʿāt",
+    "fr": "les âmes qui arrachent",
+    "ar": "النازعات"
+   },
+   {
+    "translit": "al-Qiyāma",
+    "fr": "la résurrection",
+    "ar": "الْقِيَامَةُ"
+   },
+   {
+    "translit": "al-Maʿārij",
+    "fr": "les voies d’ascension",
+    "ar": "المعارج"
+   },
+   {
+    "translit": "al-Isrāʾ",
+    "fr": "le voyage nocturne",
+    "ar": "الإسراء"
+   },
+   {
+    "translit": "ramā",
+    "fr": "il a jeté",
+    "ar": "رَمَى"
+   },
+   {
+    "translit": "suwā",
+    "fr": "l’égalité",
+    "ar": "سواء"
+   },
+   {
+    "translit": "sudā",
+    "fr": "le chemin",
+    "ar": "سُدىً"
+   },
+   {
+    "translit": "tarāʾā",
+    "fr": "le verbe du bay 310",
+    "ar": "تَرَى"
+   }
+  ],
+  "auteur": "IA-1, tour R889 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2v-304": {
+  "resume": "Quatrième volet : la règle du rāʾ (الراء) dans l’imāla (إمالة) de Ḥamza (حمزة) et al-Kisāʾī (الكِسَائِيّ), le geste médian de Warsh (ورش) pour les mots à rāʾ (الراء), l’exception des sommets de versets à l’arrêt, et les formes exclamatives nommées du poème avec leur ton rapporté selon le lecteur.",
+  "notes": [
+   {
+    "cible": "Doctrine générale : tout ce qui suit un rāʾ a un règlement commun, Ḥafṣ (حفص) continue selon le même principe ; dans Hūd (هُودٌ) une lecture nommée est rapportée",
+    "note": "Le bay 311 pose la doctrine générale : tout ce qui suit un rāʾ (الراء) a un règlement commun, et Ḥafṣ (حفص) continue selon le même principe, avec une lecture nommée rapportée dans Hūd (هُودٌ). La règle du rāʾ (الراء) structure tout le volet : la lettre vibrante impose son régime au mot qui la porte ou la suit."
+   },
+   {
+    "cible": "Exception importante : les sommets de versets (ruʾūs رأوا al-āy أي) ont peu d’ouverture chez lui à l’arrêt, la permission est gardée",
+    "note": "Le bay 314 borde l’exception des sommets de versets : chez Warsh (ورش), les têtes d’āy (رأوا) ont peu d’ouverture à l’arrêt, la permission est gardée. Le verdict de l’école est conservé ; la mesure de l’ouverture à l’arrêt n’est pas celle de la jonction. L’élève apprend que l’imāla (إمالة) se module par la position du mot dans le verset."
+   },
+   {
+    "cible": "Les formes d’exclamation : yā (يا أمير المؤمنين) waylatā (وَيْلَتَىٰ), annā (أَنَا), yā ḥasratā (حَسْرَتَى), yā asafā (أَسَفَى), rapportées dans la chaîne avec leur ton nommé selon le lecteur",
+    "note": "Le bay 317 nomme les formes exclamatives : waylatā (وَيْلَتَىٰ), annā (أَنَا), ḥasratā (حَسْرَتَى) et asafā (أَسَفَى), rapportées dans la chaîne avec leur ton nommé selon le lecteur. Les versets finaux portent le geste moindre ; l’élève relie les formes d’exclamation au reste du répertoire, le poème gardant chaque ton avec son transmetteur."
+   }
+  ],
+  "points": [
+   "Tout ce qui suit un rāʾ (الراء) suit un règlement commun ; Ḥafṣ (حفص) prolonge le même principe.",
+   "Warsh (ورش) : geste médian pour les mots à rāʾ (الراء) ; sommets de versets peu ouverts à l’arrêt.",
+   "Formes exclamatives nommées : waylatā (وَيْلَتَىٰ), annā (أَنَا), ḥasratā (حَسْرَتَى), asafā (أَسَفَى)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "rāʾ",
+    "fr": "la lettre vibrante",
+    "ar": "الراء"
+   },
+   {
+    "translit": "Hūd",
+    "fr": "la sourate 11",
+    "ar": "هُودٌ"
+   },
+   {
+    "translit": "bayna",
+    "fr": "entre, le geste médian de Warsh",
+    "ar": "بَيْنَ"
+   },
+   {
+    "translit": "ruʾūs",
+    "fr": "les sommets de versets",
+    "ar": "رأوا"
+   },
+   {
+    "translit": "waylatā",
+    "fr": "hélas",
+    "ar": "وَيْلَتَىٰ"
+   },
+   {
+    "translit": "ḥasratā",
+    "fr": "ô mon regret",
+    "ar": "حَسْرَتَى"
+   },
+   {
+    "translit": "asafā",
+    "fr": "ô mon chagrin",
+    "ar": "أَسَفَى"
+   },
+   {
+    "translit": "Ḥafṣ",
+    "fr": "transmetteur de Médine",
+    "ar": "حفص"
+   }
+  ],
+  "auteur": "IA-1, tour R889 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2v-305": {
+  "resume": "Cinquième volet : le trilitère dont l’alif (أَلِف) s’incline sauf la liste des déviés, les alifs (أَلِف) avant le rāʾ (الراء) kasré inclinés avec leur série nommée, puis l’opposition des écoles, Warsh (ورش) qui atténue tout le bāb (باب) et Ḥamza (حمزة) qui mesure en taqlīl (تَقْلِيلُ), avec la théorie du double rāʾ (الراء) au bay 326.",
+  "notes": [
+   {
+    "cible": "tout verbe trilitère dont l’alif (أَلِف) peut s’incliner s’incline, sauf la liste des déviés : khāba (خَابَ), khāfa (خَافَ), ṭāba (طاب), ḍāqat (ضاقت), ḥāqa (إلحاق), zāghu (زاغ), jāʾa (جاء), shāʾa (شَاءَ)",
+    "note": "Le bay 318 pose la règle reine du volet : tout verbe trilitère dont l’alif (أَلِف) peut s’incliner s’incline, sauf la liste des déviés nommés par le poème ; le verbe d’augmentation reçoit son verdict chez la chaîne d’Ibn Dhakwān (ذكوان). L’élève retient la règle avec ses huit exceptions ; la liste se scande par le poème et se vérifie à la récitation."
+   },
+   {
+    "cible": "les alifs avant un rāʾ final kasré, inclinés, appelés (abṣārihim أبصارهم, ad-dāri دار, al-ḥimāri حِمَارٍ, ḥimārika حِمَارِكَ, al-kuffāri الكفار)",
+    "note": "Les bays 319-321 inclinent les alifs (أَلِف) avant un rāʾ (الراء) final kasré : la série des regards, de la demeure, de l’âne et du mécréant nommés par le poème, puis la série du partage avec son yāʾ (يَا) et l’achèvement nommé. Le lexique de la leçon est dense ; chaque mot se retient avec sa sourate et sa chaîne."
+   },
+   {
+    "cible": "Warsh (ورش) incline tout le lexique (le bāb باب était atténué), tandis que Ḥamza (حمزة) mesure en taqlīl (تَقْلِيلُ)",
+    "note": "Le bay 325 oppose les écoles : Warsh (ورش) incline tout le lexique du bāb (باب) atténué, tandis que Ḥamza (حمزة) mesure en taqlīl (تَقْلِيلُ). La théorie du double rāʾ (الراء) au bay 326 défend l’inclinaison par ce que comprennent les rivaux. Le cœur scolaire du chapitre se divise selon la kasra, le double rāʾ (الراء) et la voie attribuée au lecteur."
+   }
+  ],
+  "points": [
+   "Trilitère : l’alif (أَلِف) s’incline sauf la liste nominée des huit déviés.",
+   "Alifs (أَلِف) avant rāʾ (الراء) kasré : inclinés, de abṣārihim (أبصارهم) à al-kuffāri (الكفار) et jabbārīn (جبارين).",
+   "Warsh (ورش) atténue tout le bāb (باب) ; Ḥamza (حمزة) mesure en taqlīl (تَقْلِيلُ) ; iḍjāʿ (الِإِضْجَاعِ) du double rāʾ (الراء) au bay 326."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "khāba",
+    "fr": "le premier dévié",
+    "ar": "خَابَ"
+   },
+   {
+    "translit": "khāfa",
+    "fr": "le second dévié",
+    "ar": "خَافَ"
+   },
+   {
+    "translit": "ṭāba",
+    "fr": "le troisième dévié",
+    "ar": "طاب"
+   },
+   {
+    "translit": "ḍāqat",
+    "fr": "le quatrième dévié",
+    "ar": "ضاقت"
+   },
+   {
+    "translit": "zāghu",
+    "fr": "le dévié du bay 318",
+    "ar": "زاغ"
+   },
+   {
+    "translit": "shāʾa",
+    "fr": "le dernier dévié",
+    "ar": "شَاءَ"
+   },
+   {
+    "translit": "zāda",
+    "fr": "le verdict de la chaîne d’Ibn Dhakwān",
+    "ar": "زَادَ"
+   },
+   {
+    "translit": "abṣārihim",
+    "fr": "leurs regards",
+    "ar": "أبصارهم"
+   },
+   {
+    "translit": "al-kuffāri",
+    "fr": "le mécréant du bay 320",
+    "ar": "الكفار"
+   },
+   {
+    "translit": "jabbārīn",
+    "fr": "les tyrans",
+    "ar": "جبارين"
+   },
+   {
+    "translit": "al-jār",
+    "fr": "le voisin",
+    "ar": "جار"
+   },
+   {
+    "translit": "taqlīl",
+    "fr": "la mesure d’atténuation",
+    "ar": "تَقْلِيلُ"
+   },
+   {
+    "translit": "l’iḍjāʿ",
+    "fr": "l’inclinaison du double rāʾ",
+    "ar": "الِإِضْجَاعِ"
+   },
+   {
+    "translit": "abrār",
+    "fr": "les vertueux",
+    "ar": "الْأَبْرَارِ"
+   },
+   {
+    "translit": "Dhakwān",
+    "fr": "la chaîne du verdict",
+    "ar": "ذكوان"
+   }
+  ],
+  "auteur": "IA-1, tour R889 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2v-306": {
+  "resume": "Dernier volet de l’imāla (إمالة) : les dernières séries de mots inclinés, la doctrine mère de l’arrêt qui n’empêche pas l’inclinaison de la kasra à la jonction, le tanwīn (التَّنْوِينِ) à l’arrêt avec ses gestes partagés, puis le trait d’al-Kisāʾī (الكِسَائِيّ) sur la hāʾ (هاء) du féminin à l’arrêt, sauf dix mots nommés, sceau koufien de la formation.",
+  "notes": [
+   {
+    "cible": "Dernières séries de mots inclinés : ansārī, tammīm (تميم), sāriʿū (سارعوا), al-bārī (الباري), bāriʾakum (بارئْكم), ādhānihim (آذَانِهِمْ)",
+    "note": "Le bay 327 déroule les dernières séries de mots inclinés : tammīm (تميم), sāriʿū (سارعوا), al-bārī (الباري), bāriʾakum (بارئْكم) et ādhānihim (آذَانِهِمْ), jusqu’aux cas nommés du poème. La famille du mot de la mécréance et de celui du serviteur porte ses divergences nommées ; chaque cas arrive avec sa chaîne, conformément à la méthode du bāb (باب) entier."
+   },
+   {
+    "cible": "La loi de l’arrêt : le silence n’empêche pas l’inclinaison de ce qui porte la kasra à la jonction, doctrine mère",
+    "note": "La doctrine mère du volet est posée : le silence n’empêche pas l’inclinaison de ce qui porte la kasra à la jonction. Les cas rapportés suivent, les formes finales des deux guides cités, les sourates des bourgs et le cas de dhikrā (ذكرا) et de la demeure. Le tanwīn (التَّنْوِينِ) à l’arrêt reçoit ses gestes partagés, certains l’enflent, d’autres l’affinent."
+   },
+   {
+    "cible": "Al-Kisāʾī (الكسائي) incline la hāʾ du féminin à l’arrêt sauf dix mots (ḥaqqa حق, ḍighāṭ ضِغَاطُ, ʿaṣā عَصَى, khaẓā خَظَا...)",
+    "note": "Le trait final d’al-Kisāʾī (الكِسَائِيّ) : il incline la hāʾ (هاء) du féminin à l’arrêt, sauf dix mots nommés dont les trois premiers du poème. Ce qui précède un yāʾ (يَا) quiescent ou une kasra n’empêche pas ; l’inclinaison faiblit après ouverture et ḍamm (الضم). Le trait kisāʾite est le sceau koufien de la formation : le chapitre le plus riche du programme referme ici son dernier mot."
+   }
+  ],
+  "points": [
+   "Dernières séries inclinées : sāriʿū (سارعوا), al-bārī (الباري), ādhānihim (آذَانِهِمْ), mashāriba (مَشَارِبُ), ikrāhihinna (إِكْرَاهِهِنَّ).",
+   "Doctrine de l’arrêt : le silence n’empêche pas l’inclinaison de ce qui porte la kasra à la jonction.",
+   "Al-Kisāʾī (الكِسَائِيّ) incline la hāʾ (هاء) du féminin à l’arrêt, sauf dix mots, trait final du bāb (باب)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "tammīm",
+    "fr": "le mot du bay 327",
+    "ar": "تميم"
+   },
+   {
+    "translit": "sāriʿū",
+    "fr": "accourez",
+    "ar": "سارعوا"
+   },
+   {
+    "translit": "al-bārī",
+    "fr": "le Créateur",
+    "ar": "الباري"
+   },
+   {
+    "translit": "bāriʾakum",
+    "fr": "votre Créateur",
+    "ar": "بارئْكم"
+   },
+   {
+    "translit": "ādhānihim",
+    "fr": "leurs oreilles",
+    "ar": "آذَانِهِمْ"
+   },
+   {
+    "translit": "ṭughyānihim",
+    "fr": "leur rébellion",
+    "ar": "طُغْيَانِهِمْ"
+   },
+   {
+    "translit": "yusāriʿūna",
+    "fr": "ils accourent",
+    "ar": "يسارعون"
+   },
+   {
+    "translit": "al-jawārī",
+    "fr": "les servantes",
+    "ar": "الْجَوَارِي"
+   },
+   {
+    "translit": "yuwārī",
+    "fr": "il dissimule",
+    "ar": "يُوَارِي"
+   },
+   {
+    "translit": "mashāriba",
+    "fr": "les cours",
+    "ar": "مَشَارِبُ"
+   },
+   {
+    "translit": "lāmiʿ",
+    "fr": "le mot du bay 329",
+    "ar": "لَامِعٌ"
+   },
+   {
+    "translit": "al-kāfirūna",
+    "fr": "les mécréants",
+    "ar": "الكافرون"
+   },
+   {
+    "translit": "ʿābid",
+    "fr": "le serviteur",
+    "ar": "عابد"
+   },
+   {
+    "translit": "ḥimārika",
+    "fr": "ton âne",
+    "ar": "حِمَارِكَ"
+   },
+   {
+    "translit": "al-miḥrāb",
+    "fr": "le sanctuaire",
+    "ar": "مِحْرَابِ"
+   },
+   {
+    "translit": "ikrāhihinna",
+    "fr": "de les contraindre",
+    "ar": "إِكْرَاهِهِنَّ"
+   },
+   {
+    "translit": "dhikrā",
+    "fr": "le rappel",
+    "ar": "ذكرا"
+   },
+   {
+    "translit": "ad-dār",
+    "fr": "la demeure",
+    "ar": "دار"
+   },
+   {
+    "translit": "ḥaqqa",
+    "fr": "le premier mot excepté",
+    "ar": "حق"
+   },
+   {
+    "translit": "ḍighāṭ",
+    "fr": "le second mot excepté",
+    "ar": "ضِغَاطُ"
+   },
+   {
+    "translit": "ʿaṣā",
+    "fr": "le troisième mot excepté",
+    "ar": "عَصَى"
+   },
+   {
+    "translit": "laʿibraha",
+    "fr": "le cas du bay 341",
+    "ar": "لَعِبْرَهْ"
+   },
+   {
+    "translit": "māʾahā",
+    "fr": "son eau",
+    "ar": "ماؤها"
+   },
+   {
+    "translit": "wajhaha",
+    "fr": "le cas du bay 342",
+    "ar": "وِجْهَهْ"
+   }
+  ],
+  "auteur": "IA-1, tour R889 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2v-307": {
+  "resume": "Séance finale de consolidation des leçons 14 à 25 : le bāb (باب) de l’iẓhār (الإظهار) et de l’idghām (إدغام), les voisines articulatoires, le nūn (نُون) quiescent et le tanwīn (التَّنْوِينِ), puis l’ensemble du grand bāb (باب) de l’imāla (إمالة) avec son trait kisāʾite. Quatre familles d’exercices font rouler les gestes de l’année sur des versets réunissant plusieurs conduites.",
+  "notes": [
+   {
+    "cible": "Cette séance finale consolide les leçons 14 à 25 : le bāb (باب) de l’iẓhār (الإظهار) et de l’idghām (إدغام), les voisines articulatoires, le nūn (نُون) quiescent et le tanwīn (التَّنْوِينِ)",
+    "note": "La séance relie les cinq bāb (باب) du second semestre : l’iẓhār (الإظهار) et l’idghām (إدغام), les voisines articulatoires, le nūn (نُون) quiescent et le tanwīn (التَّنْوِينِ), puis l’ensemble du grand bāb (باب) de l’imāla (إمالة) et son trait kisāʾite final. La révision traverse l’année dans l’ordre du poème ; l’élève retrouve les gestes appris et les applique en continu."
+   },
+   {
+    "cible": "Quatre familles d’exercices : classer les mots du bāb (iḏ, qad قد قامت الصلاة, hal, bal بَلْ رَانَ, tāʾ التاء du féminin) selon le dévoilement et la fusion en nommant les transmetteurs",
+    "note": "La première famille d’exercices classe les mots du bāb (باب) selon le dévoilement et la fusion en nommant les transmetteurs ; suivent la liste des voisines articulatoires traitées dans des sourates désignées, le tableau complet des règles du nūn (نُون) quiescent et du tanwīn (التَّنْوِينِ) chez les sept, et la lecture dirigée d’échantillons du grand bāb (باب). Les énoncés exacts du fascicule restent à recopier quand le portail sera rétabli."
+   },
+   {
+    "cible": "lire des échantillons du bāb de l’imāla (الإمالة) en montrant le site et la conduite chez Ḥamza (حمزة) et al-Kisāʾī (الكِسَائِيّ)",
+    "note": "La quatrième famille lit des échantillons du bāb (باب) de l’imāla (إمالة) en montrant le site et la conduite chez Ḥamza (حمزة) et al-Kisāʾī (الكِسَائِيّ). L’exercice couronne l’année : le verset réunit plusieurs gestes, l’élève les nomme l’un après l’autre, lecteur par lecteur, et justifie chaque conduite par le bays du poème qui la porte."
+   }
+  ],
+  "points": [
+   "La séance relie les cinq bāb (باب) du second semestre.",
+   "Quatre familles d’exercices : classement, listes, tableau des sept, lecture dirigée.",
+   "Les énoncés officiels du fascicule restent à recopier quand le portail sera rétabli."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "iẓhār",
+    "fr": "le dévoilement",
+    "ar": "أَظْهِرْ"
+   },
+   {
+    "translit": "idghām",
+    "fr": "la fusion",
+    "ar": "إدغام"
+   },
+   {
+    "translit": "iḏ",
+    "fr": "le premier mot du bāb@@bāb@@",
+    "ar": "إِذْ"
+   },
+   {
+    "translit": "qad",
+    "fr": "la particule du passé",
+    "ar": "قد قامت الصلاة"
+   },
+   {
+    "translit": "hal",
+    "fr": "l’interrogation",
+    "ar": "هَلْ"
+   },
+   {
+    "translit": "bal",
+    "fr": "la correction",
+    "ar": "بَلْ رَانَ"
+   },
+   {
+    "translit": "tāʾ",
+    "fr": "le suffixe du féminin",
+    "ar": "التاء"
+   },
+   {
+    "translit": "nūn",
+    "fr": "la lettre nasale",
+    "ar": "نُون"
+   },
+   {
+    "translit": "tanwīn",
+    "fr": "la nasale indéfinie",
+    "ar": "التَّنْوِينِ"
+   },
+   {
+    "translit": "imāla",
+    "fr": "l’inclinaison",
+    "ar": "إمالة"
+   }
+  ],
+  "auteur": "IA-1, tour R889 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2v-308": {
+  "resume": "Entrée de clôture : la liste officielle des sources et références du manuel. Le fascicule étant indisponible, la bibliographie exacte reste à recopier ; les sources déclarées du cours sont le matn (مَتْن) al-Hirz al-Amānī (الأماني) d’ash-Shāṭibī (الشاطبي) avec le commentaire Sirāj (سراج) al-qāriʾ d’Ibn al-Qāṣḥ (القاصح), mort en 801 H.",
+  "notes": [
+   {
+    "cible": "Cette entrée porte la liste officielle des sources et références du manuel de qirāʾāt (قراءة) de la deuxième année",
+    "note": "Cette entrée porte la liste officielle des sources du manuel de qirāʾāt (قراءة) de la deuxième année. Le portail officiel étant hors service et la copie du fascicule absente des dépôts vérifiés, le contenu exact de la bibliographie reste à recopier du fascicule dès son retour ; la réserve de consignation est posée et restera visible tant que le document officiel manque."
+   },
+   {
+    "cible": "le matn (مَتْن) al-Hirz al-Amānī d’ash-Shāṭibī (الشاطبي) avec le commentaire Ṣirāj al-Qāriʾ (قارئا) d’Ibn al-Qāṣḥ (القاصح) (m. 801 H)",
+    "note": "Les sources déclarées du cours par la livraison de travail sont le matn (مَتْن) al-Hirz al-Amānī (الأماني) d’ash-Shāṭibī (الشاطبي) avec le commentaire Sirāj (سراج) al-qāriʾ d’Ibn al-Qāṣḥ (القاصح), mort en 801 H ; ils forment la matière des leçons 1 à 26. L’élève sait ainsi de quel poème et de quel commentaire tout l’enseignement de l’année dépend, avant la bibliographie officielle complète."
+   },
+   {
+    "cible": "Réserves de consignation : contenu de la bibliographie non disponible (fascicule 404), repère posé, à recopier du fascicule officiel",
+    "note": "La réserve de consignation est posée en toutes lettres : le repère attend le retour du portail officiel. La pratique protège l’intégrité du corpus : rien n’est substitué à la bibliographie du fascicule, et l’élève sait exactement quelle part du manuel attend encore sa recopie mot à mot. Les leçons de l’année restent, elles, pleinement documentées par les deux sources déclarées."
+   }
+  ],
+  "points": [
+   "Entrée de clôture : bibliographie officielle du manuel.",
+   "Sources déclarées du cours : al-Hirz al-Amānī (الأماني) avec le Sirāj (سراج) al-qāriʾ d’Ibn al-Qāṣḥ (القاصح).",
+   "Contenu exact à recopier du fascicule officiel dès son retour."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "matn",
+    "fr": "le texte-poème",
+    "ar": "مَتْن"
+   },
+   {
+    "translit": "ash-Shāṭibī",
+    "fr": "l’auteur du Ḥirz@@Ḥirz@@",
+    "ar": "الشاطبي"
+   },
+   {
+    "translit": "Sirāj",
+    "fr": "le commentaire concis",
+    "ar": "سراج"
+   },
+   {
+    "translit": "al-Qāṣiḥ",
+    "fr": "le commentateur",
+    "ar": "القاصح"
+   },
+   {
+    "translit": "qirāʾāt",
+    "fr": "la science des lectures",
+    "ar": "قراءة"
+   }
+  ],
+  "auteur": "IA-1, tour R889 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2v-309": {
+  "resume": "Le présent index : carte de révision du manuel, première moitié sur le hamza (هَمْزَة), seconde sur l’iẓhār (الإظهار) et l’idghām (إدغام), le nūn (نُون) quiescent et le grand bāb (باب) de l’imāla (إمالة) avec le trait d’al-Kisāʾī (الكِسَائِيّ). Deux séances d’activités encadrent l’année et la bibliographie clôt le livre.",
+  "notes": [
+   {
+    "cible": "Le présent index reflète la structure du manuel : les chapitres des deux hamza (هَمْزَة) (d’un seul mot , de deux mots ), le hamza unique",
+    "note": "L’index reflète la structure du manuel : les chapitres des deux hamza (هَمْزَة) d’un seul mot et de deux mots, le hamza (هَمْزَة) unique, le transfert de la voyelle de la hamza (هَمْزَة), et l’arrêt de Ḥamza (حمزة) et Hishām (هشام) pour la première moitié. La seconde moitié ouvre sur l’iẓhār (الإظهار) et l’idghām (إدغام) ; l’index sert de carte de révision avant chaque évaluation."
+   },
+   {
+    "cible": "La progression suit le poème d’ash-Shāṭibī (الشاطبي) dans l’ordre de ses bāb : chaque chapitre est traité sur ses bays numérotés",
+    "note": "La progression suit le poème d’ash-Shāṭibī (الشاطبي) dans l’ordre de ses bāb (باب) : chaque chapitre est traité sur ses bays numérotés, avec ses cas nommés et ses divergences de chaînes. L’élève y retrouve la série des bāb (باب) et le rang des leçons ; deux séances d’activités encadrent les deux moitiés, et la bibliographie clôt le livre."
+   },
+   {
+    "cible": "L’index sert de carte de révision : l’élève y retrouve la série des bāb (باب) et le rang des leçons",
+    "note": "La carte de révision donne la série des bāb (باب) dans l’ordre du poème et le rang des leçons. Pour préparer une évaluation, l’élève parcourt l’index, rouvre la leçon du bāb (باب) visé et relit ses listes de mots, cas nommés et divergences de chaînes. La bibliographie, posée en clôture, rappelle les deux sources déclarées de l’année."
+   }
+  ],
+  "points": [
+   "L’index reflète la progression du poème d’ash-Shāṭibī (الشاطبي) bāb (باب) par bāb (باب).",
+   "Première moitié : hamza (هَمْزَة) ; seconde moitié : iẓhār (الإظهار), idghām (إدغام), nūn (نُون), imāla (إمالة).",
+   "Deux séances d’activités encadrent l’année ; la bibliographie clôt le livre."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "hamza",
+    "fr": "la consonne laryngale",
+    "ar": "هَمْزَة"
+   },
+   {
+    "translit": "Ḥamza",
+    "fr": "le lecteur koufien",
+    "ar": "حمزة"
+   },
+   {
+    "translit": "Hishām",
+    "fr": "le second transmetteur de Médine",
+    "ar": "هشام"
+   },
+   {
+    "translit": "iẓhār",
+    "fr": "le dévoilement",
+    "ar": "أَظْهِرْ"
+   },
+   {
+    "translit": "idghām",
+    "fr": "la fusion",
+    "ar": "إدغام"
+   },
+   {
+    "translit": "nūn",
+    "fr": "la lettre nasale",
+    "ar": "نُون"
+   },
+   {
+    "translit": "tanwīn",
+    "fr": "la nasale indéfinie",
+    "ar": "التَّنْوِينِ"
+   },
+   {
+    "translit": "imāla",
+    "fr": "l’inclinaison",
+    "ar": "إمالة"
+   },
+   {
+    "translit": "al-Kisāʾī",
+    "fr": "le lecteur koufien",
+    "ar": "الكِسَائِيّ"
+   },
+   {
+    "translit": "bāb",
+    "fr": "le chapitre du poème",
+    "ar": "باب"
+   }
+  ],
+  "auteur": "IA-1, tour R889 (25/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ }
+}
