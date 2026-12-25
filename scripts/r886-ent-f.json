@@ -1,0 +1,487 @@
+{
+ "19517": {
+  "resume": "Suite de l’exposé du ḍamān (ضمان) : après le porteur (ḥamīl الحميل) unique, le matn (مَتْن) du Mukhtaṣar (المُخْتَصَر) traite la pluralité des porteurs (ḥumalāʾ الحملاء), simples ou solidaires (ghurmāʾ الغرماء), et le portage (ḥimāla الحمالة) stipulé de certains par d’autres. La leçon suit le recours du payeur qui a acquitté au-delà de son dû et livre la divergence sur la reprise de sa part propre, illustrée par l’exemple mudawwanien des six acheteurs.",
+  "notes": [
+   {
+    "cible": "Et si les porteurs (ḥumalāʾ) sont nombreux, chacun est suivi pour sa part",
+    "note": "Le matn oppose deux régimes de pluralité : les porteurs non solidaires répondent chacun pour sa seule part ; les porteurs solidaires (ghurmāʾ الغرماء) répondent chacun du tout quand les autres sont démunis ou disparus. Le portage (ḥimāla الحمالة) stipulé inverse la règle : le créancier suit chacun pour le tout selon leur rang, avec la clause « lequel d’entre vous je veux, j’en prends mon droit » ; sinon certains ne sont suivis pour le tout que dans la science (al-ʿilm علم) ou l’absence (al-ghayba غيبة)."
+   },
+   {
+    "cible": "recouvre tout ce qui est sur le maqlī, celui qu’il rencontre",
+    "note": "Le payeur qui a défrayé au-delà de ce qui lui incombait, le muʿaddī (معدي), recourt contre celui de ses pareils qu’il rencontre pour ce qui est sur celui-ci en propre, puis égalise le reste entre tous par parts décroissantes. Le commentaire déroule l’exemple de trois porteurs : cent pour sa part et deux cents pour le compagnon, puis cent et cinquante, puis cinquante. Khalīl (خَلِيل) avait lui-même introduit l’exemple des six acheteurs pour six cents dans son matn, repris de la Mudawwana (المدونة الكبرى)."
+   },
+   {
+    "cible": "le payeur recourt contre celui de ses compagnons qu’il a rencontré pour la moitié",
+    "note": "La leçon conserve la divergence des docteurs sur la part propre du payeur : selon l’avis retenu (al-muʿtamad المعتمد), il ne recouvre rien de ce qui le concerne spécialement, à l’image de sa non-récupération chez les porteurs ghurmāʾ (الغرماء) ; selon l’avis plié (maṭwiyy المطوي), non énoncé par le compilateur mais restitué, il partage tout : cent chacun sur les deux cents, puis chacun recourt pour cinquante. Le fruit du différend interroge encore les cautionnaires (kufalāʾ الكفلاء) sur la moitié du cent."
+   },
+   {
+    "cible": "comme s’il était établi sur lui d’une dette d’origine",
+    "note": "Dans l’exploitation, Ibn Ruchd fixe la règle de la ṣafaqa (صفقة) unique : chaque porteur n’est tenu que de ce qui le représente, sauf stipulation ; celui qui acquitte sa part n’a point de recours, car il ne l’a acquittée que pour lui-même, comme une dette d’origine (aṣl الأصل). L’avis d’Abū (أَبُو) Isḥāq (إِسْحَاقُ) at-Tūnisī (التونسي), qui admet le recours, est écarté au profit du droit (aṣ-ṣawāb الصواب) ; la leçon s’achève sur la sharīʿa (الشَّرِيعَة) sage, son contrôle (aḍ-ḍabṭ ضبط) des droits et la fidélité aux pactes."
+   }
+  ],
+  "points": [
+   "Deux régimes gouvernent la pluralité des porteurs (ḥumalāʾ الحملاء) : la part propre pour les non solidaires, le tout pour les solidaires quand les autres sont démunis ou disparus.",
+   "Le portage (ḥimāla الحمالة) stipulé porte chaque porteur au tout, avec la clause du choix du créancier, « lequel d’entre vous je veux, j’en prends mon droit ».",
+   "Le payeur qui a acquitté au-delà de son dû, le muʿaddī (معدي), prend du pareil rencontré le tout puis égalise, mécanique montrée sur trois porteurs puis six acheteurs.",
+   "Sur la part propre du payeur, l’avis retenu (al-muʿtamad المعتمد) refuse tout recours, l’avis plié (maṭwiyy المطوي) partage le défrayé, et Ibn Ruchd retient le droit (aṣ-ṣawāb الصواب)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ḍamān",
+    "ar": "ضمان",
+    "fr": "le garantissement d’une dette"
+   },
+   {
+    "translit": "ḥamīl",
+    "ar": "الحميل",
+    "fr": "le porteur, garant ou cautionnaire"
+   },
+   {
+    "translit": "ḥumalāʾ",
+    "ar": "الحملاء",
+    "fr": "les porteurs, pluriel de ḥamīl"
+   },
+   {
+    "translit": "ghurmāʾ",
+    "ar": "الغرماء",
+    "fr": "les porteurs solidaires, chacun porteur du tout"
+   },
+   {
+    "translit": "ḥaṣṣa",
+    "ar": "حصة",
+    "fr": "la part propre de chacun"
+   },
+   {
+    "translit": "ḥimāla",
+    "ar": "الحمالة",
+    "fr": "le portage de certains porteurs par d’autres"
+   },
+   {
+    "translit": "muʿaddī",
+    "ar": "معدي",
+    "fr": "celui qui a acquitté au-delà de son dû"
+   },
+   {
+    "translit": "al-muʿaddā",
+    "ar": "مُعَدّاً",
+    "fr": "ce qui devait être acquitté pour lui-même"
+   },
+   {
+    "translit": "al-malqī",
+    "ar": "الْمَلْقِيّ",
+    "fr": "celui que le payeur rencontre"
+   },
+   {
+    "translit": "al-gharim",
+    "ar": "غرم",
+    "fr": "le payeur, celui qui a défrayé"
+   },
+   {
+    "translit": "kufalāʾ",
+    "ar": "الكفلاء",
+    "fr": "les cautionnaires"
+   },
+   {
+    "translit": "al-muʿtamad",
+    "ar": "المعتمد",
+    "fr": "l’avis retenu par le plus grand nombre"
+   },
+   {
+    "translit": "maṭwiyy",
+    "ar": "المطوي",
+    "fr": "dit plié, l’avis sous-entendu"
+   },
+   {
+    "translit": "ṣafaqa",
+    "ar": "صفقة",
+    "fr": "la transaction unique"
+   }
+  ]
+ },
+ "19537": {
+  "resume": "Le Mukhtaṣar (المُخْتَصَر) ouvre le bāb (باب) de la charika : Khalīl (خَلِيل) la définit comme une permission de disposer pour tous deux, valide de l’homme du mandat (at-tawkīl التوكيل) et de la confiance, et la lie par ce que la coutume (al-ʿurf عرف) indique. La leçon énumère les compositions licites, le ḍamān (ضمان) des biens mêlés, puis les compositions invalides, un or et un argent, deux aliments.",
+  "notes": [
+   {
+    "cible": "une permission de disposer pour tous deux, avec leurs propres personnes",
+    "note": "Le commentaire déplie la définition en trois moments : la permission de disposer est comme le genre, elle inclut la procuration (al-wakāla الوكالة) et le qirāḍ (الْقِرَاضِ) ; « pour tous deux » est le séparateur (al-faṣl فصل) qui fait sortir la procuration réciproque, chacun ne mandant que pour le mandant ; « avec leurs propres personnes » fait sortir les formes du qirāḍ sans persistance de la disposition. Le duel n’implique rien : la charika vaut entre plus de deux, la règle portant sur la formule (al-ṣīgha صيغة)."
+   },
+   {
+    "cible": "le jugement de la charika est la licéité dans l’ensemble",
+    "note": "La licéité est prouvée par le Livre, la Sunna (سُنَّة) et le consensus ; du Livre, la glose « et les khulaṭāʾ (خلطاء) » ; de la Sunna, le ḥadīth (حَدِيث) du troisième des deux associés, commenté par al-Manāwī (المناوي) et aṭ-Ṭaybī (الطيبي) : la baraka demeure tant que nul ne trahit le dépôt (al-amāna الأمانة). La charika n’est valide que du pubère discernant, apte à mandater et à se confier : l’enfant (aṣ-ṣabī الصبي), l’insensé (al-mağnūn المجنون) et le prodigue (as-safīh السفيه) en sont exclus."
+   },
+   {
+    "cible": "si les deux se mélangent, fût-ce par décision",
+    "note": "Le ḍamān (ضمان) du bien associé suit le mélange : réel, ou même par décision quand un bien tenu à part remis à un tiers s’égare, la perte est des deux ; sans mélange, elle reste au compte du maître seul. Ce qui fut acheté après le péri se partage, la moitié du prix sur le maître du péri ; s’il savait de la perdition, le matn (مَتْن) hésite : avant sa science le partage, après le choix du maître du péri, sauf allégation de la prise pour soi."
+   },
+   {
+    "cible": "ni par un or et un argent, ni par deux aliments",
+    "note": "Deux compositions invalident la charika : l’or et l’argent réunis, car s’y joignent le change (aṣ-ṣarf الصرف) et l’association, chacun reprenant son capital en cas d’opération ; et deux aliments, dussent-ils s’accorder, parce que cela mènerait à vendre l’aliment avant sa saisie (al-qabḍ قبض). Le numéraire (an-naqd النقد) absent n’empêche pas la société s’il est proche, comme les deux jours, et qu’on n’ait point commercé du présent avant sa présence. La leçon s’achève sur la baraka des associés fidèles et le dessein moral (al-maqṣad المقصد al-ğawdī المقصد الجودي)."
+   }
+  ],
+  "points": [
+   "La définition de Khalīl (خَلِيل) analyse la société en genre, séparateur et précision, et réserve la capacité au pubère discernant, homme du mandat et de la confiance.",
+   "La société se lie par ce que la coutume indique, nous nous sommes associés, sans mélange ni commerce requis, excepté la culture qui demande le travail selon Ibn al-Qāsim (الْقَاسِم).",
+   "Les compositions licites vont des deux ors et argents, frappe accordée, aux deux marchandises quelles qu’elles soient, la valeur s’estimant le jour de l’apport, point au jour de la perdition.",
+   "L’exploitation du Muwaṭṭaʾ (الْمُوَطَّأ) oppose l’avance du prix pour vendre, simple prêt (salaf سلف) conditionné refusé, et l’association à la moitié déjà achetée, vente nouvelle licite."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "al-ahlīya",
+    "ar": "أهلية",
+    "fr": "la capacité juridique de s’associer"
+   },
+   {
+    "translit": "at-tawkīl",
+    "ar": "التوكيل",
+    "fr": "le mandat, nommer un autre en sa place"
+   },
+   {
+    "translit": "al-wakāla",
+    "ar": "الوكالة",
+    "fr": "la procuration acceptée avec ses règles"
+   },
+   {
+    "translit": "al-ʿurf",
+    "ar": "عرف",
+    "fr": "la coutume que les natures reçoivent avec acceptation"
+   },
+   {
+    "translit": "aṣ-ṣarf",
+    "ar": "الصرف",
+    "fr": "le change, vente d’une monnaie contre une autre"
+   },
+   {
+    "translit": "an-naqd",
+    "ar": "النقد",
+    "fr": "le numéraire, opposé au différé"
+   },
+   {
+    "translit": "an-nasīʾa",
+    "ar": "نَسِيَ",
+    "fr": "le différé"
+   },
+   {
+    "translit": "qirāḍ",
+    "ar": "الْقِرَاضِ",
+    "fr": "le prêt à part connue du profit"
+   },
+   {
+    "translit": "charīk",
+    "ar": "شريك",
+    "fr": "l’associé"
+   },
+   {
+    "translit": "churakāʾ",
+    "ar": "الشُّرَكَاءِ",
+    "fr": "les associés, pluriel de charīk"
+   },
+   {
+    "translit": "khulaṭāʾ",
+    "ar": "خلطاء",
+    "fr": "les associés nommés par le verset"
+   },
+   {
+    "translit": "al-khalṭ",
+    "ar": "خلط",
+    "fr": "le mélange des deux biens"
+   },
+   {
+    "translit": "at-tālif",
+    "ar": "التالف",
+    "fr": "le péri, ce qui s’en est allé"
+   },
+   {
+    "translit": "al-amāna",
+    "ar": "الأمانة",
+    "fr": "le dépôt fidèlement acquitté"
+   }
+  ]
+ },
+ "19544": {
+  "resume": "Après la constitution de la société, Khalīl (خَلِيل) traite la mufāwaḍa (المفاوضة), où chacun des deux remet à l’autre la libre disposition du bien de la charika, fût-ce en un genre. La leçon fixe ses deux types, générale et particulière, la liste des dispositions permises à l’un des deux sans permission, puis les figures d’istibdād (استبداد) dont le profit et la perte demeurent au seul s’arrogant.",
+  "notes": [
+   {
+    "cible": "s’ils ont tous deux donné libre la disposition, fût-ce en un genre, c’est la mufāwaḍa",
+    "note": "La mufāwaḍa (المفاوضة) est la remise réciproque : après l’entrée en vigueur de la société, chacun donne à l’autre la disposition du présent et de l’absent, quand la libération porte sur tous les genres ou même sur un seul. Deux types s’en suivent : générale, tous les genres, particulière, un genre. Et ne la corrompt point l’isolement de l’un par un bien hors de la société, quand les deux sont égaux dans le travail."
+   },
+   {
+    "cible": "qu’il fasse un don d’une part du bien de la charika",
+    "note": "Les dispositions permises sans permission : don pour s’attacher les gens (istaʾlafa اسْتَأْلَفَ) ou donné léger, prêt d’usage (nārā نَارًا) ; envoi d’un bien à qui achètera une marchandise d’une telle ville ; muqāraḍa (المقارض) si le bien s’élargit ; dépôt (al-wadīʾa وَدِيّ) pour excuse, la perte pesant sur le disposant ; association avec un étranger sur une part déterminée ; reprise ; tawliya s’il craint la dépréciation ; retour pour défaut ; reconnaissance de dette pour qui n’est pas suspect ; vente à crédit permise, achat à crédit non."
+   },
+   {
+    "cible": "et qui commerce avec un dépôt, au profit et à la perte",
+    "note": "Le troisième axe traite l’istibdād (استبداد) : le preneur de qirāḍ (الْقِرَاضِ) seul est un salarié, au profit et à la perte ; l’emprunteur d’une bête sans permission s’arroge la location et porte la garantie, son associé pouvant dire : « tu l’aurais louée, ne garantis donc point » ; le commerçant avec un dépôt supporte seul profit et perte, sauf science et consentement de l’associé : le profit est alors entre les deux et la perte sur eux deux, comme dans la Mudawwana (المدونة الكبرى)."
+   },
+   {
+    "cible": "tout associé est un indivisaire, et tout indivisaire n’est pas un associé",
+    "note": "L’exploitation donne à réfléchir par Ibn Ruchd al-Ğadd : l’associé partage avec son compagnon les capitaux des biens, l’indivisaire (khalīṭ الخليط) n’a que sa main circulant sur un bien mêlé ; tout associé est donc indivisaire, l’inverse est faux, l’indivision étant plus générale que l’association. Trois fentes de versets demeurent vides, identifiées par les gloses du commentaire, dont celle des khulaṭāʾ (خلطاء) nommés pour des brebis dont les corps mêmes ne furent point associés."
+   }
+  ],
+  "points": [
+   "La mufāwaḍa (المفاوضة) remet réciproquement la libre disposition du bien de la société, valable même en un genre, sans se corrompre par l’isolement de l’un des deux.",
+   "Chacun des deux peut donner, envoyer pour acheter, conclure muqāraḍa (المقارض), déposer pour excuse, associer un étranger en part déterminée, reprendre, vendre au prix d’achat, accepter le retour pour défaut.",
+   "Trois figures d’istibdād (استبداد) s’arrogent profit et perte : le preneur de qirāḍ (الْقِرَاضِ) salarié, l’emprunteur de bête, le commerçant avec dépôt, sauf science et consentement du compagnon.",
+   "L’exploitation distingue l’associé, qui partage les capitaux, et l’indivisaire (khalīṭ الخليط), dont la seule main circule sur le bien mêlé, l’indivision étant plus générale que l’association."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "mufāwaḍa",
+    "ar": "المفاوضة",
+    "fr": "la remise réciproque de la libre disposition"
+   },
+   {
+    "translit": "muqāraḍa",
+    "ar": "المقارض",
+    "fr": "donner une part du bien à qui commercera contre une part du profit"
+   },
+   {
+    "translit": "qirāḍ",
+    "ar": "الْقِرَاضِ",
+    "fr": "le prêt à part connue du profit"
+   },
+   {
+    "translit": "al-iqāla",
+    "ar": "الإقالة",
+    "fr": "la reprise, résilier ce qui fut vendu"
+   },
+   {
+    "translit": "istibdād",
+    "ar": "استبداد",
+    "fr": "l’isolement, disposer sans le consentement du compagnon"
+   },
+   {
+    "translit": "nārā",
+    "ar": "نَارًا",
+    "fr": "le prêt d’usage d’un outil"
+   },
+   {
+    "translit": "istaʾlafa",
+    "ar": "اسْتَأْلَفَ",
+    "fr": "s’attacher les gens par le don"
+   },
+   {
+    "translit": "maʿīb",
+    "ar": "المعيب",
+    "fr": "le défaut ancien de la marchandise"
+   },
+   {
+    "translit": "iṭlāq",
+    "ar": "إطلاق",
+    "fr": "la libération totale de la disposition"
+   },
+   {
+    "translit": "al-wadīʾa",
+    "ar": "وَدِيّ",
+    "fr": "le dépôt confié à un homme de confiance"
+   },
+   {
+    "translit": "khalīṭ",
+    "ar": "الخليط",
+    "fr": "l’indivisaire, dont la main circule sur le bien mêlé"
+   },
+   {
+    "translit": "charīk",
+    "ar": "شريك",
+    "fr": "l’associé qui partage les capitaux"
+   },
+   {
+    "translit": "raqaba",
+    "ar": "الرقبة",
+    "fr": "les capitaux du bien, sa tête"
+   },
+   {
+    "translit": "ʿinān",
+    "ar": "عَنَانَ",
+    "fr": "la forme liée où la disposition requiert le consentement"
+   }
+  ]
+ },
+ "19601": {
+  "resume": "Poursuite de la mufāwaḍa (المفاوضة) : chacun des deux associés y dispose comme un wakīl (وكيل), sans être mandataire en vérité, le profit et la perte suivant la mesure des deux capitaux. La leçon traite la corruption par la condition de disparité, les gestes permis après le contrat, puis les jugements du litige (tanāzuʿ تنازع) : péremption et perte, convenable, demi, exclusivité, prise et ṣadāq (الصداق), avec la bayyina et l’année écoulée.",
+  "notes": [
+   {
+    "cible": "chacun des deux associés dans la mufāwaḍa est comme le wakīl de l’autre",
+    "note": "La wakāla (الوكالة) de l’associé est par analogie, non en vérité : il est associé, et l’associé n’est pas le wakīl (وكيل), car la société même lui donne le pouvoir de disposer. La restitution du bien vendu défectueux pèse sur le présent qui n’a pas disposé, comme sur l’absent d’une absence lointaine ; sinon l’acheteur attend. Et le profit et la perte se règlent à la mesure des deux capitaux ; la condition de disparité corrompt la société, chacun ayant alors le salaire de son œuvre pour l’autre."
+   },
+   {
+    "cible": "et le salaf, et la hiba après le contrat",
+    "note": "Trois gestes demeurent permis entre les associés, le tabarruʾ (تبرأ) d’une part de profit ou d’œuvre, le salaf (سلف) et la hiba, mais après le contrat seulement : avant ou dans le contrat, ils ouvriraient la disparité ou le soupçon (tuhma تهمة) d’un profit attiré (ğarr جر an-nafʿ نفع), comme si l’on avait conditionné le don pour attirer l’avantage. Si nul profit n’est attiré, cela demeure permis dès le contrat, le commentaire suivant ici le sens apparent du matn (مَتْن)."
+   },
+   {
+    "cible": "la parole est au revendicateur de la péremption, qui est ce qui naît sans mouvement",
+    "note": "En litige, la présomption favorise le détenteur : il est l’amīn (الأمين) du bien de la société, donc la parole lui est donnée sur la péremption, qui naît sans mouvement, et sur la perte, qui naît d’un mouvement, tant que bayyina ou indices ne le démentent. Si son démenti se manifeste, il garantit et est frappé d’amende, car l’amīn garantit à la négligence (farṭ فرط). Le convenable (lāʾiq اللائق) se limite à la nourriture et au vêtement de lui et de ses personnes à charge (ʿiyāl عِيال)."
+   },
+   {
+    "cible": "sauf si le temps s’allonge, depuis le jour du paiement, à une année",
+    "note": "Le ṣadāq (الصداق) payé pour l’associé est présumé du bien de la société, le payeur s’étant tenu à l’original (aṣl الأصل) ; mais l’année écoulée atteste la véracité du débiteur et renverse la présomption vers son bien propre, sauf bayyina reçue à la manière de l’héritage. La reconnaissance d’une dette après séparation ou mort ne vaut que comme témoignage, le bénéficiaire complétant par son serment ; et l’entretien (nafaqa نفقة) et l’habillement des associés et de leurs personnes à charge rapprochées sont abolis du bien de la société."
+   }
+  ],
+  "points": [
+   "Chacun des deux associés dispose comme un wakīl (وكيل) sans l’être en vérité, la restitution pesant sur le présent qui n’a pas disposé, et le profit comme la perte suivant la mesure des capitaux.",
+   "La condition de disparité corrompt la société : après œuvre, le profit se partage aux capitaux et chacun recourt pour le sixième ou le salaire de son œuvre, à la manière de la munāṣafa (المناصفة).",
+   "Les litiges suivent des présomptions : parole au détenteur fidèle (amīn الأمين) pour péremption et perte, au revendicateur du demi avec serment, la coparticipation étant portée sur le demi en leur contestation.",
+   "L’exploitation d’ach-Chāmil (الشامل) de Bahrām (بهرام) condense le matn (مَتْن) : dépôt commerçé par transgression, moindre profit et perte entière pour le transgresseur, préférence corruptrice, sixième contesté partagé ou tranché par deux serments."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "mufāwaḍa",
+    "ar": "المفاوضة",
+    "fr": "la remise réciproque de la libre disposition"
+   },
+   {
+    "translit": "wakīl",
+    "ar": "وكيل",
+    "fr": "le mandataire, figure par analogie"
+   },
+   {
+    "translit": "tanāzuʿ",
+    "ar": "تنازع",
+    "fr": "le litige entre les deux associés"
+   },
+   {
+    "translit": "al-qaḍāʾ",
+    "ar": "القضاء",
+    "fr": "le jugement qui tranche le différend"
+   },
+   {
+    "translit": "tabarruʾ",
+    "ar": "تبرأ",
+    "fr": "le geste gratuit, donner sans contrepartie"
+   },
+   {
+    "translit": "iqrār",
+    "ar": "الإقرار",
+    "fr": "la reconnaissance d’une dette"
+   },
+   {
+    "translit": "ṣadāq",
+    "ar": "الصداق",
+    "fr": "le douaire versé pour l’épouse"
+   },
+   {
+    "translit": "lāʾiq",
+    "ar": "اللائق",
+    "fr": "le convenable, ce qui convient"
+   },
+   {
+    "translit": "tālif",
+    "ar": "التالف",
+    "fr": "le péri, ce qui se perd et périt"
+   },
+   {
+    "translit": "munāṣafa",
+    "ar": "المناصفة",
+    "fr": "l’association à l’égal, au demi"
+   },
+   {
+    "translit": "amīn",
+    "ar": "الأمين",
+    "fr": "le dépositaire fidèle du bien"
+   },
+   {
+    "translit": "farṭ",
+    "ar": "فرط",
+    "fr": "la négligence qui oblige à la garantie"
+   },
+   {
+    "translit": "ʿiyāl",
+    "ar": "عِيال",
+    "fr": "les personnes à charge"
+   },
+   {
+    "translit": "ikhtiṣāṣ",
+    "ar": "اختصاص",
+    "fr": "l’exclusivité dans la détention"
+   }
+  ]
+ },
+ "19670": {
+  "resume": "La leçon ouvre la charika de ʿinān (عَنَانَ) : la forme liée où les associés conditionnent la négation de l’istibdād (استبداد), ne faisant aucune action sans la permission du compagnon. Elle définit le terme puis expose ce qui est permis : la dépense commune dans les poussins, la wakāla (الوكالة) restreinte, le comptant de la part et l’avance du tiers, bornée par l’expérience du marché de l’acheteur.",
+  "notes": [
+   {
+    "cible": "Et s’ils conditionnent la négation de l’istibdād (استبداد), c’est la ʿinān",
+    "note": "Le commentaire donne la mesure du terme : en langue, l’ʿinān (عَنَانَ), avec la kasra de la ʿayn (عين) et l’allègement de la nūn (نُون), est la bride par laquelle on conduit la bête ; en convention, Ibn ʿArafah (عرفه) définit la compagnie de l’associé spécifié, où chacun ne vend que par la permission de l’autre, comme s’il avait pris l’avant-tête de son compagnon pour ne rien faire sans lui. Ibn Ruchd ajoute qu’elle est licite entre tous les gens qui s’accordent, et contraignante pour les gens des marchés."
+   },
+   {
+    "cible": "il est permis aux deux associés de s’accorder à dépenser",
+    "note": "La première licence porte sur la dépense commune : le détenteur d’oiseaux et la détentrice de volailles s’accordent à dépenser chacun sur ce qu’ils tiennent en main, la société portant sur les poussins dont la couvaison a besoin ; la condition est que chaque oiseau demeure dans la propriété de son détenteur, la dépense commune régnant sur des capitaux séparés, mâle et femelle, oiseau et volaille."
+   },
+   {
+    "cible": "c’est alors une wakāla de sa part dans la moitié de la marchandise",
+    "note": "Dire à un homme : « achète telle marchandise pour moi et pour toi », crée une wakāla (الوكالة) restreinte à l’achat : le mandataire ne peut vendre la moitié de son associé sans sa permission. La compagnie naît de l’achat même, ce qui explique le silence du matn (مَتْن), qui n’explicite que la wakāla, seule à avoir pu demeurer cachée. Le compilateur ne fait qu’indiquer ce que chacun savait déjà de la naissance de la société par l’achat."
+   },
+   {
+    "cible": "car c’est là un usage connu de sa part envers lui",
+    "note": "Le comptant de la part est une avance d’usage connu, dégagée de toute condition, qui n’ouvre que la revendication ; si l’ordonnateur ajoute : « et je te la vends », l’avance attire le profit sans corrompre la vente, faute d’effet sur son essence, et l’avanceur a un don récompensé (juʿl جعل) pareil. La rétention (ḥabs حَبْس) de la marchandise n’est admise que si l’on dit : « et retiens-la », alors comme le gage (rahn رَهْن), ou si l’ordonnateur est de ceux dont on craint l’opposition."
+   }
+  ],
+  "points": [
+   "La charika de ʿinān (عَنَانَ) lie la remise de la disposition à la permission du compagnon, la bride tenue qui distingue cette forme de la mufāwaḍa (المفاوضة) entière.",
+   "La dépense commune dans les poussins est licite pendant la couvaison, chaque oiseau demeurant la propriété de son détenteur, pour le besoin qu’en a la compagnie.",
+   "Le comptant passé pour la part d’autrui est une avance d’usage connu ; conditionnée à la vente, elle attire le profit sans corrompre l’acte, et la rétention suit alors la règle du gage (rahn رَهْن).",
+   "L’avance d’un tiers tombe devant la baṣīra (البصير) de l’acheteur, son expérience du marché et sa considération qui attirent le profit pour l’avanceur, l’exploitation d’al-Bayān (الْبَيَان) confirmant la frontière de Mālik (مَالِك)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ʿinān",
+    "ar": "عَنَانَ",
+    "fr": "la bride, ce par quoi on conduit la bête"
+   },
+   {
+    "translit": "istibdād",
+    "ar": "استبداد",
+    "fr": "l’isolement, agir sans la permission du compagnon"
+   },
+   {
+    "translit": "wakāla",
+    "ar": "الوكالة",
+    "fr": "la procuration restreinte à l’achat"
+   },
+   {
+    "translit": "wakīl",
+    "ar": "وكيل",
+    "fr": "le mandataire"
+   },
+   {
+    "translit": "baṣīra",
+    "ar": "البصير",
+    "fr": "la science et l’expérience du marché"
+   },
+   {
+    "translit": "juʿl",
+    "ar": "جعل",
+    "fr": "le don récompensé"
+   },
+   {
+    "translit": "ḥabs",
+    "ar": "حَبْس",
+    "fr": "la rétention de la marchandise"
+   },
+   {
+    "translit": "rahn",
+    "ar": "رَهْن",
+    "fr": "le gage"
+   },
+   {
+    "translit": "salaf",
+    "ar": "سلف",
+    "fr": "l’avance dont on réclame le retour"
+   },
+   {
+    "translit": "mufāwaḍa",
+    "ar": "المفاوضة",
+    "fr": "la remise réciproque de la libre disposition"
+   },
+   {
+    "translit": "wuğāha",
+    "ar": "الوجاهة",
+    "fr": "la considération au marché"
+   },
+   {
+    "translit": "fiqh",
+    "ar": "فِقْه",
+    "fr": "la compréhension fine des jugements"
+   }
+  ]
+ }
+}

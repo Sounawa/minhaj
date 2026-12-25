@@ -1,0 +1,477 @@
+{
+ "19448": {
+  "resume": "Onzième leçon du fil : la Loi préfère la conciliation (aṣ-ṣulḥ الصلح) mais réserve au juge dix causes graves et encadre la vente du bien-fonds de l’orphelin. Le commentaire explique les actes du tuteur (al-walī ولي), le monopole judiciaire et les causes de la vente, qu’un poème d’ad-Damāmīnī (الدماميني) condense en vers didactiques.",
+  "notes": [
+   {
+    "cible": "Et son bien-fonds n’est vendu que pour un besoin, ou pour une tentation",
+    "note": "Cette clause ouvre le catalogue des causes de la vente : le tuteur testamentaire (al-waṣī الوصي) ne peut vendre le bien-fonds de l’orphelin sans énoncer le motif qui la rend licite. Le besoin, comme la dépense (nafaqa نفقة) ou la dette, vient en tête ; suivent la tentation du prix (al-ghibṭa الغبطة), la redevance, la quote-part (ḥiṣṣa حصة), la faiblesse du rendement (ghalla غلة), les mauvais voisins, l’associé pressant, la construction qui menace de tomber et la ruine (al-kharāb خراب)."
+   },
+   {
+    "cible": "à cause de leur gravité (khuṭūr خطورة), comme il viendra",
+    "note": "Le commentaire justifie le monopole judiciaire par la gravité (khuṭūr خطورة) des dix causes, leur attachement au droit de Dieu ou au droit d’un absent qui ne peut se défendre : raison et prodigalité (as-safah سفه), testament (al-waṣiyya الوصية), habous suivi de descendance, affaire de l’absent, filiation (an-nasab نسب), châtiments fixés (al-ḥudūd حدود), talion (al-qiṣāṣ القصاص) et bien de l’orphelin. L’arbitre n’a point d’accès ; seul le juge tranche, en protection des faibles."
+   },
+   {
+    "cible": "Il est permis au tuteur, qu’il soit père ou autre, de renoncer à la préemption",
+    "note": "Premier axe : la tutelle autorise le laisser de la préemption (at-tachaffuʿ التشفع) et du talion quand il se fait à bon escient pour le droit de l’interdit ; ce laisser est alors définitif, et le mineur pubère n’a point de prise ensuite. Sans considération, au contraire, il lui reste loisible d’y procéder, comme le Mukhtaṣar (المُخْتَصَر) le dira au bāb (باب) de la préemption."
+   },
+   {
+    "cible": "il dédommage l’interdit sur son propre bien pour ce qu’il lui a fait perdre",
+    "note": "Le pardon du tuteur complète le tableau : il ne peut pardonner gratuitement au malfaiteur, ni pour moins que la diya, sauf gêne (ʿusr عسر) de celui-ci ; s’il pardonne sans compensation, il paie de son propre bien ce que le pardon a coûté à l’interdit, règle consignée dans la Moudawwana (al-Mudawwana المدونة). Disposition du tuteur et droit de l’orphelin s’équilibrent ainsi : ni rigidité, ni dilapidation."
+   }
+  ],
+  "points": [
+   "La Loi préfère la conciliation entre les gens, mais elle confie aux juges seuls les causes graves touchant l’interdit (al-maḥğūr المحجور), par gravité ou droit d’absent.",
+   "Le tuteur laisse préemption et talion à bon escient, mais son pardon gratuit oblige sa propre fortune à dédommager l’orphelin.",
+   "La vente du bien-fonds de l’orphelin exige une cause nommée : besoin, tentation du prix (al-ghibṭa الغبطة), redevance, quote-part, faible rendement, mauvais voisins, associé, construction ou ruine (al-kharāb خراب).",
+   "Le fiqh protège ainsi les catégories faibles : la justice, la préservation de la dignité de l’homme et le respect des droits des orphelins et des mineurs sont des objectifs (maqāṣid مقاصد) explicites."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "al-walī",
+    "ar": "ولي",
+    "fr": "tuteur chargé de l’affaire d’autrui"
+   },
+   {
+    "translit": "at-tachaffuʿ",
+    "ar": "التشفع",
+    "fr": "préemption"
+   },
+   {
+    "translit": "al-ghibṭa",
+    "ar": "الغبطة",
+    "fr": "tentation du prix, augmentation d’un tiers"
+   },
+   {
+    "translit": "al-ḥubs",
+    "ar": "حبس",
+    "fr": "habous pieux"
+   },
+   {
+    "translit": "al-ḥağr",
+    "ar": "الحجر",
+    "fr": "interdiction frappant le mineur et le prodigue"
+   },
+   {
+    "translit": "ar-rachd",
+    "ar": "رشد",
+    "fr": "raison et droiture"
+   },
+   {
+    "translit": "as-safah",
+    "ar": "سفه",
+    "fr": "prodigalité"
+   },
+   {
+    "translit": "al-waṣiyya",
+    "ar": "الوصية",
+    "fr": "testament"
+   },
+   {
+    "translit": "an-nasab",
+    "ar": "نسب",
+    "fr": "filiation"
+   },
+   {
+    "translit": "al-ḥudūd",
+    "ar": "حدود",
+    "fr": "châtiments fixés"
+   },
+   {
+    "translit": "al-qiṣāṣ",
+    "ar": "القصاص",
+    "fr": "talion"
+   },
+   {
+    "translit": "ḥiṣṣa",
+    "ar": "حصة",
+    "fr": "quote-part entre associés"
+   },
+   {
+    "translit": "ghalla",
+    "ar": "غلة",
+    "fr": "rendement du bien-fonds"
+   },
+   {
+    "translit": "al-kharāb",
+    "ar": "خراب",
+    "fr": "ruine du bien-fonds"
+   }
+  ]
+ },
+ "19449": {
+  "resume": "Douzième leçon : la conciliation (aṣ-ṣulḥ الصلح), instrument préféré au procès, se classe selon l’assise du différend et la forme de la contrepartie. Ibn ʿArafa (عرفة) la définit comme transfert d’un droit moyennant compensation ; vente, louage (al-iğāra إجارة) ou donation (al-hiba هبة), jamais dette contre dette, avec les conditions du silence et du déni.",
+  "notes": [
+   {
+    "cible": "De par sa substance, il est recommandé (mandūb المندوب)",
+    "note": "La formule d’Ibn ʿArafa (عرفة) hiérarchise le ṣulḥ (الصلح) selon ses effets : recommandé dans sa substance, il devient obligatoire quand l’intérêt est spécifié, interdit ou réprobé quand il entraîne une corruption à détourner. La preuve de sa légitimation est le ḥadīth (حَدِيث) d’Abū (أَبُو) Hurayra : la conciliation est admise entre les musulmans, sauf celle qui rend licite un interdit ; le verset 114 d’an-Nisāʾ (النِّسَاء) la compte parmi les œuvres récompensées."
+   },
+   {
+    "cible": "car cela est l’annulation d’une dette par une dette (fakhkh)",
+    "note": "La conciliation sur dette garantie ne peut être un louage de jouissances : troquer une dette contre une dette est le fakhkh, interdit par le ḥadīth (حَدِيث) du différé vendu au différé, rapporté d’Ibn ʿUmar (عمر) d’après Nāfiʿ (نافع). Si le réclamé est une chose déterminée, la conciliation vaut vente de cette chose contre des jouissances ; s’il est seulement garanti, elle est empêchée."
+   },
+   {
+    "cible": "Il est ainsi exigé, pour ce par quoi l’on concilie, deux choses",
+    "note": "Quand la contrepartie est une monnaie contre une monnaie, le régime du change (ṣarf الصرف) s’applique : nul ajournement stipulé et accélération en acte. L’exemple du matn (مَتْن), cent dinars et dirhams pour leurs deux cents, montre la contrepartie plus nombreuse admise au comptant ; les exemples d’az-Zarqānī (الزَّرْقَانِيّ) montrent au contraire l’avance à avantage et le change ajourné qui corrompent la conciliation."
+   },
+   {
+    "cible": "qu’il n’y ait point là de soupçon de corruption (tuhma تهمة fasād تهمة فساد)",
+    "note": "La conciliation sur le déni exige, selon Mālik (مَالِك) qui fait ici doctrine, trois conditions : qu’elle soit admise sur la prétention du demandeur et sur celle du défendeur, et qu’il n’y ait point de soupçon (tuhma تهمة) de corruption, la manifeste du jugement restant légale (ach-charʿī الشرعي). Si le défendeur ne répond par rien, la conciliation n’est admise que sur la prétention du demandeur seulement."
+   }
+  ],
+  "points": [
+   "La conciliation est recommandée par sa substance et son jugement suit la contrepartie : elle vaut vente, louage ou donation, chaque forme entraînant ses conditions propres.",
+   "Le fakhkh, troc d’une dette contre une dette, est le grand empêchement du ṣulḥ (الصلح) sur dette garantie, par le ḥadīth (حَدِيث) du différé vendu au différé.",
+   "Or contre argent ou argent contre or ne se concilie qu’au comptant : nul ajournement stipulé, accélération en acte, comme dans le change.",
+   "Sur le silence et le déni, trois conditions selon Mālik (مَالِك) gardent l’équité : prétention du demandeur, prétention du défendeur, absence de soupçon dans la manifeste du jugement."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "aṣ-ṣulḥ",
+    "ar": "الصلح",
+    "fr": "conciliation, transaction pour lever un différend"
+   },
+   {
+    "translit": "al-iğāra",
+    "ar": "إجارة",
+    "fr": "louage, jouissance contre compensation"
+   },
+   {
+    "translit": "al-hiba",
+    "ar": "هبة",
+    "fr": "donation sans compensation"
+   },
+   {
+    "translit": "iqrār",
+    "ar": "الإقرار",
+    "fr": "reconnaissance du réclamé"
+   },
+   {
+    "translit": "sukūt",
+    "ar": "السكوت",
+    "fr": "silence du défendeur"
+   },
+   {
+    "translit": "inkār",
+    "ar": "إنكار",
+    "fr": "déni du défendeur"
+   },
+   {
+    "translit": "al-iftidāʾ",
+    "ar": "الِافْتِدَاءِ",
+    "fr": "rachat de celui qui a prêté serment"
+   },
+   {
+    "translit": "al-kālīʾ",
+    "ar": "كل",
+    "fr": "le différé, ce qui est dû à terme"
+   },
+   {
+    "translit": "ibrāʾ",
+    "ar": "إبراء",
+    "fr": "dégagement de la dette du débiteur"
+   },
+   {
+    "translit": "muʿāwaḍa",
+    "ar": "معاوضة",
+    "fr": "compensation réciproque"
+   },
+   {
+    "translit": "ḥulūl",
+    "ar": "حلول",
+    "fr": "survenance immédiate, paiement au comptant"
+   },
+   {
+    "translit": "qurbāt",
+    "ar": "القربات",
+    "fr": "actes de dévotion"
+   },
+   {
+    "translit": "taʿzīr",
+    "ar": "التعزير",
+    "fr": "correction disciplinaire"
+   },
+   {
+    "translit": "ḥabs",
+    "ar": "حَبْس",
+    "fr": "détention qui résulte du silence"
+   }
+  ]
+ },
+ "19452": {
+  "resume": "Treizième leçon : la conciliation garde la paix contre l’astuce. Le ṣulḥ (الصلح) de l’injuste (aẓ-ẓālim الظالم) n’est point licite ; six questions rompent le contrat pour le lésé (al-maẓlūm المظلوم), deux le confirment. La leçon règle aussi la conciliation de l’épouse sur la succession (at-tarika التركة) et le ṣulḥ pour le sang de l’intentionnel, où nul gharar n’est admis.",
+  "notes": [
+   {
+    "cible": "n’est point licite, que ce par quoi l’on concilie soit pris ou laissé",
+    "note": "Ce que l’injuste a pris lui est interdit devant Dieu, ce qu’il a laissé ne lui est point remis, et sa dhimma (ذمة) reste occupée pour le lésé. Même le jugement d’apparence ne purifie point : Ibn Rushd (رشد) rapporte l’accord des savants et la tradition de Muslim (مسلم) où l’Envoyé de Dieu avertit que la part jugée injustement n’est qu’une part de feu."
+   },
+   {
+    "cible": "dont il n’avait point connaissance au moment du ṣulḥ",
+    "note": "La carte des ruptures compte six questions où le lésé reprend son droit : la reconnaissance tardive de l’injuste, la preuve ignorée venue à la lumière, la déclaration devant le juge, l’acte retrouvé, le témoignage secret, la reconnaissance secrète puis publique. Deux questions lient au contraire : la preuve connue et laissée, l’acte prétendu perdu puis retrouvé, car le ṣulḥ (الصلح) conclu vaut vente, louage ou donation et son affaire a la force des contrats."
+   },
+   {
+    "cible": "le compilateur a spécifié l’épouse, parce que la contestation qui vient d’elle est plus fréquente",
+    "note": "La leçon régule la conciliation de l’épouse sur la succession (at-tarika التركة) : elle prend la mesure (qadr قَدْرَ) de ce dont son de cujus disposait, ou moins, le reste étant donation valide si les héritiers en prennent possession (ḥiyāza حيازة) avant sa mort, ou davantage quand les dirhams sont rares et que vente et change s’assemblent dans un dinar. Hors de la succession, nul dinar ni dirham, mais objets d’apparat sous six conditions."
+   },
+   {
+    "cible": "avec moins que la diya de l’accidentel, ou davantage",
+    "note": "Le sang de l’intentionnel n’a point de diya : le ṣulḥ (الصلح) s’y conclut avec moins ou davantage que la diya de l’accidentel, déterminés à l’instant du contrat ; jamais sur un risque (gharar), tel le riṭl (رطل) d’un mouton vivant ou un fruit dont la salubrité de la vente n’est point apparue, sans quoi le talion est levé et l’on juge la diya de l’intentionnel. Le créancier (muḥīṭ المحيط) empêche enfin son débiteur de s’affranchir du talion au prix du bien des créanciers."
+   }
+  ],
+  "points": [
+   "Le ṣulḥ (الصلح) protège le lésé (al-maẓlūm المظلوم) et non l’astucieux : ce que l’injuste prend lui est interdit devant Dieu, et son jugement d’apparence ne purifie rien.",
+   "Six questions rouvrent le contrat au profit du lésé, deux le verrouillent : la force de l’affaire du ṣulḥ (الصلح) le rend semblable à la vente, au louage et à la donation.",
+   "La conciliation de l’épouse respecte la mesure (qadr قَدْرَ) de l’héritage, admet moins ou davantage quand les dirhams manquent, jamais d’or étranger à la succession (at-tarika التركة).",
+   "Le bien estimé donné en conciliation suit la règle de la vente : défaut, revendication ou préemption (al-istiḥqāq استحقاق) le font retourner à sa valeur, comme le mariage et le khulʿ (الخلع)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "aṣ-ṣakk",
+    "ar": "الصَّكِّ",
+    "fr": "acte, écrit des transactions et des reconnaissances"
+   },
+   {
+    "translit": "al-wathīqa",
+    "ar": "وثيقة",
+    "fr": "écrit documentaire qui établit un droit"
+   },
+   {
+    "translit": "al-machhūr",
+    "ar": "المشهور",
+    "fr": "dire répandu de l’école"
+   },
+   {
+    "translit": "al-imḍāʾ",
+    "ar": "إمضاء",
+    "fr": "ratification"
+   },
+   {
+    "translit": "at-tarika",
+    "ar": "التركة",
+    "fr": "succession"
+   },
+   {
+    "translit": "ḥiyāza",
+    "ar": "حيازة",
+    "fr": "prise de possession"
+   },
+   {
+    "translit": "al-gharīm",
+    "ar": "الغريم",
+    "fr": "débiteur envers autrui"
+   },
+   {
+    "translit": "riṭl",
+    "ar": "رطل",
+    "fr": "mesure de poids"
+   },
+   {
+    "translit": "muḥīṭ",
+    "ar": "المحيط",
+    "fr": "créancier détenteur d’une dette entière"
+   },
+   {
+    "translit": "al-ʿayb",
+    "ar": "العيب",
+    "fr": "défaut du bien"
+   },
+   {
+    "translit": "al-istiḥqāq",
+    "ar": "استحقاق",
+    "fr": "revendication"
+   },
+   {
+    "translit": "khulʿ",
+    "ar": "الخلع",
+    "fr": "rachat mutuel du mariage"
+   },
+   {
+    "translit": "ṣadāq",
+    "ar": "الصداق",
+    "fr": "dot du mariage"
+   },
+   {
+    "translit": "al-maẓlūm",
+    "ar": "المظلوم",
+    "fr": "lésé par l’injustice"
+   }
+  ]
+ },
+ "19456": {
+  "resume": "Quatorzième leçon : la conciliation rencontre le sang. Le ṣulḥ (الصلح) de chacun des tueurs d’un groupe est admis ; le blessé qui meurt rouvre la qasāma (القسامة) ; le malade, l’un de deux tuteurs et le reconnaissant de l’erreur sont réglés par deux interprétations (taʾwīl التأويل) et par la règle de l’erreur, qui rend ce que l’ignorance avait frappé.",
+  "notes": [
+   {
+    "cible": "car la conciliation n’était qu’à propos de la coupure, et elle a découvert l’invisible",
+    "note": "Le crime collectif n’abolit point la paix individuelle : chaque membre du groupe peut être concilié ou pardonner séparément. Mais si le coupé concilie sa blessure, puis meurt de cette blessure, le contrat découvre l’agression portée sur une âme : le retour du bien échoit au tuteur du mort, et la mise à mort se fait par la qasāma (القسامة), cinquante serments prêtés successivement, car la mort peut venir d’autre que la blessure."
+   },
+   {
+    "cible": "cette conciliation est admise dès le départ et devient contraignante une fois conclue",
+    "note": "Si une blessure intentionnelle est établie contre un malade, par preuve ou par reconnaissance, et que le malade concilie en pleine maladie pour son arch ou pour moins, puis meurt de sa maladie, le contrat vaut dès le départ. La question reste de savoir s’il lie absolument, ou seulement s’il a concilié sur la blessure en propre, non sur ce à quoi elle aboutit ; la plus probable des deux interprétations (taʾwīl التأويل) est la seconde."
+   },
+   {
+    "cible": "d’entrer avec lui par voie de contrainte (ğabr)",
+    "note": "Un seul tuteur suffit à faire tomber la mise à mort : si l’un de deux concilie sur tout le sang ou sur sa part, pour davantage ou pour moins, l’autre entre avec lui par contrainte et prend sa part du tueur, ou laisse le contrat et poursuit sa part de la diya de l’intentionnel. Le pardon de l’un lie le groupe des héritiers, et l’affirmation d’une conciliation démentie par le tueur fait tomber la mise à mort."
+   },
+   {
+    "cible": "les questions de l’erreur, l’on y rend ce dont l’erreur avait frappé le lien",
+    "note": "Le reconnaissant d’un homicide par erreur qui concilie croyant la diya contraignante pour lui seul est protégé : si son ignorance s’établit et qu’il jure, ce qu’il a versé lui est rendu tant que sa substance subsiste, ce qui a péri restant comme une aumône payée croyant la récompense contraignante. La ʿāqila (عاقل), famille qui porte le sang, supporte alors le reste de la diya par la qasāma (القسامة) des tuteurs du tué."
+   }
+  ],
+  "points": [
+   "Le crime collectif n’abolit pas la paix individuelle : la conciliation de chacun des tueurs est admise, et le pardon à chacun, comme pour un blessant seul.",
+   "Le ṣulḥ (الصلح) du malade blessé intentionnellement est admis et le lie ; la plus probable des deux interprétations (taʾwīl التأويل) ne lie que la blessure, non ce à quoi elle aboutit.",
+   "La solidarité de la ʿāqila (عاقل) rend visible le soutien familial : la famille porte les fardeaux du méfait lorsque l’agression émane de l’un des siens.",
+   "La sacralité des sangs couronne la leçon : nul sang ne doit couler sans droit ni devenir pure perte, ce qui accomplit les fins des droits entre les créatures."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ṣulḥ",
+    "ar": "الصلح",
+    "fr": "conciliation"
+   },
+   {
+    "translit": "qasāma",
+    "ar": "القسامة",
+    "fr": "cinquante serments des tuteurs du tué"
+   },
+   {
+    "translit": "ʿāqila",
+    "ar": "عاقل",
+    "fr": "parenté qui supporte la diya"
+   },
+   {
+    "translit": "ad-dimāʾ",
+    "ar": "الدماء",
+    "fr": "les sangs"
+   },
+   {
+    "translit": "al-ğarāḥ",
+    "ar": "الجراح",
+    "fr": "les blessures"
+   },
+   {
+    "translit": "taʾwīl",
+    "ar": "التأويل",
+    "fr": "interprétation juridique"
+   },
+   {
+    "translit": "Mālik",
+    "ar": "مَالِك",
+    "fr": "l’imām fondateur de l’école"
+   },
+   {
+    "translit": "al-Qāsim",
+    "ar": "الْقَاسِم",
+    "fr": "compagnon de Mālik"
+   },
+   {
+    "translit": "al-Mawwāq",
+    "ar": "المواق",
+    "fr": "auteur du Tāğ wa-l-Iklīl"
+   },
+   {
+    "translit": "qāf",
+    "ar": "قَاف",
+    "fr": "lettre ouvrant le nom de la qasāma"
+   }
+  ]
+ },
+ "19492": {
+  "resume": "Quinzième leçon : le ṣulḥ (الصلح) entre dans la maison. La conciliation de l’un de deux héritiers ou de deux associés n’exclut point l’autre, dont l’entrée est un droit ; la chose consommée ne se remplace que par des monnaies de sa valeur, et la préemption du chiqṣ (الشقص) répartit son prix entre deux blessures, l’intentionnelle et l’erreur.",
+  "notes": [
+   {
+    "cible": "et ils ont hésité sur le sens de cette exception",
+    "note": "L’entrée du copartageant est un droit, non une grâce : chacun peut s’y joindre pour sa part ou revendiquer tout entière. Mais l’aliment est excepté dans la Mudawwana (المدونة الكبرى), car prélever sa part le diviserait, et le diviser serait le vendre avant la prise ; l’iʾdār (أَدَارَ), mise en demeure de la sortie ou de la wakāla (الوكالة), ferme la porte à qui s’est contenté de suivre la dhimma (ذمة) du débiteur absent, et l’écriture en deux livres divise le droit comme la muqāsama (المقاسمة)."
+   },
+   {
+    "cible": "point de retour pour l’un de deux associés contre l’autre",
+    "note": "Qui choisit de suivre le débiteur ne revient plus contre son associé, quand même ce qu’il a pris périrait : le choix ferme la porte du retour, comme la muqāsama (المقاسمة) qui divise le droit. L’exemple du matn (مَتْن) est éloquent : sur cent dus, l’un concilie sur dix à la place de ses cinquante ; l’autre laisse les dix au conciliant, l’islām (إِسْلَام), ou prend cinq de son associé et poursuit quarante-cinq, complet de ses cinquante."
+   },
+   {
+    "cible": "car il l’a différé sur la valeur, ce qui est un bon prélèvement",
+    "note": "La chose consommée lie la valeur sur-le-champ : la conciliation sur une chose différée ne vaut qu’en dirhams, de la valeur ou moins, ou en or de même. D’avantage serait un salaf (سلف) attirant un profit ; la condition de ce qui se vend avec l’argent préserve de l’échange différé, quand le consommé serait de l’or ou de l’argent, et de l’aliment mesuré, dont le semblable est dû et n’admet point de chose différée."
+   },
+   {
+    "cible": "la préemption se fait pour la moitié de la valeur du chiqṣ",
+    "note": "Le préempteur verse la moitié de la valeur du chiqṣ (الشقص) en contrepartie de la blessure intentionnelle, qui n’a point d’argent estimé, et la diya de la blessure d’erreur, la moitié du dixième de la diya entière, cinquante dinars. Si les blessures diffèrent, une âme et une main, ʿAbd al-Ḥakam (حكم) partage en deux moitiés, et l’autre dire met le bien à la mesure des deux diyas ; Ibn al-Qāsim (الْقَاسِم) arrête le dire reconnu."
+   }
+  ],
+  "points": [
+   "L’entrée du copartageant est un droit commun, comme un droit pour eux deux, et le conciliant ne peut y déroger : l’aliment, l’iʾdār (أَدَارَ) et les deux livres en marquent les limites.",
+   "Le choix ferme la porte : qui suit le débiteur ne revient pas, quand même ce qu’il a pris périrait ; qui fut mis au choix partage, laissant les dix ou reprenant cinq de son associé.",
+   "Une dette ne s’annule point dans une dette : le consommé ne se remplace que par des dirhams ou de l’or, de sa valeur ou moins, jamais davantage.",
+   "La préemption sait compter le connu et l’inconnu : moitié de la valeur du chiqṣ (الشقص) pour la blessure intentionnelle, diya de l’erreur pour la blessure dénudant l’os, avec deux interprétations si les blessures diffèrent."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ṣulḥ",
+    "ar": "الصلح",
+    "fr": "conciliation"
+   },
+   {
+    "translit": "chiqṣ",
+    "ar": "الشقص",
+    "fr": "part d’un bien-fonds indivis"
+   },
+   {
+    "translit": "iʾdār",
+    "ar": "أَدَارَ",
+    "fr": "mise en demeure formelle devant le juge"
+   },
+   {
+    "translit": "wakāla",
+    "ar": "الوكالة",
+    "fr": "mandater autrui en lieu et place de soi"
+   },
+   {
+    "translit": "muqāsama",
+    "ar": "المقاسمة",
+    "fr": "partage qui divise le droit par l’écrit"
+   },
+   {
+    "translit": "islām",
+    "ar": "إِسْلَام",
+    "fr": "laisser au conciliant ce qu’il a pris"
+   },
+   {
+    "translit": "khalīṭ",
+    "ar": "الخليط",
+    "fr": "indivisaire d’un bien commun"
+   },
+   {
+    "translit": "chukhūṣ",
+    "ar": "الشخوص",
+    "fr": "comparution en personne"
+   },
+   {
+    "translit": "dhimma",
+    "ar": "ذمة",
+    "fr": "obligation à la charge du débiteur"
+   },
+   {
+    "translit": "salaf",
+    "ar": "سلف",
+    "fr": "avance qui attire un profit"
+   },
+   {
+    "translit": "Mudawwana",
+    "ar": "المدونة الكبرى",
+    "fr": "corpus de droit mālikite"
+   },
+   {
+    "translit": "yachkhaṣu",
+    "ar": "يشخص",
+    "fr": "partir en voyage de sa propre personne"
+   },
+   {
+    "translit": "iḥtirāz",
+    "ar": "الاحتراز",
+    "fr": "précaution juridique"
+   },
+   {
+    "translit": "al-Mawwāq",
+    "ar": "المواق",
+    "fr": "auteur du Tāğ wa-l-Iklīl"
+   }
+  ]
+ }
+}

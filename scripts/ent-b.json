@@ -1,0 +1,462 @@
+{
+ "19353": {
+  "resume": "Page liminaire du manuel de fiqh (فِقْه) de troisième année traditionnelle : le titre annonce le glossaire des termes du Mukhtaṣar (مختصر) de Khalīl (خَلِيل), mais le corps imprimé demeure vide ; la lecture savante enregistre ce silence sans invention et développe l’office d’un kashshāf (الكشاف), l’index des termes d’un matn (مَتْن) condensé.",
+  "notes": [
+   {
+    "cible": "Le kashshāf (الكشاف), c’est le terme du titre original",
+    "note": "Le titre original nomme l’instrument kashshāf (الكشاف), du nom de celui qui écorce l’acacia pour en extraire l’utile : par image, le livre-outil qui dénude le vocabulaire d’un texte difficile. Les savants donnèrent ce nom à leurs dictionnaires, et l’école y recourt dès qu’un matn (مَتْن) condensé exige des clefs ; l’élève qui lit Khalīl (خَلِيل) rencontre, à chaque phrase, des termes d’art que l’usage commun ne dit plus."
+   },
+   {
+    "cible": "le glossaire, lui, devait dresser l’inventaire d’entrée de jeu",
+    "note": "La page ouvre le lexique de l’année : le sommaire de la présentation la rangeait en troisième entrée, avant la première leçon. Le glossaire eût fixé d’emblée les termes d’art, le failli, l’interdiction (ḥajr الحجر), le sursis, la garantie, pour montrer que ces mots ne valent point par le dictionnaire des jours ordinaires mais par celui de l’école ; on cartographie avant de voyager."
+   },
+   {
+    "cible": "Une page qui nomme le lexique et ne le livre point",
+    "note": "Le document enregistre un état de promesse : un titre, une fente vide sans date, des paragraphes vides, et le silence après avoir nommé. La règle du corpus veut que le vide soit un fait, non une invitation : la traduction enregistre sans réparer ni inventer. La lecture savante dit ce qu’un glossaire du Mukhtaṣar (مختصر) eût tenu, non ce que la page contient ; elle demeure un seuil lexical, non une page manquée."
+   },
+   {
+    "cible": "Elle enseigne enfin la vertu du traducteur : enregistrer, ne point inventer",
+    "note": "Si l’imprimé laisse le lexique en blanc, le livre ne laisse point l’élève sans ressources : chaque leçon prend les termes dans leur cas, le commentaire d’al-Dardīr (الدردير) glose mot à mot et fait office de glossaire vivant, la ḥāshiya (حاشية) d’al-Dasūqī (الدسوقي) retient l’avis le plus sûr. L’élève qui suit les trois étages construit son lexique en marchant, terme après terme, cas après cas."
+   }
+  ],
+  "points": [
+   "Le titre du glossaire promet la clef lexicale du Mukhtaṣar (مختصر), mais le corps imprimé demeure vide : la traduction enregistre la promesse sans réparer ni inventer.",
+   "Un glossaire de matn (مَتْن) condensé est un contrat de langue : il fixe la définition de l’école avant les cas et distingue les termes proches, le failli d’avec l’insolvable.",
+   "Le commentaire d’al-Dardīr (الدردير) tient lieu de glossaire vivant : les leçons déplient les termes dans leur cas là où la page liminaire se tait.",
+   "La vertu du traducteur est d’enregistrer l’état de source, même vide : la fente sans date et les paragraphes blancs sont des faits, non des invitations à réparer."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "kashshāf",
+    "ar": "الكشاف",
+    "fr": "index des termes d’un texte difficile"
+   },
+   {
+    "translit": "matn",
+    "ar": "مَتْن",
+    "fr": "texte de base condensé de l’école"
+   },
+   {
+    "translit": "ḥāshiya",
+    "ar": "حاشية",
+    "fr": "commentaire marginal qui arbitre les avis"
+   },
+   {
+    "translit": "faqīh",
+    "ar": "فَقِيه",
+    "fr": "jurisconsulte, maître du droit"
+   },
+   {
+    "translit": "tafsīr",
+    "ar": "تَفْسِير",
+    "fr": "exégèse du Coran"
+   },
+   {
+    "translit": "fuqahā",
+    "ar": "الفقهاء",
+    "fr": "les jurisconsultes de l’école"
+   },
+   {
+    "translit": "malaka",
+    "ar": "مَلَكَ",
+    "fr": "possession savante de la matière"
+   },
+   {
+    "translit": "ḥajr",
+    "ar": "الحجر",
+    "fr": "interdiction légale de disposer"
+   },
+   {
+    "translit": "Mukhtaṣar",
+    "ar": "مختصر",
+    "fr": "le condensé du shaykh Khalīl"
+   },
+   {
+    "translit": "Mudawwana",
+    "ar": "المدونة الكبرى",
+    "fr": "recueil fondateur de l’école mālikīte"
+   },
+   {
+    "translit": "Risāla",
+    "ar": "الرسالة",
+    "fr": "épître d’Ibn Abī Zayd al-Qayrawānī"
+   },
+   {
+    "translit": "Khalīl",
+    "ar": "خَلِيل",
+    "fr": "auteur du Mukhtaṣar, le shaykh"
+   }
+  ]
+ },
+ "19354": {
+  "resume": "Premier cours du livre de fiqh (فِقْه) sur le failli : la leçon définit l’insolvabilité (iflās إفلاس) selon la langue et le jargon des jurisconsultes, distingue la faillite au sens large de la faillite spécifique, dresse ce qui est interdit au failli et ce qui lui demeure permis, puis traite l’échéance des dettes à terme et le serment partagé des créanciers.",
+  "notes": [
+   {
+    "cible": "la faillite spécifique : le jugement du juge qui dépouille le débiteur",
+    "note": "La leçon distingue deux espèces de l’insolvabilité (iflās إفلاس) : au sens large, la réclamation du créancier contre un débiteur qui n’a point de quoi payer ; au sens spécifique, l’acte de juridiction par lequel le juge dépouille le débiteur au profit des créanciers. Ibn (ابن) ʿArafa (عرفة) a fixé les deux définitions, et le matn (مَتْن) de Khalīl (خَلِيل) les porte toutes deux, dans l’ouverture du chapitre puis au moment de la déclaration."
+   },
+   {
+    "cible": "La faillite, au sens large, frappe d’interdiction celui dont la dette a épuisé son bien",
+    "note": "Cinq interdictions protègent les créanciers dès que la dette a épuisé le bien : les libéralités (tabarruʾ تبرأ), le voyage si le terme échoit pendant l’absence sans mandat ni garant, le paiement d’un créancier avant l’échéance qui vaut avance (salaf سلف), la remise de tout ce qui est en main, et la reconnaissance en faveur d’un proche soupçonné de connivence. Chacune dissipe ou détourne un bien déjà acquis aux droits d’autrui."
+   },
+   {
+    "cible": "alors il est interdit de tout acte financier",
+    "note": "Quand le juge prononce la faillite spécifique, l’interdit porte sur les actes financiers qui touchent le bien séquestré, non sur le corps : le divorce contre compensation (khulʿ الخلع), la répudiation (ṭalāq الطلاق), le talion (qiṣāṣ القصاص) de ce qui n’a point d’argent et sa renonciation demeurent admis. L’acte qui survient ne s’annule point, il demeure suspendu au regard du juge ou des créanciers ; la leçon y lit la science des pondérations."
+   },
+   {
+    "cible": "Et si le failli refuse le serment, tous [les créanciers] prêtent serment, chacun comme lui",
+    "note": "Si le failli, à qui un seul témoin a déposé un droit, refuse de prêter serment pour le compléter, les créanciers descendent à sa condition et jurent chacun comme lui : qui jure prend sa part au prorata (al-ḥiṣāṣ الحصاص) de la dette, non son droit entier. C’est l’avis d’Ibn al-Qāsim (الْقَاسِم), l’avis le plus sûr ; Ibn (ابن) ʿAbd (عبد) al-Ḥakam (حكم) donnait au serment prêté l’intégralité du droit sur cette dette."
+   }
+  ],
+  "points": [
+   "L’insolvabilité (iflās إفلاس) est un état de fait que le créancier constate, tandis que la faillite spécifique est un acte de juridiction qui dépouille le débiteur au profit des créanciers.",
+   "Les interdictions du sens large visent tout ce qui dissipe le bien d’autrui : libéralités, voyage à l’approche de l’échéance, avance à un créancier, reconnaissance en faveur d’un proche suspect.",
+   "La faillite ne frappe point les actes non financiers : le mariage, le pèlerinage d’obligation, le divorce contre compensation, la répudiation, le talion ; le droit distingue l’argent et la personne.",
+   "Les dettes à terme deviennent exigibles par la faillite comme par la mort, et le refus de serment du failli ouvre aux créanciers le serment partagé, chacun prenant sa part au prorata."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "iflās",
+    "ar": "إفلاس",
+    "fr": "insolvabilité, état du débiteur impuissant à acquitter"
+   },
+   {
+    "translit": "al-gharīm",
+    "ar": "الغريم",
+    "fr": "le créancier, ici le mot du matn"
+   },
+   {
+    "translit": "gharamāʾ",
+    "ar": "الغرماء",
+    "fr": "les créanciers"
+   },
+   {
+    "translit": "malāʾ",
+    "ar": "الملاء",
+    "fr": "la solvabilité, la capacité d’acquitter"
+   },
+   {
+    "translit": "al-ḥiṣāṣ",
+    "ar": "الحصاص",
+    "fr": "le prorata, le partage au lot"
+   },
+   {
+    "translit": "al-muḥāṣara",
+    "ar": "محاصرة",
+    "fr": "la poursuite conjointe des créanciers"
+   },
+   {
+    "translit": "ḥajr",
+    "ar": "الحجر",
+    "fr": "l’interdiction légale de disposer"
+   },
+   {
+    "translit": "tabarruʾ",
+    "ar": "تبرأ",
+    "fr": "la libéralité"
+   },
+   {
+    "translit": "rahn",
+    "ar": "رَهْن",
+    "fr": "le gage"
+   },
+   {
+    "translit": "salaf",
+    "ar": "سلف",
+    "fr": "l’avance, le paiement avant l’échéance"
+   },
+   {
+    "translit": "khulʿ",
+    "ar": "الخلع",
+    "fr": "le divorce contre compensation"
+   },
+   {
+    "translit": "ṭalāq",
+    "ar": "الطلاق",
+    "fr": "la répudiation"
+   },
+   {
+    "translit": "qiṣāṣ",
+    "ar": "القصاص",
+    "fr": "le talion"
+   },
+   {
+    "translit": "ʿafw",
+    "ar": "عفو",
+    "fr": "la renonciation au talion"
+   }
+  ]
+ },
+ "19367": {
+  "resume": "Troisième cours du livre de fiqh (فِقْه) du failli : la leçon expose les règles (ḍawābiṭ ضوابط) de la vente du bien, hâtée pour l’animal, différée pour l’immeuble, puis le partage des dettes entre créanciers selon trois voies proportionnelles, l’évaluation de ce qui est contraire au numéraire, la participation de l’épouse, et le retour du créancier survenant après le partage.",
+  "notes": [
+   {
+    "cible": "La vente de l’animal est hâtée, et l’on patiente pour son immeuble",
+    "note": "La liquidation suit une économie du temps : l’animal, sujet au changement rapide et coûteux d’entretien, se vend sans attendre, ainsi que les périssables et les menues marchandises ; l’immeuble et la marchandise de grand prix patientent deux mois, par obligation, à la recherche de l’augmentation, le kāf (كَاف) embrassant les quelques jours. Si la vente s’est faite sans attendre, le failli garde le choix de la maintenir ou de la rejeter."
+   },
+   {
+    "cible": "Et l’on partage au prorata des dettes, sans preuve de leur recensement",
+    "note": "Le partage suit trois voies proportionnelles : rapporter chaque dette au total des dettes, rapporter le bien au total, ou diviser le bien par le montant de la dette, quotient nommé la part de solde (juzʾ جزء as-sahm السهم). Le juge n’impose point aux créanciers la preuve de leur recensement, à la différence des héritiers, car la dette on vise d’ordinaire à la cacher ; et l’on patiente avant de partager le bien du mort notoire."
+   },
+   {
+    "cible": "Et l’épouse participe au partage avec ce qu’elle a dépensé",
+    "note": "L’épouse est créancière comme les autres pour ce qu’elle a dépensé de son propre bien sur elle-même, et pour la partie différée de sa dot, devenue exigible par la faillite (taflīs التَّفْلِيس) du mari ; mais elle ne participe point pour ce qu’elle a dépensé sur ses enfants, car l’entraide n’est point une créance. Elle garde toutefois le retour contre le mari si elle a dépensé en sa solvabilité, s’étant acquittée à sa place."
+   },
+   {
+    "cible": "Et si une dette apparaît, ou qu’une chose vendue soit revendiquée",
+    "note": "Après le partage, le créancier survenant inconnu revient contre chacun des créanciers ou des héritiers pour sa part ; mais si le mort était notoirement endetté, ou que son héritier eût fait toucher les dettes, on revient contre lui seul, en raison de son témérité avec science. La leçon conclut que les droits ne tombent point par la prescription, et retient deux maximes, l’empressement puni par la privation, et la perception pour soi-même rendant garant."
+   }
+  ],
+  "points": [
+   "La vente du bien du failli suit une économie du temps : l’animal et les périssables sont hâtés, l’immeuble attend deux mois, la grande marchandise relève de l’appréciation du juge.",
+   "Le partage des dettes est une règle de proportion, non une faveur : trois voies de calcul mènent au même principe, chaque créancier recevant selon le rapport de sa créance au total.",
+   "Ce qui est contraire au numéraire est évalué au jour du ḥiṣāṣ (الحصاص), et la règle du gain va avec la charge fait porter à chacun l’excédent comme le déficit.",
+   "L’épouse participe au partage pour ses dépenses et sa dot différée, mais l’entraide envers les enfants n’est point une créance ; et les droits ne tombent point par la prescription."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ustuʾniya",
+    "ar": "استؤني",
+    "fr": "on patiente avec lui, délai accordé"
+   },
+   {
+    "translit": "al-ḥiṣāṣ",
+    "ar": "الحصاص",
+    "fr": "la participation au partage entre les créanciers"
+   },
+   {
+    "translit": "muḥāṣṣa",
+    "ar": "المحاصة",
+    "fr": "la répartition proportionnelle entre créanciers"
+   },
+   {
+    "translit": "aqbaḍa",
+    "ar": "أَقَبَض",
+    "fr": "remise de la succession aux créanciers présents"
+   },
+   {
+    "translit": "ḥiṣṣa",
+    "ar": "حصة",
+    "fr": "la part, le lot"
+   },
+   {
+    "translit": "juzʾ",
+    "ar": "جزء",
+    "fr": "la part de solde, quotient du partage"
+   },
+   {
+    "translit": "as-sahm",
+    "ar": "السهم",
+    "fr": "le lot, la part attribuée"
+   },
+   {
+    "translit": "ḍawābiṭ",
+    "ar": "ضوابط",
+    "fr": "les règles qui lient et resserrent"
+   },
+   {
+    "translit": "taflīs",
+    "ar": "التَّفْلِيس",
+    "fr": "la déclaration de faillite par le juge"
+   },
+   {
+    "translit": "iflās",
+    "ar": "إفلاس",
+    "fr": "l’insolvabilité, l’absence de bien"
+   },
+   {
+    "translit": "shariʿa",
+    "ar": "الشرع",
+    "fr": "la Loi révélée"
+   },
+   {
+    "translit": "kāf",
+    "ar": "كَاف",
+    "fr": "la lettre k, ici non exhaustive"
+   }
+  ]
+ },
+ "19373": {
+  "resume": "Quatrième cours sur le failli : la leçon garantit le droit du créancier, le solvable étant pris pour l’insolvable (muʿdim معدم) chez les héritiers, le lot du créancier absent mis à l’écart ; elle laisse au failli sa nourriture et son entretien, puis établit son état, rétention jusqu’à preuve, garant par le bien, emprisonnement à défaut.",
+  "notes": [
+   {
+    "cible": "Et le solvable est pris pour l’insolvable",
+    "note": "Si un créancier survient aux héritiers après leur partage, le vivant paie pour le mort, le solvable pour l’insolvable (muʿdim معدم), chacun dans la mesure de ce qu’il a reçu ; le reste de la dette revient contre les héritiers solvables. La leçon cite un autre propos de la Mudawwana (المدونة الكبرى) : le survenant revient d’abord contre le créancier primitif (al-badāʾa الْبَدَاءَةُ) ; divergence sur le droit ou l’option, deux sens tenus sans tranchement."
+   },
+   {
+    "cible": "Et si le lot d’un absent, qu’on lui a mis à l’écart, périt",
+    "note": "Le juge est l’homme de confiance de l’absent : il met à l’écart (ʿazl عزل) son lot (naṣīb نصيب) jusqu’à sa venue, et si ce lot périt chez lui, la perte est de l’absent, car l’homme de confiance n’est garant que par excès de négligence. La leçon assimile ce lot à une substance (ʿayn عين) arrêtée pour les créanciers, qui n’est point faite pour croître, à la différence de la marchandise (ʿurūḍ عروض), demeurant à la charge du débiteur."
+   },
+   {
+    "cible": "Et lui sont laissés sa nourriture, et l’entretien qui lui est obligatoire",
+    "note": "La vente du bien n’expose point la vie du failli et de sa famille : sa nourriture qui tient le corps debout, non ses délices, l’entretien obligatoire de sa femme, de ses parents, de ses enfants, selon l’espérance de son aisance, et le vêtement d’usage (dastan) pour chacun, non de parure. Celui dont le compte est submergé d’engagements ne reçoit que le nécessaire : la clémence du droit épargne la personne, non l’astuce."
+   },
+   {
+    "cible": "Et il est retenu jusqu’à l’établissement de son insolvabilité, si son état est inconnu",
+    "note": "La rétention se règle sur trois états : l’homme d’état inconnu est tenu pour riche et retenu jusqu’à l’établissement de son insolvabilité, sauf garant ; l’apparence solvable qui allègue la pauvreté (tafālasa تَفَالَسَ) est retenu sans être cru ; le solvable connu et réputé dissiper est retenu sans garant admis. Le sursis : le garant par le bien suffit au dire de Saḥnūn (سحنون), le garant de la personne ne suffit point, sauf pour Ibn (ابن) al-Qāsim (الْقَاسِم) ; sans garant, l’emprisonnement."
+   }
+  ],
+  "points": [
+   "Chaque règle du cours assigne à la perte un propriétaire : les solvables paient pour les insolvables dans la mesure de leur réception, et nul propriétaire n’est assigné arbitrairement.",
+   "La substance arrêtée pour les créanciers engage ceux-ci, car elle n’est point faite pour croître ; la marchandise, faite pour croître, demeure à la charge du débiteur.",
+   "La sauvegarde de la personne est antérieure à la sauvegarde du bien : nourriture, entretien obligatoire et vêtement d’usage sont laissés au failli et à sa famille.",
+   "La rétention n’est point une punition mais une instruction du doute : le droit retient le corps le temps que la vérité du patrimoine se montre, et libère par le garant."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "muʿdim",
+    "ar": "معدم",
+    "fr": "non solvable, l’insolvable"
+   },
+   {
+    "translit": "malīʾ",
+    "ar": "مَلِيًّا",
+    "fr": "capable d’acquitter ce que son compte porte"
+   },
+   {
+    "translit": "ḥamīl",
+    "ar": "الحميل",
+    "fr": "le garant"
+   },
+   {
+    "translit": "malāʾ",
+    "ar": "الملاء",
+    "fr": "la solvabilité, la capacité d’acquitter"
+   },
+   {
+    "translit": "tafālasa",
+    "ar": "تَفَالَسَ",
+    "fr": "il a allégué l’insolvabilité"
+   },
+   {
+    "translit": "naṣīb",
+    "ar": "نصيب",
+    "fr": "le lot, la part"
+   },
+   {
+    "translit": "ʿazl",
+    "ar": "عزل",
+    "fr": "mettre à l’écart"
+   },
+   {
+    "translit": "ʿayn",
+    "ar": "عين",
+    "fr": "la substance, or ou argent"
+   },
+   {
+    "translit": "ʿurūḍ",
+    "ar": "عروض",
+    "fr": "les marchandises"
+   },
+   {
+    "translit": "qūt",
+    "ar": "قوة",
+    "fr": "la nourriture"
+   },
+   {
+    "translit": "badāʾa",
+    "ar": "بدأ",
+    "fr": "l’antériorité du créancier primitif"
+   },
+   {
+    "translit": "ḥabs",
+    "ar": "حَبْس",
+    "fr": "la rétention, l’emprisonnement pour établissement"
+   },
+   {
+    "translit": "al-mufallas",
+    "ar": "مفلس",
+    "fr": "celui contre qui le jugement de faillite est prononcé"
+   }
+  ]
+ },
+ "19377": {
+  "resume": "Cinquième cours de la séquence : comment établir l’état du failli ? La leçon y répond par le serment d’absence du nāḍḍ (النَّاضِّ), l’argent comptant, par la preuve témoignale de gêne ou d’aisance et leurs contradictions, et par la durée de l’emprisonnement ; le riche qui feint la gêne est contraint d’avouer, le gêneux véridique obtient le sursis, et la dignité du débiteur demeure sauvegardée.",
+  "notes": [
+   {
+    "cible": "Le débiteur peut jouir d’une aisance connue et feindre la gêne",
+    "note": "Au débiteur d’aisance connue qui détient du nāḍḍ (النَّاضِّ), l’argent comptant, point de délai, eût-il demandé le report et apporté un ḥamīl (الحميل) ; il ne prête point serment sur sa gêne, mais il est contraint par le taʿzīr (التعزير), sous l’effort du juge, à avouer ce qu’il détient, lorsque sa dissimulation d’aisance est établie. Le serment d’absence n’a point de place où la richesse est manifeste : la Loi ne croit point le riche qui feint."
+   },
+   {
+    "cible": "Et la preuve témoignale d’aisance l’emporte si elle explicite",
+    "note": "Lorsque deux preuves se contredisent, la preuve d’aisance précède si elle explicite sa cause ; sinon, la preuve d’inexistence l’emporte, tel est le prévalent (ar-rāğih الراجح). Mais la pratique donne la préséance à la preuve d’aisance même muette, selon la règle : l’agir (l-ʿamal العمل) l’emporte sur le célèbre (al-mashhūr المشهور). La preuve d’inexistence, transmettrice (nāqila ناقل), témoigne ici d’une négation, et la maintenue (mustaṣḥaba المستصحبة), affirmatrice, la précède."
+   },
+   {
+    "cible": "la longueur de son emprisonnement tient lieu de preuve témoignale attestant son inexistence",
+    "note": "Le débiteur d’état inconnu sort de prison sur son serment de gêne, car la longueur de la détention tient lieu de preuve, donnant à l’inexistant la situation de l’existant ; la durée s’apprécie à proportion de la dette et de l’état de la personne. Et l’on veille, dans l’emprisonnement, à la dignité et à l’honneur du débiteur : la sauvegarde de la personne compte parmi les universaux et les finalités de la Loi (maqāṣid مقاصد)."
+   },
+   {
+    "cible": "elle passe sous des procédures écrites du greffe (masṭara مسطرة)",
+    "note": "Le créancier qui prétend une science de l’inexistence avant la transaction est fait prêter serment, car l’emprisonnement en ce cas serait une injustice ; si le juge le tient pour véridique, ni serment ni emprisonnement, et le délai devient dû. La perquisition du domicile est objet d’hésitation, la pratique chez Ibn Nāğī (ناجي) ne l’accordant point ; la poche et la bourse sont agrées absolument, et les maisons passent sous les procédures écrites du greffe."
+   }
+  ],
+  "points": [
+   "L’état du failli ne se présume pas, il s’établit : serment d’absence augmenté de la promesse d’acquitter, preuve témoignale, et emprisonnement dont la durée prolongée devient elle-même preuve.",
+   "L’addition « si je trouve, j’acquitterai » n’est point une condition de validité du serment mais une recommandation (istiḥbāb استحباب), car la Loi est avide d’écarter les procès.",
+   "Le riche qui feint la gêne est contraint par le taʿzīr (التعزير) à avouer, et le débiteur véridique bénéficie du sursis coranique : à celui qui est dans la gêne, accordez un sursis.",
+   "Le débiteur demeure une créature honorée : l’emprisonnement veille à sa dignité et à son honneur, car la sauvegarde de la personne est un universel de la Loi et une de ses finalités."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "an-nāḍḍ",
+    "ar": "النَّاضِّ",
+    "fr": "les espèces sonnantes, l’argent comptant"
+   },
+   {
+    "translit": "ḥamīl",
+    "ar": "الحميل",
+    "fr": "le garant du paiement"
+   },
+   {
+    "translit": "taʿzīr",
+    "ar": "التعزير",
+    "fr": "la contrainte discrétionnaire du juge"
+   },
+   {
+    "translit": "istiḥbāb",
+    "ar": "استحباب",
+    "fr": "la recommandation, ce qui est préféré"
+   },
+   {
+    "translit": "ar-rāğih",
+    "ar": "الراجح",
+    "fr": "le prévalent, l’avis prépondérant"
+   },
+   {
+    "translit": "nāqila",
+    "ar": "ناقل",
+    "fr": "la preuve qui établit un état nouveau"
+   },
+   {
+    "translit": "mustaṣḥaba",
+    "ar": "المستصحبة",
+    "fr": "l’état antérieur maintenu par istishhāb"
+   },
+   {
+    "translit": "al-mashhūr",
+    "ar": "المشهور",
+    "fr": "le célèbre, l’avis répandu"
+   },
+   {
+    "translit": "masṭara",
+    "ar": "مسطرة",
+    "fr": "la procédure écrite du greffe"
+   },
+   {
+    "translit": "maqāṣid",
+    "ar": "مقاصد",
+    "fr": "les finalités de la Loi"
+   },
+   {
+    "translit": "unẓira",
+    "ar": "انظر",
+    "fr": "il lui est observé un délai"
+   },
+   {
+    "translit": "l-ʿamal",
+    "ar": "العمل",
+    "fr": "la pratique, ce sur quoi l’on agit"
+   }
+  ]
+ }
+}

@@ -1,0 +1,383 @@
+{
+ "19671": {
+  "resume": "Après la ʿinān (عَنَانَ), vingt-sixième leçon de fiqh (فِقْه) sur le Mukhtaṣar (المُخْتَصَر) de Khalīl (خَلِيل) : la charika du ğabr (جبر) impose l’association au profit des marchands présents, et la charika du travail entre artisans est licite sans contrainte. La leçon détaille leurs conditions et leurs causes de corruption, avec l’exposé d’Ibn Ruchd sur la charika des corps.",
+  "notes": [
+   {
+    "cible": "La charika du ğabr compte parmi les particularités de l’école de Mālik (مَالِك)",
+    "note": "L’institution prolonge le fiqh (فِقْه) de ʿUmar (عمر) et compte parmi les particularités de l’école mālikite (مالك) : elle tient compte des droits des marchands, en particulier des petits et des inconnus parmi eux, et donne la précellence à l’intérêt de l’individu, le marchand présent qui a gardé le silence, sur celui de la collectivité ; l’agir selon l’intérêt demeure un fondement de l’école, comme le montre le cours aux leçons voisines."
+   },
+   {
+    "cible": "la charika du ğabr est obligatoire, car ʿUmar (عمر), que Dieu l’agrée",
+    "note": "Le ğabr (جبر) est la contrainte : l’obligatoire ne naît point du consentement mais du jugement, le juge impose l’association quand les droits des marchands de la chose parlent. Six conditions orientent la contrainte : achat en son marché, pour le commerce, dans le pays, demandeur présent au moment de l’achat, du nombre des marchands de la marchandise, silencieux ; l’achat fait pour l’acquisition, l’usage, ôte la contrainte, et la ruelle, le zuqāq (الزقاق), demeure deux dires, le plus probable étant l’absence de contrainte."
+   },
+   {
+    "cible": "La charika du travail : l’association de deux ouvriers ou plus",
+    "note": "Licite et jamais contrainte par le contrat, la compagnie des ouvriers exige que les deux s’unissent dans l’ouvrage, se rendent mutuellement dépendants, s’égalent ou se rapprochent selon l’usage, la coopération se réalisant fût-ce en deux lieux ; quand l’industrie requiert un outil, comme l’orfèvrerie ou la chasse, deux interprétations s’ouvrent sur son apport, propriété ou location ; deux médecins, deux chasseurs dans les gerfauts et deux fouisseurs d’un rikāz (ركاز) en fournissent les exemples."
+   },
+   {
+    "cible": "Quant à la charika des corps, Mālik (مَالِك) et ses compagnons l’ont permise",
+    "note": "L’exploitation, tirée d’al-Muqaddimāt (المقدمات) al-muhaddāt (المهداة) d’Ibn Ruchd 3/37-38, oppose les écoles : Mālik (مَالِك) et ses compagnons permettent la compagnie des corps aux artisans, l’ouvrage étant un ; Achhab permet la séparation en deux boutiques, Ibn Ḥabīb (حبيب) celle des journaliers dans les lieux et les pays ; ach-Chāfiʿī (الشافعي) l’interdit d’aucune façon et Abū (أَبُو) Ḥanīfa (حنيفة) la permet entre artisans, non dans la chasse, la garantie mutuelle de l’ouvrage accepté y faisant défaut."
+   }
+  ],
+  "points": [
+   "La contrainte d’association naît du jugement et non du consentement : le ğabr (جبر) impose la compagnie quand les droits des marchands parlent, sur la parole de ʿUmar (عمر) rapportée par l’école.",
+   "Six conditions gardent l’achat en son marché, pour le commerce, dans le pays, avec un demandeur présent, marchand de la chose et silencieux ; l’usage privé et la ruelle échappent à la contrainte.",
+   "La charika du travail reste librement consentie : union, dépendance mutuelle, égalité ou proximité dans l’ouvrage, coopération réelle fût-ce en deux lieux, et deux interprétations sur l’outil requis par l’industrie.",
+   "La garantie de l’ouvrage accepté fait le cœur de la compagnie des ouvriers : la maladie ou l’absence au-delà de deux jours ne s’annule pas, elle se paie sur la part du profit, et conditionner d’annuler beaucoup corrompt la compagnie."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "Mukhtaṣar",
+    "ar": "المُخْتَصَر",
+    "fr": "l’abrégé de Khalīl, matn du cours"
+   },
+   {
+    "translit": "Charḥ",
+    "ar": "الشرح",
+    "fr": "le commentaire d’ad-Dardīr"
+   },
+   {
+    "translit": "Ḥāchiya",
+    "ar": "حاشية",
+    "fr": "la glose marginale d’ad-Dasūqī"
+   },
+   {
+    "translit": "ğabr",
+    "ar": "جبر",
+    "fr": "la contrainte par laquelle le juge impose la compagnie"
+   },
+   {
+    "translit": "zuqāq",
+    "ar": "الزقاق",
+    "fr": "la ruelle où se tient un commerce de voisinage"
+   },
+   {
+    "translit": "rikāz",
+    "ar": "ركاز",
+    "fr": "le trésor enfoui datant de la Jāhiliyya"
+   },
+   {
+    "translit": "Jāhiliyya",
+    "ar": "الجاهلية",
+    "fr": "l’ignorance préislamique"
+   },
+   {
+    "translit": "iqtāʾ",
+    "ar": "إِقْتَا",
+    "fr": "la concession qui fait de la récolte une subsistance"
+   },
+   {
+    "translit": "ghalla",
+    "ar": "غلة",
+    "fr": "la récolte née du rendement de la terre"
+   },
+   {
+    "translit": "maʿdin",
+    "ar": "معدن",
+    "fr": "le gisement métallique fouillé en compagnie"
+   },
+   {
+    "translit": "bāz",
+    "ar": "الباز",
+    "fr": "le gerfaut, faucon de haute volée des chasseurs associés"
+   },
+   {
+    "translit": "dhimam",
+    "ar": "الذمم",
+    "fr": "les engagements personnels, objet de la leçon suivante"
+   }
+  ]
+ },
+ "19744": {
+  "resume": "Vingt-septième et dernière leçon du cours de fiqh (فِقْه) sur le Mukhtaṣar (المُخْتَصَر) de Khalīl (خَلِيل) : la charika des dhimam, jugée illicite, et la charika des visages, vente par le considéré du bien du sans-renom, corrompue pour l’incertitude. La leçon déroule les jugements : restitution des locations, reconstruction ordonnée, récolte de la meule dressée, jusqu’au barrage des moyens.",
+  "notes": [
+   {
+    "cible": "achètent une marchandise sans qu’ils aient de capital, en s’appuyant sur leur rang",
+    "note": "La charika des dhimam repose sur le seul rang et la confiance des marchands, sans bien ni industrie : la compagnie ne s’attache qu’au bien ou à l’ouvrage, tous deux absents ici ; elle est ramenée au type « porte mon fardeau et je porte le tien, et avance-moi et je t’avance », le don récompensé du juʿl (جعل) et l’avance qui attire le profit, et cela ne se permet pas."
+   },
+   {
+    "cible": "la vente d’un considéré du bien d’un sans-renom contre une part de son profit",
+    "note": "La charika des visages fait vendre par le wajīh (وجيه) la marchandise du khāmil (خامل), sur la considération du vendeur, pour une part du profit : elle se corrompt pour l’ignorance de la rémunération et l’incertitude qui l’entoure. Al-Qarāfī (القرافي) rapporte d’Ibn al-Qaṣṣār (القصار) l’interdiction, dire d’ach-Chāfiʿī (الشافعي), Abū (أَبُو) Ḥanīfa (حنيفة) la permettant ; les Mālikites (مالك) allèguent que l’essence de la compagnie exige un bien ou un corps au moment du contrat."
+   },
+   {
+    "cible": "il est jugé que le toit portant le haut est au bas au litige",
+    "note": "En ce qui ne se divise pas, l’associé est jugé rebâtir ou vendre pour la nécessité ; le détenteur du bas porte le soutènement, la réparation du toit et le balayage des latrines, non l’escalier, et l’étage haut ne croît que du léger, ce qui ne nuit ni présentement ni en issue. La bête est au cavalier, non à qui tient la lisière, le lijām (اللِّجَامِ), sauf par un usage ou une preuve."
+   },
+   {
+    "cible": "Le barrage des moyens est un fondement des fondements de l’école de Mālik",
+    "note": "Le sadd (سد) adh-dharāʾiʿ (سد الذرائع) interdit le moyen qui mène à la ruine des droits : le hasard et l’incertitude par lesquels les droits s’en vont tout d’une pièce, ce qui ferme la charika des dhimam ramenée au juʿl (جعل) et au salaf. L’exploitation d’Ibn Ruchd, al-Muqaddimāt (المقدمات) al-muhaddāt (المهداة) 3/39, troisième leçon consécutive, oppose Abū (أَبُو) Ḥanīfa (حنيفة), qui corrige les visages par la wakāla (الوكالة), à l’objection : le mandat à profit inconnu ne se corrige point."
+   }
+  ],
+  "points": [
+   "La compagnie sans bien ni industrie n’est pas licite chez Mālik (مَالِك) : le rang et la confiance ne sont ni capital ni ouvrage, et le type « porte mon fardeau » ramène au don récompensé et à l’avance qui attire le profit.",
+   "La charika des visages tombe pour l’incertitude : la considération du vendeur n’est pas un prix, et l’essence de la compagnie exige un bien ou un corps au moment du contrat.",
+   "Après la corruption, chacun rend l’excès de son loyer, comme l’exemple des trois locations du texte ; en ce qui ne se divise pas, l’associé rebâtit ou vend, et le bas porte soutènement, toit et balayage des latrines, non l’escalier.",
+   "Le barrage des moyens interdit le hasard qui fait s’en aller les droits tout d’une pièce ; la dépense du dressage de la meule suit la récolte née de sa cause, et le consentement seul fait la dette."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "dhimam",
+    "ar": "الذمم",
+    "fr": "pluriel de dhimma, l’engagement personnel"
+   },
+   {
+    "translit": "dhimma",
+    "ar": "ذمة",
+    "fr": "l’engagement, qualité qui rend éligible à l’obligation"
+   },
+   {
+    "translit": "wajīh",
+    "ar": "وجيه",
+    "fr": "le considéré, celui qui a une part et un rang"
+   },
+   {
+    "translit": "khāmil",
+    "ar": "خامل",
+    "fr": "le sans-renom, tombé en renommée"
+   },
+   {
+    "translit": "wujūha",
+    "ar": "وجوه",
+    "fr": "pluriel de wajīh, avec la ḍamma"
+   },
+   {
+    "translit": "juʿl",
+    "ar": "جعل",
+    "fr": "le don récompensé"
+   },
+   {
+    "translit": "salaf",
+    "ar": "سلف",
+    "fr": "l’avance qui attire le profit"
+   },
+   {
+    "translit": "sadd",
+    "ar": "سد",
+    "fr": "le barrage des moyens, fondement de l’école"
+   },
+   {
+    "translit": "adh-dharāʾiʿ",
+    "ar": "سد الذرائع",
+    "fr": "le barrage des moyens qui ferme la voie du dommage"
+   },
+   {
+    "translit": "wakāla",
+    "ar": "الوكالة",
+    "fr": "le mandat par lequel Abū Ḥanīfa corrige les visages"
+   },
+   {
+    "translit": "lijām",
+    "ar": "اللِّجَامِ",
+    "fr": "la lisière de la bête, exclue du droit au litige"
+   },
+   {
+    "translit": "Mudawwana",
+    "ar": "المدونة الكبرى",
+    "fr": "le grand corps du fiqh mālikite, invoquée pour le loyer corrompu"
+   },
+   {
+    "translit": "adh-Dhakhīra",
+    "ar": "الذخيرة",
+    "fr": "l’encyclopédie d’al-Qarāfī, dite à la dernière leçon"
+   }
+  ]
+ },
+ "19756": {
+  "resume": "Index des figures du volume : onze notices bio-bibliographiques rendues dans l’ordre du cours imprimé, d’Ibn ʿĀchir (عَاشِر), dont un charkh du Mukhtaṣar (المُخْتَصَر) de Khalīl (خَلِيل) ouvre la galerie des commentateurs du matn, à Ibn ʿAbd as-Salām (السلام), dont la voix referme la dernière leçon. Chaque notice porte nasab, dates hégiriennes, œuvres et lieux de citation.",
+  "notes": [
+   {
+    "cible": "L’index ouvre sur lui, et le signe est juste",
+    "note": "Le signe est juste : parmi les œuvres d’Ibn ʿĀchir (عَاشِر), savant andalou et fāsī (الْفَاسِيّ) mort à Fès en 1040 H, figure un charkh du Mukhtaṣar (المُخْتَصَر) de Khalīl (خَلِيل), le matn même que le cours déroule leçon après leçon ; le volume le cite nommément par la voix de ʿAlīch (عليش) dans le ṣulḥ (الصلح) du ẓālim (الظالم) et du walī (ولي) ad-dam, la preuve dressée dans l’acte de réconciliation."
+   },
+   {
+    "cible": "la seule de l’index où l’imprimé donne la parole d’un disciple",
+    "note": "Ibn Ghāzī (الغازي), né à Maknāsat (مكناسة) az-Zaytūn (الزيتون) en 858 et passé à Fès, mort en 919 H, est ḥāfiẓ (حَافِظ) du ḥadīth (حَدِيث) selon le témoignage de son élève al-Wancharīsī (الونشريسي) dans la fihris des chuyūkh (شيوخ) ; avec ad-Damīrī (الدميري), sa notice est l’une des deux biographies portées sans que le corps du volume convoque la figure : l’index veille pour l’élève sans lien de citation."
+   },
+   {
+    "cible": "la chirkat Allāh (اللَّه) pour les deux est comme une istiʿāra (استعارة)",
+    "note": "La leçon de ce qui conclut la compagnie est la seule à convoquer deux glossateurs d’un même hadith : aṭ-Ṭayyibī (الطيبي) fait de la compagnie une istiʿāra (استعارة) où la baraka tient la place du bien mêlé, et al-Manāwī (المناوي) la glose par l’entraide et l’accroissement, tant que nul ne trahit son compagnon ; la fidélité tient la baraka, la trahison la rompt, et la nadab de la compagnie est l’incitation à elle."
+   },
+   {
+    "cible": "adh-Dhakhīra, inscrite au registre des termes à la dernière leçon",
+    "note": "Al-Qarāfī (القرافي), du quartier de la Qarāfa au Caire, mort en 684 H, couronne la galerie avec adh-Dhakhīra (الذخيرة) : cinq leçons au moins convoquent sa voix, de l’interdiction du fou et de l’enfant à la dernière leçon, où il donne la parole à Ibn al-Qaṣṣār (القصار) sur la charika des visages ; avec Ibn ʿAbd as-Salām (السلام), qāḍī (القاضي) de Tunis mort de la peste en 749 H, la galerie se referme sur les deux voix de la dernière leçon."
+   }
+  ],
+  "points": [
+   "L’index porte onze notices dans l’ordre de la pagination du cours, ni alphabétique ni chronologique, et trois au moins dessinent la galerie des commentateurs du matn : Ibn ʿĀchir (عَاشِر), ad-Damīrī (الدميري) par trois charkhs, et ʿAlīch (عليش).",
+   "Deux figures, Ibn Ghāzī (الغازي) et ad-Damīrī (الدميري), ne sont point convoquées dans le corps du volume : la notice veille pour l’élève sans lien de citation, et celle d’Ibn Ghāzī est la seule où un disciple parle de son maître.",
+   "La leçon de ce qui conclut la compagnie est la seule à convoquer deux glossateurs d’un même hadith, aṭ-Ṭayyibī (الطيبي) et al-Manāwī (المناوي) sur le troisième des deux associés ; la dernière leçon réunit al-Qarāfī (القرافي) et Ibn ʿAbd as-Salām (السلام).",
+   "Khalīl (خَلِيل) lui-même n’a point de notice : l’auteur du matn veille sur tout le volume par ses commentateurs, du versificateur andalou au chaykh de la fatwā (الفتوى) du Caire."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "Mukhtaṣar",
+    "ar": "المُخْتَصَر",
+    "fr": "l’abrégé de Khalīl, matn du cours"
+   },
+   {
+    "translit": "Khalīl",
+    "ar": "خَلِيل",
+    "fr": "l’auteur du matn, sans notice propre dans l’index"
+   },
+   {
+    "translit": "matn",
+    "ar": "مَتْن",
+    "fr": "le texte abrégé déroulé leçon après leçon"
+   },
+   {
+    "translit": "ṣulḥ",
+    "ar": "الصلح",
+    "fr": "la réconciliation, lieu de citation d’Ibn ʿĀchir"
+   },
+   {
+    "translit": "ḍamān",
+    "ar": "ضمان",
+    "fr": "la garantie, dite portée et caution par la langue"
+   },
+   {
+    "translit": "ḥifẓ",
+    "ar": "حفظ",
+    "fr": "la garde, nom de la langue pour le ḍamān"
+   },
+   {
+    "translit": "ḥimāla",
+    "ar": "الحمالة",
+    "fr": "la portée, nom du ḍamān inventorié par ʿAlīch"
+   },
+   {
+    "translit": "kafāla",
+    "ar": "كفالة",
+    "fr": "la caution, troisième nom du gharīm"
+   },
+   {
+    "translit": "gharīm",
+    "ar": "الغريم",
+    "fr": "le créancier, dont les noms sont inventoriés"
+   },
+   {
+    "translit": "istiʿāra",
+    "ar": "استعارة",
+    "fr": "l’emprunt, image de la compagnie dans le hadith"
+   },
+   {
+    "translit": "naẓm",
+    "ar": "النَّظْم",
+    "fr": "la versification des conditions gardant le bien de l’orphelin"
+   },
+   {
+    "translit": "safīh",
+    "ar": "السفيه",
+    "fr": "le prodigue majeur, lieu de citation du Manḥ al-Jalīl"
+   },
+   {
+    "translit": "ḥawāla",
+    "ar": "الحوالة",
+    "fr": "la cession de dette, hésitation dans son passage au plus bas"
+   },
+   {
+    "translit": "taḍāmun",
+    "ar": "التضامن",
+    "fr": "la solidarité du prêt entre les deux porteurs"
+   }
+  ]
+ },
+ "19757": {
+  "resume": "Index des sources et références qui referme le livre : trente-trois notices, de la Mudawwana (المدونة الكبرى) aux commentaires du Mukhtaṣar (المُخْتَصَر) de Khalīl (خَلِيل), chacune munie de ses lieux de citation. Les deux Ibn Ruchd s’y distinguent par la date, et la Ḥāchiya (حاشية) d’ad-Dasūqī (الدَّسُوقِيُّ) règne sur vingt-huit leçons au moins, jusqu’à la dernière sur les visages.",
+  "notes": [
+   {
+    "cible": "L’index distingue ici les deux Ibn Ruchd par la date",
+    "note": "La date fait la distinction : al-Ḥafīd (الحفيد), mort en 595 H, porte Bidāyat (بداية) al-muğtahid à la notice 1, et al-Jadd (الجد), mort en 520 H, porte al-Bayān (بيان) et al-Muqaddimāt (المقدمات) al-muhaddāt (المهداة) aux notices 3 et 27 ; l’exploitation des trois dernières leçons suit le grand-père page à page, de la ʿinān (عَنَانَ) aux dhimam et aux visages."
+   },
+   {
+    "cible": "La voix la plus omniprésente du volume : vingt-huit leçons au moins",
+    "note": "La Ḥāchiya (حاشية) d’ad-Dasūqī (الدَّسُوقِيُّ) sur le Charḥ (الشرح) al-kabīr (الْكَبِير) règne du premier titre du cours à la dernière leçon, les deux chandeliers du Mukhtaṣar (المُخْتَصَر) de Khalīl (خَلِيل) avec le Charḥ d’ad-Dardīr (الدَّرْدِيرُ) ; le Charkh aṣ-ṣaghīr (الصغير), l’Aqrab (أقرب) al-masālik (الْمَسَالِك), n’a point de notice propre : il se tient dans celle de la ḥāchiya d’aṣ-Ṣāwī (الصاوي), qui le commente."
+   },
+   {
+    "cible": "C’est de ses Sunan que sort le hadith du troisième des deux associés",
+    "note": "Les Sunan d’Abī (أَبِي) Dāwūd (دَاوُدُ), mort en 275 H, portent le hadith « anā (أَنَا) thālith (الثالث) ach-charīkayn (الشريكين) », glosé par aṭ-Ṭayyibī (الطيبي) et al-Manāwī (المناوي) à la leçon de ce qui conclut la compagnie ; al-Bukhārī (الْبُخَارِيّ) et Muslim ouvrent les deux Ṣaḥīḥ (صحيح), at-Tirmidhī (الترمذي) et Ḥibbān (حبان) veillent sans citation nommée, et le Fayḍ (فيض) al-qadīr (القدير) répond à la figure de l’autre index."
+   },
+   {
+    "cible": "LA source la plus convoquée du volume, dix leçons au moins la nomment",
+    "note": "Al-Muqaddimāt (المقدمات) al-muhaddāt (المهداة) d’Ibn Ruchd al-Jadd (الجد) règne en tête des voix citées ; la galerie des commentaires de Khalīl (خَلِيل) compte quatre notices, at-Tāj (تاج) wa-l-iklīl (وَالإِكْلِيل) d’al-Mawwāq (المواق), Mankh al-Jalīl (الجليل) de ʿAlīch (عليش), Mawāhib (الْمَوَاهِب) d’al-Ḥaṭṭāb (الْحَطَّاب) et le charkh d’az-Zurqānī (الزَّرْقَانِيّ) jumelé au Fatḥ (الفتح) ar-rabbānī (الرباني) ; Khalīl lui-même n’a point de notice, il veille par ses commentateurs."
+   }
+  ],
+  "points": [
+   "Trente-trois notices déroulent l’appareil du livre : sources anciennes, corpus de hadiths, commentaires de Khalīl (خَلِيل) et lexiques du taḥqīq (تَحْقِيق), dans un ordre alphabétique aux écarts visibles qui se garde tel quel.",
+   "La Ḥāchiya (حاشية) d’ad-Dasūqī (الدَّسُوقِيُّ), vingt-huit leçons, et le Mankh al-Jalīl (الجليل) d’ʿAlīch (عليش), huit leçons, portent la voix commentative du cours ; le Charḥ (الشرح) d’ad-Dardīr (الدَّرْدِيرُ) veille sans notice propre.",
+   "Les dédoublements de l’index imprimé se portent tels quels : la Mudawwana (المدونة الكبرى) revient par Mālik (مَالِك) puis par son compilateur Saḥnūn, et le Mukhtaṣar (المُخْتَصَر) al-fiqhī (الفقهي) d’Ibn ʿArafah (عرفه) se referme sur l’auteur lui-même à la notice 33.",
+   "Dernier document du volume : introduction, trente-deux leçons et deux index font trente-trois documents couverts, et la source du fil, convoquée à la dernière leçon sur les visages, ferme le livre."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "Bidāyat",
+    "ar": "بداية",
+    "fr": "le commencement, titre de l’abrégé d’Ibn Ruchd al-Ḥafīd"
+   },
+   {
+    "translit": "al-Ḥafīd",
+    "ar": "الحفيد",
+    "fr": "le petit-fils, second Ibn Ruchd"
+   },
+   {
+    "translit": "al-Jadd",
+    "ar": "الجد",
+    "fr": "le grand-père, premier Ibn Ruchd"
+   },
+   {
+    "translit": "taḥqīq",
+    "ar": "تَحْقِيق",
+    "fr": "l’établissement critique au service du texte"
+   },
+   {
+    "translit": "ṣulḥ",
+    "ar": "الصلح",
+    "fr": "la réconciliation, lieu de citation du Tāj"
+   },
+   {
+    "translit": "ḥawāla",
+    "ar": "الحوالة",
+    "fr": "la cession de dette, convoquée avec le Muwattaʾ"
+   },
+   {
+    "translit": "Mudawwana",
+    "ar": "المدونة الكبرى",
+    "fr": "le grand corps du fiqh mālikite"
+   },
+   {
+    "translit": "mufāwaḍa",
+    "ar": "المفاوضة",
+    "fr": "la compagnie de pleine disposition"
+   },
+   {
+    "translit": "ḥifẓ",
+    "ar": "حفظ",
+    "fr": "la garde, nom de la langue pour la garantie"
+   },
+   {
+    "translit": "Ṣaḥīḥ",
+    "ar": "صحيح",
+    "fr": "le recueil authentique de hadiths"
+   },
+   {
+    "translit": "ach-charīkayn",
+    "ar": "الشريكين",
+    "fr": "les deux associés du hadith du troisième d’entre eux"
+   },
+   {
+    "translit": "thālith",
+    "ar": "الثالث",
+    "fr": "le troisième des deux associés"
+   },
+   {
+    "translit": "al-muhaddāt",
+    "ar": "المهداة",
+    "fr": "épithète des Muqaddimāt d’Ibn Ruchd"
+   },
+   {
+    "translit": "fihrist",
+    "ar": "فهرس",
+    "fr": "l’index, inventaire des sources et références"
+   }
+  ]
+ }
+}

@@ -1,0 +1,378 @@
+{
+ "14661": {
+  "resume": "Présentation liminaire du manuel de fiqh (فِقْه) de troisième année, consacré aux transactions financières. Elle s’adresse aux élèves, fils et filles, donne la source, le Mukhtaṣar (مختصر) du shaykh Khalīl (خَلِيل) avec le commentaire d’al-Dardīr (الدردير) et la ḥāshiya (حاشية) d’al-Dasūqī (الدسوقي), expose la méthodologie, puis déroule le sommaire en trente-deux entrées jusqu’aux deux index.",
+  "notes": [
+   {
+    "cible": "le Mukhtaṣar du shaykh Khalīl avec le commentaire d’al-Dardīr et la ḥāshiya d’al-Dasūqī",
+    "note": "Fidèle aux deux premières années, le livre se construit sur le matn (مَتْن) du shaykh Khalīl (خَلِيل), objet de l’étude et de l’analyse, et sur ses deux gloses : le commentaire d’al-Dardīr (الدردير) qui déplie le texte, la ḥāshiya (حاشية) d’al-Dasūqī (الدسوقي) qui le consolide. La méthodologie annoncée démonte les parties du matn et édifie des contenus tirés du commentaire et de la ḥāshiya, ramenant sans cesse l’élève au livre originaire."
+   },
+   {
+    "cible": "vous rendra maîtres du style juridique et vous qualifiera pour acquérir l’habitus jurisprudentiel",
+    "note": "La présentation assigne à l’année un but précis : rendre les élèves maîtres du style juridique et les qualifier pour l’habitus jurisprudentiel (malaka مَلَكَ fiqhiyya الفقهية), possession maîtrisée de l’esprit de la loi plutôt que simple mémoire des règles. Cette malaka se conquiert par la fréquentation des livres de l’héritage jurisprudentiel malikite, que le manuel veut rendre habituelle et sûre."
+   },
+   {
+    "cible": "domaine où ne cessent d’apparaître de nouvelles transactions financières",
+    "note": "Le fiqh des transactions financières est présenté comme une discipline vivante, traversée par des opérations nouvelles ; l’élève doit donc se pourvoir des instruments du chercheur : règles de la science, recherche, précision, vérification. Le livre se veut aussi un auxiliaire qui stimule le retour au livre originaire avec ses commentaires, et un tremplin vers les études supérieures dont il annonce déjà les exigences."
+   },
+   {
+    "cible": "l’acquisition d’une habileté accrue dans la fréquentation des livres de l’héritage jurisprudentiel malikite",
+    "note": "Le sommaire déroulé en trente-deux entrées trace l’arc de l’année : les compétences, le glossaire des termes du shaykh Khalīl (خَلِيل), puis les leçons du failli et de son bien, de l’interdiction (ḥaǧr الحجر), de la transaction (ṣulḥ الصلح), de la cession de dette (ḥawāla الحوالة), de la garantie et des sociétés en leurs espèces, jusqu’aux deux index qui ferment le volume."
+   }
+  ],
+  "points": [
+   "Le livre de troisième année marque l’aboutissement du cycle secondaire traditionnel et ouvre sur le fiqh des transactions financières, domaine présenté comme vivant et en renouvellement constant.",
+   "La source demeure le binôme éprouvé de la famille : le Mukhtaṣar (مختصر) de Khalīl (خَلِيل), le commentaire d’al-Dardīr (الدردير) et la ḥāshiya (حاشية) d’al-Dasūqī (الدسوقي), fidélité à la voie des deux premières années.",
+   "La méthodologie démonte le matn et édifie les contenus depuis le commentaire et la ḥāshiya (حاشية), afin d’habituer l’élève au retour au livre originaire avec ses commentaires.",
+   "Le but de l’année est l’habitus jurisprudentiel (malaka fiqhiyya) en fiqh des transactions financières, avec la maîtrise du style juridique et la préparation aux études supérieures."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "fiqh",
+    "ar": "فِقْه",
+    "fr": "la discipline du droit musulman, ici le droit des transactions financières"
+   },
+   {
+    "translit": "Mukhtaṣar",
+    "ar": "مختصر",
+    "fr": "le texte abrégé du shaykh Khalīl, matn de l’année"
+   },
+   {
+    "translit": "shaykh",
+    "ar": "الشيخ",
+    "fr": "le maître, titre honorifique donné à l’auteur du matn"
+   },
+   {
+    "translit": "Khalīl",
+    "ar": "خَلِيل",
+    "fr": "jurisconsulte mālikite, auteur du matn abrégé"
+   },
+   {
+    "translit": "matn",
+    "ar": "مَتْن",
+    "fr": "le texte-source condensé, objet de l’étude et de l’analyse"
+   },
+   {
+    "translit": "ḥāshiya",
+    "ar": "حاشية",
+    "fr": "la glose marginale qui consolide le commentaire"
+   },
+   {
+    "translit": "malaka",
+    "ar": "مَلَكَ",
+    "fr": "l’habitus, possession durable et maîtrisée du savoir juridique"
+   },
+   {
+    "translit": "fiqhiyya",
+    "ar": "الفقهية",
+    "fr": "propre à la science du fiqh, qualifie l’habitus"
+   },
+   {
+    "translit": "ḥaǧr",
+    "ar": "الحجر",
+    "fr": "l’interdiction légale de disposer de son bien"
+   },
+   {
+    "translit": "ṣulḥ",
+    "ar": "الصلح",
+    "fr": "la transaction, compromis légal entre les parties"
+   },
+   {
+    "translit": "ḥawāla",
+    "ar": "الحوالة",
+    "fr": "la cession de dette d’un débiteur sur un autre"
+   },
+   {
+    "translit": "safīh",
+    "ar": "السفيه",
+    "fr": "le prodigue frappé d’interdiction pour gaspillage"
+   },
+   {
+    "translit": "ʿatīq",
+    "ar": "عَتِيق",
+    "fr": "l’enseignement secondaire traditionnel marocain"
+   },
+   {
+    "translit": "ǧabr",
+    "ar": "جبر",
+    "fr": "la société de transmission, espèce de société citée au sommaire"
+   }
+  ]
+ },
+ "15355": {
+  "resume": "Première leçon du livre, elle définit l’insolvabilité (iflās إفلاس) selon la langue et le jargon, distingue la faillite au sens large de la faillite spécifique prononcée par le juge, expose ce que frappe l’interdiction (ḥajr الحجر) et ce qu’elle épargne, l’exigibilité des dettes à terme et le serment des créanciers, avant le hadith du Muwaṭṭaʾ (الْمُوَطَّأ) sur la dette.",
+  "notes": [
+   {
+    "cible": "le créancier a le pouvoir d’interdire à celui dont la dette a épuisé son bien",
+    "note": "Ouverture du matn : le créancier peut réclamer l’interdiction (ḥajr الحجر) de celui dont la dette a épuisé le bien, ce que la leçon nomme la faillite au sens large. Sont alors interdits la libéralité (tabarruʾ تبرأ), le voyage si le terme de la dette échoit pendant l’absence, le paiement anticipatif d’un créancier avant l’échéance, car l’avance est une libéralité, et la reconnaissance de dette en faveur d’un suspect de connivence."
+   },
+   {
+    "cible": "ne frappe point d’interdiction celui dont la dette a épuisé son bien",
+    "note": "La leçon détaille aussi ce que la faillite au sens large épargne : acquitter une dette échue après son terme, gager une partie du bien dans les six conditions dites par al-Dardīr (الدردير), le mariage, le pèlerinage d’obligation, le pèlerinage volontaire demeurant divergent. Le dessein est la facilité envers le débiteur, à l’image du sursis que le Coran (2 :280) commande d’accorder à l’insolvable."
+   },
+   {
+    "cible": "Le juge prononce la faillite d’une personne physique ou morale, et dépouille son bien",
+    "note": "La faillite spécifique est un acte de juridiction : le juge dépouille le débiteur au profit des créanciers, présent ou absent, quand les créanciers en font la demande, que la dette est échue et qu’elle excède le bien, ou que le reste ne suffit point à la dette à terme, contre l’avis d’al-Māzarī (المازري). Le failli est alors interdit de tout acte financier ; l’acte survécu demeure suspendu devant le juge ou les créanciers."
+   },
+   {
+    "cible": "les créanciers descendent à sa condition et prêtent serment avec le témoin sur ce droit",
+    "note": "Quand le failli refuse le serment après le témoignage unique, les créanciers prêtent serment à sa place et se partagent le droit au prorata (ḥiṣāṣ الحصاص), selon Ibn al-Qāsim (الْقَاسِم), l’avis le plus sûr ; face à lui, Ibn ʿAbd (عبد) al-Ḥakam (حكم) tient que le créancier jurant prend l’intégralité de son droit, divergence que rapporte al-Dasūqī (الدسوقي). Le partage protège les droits attachés au bien, fondements de la vie."
+   }
+  ],
+  "points": [
+   "L’insolvabilité (iflās إفلاس) se définit par l’épuisement du bien par la dette ; elle se divise en faillite au sens large, réclamation des créanciers, et faillite spécifique, jugement du juge qui dépouille.",
+   "La faillite au sens large interdit libéralités, voyage au terme échu en l’absence, paiement anticipatif et reconnaissance au suspect ; elle épargne le paiement après échéance, le gage, le mariage et le pèlerinage d’obligation.",
+   "La faillite spécifique exige la demande des créanciers et une dette échue excédant le bien ; elle entraîne l’interdiction des actes financiers et rend exigibles, comme la mort, les dettes à terme.",
+   "Le refus de serment du failli fait descendre les créanciers à sa condition et partager le droit au prorata selon l’avis le plus sûr ; la fin de la leçon rappelle, par le hadith du Muwaṭṭaʾ (الْمُوَطَّأ), la dette qui survit au martyre."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "iflās",
+    "ar": "إفلاس",
+    "fr": "l’insolvabilité, épuisement du bien par la dette"
+   },
+   {
+    "translit": "taflīs",
+    "ar": "التَّفْلِيس",
+    "fr": "la déclaration de faillite prononcée par le juge"
+   },
+   {
+    "translit": "al-gharīm",
+    "ar": "الغريم",
+    "fr": "le créancier, selon la glose lexicale de la leçon"
+   },
+   {
+    "translit": "malāʾ",
+    "ar": "الملاء",
+    "fr": "la solvabilité, capacité d’acquitter la dette"
+   },
+   {
+    "translit": "ḥiṣāṣ",
+    "ar": "الحصاص",
+    "fr": "le prorata, lot de chaque créancier dans le bien du débiteur"
+   },
+   {
+    "translit": "muḥāṣara",
+    "ar": "محاصرة",
+    "fr": "la poursuite conjointe du débiteur déclaré en faillite"
+   },
+   {
+    "translit": "ḥajr",
+    "ar": "الحجر",
+    "fr": "l’interdiction légale de disposer"
+   },
+   {
+    "translit": "tabarruʾ",
+    "ar": "تبرأ",
+    "fr": "la libéralité, acte gratuit interdit au failli"
+   },
+   {
+    "translit": "rahn",
+    "ar": "رَهْن",
+    "fr": "le gage mis en garantie d’une dette"
+   },
+   {
+    "translit": "khulʿ",
+    "ar": "الخلع",
+    "fr": "le divorce contre compensation"
+   },
+   {
+    "translit": "ṭalāq",
+    "ar": "الطلاق",
+    "fr": "la répudiation prononcée par le mari"
+   },
+   {
+    "translit": "qiṣāṣ",
+    "ar": "القصاص",
+    "fr": "le talion, droit du blessé ou du parent du tué"
+   },
+   {
+    "translit": "ʿafw",
+    "ar": "عفو",
+    "fr": "la renonciation au talion"
+   },
+   {
+    "translit": "fulūs",
+    "ar": "فُلُوس",
+    "fr": "les pièces de cuivre, étymologie de la ruine selon al-Jawharī"
+   }
+  ]
+ },
+ "16211": {
+  "resume": "Cadre programmatique de la discipline : deuxième document du livre, il fixe ce que l’apprenant(e) doit savoir faire au terme de l’année de fiqh (فِقْه) des transactions financières. Huit capacités, imprimées en sept items, vont de la restitution du matn (مَتْن) prescrit à l’habitus jurisprudentiel (malaka fiqhiyya), jusqu’au traitement des questions émergentes des transactions nouvelles.",
+  "notes": [
+   {
+    "cible": "Expliciter la signification des vocables du matn, la portée de ses mots",
+    "note": "La liste est graduée : elle part de la mémoire, restituer le texte prescrit au besoin, puis monte à la compréhension des vocables et à la délimitation des termes et concepts fiqhiques énoncés dans le matn (مَتْن). Du mot au concept, chaque capacité prépare la suivante ; les rubriques du manuel traduiront cette gradation, des gloses lexicales de la compréhension à l’extraction des contenus."
+   },
+   {
+    "cible": "les règles et les garde-fous fiqhiques propres à faire acquérir l’habitus jurisprudentiel",
+    "note": "Le cœur du cadre est la mise en application (tanzīl التنزيل) des règles, qui doit faire acquérir l’habitus jurisprudentiel, possession maîtrisée de l’esprit de la loi. Cette capacité reprend la promesse de la présentation liminaire, qui vouait le livre à qualifier les élèves en fiqh des transactions financières ; l’habitus rend capable de juger le cas nouveau, fût-il survenu d’hier."
+   },
+   {
+    "cible": "Exprimer le statut légal (ḥukm حكم sharʿī) en langue fiqhique, avec précision et clarté",
+    "note": "Le cadre vise aussi la langue des juristes : exprimer le statut légal avec précision et clarté répond à la promesse de la présentation, rendre les élèves « maîtres du style juridique ». Cette expression est une compétence à part entière, exercée dans les leçons par la paraphrase méthodique du style elliptique du Mukhtaṣar (مختصر) du shaykh Khalīl (خَلِيل)."
+   },
+   {
+    "cible": "Traiter les questions contemporaines émergentes en matière de transactions financières, et en rechercher les solutions",
+    "note": "Dernière capacité, la plus ouverte : traiter les questions émergentes des transactions financières en recherchant leurs solutions en égard à la réalité changeante, dans le temps et dans l’espace. Elle rejoint l’affirmation de la présentation, pour qui le domaine ne cesse de voir naître des opérations nouvelles ; c’est aux sources, le Livre et la Sunna, que les leçons chercheront les réponses."
+   }
+  ],
+  "points": [
+   "Huit capacités réparties en sept items dessinent l’arc de l’année : du mot au concept, du concept à la règle, de la règle à l’habitus, de l’habitus au cas nouveau.",
+   "Le document ne porte point de matière juridique : il contracte la mesure du terme, ce qui est attendu de l’apprenant(e) à l’issue de l’année scolaire tout entière.",
+   "Les rubriques des leçons incarnent le cadre : objectifs et texte, compréhension qui glose, analyse qui déploie, contrôle qui éprouve, exploitation qui ouvre, préparation qui avance.",
+   "Le cadre porte une date rare en la fente liminaire, lundi 22 janvier 2024, et annonce son jumeau, le cadre propre au Mukhtaṣar (مختصر) du shaykh Khalīl (خَلِيل) qui suit au registre."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "matn",
+    "ar": "مَتْن",
+    "fr": "le texte prescrit, objet de la restitution et de l’analyse"
+   },
+   {
+    "translit": "malaka",
+    "ar": "مَلَكَ",
+    "fr": "l’habitus jurisprudentiel visé par l’année"
+   },
+   {
+    "translit": "fiqhiyya",
+    "ar": "الفقهية",
+    "fr": "propre à la science du fiqh, qualifie l’habitus"
+   },
+   {
+    "translit": "tanzīl",
+    "ar": "التنزيل",
+    "fr": "la mise en application des règles sur les cas"
+   },
+   {
+    "translit": "ḥukm",
+    "ar": "حكم",
+    "fr": "le statut légal que l’élève apprend à exprimer"
+   },
+   {
+    "translit": "Mukhtaṣar",
+    "ar": "مختصر",
+    "fr": "le matn abrégé du shaykh Khalīl"
+   },
+   {
+    "translit": "Khalīl",
+    "ar": "خَلِيل",
+    "fr": "jurisconsulte mālikite, auteur du matn"
+   },
+   {
+    "translit": "al-Dardīr",
+    "ar": "الدردير",
+    "fr": "l’auteur du commentaire du Mukhtaṣar"
+   },
+   {
+    "translit": "al-Dasūqī",
+    "ar": "الدسوقي",
+    "fr": "l’auteur de la ḥāshiya"
+   },
+   {
+    "translit": "ḥāshiya",
+    "ar": "حاشية",
+    "fr": "la glose marginale qui accompagne le commentaire"
+   },
+   {
+    "translit": "tafsīr",
+    "ar": "تَفْسِير",
+    "fr": "le commentaire du Coran, genre voisin dans le corpus"
+   },
+   {
+    "translit": "Sunna",
+    "ar": "سُنَّة",
+    "fr": "la tradition prophétique, source convoquée par les leçons"
+   },
+   {
+    "translit": "ʿatīq",
+    "ar": "عَتِيق",
+    "fr": "l’enseignement secondaire traditionnel"
+   }
+  ]
+ },
+ "16212": {
+  "resume": "Page « Comment utiliser mon livre » : le titre promet une notice d’usage, le corps imprimé demeure vide, une fente datée, un fil d’Ariane, des paragraphes vides. La lecture savante développe la promesse : le matn (مَتْن) de Khalīl (خَلِيل), le commentaire d’al-Dardīr (الدردير), la ḥāshiya (حاشية) d’al-Dasūqī (الدسوقي), trois étages dont l’usage s’apprend dans les rubriques des leçons.",
+  "notes": [
+   {
+    "cible": "il la promet, il la nomme, il la date, et il n’y écrit rien",
+    "note": "L’état de la source est enregistré sans invention : une fente liminaire datée, lundi 22 janvier 2024, un fil d’Ariane qui nomme la matière, le livre, la section et l’année, puis des paragraphes vides. Le registre du site étiquette pourtant le document comme une page de compétences ; le titre imprimé fait foi pour le contenu, et l’hypothèse d’une jumelle des compétences est invalidée."
+   },
+   {
+    "cible": "ses phrases resserrées disent tout et n’expliquent rien",
+    "note": "La promesse du titre est d’abord une technique de lecture : le livre de Khalīl (خَلِيل) n’est pas un texte qui se parcourt, ses phrases resserrées disent tout et n’expliquent rien. La page eût dû donner les clefs : où commencer, comment lier le texte au commentaire, à quoi servent les rubriques ; son silence rend la notice d’autant plus nécessaire que les leçons supposent ces gestes connus."
+   },
+   {
+    "cible": "al-Dasūqī surmonte le commentaire, arbitre ses hesitations, adjoint les divergences, retient l’avis le plus sûr",
+    "note": "La clef principale est la marche des trois étages : le matn (مَتْن) de Khalīl (خَلِيل), à porter de mémoire ; le commentaire d’al-Dardīr (الدردير) qui déplie le texte mot à mot ; la ḥāshiya (حاشية) d’al-Dasūqī (الدسوقي), étage du jugement, où la doctrine s’apprend comme une tradition qui se discute. Les leçons rejouent cette montée, des gloses lexicales aux citations tissées dans chaque analyse."
+   },
+   {
+    "cible": "Une page qui promet et ne dit point n’est point une page manquée",
+    "note": "Le sens de la page : un seuil, non un manquement. L’école enseigne l’usage par la main plus que par la notice, jusqu’à la malaka (مَلَكَ), la possession savante que la page des compétences a nommée but de l’année. Le fil d’Ariane cartographie d’ailleurs toute l’année en une ligne : la matière, le fiqh (فِقْه), le texte, les deux gloses, le degré."
+   }
+  ],
+  "points": [
+   "La première entrée du sommaire de la présentation reçoit enfin son document : trente-deux entrées, chacune à sa place, la carte du sommaire se referme sur elle-même.",
+   "Le vide imprimé n’annule point la promesse : il la remet à la présentation, à la page des compétences et aux leçons, qui tiennent la méthode rubrique après rubrique.",
+   "Le site réalise la notice à sa manière : l’original arabe et la traduction savante en deux colonnes, le badge de progression, le sommaire comme carte, le glossaire comme clef lexicale.",
+   "Là où le genre s’écrit, la page commande un circuit : commencer par la présentation, garder les compétences sous les yeux, lire chaque leçon dans l’ordre de ses rubriques, porter le matn de mémoire."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "fiqh",
+    "ar": "فِقْه",
+    "fr": "la matière du livre, droit des transactions financières"
+   },
+   {
+    "translit": "Mukhtaṣar",
+    "ar": "مختصر",
+    "fr": "le texte abrégé, premier étage de lecture"
+   },
+   {
+    "translit": "Khalīl",
+    "ar": "خَلِيل",
+    "fr": "l’auteur du matn, jurisconsulte mālikite"
+   },
+   {
+    "translit": "al-Dardīr",
+    "ar": "الدردير",
+    "fr": "l’auteur du commentaire qui déplie le matn"
+   },
+   {
+    "translit": "ḥāshiya",
+    "ar": "حاشية",
+    "fr": "la glose d’al-Dasūqī, étage du jugement"
+   },
+   {
+    "translit": "al-Dasūqī",
+    "ar": "الدسوقي",
+    "fr": "l’auteur de la ḥāshiya, arbitre des divergences"
+   },
+   {
+    "translit": "matn",
+    "ar": "مَتْن",
+    "fr": "le texte-source à porter de mémoire"
+   },
+   {
+    "translit": "malaka",
+    "ar": "مَلَكَ",
+    "fr": "la possession savante, but de l’usage du livre"
+   },
+   {
+    "translit": "tajwīd",
+    "ar": "تَجْوِيد",
+    "fr": "le manuel du corpus à la page également vide"
+   },
+   {
+    "translit": "kayfa",
+    "ar": "كيف",
+    "fr": "comment : premier mot du titre de la page"
+   },
+   {
+    "translit": "astaʿmilu",
+    "ar": "أستعمل",
+    "fr": "j’utilise : le geste que le titre promet d’enseigner"
+   }
+  ]
+ }
+}

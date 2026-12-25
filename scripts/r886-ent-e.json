@@ -1,0 +1,289 @@
+{
+ "19495": {
+  "resume": "Après la conciliation (ṣulḥ الصلح), cette seizième leçon expose les jugements de la ḥawāla (الحوالة), le transfert de la dette d’une dhimma (ذمة) à une autre. Khalīl (خَلِيل) définit le contrat, ses cinq piliers et ses conditions de validité ; la leçon en détaille ensuite les effets : dégagement du muḥīl (المحيل), absence de retour, litiges entre les parties, et sagesse sociale du transfert de dette.",
+  "notes": [
+   {
+    "cible": "Le cheikh Khalīl (خَلِيل), que Dieu lui fasse miséricorde, a dit",
+    "note": "Le matn (مَتْن) condense les conditions de la ḥawāla (الحوالة) : le contentement du muḥīl (المحيل) et du muḥāl (المحال) seulement, une dette ferme (lāzim اللازم), le formulaire (ṣīgha صيغة), la dévolution (ḥulūl حلول) du muḥāl bi-hi, l’égalité des deux dettes en quantité et en qualité, l’hésitation sur le transfert vers l’inférieur, et la garde contre l’aliment (ṭaʿām الطعام) issu d’une vente, pour écarter la vente de l’aliment avant la prise."
+   },
+   {
+    "cible": "Axe premier : la définition de la ḥawāla, son jugement et ses piliers",
+    "note": "ad-Dardīr (الدَّرْدِيرُ) définit la ḥawāla (الحوالة) : le transfert (naql النقل) de la dette, d’une dhimma (ذمة) à l’identique, vers une autre ; ad-Dasūqī (الدَّسُوقِيُّ) rapporte « l’identique » au transfert lui-même. Le contrat est révocable (jāʾiz جاز), une licence (rukhṣa الرخصة) selon Qāḍī (القاضي) ʿIyāḍ (عياض) ; al-Bāğī (الباجي) le range dans le chapitre du liquide, laissant au créancier le choix de réclamer sa créance ou de transférer. Les piliers sont cinq, du muḥīl (المحيل) au formulaire (ṣīgha صيغة)."
+   },
+   {
+    "cible": "Le contentement du muḥīl et du muḥāl seulement",
+    "note": "Le muḥāl ʿalay-hi (عليه) n’est point consulté : ni sa présence ni son aveu ne sont conditionnés, sauf inimitié antérieure avec le muḥāl (المحال) au temps de la ḥawāla (الحوالة). La dette doit être ferme, garde contre celle du mineur ou du safīh (السفيه) sans la permission de son tuteur. az-Zurqānī (الزَّرْقَانِيّ) refuse d’entendre l’égalité comme impossibilité de transférer cinq sur dix ; ʿAlīch (عليش) rapporte que la plupart des maîtres jugent licite le transfert vers l’inférieur."
+   },
+   {
+    "cible": "Cette leçon fait entrer la dette dans le droit commun du transfert",
+    "note": "Dieu a légiféré la ḥawāla (الحوالة) pour la mise à l’abri des biens et l’accomplissement du besoin : dégager sa dhimma (ذمة), recouvrer un droit, transporter un bien d’un pays vers un autre. Le muḥīl (المحيل) trompé par une faillite qu’il savait seule revient ; la vente rendue pour vice ne dissout point la ḥawāla selon Ibn al-Qāsim (الْقَاسِم), et le contraire, suivi par la majorité, est le dire d’Achhab et d’Ibn al-Mawwāz (المواز). La parole est aussi au muḥīl par serment sur la négation de la dette."
+   }
+  ],
+  "points": [
+   "La ḥawāla (الحوالة) transfère la dette d’une dhimma (ذمة) à l’identique vers une autre et dégage le muḥīl (المحيل) : elle est du chapitre du liquide, non de la vente de la dette par la dette.",
+   "Cinq piliers : le muḥīl (المحيل), le muḥāl (المحال), le muḥāl ʿalay-hi (عليه), le muḥāl bi-hi et le formulaire (ṣīgha صيغة) qui indique le transfert et le passage, fût-ce par un signe ou par une écriture.",
+   "Conditions principales : contentement du muḥīl (المحيل) et du muḥāl (المحال) seulement, dette ferme (lāzim اللازم), dévolution (ḥulūl حلول) liquide comme le change (ṣarf الصرف), égalité en quantité et en qualité, exclusion de l’aliment (ṭaʿām الطعام) issu d’une vente.",
+   "Le droit passe sur le muḥāl ʿalay-hi (عليه) quand bien même il serait en faillite ou dénierait : seul le muḥīl (المحيل) trompé par une faillite qu’il savait seule revient, et il jure la négation de la science si l’on soupçonne de lui la science."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ḥawāla",
+    "ar": "الحوالة",
+    "fr": "le transfert de la dette d’une dhimma à une autre"
+   },
+   {
+    "translit": "muḥīl",
+    "ar": "المحيل",
+    "fr": "celui sur qui est la dette, le cédant"
+   },
+   {
+    "translit": "muḥāl",
+    "ar": "المحال",
+    "fr": "celui à qui est la dette, le créancier"
+   },
+   {
+    "translit": "dhimma",
+    "ar": "ذمة",
+    "fr": "l’engagement juridique de la personne"
+   },
+   {
+    "translit": "barāʾa",
+    "ar": "براءة",
+    "fr": "la garantie contre les vices"
+   },
+   {
+    "translit": "ṣīgha",
+    "ar": "صيغة",
+    "fr": "le formulaire du transfert"
+   },
+   {
+    "translit": "ḥulūl",
+    "ar": "حلول",
+    "fr": "la dévolution de la dette transférée"
+   },
+   {
+    "translit": "ṣarf",
+    "ar": "الصرف",
+    "fr": "le change"
+   },
+   {
+    "translit": "jāʾiz",
+    "ar": "جاز",
+    "fr": "révocable"
+   },
+   {
+    "translit": "rukhṣa",
+    "ar": "الرخصة",
+    "fr": "la licence, la dispense"
+   },
+   {
+    "translit": "wakāla",
+    "ar": "الوكالة",
+    "fr": "le mandat"
+   },
+   {
+    "translit": "ṭaʿām",
+    "ar": "الطعام",
+    "fr": "l’aliment"
+   }
+  ]
+ },
+ "19496": {
+  "resume": "Leçon dix-septième du livre de jurisprudence : le ḍamān (ضمان), l’occupation d’une autre dhimma (ذمة) par le droit. La leçon définit la garantie dans la langue et la terminologie, énumère ses cinq piliers, prouve sa légalité par le Livre, la Sunna et l’Ijmāʿ (الإجماع), classe ses types, puis détaille les jugements du garant (ḍāmin الضامن), du garanti et de la dette.",
+  "notes": [
+   {
+    "cible": "Le ḍamān est l’occupation d’une autre dhimma par le droit",
+    "note": "Khalīl (خَلِيل) définit le ḍamān (ضمان) comme l’occupation d’une autre dhimma (ذمة) par le droit ; Ibn ʿArafa (عرفة) parle du rejet de la dette d’une dhimma à l’identique dans une autre. Dans la langue, al-Māzarī (المازري) rapproche la ḥimāla (الحمالة), la kafāla (كفالة), le ḍamān et la zaʿāma (الزعامة) ; Ibn al-Ḥāğib (الحاجب) énumère cinq piliers, du maḍmūn ʿan-hu (مضمون عنه) au formulaire."
+   },
+   {
+    "cible": "le ḍamān est valide et lie quand il émane de qui",
+    "note": "La validité court du peuple de la libéralité : le responsable sans interdiction (ḥağr الحجر). Le ḍamān (ضمان) du malade lie jusqu’au tiers de son bien, car « ce qui approche la chose reçoit son jugement » ; le surcroît reste valide sans lier, aux héritiers de le rendre ou de ratifier le tout. Émané d’un safīh (السفيه), d’un mineur ou d’un fou, le ḍamān est corrompu et doit être rendu, sans ratification du tuteur."
+   },
+   {
+    "cible": "Le ḍamān du mort insolvable, a dit l’auteur",
+    "note": "Le ḍamān (ضمان) du mort insolvable est valide et lie quand on se porte garant en connaissance de son insolvabilité : le portage est un tabarruʾ (تبرأ), sans retour si un bien survient ensuite, mais retour par ce qui fut versé si l’on croyait à une richesse ou doutait. C’est le site du désaccord entre les imāms (الإمام) : Abū (أَبُو) Ḥanīfa (حنيفة) et an-Nawawī (النووي) l’interdisent ; l’exploitation, par Ibn Ruchd et al-Māzarī (المازري), donne la majorité pour la licéité."
+   },
+   {
+    "cible": "la promesse doit être tenue, d’autant plus que le promis entre",
+    "note": "Le waʿd (وعد) de ḍamān (ضمان) lie, d’autant plus que le promis entre en possession de ce qui fut promis ; le retrait demeure ouvert avant la transaction, sauf le serment acheté : « jure, et je le garantis par cela ». Ni la quantité ignorée, ni le créancier inconnu, ni l’absence de permission du débiteur n’affectent la validité ; le paiement avec douceur lie, celui qui vise une peine (ʿanatan عَنَت) est rendu."
+   }
+  ],
+  "points": [
+   "Le ḍamān (ضمان) occupe une autre dhimma (ذمة) par le droit : la dette quitte une dhimma pour en occuper une autre, à l’identique, et le garant devient un endetté selon la Sunna.",
+   "Cinq piliers selon Ibn al-Ḥāğib (الحاجب) : le maḍmūn ʿan-hu (مضمون عنه), le maḍmūn la-hu (مضمون له), le ḍāmin (الضامن), la dette et le formulaire valide selon l’ʿurf (عرف).",
+   "Valide du peuple de la libéralité ; du malade, liant par le tiers, valide sans lier au-delà ; corrompu du safīh (السفيه), du mineur et du fou, sans ratification du tuteur, discernant ou non.",
+   "Le ḍamān (ضمان) encadre le temps de la dette : différé liquide accélérable, différé du débiteur facilité ou accablé durant le terme, jamais par ce dont il est solvable et insolvable ensemble, pour écarter le prêt attirant un profit."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ḍamān",
+    "ar": "ضمان",
+    "fr": "l’engagement de garantir un droit sur une autre dhimma"
+   },
+   {
+    "translit": "dhimma",
+    "ar": "ذمة",
+    "fr": "l’engagement juridique de la personne"
+   },
+   {
+    "translit": "ḍāmin",
+    "ar": "الضامن",
+    "fr": "le garant qui se charge du droit"
+   },
+   {
+    "translit": "ḍamīn",
+    "ar": "ضمين",
+    "fr": "le garanti, celui qui s’est engagé"
+   },
+   {
+    "translit": "ḥimāla",
+    "ar": "الحمالة",
+    "fr": "le portage du droit"
+   },
+   {
+    "translit": "kafāla",
+    "ar": "كفالة",
+    "fr": "la garantie de la personne"
+   },
+   {
+    "translit": "zaʿāma",
+    "ar": "الزعامة",
+    "fr": "la garantie, au sens des Arabes"
+   },
+   {
+    "translit": "kafīl",
+    "ar": "الكفيل",
+    "fr": "le garant, celui qui porte"
+   },
+   {
+    "translit": "ḥamīl",
+    "ar": "الحميل",
+    "fr": "le porteur du droit"
+   },
+   {
+    "translit": "tabarruʾ",
+    "ar": "تبرأ",
+    "fr": "la libéralité, l’acte bienfaisant"
+   },
+   {
+    "translit": "ḥağr",
+    "ar": "الحجر",
+    "fr": "l’interdiction juridique"
+   },
+   {
+    "translit": "waʿd",
+    "ar": "وعد",
+    "fr": "la promesse"
+   },
+   {
+    "translit": "ḥāʾila",
+    "ar": "حال",
+    "fr": "liquide, exigible sur le champ"
+   },
+   {
+    "translit": "muqāraḍa",
+    "ar": "المقارض",
+    "fr": "la société de crédit par capitaux"
+   }
+  ]
+ },
+ "19500": {
+  "resume": "Dix-huitième leçon du livre de jurisprudence : les jugements du ḍamān (ضمان) de l’absent et la différence entre le garant (ḍāmin الضامن) et le garanti. La leçon examine les figures où rien ne lie le garant, par quoi il revient après versement, la validité de sa conciliation (ṣulḥ الصلح), l’accélération de la dette garantie, puis le litige tranché par la capacité.",
+  "notes": [
+   {
+    "cible": "si quelqu’un réclame une dette contre un absent, et qu’un garant la garantisse",
+    "note": "Rien ne lie le garant dans deux figures : l’absent qui revient et dénie, car le ḍamān (ضمان) est corollaire (farʿ الفرع) d’une dette qui ne s’est point établie ; et la promesse (waʿd وعد) faite à un réclamant contre un déniant, qui ne lie que par la preuve ou par le cours de l’ʿurf (عرف). Quant à l’aveu du réclamé-contre, il contraint ou non le ḍāmin (الضامن), selon deux interprétations, par le soupçon de collusion (tawāṭuʾ تواطأ)."
+   },
+   {
+    "cible": "Il revient par ce qu’il a versé, fût-ce un estimé",
+    "note": "Le garant (ḍāmin الضامن) revient sur le garanti par le pareil de ce qu’il a versé, comme le prêteur : un corps (ʿayn عين), un aliment ou un estimé, si le versement s’établit par la preuve ou l’aveu (iqrār الإقرار). Sa conciliation (ṣulḥ الصلح) est valide, au plus correct (al-aṣaḥḥ أصح), comme celle du débiteur, et il revient par le moindre de la dette ou de la valeur ; si la racine (al-aṣl الأصل) est acquittée, le garant l’est, non le reverse."
+   },
+   {
+    "cible": "la dette différée qui est garantie s’accélère par l’un de deux ordres",
+    "note": "La dette garantie s’accélère par la mort du garant, ou son décret de faillite, avant le terme, l’héritier revenant après l’arrivée du terme. Elle s’accélère aussi par la mort du gharīm (الغريم), le débiteur, s’il en laisse ; mort démuni, le kafīl (الكفيل) n’est point réclamé jusqu’au terme, sa dhimma (ذمة) demeurant. Le garant n’est point réclamé si le gharīm est présent rempli, ou si l’établissement de son bien est aisé selon l’ʿurf (عرف)."
+   },
+   {
+    "cible": "la parole est au ḥamīl quant à sa capacité",
+    "note": "Dans le litige, le maître de la dette prétend l’insolvabilité du débiteur pour saisir le garant, lequel prétend sa richesse : la parole est au ḥamīl (الحميل) quant à la capacité du maḍmūn (مضمون), car ce qui l’emporte chez les gens est la capacité par le gain. La Mudawwana (المدونة الكبرى) exige la preuve avant toute prise sur le kafīl (الكفيل) ; et la précaution sur les biens des gens est un ordre considéré de la sharīʿa (الشَّرِيعَة)."
+   }
+  ],
+  "points": [
+   "Rien ne lie le garant de l’absent déniant : le ḍamān (ضمان) est corollaire (farʿ الفرع) de l’établissement de la dette, et quand la racine (al-aṣl الأصل) est nulle, le corollaire est nul.",
+   "La promesse (waʿd وعد) de garantie lie par la preuve ou par le cours de l’ʿurf (عرف) ; l’aveu du réclamé-contre contraint ou non le ḍāmin (الضامن), selon deux interprétations, à cause du soupçon de collusion (tawāṭuʾ تواطأ).",
+   "Le garant revient par le pareil de ce qu’il a versé, corps (ʿayn عين) ou estimé, si le versement s’établit ; sa conciliation (ṣulḥ الصلح) se fait à la station du débiteur, et il revient par le moindre de la dette ou de la valeur.",
+   "La dette garantie s’accélère par la mort du garant ou du gharīm (الغريم) s’il en laisse ; dans le litige, la parole est au ḥamīl (الحميل) quant à la capacité du maḍmūn (مضمون), celle-ci se mesurant par le gain."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ḍamān",
+    "ar": "ضمان",
+    "fr": "la garantie d’un droit"
+   },
+   {
+    "translit": "ḍāmin",
+    "ar": "الضامن",
+    "fr": "le garant qui se charge du droit"
+   },
+   {
+    "translit": "ḍamana",
+    "ar": "ضمن",
+    "fr": "il a garanti"
+   },
+   {
+    "translit": "iqrār",
+    "ar": "الإقرار",
+    "fr": "l’aveu"
+   },
+   {
+    "translit": "ṣulḥ",
+    "ar": "الصلح",
+    "fr": "la conciliation"
+   },
+   {
+    "translit": "gharīm",
+    "ar": "الغريم",
+    "fr": "le débiteur réclamé"
+   },
+   {
+    "translit": "al-aṣl",
+    "ar": "الأصل",
+    "fr": "la racine, ici le débiteur"
+   },
+   {
+    "translit": "malāʾa",
+    "ar": "الملاء",
+    "fr": "la capacité de verser et d’acquitter"
+   },
+   {
+    "translit": "farʿ",
+    "ar": "الفرع",
+    "fr": "le corollaire"
+   },
+   {
+    "translit": "waʿd",
+    "ar": "وعد",
+    "fr": "la promesse"
+   },
+   {
+    "translit": "tawāṭuʾ",
+    "ar": "تواطأ",
+    "fr": "la collusion"
+   },
+   {
+    "translit": "ʿayn",
+    "ar": "عين",
+    "fr": "le corps, la chose même"
+   },
+   {
+    "translit": "kafīl",
+    "ar": "الكفيل",
+    "fr": "le garant, celui qui porte"
+   },
+   {
+    "translit": "ḥamīl",
+    "ar": "الحميل",
+    "fr": "le garant-porteur"
+   }
+  ]
+ }
+}

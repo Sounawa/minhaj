@@ -1,0 +1,427 @@
+{
+ "19383": {
+  "resume": "Options du créancier (al-gharīm الغريم) pour recouvrer son droit auprès du débiteur, d’après le Mukhtaṣar (المُخْتَصَر) de Khalīl (خَلِيل) et son commentaire ; dans la défaillance, il reprend l’identique (ʿayn عين) de son bien mis à l’écart pour lui, fût-il monnayé (muskūk المسكوك), sous trois conditions ; sinon il devient l’homologue des créanciers (aswa أسوة al-ghuramāʾ أسوة الغرماء) au partage.",
+  "notes": [
+   {
+    "cible": "dans la défaillance, non dans la mort, fût-il monnayé",
+    "note": "La reprise de l’identique du bien est accordée au créancier à la défaillance seule ; à la mort du débiteur, la dîme du défunt a péri (kharāb خراب) et le créancier devient l’homologue des créanciers pour le prix de sa chose. L’emphase de « fût-il » pousse la reprise jusqu’au monnayé (muskūk المسكوك) et réfute Achhab ; la leçon l’appuie sur le ḥadīth (حَدِيث) de la Muwaṭṭaʾ (الْمُوَطَّأ) et sur celui des Sunan d’Abū Dāwūd (دَاوُدُ), d’après Abū Hurayra."
+   },
+   {
+    "cible": "à moins que ses créanciers ne le rachètent, fût-ce avec leurs propres biens",
+    "note": "Trois conditions gardent le retour vers l’identique : que les créanciers du failli n’aient point racheté le bien, que la reprise soit possible en immeubles et en meubles, non dans l’union intime de l’épouse (buḍʿ بضع), le lien du mariage (ʿiṣma عصمة) ni le talion, et que l’identique n’ait point changé d’état depuis la vente : le blé moulu, le beurre fondu, le vêtement taillé font échouer le droit du créancier."
+   },
+   {
+    "cible": "le khulʿ n’a point de valeur et ne peut être objectivé",
+    "note": "Ce qui n’a point de valeur ne se restitue ni à l’identique ni à l’évaluation : l’épouse qui se libère par le khulʿ (الخلع) puis devient faillie voit ses créanciers partager avec son mari le bien payé pour la libération ; de même la composition sur le talion (al-qiṣāṣ القصاص) : ni le composant ni ses héritiers n’ont droit au retour après le pardon ; à l’épouse, avant l’entrée, demeure la voie de la rupture (al-faskh فسخ)."
+   },
+   {
+    "cible": "quand l’emprunteur ne l’a point reçu, ou bien pareil à la vente",
+    "note": "Les jurisconsultes divergent sur la chose prêtée quand l’emprunteur devient failli : pour un premier avis, l’obligation naît de la parole seule et la prise est juridique (qabḍ قبض ḥukmī حكمي), le prêteur n’est donc pas le plus digne quand bien même l’emprunteur n’aurait rien reçu ; pour le second, le prêt est pareil à la vente : la défaillance permet la reprise, la mort ramène au partage des créanciers."
+   }
+  ],
+  "points": [
+   "Dans la défaillance, le créancier est le plus digne de l’identique (ʿayn عين) de son bien mis à l’écart pour lui, même monnayé ; dans la mort, il devient l’homologue des créanciers, simple pair au partage.",
+   "Trois conditions gardent la reprise : nul rachat par les créanciers du failli, une reprise possible en immeubles et meubles, et un identique demeuré en son état depuis la vente.",
+   "Ce qui n’a point de valeur ne se rend point : l’union intime, le lien conjugal rompu par le khulʿ (الخلع), le talion composé ; ce qui a changé d’état, blé moulu ou vêtement taillé, ne se reprend point.",
+   "Le loué pour la garde des bêtes, le tenancier de boutique et celui qui rend la marchandise défectueuse participent au partage ; le prêt, lui, fait l’objet d’une divergence entre les jurisconsultes."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "al-gharīm",
+    "ar": "الغريم",
+    "fr": "le créancier, celui à qui la dette est due ; le mot se dit aussi du débiteur"
+   },
+   {
+    "translit": "ad-dāʾin",
+    "ar": "الدائن",
+    "fr": "le créancier, celui qui réclame sa dette"
+   },
+   {
+    "translit": "al-muḥāz",
+    "ar": "الْمُحَازِ",
+    "fr": "le bien mis à l’écart pour le créancier"
+   },
+   {
+    "translit": "muskūk",
+    "ar": "المسكوك",
+    "fr": "le monnayé, ce qui est frappé comme monnaies"
+   },
+   {
+    "translit": "ʿiṣma",
+    "ar": "عصمة",
+    "fr": "le lien du mariage"
+   },
+   {
+    "translit": "buḍʿ",
+    "ar": "بضع",
+    "fr": "la partie intime de l’épouse"
+   },
+   {
+    "translit": "khulʿ",
+    "ar": "الخلع",
+    "fr": "la libération de l’épouse contre compensation"
+   },
+   {
+    "translit": "al-qiṣāṣ",
+    "ar": "القصاص",
+    "fr": "le talion"
+   },
+   {
+    "translit": "al-faskh",
+    "ar": "فسخ",
+    "fr": "la rupture du contrat, voie de l’épouse avant l’entrée"
+   },
+   {
+    "translit": "al-qarḍ",
+    "ar": "القرض",
+    "fr": "le prêt de consommation"
+   },
+   {
+    "translit": "qabḍ ḥukmī",
+    "ar": "قبض حكمي",
+    "fr": "la prise juridique, sans saisie matérielle"
+   },
+   {
+    "translit": "ḥamīl",
+    "ar": "الحميل",
+    "fr": "l’intermédiaire de confiance chargé de payer le prix"
+   }
+  ]
+ },
+ "19388": {
+  "resume": "Dispositions du créancier sur ce qui est à lui chez le failli : rompre le gage (ar-rahin رهن), annuler le partage si la marchandise revient pour un défaut, la rendre et partager pour son prix ; le failli garde le fruit cueilli, et le revenu va avec la garantie (al-kharāğ الْخَرَاجُ bi-ḍ-ḍamān الْخَرَاجُ بِالضَّمَانِ) ; le loueur reprend sa bête et son fonds.",
+  "notes": [
+   {
+    "cible": "Il lui appartient la rupture du gage",
+    "note": "Le vendeur non payé peut rompre le gage constitué par son acheteur devenu failli, en versant au gagiste ce pour quoi la chose fut engagée, et la prendre, ou partager avec les créanciers pour son rachat (fidāʾ الفداء) ; la dette gagée, fût-elle différée, échoit par la défaillance, sauf stipulation du donneur de gage qu’elle ne tombe point en échéance : alors le gage demeure en son état, et le vendeur participe au partage de son prix."
+   },
+   {
+    "cible": "le retour pour un défaut est une rupture de la vente depuis sa racine",
+    "note": "Le créancier qui a partagé pour le prix peut annuler le partage quand la marchandise revient au failli pour un défaut ancien ou pour la corruption de la seconde vente, car il n’avait partagé qu’en raison de son absence de sa main ; le retour par don ou par nouvel achat est un renouvellement de propriété (tağdīd تجديد milk), il ne rouvre rien ; le choix de s’en tenir au partage demeure au créancier."
+   },
+   {
+    "cible": "l’acheteur remporte alors ce fruit, pour l’avoir cueilli avant la défaillance",
+    "note": "Le failli est garant de ce qu’il détient, et la garantie suit le bénéfice : le fruit cueilli avant la défaillance, le produit survenu après l’achat et le lait trait sont à lui ; la laine achevée et le fruit pollinisé demeurent au vendeur, par le ḥadīth (حَدِيث) des palmiers pollinisés rapporté par la Muwaṭṭaʾ (الْمُوَطَّأ), Livre des ventes. Quatre maximes nouent le tout : le gain va avec la charge, le revenu va avec la garantie, la garantie suit le bénéfice, les bénéfices suivent la dépense."
+   },
+   {
+    "cible": "le loueur a le choix entre prendre sa bête, son fonds et sa maison",
+    "note": "À la défaillance du locataire, avant le versement de la redevance (wağība وَجِيْبُ) et la jouissance intégrale, le loueur choisit entre reprendre sa chose en partageant pour le salaire de la période de jouissance, et tout céder aux créanciers ; dans la mort, il n’a plus qu’à partager, dit ad-Dasūqī (الدَّسُوقِيُّ). Dans la culture, l’ordre défile : le maître du fonds, dont la branche suit le fonds (bi-t-tabʿ بالتَّبع), puis l’arroseur, puis le gagiste, ad-Dasūqī donnant à l’arroseur la préséance sur le maître du fonds."
+   }
+  ],
+  "points": [
+   "Pour protéger sa dette dans la dîme du débiteur, la Loi rend permises au créancier la rupture du gage, la rupture du partage et le retour de sa marchandise.",
+   "Le retour pour défaut rompt la vente depuis sa racine et permet d’annuler le partage ; le retour par don, renouvellement de propriété, ne le permet point.",
+   "Le failli est garant de ce qu’il détient : le fruit cueilli, le produit et le lait trait lui appartiennent, la laine achevée et le fruit pollinisé demeurent au vendeur.",
+   "À la défaillance du locataire, le loueur choisit entre reprendre sa bête et partager pour la jouissance ; dans la culture, l’ordre défile du maître du fonds à l’arroseur, puis au gagiste."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ar-rahin",
+    "ar": "رهن",
+    "fr": "le gage constitué pour une dette"
+   },
+   {
+    "translit": "fidāʾ",
+    "ar": "الفداء",
+    "fr": "le rachat du gage versé au gagiste"
+   },
+   {
+    "translit": "wa-ḥāṣṣa",
+    "ar": "وَحَاصَّ",
+    "fr": "il partage avec les créanciers"
+   },
+   {
+    "translit": "al-ghalla",
+    "ar": "الغلة",
+    "fr": "le produit survenu à la vente"
+   },
+   {
+    "translit": "samāwī",
+    "ar": "السماوي",
+    "fr": "céleste, dit du défaut venu du ciel"
+   },
+   {
+    "translit": "thamara",
+    "ar": "ثمرة",
+    "fr": "le fruit du fonds vendu"
+   },
+   {
+    "translit": "wağība",
+    "ar": "وَجِيْبُ",
+    "fr": "la redevance, le salaire déterminé de la location"
+   },
+   {
+    "translit": "al-mithliyyāt",
+    "ar": "المثليات",
+    "fr": "les choses équivalentes, qui se remplacent à l’identique"
+   },
+   {
+    "translit": "bi-t-tabʿ",
+    "ar": "بالتَّبع",
+    "fr": "par subordination, la branche suivant le fonds"
+   },
+   {
+    "translit": "al-mukrī",
+    "ar": "المكري",
+    "fr": "le loueur"
+   }
+  ]
+ },
+ "19395": {
+  "resume": "L’effet de la défaillance du commanditaire d’ouvrage (al-mustaṣnaʾ المستصن), du loueur et du vendeur, dans le Mukhtaṣar (المُخْتَصَر) de Khalīl (خَلِيل) : l’ouvrage demeuré sous la main du fabricant (aṣ-ṣāniʿ الصانع) tient lieu de gage pour son salaire ; la bête désignée (al-muʿayyana المعين) protège le locataire ; la vente corrompue fait diverger trois avis, et la perte de l’acte de dette parle pour le défendeur.",
+  "notes": [
+   {
+    "cible": "quand bien même [le maître de l’ouvrage] serait mort",
+    "note": "Le fabricant est plus en droit que les créanciers de ce qui est en sa main des ouvrages, dans la défaillance comme dans la mort du maître ; l’ouvrage demeuré sous sa main est pareil au gage, et son détenteur en est le plus en droit jusqu’au recouvrement de son salaire. S’il a ajouté quelque chose de son fait, il partage avec les créanciers la valeur de l’ajout ; sans ajout et hors de sa main, il devient l’homologue des créanciers."
+   },
+   {
+    "cible": "la désignation de la chose louée tient lieu de sa réception",
+    "note": "La désignation place l’absent au rang du présent, un des principes de la jurisprudence des maîtres de l’école : le locataire est le plus en droit de la bête désignée, même non reçue, et du substitut apporté quand elle fut remplacée ; l’allusion de Khalīl (خَلِيل) signale le dire contraire d’Aṣbagh (أصبغ), transmis par Ibn ʿĀʾish (عاش). Pour la chose non désignée, il faut que le locataire l’ait reçue avant la défaillance ou la mort du loueur."
+   },
+   {
+    "cible": "le premier est celui de Saḥnūn (سحنون), le deuxième celui d’Ibn al-Mawwāz",
+    "note": "Sur la marchandise rompue pour la corruption de la vente, trois avis se partagent les jurisconsultes : l’acheteur plus en droit d’elle, l’homologue des créanciers, ou l’espèces versée seul à le rendre plus en droit ; la divergence a son lieu quand la corruption n’est connue qu’après la défaillance. Si le prix existe en la personne du vendeur, l’acheteur le prend, la vente corrompue étant devenue semblable au dépôt, qui se rend en son identique."
+   },
+   {
+    "cible": "ce qui était demeure en son état",
+    "note": "Le débiteur acquitté reprend l’acte de dette ou le voit déchirer, afin que son maître ne s’en prévale une autre fois ; l’acte de dot demeure chez l’épouse pour ses bénéfices, stipulations, preuve de la filiation, montant du mahr ; l’acte du gage demeuré longtemps chez le donneur de gage donne la parole à celui-ci avec serment, la négligence (tafrīṭ تفريط) du gagiste à réclamer renversant la présomption, la proximité du temps la rétablissant."
+   }
+  ],
+  "points": [
+   "L’ouvrage demeuré sous la main de l’artisan tient lieu de gage : le fabricant est le plus en droit de son salaire, même à la mort du maître de l’ouvrage.",
+   "La désignation de la chose louée tient lieu de réception : le locataire garde son droit sur la bête désignée, même remplacée, et sur la charge reçue en restitution.",
+   "Sur la vente corrompue, trois avis se partagent l’acheteur ; mais il est le plus en droit sur son prix, et sur la marchandise vendue contre marchandise et revendiquée.",
+   "Le débiteur acquitté reprend l’acte de dette ou le voit déchirer ; l’acte de dot demeure chez l’épouse, et la perte de l’acte chez le créancier tient lieu de témoin pour le défendeur."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "al-mustaṣnaʾ",
+    "ar": "المستصن",
+    "fr": "le commanditaire de l’ouvrage, maître de la chose fabriquée"
+   },
+   {
+    "translit": "aṣ-ṣāniʿ",
+    "ar": "الصانع",
+    "fr": "le fabricant, l’artisan"
+   },
+   {
+    "translit": "al-muʿayyana",
+    "ar": "المعين",
+    "fr": "la bête désignée, louée en personne déterminée"
+   },
+   {
+    "translit": "al-mukrī",
+    "ar": "المكري",
+    "fr": "le loueur"
+   },
+   {
+    "translit": "taflīs",
+    "ar": "التَّفْلِيس",
+    "fr": "la défaillance du débiteur"
+   },
+   {
+    "translit": "al-mazīd",
+    "ar": "مزيد",
+    "fr": "l’ajout fait à l’ouvrage par la main de l’artisan"
+   },
+   {
+    "translit": "qabḍ tasallum",
+    "ar": "قبض تسلم",
+    "fr": "la réception de restitution, au terme de la distance"
+   },
+   {
+    "translit": "tafrīṭ",
+    "ar": "تفريط",
+    "fr": "la négligence, le retard fautif"
+   },
+   {
+    "translit": "maḍmūn",
+    "ar": "مضمون",
+    "fr": "garanti, dit du louage de bête"
+   },
+   {
+    "translit": "rāḥila",
+    "ar": "الراحلة",
+    "fr": "la bête de route"
+   }
+  ]
+ },
+ "19407": {
+  "resume": "Ouverture du livre de l’interdiction (al-ḥağr الحجر) : son concept dans la langue et en terminologie, ses cinq causes, puis les jugements de l’interdit du fou (al-ğunūn الجنون) et du mineur ; les signes de la puberté lèvent l’interdit du mineur, le tuteur approuve ou renvoie les dispositions du discernant d’après l’intérêt, et le testament du mineur et du prodigue demeure valide s’il ne se contredit point.",
+  "notes": [
+   {
+    "cible": "le fou est frappé d’interdiction jusqu’à son réveil",
+    "note": "La folie interdit de toute disposition sur le bien, par le père ou le tuteur testamentaire si elle saisit avant la puberté, par le juge après elle ; l’interdit s’éteint par le seul réveil, sans levée formelle. La preuve en est le verset de la prohibition et le ḥadīth (حَدِيث) du Calame levé ; pour celui qui se laisse tromper dans la vente, al-Lakhmī (اللخمي) commande la stipulation au moment de la vente, puis le retrait du commerce avant le retrait du bien."
+   },
+   {
+    "cible": "L’interdiction est une qualification de jugement",
+    "note": "Le Tawḍīḥ (التوضيح) définit l’empêchement de l’ayant-droit de toute disposition sur son bien, dans son propre intérêt ou celui d’autrui ; ad-Dasūqī (الدَّسُوقِيُّ), sur l’originel d’Ibn ʿArafa (عرفة), y distingue deux ailes : l’interdit du mineur, du fou, du prodigue et de l’insolvable porte sur ce qui dépasse la subsistance ; celui du malade funeste ne porte que sur la gratuité au-delà du tiers, d’après le ḥadīth (حَدِيث) de Saʿd (سعد) : le tiers, et le tiers est beaucoup."
+   },
+   {
+    "cible": "Le mineur est frappé d’interdit, à l’égard de sa personne, d’un interdit de garde",
+    "note": "L’interdit de garde protège la conduite de soi, la sauvegarde de la pensée, de la personne et du corps contre la perdition ; il s’étend à la personne et au bien du mineur jusqu’à la puberté. Les signes qui lèvent l’interdit sont comptés : dix-huit années, le songe (al-ḥulm الحلم), les règles ou la grossesse, la pousse du poil ; celui qui allègue la puberté est cru tant que nul soupçon ne s’élève, le maintien de l’état demeurant le principe."
+   },
+   {
+    "cible": "car la sauvegarde de la personne prime la sauvegarde du bien",
+    "note": "Le tuteur approuve ou renvoie les dispositions onéreuses du discernant d’après l’intérêt ; trois avis d’Ibn Rushd (رشد) détaillent l’orphelin vendeur au prix juste pour sa dépense nécessaire. Les grâces, don, aumône et présent, il incombe de les renvoyer ; seule la dépense de subsistance échappe au renvoi, le kāf (كَاف) de comparaison ne particularisant point. Les destructions d’autrui se garantissent sans puberté, l’injonction (khiṭāb الخطاب al-waḍʿ خطاب الوضع) liant dès l’acte."
+   }
+  ],
+  "points": [
+   "L’interdiction empêche l’ayant-droit de disposer au-delà de sa subsistance, et de disposer à titre gratuit au-delà du tiers de son bien, dans son propre intérêt ou celui d’autrui.",
+   "Cinq causes dressent l’interdit : l’insolvabilité, la folie, l’enfance, la prodigalité, la maladie funeste qui rend la mort prédominante par conjecture.",
+   "Les signes de la puberté lèvent l’interdit du mineur : dix-huit années, le songe, les règles ou la grossesse, la pousse du poil ; celui qui allègue la puberté est cru sans soupçon.",
+   "L’interdit du fou s’éteint par son réveil, celui du mineur par la puberté et la garde de son bien quand il a un père ; divorce, filiation, talion et aveu de peine lient le prodigue majeur."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "al-ḥağr",
+    "ar": "الحجر",
+    "fr": "l’interdiction, l’empêchement de disposer du bien"
+   },
+   {
+    "translit": "ar-ruchd",
+    "ar": "رشد",
+    "fr": "la raison acquise, le discernement"
+   },
+   {
+    "translit": "al-ğunūn",
+    "ar": "الجنون",
+    "fr": "la folie, par épilepsie ou obsessions"
+   },
+   {
+    "translit": "aṣ-ṣibā",
+    "ar": "الصَّبِىِّ",
+    "fr": "l’enfance"
+   },
+   {
+    "translit": "as-safah",
+    "ar": "سفه",
+    "fr": "la prodigalité, le gaspillage du bien"
+   },
+   {
+    "translit": "al-fals",
+    "ar": "فلس",
+    "fr": "l’insolvabilité"
+   },
+   {
+    "translit": "al-maraḍ",
+    "ar": "المرض",
+    "fr": "la maladie, funeste quand la mort y prédomine"
+   },
+   {
+    "translit": "al-ḥulm",
+    "ar": "الحلم",
+    "fr": "le songe, l’émission séminale"
+   },
+   {
+    "translit": "yuṣaddaq",
+    "ar": "يصدق",
+    "fr": "il est cru, sa parole tenue pour véridique"
+   },
+   {
+    "translit": "istiṣḥāb",
+    "ar": "الاستصحاب",
+    "fr": "le maintien de l’état jusqu’à preuve du contraire"
+   },
+   {
+    "translit": "khiṭāb",
+    "ar": "الخطاب",
+    "fr": "l’injonction de l’institution légale"
+   },
+   {
+    "translit": "al-maʿtūh",
+    "ar": "المعتوه",
+    "fr": "le dément, ainsi nommé dans la version d’al-Bayhaqī"
+   }
+  ]
+ },
+ "19441": {
+  "resume": "Les dispositions du prodigue majeur avant et après l’interdiction (al-ḥağr الحجر), divergentes entre Mālik (مَالِك) et Ibn al-Qāsim (الْقَاسِم) ; l’échelle des tuteurs, du père à la vente libre au juge à la vente entourée de huit conditions ; le gardien sans tutelle ne dispose que par l’usage, dans la chose facile, l’usage y valant texte et le connu par usage valant condition stipulée.",
+  "notes": [
+   {
+    "cible": "avant l’interdiction que prononce sur lui le juge sont licites",
+    "note": "Chez Mālik (مَالِك) et les grands de ses compagnons, la cause du rejet est l’interdiction (al-ḥağr الحجر), qui n’existe pas encore : c’est le dire retenu (ar-rāğiḥ الراجح) ; chez Ibn al-Qāsim (الْقَاسِم), la cause est la prodigalité (as-safah سفه) elle-même, déjà là. L’objet de la cause suit la cause, en existence comme en inexistence ; aussi les deux dires s’échangent-ils quand le prodigue devient raisonnable après l’interdiction et avant la levée de l’interdit."
+   },
+   {
+    "cible": "le père, à qui appartient la vente en absolu",
+    "note": "Le père vend le bien de son protégé en absolu, bien-fonds ou autre, cause énoncée ou non, ses actes étant portés à la justesse ; s’il n’est pas raisonnable (rachīd الرشيد), il n’a point de tutelle, celui qui ne maîtrise pas son propre bien ne maîtrisant pas, à plus forte raison, celui d’autrui. Le tuteur testamentaire diverge : égal au père pour ʿAlīch (عليش), ou vente du bien-fonds seulement moyennant la cause ; nul don pour récompense, ni vente à la seule valeur estimée (bi-l-qīma بقيمة), ainsi Dardīr (الدردير)."
+   },
+   {
+    "cible": "par la constatation de son orphelinat, de son abandon",
+    "note": "La vente du juge est un procès de vérification : orphelinat constaté par preuve suffisante, abandon établi faute de tuteur testamentaire ou de préposé, propriété prouvée, dignité du bien mesurée, prise de corps (ḥiyāza حيازة) des témoins qui arpentent les limites, mise en marché répétée, nul n’offre davantage, et justesse du prix (as-sadād السداد), celui du semblable ou davantage, en corps immédiat non à terme ; sur l’énoncé des noms des témoins, deux dires."
+   },
+   {
+    "cible": "le connu par usage est comme le stipulé par condition",
+    "note": "Le gardien (al-ḥāḍin الحَاضِن) sans tutelle légale, la mère, l’oncle, le kāfil (كافل) de l’orphelin, ne vend que si un usage s’est établi de sa prise en charge, dans la chose facile et sa mesure ; car l’usage est comme le texte (al-ʿurf عرف ka-n-naṣṣ نص), et le connu par usage vaut condition stipulée. Sans usage ni coutume, il faut le jugement du juge ; le verset de l’épreuve des orphelins donne à toute l’échelle son principe."
+   }
+  ],
+  "points": [
+   "La cause du rejet des dispositions du prodigue abandonné est l’interdiction chez Mālik (مَالِك), la prodigalité même chez Ibn al-Qāsim (الْقَاسِم) ; l’objet de la cause suit la cause, en existence comme en inexistence.",
+   "L’échelle des tuteurs descend du père, dont la vente est libre en absolu, au tuteur testamentaire surveillé, puis au juge, dont la vente est entourée de huit conditions de vérification.",
+   "Le tuteur testamentaire ne dispose ni par don ni à la seule valeur estimée ; le bien-fonds, demeure, boutique ou terre, ne se vend par lui qu’en énonçant la cause de la vente.",
+   "Le gardien sans tutelle ne vend que par l’usage et dans la chose facile : l’usage y vaut texte, et le connu par usage y vaut condition stipulée."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "as-sufahāʾ",
+    "ar": "السفهاء",
+    "fr": "les prodigues, les faibles d’esprit"
+   },
+   {
+    "translit": "al-ḥağr",
+    "ar": "الحجر",
+    "fr": "l’interdiction"
+   },
+   {
+    "translit": "al-muhmal",
+    "ar": "مهملة-",
+    "fr": "l’abandonné, celui qui n’a point de tuteur"
+   },
+   {
+    "translit": "ar-rāğiḥ",
+    "ar": "الراجح",
+    "fr": "le dire retenu, le plus solide"
+   },
+   {
+    "translit": "al-ʿilla",
+    "ar": "العلة",
+    "fr": "la cause juridique"
+   },
+   {
+    "translit": "mardūda",
+    "ar": "المردودة",
+    "fr": "rejetée, non contraignante"
+   },
+   {
+    "translit": "ar-rabʿ",
+    "ar": "رُبْع",
+    "fr": "le bien-fonds, l’immeuble"
+   },
+   {
+    "translit": "as-sadād",
+    "ar": "السداد",
+    "fr": "la justesse du prix, son intégralité"
+   },
+   {
+    "translit": "ḥiyāza",
+    "ar": "حيازة",
+    "fr": "la prise de corps des témoins"
+   },
+   {
+    "translit": "iḥmāl",
+    "ar": "الْأَحْمَالِ",
+    "fr": "l’abandon, l’état du bien sans tuteur"
+   },
+   {
+    "translit": "ʿurf",
+    "ar": "عرف",
+    "fr": "l’usage, la coutume"
+   },
+   {
+    "translit": "al-ḥāḍin",
+    "ar": "الحَاضِن",
+    "fr": "le gardien de l’interdit, sans tutelle légale"
+   }
+  ]
+ }
+}

@@ -1,0 +1,185 @@
+{
+ "19503": {
+  "resume": "Dix-neuvième leçon du Mukhtaṣar (المُخْتَصَر) de Khalīl (خَلِيل), sur l’instrement dans le ḍamān (ضمان) et ses annulatifs. Elle détermine ce qui produit de la part du maître de la dette et du garant, puis les deux annulatifs, la dette corrompue par l’usure et le portage corrompu par le don récompensé, avec l’exploitation d’ad-Dasūqī (الدَّسُوقِيُّ) sur les cinq espèces de la prise.",
+  "notes": [
+   {
+    "cible": "la demande du détenteur du droit de le dégager, à son terme",
+    "note": "Le garant peut exiger du détenteur du droit qu’il réclame sa dette au débiteur ou qu’il le dégage du ḍamān (ضمان) à l’arrivée du terme, quand bien même le débiteur serait mort ou failli, là où le maḍmūn (مضمون) est rempli. La clausule à son terme limite cette faculté, le garant n’ayant point cela avant l’échéance ; il peut aussi réclamer au débiteur de payer ce qui est sur lui, quand bien même le maître de la dette ne l’eût point réclamé."
+   },
+   {
+    "cible": "l’instrement du maître de la dette préférant le ḥamīl, la revendication sur le débiteur",
+    "note": "L’instrement de la préférence du ḥamīl (الحميل) produit une revendication directe sur le débiteur, contre l’origine (khilāf خلاف al-aṣl خلاف الأصل), qu’il ait ou non instrent l’acquittement de celui-ci. S’il préfère le porteur sans acquittement, le garant n’a point de revendication du débiteur, sauf si la prise auprès du ḥamīl devient impossible. La fonction de cet instrement est au regard du porteur, qui, sans lui, n’est réclamé qu’à l’impossibilité, tandis qu’ici il l’est absolument."
+   },
+   {
+    "cible": "son ḍamān est nul, rien ne lie le garant, comme si c’était une usure",
+    "note": "Le ḍamān (ضمان) d’une obligation corrompue est nul, rien ne lie le garant. La leçon en donne les figures de l’usure (ribā الربا), verser mille dirhems pour deux mille, ou vendre une marchandise pour du vin. Le deuxième annulatif est la corruption du portage par le don récompensé (juʿl جعل), qui équivaut à un prêt avec accroissement ; si le ḥamīl (الحميل) le rend au tiers avant la science du maître de la dette, le portage ne se corrompt point, selon Ibn al-Qāsim (الْقَاسِم)."
+   },
+   {
+    "cible": "que la prise (qabḍ قبض) du ḥamīl de la dette se divise en cinq espèces",
+    "note": "Dans l’exploitation, ad-Dasūqī (الدَّسُوقِيُّ) dénombre cinq espèces de prise : le requis (iqtidāʾ الاقتداء), l’envoi (irsāl إرسال), la wakāla (الوكالة), le litige où la parole est au débiteur, et la mort des deux privant l’affaire d’indications. Il établit que le gharīm (الغريم) du gharīm est gharīm : le créancier peut défrayer l’aṣīl (أصيل) ou le garant en députation du débiteur, comme l’a explicité ar-Rağrāğī (الرجراجي), et, quand le maître de la dette retourne sur l’aṣīl, celui-ci a le retour sur le kafīl (الكفيل)."
+   }
+  ],
+  "points": [
+   "L’instrement produit dans le ḍamān (ضمان) : le maître de la dette peut stipuler de prendre son droit de l’un des deux qu’il veut et de préférer le ḥamīl (الحميل), et le garant peut stipuler qu’il ne sera réclamé que si le maḍmūn (مضمون) meurt démuni, ou par les pareils de la destitution, du déni et de l’aveu.",
+   "Le garant ne réclame point du débiteur la remise du bien garanti : s’il le prend sur le mode du requis (iqtidāʾ الاقتداء), il outrepasse dans sa prise et garantit la perte, tandis qu’envoyé avec le bien il est l’amīn (الأمين) du débiteur et n’en répond que par sa négligence (tafrīṭ تفريط).",
+   "L’ajournement lie selon les cas : celui du débiteur démuni lie le garant, celui du rempli ne lie que par le silence ou le serment du créancier, l’esquive du créancier le fait tomber, et l’ajournement du ḥamīl (الحميل) entraîne celui du débiteur sauf serment contraire.",
+   "Les annulatifs du ḍamān (ضمان) sont la corruption de la dette portée, comme l’usure (ribā الربا), et la corruption du portage par le don récompensé (juʿl جعل), sauf l’achat ou la vente d’une chose déterminée entre eux deux, et leur prêt mutuel, au plus correct selon Ibn ʿAbd (عبد) as-Salām (السلام)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "al-mustaḥiqq",
+    "ar": "المستحق",
+    "fr": "le détenteur du droit, le maître de la dette"
+   },
+   {
+    "translit": "dhī l-wağh",
+    "ar": "الذي وجه",
+    "fr": "l’homme de l’intercession, le garant de la personne"
+   },
+   {
+    "translit": "ḥamīl",
+    "ar": "الحميل",
+    "fr": "le porteur de la dette, le garant"
+   },
+   {
+    "translit": "taṣdīq",
+    "ar": "التصديق",
+    "fr": "la véracité dans l’amener, objet de l’instrement"
+   },
+   {
+    "translit": "ḥimāla",
+    "ar": "الحمالة",
+    "fr": "le portage de la dette"
+   },
+   {
+    "translit": "al-juʿl",
+    "ar": "جعل",
+    "fr": "le don récompensé établi pour l’ouvrier sur son ouvrage"
+   },
+   {
+    "translit": "qarḍ",
+    "ar": "القرض",
+    "fr": "le prêt donné à un autre pour qu’il s’en acquitte"
+   },
+   {
+    "translit": "iqtidāʾ",
+    "ar": "الاقتداء",
+    "fr": "la prise du bien sur le mode du requis"
+   },
+   {
+    "translit": "irsāl",
+    "ar": "إرسال",
+    "fr": "l’envoi du garant avec le bien vers son maître"
+   },
+   {
+    "translit": "tafrīṭ",
+    "ar": "تفريط",
+    "fr": "la négligence qui fait peser la garantie"
+   },
+   {
+    "translit": "ibrāʾ",
+    "ar": "إبراء",
+    "fr": "l’acquittement du ḍamān réclamé au créancier"
+   },
+   {
+    "translit": "ribā",
+    "ar": "الربا",
+    "fr": "l’usure qui corrompt la dette portée"
+   },
+   {
+    "translit": "salaf",
+    "ar": "سلف",
+    "fr": "le prêt avec accroissement interdit au garant"
+   }
+  ]
+ },
+ "19515": {
+  "resume": "Leçon sur les deux types du ḍamān (ضمان) et leurs jugements. Le ḍamān de la face engage à amener la personne même du débiteur, et le mari rejette celui qui émane de son épouse ; l’acquittement du garant et son recours sont établis. Le ḍamān de la recherche, valide même en qiṣāṣ (القصاص), porte sur la quête du débiteur, ses formules et l’amende du garant négligent.",
+  "notes": [
+   {
+    "cible": "et au mari le rejet de lui, venu de son épouse",
+    "note": "Le mari peut rejeter le ḍamān (ضمان) de la face quand il émane de son épouse, quand bien même la dette garantie n’atteindrait pas le tiers de sa fortune. Le commentaire en établit la cause (taʿlīl التعليل), elle serait peut-être emprisonnée si elle se révélait impuissante à amener la débitrice, ou sortirait pour la contestation, ce qui serait pour lui une tache (maʾrā المراء). Le pareil vaut pour le ḍamān de la recherche, tandis que son ḍamān pour l’argent est déjà passé."
+   },
+   {
+    "cible": "il est quitte par la remise de lui à lui, fût-ce en prison",
+    "note": "Le garant de la face est quitte en remettant le garanti au créancier, fût-ce en prison, ou par la remise que fait le garanti de sa propre personne sur l’ordre du garant, quand le droit est échu. La remise vaut aussi hors du siège du jugement si l’amener n’a point été instrent, et hors du pays s’il s’y trouve un juge, fût-il démuni (ʿadīm عديم). Sinon, amendé après un léger blâme quand l’absence du gharīm (الغريم) approche, comme un jour."
+   },
+   {
+    "cible": "l’engagement de rechercher le gharīm et de le quêter, sans l’amener",
+    "note": "Contrairement au ḍamān (ضمان) de la face, réservé aux dettes d’argent, le ḍamān de la recherche est valide même en qiṣāṣ (القصاص) et leurs pareils, droits corporels (ḥuqūq حقوق badaniyya الحقوق البدنية), ḥudūd (حدود) et peines correctives. Le garant jure quand il a manqué, sans subornation (dallāsa دلَّس) ni séjour stable connu. Il est amendé s’il a négligé ou l’a fait fuir ; il est châtié sans ghurm, la peine ne se joignant point au ghurm."
+   },
+   {
+    "cible": "la parole est au garant, par serment",
+    "note": "En cas de dispute entre le garant et le réclamant sur l’instrement ou l’intention, la parole est au garant, par serment, car le réclamant allègue une charge dressée sur la dhimma (ذمة), dont l’origine est l’innocence. La règle vaut du genre et de la quantité du garanti, comme de l’existence même du ḍamān (ضمان) : si un homme dit je suis garant de Zayd et que Zayd nie, la parole est au garant, non au dire de Zayd."
+   }
+  ],
+  "points": [
+   "Le ḍamān (ضمان) de la face (ḍamān al-wağh ضمان الوجه) engage à amener la personne même du débiteur au moment du besoin ; il n’est valide que pour les dettes d’argent, non pour le qiṣāṣ (القصاص), le ḥadd (حَدٌّ) et la peine corrective, que le matn réserve au ḍamān de la recherche.",
+   "L’acquittement du garant s’opère par la remise du garanti au créancier, fût-ce en prison, ou hors du siège du jugement (al-ḥukm حكم) si cela n’a point été instrent ; il recourt pour le ghurm contre le débiteur mort dans son absence ou démuni à l’échéance.",
+   "Le ḍamān (ضمان) de la recherche (ḍamān aṭ-ṭalab ضمان الطلب) est valide même pour le qiṣāṣ (القصاص) et les droits corporels ; le garant négligent est amendé, celui qui fait fuir le débiteur est châtié sans ghurm, et la dispute sur l’argent donne la parole au garant par serment.",
+   "L’exploitation d’Ibn Ruchd établit, par le dire de Mālik (مَالِك), que le porteur qui a stipulé la face seule n’est tenu que d’elle jamais, quand bien même le transitaire ajouterait terme après terme, et que l’instrement du portage (ach-charṭ شرط bil-ḥimāla) est licite."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "al-wağh",
+    "ar": "الوجه",
+    "fr": "la face, la personne même du débiteur"
+   },
+   {
+    "translit": "majāz",
+    "ar": "المجاز",
+    "fr": "la métonymie, on énonce la partie en visant le tout"
+   },
+   {
+    "translit": "ʿadīm",
+    "ar": "عديم",
+    "fr": "qui n’a point de biens"
+   },
+   {
+    "translit": "aṭ-ṭalab",
+    "ar": "طلب",
+    "fr": "la recherche, la quête et la fouille"
+   },
+   {
+    "translit": "zaʿīm",
+    "ar": "زعيم",
+    "fr": "de la zaʿāma, la maîtrise en langue"
+   },
+   {
+    "translit": "adhīn",
+    "ar": "أذين",
+    "fr": "de l’idhn, l’information, ou de l’idhāna, l’offre"
+   },
+   {
+    "translit": "qabīl",
+    "ar": "قبيل",
+    "fr": "de la qabāla, la garde, comme le reçu nommé qabāl"
+   },
+   {
+    "translit": "aṣ-ṣakk",
+    "ar": "الصَّكِّ",
+    "fr": "le reçu qui garde le droit"
+   },
+   {
+    "translit": "maʾrā",
+    "ar": "المراء",
+    "fr": "la tache que le mari redoute de la contestation"
+   },
+   {
+    "translit": "qiṣāṣ",
+    "ar": "القصاص",
+    "fr": "le talion, admis dans le portage de la recherche"
+   },
+   {
+    "translit": "dallāsa",
+    "ar": "دلَّس",
+    "fr": "la subornation exclue du serment du garant"
+   },
+   {
+    "translit": "dhimma",
+    "ar": "ذمة",
+    "fr": "la responsabilité dont l’origine est l’innocence"
+   }
+  ]
+ }
+}
