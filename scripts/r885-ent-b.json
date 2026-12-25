@@ -1,0 +1,298 @@
+{
+ "pdf-4": {
+  "resume": "Quatrième leçon du livre de fiqh (فِقْه) de troisième année, fondée sur la Risāla (الرسالة) d’Ibn Abī (أَبِي) Zayd al-Qayrawānī (الْقَيْرَوَانِيّ), le Kifāyat (كِفَايَة) al-ṭālib (الطَّالِب) al-rabbānī (الرَّبَّانِي) et la ḥāshiya (حاشية) d’al-ʿAdawī (العَدَوِيّ). Elle expose le prêt gratuit (qarḍ القرض) : notion, licéité par la Sunna (سُنَّة) et le consensus, sagesse bienfaisante, six interdits, puis quelques ventes corrompues par l’aléa, du fruit à la chamelle égarée et aux deux ventes dans une vente.",
+  "notes": [
+   {
+    "cible": "que je connaisse la notion du prêt gratuit, ses règles et sa sagesse",
+    "note": "Les objectifs annoncent les deux axes de la leçon : connaître la notion du prêt gratuit (qarḍ القرض), sa règle et sa sagesse, puis reconnaître quelques ventes corrompues et leurs causes. La règle posée dans l’analyse : le prêt gratuit est licite par la Sunna (سُنَّة) et le consensus, et sa sagesse est la bienfaisance, une utilité pure réservée à l’emprunteur qui rend le semblable de ce qu’il a pris."
+   },
+   {
+    "cible": "Ne se tolère pas un prêt à terme qui tire un profit",
+    "note": "Règle mère du texte du cours : tout profit rattaché au prêt le corrompt, car le prêt ne se conclut licite que si l’utilité y est pure pour l’emprunteur, d’après Ibn Sīrīn (سيرين). S’ensuivent la vente combinée au prêt à terme, l’association d’un louage ou d’une location, l’abattement (al-waḍīʿa وَضِيعَةٌ) anticipé, le report contre augmentation et l’abandon de la garantie contre un surcroît, tous proscrits."
+   },
+   {
+    "cible": "je tire, à partir du texte, quelques ventes interdites.",
+    "note": "La synthèse retient du texte les ventes entachées d’aléa : le fruit et la graine dont la qualité ne s’est pas révélée (yabdu ṣalāḥuhu يبد صلاحه), les bêtes aquatiques des fleuves et des bassins, l’embryon dans le ventre de sa mère, les produits de la chamelle et la chamelle égarée, le chien sauf celui dont l’emploi est autorisé, la chair contre l’animal de son espèce, enfin deux ventes dans une vente, tantôt cinq au comptant, tantôt dix à terme."
+   },
+   {
+    "cible": "la vente de l’aléa rassemble trois caractéristiques",
+    "note": "La mise en valeur donne la parole au qāḍī (القاضي) ʿAbd (عبد) al-Wahhāb (الْوَهَّاب) : impossibilité habituelle de la remise, ignorance, danger et jeu ; il y range le poisson dans l’eau, les embryons, la vente du fruit avant la révélation de sa qualité. L’exercice imprimé demande de définir l’auteur, d’exposer la règle de la vente de l’aléa avec le texte, et de disposer les ventes en tableau d’après at-Taqnīn (التقنين)."
+   }
+  ],
+  "points": [
+   "Deux axes structurent la leçon : les règles du prêt gratuit, notion, règle, sagesse, interdits puis permissions, et quelques ventes interdites numérotées de un à six.",
+   "L’abattement (al-waḍīʿa وَضِيعَةٌ) anticipé transforme le créancier en prêteur à terme : cinquante dirhams avancés contre cent à l’échéance, prêt avec augmentation qu’il faut ensuite rendre.",
+   "Divergence consignée : Ashhab permet de rendre davantage en nombre sans condition, promesse ni habitude ; Ibn al-Qāsim (الْقَاسِم) le désapprouve, y voyant un prêt à terme renfermé.",
+   "Le [N.d.T.] relève que le verset « Qui est-ce qui prête à Dieu un prêt gracieux » est défiguré dans la couche OCR et identifié par la glose du prêt gracieux, sourate al-Ḥadīd (الحديد), verset 11."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "qarḍ",
+    "ar": "القرض",
+    "fr": "le prêt gratuit, argent détaché de la propriété du prêteur"
+   },
+   {
+    "translit": "fiqh",
+    "ar": "فِقْه",
+    "fr": "la jurisprudence, objet du manuel"
+   },
+   {
+    "translit": "al-waḍīʿa",
+    "ar": "وَضِيعَةٌ",
+    "fr": "l’abattement, la déduction et la diminution sur la dette"
+   },
+   {
+    "translit": "al-waʿīd",
+    "ar": "وعيد",
+    "fr": "la promesse, l’engagement"
+   },
+   {
+    "translit": "yabdu ṣalāḥuhu",
+    "ar": "يبد صلاحه",
+    "fr": "sa qualité se révèle, la bonté du fruit apparaît"
+   },
+   {
+    "translit": "zakāt",
+    "ar": "زَكَاة",
+    "fr": "l’aumône légale dont Abū Rāfiʿ convoyait les chameaux"
+   },
+   {
+    "translit": "Sunna",
+    "ar": "سُنَّة",
+    "fr": "la tradition prophétique, source de la licéité du prêt"
+   },
+   {
+    "translit": "salaf",
+    "ar": "سلف",
+    "fr": "le prêt à terme, annoncé pour la leçon suivante"
+   },
+   {
+    "translit": "al-Muwaṭṭaʾ",
+    "ar": "الْمُوَطَّأ",
+    "fr": "le recueil de Mālik, source des hadiths cités"
+   }
+  ]
+ },
+ "pdf-5": {
+  "resume": "Cinquième leçon du livre de fiqh (فِقْه) : figures proscrites dans la vente des fruits, de la muzābana (المزابنة) au tas estimé ; conditions de la vente de la chose absente sur description, la description du vendeur écartée ; règles de la vente à livraison différée, le salam, avance du prix : capital payé séance tenante, échéance connue, rien contre son espèce, quinze jours préférés, profit à celui qui reçoit.",
+  "notes": [
+   {
+    "cible": "le ribā de surcroît et le ribā d’ajournement",
+    "note": "L’introduction situe la leçon dans la proscription du ribā (الربا) en ses deux espèces sur les denrées. Les hommes ont pourtant besoin de vendre la chose absente sur une description qui la rende connue et de vendre un bien produit qui existera à une échéance déterminée ; la leçon répond par la chose absente sur description et par la vente à livraison différée, toutes deux tolérées à conditions, malgré la crainte du ribā (الربا)."
+   },
+   {
+    "cible": "La vente du fruit sec contre du frais n’est pas licite",
+    "note": "Le texte du cours proscrit le sec contre le frais, ni avec surcroît ni à égalité, et le raisin de cépage contre le frais : c’est la muzābana (المزابنة), porte de l’aléa, car nul ne sait combien le frais perdra en séchant ; l’ignorance de l’égalité équivaut à la certitude de l’inégalité. La vente au tas estimé contre le mesuré de son espèce, puis le tas estimé contre le tas estimé, suivent la même cause d’indétermination."
+   },
+   {
+    "cible": "La vente de la chose absente ne fait pas difficulté chez Mālik",
+    "note": "Chez Mālik (مَالِك) et tous ses compagnons, la vente de la chose absente tient sous six conditions : la description par un tiers, non le vendeur qui peut exagérer pour écouler sa marchandise, comme l’atteste Ibn Nājī (ناجي) ; une distance ni très grande ni trop proche ; le paiement comptant non stipulé, sinon la chose livrée fait du comptant le prix, et la chose non livrée un prêt à terme ; la vente sur le rapport de qui l’a vue reste permise en toute circonstance."
+   },
+   {
+    "cible": "l’avance du prix et l’ajournement de la chose vendue",
+    "note": "La vente à livraison différée se nomme salam, dite aussi salf (السلف) et salaf (سلف) : l’avance ; Ibn ʿArafa (عرفة) la définit comme un contrat de commutation à deux descriptions non semblables. Son autorisation repose sur le Livre, la Sunna (سُنَّة) et le consensus : arrivant à Médine, le Prophète, d’après Ibn ʿAbbās (عَبَّاس), trouva les gens traitant à l’avance sur les fruits et exigea mesure connue, poids connu, échéance connue. Le capital ne peut être de l’espèce de la chose de la livraison."
+   }
+  ],
+  "points": [
+   "La muzābana (المزابنة), vente du frais contre le sec, commande toutes les figures proscrites ; portée sur les céréales, elle se nomme muḥāqala (المحاقلة).",
+   "Six conditions encadrent la chose absente ; la description du vendeur ne vaut que si le prix a été payé, même de plein gré, selon l’avis retenu.",
+   "L’échéance préférée du salam est de quinze jours, ou la livraison dans une autre ville ; traiter à trois jours pour la ville du contrat divise les savants, permis ou détesté.",
+   "La mise en valeur cite Mālik (مَالِك) d’après le Muwaṭṭaʾ (الْمُوَطَّأ) : le fruit ne se revend pas avant une prise de possession entière, sauf de main en main."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "muzābana",
+    "ar": "المزابنة",
+    "fr": "la vente du frais contre le sec, du repoussement"
+   },
+   {
+    "translit": "muḥāqala",
+    "ar": "المحاقلة",
+    "fr": "la muzābana portée sur les céréales"
+   },
+   {
+    "translit": "ribā",
+    "ar": "الربا",
+    "fr": "le surcroît proscrit, de surcroît ou d’ajournement"
+   },
+   {
+    "translit": "al-ʿuhda",
+    "ar": "عهد",
+    "fr": "la garantie, tirée de l’engagement"
+   },
+   {
+    "translit": "salf",
+    "ar": "السلف",
+    "fr": "variante de salaf, l’avance"
+   },
+   {
+    "translit": "salaf",
+    "ar": "سلف",
+    "fr": "l’avance du prix contre une chose différée"
+   },
+   {
+    "translit": "Sunna",
+    "ar": "سُنَّة",
+    "fr": "source prophétique de l’autorisation du salam"
+   },
+   {
+    "translit": "al-Bukhārī",
+    "ar": "الْبُخَارِيّ",
+    "fr": "le recueil du hadith d’Ibn ʿAbbās sur les fruits"
+   },
+   {
+    "translit": "fiqh",
+    "ar": "فِقْه",
+    "fr": "la jurisprudence, titre du livre"
+   }
+  ]
+ },
+ "pdf-6": {
+  "resume": "Sixième leçon du livre de fiqh (فِقْه) : la vente de terme contre terme (al-kalāʾ كلا) proscrite en ses trois espèces d’après le hadith d’Ibn ʿUmar (عمر) ; ventes à échéance réglées par la coïncidence des prix ou des termes ; estimé global exceptés les dinars et dirhams frappés (al-musakkūk المسكوك) et le récipient fermé (al-ʿinna عن) ; palmier empoussiéré et vente sur programme (al-barnāmaj البرنامج), la description au rang de l’examen.",
+  "notes": [
+   {
+    "cible": "que je connaisse la règle de la vente de terme contre terme",
+    "note": "Les objectifs préparent trois dossiers : la règle de la vente de terme contre terme (al-kalāʾ كلا), les règles des ventes à échéance, de l’estimé global et de la vente sur programme, enfin les finalités de ces règles. La leçon suit celle du salam : le besoin de recouvrer pousse à échanger une échéance contre une autre, ce que la Loi encadre étroitement pour écarter la contestation et l’usure déguisée."
+   },
+   {
+    "cible": "Ne se tolère pas une dette contre une dette",
+    "note": "Premier interdit du texte : la dette contre une dette, proscrite d’après le hadith d’Ibn ʿUmar (عمر) rapporté par ad-Dāraquṭnī (الدارقطني), car elle conduit à la contestation et à la dispute que la Loi réprouve. La leçon distingue trois espèces : la dette contre dette, le report du capital du prêt à terme au-delà du contrat, et l’annulation d’une dette dans une dette sans l’avancer ; la permission la plus manifeste reste l’annulation jusqu’au même terme."
+   },
+   {
+    "cible": "j’ai placé la dette en vis-à-vis de la dette",
+    "note": "La compensation (al-muqāṣṣa المقاصة) place la dette en vis-à-vis de la dette. Le garde-fou du licite dans les ventes à échéance tient en deux coïncidences : les deux prix égaux dispensent de la différence des termes, les deux termes égaux dispensent de la différence des prix ; si les deux diffèrent, on considère la main précédente avec amabilité, selon qu’elle a donné avec acceptation et consentement abondant."
+   },
+   {
+    "cible": "la description a donc été établie au rang de l’examen",
+    "note": "Pour l’estimé global, la vente est permise par le Livre et la Sunna (سُنَّة), exceptés les dinars et dirhams frappés (al-musakkūk المسكوك) et le récipient fermé (al-ʿinna عن) ; il faut espèce connue, atteinte du regard, habitude du calcul et quantité ignorée. La vente sur programme (al-barnāmaj البرنامج) établit la description au rang de l’examen, avec option d’exécution ou d’annulation si le vêtement s’écarte du programme."
+   }
+  ],
+  "points": [
+   "Trois espèces de terme contre terme : dette contre dette, report du capital au-delà du contrat, annulation d’une dette dans une dette ; l’annulation jusqu’au même terme est la plus manifeste dans l’examen.",
+   "Le [N.d.T.] relève les lectures al-musakkūk (المسكوك) « frappés » et al-ʿinna (عن) « récipient fermé », retenues contre les formes défigurées de la couche OCR, et la lecture des lingots (al-qārib قارب) d’après le canon des éditions de la Risāla (الرسالة).",
+   "La surenchère sur la surenchère du frère est interdite quand vendeur et acheteur se sont accordés et rapprochés, pour éteindre l’inimitié ; le hadith d’Abū (أَبُو) Hurayra est cité d’après al-Muslim (صحيح مسلم).",
+   "La mise en valeur rapporte an-Nafrāwī (النفراوي) citant Khalīl (خَلِيل) : l’interdit se corrompt sauf avec preuve ; l’exercice demande de situer le texte dans le Mukhtaṣar (مختصر) et d’en extraire une règle d’origines."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "al-kalāʾ",
+    "ar": "كلا",
+    "fr": "la vente de terme contre terme, de la retenue"
+   },
+   {
+    "translit": "al-muqāṣṣa",
+    "ar": "المقاصة",
+    "fr": "la compensation, la dette en vis-à-vis de la dette"
+   },
+   {
+    "translit": "al-musakkūk",
+    "ar": "المسكوك",
+    "fr": "le frappé, la monnaie battue"
+   },
+   {
+    "translit": "al-ʿinna",
+    "ar": "عن",
+    "fr": "le récipient fermé, sac et caisse compris"
+   },
+   {
+    "translit": "al-barnāmaj",
+    "ar": "البرنامج",
+    "fr": "le programme, mot persan : la description"
+   },
+   {
+    "translit": "al-qārib",
+    "ar": "قارب",
+    "fr": "les lingots d’or et d’argent, selon le N.d.T."
+   },
+   {
+    "translit": "Sunna",
+    "ar": "سُنَّة",
+    "fr": "source avec le Livre de la vente au global"
+   },
+   {
+    "translit": "Mukhtaṣar",
+    "ar": "مختصر",
+    "fr": "l’abrégé de Khalīl cité en mise en valeur"
+   },
+   {
+    "translit": "fiqh",
+    "ar": "فِقْه",
+    "fr": "la jurisprudence malikite du manuel"
+   }
+  ]
+ },
+ "pdf-7": {
+  "resume": "Septième leçon du livre de fiqh (فِقْه) : le louage d’ouvrage (ijāra إجارة) licite à terme fixé et prix désigné, ses trois piliers et conditions ; la rémunération au forfait (jaʿl جعل), rien avant l’achèvement et nul terme ; la location (kirāʾ كراء) qui suit la vente, distinction entre location et louage ; la garantie : ustensilage cru sauf mensonge, artisans responsables, nulle garantie sur le bain public et le navire, fret jusqu’au point atteint.",
+  "notes": [
+   {
+    "cible": "que je distingue la location du louage d’ouvrage",
+    "note": "Après la vente des substances, la leçon ouvre la vente des utilités : louage d’ouvrage (ijāra إجارة), rémunération au forfait (jaʿl جعل) et location (kirāʾ كراء). L’objectif clé est la distinction : la location porte sur les utilités du non-humain, comme la bête privée de raison ; le louage d’ouvrage porte sur les utilités de l’être doué de raison, l’ouvrier attaché au service d’une maison ou à la garde d’un troupeau. La leçon suivante préparera l’association (sharika شركة)."
+   },
+   {
+    "cible": "Le louage d’ouvrage est licite lorsqu’un terme lui a été fixé et que le prix en a été désigné",
+    "note": "Le texte pose le louage licite à terme fixé et prix désigné ; l’analyse le déclare institué par le Livre et la Sunna (سُنَّة), en tire trois piliers, les deux contractants, le salaire et l’utilité, et trois conditions, terme fixé, prix désigné, ouvrage décrit ou régi par un usage. Le Livre l’établit par « Si elles allaitent pour vous, donnez-leur leur salaire » ; la Sunna le confirme par l’ouvrier non payé qui affrontera Dieu au Jour de la résurrection."
+   },
+   {
+    "cible": "ce qui est fixé à l’ouvrier pour son ouvrage",
+    "note": "La rémunération au forfait est ce qui est fixé à l’ouvrier pour son ouvrage : s’il achève, la rémunération lui revient ; sinon, rien ne lui revient et son travail se perd en pure perte. Nul terme ne s’y fixe, pour ne pas accroître l’aléa de la convention ; rien ne lui revient avant l’achèvement ; le versement comptant ne se stipule pas avant l’ouvrage, sinon la convention serait tantôt rémunération au forfait, tantôt prêt, d’après Abū al-Ḥasan (الحسن)."
+   },
+   {
+    "cible": "qu’ils l’aient ouvré contre salaire ou sans salaire",
+    "note": "Pour la garantie (ḍamān ضمان), le preneur d’ustensilage est dépositaire cru sur sa perte, sauf mensonge découvert ; les artisans, tailleurs et scribes, répondent au prix du jour de la réception, que la chose ait péri par leur fait ou sans leur fait, sans qu’aucun salaire ne leur revienne ; nulle garantie sur le tenancier du bain public sauf négligence, ni sur le tenancier du navire sauf surcharge causant le naufrage, le fret s’arrêtant au point atteint."
+   }
+  ],
+  "points": [
+   "Trois piliers pour le louage : les deux contractants discernants et capables, le salaire pur, d’usage, livrable et connu, l’utilité non prohibée, estimable, livrable et connue.",
+   "La rémunération au forfait s’appuie sur Joseph, 72 : une charge de chameau pour quiconque rapportera la coupe du roi, sans terme déterminé ; an-Nafrāwī (النفراوي) note la pratique continuée des musulmans d’âge en âge.",
+   "Le [N.d.T.] élide le mot « fugitif » (ābiq آبق) que porte le texte canonique de la Risāla (الرسالة) après « le retour d’un… », et note que l’enseignement du Coran et l’honoraire du médecin sont licites en eux-mêmes.",
+   "La mise en valeur cite la ḥāshiya (حاشية) d’al-ʿAdawī (العَدَوِيّ) : l’indemnisé qui a payé la valeur garde la chose retrouvée ensuite, car elle est devenue son bien dans l’hypothèse de son existence."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ijāra",
+    "ar": "إجارة",
+    "fr": "le louage, vente d’utilités contre compensation"
+   },
+   {
+    "translit": "jaʿl",
+    "ar": "جعل",
+    "fr": "la rémunération au forfait, fixée à l’ouvrier"
+   },
+   {
+    "translit": "kirāʾ",
+    "ar": "كراء",
+    "fr": "la location, l’utilité du non-humain"
+   },
+   {
+    "translit": "ḥidhāq",
+    "ar": "الحذاق",
+    "fr": "l’émolument de maîtrise du Coran"
+   },
+   {
+    "translit": "māʿūn",
+    "ar": "الماعون",
+    "fr": "l’ustensilage, meubles du logis"
+   },
+   {
+    "translit": "ḍamān",
+    "ar": "ضمان",
+    "fr": "la garantie de la chose perdue"
+   },
+   {
+    "translit": "Sunna",
+    "ar": "سُنَّة",
+    "fr": "source prophétique du salaire de l’ouvrier"
+   },
+   {
+    "translit": "sharika",
+    "ar": "شركة",
+    "fr": "l’association préparée pour la leçon suivante"
+   },
+   {
+    "translit": "an-Nafrāwī",
+    "ar": "النفراوي",
+    "fr": "le commentateur des Fawākih ad-Dawānī"
+   }
+  ]
+ }
+}

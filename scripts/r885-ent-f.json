@@ -1,0 +1,367 @@
+{
+ "pdf-21": {
+  "resume": "Vingtième leçon du quatrième quart du Mukhtaṣar (مختصر) de l’imam Khalīl (خَلِيل), avec le commentaire d’ad-Dardīr (الدردير) et les marginales d’ad-Dasūqī (الدسوقي) : la pluralité des porteurs, ḥumalāʾ (الحملاء). Les porteurs non-guarantees se divisent la dette par parts ; les porteurs garantees sont chacun suivis par la totalité ; le payeur égalise ensuite sur les porteurs rencontrés, selon l’exemple des six cents, et deux interprétations, taʾwīlān (تَأْوِيلَانِ), closent le retour en propre.",
+  "notes": [
+   {
+    "cible": "que je perçoive les effets de la pluralité des porteurs",
+    "note": "Les objectifs graduent l’apprentissage : connaître les jugements de la pluralité des porteurs, percevoir leurs effets, puis les représenter dans les rapports financiers. La leçon suit l’exposé du cas du porteur unique : elle traite des porteurs garantees et non-guarantees, des formes et jugements de leur pluralité, et des effets qui peuvent en découler, au premier rang desquels le retour du payeur sur l’un des autres porteurs qu’il rencontre."
+   },
+   {
+    "cible": "s’il rencontre un : il prend par cent, puis par deux cents",
+    "note": "La clause du matn règle le retour du payeur : il retourne sur le porteur rencontré pour tout ce qui est sur lui, puis l’égalise. Dans l’exemple des six cents, s’il rencontre un : il prend par cent, puis par deux cents ; un troisième des deux, par cinquante et soixante-quinze ; le quatrième, par vingt-cinq, puis par douze et un demi et par six et un quart, chaque rencontre rapprochant l’égalisation."
+   },
+   {
+    "cible": "la pluralité des porteurs non-guarantees multiplie les dettes par parts",
+    "note": "La règle finale résume le double régime : la pluralité des porteurs non-guarantees multiplie les dettes par parts, aucun n’étant porteur pour l’autre, si bien qu’on ne prend pas un solvable pour un indigent ni un présent pour un absent ; la pluralité des porteurs garantees expose chacun à la totalité, même en présence d’un autre solvable, et a fortiori si l’autre est absent ou mort."
+   },
+   {
+    "cible": "si des porteurs se portent pour une somme dans une seule affaire",
+    "note": "La mise en valeur cite Ibn Rushd (رشد), d’après une référence imprimée dégradée : si des porteurs se portent pour une somme dans une seule affaire, chacun doit ce qui le remplace de la somme sur leur nombre, sauf conditionnement du portage ; et le payeur n’a pas de retour par ce qu’il a payé pour lui-même, position retenue comme correcte contre Abū (أَبُو) Isḥāq (إِسْحَاق) at-Tūnisī (التونسي)."
+   }
+  ],
+  "points": [
+   "Un [N.d.T.] signale que le canon continue après « Deux interprétations » par la clause sur l’époux, texte du cours de la leçon suivante sur les types de la garantie.",
+   "L’exemple des six cents détaille une progression chiffrée : cent, deux cents, cinquante, soixante-quinze, vingt-cinq, puis douze et un demi et six et un quart.",
+   "La mise en valeur cite Ibn Rushd (رشد) : le porteur n’a pas de retour pour ce qu’il a payé pour lui-même, position jugée correcte contre Abū (أَبُو) Isḥāq (إِسْحَاق) at-Tūnisī (التونسي).",
+   "Plusieurs passages dégradés sont consignés dans l’analyse, dont la citation du compilateur sur les porteurs garantees, le tirage rendant la lettre illisible en ces points."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ḥumalāʾ",
+    "ar": "الحملاء",
+    "fr": "les porteurs, pluriel de ḥamīl, le garanteur"
+   },
+   {
+    "translit": "ḥamīl",
+    "ar": "الحميل",
+    "fr": "le garanteur, le caution"
+   },
+   {
+    "translit": "bi-ḥiṣṣati-hi",
+    "ar": "بحصته",
+    "fr": "sa part, son lot de la dette"
+   },
+   {
+    "translit": "ḍamān",
+    "ar": "ضمان",
+    "fr": "la garantie, le portage"
+   },
+   {
+    "translit": "taʾwīlān",
+    "ar": "تَأْوِيلَانِ",
+    "fr": "deux interprétations, la divergence"
+   },
+   {
+    "translit": "Khalīl",
+    "ar": "خَلِيل",
+    "fr": "l’imam, auteur du Mukhtaṣar"
+   },
+   {
+    "translit": "Mukhtaṣar",
+    "ar": "مختصر",
+    "fr": "l’abrégé de fiqh mālikite, texte du cours"
+   },
+   {
+    "translit": "ad-Dardīr",
+    "ar": "الدردير",
+    "fr": "le commentateur du Mukhtaṣar"
+   },
+   {
+    "translit": "ad-Dasūqī",
+    "ar": "الدسوقي",
+    "fr": "l’auteur des marginales"
+   }
+  ]
+ },
+ "pdf-22": {
+  "resume": "Vingt-et-unième leçon du quatrième quart du Mukhtaṣar (مختصر) de l’imam Khalīl (خَلِيل), avec ad-Dardīr (الدردير) et ad-Dasūqī (الدسوقي) : les types de la garantie (الضمان). La garantie du visage n’est approuvée sur l’apparent que pour une dette et se quittance par la livraison du garanti ; la garantie de la demande vaut même pour le talion ; la leçon règle enfin les conflits entre garanteur et garanti et les questions du procureur du litige.",
+  "notes": [
+   {
+    "cible": "que je représente la gravité de la garantie sur le garanteur et le garanti",
+    "note": "Les objectifs insistent sur la gravité de l’engagement : connaître la garantie du visage, percevoir les jugements du garanteur et du garanti, représenter cette gravité. L’introduction part du besoinneux qui demande un prêt et du prêteur exigeant une personne connue qui garantisse l’emprunteur et s’engage à l’amener au moment du besoin ; garanteur et garanti peuvent alors se disputer, d’où les questions sur le nom de cette garantie et les effets du conflit."
+   },
+   {
+    "cible": "c’est un trope métaphorique en annonçant la partie et en visant le tout",
+    "note": "Le commentaire des termes explique le visage par l’essence : c’est un trope métaphorique en annonçant la partie et en visant le tout. La demande est l’inspection et la recherche ; le garant renvoie à la chefferie, l’autorité dans la langue ; le permissionnaire à la permission, information ou proclamation au sens de l’offre ; le certificataire à la certification, la préservation, d’où le reçu appelé certificat puisqu’il préserve le droit."
+   },
+   {
+    "cible": "l’époux retourne la garantie du visage si elle émane de son épouse",
+    "note": "L’époux retourne la garantie du visage si elle émane de son épouse, même si la dette n’atteint pas le tiers : elle pourrait être emprisonnée, incapable de s’occuper du créancier, ou sortir pour le litige, ce qui serait une ignominie sur lui. La garantie de la demande suit la même règle pour l’époux, tandis que la garantie de la somme a déjà été traitée au-dessus."
+   },
+   {
+    "cible": "a dit : il n’y a sur lui que sa personne, jamais",
+    "note": "La mise en valeur rapporte d’Ibn al-Qāsim (الْقَاسِم) que Mālik (مَالِك) a dit : il n’y a sur lui que sa personne, jamais, et ce même si tu lui as donné beaucoup de termes ; le conditionnement du porteur, lui, est licite. Le garant limité à la personne ne répond donc pas de la somme si elle vient sur lui, l’engagement restant attaché à la seule personne du garanti."
+   }
+  ],
+  "points": [
+   "Un [N.d.T.] consigne que ce passage est la fin du chapitre de la garantie dans le canon, qui enchaîne sur le chapitre de la société, texte du cours de la leçon suivante.",
+   "La garantie du visage n’est approuvée que si sur le garanti il y a une dette : ni talion, ni limite fixée, ni correction, omises ici et mentionnées dans la garantie de la demande.",
+   "Dans le conflit sur le conditionnement, ad-Dasūqī (الدَّسُوقِيُّ) explique « non s’ils divergent » comme l’issue d’une mesure : entre garanteur et demandeur, la parole est celle du garanteur, avec serment.",
+   "Plusieurs fragments dégradés sont consignés, dont la définition de la garantie de la demande et la valeur de la leçon, le tirage étant illisible en ces points."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "aḍ-ḍamān",
+    "ar": "ضمان",
+    "fr": "la garantie, engagement sur autrui"
+   },
+   {
+    "translit": "al-shaqṣ",
+    "ar": "الشقص",
+    "fr": "le visage, l’essence du garanti"
+   },
+   {
+    "translit": "ḥudūd",
+    "ar": "حدود",
+    "fr": "les limites fixées, peines légales"
+   },
+   {
+    "translit": "ṣulḥ",
+    "ar": "الصلح",
+    "fr": "la correction, composition amiable"
+   },
+   {
+    "translit": "qāḍī",
+    "ar": "القاضي",
+    "fr": "le juge qui stoppe le revendicateur"
+   },
+   {
+    "translit": "ad-Dasūqī",
+    "ar": "الدَّسُوقِيُّ",
+    "fr": "l’auteur des marginales, cité sur la divergence"
+   },
+   {
+    "translit": "al-Qāsim",
+    "ar": "الْقَاسِم",
+    "fr": "disciple de Mālik, rapporte sa parole"
+   },
+   {
+    "translit": "Mālik",
+    "ar": "مَالِك",
+    "fr": "l’imam de Médine"
+   }
+  ]
+ },
+ "pdf-23": {
+  "resume": "Vingt-troisième leçon qui ouvre le chapitre de la société (الشركة) : le Mukhtaṣar (مختصر) de l’imam Khalīl (خَلِيل), avec ad-Dardīr (الدردير) et ad-Dasūqī (الدسوقي), la définit comme l’autorisation dans le disposition de tous deux avec eux-mêmes ; elle n’est approuvée que des gens du mandat et du confiance, s’oblige par deux ors, deux papiers ou deux objets estimés le jour de l’apport, et règle le sort du bien mélangé ou perdu.",
+  "notes": [
+   {
+    "cible": "que je connaisse le concept de la société, de qui elle est approuvée et par quoi elle se conclut",
+    "note": "Les objectifs déroulent les trois questions du cours : connaître le concept de la société, de qui elle est approuvée et par quoi elle se conclut. L’introduction rappelle le besoin humain de coopérer et de se compléter pour acquérir les biens et attirer les profits, et le risque de s’associer avec qui n’a pas la capacité ou ignore les conséquences ; le fiqh islamique vient alors avec l’exposé clarificateur et le détail complet des jugements de la société."
+   },
+   {
+    "cible": "l’usage : ce sur quoi les âmes se sont établies à l’attestation des intellects",
+    "note": "Le commentaire des termes définit le mandat comme la délégation, plaçant un autre à sa place dans les contrats et les dispositions ; le confiance comme l’acceptation de l’agence ; l’usage comme ce sur quoi les âmes se sont établies à l’attestation des intellects ; l’échange comme la vente d’une monnaie contre une autre, du dinar contre les dirhams ; et le perdu comme ce qui s’en va et se perd."
+   },
+   {
+    "cible": "c’est que la chose soit entre deux et qu’aucun des deux ne s’y tienne seul",
+    "note": "Selon la langue, Ibn Fāris (الفار) fait dériver le nom de deux origines : la cohabitation, opposée au fait de se tenir seul, et l’extension ; la société est que la chose soit entre deux et qu’aucun des deux ne s’y tienne seul. Selon le terme, le compilateur la définit par l’autorisation dans le disposition de tous deux avec eux-mêmes : chacun des deux associés autorise son compagnon, et le duel n’exclut pas d’être plus de deux."
+   },
+   {
+    "cible": "je suis le troisième des deux associés tant qu’aucun des deux n’a trahi son compagnon",
+    "note": "La preuve de la légitimation est le Livre, la Sunna (سُنَّة) et le consensus. Le hadith élevé rapporté par Abū (أَبُو) Hurayra promet : « je suis le troisième des deux associés tant qu’aucun des deux n’a trahi son compagnon ». Al-Munāwī (المناوي) y lit le secours et la bénédiction retirés dès la trahison du dépôt ; aṭ-Ṭayyibī (الطيبي) y voit une expression empruntée, la bénédiction mise au rang de l’argent mélangé."
+   }
+  ],
+  "points": [
+   "Un [N.d.T.] situe le passage au début du chapitre de la société dans le canon, la clause suivante sur la société négociable ouvrant le texte du cours de la leçon suivante.",
+   "Si les deux biens ont été mélangés, dût-ce par voie de jugement, chaque associé garantit le bien de la société ; sinon le perdu est de chacun à son maître, et sur le détruit, la moitié du prix.",
+   "La mise en valeur cite le Muwaṭṭaʾ (الْمُوَطَّأ) de Mālik (مَالِك) : l’achat suivi de revente à soi-même n’est qu’un prêt à remboursement différé, mais associer à la moitié d’une marchandise due puis la vendre en entier est licite.",
+   "La société n’est pas approuvée par l’or de l’un et le papier de l’autre, ni par deux aliments divergents, car cela mènerait à vendre l’aliment avant sa saisie."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "shirka",
+    "ar": "الشركة",
+    "fr": "la société, autorisation réciproque du disposition"
+   },
+   {
+    "translit": "šurakāʾ",
+    "ar": "الشركاء",
+    "fr": "les associés, pluriel imprimé"
+   },
+   {
+    "translit": "ašrāk",
+    "ar": "الإشراك",
+    "fr": "seconde forme plurielle imprimée pour associés"
+   },
+   {
+    "translit": "Sunna",
+    "ar": "سُنَّة",
+    "fr": "la tradition prophétique, source de la preuve"
+   },
+   {
+    "translit": "Hurayra",
+    "ar": "هريرة",
+    "fr": "compagnon du Prophète, rapporteur du hadith"
+   },
+   {
+    "translit": "al-Munāwī",
+    "ar": "المناوي",
+    "fr": "commentateur du hadith, auteur du Fayḍ al-qadīr"
+   },
+   {
+    "translit": "aṭ-Ṭayyibī",
+    "ar": "الطيبي",
+    "fr": "cité sur l’emprunt de l’expression divine"
+   },
+   {
+    "translit": "al-Muwaṭṭaʾ",
+    "ar": "الْمُوَطَّأ",
+    "fr": "le recueil de Mālik, source de la mise en valeur"
+   },
+   {
+    "translit": "Fāris",
+    "ar": "الفار",
+    "fr": "le lexicographe Ibn Fāris"
+   }
+  ]
+ },
+ "pdf-24": {
+  "resume": "Vingt-quatrième leçon du chapitre de la société : la mufāwaḍa (المفاوضة), où chacun des deux associés absout à l’autre le disposition, générale ou particulière. Le Mukhtaṣar (مختصر) de l’imam Khalīl (خَلِيل), avec ad-Dardīr (الدردير) et ad-Dasūqī (الدسوقي), énumère les dispositions permises : don, achat de marchandises, prêt pour négoce, dépôt avec excuse ; puis les comportements qui font s’insérer l’associé, du preneur de muḍāraba (الْمُضَارَبَةِ) au négociateur d’un dépôt.",
+  "notes": [
+   {
+    "cible": "que je représente les jugements de certains types de la société dans les dispositions",
+    "note": "Les objectifs annoncent le concept de la société de mufāwaḍa (المفاوضة), ses jugements et la représentation de certains types dans les dispositions. L’introduction met en scène un marchand qui propose à un ami de s’associer sur la base de l’absolu de chacun des deux à l’autre du droit du disposition ; d’où la recherche du concept de cette société et de ses jugements, pour avancer en connaissance de cause."
+   },
+   {
+    "cible": "le retrait (al-īqāl) : que l’on dénoue ce que l’on a vendu de la société à autre",
+    "note": "Le commentaire des termes outille la lecture : le retrait, al-īqāl (الإقالة), dénoue ce que l’on a vendu de la société à autre ; la revente vend la marchandise au prix de son achat ; l’achat de marchandises, al-ibḍāʿ (الإبضاع), acquiert pour la société de son bien ; le prêt pour négoce, al-muqāraḍa (المقارِض), avance une part du bien contre une part connue du profit ; le dépôt, al-wadīʿa (الوديعة), confie le bien à un homme de confiance."
+   },
+   {
+    "cible": "la société de mufāwaḍa n’est pas enfreinte par l’isolation de l’un des deux associés par une chose",
+    "note": "La mufāwaḍa (المفاوضة) n’est pas enfreinte par l’isolation de l’un des deux associés par une chose autre que le bien de la société, dans laquelle il œuvre pour lui-même. Elle est de deux types : générale, quand chacun absout l’autre dans tous les types ; particulière, quand l’absolu se limite à un type. Le don sans autorisation exige que l’associé se soit fait piocher, ou que le don soit peu, comme le prêt d’un ustensile."
+   },
+   {
+    "cible": "tout associé est mélangeur, et tout mélangeur n’est pas associé",
+    "note": "La mise en valeur cite Ibn Rushd (رشد) al-Jadd : tout associé est mélangeur, et tout mélangeur n’est pas associé, le mélange étant plus général que la société ; la distinction s’appuie sur le verset des associés chicanant et de l’homme remis entièrement à un autre, avec les versets vérifiés par [N.d.T.] et la source annotée المقدمات الممهات, par résumé."
+   }
+  ],
+  "points": [
+   "Un [N.d.T.] aligne le canon arabe clause par clause et situe la borne de leçon à « وكل وكيل يرد على حاضر لم يتول », reprise par la leçon suivante.",
+   "La parole « dût l’autre refuser » porte le retour à tout ce qui précède, du faire don jusqu’à l’acceptation du rendu pour défaut ancien, et à ce qui précède seulement.",
+   "S’insère qui prend une muḍāraba (الْمُضَارَبَةِ) d’un étranger, car elle n’est pas de la négoce ; l’emprunteur d’une bête de somme sans autorisation et le négociateur d’un dépôt s’insèrent aussi, au profit et à la perte.",
+   "La valeur de la leçon souligne que la Loi élargit le cercle des dispositions par l’attraction des clients, si cela réalise des intérêts et rapporte profit et renom."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "mufāwaḍa",
+    "ar": "المفاوضة",
+    "fr": "société d’absolu réciproque du disposition"
+   },
+   {
+    "translit": "al-ibḍāʿ",
+    "ar": "الإبضاع",
+    "fr": "l’achat de marchandises pour la société"
+   },
+   {
+    "translit": "al-muqāraḍa",
+    "ar": "المقارِض",
+    "fr": "le prêt pour négoce contre part du profit"
+   },
+   {
+    "translit": "al-wadīʿa",
+    "ar": "الوديعة",
+    "fr": "le dépôt du bien chez un homme de confiance"
+   },
+   {
+    "translit": "muḍāraba",
+    "ar": "الْمُضَارَبَةِ",
+    "fr": "le prêt à partager, louage de personne contre part du profit"
+   },
+   {
+    "translit": "yuqīl",
+    "ar": "يُقِيلَ",
+    "fr": "il retire, dénoue la vente faite par la société"
+   },
+   {
+    "translit": "yuwālī",
+    "ar": "يُوَالِي",
+    "fr": "il revend au prix de l’achat"
+   },
+   {
+    "translit": "infirād",
+    "ar": "انفراد",
+    "fr": "l’isolation, œuvre de l’associé pour lui-même"
+   },
+   {
+    "translit": "khalīṭ",
+    "ar": "الخليط",
+    "fr": "le mélangeur, plus général que l’associé"
+   }
+  ]
+ },
+ "pdf-25": {
+  "resume": "Vingt-cinquième leçon qui achève le chapitre de la société : l’associé de la mufāwaḍa (المفاوضة) comme agent de l’autre, le profit et la perte à la mesure des deux biens, la dissolution par condition de disparité, le don, le prêt à terme et la libation après le contrat ; puis les jugements du différend : détruit et perte, ce qui convient, la moitié, la preuve, le douaire ṣadāq (الصداق) versé du bien de la société.",
+  "notes": [
+   {
+    "cible": "que je représente les jugements de la société de mufāwaḍa dans certaines situations financières",
+    "note": "Les objectifs visent quelques jugements de la société de mufāwaḍa (المفاوضة), les dispositions des deux associés et leur représentation dans des situations financières. L’introduction décrit l’associé devenu, par le contrat de participation, comme l’agent de son associé dans des espèces de dispositions ; quand un profit se réalise et que la perte est possible, un différend naît et des procès s’ouvrent, d’où la nécessité de connaître ce qui leur est dû et ce qui leur est admissible."
+   },
+   {
+    "cible": "le profit et la perte à la mesure des deux biens",
+    "note": "Le profit et la perte sont à la mesure des deux biens ; la société se dissout par condition de disparité, et chacun garde une récompense de son œuvre pour l’autre. L’associé est comme un agent pour l’autre sans agence véritable : il rend sur le présent à qui il n’a pas délégué, comme l’absent si son absence s’est éloignée, sinon il attend, plus instruit de l’affaire du vendu."
+   },
+   {
+    "cible": "la parole est au revendicateur du détruit, qui est ce qui est né sans son mouvement",
+    "note": "Dans le différend sur le détruit et la perte, la parole est au revendicateur du détruit, qui est ce qui est né sans son mouvement, et de la perte, née de son mouvement, car il est dépositaire du bien de la société. Si son mensonge apparaît par preuve ou indices, il garantit et il est gage ; pour ce qui convient, nourriture et vêtement, il est accrédité sans serment."
+   },
+   {
+    "cible": "son absence de réclamation auprès de son associé dans cette durée démontre sa véracité",
+    "note": "Si l’un des deux verse le douaire de sa femme du bien de la société, la parole est au verseur, tant que le temps ne s’est pas allongé comme une année ; sinon, elle est à qui revendique le bien particulier, car son absence de réclamation auprès de son associé dans cette durée démontre sa véracité. La reconnaissance d’une dette après séparation ou mort vaut témoignage hors de la part du reconnaissant."
+   }
+  ],
+  "points": [
+   "Un [N.d.T.] consigne que le tirage coupe le matn au milieu de la dernière clause, à « وإلا ببينة على », la suite canonique étant reprise clause par clause dans le troisième axe.",
+   "Le commentaire des termes glose la perte comme le contraire du profit, le détruit comme la chose qui périt, et ce qui convient comme ce qui est approprié.",
+   "La mise en valeur cite l’émirant al-Bahrām (بهرام) d’après son al-Shāmil (الشامل), condensant les clauses du matn : dépôt négocié, dissolution par condition de préférence, don et prêt après contrat.",
+   "La préparation annonce la société de l’ʿinān (عَنَانَ), dont la leçon suivante dégagera concept, jugement et permissions ; la valeur de la leçon rappelle que la Loi bénie pose des règles garantissant les droits."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "al-khusr",
+    "ar": "خُسْرٍ",
+    "fr": "la perte, contraire du profit"
+   },
+   {
+    "translit": "at-tabarruʿ",
+    "ar": "التبرع",
+    "fr": "le don sans contrepartie"
+   },
+   {
+    "translit": "al-lāʾiq",
+    "ar": "اللائق",
+    "fr": "ce qui convient, ce qui est approprié"
+   },
+   {
+    "translit": "at-talaf",
+    "ar": "تلف",
+    "fr": "le détruit, la chose qui périt"
+   },
+   {
+    "translit": "tālif",
+    "ar": "التالف",
+    "fr": "détruit, se dit de la chose périe"
+   },
+   {
+    "translit": "ṣadāq",
+    "ar": "الصداق",
+    "fr": "le douaire versé du bien de la société"
+   },
+   {
+    "translit": "shāhid",
+    "ar": "الشاهد",
+    "fr": "témoin, statut du reconnaissant hors de sa part"
+   },
+   {
+    "translit": "al-Bahrām",
+    "ar": "بهرام",
+    "fr": "l’émirant, auteur de l’al-Shāmil"
+   },
+   {
+    "translit": "ʿinān",
+    "ar": "عَنَانَ",
+    "fr": "la société de l’ʿinān, annoncée pour la leçon suivante"
+   }
+  ]
+ }
+}

@@ -1,0 +1,352 @@
+{
+ "pdf-16": {
+  "resume": "Seizième leçon du livre de fiqh (فِقْه), imprimée quinzième du quatrième quart : la paix conclue par l’un de deux héritiers ou de deux associés dans le Mukhtaṣar (مختصر) de l’imam Khalīl (خَلِيل), commenté par ad-Dardīr (الدَّرْدِيرُ) et marginé par ad-Dasūqī (الدَّسُوقِيُّ). Au programme : l’entrée du déniant, le recours entre associés, la paix contre une chose consommée en dirhams, et la paix sur deux blessures ouvertes préméditée et par erreur.",
+  "notes": [
+   {
+    "cible": "que je délimite les jugements de la paix de l’un de deux associés",
+    "note": "La leçon se fixe trois objectifs : connaître le jugement de la paix de l’un de deux héritiers sans l’autre, délimiter les jugements de la paix de l’un de deux associés, puis représenter ces jugements dans les transactions ; l’introduction rappelle que la paix sur les biens peut survenir de l’un des héritiers ou de l’un des associés qui exténue une chose et fait la paix sur une contrepartie différée."
+   },
+   {
+    "cible": "la paix sur ce qu’il a réclamé est obligatoire pour le déniant",
+    "note": "Lorsque l’un de deux héritiers fait la paix avec le criminel sur la compensation du sang que son frère a niée, elle oblige le déniant au même titre que le bénéficiaire, s’il s’agit d’un droit écrit pour les deux ou d’un droit en absolu ; le blé fait exception à cause de la divergence des savants, et l’excuse dans la sortie ou la représentation fait obstacle à l’entrée du compagnon."
+   },
+   {
+    "cible": "le qāf (قَاف) fermée : une part d’un immeuble indivis",
+    "note": "Le commentaire des termes définit ash-shaqṣ (الشقص) comme une part d’un immeuble indivis ; le [N.d.T.] signale que le terme imprimé en rouge est lu ainsi et commente le bi-shaqq du matn (مَتْن) : la moitié divisée d’un bien indivis. La même section explique yu-shakhkhiṣu (يشخص), se rendre en personne, al-wakāla (الوكالة), l’établissement d’une autre personne à la place de soi, et al-mawḍiḥa (موضحة), la blessure qui découvre l’os."
+   },
+   {
+    "cible": "la préférence vaut la compensation de la blessure ouverte par erreur",
+    "note": "Dans la mise en valeur, Ibn al-Qāsim (الْقَاسِم) répartit la moitié sur les deux blessures dont l’une est connue et l’autre inconnue : la préférence vaut la compensation de la blessure ouverte par erreur et la moitié de la valeur de la moitié. La citation est tirée de l’at-Tāj (تاج) wa-l-iklīl (وَالإِكْلِيل) d’al-Mawwāq (المواق), 7/20 ; le [N.d.T.] consigne un fragment bruité de sa première ligne."
+   }
+  ],
+  "points": [
+   "Le [N.d.T.] consigne quatre variantes de lecture du matn (مَتْن), dont « fa-aṣ-ṣāḥibu-hu (فصاحبه) l-dukhūl (الدخول) » contre la teneur canonique qui donne l’entrée au compagnon de la chose ; le canon web du Mukhtaṣar (مختصر) restait inaccessible au tour.",
+   "« S’il a fait la paix sur vingt de ses cinquante » : l’associé revient avec quarante-cinq, l’autre prend ou délaisse cinq ; le discernement entre déni et aveu est renvoyé à la marge d’ad-Dardīr (الدَّرْدِيرُ), commentée par aṣ-Ṣāwī (الصاوي).",
+   "La paix contre une chose consommée exige un prix de sa valeur ou moins, sinon « un prêt qui engendre un profit » interdit ; la chose consommée doit être licite à la vente.",
+   "ad-Dasūqī (الدَّسُوقِيُّ) est cité sur les deux dettes divergeant en genre, en espèce ou en montant dans un écrit unique ; la valeur de la leçon voit dans la paix un dessein pour une vie paisible, à l’abri des rancunes."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ash-shaqṣ",
+    "ar": "الشقص",
+    "fr": "la part d’un immeuble indivis"
+   },
+   {
+    "translit": "al-mawḍiḥa",
+    "ar": "موضحة",
+    "fr": "la blessure ouverte qui découvre l’os"
+   },
+   {
+    "translit": "al-wakāla",
+    "ar": "الوكالة",
+    "fr": "l’établissement d’une autre personne à la place de soi"
+   },
+   {
+    "translit": "yu-shakhkhiṣu",
+    "ar": "يشخص",
+    "fr": "se rendre soi-même en personne"
+   },
+   {
+    "translit": "al-muqtaḍā",
+    "ar": "مقتضى",
+    "fr": "le requis par la clause, lu en couche"
+   },
+   {
+    "translit": "ḥawāla",
+    "ar": "الحوالة",
+    "fr": "la cession de dette, préparée pour la leçon suivante"
+   },
+   {
+    "translit": "ad-Dardīr",
+    "ar": "الدَّرْدِيرُ",
+    "fr": "le commentateur du Mukhtaṣar"
+   },
+   {
+    "translit": "ad-Dasūqī",
+    "ar": "الدَّسُوقِيُّ",
+    "fr": "l’auteur de la marge"
+   },
+   {
+    "translit": "al-Mawwāq",
+    "ar": "المواق",
+    "fr": "l’auteur de l’at-Tāj wa-l-iklīl"
+   }
+  ]
+ },
+ "pdf-17": {
+  "resume": "Dix-septième leçon du livre de fiqh (فِقْه), imprimée seizième du quatrième quart : la cession de dette (ḥawāla الحوالة) dans le Mukhtaṣar (مختصر) de Khalīl (خَلِيل), commenté par ad-Dardīr (الدَّرْدِيرُ) et marginé par ad-Dasūqī (الدَّسُوقِيُّ). Définition, jugement d’al-Bājī (الباجي), cinq piliers, conditions : consentement du cédant et du cédé, égalité en montant et en espèce, transfert sur le plus bas discuté, validité sans recours du cédé sur le cédant.",
+  "notes": [
+   {
+    "cible": "que je représente les jugements du cédant dans les rapports financiers",
+    "note": "Les objectifs visent la signification de la cession de dette (ḥawāla الحوالة) et ses piliers, la délimitation de ses jugements et de ses conditions, puis la représentation des jugements du cédant dans les rapports financiers ; l’introduction montre que la responsabilité de la dette quitte l’épaule du débiteur unique pour aller sur l’épaule du cédé solvable."
+   },
+   {
+    "cible": "et l’avis sur lui, pas dans sa revendication, ni sa représentation, ni son prêt",
+    "note": "La fin du matn (مَتْن) règle le jeu des serments : si le débiteur cédé prétend que le cédant a cédé sur autre dette, l’avis revient au cédant par son serment, hors sa revendication, sa représentation et son prêt ; si la parole désigne autre chose que la cession, l’avis revient au receveur ou au maître de l’argent par serment que c’est une représentation ou un prêt."
+   },
+   {
+    "cible": "cela reviendrait à peupler une obligation par une obligation",
+    "note": "La dette transférée doit être celle qui est au débiteur cédé : céder autre chose reviendrait à peupler une obligation par une obligation, ce qui entre dans la vente interdite de la dette contre la dette, ou de l’or contre l’or main contre main ; exception si la dette passée au cédé est comptant et reçue avant la séparation, comme la monnaie d’échange."
+   },
+   {
+    "cible": "il n’y a pas de recours sur lui contre le cédant, jamais",
+    "note": "Ibn ʿAbd al-Barr (ابن عبد البر) conclut dans l’al-Kāfī (الكافي), 2/797, que le droit devient sur le débiteur cédé sans recours contre le cédant, jamais, quand bien même il ferait faillite ou mourrait démuni, sauf tromperie par un homme démuni que le maître du droit ignorait ; le [N.d.T.] consigne un fragment tronqué de la première ligne de la citation."
+   }
+  ],
+  "points": [
+   "Le [N.d.T.] consigne deux variantes de lecture du matn (مَتْن), sur la dette qui s’impose obligatoire et sur le dire de l’avis, contre la teneur attendue par le contexte du šarḥ (الشَّرْح) ; le canon restait inaccessible aux tours W38-W39.",
+   "Cinq piliers sont posés : le cédant, le cédé, le débiteur cédé, la dette transférée, et une formulation qui indique le transfert et le passage, par un signe ou une écriture.",
+   "Al-Bājī (الباجي) juge dans l’al-Muntaqā (الْمُنْتَقَى), 5/66, que la cession n’est pas du genre de la dette contre la dette : le cédant se libère par la cession elle-même, elle est donc du genre du paiement au comptant.",
+   "L’évaluation propose une image chiffrée, cession d’une nourriture mesurée de trois mille dirhams sur un débiteur de mille dirhams prêtés comptant, et la préparation annonce le cautionnement (ḍamān ضمان) et ses genres."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "al-ḥiwāla",
+    "ar": "الحوالة",
+    "fr": "le transfert de la dette d’une obligation à une autre"
+   },
+   {
+    "translit": "al-barāʾa",
+    "ar": "براءة",
+    "fr": "la sécurité des défauts, la quittance"
+   },
+   {
+    "translit": "matn",
+    "ar": "مَتْن",
+    "fr": "le texte de Khalīl imprimé dans la leçon"
+   },
+   {
+    "translit": "ḍamān",
+    "ar": "ضمان",
+    "fr": "le cautionnement, objet de la leçon suivante"
+   },
+   {
+    "translit": "al-Bājī",
+    "ar": "الباجي",
+    "fr": "l’auteur du jugement cité sur la cession"
+   },
+   {
+    "translit": "al-Muntaqā",
+    "ar": "الْمُنْتَقَى",
+    "fr": "son commentaire du Muwāṭaʾ"
+   },
+   {
+    "translit": "al-Kāfī",
+    "ar": "الكافي",
+    "fr": "l’ouvrage d’ibn ʿAbd al-Barr cité en mise en valeur"
+   },
+   {
+    "translit": "az-Zarqānī",
+    "ar": "الزَّرْقَانِيّ",
+    "fr": "l’auteur de la marge expliquant l’égalité des dettes"
+   }
+  ]
+ },
+ "pdf-18": {
+  "resume": "Dix-septième leçon du quatrième quart : la garantie (ḍamān ضمان) dans le Mukhtaṣar (مختصر) de Khalīl (خَلِيل) avec ad-Dardīr (الدَّرْدِيرُ) et ad-Dasūqī (الدَّسُوقِيُّ). Occupation d’une obligation par un droit, permise par le Livre, la Sunna (سُنَّة) et le consensus ; cinq piliers selon ibn al-Ḥājib (الحاجب), trois types du bien, du visage et de la demande, les jugements du garanteur, du malade et du défunt, et de la dette garantie, comptant ou à terme.",
+  "notes": [
+   {
+    "cible": "que je représente les jugements de la garantie dans mes rapports",
+    "note": "Les objectifs portent sur la signification de la garantie (ḍamān ضمان), son jugement et ses types, la délimitation de ses jugements et de ses conditions, puis la représentation de ses jugements dans les rapports ; l’introduction décrit celui qui garantit pour un homme auprès du créancier jusqu’à un terme connu, la garantie étant parmi ce que Dieu a légiféré par miséricorde pour ses serviteurs."
+   },
+   {
+    "cible": "La garantie est l’occupation d’une autre obligation par un droit",
+    "note": "Le compilateur définit la garantie par l’occupation d’une autre obligation par un droit : le maître du droit occupe l’obligation du garanteur avec la première, l’obligation visée étant le genre pour embrasser l’unique et le multiple ; le commentaire en détaille trois types, et ibn ʿārafā (عارفا) définit la garantie comme l’écartement de la dette d’une obligation par son semblable dans une autre."
+   },
+   {
+    "cible": "aux héritiers de repousser ce qui dépasse le tiers",
+    "note": "La garantie du malade au-delà du tiers de son bien est valable mais pas obligatoire : aux héritiers de repousser ce qui dépasse le tiers, et leur approbation les engage tous. Quant au défunt solvable, la validité ne fait l’objet d’aucune divergence et le garanteur reprend de son patrimoine ce qu’il a payé ; de même pour le vivant, solvable ou insolvable, avec retour sur lui."
+   },
+   {
+    "cible": "ils ont divergé sur la prise en charge pour le défunt quand il était insolvable",
+    "note": "Ibn Rušd (رشد) écrit dans al-Muqaddimāt al-mumahhidāt (المقدمات), 2/873, que la prise en charge est permise pour le vivant et le défunt, avec retour de ce qu’il a payé sur le vivant et pas de restitution pour le défunt ; les gens du savoir ont divergé sur la prise en charge pour le défunt insolvable : la majorité la permet, seuls Abū Ḥanīfa (حنيفة) et ath-Thawrī (الثوري) l’ont interdite."
+   }
+  ],
+  "points": [
+   "Le [N.d.T.] signale trois ellipses du tirage ; le canon, shamela شمل 11355/240, confirmé par le šarḥ (الشَّرْح) al-kabīr (الشرح الكبير), restitue le makātib (المكاتب) et l’esclave affranchi ; le tirage porte « pour le défunt insolvable ».",
+   "Cinq piliers selon ibn al-Ḥājib (الحاجب) : celui pour qui on garantit, celui pour qui est la garantie, le garanteur, ce qui est garanté, une formulation comme « je me suis chargé ».",
+   "Trois types : la garantie du bien, celle du visage, la personne du débiteur, et celle de la demande, la recherche du débiteur absent ; la glose ājil (أجل), « qui passe et revient », est dégradée dans le tirage.",
+   "La preuve est donnée par Yūsuf (يُوسُفُ) : « un chargement d’un bât d’âne, et j’en suis réponse », par le hadīth (حَدِيث) d’Abū Umāma (الإمام) dans le Sunan (سنن) d’Abī Dāwūd (دَاوُدُ), et par le consensus."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ḍamān",
+    "ar": "ضمان",
+    "fr": "la garantie, occupation d’une obligation par un droit"
+   },
+   {
+    "translit": "at-tabarruʿ",
+    "ar": "التبرع",
+    "fr": "l’acte volontaire du responsable"
+   },
+   {
+    "translit": "ghuraymi-hu",
+    "ar": "غريمه",
+    "fr": "son créancier, celui qu’on met à l’aise dans le terme"
+   },
+   {
+    "translit": "ājil",
+    "ar": "أجل",
+    "fr": "la dette à terme qui passe et revient"
+   },
+   {
+    "translit": "jʿala",
+    "ar": "جعل",
+    "fr": "la rémunération fixée pour une œuvre"
+   },
+   {
+    "translit": "al-Ḥājib",
+    "ar": "الحاجب",
+    "fr": "l’auteur du décompte des cinq piliers"
+   },
+   {
+    "translit": "al-Miṣbāḥ",
+    "ar": "المصباح",
+    "fr": "le dictionnaire d’al-Fayyūmī cité pour la langue"
+   },
+   {
+    "translit": "Sunna",
+    "ar": "سُنَّة",
+    "fr": "la tradition prophétique, source de la preuve avec le Livre"
+   }
+  ]
+ },
+ "pdf-19": {
+  "resume": "Dix-huitième leçon du quatrième quart : la garantie de l’absent (ḍamān ضمان) du Mukhtaṣar (مختصر) de Khalīl (خَلِيل) avec ad-Dardīr (الدَّرْدِيرُ). Le défendeur absent qui nie à son retour ne charge plus le garanteur ; celui-ci retourne de ce qu’il a payé, quand bien même évalué, si la dénégation est établie ; il n’est pas réclamé si le débiteur est présent solvable, et le conflit se tranche en faveur du garanteur dans sa plénitude.",
+  "notes": [
+   {
+    "cible": "que je saisisse ce par quoi le garanteur retourne quand il paye",
+    "note": "Les objectifs demandent de connaître les jugements de la garantie de l’absent, de saisir ce par quoi le garanteur retourne quand il paye, et de représenter la position de la garantie et sa responsabilité dans les rapports ; l’introduction rappelle que les juristes ont prêté attention aux situations de la garantie (ḍamān ضمان), prises des récits ou des dires de l’école."
+   },
+   {
+    "cible": "et son accord est permis avec lui comme il est permis avec le créancier",
+    "note": "Le garanteur qui a payé retourne sur le débiteur garanti par l’équivalent de ce qu’il a payé, comme le prêteur : par identité, comme un bien ou une nourriture, ou par estimation ; son accord avec le créancier est permis, quand bien même le paiement se ferait par estimation divergente de l’espèce du droit, et il retourne par le moindre des deux, le droit ou la valeur de ce avec quoi il a accordé."
+   },
+   {
+    "cible": "rien n’oblige le garanteur ; car la garantie s’est annulée",
+    "note": "Si l’on a garanté pour un absent qui nie à son retour, la garantie s’annule : quand l’origine s’annule, la ramification s’annule, comme c’est établi chez les juristes ; de même la promesse de l’amener demain n’oblige que si le droit s’établit par une preuve, et l’aveu fait diverger en deux exégèses, par soupçon de connivence avec le réclamant pour obliger le garanteur."
+   },
+   {
+    "cible": "établis la preuve de ton droit, sinon tu n’as rien",
+    "note": "Al-Māwardī (الماوردي) rapporte la question du caution du visage et du garanteur du bien : au demandeur qui ne prouve pas son droit on dit d’établir la preuve, sinon tu n’as rien, et il ne lui est pas permis de prendre du caution quoi que ce soit ; le [N.d.T.] consigne une référence dégradée dans le tirage, rendue d’après la couche."
+   }
+  ],
+  "points": [
+   "Le [N.d.T.] annonce la récupération du canon web de la clause via l’édition du Mukhtaṣar (مختصر) d’al-Mawwāq (المواق), forme B Unicode normalisée ; la lettre du tirage correspond canon lettre à lettre sur cinq segments cités.",
+   "Trois termes sont glosés : al-maqawwam (مقوَّم), ce qui a une valeur, payé par estimation ; al-aṣl (الأصل), ici le débiteur ; malāʾa-tu-hu (ملاءته), sa capacité de paiement.",
+   "Le droit échéancé est anticipé par la mort du garanteur : son héritier retourne après l’échéance, ou le créancier s’il le laisse ; le passage du détail est dégradé dans le tirage et consigné par le [N.d.T.].",
+   "Le conflit sur la richesse du débiteur se tranche par le dire en faveur du garanteur dans sa plénitude : le maître du droit appuie sa revendication, sauf preuve établie de l’indigence ou renouvellement de la richesse du débiteur."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "al-maqawwam",
+    "ar": "مقوَّم",
+    "fr": "ce qui a une valeur, payé par estimation"
+   },
+   {
+    "translit": "al-aṣl",
+    "ar": "الأصل",
+    "fr": "ici le débiteur, origine de la garantie"
+   },
+   {
+    "translit": "malāʾa-tu-hu",
+    "ar": "ملاءته",
+    "fr": "sa capacité de paiement"
+   },
+   {
+    "translit": "ad-Dardīr",
+    "ar": "الدَّرْدِيرُ",
+    "fr": "le commentateur cité sur la libération de l’origine"
+   },
+   {
+    "translit": "al-Māwardī",
+    "ar": "الماوردي",
+    "fr": "l’auteur de la mise en valeur"
+   },
+   {
+    "translit": "al-Mawwāq",
+    "ar": "المواق",
+    "fr": "l’éditeur du canon du Mukhtaṣar"
+   },
+   {
+    "translit": "Sharʿa",
+    "ar": "الشرع",
+    "fr": "la Loi révélée, garde des biens"
+   },
+   {
+    "translit": "ḍamān",
+    "ar": "ضمان",
+    "fr": "la garantie portée pour le défendeur absent"
+   }
+  ]
+ },
+ "pdf-20": {
+  "resume": "Dix-neuvième leçon du quatrième quart : le conditionnement dans la garantie (ḍamān ضمان), suite du Mukhtaṣar (مختصر) de Khalīl (خَلِيل). Le maître du droit (al-mustaḥiqq المستحق) conditionne de prendre du débiteur ou du porteur ; le retard oblige selon trois visages ; puis les invalidants : corruption de ce qui est porté et rémunération du garanteur, sauf achat, vente d’une chose déterminée ou prêt mutuel, selon Ibn ʿAbd as-Salām (ابن عبد السلام).",
+  "notes": [
+   {
+    "cible": "que je connaisse ce qui profite des conditions dans la garantie et ce qui n’en profite pas",
+    "note": "Les objectifs demandent de connaître ce qui profite des conditions dans la garantie (ḍamān ضمان) et ce qui n’en profite pas, de connaître les invalidants, puis de représenter le conditionnement dans les rapports ; l’introduction met en garde contre l’homme qui entre dans les rapports en croyant obligatoires des choses habituelles qui ne l’obligent pas."
+   },
+   {
+    "cible": "qu’il ne l’envoie pas avec, et il est obligé du retard de son maître",
+    "note": "Le compilateur traite le retard : le garanteur est obligé du retard de son maître, insolvable ou solvable, s’il s’est tu ou n’a pas su ; s’il a nié le retard, il jure qu’il ne l’a pas retardé de façon décisive, et le retard du porteur retarde le créancier, sauf serment du maître du droit qu’il n’a pas visé ce retard."
+   },
+   {
+    "cible": "si le porteur rend la rémunération à l’étranger avant que le maître du droit la sache",
+    "note": "Le portage se corrompt par la rémunération du garanteur : s’il paye, il retournerait par ce qu’il a payé avec l’augmentation de la rémunération, ce qui n’est pas permis ; la garantie est une des trois choses qui ne se [font] que pour Dieu, avec le prêt et la fonction [judiciaire]. Si le porteur rend la rémunération à l’étranger avant que le maître du droit la sache, elle ne se corrompt pas selon Ibn al-Qāsim (الْقَاسِم) et d’autres."
+   },
+   {
+    "cible": "la garantie s’annule par la rémunération du garanteur",
+    "note": "La règle condense la leçon : le conditionnement du maître du droit de prendre son droit du débiteur ou du porteur conduit ; celui du garanteur conduit sauf si ce qui est porté est corrompu ; la garantie s’annule par la rémunération du garanteur, excepté dans l’achat ou la vente d’une chose déterminée entre eux deux, ou leur prêt mutuel, sur l’apparent."
+   }
+  ],
+  "points": [
+   "Le [N.d.T.] présente le matn (مَتْن) comme la suite directe de la clause de la leçon 19, canon lettre à lettre ; le tirage porte « excepté s’il faute » dans une lecture, rendu « excepté s’il jure ».",
+   "Deux gloses sont posées : al-mustaḥiqq (المستحق), le maître du droit ; qarḍu-hu-mā (قرضهما), le prêt, ce que tu donnes à un autre de bien pour qu’il règle ; une glose imprimée supplémentaire est dégradée et consignée telle quelle.",
+   "Les exceptions à l’annulation : l’achat ou la vente d’une chose déterminée entre eux deux, et leur prêt mutuel en argent ou en marchandise, permis sur l’apparent selon Ibn ʿAbd as-Salām (ابن عبد السلام).",
+   "L’évaluation n’arme que deux items complets : le troisième est dégradé dans le tirage et consigné par comparaison avec l’introduction et la mise en valeur, qui portent sur les invalidants de la garantie."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "al-mustaḥiqq",
+    "ar": "المستحق",
+    "fr": "le maître du droit"
+   },
+   {
+    "translit": "qarḍu-hu-mā",
+    "ar": "قرضهما",
+    "fr": "leur prêt mutuel"
+   },
+   {
+    "translit": "jʿala",
+    "ar": "جعل",
+    "fr": "la rémunération qui corrompt le portage"
+   },
+   {
+    "translit": "Sharʿa",
+    "ar": "الشرع",
+    "fr": "la Loi révélée, préservation des droits"
+   },
+   {
+    "translit": "ad-Dasūqī",
+    "ar": "الدَّسُوقِيُّ",
+    "fr": "l’auteur de la glose de la mise en valeur"
+   },
+   {
+    "translit": "ar-Rāfiʿī",
+    "ar": "الرافعي",
+    "fr": "le juriste cité sur le paiement par procuration"
+   },
+   {
+    "translit": "al-Qāsim",
+    "ar": "الْقَاسِم",
+    "fr": "l’imam cité sur le rendu de la rémunération"
+   },
+   {
+    "translit": "al-Mukhtaṣar",
+    "ar": "المختصر",
+    "fr": "le matn de Khalīl suivi d’une leçon à l’autre"
+   }
+  ]
+ }
+}

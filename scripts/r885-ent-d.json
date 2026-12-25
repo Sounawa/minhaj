@@ -1,0 +1,298 @@
+{
+ "pdf-12": {
+  "resume": "Leçon douze du livre de fiqh (فِقْه) de troisième année collégiale, sur la Risāla (الرسالة) de l’imam Ibn Abī Zayd al-Qayrawānī (الْقَيْرَوَانِيّ), commentée par Abū al-Ḥasan al-ʿAdawī (العَدَوِيّ) dans sa Kifāyat al-ṭālib al-rabbānī (كفاية الطالب الرباني). Elle achève le don à quelques-uns des enfants et l’aumône de tout le bien, puis traite du ḥabs (حَبْس) : définition, jugement recommandé, quatre piliers, condition de possession, retour des parts et vente de la fondation dégradée.",
+  "notes": [
+   {
+    "cible": "que je connaisse les jugements de la fondation pieuse (waqf وَقْف)",
+    "note": "Les objectifs annoncent le double programme : connaître le jugement du don à quelques-uns des enfants et de l’aumône de tout le bien, puis les jugements de la fondation pieuse, dite aussi waqf (وَقْف) : définition dans la langue et l’usage, jugement, piliers, condition, retour des parts, vente. La prise de possession dans les libéralités y figure comme condition commune, et la leçon vise enfin les finalités de la Loi dans ces jugements."
+   },
+   {
+    "cible": "Il est détesté que l’on fasse don à quelques-uns de ses enfants de tout son bien",
+    "note": "La détestation est celle de la désapprobation, d’après le hadith (حَدِيث) de an-Nuʿmān (النعمان) ibn Bashīr (بَشِير) : le Prophète demande : « As-tu fait don à chacun de tes enfants de pareil à cela ? » puis ordonne : « Alors rends-le ». La cause est la révolte, l’animosité et la privation des restants. Mais le don d’une part peu considérable est licite, comme l’a fait le véridique, et l’ont dit ʿUmar (عمر) et ʿUthmān (عثمان)."
+   },
+   {
+    "cible": "c’est une maladie qui ressemble à la folie, qui atteint le cheval",
+    "note": "L’explication des termes décrit la maladie du chien du cheval, proche de la folie. La doctrine l’applique à la vente de la fondation : se vend le cheval constitué en ḥabs (حَبْس) dont l’usage s’est arrêté, comme la femelle âgée constituée pour sa lactation ou son travail ; son prix est mis en un équivalent ou employé à sa place, et l’échange du quart dégradé contre un quart sain reste divergent, Abū al-Ḥasan (الحسن) tenant la règle de l’absence d’échange."
+   },
+   {
+    "cible": "le canon shamela (شمل) 11373/141 porte",
+    "note": "La [N.d.T.] consigne les variantes de l’imprimé : sāʿiʿ (ساع), lecture letter ×2 concordante, contre sāʾigh (ساغ) au canon shamela 11373/141, variante d’édition ; le glossaire imprimé explique sāʿiʿ (ساع) par l’autorisation, le verbe se redoublant. Elle confirme aussi « on ne le déteste pas pour elle et on ne l’habite pas » conforme au canon contre la lecture corrompue yaskutuha, et al-ghalla (الغلة) contre la lecture al-ʿilā (على)."
+   }
+  ],
+  "points": [
+   "Le deuxième axe énumère les quatre piliers de la fondation : constituateur capable de disposer, formule, bien en pleine propriété ou usufruit sans droit d’autrui, bénéficiaire ayant besoin de l’usage.",
+   "Le jugement du ḥabs (حَبْس) est la recommandation ; l’origine de sa permission est l’acte du Prophète et de ʿUmar ibn al-Khaṭṭāb (الخطاب), ʿUthmān (عثمان), ʿAlī (عَلِيّ), Ṭalḥa (طلحة) et az-Zubayr (الزبير).",
+   "La condition est la possession avant la mort pour un bénéficiaire déterminé ; la fondation au profit d’un bénéficiaire non déterminé, comme la mosquée, est valide dès que l’on laisse les gens entre elle et la prière.",
+   "La mise en valeur cite Ibn Rushd (رشد), Bidāyat al-mujtahid (بداية المجتهد) 4/711 : le père et la mère gardent le droit de reprendre leur don tant qu’aucun droit d’autrui ne s’y est attaché."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ḥabs",
+    "ar": "حَبْس",
+    "fr": "l’immobilisation, la fondation pieuse"
+   },
+   {
+    "translit": "thawāb",
+    "ar": "ثواب",
+    "fr": "la récompense ; le don avec contrepartie"
+   },
+   {
+    "translit": "waqf",
+    "ar": "وَقْف",
+    "fr": "la fondation pieuse, bien immobilisé"
+   },
+   {
+    "translit": "iflās",
+    "ar": "إفلاس",
+    "fr": "l’insolvabilité, l’état du mufllis"
+   },
+   {
+    "translit": "ḥabīs",
+    "ar": "حبي",
+    "fr": "ce qui est constitué en fondation"
+   },
+   {
+    "translit": "sāʿiʿ",
+    "ar": "ساع",
+    "fr": "licite au sens de l’autorisation"
+   },
+   {
+    "translit": "sāʾigh",
+    "ar": "ساغ",
+    "fr": "variante d’édition du même terme"
+   },
+   {
+    "translit": "al-ghalla",
+    "ar": "الغلة",
+    "fr": "le revenu, le produit du bien"
+   },
+   {
+    "translit": "barīd",
+    "ar": "الْبَرِيد",
+    "fr": "le courrier, modèle du schéma ḥabīs et ḥubūs"
+   }
+  ]
+ },
+ "pdf-13": {
+  "resume": "Leçon treize du livre de fiqh (فِقْه) de troisième année collégiale, sur la Risāla (الرسالة) de l’imam Ibn Abī Zayd al-Qayrawānī (الْقَيْرَوَانِيّ), commentée par Abū al-Ḥasan al-ʿAdawī (العَدَوِيّ) dans sa Kifāyat al-ṭālib ar-rabbānī (كفاية الطالب الرباني). Trois contrats de sûreté et de confiance : le gage rahn (رَهْن) donné en garantie d’une dette, le prêt à usage ʿāriya (عَارِيَةً) restitué, et le dépôt wadīʿa (الوديعة) confié à la garde : définitions, jugements, piliers et responsabilité.",
+  "notes": [
+   {
+    "cible": "que je distingue les piliers, les conditions, les jugements et les preuves de ces contrats",
+    "note": "Les objectifs couvrent trois contrats de sûreté et de confiance : le gage rahn (رَهْن), bien saisi en garantie d’une dette selon Ibn ʿArafa (عرفة) ; le prêt à usage, concession des usufruits sans contrepartie selon Ibn al-Ḥājib (الحاجب) ; le dépôt, confiance conférée pour la garde du bien. La leçon en expose les définitions dans la langue et l’usage, les jugements, les piliers et les conditions, la responsabilité, le droit au revenu du gage et les figures de la disposition du dépositaire."
+   },
+   {
+    "cible": "Le gage est permis, et il ne se réalise que par la prise de possession",
+    "note": "La licéité s’appuie sur le verset des gages en voyage [la Vache, 282] et sur le hadith de ʿĀʾisha (عَائِشَ) : le Prophète a acheté à un juif de la nourriture à terme et lui a donné en gage une cotte de mailles de fer [Ṣaḥīḥ (صحيح) al-Bukhārī (الْبُخَارِيّ)]. Le témoignage ne profite à la possession que par constatation visuelle ; et si la chose revient au constituant par prêt à usage ou par don, le gage est annulé, ainsi l’a dit Mālik (مَالِك)."
+   },
+   {
+    "cible": "ce dont on peut dissimuler l’existence et voiler l’aspect",
+    "note": "L’explication des termes définit le cachable et l’incachable. La responsabilité du gage n’incombe au créditeur gagiste qu’à trois conditions : chose cachable, comme un joyau, des vêtements ou un navire en navigation ; présence entre ses mains, non entre celles d’un homme de confiance ; absence d’attestation de témoins constatant la perte sans fait ni négligence de sa part. Ce qui périt entre les mains d’un homme de confiance est à la charge du constituant du gage."
+   },
+   {
+    "cible": "il omet la clause que porte le canon de la Risāla (shamela شمل 11373/142)",
+    "note": "La [N.d.T.] signale une omission rendue par […] : l’imprimé suspend après « de même le revenu des maisons » la clause du canon sur l’enfant conçu par l’esclave donnée en gage, gage avec elle s’il naît après, le bien de l’esclave ne devenant pas gage sauf condition. Elle consigne aussi « dinars ou dirhams » imprimés là où le canon porte « dinars » seuls, variante d’édition consignée."
+   }
+  ],
+  "points": [
+   "Le gage est défini par Ibn ʿArafa (عرفة) comme un bien saisi en garantie d’une dette, et par Khalīl (خَلِيل) dans le Mukhtaṣar (مختصر) p. 166, qui y ajoute l’incertitude gharar (غرر) même avec garantie stipulée.",
+   "Le fruit des palmiers donnés en gage et le revenu des maisons reviennent au constituant selon l’avis prévalent, sauf stipulation du créditeur gagiste, les fruits entrant alors dans le gage en quelque état qu’ils soient.",
+   "La [N.d.T.] consigne deux variantes : l’omission par […] d’une clause du canon sur l’esclave donnée en gage (shamela شمل 11373/142), et « dinars ou dirhams » imprimés contre « dinars » seuls au canon 11373/143.",
+   "La mise en valeur cite Ibn ʿAskar (عسكر), Irshād as-sālik (السالك) pp. 97-98 : la responsabilité du prêt à usage est comme celle du gage, et le dépositaire est cru sur la restitution et sur la perte."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "rahn",
+    "ar": "رَهْن",
+    "fr": "le gage, bien saisi en garantie d’une dette"
+   },
+   {
+    "translit": "ʿāriya",
+    "ar": "عَارِيَةً",
+    "fr": "le prêt à usage, concession d’usufruit gratuit"
+   },
+   {
+    "translit": "wadīʿa",
+    "ar": "الوديعة",
+    "fr": "le dépôt confié à la garde"
+   },
+   {
+    "translit": "iʿāra",
+    "ar": "إعارة",
+    "fr": "l’infinitif du prêt à usage"
+   },
+   {
+    "translit": "qirāḍ",
+    "ar": "الْقِرَاضِ",
+    "fr": "la commandite"
+   },
+   {
+    "translit": "amāna",
+    "ar": "الأمانة",
+    "fr": "la confiance, le dépôt au sens nominal"
+   },
+   {
+    "translit": "wadaʾ",
+    "ar": "الود",
+    "fr": "le délaissement, racine du dépôt"
+   },
+   {
+    "translit": "munḥa",
+    "ar": "منح",
+    "fr": "la brebis prêtée pour qu’on en traie le lait"
+   },
+   {
+    "translit": "ḍamān",
+    "ar": "ضمان",
+    "fr": "la responsabilité, la garantie de la perte"
+   }
+  ]
+ },
+ "pdf-14": {
+  "resume": "Leçon quatorze du livre de fiqh (فِقْه) de troisième année collégiale, sur la Risāla (الرسالة) de l’imam Ibn Abī Zayd al-Qayrawānī (الْقَيْرَوَانِيّ), avec la Kifāyat al-ṭālib ar-rabbānī et la ḥāshiya (حاشية) d’al-ʿAdawī (العَدَوِيّ). Elle traite de la trouvaille luqaṭa (اللُّقْطَةِ) : déclaration durant un an, lieu, statut après l’année, perte, réclamant décrivant sac et lien ; puis de l’usurpation ghaṣb (الْغَصْبِ) : interdiction, responsabilité, absence de revenu.",
+  "notes": [
+   {
+    "cible": "que je saisisse les règles de la responsabilité et du revenu dans l’usurpation",
+    "note": "Les objectifs visent la notion de trouvaille et d’usurpation, le permis et le défendu du ramassage, puis les règles de la responsabilité et du revenu. L’usurpateur répond de ce qu’il a usurpé, il n’a point de revenu et restitue ce qu’il a consommé de revenu ou ce dont il a joui ; le profit de l’argent usurpé ne lui est licite qu’après restitution du capital, et s’il en fait aumône, cela est plus aimé de certains compagnons de Mālik (مَالِك)."
+   },
+   {
+    "cible": "qu’il la déclare durant un an, en un lieu où il espère qu’on la déclare",
+    "note": "La déclaration est une obligation sur-le-champ, en raison de l’ordre du Prophète rapporté par Zayd (زيد) ibn Khālid (خالد) al-Juhanī (الجهني) : « Note son sac et son lien, puis déclare-la durant un an ». Elle se fait au lieu du ramassage, sans mentionner l’espèce : « qui a perdu quelque chose ? ». Propre au bien considérable, elle ne s’applique pas au dérisoire qui vaut moins du dirham légal ; l’intermédiaire se déclare des jours durant."
+   },
+   {
+    "cible": "le récipient dans lequel on tient l’argent des dépenses",
+    "note": "L’explication des termes décrit le sac ʿifāṣ (عِفَاص), avec kasra sur le ʿayn (عين), et le lien wikāʾ (وِكاء), fil dont on serre le récipient. Le réclamant qui décrit l’un des deux suffit, car il peut avoir oublié l’autre, et la connaissance du nombre des dirhams n’est pas exigée, ainsi que l’ont tenu pour valable Aṣbagh (أصبغ), Ibn al-Qāsim (الْقَاسِم) et Ashhab (أشهب). Le revenu de la trouvaille, durant la déclaration, revient au trouveur."
+   },
+   {
+    "cible": "Déclare-la aux portes des mosquées, et mentionne-la à quiconque arrive de Syrie, durant un an",
+    "note": "La mise en valeur rapporte du Muwaṭṭaʾ (الْمُوَطَّأ) le récit de Muʿāwiya (مُعَاوِيَة) ibn ʿAbd Allāh ibn Badr al-Juhanī (الجهني) : son père fit halte sur la route de Syrie, trouva une bourse de quatre-vingts dinars et en fit mention à ʿUmar (عمر) ibn al-Khaṭṭāb (الخطاب). L’évaluation demande si cette bourse est une trouvaille ou une égarée ḍālla (الضَّالَّةِ), et fait comparer le récit aux règles du texte du cours."
+   }
+  ],
+  "points": [
+   "La déclaration est graduée : un an pour le bien considérable, rien pour le dérisoire qui vaut moins du dirham légal, des jours pour l’intermédiaire, et adjugation exclusive pour ce qui se gâte, comme les fruits.",
+   "L’évaluation fait expliquer le principe « le revenu va avec la responsabilité », al-kharāj (الْخَرَاجُ) bi-ḍ-ḍamān (بِالضَّمَانِ) : à celui sur qui pèse la responsabilité revient le revenu, le profit allant de pair avec la charge.",
+   "La [N.d.T.] rend par […] l’omission de la clause du canon 11373/144 sur la peine légale encourue et l’enfant esclave au maître de l’esclave, et restitue le numéro du second verset, imprimé 187 contre 188 standard.",
+   "La définition de l’usurpation par Ibn ʿArafa (عرفة) exclut la prise par traîtrise et par brigandage : la prise du corps du bien, non du seul usufruit, injustement et par contrainte, sans crainte de combat."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "luqaṭa",
+    "ar": "اللُّقْطَةِ",
+    "fr": "la trouvaille, bien ramassé hors de toute garde"
+   },
+   {
+    "translit": "ghaṣb",
+    "ar": "الْغَصْبِ",
+    "fr": "l’usurpation par contrainte"
+   },
+   {
+    "translit": "maghṣūb",
+    "ar": "المغصوب",
+    "fr": "la chose usurpée"
+   },
+   {
+    "translit": "ḍālla",
+    "ar": "الضَّالَّةِ",
+    "fr": "l’animal égaré, perdu"
+   },
+   {
+    "translit": "ḍamān",
+    "ar": "ضمان",
+    "fr": "la responsabilité, la garantie"
+   },
+   {
+    "translit": "al-kharāj",
+    "ar": "الْخَرَاجُ",
+    "fr": "le revenu, le fruit périodique du bien"
+   },
+   {
+    "translit": "bi-ḍ-ḍamān",
+    "ar": "الْخَرَاجُ بِالضَّمَانِ",
+    "fr": "avec la responsabilité, seconde moitié du principe"
+   },
+   {
+    "translit": "ḥāshiya",
+    "ar": "حاشية",
+    "fr": "les gloses marginales du commentaire"
+   },
+   {
+    "translit": "ḥudūd",
+    "ar": "حدود",
+    "fr": "les définitions juridiques d’Ibn ʿArafa"
+   }
+  ]
+ },
+ "pdf-15": {
+  "resume": "Leçon quinze du livre de fiqh (فِقْه) de troisième année secondaire traditionnelle, sur le Mukhtaṣar (مختصر) de l’imam Khalīl (خَلِيل), commenté par al-Dardīr (الدردير) et al-Dasūqī (الدسوقي). Elle traite de la paix ṣulḥ (الصلح) sur le sang pour meurtre ou blessure prémédités ou par erreur : paix du groupe, retour du versé après hémorragie, paix avec le malade, avec l’un de deux avengeurs, avec le mutateur par erreur.",
+  "notes": [
+   {
+    "cible": "que je délimite les jugements de la paix avec le malade lorsqu’il est établi contre quelqu’un une blessure préméditée",
+    "note": "Les objectifs annoncent la paix sur le sang pour la préméditation et l’erreur, puis les cas particuliers : la paix avec le malade blessé préméditamment, avec l’un de deux avengeurs, avec le mutateur par erreur. Le texte est celui du Mukhtaṣar (مختصر) de Khalīl (خَلِيل), imprimé comme quatorzième leçon du quatrième quart, commenté par al-Dardīr (الدردير) et al-Dasūqī (الدسوقي)."
+   },
+   {
+    "cible": "la mise à mort par les serments des parents du sang équivaut à la prise de la compensation pour l’erreur",
+    "note": "Le texte traite d’abord du groupe : si un groupe tue ou mute un membre, la paix avec chacun est valable et le pardon permis. Si l’on a fait la paix avec un mutilé puis il saigne et meurt, ce qui a été versé retourne à l’avengeur du défunt ; sinon la mise à mort par les serments des parents du sang équivaut à la prise de la compensation pour l’erreur, en égard à la latence de la mort après la blessure."
+   },
+   {
+    "cible": "c’est-à-dire cinquante serments que prêtent successivement les avengeurs de la victime",
+    "note": "Le commentaire des termes définit la qasāma (قسامة), avec la qāf (قَاف) ouverte : cinquante serments que prêtent successivement les avengeurs de la victime, définition que la [N.d.T.] déclare conforme au canon de la Risāla (الرسالة). L’arsh (الشح) y est défini comme l’argent dû pour la destruction de ce qui est moindre qu’une vie ; la paix avec le malade est permise d’emblée et devient obligatoire une fois conclue : deux interprétations."
+   },
+   {
+    "cible": "peut réclamer la différence s’il s’est trompé dans l’estimation, mais il ne peut réclamer ce qui a péri",
+    "note": "La règle finale délimite la paix avec le mutateur par erreur : celui qui a versé une somme estimée peut réclamer la différence s’il s’est trompé dans l’estimation, mais il ne peut réclamer ce qui a péri ; c’est la « question du mutilateur », qui revient sur son erreur d’estimation, non sur la perte. L’analyse y associe le prêt à titre de juʿl (جعل) et le partage avec la tribu qui ne supporte pas l’aveu."
+   }
+  ],
+  "points": [
+   "Le texte de Khalīl (خَلِيل) embrasse la paix du groupe, le retour du versé après hémorragie, la qasāma (قسامة) équivalente à la compensation pour l’erreur, puis la paix du malade, de l’un de deux avengeurs et du mutateur par erreur.",
+   "Les [N.d.T.] consignent des variantes de lecture : ijzāʾan (الأجزاء) contre ijtizāʾan (اجْتَزَأَ), fa-hamātu lahu radduhu contre fa-māta (فَمَاتَ) fa-li-waliyyi l-mayyiti radduhu, et le canon web inaccessible derrière CAPTCHA.",
+   "La règle finale se nomme « la question du mutilateur » : réclamer la différence pour l’erreur d’estimation, jamais ce qui a péri, le versé retrouvé étant rendu en nature, en semblable ou en valeur.",
+   "La mise en valeur cite Mālik (مَالِك) et Ibn al-Qāsim (الْقَاسِم) d’après at-Tāj (تاج) wa-l-iklīl (وَالإِكْلِيل) d’al-Mawwāq (المواق) 7/13-17 : la tribu ne supporte pas l’aveu, ou le supporte : deux interprétations."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ṣulḥ",
+    "ar": "الصلح",
+    "fr": "la paix conventionnelle sur le sang ou les biens"
+   },
+   {
+    "translit": "qasāma",
+    "ar": "قسامة",
+    "fr": "les cinquante serments des avengeurs"
+   },
+   {
+    "translit": "ar-shuh",
+    "ar": "الشح",
+    "fr": "l’arsh, argent dû pour destruction moindre qu’une vie"
+   },
+   {
+    "translit": "mukhtaṣar",
+    "ar": "مختصر",
+    "fr": "l’épitomé de fiqh de l’imam Khalīl"
+   },
+   {
+    "translit": "juʿl",
+    "ar": "جعل",
+    "fr": "le salaire promis contre un fait déterminé"
+   },
+   {
+    "translit": "ad-dimāʾ",
+    "ar": "الدماء",
+    "fr": "les sangs, les atteintes portées à la vie"
+   },
+   {
+    "translit": "taʾwīlān",
+    "ar": "تَأْوِيلَانِ",
+    "fr": "deux interprétations du texte"
+   },
+   {
+    "translit": "khamsīna",
+    "ar": "خمسين",
+    "fr": "cinquante, nombre des serments de la qasāma"
+   },
+   {
+    "translit": "aḥkām",
+    "ar": "أحكام",
+    "fr": "les jugements, les règles juridiques"
+   }
+  ]
+ }
+}

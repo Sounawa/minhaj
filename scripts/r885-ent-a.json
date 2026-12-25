@@ -1,0 +1,298 @@
+{
+ "13876": {
+  "resume": "Présentation du manuel de fiqh (فِقْه) de troisième année collégiale traditionnelle, consacré aux transactions financières : le matn (مَتْن) de la Risāla (الرسالة) d’Ibn Abī Zayd al-Qayrawānī (الْقَيْرَوَانِيّ) comme source, la Kifāyat (كِفَايَة) al-ṭālib (الطَّالِب) al-rabbānī (الرَّبَّانِي) comme commentaire, la ḥāshiya (حاشية) d’al-ʿAdawī (العَدَوِيّ) comme consolidation. La direction de l’enseignement traditionnel expose les finalités du livre et déroule la table des vingt-cinq leçons, des ventes et du ribā (الربا) aux successions (farāʾiḍ فَرَائِض).",
+  "notes": [
+   {
+    "cible": "la direction de l’enseignement traditionnel et de l’alphabétisation dans les mosquées",
+    "note": "La direction de l’enseignement traditionnel et de l’alphabétisation dans les mosquées, relevant du ministère des Habous et des Affaires islamiques, place le livre entre les mains des élèves pour élever leurs acquis cognitifs, procéduraux et affectifs, et pour qu’il soit un appui dans la construction de leur savoir juridique."
+   },
+   {
+    "cible": "s’imbibent du droit mālikite que la communauté marocaine a adopté comme école",
+    "note": "Le manuel veut que l’élève s’imprègne du droit mālikite (مَالِكِيّ) que la communauté marocaine a adopté comme école pour les règles des cultes, des transactions et du droit de la famille ; il vise aussi à faire mesurer les efforts méritoires et louables que nos jurisconsultes déployèrent à travers les âges pour déduire les règles."
+   },
+   {
+    "cible": "répondre aux nouveautés de l’époque et à ses questions sans cesse renouvelées",
+    "note": "La préface annonce un vêtement neuf qui s’appuie sur l’original et le préserve, pour former une génération nouvelle de jurisconsultes porteurs de l’héritage des docteurs, édificateurs d’un monument juridique grandiose ; celui-ci a besoin d’être préservé et exploité dans ses règles, sa méthode et ses déductions, afin de répondre aux nouveautés de l’époque."
+   },
+   {
+    "cible": "la culture de l’apprentissage autonome, par le recours à d’autres livres de droit",
+    "note": "Le livre veut ancrer la culture de l’apprentissage autonome : l’élève recourt à d’autres livres de droit pour élargir ses connaissances ; la présentation précise ensuite la matière couverte, du ribā (الربا) et du prêt (qarḍ القرض) jusqu’aux jugements, aux témoignages et aux règles successorales (farāʾiḍ فَرَائِض)."
+   }
+  ],
+  "points": [
+   "La table des matières déroule vingt-cinq leçons, de la vente et du ribā (الربا) dans les aliments jusqu’aux successions (farāʾiḍ فَرَائِض) et aux nobles caractères, suivies de l’index des figures (aʿlām الأَعْلَام) et des sources.",
+   "La préface place le livre dans un vêtement neuf qui s’appuie sur l’original et le préserve, afin de répondre aux nouveautés de l’époque et à ses questions sans cesse renouvelées.",
+   "Trois catégories d’acquis sont visées : cognitifs, procéduraux et affectifs ; le livre promet des voies pédagogiques et des activités éducatives variées et porteuses de sens pour les élèves du troisième niveau collégial.",
+   "Le livre repose sur le matn (مَتْن) de la Risāla (الرسالة), le commentaire Kifāyat (كِفَايَة) al-ṭālib (الطَّالِب) al-rabbānī (الرَّبَّانِي) d’Abū l-Ḥasan (الحسن), consolidé par la ḥāshiya (حاشية) d’al-ʿAdawī (العَدَوِيّ)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "fiqh",
+    "ar": "فِقْه",
+    "fr": "le droit musulman"
+   },
+   {
+    "translit": "matn",
+    "ar": "مَتْن",
+    "fr": "le texte-mère commenté"
+   },
+   {
+    "translit": "Risāla",
+    "ar": "الرسالة",
+    "fr": "l’Épître d’Ibn Abī Zayd al-Qayrawānī"
+   },
+   {
+    "translit": "Kifāyat al-ṭālib al-rabbānī",
+    "ar": "كِفَايَة الطَّالِب الرَّبَّانِي",
+    "fr": "le commentaire d’Abū l-Ḥasan"
+   },
+   {
+    "translit": "ḥāshiya",
+    "ar": "حاشية",
+    "fr": "les gloses marginales du commentaire"
+   },
+   {
+    "translit": "al-ʿAdawī",
+    "ar": "العَدَوِيّ",
+    "fr": "l’auteur de la ḥāshiya"
+   },
+   {
+    "translit": "al-Qayrawānī",
+    "ar": "الْقَيْرَوَانِيّ",
+    "fr": "l’imam auteur de la Risāla"
+   },
+   {
+    "translit": "Abū l-Ḥasan",
+    "ar": "أَبُو الحسن",
+    "fr": "l’auteur de la Kifāya"
+   },
+   {
+    "translit": "Mālikī",
+    "ar": "المالكي",
+    "fr": "de l’école de l’imam Mālik"
+   }
+  ]
+ },
+ "pdf-1": {
+  "resume": "Première leçon du livre de fiqh (فِقْه) consacré aux transactions financières : la vente (bayʿ بيع) et le ribā (الربا) dans les denrées alimentaires, d’après le chapitre du ribā de la Risāla (الرسالة). Elle définit la vente, sa règle et ses piliers, puis expose les six sections du ribā (الربا) dans les denrées et ses deux causes, la provision et la conservation, selon la ḥāshiya (حاشية) d’al-ʿAdawī (العَدَوِيّ).",
+  "notes": [
+   {
+    "cible": "que je distingue les espèces du ribā et les finalités de la Loi en l’interdisant",
+    "note": "Trois objectifs ouvrent la leçon : connaître la notion de vente (bayʿ بيع) et de ribā (الربا) et leurs règles ; distinguer les espèces du ribā (الربا) et les finalités de la Loi en l’interdisant ; incorporer enfin ces règles dans ses propres transactions, pour une pratique conforme à la Loi."
+   },
+   {
+    "cible": "le ribā de l’époque de l’ignorance portait sur les dettes",
+    "note": "Ce passage désigne le ribā an-nasīʾa (نَسِيَ), ribā de l’ajournement qui porte sur les dettes : le créancier se faisait acquitter ou tirait du prêt un accroissement, yurbī (يربي) signifiant : autrement dit, il augmente. L’explication des termes oppose le ribā (الربا) des dettes au ribā al-faḍl (ربا الفضل) des ventes ; le ribā revêt deux figures : l’excédent et l’ajournement."
+   },
+   {
+    "cible": "quand ces espèces diffèrent, vendez comme vous voulez, à la main contre la main",
+    "note": "Le hadith de ʿUbāda (عبادة) b. aṣ-Ṣāmit (الصامت) rapporté par al-Muslim (المسلم فيه) fonde la cinquième section : quand les espèces diffèrent, la vente avec excédent se tolère, à la main contre la main ; il couvre le change de l’or contre l’argent et le reste des céréales, des fruits et des nourritures dont les classes diffèrent."
+   },
+   {
+    "cible": "l’interdiction du ribā repousse le préjudice immense qui engendre l’inimitié entre les hommes",
+    "note": "La légitimité de la vente accomplit la réalisation des intérêts des hommes et écarte le préjudice ; l’interdiction du ribā (الربا), elle, repousse le préjudice immense qui engendre l’inimitié entre les hommes, tue les sentiments de compassion et de miséricorde et paralyse les gains, le commerce et les industries dont les hommes ont besoin."
+   }
+  ],
+  "points": [
+   "L’imprimé vocalise l’ouverture wa-aḥalla (وحل), avec hamza initiale confirmée par la couche OCR, et imprime le verset d’ouverture sous le numéro 274, la recension canonique de Ḥafṣ (حفص) portant 275, écart consigné par les [N.d.T.].",
+   "La vente est l’échange mutuel ; Ibn ʿĀrif (عَارِفٍ) : « un contrat d’échange portant sur autre chose qu’un profit ou un plaisir voluptueux » ; Abū al-Ḥasan (الحسن), d’après al-Māzarī (المازري) : transfert de propriété contre une contrepartie licite.",
+   "Les piliers de la vente : deux contractants doués de distinction et d’imputabilité ; un objet pur, profitable, livrable, connu et de vente non interdite ; l’offre et l’acceptation, ou l’échange tacite où chacun remet le prix ou la marchandise.",
+   "Les deux causes du ribā al-faḍl (ربا الفضل) dans les denrées sont, selon le plus répandu chez les mālikites (الْمَالِكِيّ), la provision (al-iqtiyāt الاقتيات) et la conservation (al-iddikhār ادخار) [al-ʿAdawī (العَدَوِيّ), Ḥāshiya (حاشية) 2/143]."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "bayʿ",
+    "ar": "بيع",
+    "fr": "la vente"
+   },
+   {
+    "translit": "ribā",
+    "ar": "الربا",
+    "fr": "l’usure, l’accroissement illicite"
+   },
+   {
+    "translit": "ribā al-faḍl",
+    "ar": "ربا الفضل",
+    "fr": "le ribā d’excédent dans les ventes"
+   },
+   {
+    "translit": "an-nasīʾa",
+    "ar": "نَسِيَ",
+    "fr": "le ribā de l’ajournement, sur les dettes"
+   },
+   {
+    "translit": "yurbī",
+    "ar": "يربي",
+    "fr": "il augmente, tire un accroissement du prêt"
+   },
+   {
+    "translit": "ṣafqa",
+    "ar": "صفقة",
+    "fr": "la claque, l’un des noms de la vente"
+   },
+   {
+    "translit": "sunna",
+    "ar": "سُنَّة",
+    "fr": "la tradition prophétique"
+   },
+   {
+    "translit": "al-iqtiyāt",
+    "ar": "الاقتيات",
+    "fr": "la provision, cause du ribā dans les denrées"
+   },
+   {
+    "translit": "al-iddikhār",
+    "ar": "ادخار",
+    "fr": "la conservation des denrées"
+   }
+  ]
+ },
+ "pdf-2": {
+  "resume": "Seconde leçon du livre de fiqh (فِقْه) de troisième année : les classes des denrées et la vente de la denrée avant sa prise en main. Le texte énumère les classes uniques parmi les céréales, les fruits secs et les viandes, interdit la revente du mesuré, pesé ou décompté avant possession, excepté l’estimation globale (al-jazāf الجزاف), les remèdes et les fruits verts, puis traite des ventes corrompues : aléa, dissimulation trompeuse (at-tadlīs التَّدْلِيس) et adultération.",
+  "notes": [
+   {
+    "cible": "que je définisse ce qui compte pour classe unique parmi les denrées",
+    "note": "Les objectifs fixent le programme : définir ce qui compte pour classe unique parmi les denrées et ce qui n’en compte pas ; exposer la règle de la vente de la denrée avant sa prise en main et des ventes corrompues ; illustrer les finalités de la Loi en autorisant la vente et en interdisant le ribā (الربا)."
+   },
+   {
+    "cible": "Le blé, l’orge et l’orge mondé sont d’une classe unique pour ce qui y est licite ou interdit",
+    "note": "Le Compilateur unifie les céréales : le blé, l’orge et l’orge mondé (as-sult) forment une classe unique pour ce qui y est licite ou interdit. Le raisin sec est tout entier d’un type, la datte aussi ; le sésame a des types distincts dans les ventes, où diverge le dire de Mālik (مَالِك), mais un type unique pour la zakāt (زَكَاة)."
+   },
+   {
+    "cible": "quiconque a acheté une denrée ne la revende pas avant de l’avoir prise en possession",
+    "note": "Première situation : la denrée mesurée, pesée ou décomptée ne se revend pas avant la prise de possession, qu’elle soit ribā (الربا) ou non, en vertu du hadith de ʿAbdallāh (عَبْدَاللَّه) b. ʿUmar (عمر) rapporté par al-Bukhārī (الْبُخَارِيّ). Al-ʿAdawī (العَدَوِيّ) y voit la facilité d’accès à la nourriture pour que le fort et le faible y parviennent, et l’utilité du volume et de la mesure."
+   },
+   {
+    "cible": "la règle de la prise en main protège la circulation de la nourriture",
+    "note": "Les visées de la leçon : la distinction des classes des denrées évite de conclure des ventes corrompues croyant qu’elles sont saines, et de proclamer illicite ce qui est licite ; l’interdiction des ventes corrompues garantit que le consentement des deux parties repose sur une chose connue, mesurée et exempte de défauts cachés."
+   }
+  ],
+  "points": [
+   "Les [N.d.T.] confirment la vocalisation d’al-jazāf (الجزاف), l’estimation à l’œil, et celle de l’orge mondé, contre les formes défigurées de la couche OCR, et relèvent le double chapitre imprimé « des ventes et de ce qui leur ressemble ».",
+   "La vente avant prise en main : interdite pour le mesuré, pesé ou décompté ; tolérée pour le jazāf (الجزاف), les remèdes, les fruits verts non pressés, la denrée du prêt (al-qarḍ القرض), la mise en société et la renonciation.",
+   "Le Compilateur illustre l’aléa par la gazelle dont on ne sait si elle existe ni si elle est saine, la bourse contre la vache égarée, la bourse contre la monture perdue, ou le terme lié au retour ignoré d’un voyageur.",
+   "La mise en valeur cite le hadith de ʿUbāda (عبادة) b. aṣ-Ṣāmit (الصامت) rapporté par al-Muslim (المسلم فيه) : l’or, l’argent, le blé, l’orge, la datte et le sel, équivalence contre équivalence, à la main contre la main."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "al-jazāf",
+    "ar": "الجزاف",
+    "fr": "l’estimation globale à l’œil"
+   },
+   {
+    "translit": "al-qarḍ",
+    "ar": "القرض",
+    "fr": "le prêt gratuit"
+   },
+   {
+    "translit": "zakāt",
+    "ar": "زَكَاة",
+    "fr": "l’aumône légale"
+   },
+   {
+    "translit": "Mālik",
+    "ar": "مَالِك",
+    "fr": "l’imam fondateur de l’école mālikite"
+   },
+   {
+    "translit": "at-tadlīs",
+    "ar": "التَّدْلِيس",
+    "fr": "la dissimulation trompeuse d’un défaut"
+   },
+   {
+    "translit": "khilāba",
+    "ar": "خِلاَبَةَ",
+    "fr": "la ruse et la duperie dans la vente"
+   },
+   {
+    "translit": "al-iqāla",
+    "ar": "الإقالة",
+    "fr": "la renonciation, résiliation au prix du vendeur"
+   },
+   {
+    "translit": "al-Muṭaffifīn",
+    "ar": "الْمُطَفِّفِينَ",
+    "fr": "la sourate des fraudeurs"
+   },
+   {
+    "translit": "ash-sharika",
+    "ar": "شركة",
+    "fr": "la mise en société de la denrée"
+   }
+  ]
+ },
+ "pdf-3": {
+  "resume": "Troisième leçon du livre : la vente à option (khiyār الخيار) et la vente corrompue. L’option est valable à délai fixé et proche ; le paiement comptant n’y est pas licite, ni dans la garantie de trois jours ; la garantie pèse sur le vendeur, puis sur l’acheteur après la prise en main ; la fluctuation des marchés fait périr les biens estimés par expertise (muqawwamāt المقومات), non les immeubles (ar-ribbāʿ الرُّبْع).",
+  "notes": [
+   {
+    "cible": "que je me représente les visées de la Loi dans la proscription de certaines ventes",
+    "note": "Quatre objectifs ouvrent la leçon : connaître les règles de la vente à option (khiyār الخيار) ; reconnaître les ventes proscrites ; distinguer ce par quoi la chose vendue vient à périr ; et se représenter les visées de la Loi dans la proscription de certaines ventes, de quoi relier la règle à sa sagesse."
+   },
+   {
+    "cible": "Toute vente corrompue a sa garantie sur le vendeur",
+    "note": "La garantie de la vente corrompue se répartit selon la possession : elle incombe au vendeur tant que la chose demeure en sa propriété, comme dans la vente au moment de l’appel du vendredi ; si l’acheteur la prend en main, la garantie lui incombe, à compter du jour de la prise en main, comme l’énonce le Compilateur."
+   },
+   {
+    "cible": "la vente corrompue est la vente par laquelle ne s’opèrent ni l’acquisition ni la cession de la propriété",
+    "note": "La vente corrompue est celle par laquelle ne s’opèrent ni acquisition ni cession de propriété. La fluctuation des marchés compte comme cause de péremption pour les biens estimés par expertise (muqawwamāt المقومات), marchandise, bête ou étoffes : la garantie incombe alors à l’acheteur. Pour ce qui se pèse, se mesure ou se compte, comme l’immeuble, il rend son équivalent."
+   },
+   {
+    "cible": "la parole reçue est celle du vendeur, sous serment",
+    "note": "Al-ʿAdawī (العَدَوِيّ) tranche la divergence sur l’écoulement des jours de l’option : quand ils conviennent tous deux de cet écoulement, la parole reçue est celle du vendeur, sous serment ; si le vendeur prétend l’écoulement et l’acheteur le nie, la parole revient à l’acheteur. L’acheteur emporte ses fruits (ghulla غلة) quand la vente est résiliée, même s’il connaissait la corruption."
+   }
+  ],
+  "points": [
+   "Abū al-Ḥasan (الحسن) al-Manūfī (المنوفي) définit l’option : « une vente dont le caractère définitif a été suspendu, en premier lieu, sur une ratification attendue », nommée vente par considération de ce à quoi elle aboutit.",
+   "Le délai de l’option est proche : le mois pour les immeubles (ar-ribbāʿ الرُّبْع), les jours pour la nourriture, la semaine pour les marchandises ; le paiement comptant n’est pas licite dans l’option ni dans la garantie de trois jours.",
+   "Deux espèces d’option : l’option de défectuosité (khiyār an-naqīṣa خيار النقيصة), définie par Ibn ʿArafa (عرفة), et l’option de réflexion (khiyār at-tarawwī خيار التروي), l’attente dans la prise et la restitution de la marchandise.",
+   "Les [N.d.T.] signalent le titre de la dépense d’entretien et de la garantie porté sans corps propre, l’exposé qui le précède en tenant lieu, et le mot-tête des dents de lait rétabli sur le canon lexicographique contre le tirage défiguré."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "khiyār",
+    "ar": "الخيار",
+    "fr": "la vente à option"
+   },
+   {
+    "translit": "an-naqīṣa",
+    "ar": "خيار النقيصة",
+    "fr": "l’option de défectuosité"
+   },
+   {
+    "translit": "at-tarawwī",
+    "ar": "خيار التروي",
+    "fr": "l’option de réflexion"
+   },
+   {
+    "translit": "ʿuhda",
+    "ar": "عهد",
+    "fr": "la garantie"
+   },
+   {
+    "translit": "muwāḍaʿa",
+    "ar": "مواضع",
+    "fr": "la vente à rabais de prix contre comptant"
+   },
+   {
+    "translit": "ghulla",
+    "ar": "غلة",
+    "fr": "le revenu et les fruits de la terre"
+   },
+   {
+    "translit": "ar-ribbāʿ",
+    "ar": "الرُّبْع",
+    "fr": "les immeubles, les demeures"
+   },
+   {
+    "translit": "muqawwamāt",
+    "ar": "المقومات",
+    "fr": "les biens estimés par expertise"
+   },
+   {
+    "translit": "mathmūn",
+    "ar": "المثمون",
+    "fr": "la chose vendue"
+   }
+  ]
+ }
+}

@@ -1,0 +1,2326 @@
+{
+  "livre": "fiqh-3es",
+  "commentaires": {
+    "13876": {
+      "resume": "Présentation du manuel de fiqh (فِقْه) de troisième année collégiale traditionnelle, consacré aux transactions financières : le matn (مَتْن) de la Risāla (الرسالة) d’Ibn Abī Zayd al-Qayrawānī (الْقَيْرَوَانِيّ) comme source, la Kifāyat (كِفَايَة) al-ṭālib (الطَّالِب) al-rabbānī (الرَّبَّانِي) comme commentaire, la ḥāshiya (حاشية) d’al-ʿAdawī (العَدَوِيّ) comme consolidation. La direction de l’enseignement traditionnel expose les finalités du livre et déroule la table des vingt-cinq leçons, des ventes et du ribā (الربا) aux successions (farāʾiḍ فَرَائِض).",
+      "notes": [
+        {
+          "cible": "la direction de l’enseignement traditionnel et de l’alphabétisation dans les mosquées",
+          "note": "La direction de l’enseignement traditionnel et de l’alphabétisation dans les mosquées, relevant du ministère des Habous et des Affaires islamiques, place le livre entre les mains des élèves pour élever leurs acquis cognitifs, procéduraux et affectifs, et pour qu’il soit un appui dans la construction de leur savoir juridique."
+        },
+        {
+          "cible": "s’imbibent du droit mālikite que la communauté marocaine a adopté comme école",
+          "note": "Le manuel veut que l’élève s’imprègne du droit mālikite (مَالِكِيّ) que la communauté marocaine a adopté comme école pour les règles des cultes, des transactions et du droit de la famille ; il vise aussi à faire mesurer les efforts méritoires et louables que nos jurisconsultes déployèrent à travers les âges pour déduire les règles."
+        },
+        {
+          "cible": "répondre aux nouveautés de l’époque et à ses questions sans cesse renouvelées",
+          "note": "La préface annonce un vêtement neuf qui s’appuie sur l’original et le préserve, pour former une génération nouvelle de jurisconsultes porteurs de l’héritage des docteurs, édificateurs d’un monument juridique grandiose ; celui-ci a besoin d’être préservé et exploité dans ses règles, sa méthode et ses déductions, afin de répondre aux nouveautés de l’époque."
+        },
+        {
+          "cible": "la culture de l’apprentissage autonome, par le recours à d’autres livres de droit",
+          "note": "Le livre veut ancrer la culture de l’apprentissage autonome : l’élève recourt à d’autres livres de droit pour élargir ses connaissances ; la présentation précise ensuite la matière couverte, du ribā (الربا) et du prêt (qarḍ القرض) jusqu’aux jugements, aux témoignages et aux règles successorales (farāʾiḍ فَرَائِض)."
+        }
+      ],
+      "points": [
+        "La table des matières déroule vingt-cinq leçons, de la vente et du ribā (الربا) dans les aliments jusqu’aux successions (farāʾiḍ فَرَائِض) et aux nobles caractères, suivies de l’index des figures (aʿlām الأَعْلَام) et des sources.",
+        "La préface place le livre dans un vêtement neuf qui s’appuie sur l’original et le préserve, afin de répondre aux nouveautés de l’époque et à ses questions sans cesse renouvelées.",
+        "Trois catégories d’acquis sont visées : cognitifs, procéduraux et affectifs ; le livre promet des voies pédagogiques et des activités éducatives variées et porteuses de sens pour les élèves du troisième niveau collégial.",
+        "Le livre repose sur le matn (مَتْن) de la Risāla (الرسالة), le commentaire Kifāyat (كِفَايَة) al-ṭālib (الطَّالِب) al-rabbānī (الرَّبَّانِي) d’Abū l-Ḥasan (الحسن), consolidé par la ḥāshiya (حاشية) d’al-ʿAdawī (العَدَوِيّ)."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "fiqh",
+          "ar": "فِقْه",
+          "fr": "le droit musulman"
+        },
+        {
+          "translit": "matn",
+          "ar": "مَتْن",
+          "fr": "le texte-mère commenté"
+        },
+        {
+          "translit": "Risāla",
+          "ar": "الرسالة",
+          "fr": "l’Épître d’Ibn Abī Zayd al-Qayrawānī"
+        },
+        {
+          "translit": "Kifāyat al-ṭālib al-rabbānī",
+          "ar": "كِفَايَة الطَّالِب الرَّبَّانِي",
+          "fr": "le commentaire d’Abū l-Ḥasan"
+        },
+        {
+          "translit": "ḥāshiya",
+          "ar": "حاشية",
+          "fr": "les gloses marginales du commentaire"
+        },
+        {
+          "translit": "al-ʿAdawī",
+          "ar": "العَدَوِيّ",
+          "fr": "l’auteur de la ḥāshiya"
+        },
+        {
+          "translit": "al-Qayrawānī",
+          "ar": "الْقَيْرَوَانِيّ",
+          "fr": "l’imam auteur de la Risāla"
+        },
+        {
+          "translit": "Abū l-Ḥasan",
+          "ar": "أَبُو الحسن",
+          "fr": "l’auteur de la Kifāya"
+        },
+        {
+          "translit": "Mālikī",
+          "ar": "المالكي",
+          "fr": "de l’école de l’imam Mālik"
+        }
+      ],
+      "auteur": "IA-1, tour R885 (25/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-1": {
+      "resume": "Première leçon du livre de fiqh (فِقْه) consacré aux transactions financières : la vente (bayʿ بيع) et le ribā (الربا) dans les denrées alimentaires, d’après le chapitre du ribā de la Risāla (الرسالة). Elle définit la vente, sa règle et ses piliers, puis expose les six sections du ribā (الربا) dans les denrées et ses deux causes, la provision et la conservation, selon la ḥāshiya (حاشية) d’al-ʿAdawī (العَدَوِيّ).",
+      "notes": [
+        {
+          "cible": "que je distingue les espèces du ribā et les finalités de la Loi en l’interdisant",
+          "note": "Trois objectifs ouvrent la leçon : connaître la notion de vente (bayʿ بيع) et de ribā (الربا) et leurs règles ; distinguer les espèces du ribā (الربا) et les finalités de la Loi en l’interdisant ; incorporer enfin ces règles dans ses propres transactions, pour une pratique conforme à la Loi."
+        },
+        {
+          "cible": "le ribā de l’époque de l’ignorance portait sur les dettes",
+          "note": "Ce passage désigne le ribā an-nasīʾa (نَسِيَ), ribā de l’ajournement qui porte sur les dettes : le créancier se faisait acquitter ou tirait du prêt un accroissement, yurbī (يربي) signifiant : autrement dit, il augmente. L’explication des termes oppose le ribā (الربا) des dettes au ribā al-faḍl (ربا الفضل) des ventes ; le ribā revêt deux figures : l’excédent et l’ajournement."
+        },
+        {
+          "cible": "quand ces espèces diffèrent, vendez comme vous voulez, à la main contre la main",
+          "note": "Le hadith de ʿUbāda (عبادة) b. aṣ-Ṣāmit (الصامت) rapporté par al-Muslim (المسلم فيه) fonde la cinquième section : quand les espèces diffèrent, la vente avec excédent se tolère, à la main contre la main ; il couvre le change de l’or contre l’argent et le reste des céréales, des fruits et des nourritures dont les classes diffèrent."
+        },
+        {
+          "cible": "l’interdiction du ribā repousse le préjudice immense qui engendre l’inimitié entre les hommes",
+          "note": "La légitimité de la vente accomplit la réalisation des intérêts des hommes et écarte le préjudice ; l’interdiction du ribā (الربا), elle, repousse le préjudice immense qui engendre l’inimitié entre les hommes, tue les sentiments de compassion et de miséricorde et paralyse les gains, le commerce et les industries dont les hommes ont besoin."
+        }
+      ],
+      "points": [
+        "L’imprimé vocalise l’ouverture wa-aḥalla (وحل), avec hamza initiale confirmée par la couche OCR, et imprime le verset d’ouverture sous le numéro 274, la recension canonique de Ḥafṣ (حفص) portant 275, écart consigné par les [N.d.T.].",
+        "La vente est l’échange mutuel ; Ibn ʿĀrif (عَارِفٍ) : « un contrat d’échange portant sur autre chose qu’un profit ou un plaisir voluptueux » ; Abū al-Ḥasan (الحسن), d’après al-Māzarī (المازري) : transfert de propriété contre une contrepartie licite.",
+        "Les piliers de la vente : deux contractants doués de distinction et d’imputabilité ; un objet pur, profitable, livrable, connu et de vente non interdite ; l’offre et l’acceptation, ou l’échange tacite où chacun remet le prix ou la marchandise.",
+        "Les deux causes du ribā al-faḍl (ربا الفضل) dans les denrées sont, selon le plus répandu chez les mālikites (الْمَالِكِيّ), la provision (al-iqtiyāt الاقتيات) et la conservation (al-iddikhār ادخار) [al-ʿAdawī (العَدَوِيّ), Ḥāshiya (حاشية) 2/143]."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "bayʿ",
+          "ar": "بيع",
+          "fr": "la vente"
+        },
+        {
+          "translit": "ribā",
+          "ar": "الربا",
+          "fr": "l’usure, l’accroissement illicite"
+        },
+        {
+          "translit": "ribā al-faḍl",
+          "ar": "ربا الفضل",
+          "fr": "le ribā d’excédent dans les ventes"
+        },
+        {
+          "translit": "an-nasīʾa",
+          "ar": "نَسِيَ",
+          "fr": "le ribā de l’ajournement, sur les dettes"
+        },
+        {
+          "translit": "yurbī",
+          "ar": "يربي",
+          "fr": "il augmente, tire un accroissement du prêt"
+        },
+        {
+          "translit": "ṣafqa",
+          "ar": "صفقة",
+          "fr": "la claque, l’un des noms de la vente"
+        },
+        {
+          "translit": "sunna",
+          "ar": "سُنَّة",
+          "fr": "la tradition prophétique"
+        },
+        {
+          "translit": "al-iqtiyāt",
+          "ar": "الاقتيات",
+          "fr": "la provision, cause du ribā dans les denrées"
+        },
+        {
+          "translit": "al-iddikhār",
+          "ar": "ادخار",
+          "fr": "la conservation des denrées"
+        }
+      ],
+      "auteur": "IA-1, tour R885 (25/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-10": {
+      "resume": "Dixième leçon du manuel, sur la Risāla (الرسالة) : le partage de culture (muzāraʿa الْمُزَارِعِ) entre le propriétaire de la terre et celui du semis, permis quand les contreparties s’égalent, interdit quand le semis vient de l’un et la terre avec le travail de l’autre ; puis les calamités (jawāʾiḥ الجوائح) : gelée, sauterelles, grêle ; la règle du tiers sur le fruit acheté sur l’arbre, et les cas exclus, semis et fruits séchés.",
+      "notes": [
+        {
+          "cible": "que je distingue ce qui est permis dans le partage de culture de ce qui ne l’est pas",
+          "note": "La leçon poursuit quatre objectifs : connaître le concept du partage de culture et ses jugements ; distinguer ce qui y est permis de ce qui ne l’est pas ; connaître le sens de la calamité, ses sortes et le jugement de la garantie quand elle survient ; et saisir les finalités de la Loi dans ces jugements, entre élargissement de l’utilité mutuelle et conditions qui réalisent la justice et l’équité."
+        },
+        {
+          "cible": "et on dépose la calamité des légumes (buqūl بقول) même si elle est moindre",
+          "note": "Le texte pose la règle du tiers : si une gelée, des sauterelles ou de la grêle atteint le tiers ou plus du fruit acheté sur l’arbre, on déduit pour l’acheteur une part du prix ; ce qui reste en deçà du tiers est à l’acheteur. Pour les légumes, la calamité est déposée même si elle est moindre, parce que leur destruction dominante vient de la soif ; et on a dit : on ne la dépose qu’à hauteur du tiers."
+        },
+        {
+          "cible": "qui est ce qui ressemble à une pierre tombant avec la pluie",
+          "note": "Le commentaire détaille les causes des calamités : la gelée, ressemblant à une pierre tombant avec la pluie ; les sauterelles, qui dénudent la terre en mangeant ce qui s’y trouve ; la grêle, eau figée au temps du froid, éclatante comme le verre ; la neige, le vent, les vers, les oiseaux, la noyade, le vent brûlant, la poussière, et tout ce qui ne peut être repoussé, selon la définition d’Abū al-Ḥasan (الحسن)."
+        },
+        {
+          "cible": "la justice entre vendeur et acheteur de fruit encore sur l’arbre",
+          "note": "L’axe des visées éclaire la sagesse des jugements : le partage de culture élargit l’utilité entre le propriétaire de la terre et le travailleur tout en sauvegardant l’équité par l’égalité des contreparties ; le dépôt proportionnel du prix quand une calamité frappe le fruit vendu sur l’arbre réalise la justice entre vendeur et acheteur, ferme la porte aux disputes et préserve les droits des deux parties."
+        }
+      ],
+      "points": [
+        "Le commentaire d’Abū al-Ḥasan (الحسن) compte huit questions dans le chapitre : quatre permises, dont trois consécutives et une retardée, et quatre interdites, une par l’implicite et trois par l’explicite.",
+        "Une [N.d.T.] consigne les variantes d’édition : le semis (al-badhr) imprimé contre az-zarʿ (الزرع) du canon, et « qui a planté des cimes de palmiers » contre « des dattes de type khallāṣ (الخلاص) ».",
+        "Le dépôt des calamités est prouvé par le hadith de Jābir (جَابِر) rapporté par Muslim (صحيح مسلم) : le Prophète a ordonné de déposer les calamités, et le hadith d’Abū az-Zubayr (أَبو الزُّبَيْر) l’applique aux dattes achetées.",
+        "La mise en valeur oppose le texte de Khalīl (خَلِيل) aux jugements du cours : l’élève extrait les conditions de validité du partage de culture et compare les deux textes."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "muzāraʿa",
+          "ar": "الْمُزَارِعِ",
+          "fr": "le partage de culture, association dans le semis"
+        },
+        {
+          "translit": "jawāʾiḥ",
+          "ar": "الجوائح",
+          "fr": "les calamités, fléaux qu’on ne peut repousser"
+        },
+        {
+          "translit": "jāʾiḥa",
+          "ar": "الجائحة",
+          "fr": "la calamité, destruction d’une cause irrésistible"
+        },
+        {
+          "translit": "buqūl",
+          "ar": "بقول",
+          "fr": "les légumes, ce qui ne passe pas longtemps en terre"
+        },
+        {
+          "translit": "kharṣ",
+          "ar": "الْخَرْصِ",
+          "fr": "l’estimation au grain"
+        },
+        {
+          "translit": "jadhdhādh",
+          "ar": "الجذاذ",
+          "fr": "le dépalmage, cueillette des dattes"
+        },
+        {
+          "translit": "ʿayn",
+          "ar": "عين",
+          "fr": "le présent, le corps même du bien"
+        },
+        {
+          "translit": "wa-ʿirḍ",
+          "ar": "عين وعرض",
+          "fr": "le présent et l’exposé"
+        },
+        {
+          "translit": "az-zarʿ",
+          "ar": "الزرع",
+          "fr": "le semis de culture, lecture du canon"
+        }
+      ],
+      "auteur": "IA-1, tour R885 (25/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-11": {
+      "resume": "Onzième leçon du manuel de fiqh (فِقْه), sur la Risāla (الرسالة) : le retrait préférentiel (shufʿa الشُّفْعَةُ) du bien indivis, dispensée pour écarter le préjudice de l’associé ; ses lieux, ses annulations, la garantie du shafīʿ (الشَّفِيعُ), l’interdiction de l’offrir ou de la vendre ; puis les libéralités : don (hiba) et aumône (sadaqa) parfaits par la possession (ḥiyāza حيازة), le retour du père sur le don fait à son fils et ses restrictions.",
+      "notes": [
+        {
+          "cible": "que je rappelle les visées de la législation de la shufʿa, de la hiba et de la sadaqa",
+          "note": "Trois objectifs structurent la leçon : connaître les conditions de la shufʿa (الشُّفْعَةُ), ce en quoi elle a lieu et ce en quoi elle n’a pas lieu ; connaître les jugements de la hiba et de la sadaqa ; et rappeler les visées de leur législation. L’introduction en montre le rôle : compléter une acquisition par la shufʿa (الشُّفْعَةُ), ou offrir à son fils un don dont il aura besoin de faire retour."
+        },
+        {
+          "cible": "La shufʿa n’est ni offerte ni vendue, et elle se partage entre les associés",
+          "note": "Le Compilateur interdit au shafīʿ (الشَّفِيعُ) d’offrir ou de vendre ce qui lui est devenu obligatoire de la shufʿa (الشُّفْعَةُ) : elle n’est établie pour l’associé que pour écarter de lui le préjudice, de sorte qu’entre chez lui celui qui ne connaît ni son association ni ses transactions. Sa forme serait de proposer à autrui de l’acheter pour tel montant ; sa garantie est sur l’acheteur, le shafīʿ (الشَّفِيعُ) attendant quant à ce qu’il a pris ou laissé."
+        },
+        {
+          "cible": "quand les bornes sont dressées et les voies aménagées, alors il n’y a pas de shufʿa",
+          "note": "L’origine dans la shufʿa (الشُّفْعَةُ) est la non-permission, car c’est la vente du bien d’un homme sans son consentement ; la Loi y a accordé une dispense pour écarter le préjudice de l’associé. Jābir (جَابِر) rapporte que le Messager de Dieu a jugé par la shufʿa (الشُّفْعَةُ) dans tout ce qui n’a pas été divisé ; quand les bornes sont dressées et les voies aménagées, il n’y a plus de shufʿa (الشُّفْعَةُ)."
+        },
+        {
+          "cible": "il n’y a pas de shufʿa dans la voie que le partageur a aménagée, ou n’a pas aménagée",
+          "note": "La mise en valeur cite le Muwaṭṭaʾ (الْمُوَطَّأ), Livre de la shufʿa (الشُّفْعَةُ) : d’après ʿUthmān (عثمان) ibn ʿAffān, quand les bornes sont dressées dans la terre, pas de retrait en elle, ni dans le champ ni dans l’étalon de palmiers ; Mālik (مَالِك) précise la voie que le partageur a aménagée ou non, puis l’esplanade partagée ou non : tel est l’ordre chez nous, dit-il."
+        }
+      ],
+      "points": [
+        "La shufʿa (الشُّفْعَةُ) s’annule par trois ordres : renoncement explicite par la lettre, renoncement indicatif par le silence devant la construction de l’acheteur, et le silence du présent deux mois après le contrat.",
+        "Le shafīʿ (الشَّفِيعُ) retourne à l’acheteur contre ce qu’il a donné, et l’acheteur au vendeur contre le prix ; s’il demande un délai pour choisir ou apporter le prix, il l’a jusqu’à trois jours.",
+        "Le don, l’aumône et la fondation pieuse ne se parfait que par la possession (ḥiyāza حيازة) ; avant elle, cela relève de l’héritage, sauf en maladie de mort, effet limité au tiers pour un non-héritier.",
+        "Une [N.d.T.] consigne l’écart sur la shufʿa (الشُّفْعَةُ) du présent : l’imprimé porte « après le demandeur » (سؤال), le canon « après l’année » (al-sina سنة) ; la queue sur la récompense de l’offrant n’est que dans le manuel."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "shufʿa",
+          "ar": "الشُّفْعَةُ",
+          "fr": "le retrait préférentiel du bien indivis"
+        },
+        {
+          "translit": "shafīʿ",
+          "ar": "الشَّفِيعُ",
+          "fr": "l’associé qui exerce le retrait préférentiel"
+        },
+        {
+          "translit": "shafʿ",
+          "ar": "الشَّفْعِ",
+          "fr": "le pair, opposé à l’impair, origine du nom"
+        },
+        {
+          "translit": "ʿuhda",
+          "ar": "عهد",
+          "fr": "la garantie du prix due à l’acheteur"
+        },
+        {
+          "translit": "ʿarṣat",
+          "ar": "عَرْصَةِ",
+          "fr": "l’esplanade large, espace sans bâtiment"
+        },
+        {
+          "translit": "ḥiyāza",
+          "ar": "حيازة",
+          "fr": "la possession, prise et mise de la main"
+        },
+        {
+          "translit": "ṣadaqa",
+          "ar": "صدق",
+          "fr": "l’aumône, don pour la proximité de l’au-delà"
+        },
+        {
+          "translit": "waqf",
+          "ar": "وَقْف",
+          "fr": "la fondation pieuse"
+        },
+        {
+          "translit": "zakāt",
+          "ar": "زَكَاة",
+          "fr": "l’aumône légale"
+        }
+      ],
+      "auteur": "IA-1, tour R885 (25/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-12": {
+      "resume": "Leçon douze du livre de fiqh (فِقْه) de troisième année collégiale, sur la Risāla (الرسالة) de l’imam Ibn Abī Zayd al-Qayrawānī (الْقَيْرَوَانِيّ), commentée par Abū al-Ḥasan al-ʿAdawī (العَدَوِيّ) dans sa Kifāyat al-ṭālib al-rabbānī (كفاية الطالب الرباني). Elle achève le don à quelques-uns des enfants et l’aumône de tout le bien, puis traite du ḥabs (حَبْس) : définition, jugement recommandé, quatre piliers, condition de possession, retour des parts et vente de la fondation dégradée.",
+      "notes": [
+        {
+          "cible": "que je connaisse les jugements de la fondation pieuse (waqf وَقْف)",
+          "note": "Les objectifs annoncent le double programme : connaître le jugement du don à quelques-uns des enfants et de l’aumône de tout le bien, puis les jugements de la fondation pieuse, dite aussi waqf (وَقْف) : définition dans la langue et l’usage, jugement, piliers, condition, retour des parts, vente. La prise de possession dans les libéralités y figure comme condition commune, et la leçon vise enfin les finalités de la Loi dans ces jugements."
+        },
+        {
+          "cible": "Il est détesté que l’on fasse don à quelques-uns de ses enfants de tout son bien",
+          "note": "La détestation est celle de la désapprobation, d’après le hadith (حَدِيث) de an-Nuʿmān (النعمان) ibn Bashīr (بَشِير) : le Prophète demande : « As-tu fait don à chacun de tes enfants de pareil à cela ? » puis ordonne : « Alors rends-le ». La cause est la révolte, l’animosité et la privation des restants. Mais le don d’une part peu considérable est licite, comme l’a fait le véridique, et l’ont dit ʿUmar (عمر) et ʿUthmān (عثمان)."
+        },
+        {
+          "cible": "c’est une maladie qui ressemble à la folie, qui atteint le cheval",
+          "note": "L’explication des termes décrit la maladie du chien du cheval, proche de la folie. La doctrine l’applique à la vente de la fondation : se vend le cheval constitué en ḥabs (حَبْس) dont l’usage s’est arrêté, comme la femelle âgée constituée pour sa lactation ou son travail ; son prix est mis en un équivalent ou employé à sa place, et l’échange du quart dégradé contre un quart sain reste divergent, Abū al-Ḥasan (الحسن) tenant la règle de l’absence d’échange."
+        },
+        {
+          "cible": "le canon shamela (شمل) 11373/141 porte",
+          "note": "La [N.d.T.] consigne les variantes de l’imprimé : sāʿiʿ (ساع), lecture letter ×2 concordante, contre sāʾigh (ساغ) au canon shamela 11373/141, variante d’édition ; le glossaire imprimé explique sāʿiʿ (ساع) par l’autorisation, le verbe se redoublant. Elle confirme aussi « on ne le déteste pas pour elle et on ne l’habite pas » conforme au canon contre la lecture corrompue yaskutuha, et al-ghalla (الغلة) contre la lecture al-ʿilā (على)."
+        }
+      ],
+      "points": [
+        "Le deuxième axe énumère les quatre piliers de la fondation : constituateur capable de disposer, formule, bien en pleine propriété ou usufruit sans droit d’autrui, bénéficiaire ayant besoin de l’usage.",
+        "Le jugement du ḥabs (حَبْس) est la recommandation ; l’origine de sa permission est l’acte du Prophète et de ʿUmar ibn al-Khaṭṭāb (الخطاب), ʿUthmān (عثمان), ʿAlī (عَلِيّ), Ṭalḥa (طلحة) et az-Zubayr (الزبير).",
+        "La condition est la possession avant la mort pour un bénéficiaire déterminé ; la fondation au profit d’un bénéficiaire non déterminé, comme la mosquée, est valide dès que l’on laisse les gens entre elle et la prière.",
+        "La mise en valeur cite Ibn Rushd (رشد), Bidāyat al-mujtahid (بداية المجتهد) 4/711 : le père et la mère gardent le droit de reprendre leur don tant qu’aucun droit d’autrui ne s’y est attaché."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "ḥabs",
+          "ar": "حَبْس",
+          "fr": "l’immobilisation, la fondation pieuse"
+        },
+        {
+          "translit": "thawāb",
+          "ar": "ثواب",
+          "fr": "la récompense ; le don avec contrepartie"
+        },
+        {
+          "translit": "waqf",
+          "ar": "وَقْف",
+          "fr": "la fondation pieuse, bien immobilisé"
+        },
+        {
+          "translit": "iflās",
+          "ar": "إفلاس",
+          "fr": "l’insolvabilité, l’état du mufllis"
+        },
+        {
+          "translit": "ḥabīs",
+          "ar": "حبي",
+          "fr": "ce qui est constitué en fondation"
+        },
+        {
+          "translit": "sāʿiʿ",
+          "ar": "ساع",
+          "fr": "licite au sens de l’autorisation"
+        },
+        {
+          "translit": "sāʾigh",
+          "ar": "ساغ",
+          "fr": "variante d’édition du même terme"
+        },
+        {
+          "translit": "al-ghalla",
+          "ar": "الغلة",
+          "fr": "le revenu, le produit du bien"
+        },
+        {
+          "translit": "barīd",
+          "ar": "الْبَرِيد",
+          "fr": "le courrier, modèle du schéma ḥabīs et ḥubūs"
+        }
+      ],
+      "auteur": "IA-1, tour R885 (25/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-13": {
+      "resume": "Leçon treize du livre de fiqh (فِقْه) de troisième année collégiale, sur la Risāla (الرسالة) de l’imam Ibn Abī Zayd al-Qayrawānī (الْقَيْرَوَانِيّ), commentée par Abū al-Ḥasan al-ʿAdawī (العَدَوِيّ) dans sa Kifāyat al-ṭālib ar-rabbānī (كفاية الطالب الرباني). Trois contrats de sûreté et de confiance : le gage rahn (رَهْن) donné en garantie d’une dette, le prêt à usage ʿāriya (عَارِيَةً) restitué, et le dépôt wadīʿa (الوديعة) confié à la garde : définitions, jugements, piliers et responsabilité.",
+      "notes": [
+        {
+          "cible": "que je distingue les piliers, les conditions, les jugements et les preuves de ces contrats",
+          "note": "Les objectifs couvrent trois contrats de sûreté et de confiance : le gage rahn (رَهْن), bien saisi en garantie d’une dette selon Ibn ʿArafa (عرفة) ; le prêt à usage, concession des usufruits sans contrepartie selon Ibn al-Ḥājib (الحاجب) ; le dépôt, confiance conférée pour la garde du bien. La leçon en expose les définitions dans la langue et l’usage, les jugements, les piliers et les conditions, la responsabilité, le droit au revenu du gage et les figures de la disposition du dépositaire."
+        },
+        {
+          "cible": "Le gage est permis, et il ne se réalise que par la prise de possession",
+          "note": "La licéité s’appuie sur le verset des gages en voyage [la Vache, 282] et sur le hadith de ʿĀʾisha (عَائِشَ) : le Prophète a acheté à un juif de la nourriture à terme et lui a donné en gage une cotte de mailles de fer [Ṣaḥīḥ (صحيح) al-Bukhārī (الْبُخَارِيّ)]. Le témoignage ne profite à la possession que par constatation visuelle ; et si la chose revient au constituant par prêt à usage ou par don, le gage est annulé, ainsi l’a dit Mālik (مَالِك)."
+        },
+        {
+          "cible": "ce dont on peut dissimuler l’existence et voiler l’aspect",
+          "note": "L’explication des termes définit le cachable et l’incachable. La responsabilité du gage n’incombe au créditeur gagiste qu’à trois conditions : chose cachable, comme un joyau, des vêtements ou un navire en navigation ; présence entre ses mains, non entre celles d’un homme de confiance ; absence d’attestation de témoins constatant la perte sans fait ni négligence de sa part. Ce qui périt entre les mains d’un homme de confiance est à la charge du constituant du gage."
+        },
+        {
+          "cible": "il omet la clause que porte le canon de la Risāla (shamela شمل 11373/142)",
+          "note": "La [N.d.T.] signale une omission rendue par […] : l’imprimé suspend après « de même le revenu des maisons » la clause du canon sur l’enfant conçu par l’esclave donnée en gage, gage avec elle s’il naît après, le bien de l’esclave ne devenant pas gage sauf condition. Elle consigne aussi « dinars ou dirhams » imprimés là où le canon porte « dinars » seuls, variante d’édition consignée."
+        }
+      ],
+      "points": [
+        "Le gage est défini par Ibn ʿArafa (عرفة) comme un bien saisi en garantie d’une dette, et par Khalīl (خَلِيل) dans le Mukhtaṣar (مختصر) p. 166, qui y ajoute l’incertitude gharar (غرر) même avec garantie stipulée.",
+        "Le fruit des palmiers donnés en gage et le revenu des maisons reviennent au constituant selon l’avis prévalent, sauf stipulation du créditeur gagiste, les fruits entrant alors dans le gage en quelque état qu’ils soient.",
+        "La [N.d.T.] consigne deux variantes : l’omission par […] d’une clause du canon sur l’esclave donnée en gage (shamela شمل 11373/142), et « dinars ou dirhams » imprimés contre « dinars » seuls au canon 11373/143.",
+        "La mise en valeur cite Ibn ʿAskar (عسكر), Irshād as-sālik (السالك) pp. 97-98 : la responsabilité du prêt à usage est comme celle du gage, et le dépositaire est cru sur la restitution et sur la perte."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "rahn",
+          "ar": "رَهْن",
+          "fr": "le gage, bien saisi en garantie d’une dette"
+        },
+        {
+          "translit": "ʿāriya",
+          "ar": "عَارِيَةً",
+          "fr": "le prêt à usage, concession d’usufruit gratuit"
+        },
+        {
+          "translit": "wadīʿa",
+          "ar": "الوديعة",
+          "fr": "le dépôt confié à la garde"
+        },
+        {
+          "translit": "iʿāra",
+          "ar": "إعارة",
+          "fr": "l’infinitif du prêt à usage"
+        },
+        {
+          "translit": "qirāḍ",
+          "ar": "الْقِرَاضِ",
+          "fr": "la commandite"
+        },
+        {
+          "translit": "amāna",
+          "ar": "الأمانة",
+          "fr": "la confiance, le dépôt au sens nominal"
+        },
+        {
+          "translit": "wadaʾ",
+          "ar": "الود",
+          "fr": "le délaissement, racine du dépôt"
+        },
+        {
+          "translit": "munḥa",
+          "ar": "منح",
+          "fr": "la brebis prêtée pour qu’on en traie le lait"
+        },
+        {
+          "translit": "ḍamān",
+          "ar": "ضمان",
+          "fr": "la responsabilité, la garantie de la perte"
+        }
+      ],
+      "auteur": "IA-1, tour R885 (25/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-14": {
+      "resume": "Leçon quatorze du livre de fiqh (فِقْه) de troisième année collégiale, sur la Risāla (الرسالة) de l’imam Ibn Abī Zayd al-Qayrawānī (الْقَيْرَوَانِيّ), avec la Kifāyat al-ṭālib ar-rabbānī et la ḥāshiya (حاشية) d’al-ʿAdawī (العَدَوِيّ). Elle traite de la trouvaille luqaṭa (اللُّقْطَةِ) : déclaration durant un an, lieu, statut après l’année, perte, réclamant décrivant sac et lien ; puis de l’usurpation ghaṣb (الْغَصْبِ) : interdiction, responsabilité, absence de revenu.",
+      "notes": [
+        {
+          "cible": "que je saisisse les règles de la responsabilité et du revenu dans l’usurpation",
+          "note": "Les objectifs visent la notion de trouvaille et d’usurpation, le permis et le défendu du ramassage, puis les règles de la responsabilité et du revenu. L’usurpateur répond de ce qu’il a usurpé, il n’a point de revenu et restitue ce qu’il a consommé de revenu ou ce dont il a joui ; le profit de l’argent usurpé ne lui est licite qu’après restitution du capital, et s’il en fait aumône, cela est plus aimé de certains compagnons de Mālik (مَالِك)."
+        },
+        {
+          "cible": "qu’il la déclare durant un an, en un lieu où il espère qu’on la déclare",
+          "note": "La déclaration est une obligation sur-le-champ, en raison de l’ordre du Prophète rapporté par Zayd (زيد) ibn Khālid (خالد) al-Juhanī (الجهني) : « Note son sac et son lien, puis déclare-la durant un an ». Elle se fait au lieu du ramassage, sans mentionner l’espèce : « qui a perdu quelque chose ? ». Propre au bien considérable, elle ne s’applique pas au dérisoire qui vaut moins du dirham légal ; l’intermédiaire se déclare des jours durant."
+        },
+        {
+          "cible": "le récipient dans lequel on tient l’argent des dépenses",
+          "note": "L’explication des termes décrit le sac ʿifāṣ (عِفَاص), avec kasra sur le ʿayn (عين), et le lien wikāʾ (وِكاء), fil dont on serre le récipient. Le réclamant qui décrit l’un des deux suffit, car il peut avoir oublié l’autre, et la connaissance du nombre des dirhams n’est pas exigée, ainsi que l’ont tenu pour valable Aṣbagh (أصبغ), Ibn al-Qāsim (الْقَاسِم) et Ashhab (أشهب). Le revenu de la trouvaille, durant la déclaration, revient au trouveur."
+        },
+        {
+          "cible": "Déclare-la aux portes des mosquées, et mentionne-la à quiconque arrive de Syrie, durant un an",
+          "note": "La mise en valeur rapporte du Muwaṭṭaʾ (الْمُوَطَّأ) le récit de Muʿāwiya (مُعَاوِيَة) ibn ʿAbd Allāh ibn Badr al-Juhanī (الجهني) : son père fit halte sur la route de Syrie, trouva une bourse de quatre-vingts dinars et en fit mention à ʿUmar (عمر) ibn al-Khaṭṭāb (الخطاب). L’évaluation demande si cette bourse est une trouvaille ou une égarée ḍālla (الضَّالَّةِ), et fait comparer le récit aux règles du texte du cours."
+        }
+      ],
+      "points": [
+        "La déclaration est graduée : un an pour le bien considérable, rien pour le dérisoire qui vaut moins du dirham légal, des jours pour l’intermédiaire, et adjugation exclusive pour ce qui se gâte, comme les fruits.",
+        "L’évaluation fait expliquer le principe « le revenu va avec la responsabilité », al-kharāj (الْخَرَاجُ) bi-ḍ-ḍamān (بِالضَّمَانِ) : à celui sur qui pèse la responsabilité revient le revenu, le profit allant de pair avec la charge.",
+        "La [N.d.T.] rend par […] l’omission de la clause du canon 11373/144 sur la peine légale encourue et l’enfant esclave au maître de l’esclave, et restitue le numéro du second verset, imprimé 187 contre 188 standard.",
+        "La définition de l’usurpation par Ibn ʿArafa (عرفة) exclut la prise par traîtrise et par brigandage : la prise du corps du bien, non du seul usufruit, injustement et par contrainte, sans crainte de combat."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "luqaṭa",
+          "ar": "اللُّقْطَةِ",
+          "fr": "la trouvaille, bien ramassé hors de toute garde"
+        },
+        {
+          "translit": "ghaṣb",
+          "ar": "الْغَصْبِ",
+          "fr": "l’usurpation par contrainte"
+        },
+        {
+          "translit": "maghṣūb",
+          "ar": "المغصوب",
+          "fr": "la chose usurpée"
+        },
+        {
+          "translit": "ḍālla",
+          "ar": "الضَّالَّةِ",
+          "fr": "l’animal égaré, perdu"
+        },
+        {
+          "translit": "ḍamān",
+          "ar": "ضمان",
+          "fr": "la responsabilité, la garantie"
+        },
+        {
+          "translit": "al-kharāj",
+          "ar": "الْخَرَاجُ",
+          "fr": "le revenu, le fruit périodique du bien"
+        },
+        {
+          "translit": "bi-ḍ-ḍamān",
+          "ar": "الْخَرَاجُ بِالضَّمَانِ",
+          "fr": "avec la responsabilité, seconde moitié du principe"
+        },
+        {
+          "translit": "ḥāshiya",
+          "ar": "حاشية",
+          "fr": "les gloses marginales du commentaire"
+        },
+        {
+          "translit": "ḥudūd",
+          "ar": "حدود",
+          "fr": "les définitions juridiques d’Ibn ʿArafa"
+        }
+      ],
+      "auteur": "IA-1, tour R885 (25/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-15": {
+      "resume": "Leçon quinze du livre de fiqh (فِقْه) de troisième année secondaire traditionnelle, sur le Mukhtaṣar (مختصر) de l’imam Khalīl (خَلِيل), commenté par al-Dardīr (الدردير) et al-Dasūqī (الدسوقي). Elle traite de la paix ṣulḥ (الصلح) sur le sang pour meurtre ou blessure prémédités ou par erreur : paix du groupe, retour du versé après hémorragie, paix avec le malade, avec l’un de deux avengeurs, avec le mutateur par erreur.",
+      "notes": [
+        {
+          "cible": "que je délimite les jugements de la paix avec le malade lorsqu’il est établi contre quelqu’un une blessure préméditée",
+          "note": "Les objectifs annoncent la paix sur le sang pour la préméditation et l’erreur, puis les cas particuliers : la paix avec le malade blessé préméditamment, avec l’un de deux avengeurs, avec le mutateur par erreur. Le texte est celui du Mukhtaṣar (مختصر) de Khalīl (خَلِيل), imprimé comme quatorzième leçon du quatrième quart, commenté par al-Dardīr (الدردير) et al-Dasūqī (الدسوقي)."
+        },
+        {
+          "cible": "la mise à mort par les serments des parents du sang équivaut à la prise de la compensation pour l’erreur",
+          "note": "Le texte traite d’abord du groupe : si un groupe tue ou mute un membre, la paix avec chacun est valable et le pardon permis. Si l’on a fait la paix avec un mutilé puis il saigne et meurt, ce qui a été versé retourne à l’avengeur du défunt ; sinon la mise à mort par les serments des parents du sang équivaut à la prise de la compensation pour l’erreur, en égard à la latence de la mort après la blessure."
+        },
+        {
+          "cible": "c’est-à-dire cinquante serments que prêtent successivement les avengeurs de la victime",
+          "note": "Le commentaire des termes définit la qasāma (قسامة), avec la qāf (قَاف) ouverte : cinquante serments que prêtent successivement les avengeurs de la victime, définition que la [N.d.T.] déclare conforme au canon de la Risāla (الرسالة). L’arsh (الشح) y est défini comme l’argent dû pour la destruction de ce qui est moindre qu’une vie ; la paix avec le malade est permise d’emblée et devient obligatoire une fois conclue : deux interprétations."
+        },
+        {
+          "cible": "peut réclamer la différence s’il s’est trompé dans l’estimation, mais il ne peut réclamer ce qui a péri",
+          "note": "La règle finale délimite la paix avec le mutateur par erreur : celui qui a versé une somme estimée peut réclamer la différence s’il s’est trompé dans l’estimation, mais il ne peut réclamer ce qui a péri ; c’est la « question du mutilateur », qui revient sur son erreur d’estimation, non sur la perte. L’analyse y associe le prêt à titre de juʿl (جعل) et le partage avec la tribu qui ne supporte pas l’aveu."
+        }
+      ],
+      "points": [
+        "Le texte de Khalīl (خَلِيل) embrasse la paix du groupe, le retour du versé après hémorragie, la qasāma (قسامة) équivalente à la compensation pour l’erreur, puis la paix du malade, de l’un de deux avengeurs et du mutateur par erreur.",
+        "Les [N.d.T.] consignent des variantes de lecture : ijzāʾan (الأجزاء) contre ijtizāʾan (اجْتَزَأَ), fa-hamātu lahu radduhu contre fa-māta (فَمَاتَ) fa-li-waliyyi l-mayyiti radduhu, et le canon web inaccessible derrière CAPTCHA.",
+        "La règle finale se nomme « la question du mutilateur » : réclamer la différence pour l’erreur d’estimation, jamais ce qui a péri, le versé retrouvé étant rendu en nature, en semblable ou en valeur.",
+        "La mise en valeur cite Mālik (مَالِك) et Ibn al-Qāsim (الْقَاسِم) d’après at-Tāj (تاج) wa-l-iklīl (وَالإِكْلِيل) d’al-Mawwāq (المواق) 7/13-17 : la tribu ne supporte pas l’aveu, ou le supporte : deux interprétations."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "ṣulḥ",
+          "ar": "الصلح",
+          "fr": "la paix conventionnelle sur le sang ou les biens"
+        },
+        {
+          "translit": "qasāma",
+          "ar": "قسامة",
+          "fr": "les cinquante serments des avengeurs"
+        },
+        {
+          "translit": "ar-shuh",
+          "ar": "الشح",
+          "fr": "l’arsh, argent dû pour destruction moindre qu’une vie"
+        },
+        {
+          "translit": "mukhtaṣar",
+          "ar": "مختصر",
+          "fr": "l’épitomé de fiqh de l’imam Khalīl"
+        },
+        {
+          "translit": "juʿl",
+          "ar": "جعل",
+          "fr": "le salaire promis contre un fait déterminé"
+        },
+        {
+          "translit": "ad-dimāʾ",
+          "ar": "الدماء",
+          "fr": "les sangs, les atteintes portées à la vie"
+        },
+        {
+          "translit": "taʾwīlān",
+          "ar": "تَأْوِيلَانِ",
+          "fr": "deux interprétations du texte"
+        },
+        {
+          "translit": "khamsīna",
+          "ar": "خمسين",
+          "fr": "cinquante, nombre des serments de la qasāma"
+        },
+        {
+          "translit": "aḥkām",
+          "ar": "أحكام",
+          "fr": "les jugements, les règles juridiques"
+        }
+      ],
+      "auteur": "IA-1, tour R885 (25/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-16": {
+      "resume": "Seizième leçon du livre de fiqh (فِقْه), imprimée quinzième du quatrième quart : la paix conclue par l’un de deux héritiers ou de deux associés dans le Mukhtaṣar (مختصر) de l’imam Khalīl (خَلِيل), commenté par ad-Dardīr (الدَّرْدِيرُ) et marginé par ad-Dasūqī (الدَّسُوقِيُّ). Au programme : l’entrée du déniant, le recours entre associés, la paix contre une chose consommée en dirhams, et la paix sur deux blessures ouvertes préméditée et par erreur.",
+      "notes": [
+        {
+          "cible": "que je délimite les jugements de la paix de l’un de deux associés",
+          "note": "La leçon se fixe trois objectifs : connaître le jugement de la paix de l’un de deux héritiers sans l’autre, délimiter les jugements de la paix de l’un de deux associés, puis représenter ces jugements dans les transactions ; l’introduction rappelle que la paix sur les biens peut survenir de l’un des héritiers ou de l’un des associés qui exténue une chose et fait la paix sur une contrepartie différée."
+        },
+        {
+          "cible": "la paix sur ce qu’il a réclamé est obligatoire pour le déniant",
+          "note": "Lorsque l’un de deux héritiers fait la paix avec le criminel sur la compensation du sang que son frère a niée, elle oblige le déniant au même titre que le bénéficiaire, s’il s’agit d’un droit écrit pour les deux ou d’un droit en absolu ; le blé fait exception à cause de la divergence des savants, et l’excuse dans la sortie ou la représentation fait obstacle à l’entrée du compagnon."
+        },
+        {
+          "cible": "le qāf (قَاف) fermée : une part d’un immeuble indivis",
+          "note": "Le commentaire des termes définit ash-shaqṣ (الشقص) comme une part d’un immeuble indivis ; le [N.d.T.] signale que le terme imprimé en rouge est lu ainsi et commente le bi-shaqq du matn (مَتْن) : la moitié divisée d’un bien indivis. La même section explique yu-shakhkhiṣu (يشخص), se rendre en personne, al-wakāla (الوكالة), l’établissement d’une autre personne à la place de soi, et al-mawḍiḥa (موضحة), la blessure qui découvre l’os."
+        },
+        {
+          "cible": "la préférence vaut la compensation de la blessure ouverte par erreur",
+          "note": "Dans la mise en valeur, Ibn al-Qāsim (الْقَاسِم) répartit la moitié sur les deux blessures dont l’une est connue et l’autre inconnue : la préférence vaut la compensation de la blessure ouverte par erreur et la moitié de la valeur de la moitié. La citation est tirée de l’at-Tāj (تاج) wa-l-iklīl (وَالإِكْلِيل) d’al-Mawwāq (المواق), 7/20 ; le [N.d.T.] consigne un fragment bruité de sa première ligne."
+        }
+      ],
+      "points": [
+        "Le [N.d.T.] consigne quatre variantes de lecture du matn (مَتْن), dont « fa-aṣ-ṣāḥibu-hu (فصاحبه) l-dukhūl (الدخول) » contre la teneur canonique qui donne l’entrée au compagnon de la chose ; le canon web du Mukhtaṣar (مختصر) restait inaccessible au tour.",
+        "« S’il a fait la paix sur vingt de ses cinquante » : l’associé revient avec quarante-cinq, l’autre prend ou délaisse cinq ; le discernement entre déni et aveu est renvoyé à la marge d’ad-Dardīr (الدَّرْدِيرُ), commentée par aṣ-Ṣāwī (الصاوي).",
+        "La paix contre une chose consommée exige un prix de sa valeur ou moins, sinon « un prêt qui engendre un profit » interdit ; la chose consommée doit être licite à la vente.",
+        "ad-Dasūqī (الدَّسُوقِيُّ) est cité sur les deux dettes divergeant en genre, en espèce ou en montant dans un écrit unique ; la valeur de la leçon voit dans la paix un dessein pour une vie paisible, à l’abri des rancunes."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "ash-shaqṣ",
+          "ar": "الشقص",
+          "fr": "la part d’un immeuble indivis"
+        },
+        {
+          "translit": "al-mawḍiḥa",
+          "ar": "موضحة",
+          "fr": "la blessure ouverte qui découvre l’os"
+        },
+        {
+          "translit": "al-wakāla",
+          "ar": "الوكالة",
+          "fr": "l’établissement d’une autre personne à la place de soi"
+        },
+        {
+          "translit": "yu-shakhkhiṣu",
+          "ar": "يشخص",
+          "fr": "se rendre soi-même en personne"
+        },
+        {
+          "translit": "al-muqtaḍā",
+          "ar": "مقتضى",
+          "fr": "le requis par la clause, lu en couche"
+        },
+        {
+          "translit": "ḥawāla",
+          "ar": "الحوالة",
+          "fr": "la cession de dette, préparée pour la leçon suivante"
+        },
+        {
+          "translit": "ad-Dardīr",
+          "ar": "الدَّرْدِيرُ",
+          "fr": "le commentateur du Mukhtaṣar"
+        },
+        {
+          "translit": "ad-Dasūqī",
+          "ar": "الدَّسُوقِيُّ",
+          "fr": "l’auteur de la marge"
+        },
+        {
+          "translit": "al-Mawwāq",
+          "ar": "المواق",
+          "fr": "l’auteur de l’at-Tāj wa-l-iklīl"
+        }
+      ],
+      "auteur": "IA-1, tour R885 (25/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-17": {
+      "resume": "Dix-septième leçon du livre de fiqh (فِقْه), imprimée seizième du quatrième quart : la cession de dette (ḥawāla الحوالة) dans le Mukhtaṣar (مختصر) de Khalīl (خَلِيل), commenté par ad-Dardīr (الدَّرْدِيرُ) et marginé par ad-Dasūqī (الدَّسُوقِيُّ). Définition, jugement d’al-Bājī (الباجي), cinq piliers, conditions : consentement du cédant et du cédé, égalité en montant et en espèce, transfert sur le plus bas discuté, validité sans recours du cédé sur le cédant.",
+      "notes": [
+        {
+          "cible": "que je représente les jugements du cédant dans les rapports financiers",
+          "note": "Les objectifs visent la signification de la cession de dette (ḥawāla الحوالة) et ses piliers, la délimitation de ses jugements et de ses conditions, puis la représentation des jugements du cédant dans les rapports financiers ; l’introduction montre que la responsabilité de la dette quitte l’épaule du débiteur unique pour aller sur l’épaule du cédé solvable."
+        },
+        {
+          "cible": "et l’avis sur lui, pas dans sa revendication, ni sa représentation, ni son prêt",
+          "note": "La fin du matn (مَتْن) règle le jeu des serments : si le débiteur cédé prétend que le cédant a cédé sur autre dette, l’avis revient au cédant par son serment, hors sa revendication, sa représentation et son prêt ; si la parole désigne autre chose que la cession, l’avis revient au receveur ou au maître de l’argent par serment que c’est une représentation ou un prêt."
+        },
+        {
+          "cible": "cela reviendrait à peupler une obligation par une obligation",
+          "note": "La dette transférée doit être celle qui est au débiteur cédé : céder autre chose reviendrait à peupler une obligation par une obligation, ce qui entre dans la vente interdite de la dette contre la dette, ou de l’or contre l’or main contre main ; exception si la dette passée au cédé est comptant et reçue avant la séparation, comme la monnaie d’échange."
+        },
+        {
+          "cible": "il n’y a pas de recours sur lui contre le cédant, jamais",
+          "note": "Ibn ʿAbd al-Barr (ابن عبد البر) conclut dans l’al-Kāfī (الكافي), 2/797, que le droit devient sur le débiteur cédé sans recours contre le cédant, jamais, quand bien même il ferait faillite ou mourrait démuni, sauf tromperie par un homme démuni que le maître du droit ignorait ; le [N.d.T.] consigne un fragment tronqué de la première ligne de la citation."
+        }
+      ],
+      "points": [
+        "Le [N.d.T.] consigne deux variantes de lecture du matn (مَتْن), sur la dette qui s’impose obligatoire et sur le dire de l’avis, contre la teneur attendue par le contexte du šarḥ (الشَّرْح) ; le canon restait inaccessible aux tours W38-W39.",
+        "Cinq piliers sont posés : le cédant, le cédé, le débiteur cédé, la dette transférée, et une formulation qui indique le transfert et le passage, par un signe ou une écriture.",
+        "Al-Bājī (الباجي) juge dans l’al-Muntaqā (الْمُنْتَقَى), 5/66, que la cession n’est pas du genre de la dette contre la dette : le cédant se libère par la cession elle-même, elle est donc du genre du paiement au comptant.",
+        "L’évaluation propose une image chiffrée, cession d’une nourriture mesurée de trois mille dirhams sur un débiteur de mille dirhams prêtés comptant, et la préparation annonce le cautionnement (ḍamān ضمان) et ses genres."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "al-ḥiwāla",
+          "ar": "الحوالة",
+          "fr": "le transfert de la dette d’une obligation à une autre"
+        },
+        {
+          "translit": "al-barāʾa",
+          "ar": "براءة",
+          "fr": "la sécurité des défauts, la quittance"
+        },
+        {
+          "translit": "matn",
+          "ar": "مَتْن",
+          "fr": "le texte de Khalīl imprimé dans la leçon"
+        },
+        {
+          "translit": "ḍamān",
+          "ar": "ضمان",
+          "fr": "le cautionnement, objet de la leçon suivante"
+        },
+        {
+          "translit": "al-Bājī",
+          "ar": "الباجي",
+          "fr": "l’auteur du jugement cité sur la cession"
+        },
+        {
+          "translit": "al-Muntaqā",
+          "ar": "الْمُنْتَقَى",
+          "fr": "son commentaire du Muwāṭaʾ"
+        },
+        {
+          "translit": "al-Kāfī",
+          "ar": "الكافي",
+          "fr": "l’ouvrage d’ibn ʿAbd al-Barr cité en mise en valeur"
+        },
+        {
+          "translit": "az-Zarqānī",
+          "ar": "الزَّرْقَانِيّ",
+          "fr": "l’auteur de la marge expliquant l’égalité des dettes"
+        }
+      ],
+      "auteur": "IA-1, tour R885 (25/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-18": {
+      "resume": "Dix-septième leçon du quatrième quart : la garantie (ḍamān ضمان) dans le Mukhtaṣar (مختصر) de Khalīl (خَلِيل) avec ad-Dardīr (الدَّرْدِيرُ) et ad-Dasūqī (الدَّسُوقِيُّ). Occupation d’une obligation par un droit, permise par le Livre, la Sunna (سُنَّة) et le consensus ; cinq piliers selon ibn al-Ḥājib (الحاجب), trois types du bien, du visage et de la demande, les jugements du garanteur, du malade et du défunt, et de la dette garantie, comptant ou à terme.",
+      "notes": [
+        {
+          "cible": "que je représente les jugements de la garantie dans mes rapports",
+          "note": "Les objectifs portent sur la signification de la garantie (ḍamān ضمان), son jugement et ses types, la délimitation de ses jugements et de ses conditions, puis la représentation de ses jugements dans les rapports ; l’introduction décrit celui qui garantit pour un homme auprès du créancier jusqu’à un terme connu, la garantie étant parmi ce que Dieu a légiféré par miséricorde pour ses serviteurs."
+        },
+        {
+          "cible": "La garantie est l’occupation d’une autre obligation par un droit",
+          "note": "Le compilateur définit la garantie par l’occupation d’une autre obligation par un droit : le maître du droit occupe l’obligation du garanteur avec la première, l’obligation visée étant le genre pour embrasser l’unique et le multiple ; le commentaire en détaille trois types, et ibn ʿārafā (عارفا) définit la garantie comme l’écartement de la dette d’une obligation par son semblable dans une autre."
+        },
+        {
+          "cible": "aux héritiers de repousser ce qui dépasse le tiers",
+          "note": "La garantie du malade au-delà du tiers de son bien est valable mais pas obligatoire : aux héritiers de repousser ce qui dépasse le tiers, et leur approbation les engage tous. Quant au défunt solvable, la validité ne fait l’objet d’aucune divergence et le garanteur reprend de son patrimoine ce qu’il a payé ; de même pour le vivant, solvable ou insolvable, avec retour sur lui."
+        },
+        {
+          "cible": "ils ont divergé sur la prise en charge pour le défunt quand il était insolvable",
+          "note": "Ibn Rušd (رشد) écrit dans al-Muqaddimāt al-mumahhidāt (المقدمات), 2/873, que la prise en charge est permise pour le vivant et le défunt, avec retour de ce qu’il a payé sur le vivant et pas de restitution pour le défunt ; les gens du savoir ont divergé sur la prise en charge pour le défunt insolvable : la majorité la permet, seuls Abū Ḥanīfa (حنيفة) et ath-Thawrī (الثوري) l’ont interdite."
+        }
+      ],
+      "points": [
+        "Le [N.d.T.] signale trois ellipses du tirage ; le canon, shamela شمل 11355/240, confirmé par le šarḥ (الشَّرْح) al-kabīr (الشرح الكبير), restitue le makātib (المكاتب) et l’esclave affranchi ; le tirage porte « pour le défunt insolvable ».",
+        "Cinq piliers selon ibn al-Ḥājib (الحاجب) : celui pour qui on garantit, celui pour qui est la garantie, le garanteur, ce qui est garanté, une formulation comme « je me suis chargé ».",
+        "Trois types : la garantie du bien, celle du visage, la personne du débiteur, et celle de la demande, la recherche du débiteur absent ; la glose ājil (أجل), « qui passe et revient », est dégradée dans le tirage.",
+        "La preuve est donnée par Yūsuf (يُوسُفُ) : « un chargement d’un bât d’âne, et j’en suis réponse », par le hadīth (حَدِيث) d’Abū Umāma (الإمام) dans le Sunan (سنن) d’Abī Dāwūd (دَاوُدُ), et par le consensus."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "ḍamān",
+          "ar": "ضمان",
+          "fr": "la garantie, occupation d’une obligation par un droit"
+        },
+        {
+          "translit": "at-tabarruʿ",
+          "ar": "التبرع",
+          "fr": "l’acte volontaire du responsable"
+        },
+        {
+          "translit": "ghuraymi-hu",
+          "ar": "غريمه",
+          "fr": "son créancier, celui qu’on met à l’aise dans le terme"
+        },
+        {
+          "translit": "ājil",
+          "ar": "أجل",
+          "fr": "la dette à terme qui passe et revient"
+        },
+        {
+          "translit": "jʿala",
+          "ar": "جعل",
+          "fr": "la rémunération fixée pour une œuvre"
+        },
+        {
+          "translit": "al-Ḥājib",
+          "ar": "الحاجب",
+          "fr": "l’auteur du décompte des cinq piliers"
+        },
+        {
+          "translit": "al-Miṣbāḥ",
+          "ar": "المصباح",
+          "fr": "le dictionnaire d’al-Fayyūmī cité pour la langue"
+        },
+        {
+          "translit": "Sunna",
+          "ar": "سُنَّة",
+          "fr": "la tradition prophétique, source de la preuve avec le Livre"
+        }
+      ],
+      "auteur": "IA-1, tour R885 (25/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-19": {
+      "resume": "Dix-huitième leçon du quatrième quart : la garantie de l’absent (ḍamān ضمان) du Mukhtaṣar (مختصر) de Khalīl (خَلِيل) avec ad-Dardīr (الدَّرْدِيرُ). Le défendeur absent qui nie à son retour ne charge plus le garanteur ; celui-ci retourne de ce qu’il a payé, quand bien même évalué, si la dénégation est établie ; il n’est pas réclamé si le débiteur est présent solvable, et le conflit se tranche en faveur du garanteur dans sa plénitude.",
+      "notes": [
+        {
+          "cible": "que je saisisse ce par quoi le garanteur retourne quand il paye",
+          "note": "Les objectifs demandent de connaître les jugements de la garantie de l’absent, de saisir ce par quoi le garanteur retourne quand il paye, et de représenter la position de la garantie et sa responsabilité dans les rapports ; l’introduction rappelle que les juristes ont prêté attention aux situations de la garantie (ḍamān ضمان), prises des récits ou des dires de l’école."
+        },
+        {
+          "cible": "et son accord est permis avec lui comme il est permis avec le créancier",
+          "note": "Le garanteur qui a payé retourne sur le débiteur garanti par l’équivalent de ce qu’il a payé, comme le prêteur : par identité, comme un bien ou une nourriture, ou par estimation ; son accord avec le créancier est permis, quand bien même le paiement se ferait par estimation divergente de l’espèce du droit, et il retourne par le moindre des deux, le droit ou la valeur de ce avec quoi il a accordé."
+        },
+        {
+          "cible": "rien n’oblige le garanteur ; car la garantie s’est annulée",
+          "note": "Si l’on a garanté pour un absent qui nie à son retour, la garantie s’annule : quand l’origine s’annule, la ramification s’annule, comme c’est établi chez les juristes ; de même la promesse de l’amener demain n’oblige que si le droit s’établit par une preuve, et l’aveu fait diverger en deux exégèses, par soupçon de connivence avec le réclamant pour obliger le garanteur."
+        },
+        {
+          "cible": "établis la preuve de ton droit, sinon tu n’as rien",
+          "note": "Al-Māwardī (الماوردي) rapporte la question du caution du visage et du garanteur du bien : au demandeur qui ne prouve pas son droit on dit d’établir la preuve, sinon tu n’as rien, et il ne lui est pas permis de prendre du caution quoi que ce soit ; le [N.d.T.] consigne une référence dégradée dans le tirage, rendue d’après la couche."
+        }
+      ],
+      "points": [
+        "Le [N.d.T.] annonce la récupération du canon web de la clause via l’édition du Mukhtaṣar (مختصر) d’al-Mawwāq (المواق), forme B Unicode normalisée ; la lettre du tirage correspond canon lettre à lettre sur cinq segments cités.",
+        "Trois termes sont glosés : al-maqawwam (مقوَّم), ce qui a une valeur, payé par estimation ; al-aṣl (الأصل), ici le débiteur ; malāʾa-tu-hu (ملاءته), sa capacité de paiement.",
+        "Le droit échéancé est anticipé par la mort du garanteur : son héritier retourne après l’échéance, ou le créancier s’il le laisse ; le passage du détail est dégradé dans le tirage et consigné par le [N.d.T.].",
+        "Le conflit sur la richesse du débiteur se tranche par le dire en faveur du garanteur dans sa plénitude : le maître du droit appuie sa revendication, sauf preuve établie de l’indigence ou renouvellement de la richesse du débiteur."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "al-maqawwam",
+          "ar": "مقوَّم",
+          "fr": "ce qui a une valeur, payé par estimation"
+        },
+        {
+          "translit": "al-aṣl",
+          "ar": "الأصل",
+          "fr": "ici le débiteur, origine de la garantie"
+        },
+        {
+          "translit": "malāʾa-tu-hu",
+          "ar": "ملاءته",
+          "fr": "sa capacité de paiement"
+        },
+        {
+          "translit": "ad-Dardīr",
+          "ar": "الدَّرْدِيرُ",
+          "fr": "le commentateur cité sur la libération de l’origine"
+        },
+        {
+          "translit": "al-Māwardī",
+          "ar": "الماوردي",
+          "fr": "l’auteur de la mise en valeur"
+        },
+        {
+          "translit": "al-Mawwāq",
+          "ar": "المواق",
+          "fr": "l’éditeur du canon du Mukhtaṣar"
+        },
+        {
+          "translit": "Sharʿa",
+          "ar": "الشرع",
+          "fr": "la Loi révélée, garde des biens"
+        },
+        {
+          "translit": "ḍamān",
+          "ar": "ضمان",
+          "fr": "la garantie portée pour le défendeur absent"
+        }
+      ],
+      "auteur": "IA-1, tour R885 (25/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-2": {
+      "resume": "Seconde leçon du livre de fiqh (فِقْه) de troisième année : les classes des denrées et la vente de la denrée avant sa prise en main. Le texte énumère les classes uniques parmi les céréales, les fruits secs et les viandes, interdit la revente du mesuré, pesé ou décompté avant possession, excepté l’estimation globale (al-jazāf الجزاف), les remèdes et les fruits verts, puis traite des ventes corrompues : aléa, dissimulation trompeuse (at-tadlīs التَّدْلِيس) et adultération.",
+      "notes": [
+        {
+          "cible": "que je définisse ce qui compte pour classe unique parmi les denrées",
+          "note": "Les objectifs fixent le programme : définir ce qui compte pour classe unique parmi les denrées et ce qui n’en compte pas ; exposer la règle de la vente de la denrée avant sa prise en main et des ventes corrompues ; illustrer les finalités de la Loi en autorisant la vente et en interdisant le ribā (الربا)."
+        },
+        {
+          "cible": "Le blé, l’orge et l’orge mondé sont d’une classe unique pour ce qui y est licite ou interdit",
+          "note": "Le Compilateur unifie les céréales : le blé, l’orge et l’orge mondé (as-sult) forment une classe unique pour ce qui y est licite ou interdit. Le raisin sec est tout entier d’un type, la datte aussi ; le sésame a des types distincts dans les ventes, où diverge le dire de Mālik (مَالِك), mais un type unique pour la zakāt (زَكَاة)."
+        },
+        {
+          "cible": "quiconque a acheté une denrée ne la revende pas avant de l’avoir prise en possession",
+          "note": "Première situation : la denrée mesurée, pesée ou décomptée ne se revend pas avant la prise de possession, qu’elle soit ribā (الربا) ou non, en vertu du hadith de ʿAbdallāh (عَبْدَاللَّه) b. ʿUmar (عمر) rapporté par al-Bukhārī (الْبُخَارِيّ). Al-ʿAdawī (العَدَوِيّ) y voit la facilité d’accès à la nourriture pour que le fort et le faible y parviennent, et l’utilité du volume et de la mesure."
+        },
+        {
+          "cible": "la règle de la prise en main protège la circulation de la nourriture",
+          "note": "Les visées de la leçon : la distinction des classes des denrées évite de conclure des ventes corrompues croyant qu’elles sont saines, et de proclamer illicite ce qui est licite ; l’interdiction des ventes corrompues garantit que le consentement des deux parties repose sur une chose connue, mesurée et exempte de défauts cachés."
+        }
+      ],
+      "points": [
+        "Les [N.d.T.] confirment la vocalisation d’al-jazāf (الجزاف), l’estimation à l’œil, et celle de l’orge mondé, contre les formes défigurées de la couche OCR, et relèvent le double chapitre imprimé « des ventes et de ce qui leur ressemble ».",
+        "La vente avant prise en main : interdite pour le mesuré, pesé ou décompté ; tolérée pour le jazāf (الجزاف), les remèdes, les fruits verts non pressés, la denrée du prêt (al-qarḍ القرض), la mise en société et la renonciation.",
+        "Le Compilateur illustre l’aléa par la gazelle dont on ne sait si elle existe ni si elle est saine, la bourse contre la vache égarée, la bourse contre la monture perdue, ou le terme lié au retour ignoré d’un voyageur.",
+        "La mise en valeur cite le hadith de ʿUbāda (عبادة) b. aṣ-Ṣāmit (الصامت) rapporté par al-Muslim (المسلم فيه) : l’or, l’argent, le blé, l’orge, la datte et le sel, équivalence contre équivalence, à la main contre la main."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "al-jazāf",
+          "ar": "الجزاف",
+          "fr": "l’estimation globale à l’œil"
+        },
+        {
+          "translit": "al-qarḍ",
+          "ar": "القرض",
+          "fr": "le prêt gratuit"
+        },
+        {
+          "translit": "zakāt",
+          "ar": "زَكَاة",
+          "fr": "l’aumône légale"
+        },
+        {
+          "translit": "Mālik",
+          "ar": "مَالِك",
+          "fr": "l’imam fondateur de l’école mālikite"
+        },
+        {
+          "translit": "at-tadlīs",
+          "ar": "التَّدْلِيس",
+          "fr": "la dissimulation trompeuse d’un défaut"
+        },
+        {
+          "translit": "khilāba",
+          "ar": "خِلاَبَةَ",
+          "fr": "la ruse et la duperie dans la vente"
+        },
+        {
+          "translit": "al-iqāla",
+          "ar": "الإقالة",
+          "fr": "la renonciation, résiliation au prix du vendeur"
+        },
+        {
+          "translit": "al-Muṭaffifīn",
+          "ar": "الْمُطَفِّفِينَ",
+          "fr": "la sourate des fraudeurs"
+        },
+        {
+          "translit": "ash-sharika",
+          "ar": "شركة",
+          "fr": "la mise en société de la denrée"
+        }
+      ],
+      "auteur": "IA-1, tour R885 (25/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-20": {
+      "resume": "Dix-neuvième leçon du quatrième quart : le conditionnement dans la garantie (ḍamān ضمان), suite du Mukhtaṣar (مختصر) de Khalīl (خَلِيل). Le maître du droit (al-mustaḥiqq المستحق) conditionne de prendre du débiteur ou du porteur ; le retard oblige selon trois visages ; puis les invalidants : corruption de ce qui est porté et rémunération du garanteur, sauf achat, vente d’une chose déterminée ou prêt mutuel, selon Ibn ʿAbd as-Salām (ابن عبد السلام).",
+      "notes": [
+        {
+          "cible": "que je connaisse ce qui profite des conditions dans la garantie et ce qui n’en profite pas",
+          "note": "Les objectifs demandent de connaître ce qui profite des conditions dans la garantie (ḍamān ضمان) et ce qui n’en profite pas, de connaître les invalidants, puis de représenter le conditionnement dans les rapports ; l’introduction met en garde contre l’homme qui entre dans les rapports en croyant obligatoires des choses habituelles qui ne l’obligent pas."
+        },
+        {
+          "cible": "qu’il ne l’envoie pas avec, et il est obligé du retard de son maître",
+          "note": "Le compilateur traite le retard : le garanteur est obligé du retard de son maître, insolvable ou solvable, s’il s’est tu ou n’a pas su ; s’il a nié le retard, il jure qu’il ne l’a pas retardé de façon décisive, et le retard du porteur retarde le créancier, sauf serment du maître du droit qu’il n’a pas visé ce retard."
+        },
+        {
+          "cible": "si le porteur rend la rémunération à l’étranger avant que le maître du droit la sache",
+          "note": "Le portage se corrompt par la rémunération du garanteur : s’il paye, il retournerait par ce qu’il a payé avec l’augmentation de la rémunération, ce qui n’est pas permis ; la garantie est une des trois choses qui ne se [font] que pour Dieu, avec le prêt et la fonction [judiciaire]. Si le porteur rend la rémunération à l’étranger avant que le maître du droit la sache, elle ne se corrompt pas selon Ibn al-Qāsim (الْقَاسِم) et d’autres."
+        },
+        {
+          "cible": "la garantie s’annule par la rémunération du garanteur",
+          "note": "La règle condense la leçon : le conditionnement du maître du droit de prendre son droit du débiteur ou du porteur conduit ; celui du garanteur conduit sauf si ce qui est porté est corrompu ; la garantie s’annule par la rémunération du garanteur, excepté dans l’achat ou la vente d’une chose déterminée entre eux deux, ou leur prêt mutuel, sur l’apparent."
+        }
+      ],
+      "points": [
+        "Le [N.d.T.] présente le matn (مَتْن) comme la suite directe de la clause de la leçon 19, canon lettre à lettre ; le tirage porte « excepté s’il faute » dans une lecture, rendu « excepté s’il jure ».",
+        "Deux gloses sont posées : al-mustaḥiqq (المستحق), le maître du droit ; qarḍu-hu-mā (قرضهما), le prêt, ce que tu donnes à un autre de bien pour qu’il règle ; une glose imprimée supplémentaire est dégradée et consignée telle quelle.",
+        "Les exceptions à l’annulation : l’achat ou la vente d’une chose déterminée entre eux deux, et leur prêt mutuel en argent ou en marchandise, permis sur l’apparent selon Ibn ʿAbd as-Salām (ابن عبد السلام).",
+        "L’évaluation n’arme que deux items complets : le troisième est dégradé dans le tirage et consigné par comparaison avec l’introduction et la mise en valeur, qui portent sur les invalidants de la garantie."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "al-mustaḥiqq",
+          "ar": "المستحق",
+          "fr": "le maître du droit"
+        },
+        {
+          "translit": "qarḍu-hu-mā",
+          "ar": "قرضهما",
+          "fr": "leur prêt mutuel"
+        },
+        {
+          "translit": "jʿala",
+          "ar": "جعل",
+          "fr": "la rémunération qui corrompt le portage"
+        },
+        {
+          "translit": "Sharʿa",
+          "ar": "الشرع",
+          "fr": "la Loi révélée, préservation des droits"
+        },
+        {
+          "translit": "ad-Dasūqī",
+          "ar": "الدَّسُوقِيُّ",
+          "fr": "l’auteur de la glose de la mise en valeur"
+        },
+        {
+          "translit": "ar-Rāfiʿī",
+          "ar": "الرافعي",
+          "fr": "le juriste cité sur le paiement par procuration"
+        },
+        {
+          "translit": "al-Qāsim",
+          "ar": "الْقَاسِم",
+          "fr": "l’imam cité sur le rendu de la rémunération"
+        },
+        {
+          "translit": "al-Mukhtaṣar",
+          "ar": "المختصر",
+          "fr": "le matn de Khalīl suivi d’une leçon à l’autre"
+        }
+      ],
+      "auteur": "IA-1, tour R885 (25/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-21": {
+      "resume": "Vingtième leçon du quatrième quart du Mukhtaṣar (مختصر) de l’imam Khalīl (خَلِيل), avec le commentaire d’ad-Dardīr (الدردير) et les marginales d’ad-Dasūqī (الدسوقي) : la pluralité des porteurs, ḥumalāʾ (الحملاء). Les porteurs non-guarantees se divisent la dette par parts ; les porteurs garantees sont chacun suivis par la totalité ; le payeur égalise ensuite sur les porteurs rencontrés, selon l’exemple des six cents, et deux interprétations, taʾwīlān (تَأْوِيلَانِ), closent le retour en propre.",
+      "notes": [
+        {
+          "cible": "que je perçoive les effets de la pluralité des porteurs",
+          "note": "Les objectifs graduent l’apprentissage : connaître les jugements de la pluralité des porteurs, percevoir leurs effets, puis les représenter dans les rapports financiers. La leçon suit l’exposé du cas du porteur unique : elle traite des porteurs garantees et non-guarantees, des formes et jugements de leur pluralité, et des effets qui peuvent en découler, au premier rang desquels le retour du payeur sur l’un des autres porteurs qu’il rencontre."
+        },
+        {
+          "cible": "s’il rencontre un : il prend par cent, puis par deux cents",
+          "note": "La clause du matn règle le retour du payeur : il retourne sur le porteur rencontré pour tout ce qui est sur lui, puis l’égalise. Dans l’exemple des six cents, s’il rencontre un : il prend par cent, puis par deux cents ; un troisième des deux, par cinquante et soixante-quinze ; le quatrième, par vingt-cinq, puis par douze et un demi et par six et un quart, chaque rencontre rapprochant l’égalisation."
+        },
+        {
+          "cible": "la pluralité des porteurs non-guarantees multiplie les dettes par parts",
+          "note": "La règle finale résume le double régime : la pluralité des porteurs non-guarantees multiplie les dettes par parts, aucun n’étant porteur pour l’autre, si bien qu’on ne prend pas un solvable pour un indigent ni un présent pour un absent ; la pluralité des porteurs garantees expose chacun à la totalité, même en présence d’un autre solvable, et a fortiori si l’autre est absent ou mort."
+        },
+        {
+          "cible": "si des porteurs se portent pour une somme dans une seule affaire",
+          "note": "La mise en valeur cite Ibn Rushd (رشد), d’après une référence imprimée dégradée : si des porteurs se portent pour une somme dans une seule affaire, chacun doit ce qui le remplace de la somme sur leur nombre, sauf conditionnement du portage ; et le payeur n’a pas de retour par ce qu’il a payé pour lui-même, position retenue comme correcte contre Abū (أَبُو) Isḥāq (إِسْحَاق) at-Tūnisī (التونسي)."
+        }
+      ],
+      "points": [
+        "Un [N.d.T.] signale que le canon continue après « Deux interprétations » par la clause sur l’époux, texte du cours de la leçon suivante sur les types de la garantie.",
+        "L’exemple des six cents détaille une progression chiffrée : cent, deux cents, cinquante, soixante-quinze, vingt-cinq, puis douze et un demi et six et un quart.",
+        "La mise en valeur cite Ibn Rushd (رشد) : le porteur n’a pas de retour pour ce qu’il a payé pour lui-même, position jugée correcte contre Abū (أَبُو) Isḥāq (إِسْحَاق) at-Tūnisī (التونسي).",
+        "Plusieurs passages dégradés sont consignés dans l’analyse, dont la citation du compilateur sur les porteurs garantees, le tirage rendant la lettre illisible en ces points."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "ḥumalāʾ",
+          "ar": "الحملاء",
+          "fr": "les porteurs, pluriel de ḥamīl, le garanteur"
+        },
+        {
+          "translit": "ḥamīl",
+          "ar": "الحميل",
+          "fr": "le garanteur, le caution"
+        },
+        {
+          "translit": "bi-ḥiṣṣati-hi",
+          "ar": "بحصته",
+          "fr": "sa part, son lot de la dette"
+        },
+        {
+          "translit": "ḍamān",
+          "ar": "ضمان",
+          "fr": "la garantie, le portage"
+        },
+        {
+          "translit": "taʾwīlān",
+          "ar": "تَأْوِيلَانِ",
+          "fr": "deux interprétations, la divergence"
+        },
+        {
+          "translit": "Khalīl",
+          "ar": "خَلِيل",
+          "fr": "l’imam, auteur du Mukhtaṣar"
+        },
+        {
+          "translit": "Mukhtaṣar",
+          "ar": "مختصر",
+          "fr": "l’abrégé de fiqh mālikite, texte du cours"
+        },
+        {
+          "translit": "ad-Dardīr",
+          "ar": "الدردير",
+          "fr": "le commentateur du Mukhtaṣar"
+        },
+        {
+          "translit": "ad-Dasūqī",
+          "ar": "الدسوقي",
+          "fr": "l’auteur des marginales"
+        }
+      ],
+      "auteur": "IA-1, tour R885 (25/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-22": {
+      "resume": "Vingt-et-unième leçon du quatrième quart du Mukhtaṣar (مختصر) de l’imam Khalīl (خَلِيل), avec ad-Dardīr (الدردير) et ad-Dasūqī (الدسوقي) : les types de la garantie (الضمان). La garantie du visage n’est approuvée sur l’apparent que pour une dette et se quittance par la livraison du garanti ; la garantie de la demande vaut même pour le talion ; la leçon règle enfin les conflits entre garanteur et garanti et les questions du procureur du litige.",
+      "notes": [
+        {
+          "cible": "que je représente la gravité de la garantie sur le garanteur et le garanti",
+          "note": "Les objectifs insistent sur la gravité de l’engagement : connaître la garantie du visage, percevoir les jugements du garanteur et du garanti, représenter cette gravité. L’introduction part du besoinneux qui demande un prêt et du prêteur exigeant une personne connue qui garantisse l’emprunteur et s’engage à l’amener au moment du besoin ; garanteur et garanti peuvent alors se disputer, d’où les questions sur le nom de cette garantie et les effets du conflit."
+        },
+        {
+          "cible": "c’est un trope métaphorique en annonçant la partie et en visant le tout",
+          "note": "Le commentaire des termes explique le visage par l’essence : c’est un trope métaphorique en annonçant la partie et en visant le tout. La demande est l’inspection et la recherche ; le garant renvoie à la chefferie, l’autorité dans la langue ; le permissionnaire à la permission, information ou proclamation au sens de l’offre ; le certificataire à la certification, la préservation, d’où le reçu appelé certificat puisqu’il préserve le droit."
+        },
+        {
+          "cible": "l’époux retourne la garantie du visage si elle émane de son épouse",
+          "note": "L’époux retourne la garantie du visage si elle émane de son épouse, même si la dette n’atteint pas le tiers : elle pourrait être emprisonnée, incapable de s’occuper du créancier, ou sortir pour le litige, ce qui serait une ignominie sur lui. La garantie de la demande suit la même règle pour l’époux, tandis que la garantie de la somme a déjà été traitée au-dessus."
+        },
+        {
+          "cible": "a dit : il n’y a sur lui que sa personne, jamais",
+          "note": "La mise en valeur rapporte d’Ibn al-Qāsim (الْقَاسِم) que Mālik (مَالِك) a dit : il n’y a sur lui que sa personne, jamais, et ce même si tu lui as donné beaucoup de termes ; le conditionnement du porteur, lui, est licite. Le garant limité à la personne ne répond donc pas de la somme si elle vient sur lui, l’engagement restant attaché à la seule personne du garanti."
+        }
+      ],
+      "points": [
+        "Un [N.d.T.] consigne que ce passage est la fin du chapitre de la garantie dans le canon, qui enchaîne sur le chapitre de la société, texte du cours de la leçon suivante.",
+        "La garantie du visage n’est approuvée que si sur le garanti il y a une dette : ni talion, ni limite fixée, ni correction, omises ici et mentionnées dans la garantie de la demande.",
+        "Dans le conflit sur le conditionnement, ad-Dasūqī (الدَّسُوقِيُّ) explique « non s’ils divergent » comme l’issue d’une mesure : entre garanteur et demandeur, la parole est celle du garanteur, avec serment.",
+        "Plusieurs fragments dégradés sont consignés, dont la définition de la garantie de la demande et la valeur de la leçon, le tirage étant illisible en ces points."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "aḍ-ḍamān",
+          "ar": "ضمان",
+          "fr": "la garantie, engagement sur autrui"
+        },
+        {
+          "translit": "al-shaqṣ",
+          "ar": "الشقص",
+          "fr": "le visage, l’essence du garanti"
+        },
+        {
+          "translit": "ḥudūd",
+          "ar": "حدود",
+          "fr": "les limites fixées, peines légales"
+        },
+        {
+          "translit": "ṣulḥ",
+          "ar": "الصلح",
+          "fr": "la correction, composition amiable"
+        },
+        {
+          "translit": "qāḍī",
+          "ar": "القاضي",
+          "fr": "le juge qui stoppe le revendicateur"
+        },
+        {
+          "translit": "ad-Dasūqī",
+          "ar": "الدَّسُوقِيُّ",
+          "fr": "l’auteur des marginales, cité sur la divergence"
+        },
+        {
+          "translit": "al-Qāsim",
+          "ar": "الْقَاسِم",
+          "fr": "disciple de Mālik, rapporte sa parole"
+        },
+        {
+          "translit": "Mālik",
+          "ar": "مَالِك",
+          "fr": "l’imam de Médine"
+        }
+      ],
+      "auteur": "IA-1, tour R885 (25/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-23": {
+      "resume": "Vingt-troisième leçon qui ouvre le chapitre de la société (الشركة) : le Mukhtaṣar (مختصر) de l’imam Khalīl (خَلِيل), avec ad-Dardīr (الدردير) et ad-Dasūqī (الدسوقي), la définit comme l’autorisation dans le disposition de tous deux avec eux-mêmes ; elle n’est approuvée que des gens du mandat et du confiance, s’oblige par deux ors, deux papiers ou deux objets estimés le jour de l’apport, et règle le sort du bien mélangé ou perdu.",
+      "notes": [
+        {
+          "cible": "que je connaisse le concept de la société, de qui elle est approuvée et par quoi elle se conclut",
+          "note": "Les objectifs déroulent les trois questions du cours : connaître le concept de la société, de qui elle est approuvée et par quoi elle se conclut. L’introduction rappelle le besoin humain de coopérer et de se compléter pour acquérir les biens et attirer les profits, et le risque de s’associer avec qui n’a pas la capacité ou ignore les conséquences ; le fiqh islamique vient alors avec l’exposé clarificateur et le détail complet des jugements de la société."
+        },
+        {
+          "cible": "l’usage : ce sur quoi les âmes se sont établies à l’attestation des intellects",
+          "note": "Le commentaire des termes définit le mandat comme la délégation, plaçant un autre à sa place dans les contrats et les dispositions ; le confiance comme l’acceptation de l’agence ; l’usage comme ce sur quoi les âmes se sont établies à l’attestation des intellects ; l’échange comme la vente d’une monnaie contre une autre, du dinar contre les dirhams ; et le perdu comme ce qui s’en va et se perd."
+        },
+        {
+          "cible": "c’est que la chose soit entre deux et qu’aucun des deux ne s’y tienne seul",
+          "note": "Selon la langue, Ibn Fāris (الفار) fait dériver le nom de deux origines : la cohabitation, opposée au fait de se tenir seul, et l’extension ; la société est que la chose soit entre deux et qu’aucun des deux ne s’y tienne seul. Selon le terme, le compilateur la définit par l’autorisation dans le disposition de tous deux avec eux-mêmes : chacun des deux associés autorise son compagnon, et le duel n’exclut pas d’être plus de deux."
+        },
+        {
+          "cible": "je suis le troisième des deux associés tant qu’aucun des deux n’a trahi son compagnon",
+          "note": "La preuve de la légitimation est le Livre, la Sunna (سُنَّة) et le consensus. Le hadith élevé rapporté par Abū (أَبُو) Hurayra promet : « je suis le troisième des deux associés tant qu’aucun des deux n’a trahi son compagnon ». Al-Munāwī (المناوي) y lit le secours et la bénédiction retirés dès la trahison du dépôt ; aṭ-Ṭayyibī (الطيبي) y voit une expression empruntée, la bénédiction mise au rang de l’argent mélangé."
+        }
+      ],
+      "points": [
+        "Un [N.d.T.] situe le passage au début du chapitre de la société dans le canon, la clause suivante sur la société négociable ouvrant le texte du cours de la leçon suivante.",
+        "Si les deux biens ont été mélangés, dût-ce par voie de jugement, chaque associé garantit le bien de la société ; sinon le perdu est de chacun à son maître, et sur le détruit, la moitié du prix.",
+        "La mise en valeur cite le Muwaṭṭaʾ (الْمُوَطَّأ) de Mālik (مَالِك) : l’achat suivi de revente à soi-même n’est qu’un prêt à remboursement différé, mais associer à la moitié d’une marchandise due puis la vendre en entier est licite.",
+        "La société n’est pas approuvée par l’or de l’un et le papier de l’autre, ni par deux aliments divergents, car cela mènerait à vendre l’aliment avant sa saisie."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "shirka",
+          "ar": "الشركة",
+          "fr": "la société, autorisation réciproque du disposition"
+        },
+        {
+          "translit": "šurakāʾ",
+          "ar": "الشركاء",
+          "fr": "les associés, pluriel imprimé"
+        },
+        {
+          "translit": "ašrāk",
+          "ar": "الإشراك",
+          "fr": "seconde forme plurielle imprimée pour associés"
+        },
+        {
+          "translit": "Sunna",
+          "ar": "سُنَّة",
+          "fr": "la tradition prophétique, source de la preuve"
+        },
+        {
+          "translit": "Hurayra",
+          "ar": "هريرة",
+          "fr": "compagnon du Prophète, rapporteur du hadith"
+        },
+        {
+          "translit": "al-Munāwī",
+          "ar": "المناوي",
+          "fr": "commentateur du hadith, auteur du Fayḍ al-qadīr"
+        },
+        {
+          "translit": "aṭ-Ṭayyibī",
+          "ar": "الطيبي",
+          "fr": "cité sur l’emprunt de l’expression divine"
+        },
+        {
+          "translit": "al-Muwaṭṭaʾ",
+          "ar": "الْمُوَطَّأ",
+          "fr": "le recueil de Mālik, source de la mise en valeur"
+        },
+        {
+          "translit": "Fāris",
+          "ar": "الفار",
+          "fr": "le lexicographe Ibn Fāris"
+        }
+      ],
+      "auteur": "IA-1, tour R885 (25/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-24": {
+      "resume": "Vingt-quatrième leçon du chapitre de la société : la mufāwaḍa (المفاوضة), où chacun des deux associés absout à l’autre le disposition, générale ou particulière. Le Mukhtaṣar (مختصر) de l’imam Khalīl (خَلِيل), avec ad-Dardīr (الدردير) et ad-Dasūqī (الدسوقي), énumère les dispositions permises : don, achat de marchandises, prêt pour négoce, dépôt avec excuse ; puis les comportements qui font s’insérer l’associé, du preneur de muḍāraba (الْمُضَارَبَةِ) au négociateur d’un dépôt.",
+      "notes": [
+        {
+          "cible": "que je représente les jugements de certains types de la société dans les dispositions",
+          "note": "Les objectifs annoncent le concept de la société de mufāwaḍa (المفاوضة), ses jugements et la représentation de certains types dans les dispositions. L’introduction met en scène un marchand qui propose à un ami de s’associer sur la base de l’absolu de chacun des deux à l’autre du droit du disposition ; d’où la recherche du concept de cette société et de ses jugements, pour avancer en connaissance de cause."
+        },
+        {
+          "cible": "le retrait (al-īqāl) : que l’on dénoue ce que l’on a vendu de la société à autre",
+          "note": "Le commentaire des termes outille la lecture : le retrait, al-īqāl (الإقالة), dénoue ce que l’on a vendu de la société à autre ; la revente vend la marchandise au prix de son achat ; l’achat de marchandises, al-ibḍāʿ (الإبضاع), acquiert pour la société de son bien ; le prêt pour négoce, al-muqāraḍa (المقارِض), avance une part du bien contre une part connue du profit ; le dépôt, al-wadīʿa (الوديعة), confie le bien à un homme de confiance."
+        },
+        {
+          "cible": "la société de mufāwaḍa n’est pas enfreinte par l’isolation de l’un des deux associés par une chose",
+          "note": "La mufāwaḍa (المفاوضة) n’est pas enfreinte par l’isolation de l’un des deux associés par une chose autre que le bien de la société, dans laquelle il œuvre pour lui-même. Elle est de deux types : générale, quand chacun absout l’autre dans tous les types ; particulière, quand l’absolu se limite à un type. Le don sans autorisation exige que l’associé se soit fait piocher, ou que le don soit peu, comme le prêt d’un ustensile."
+        },
+        {
+          "cible": "tout associé est mélangeur, et tout mélangeur n’est pas associé",
+          "note": "La mise en valeur cite Ibn Rushd (رشد) al-Jadd : tout associé est mélangeur, et tout mélangeur n’est pas associé, le mélange étant plus général que la société ; la distinction s’appuie sur le verset des associés chicanant et de l’homme remis entièrement à un autre, avec les versets vérifiés par [N.d.T.] et la source annotée المقدمات الممهات, par résumé."
+        }
+      ],
+      "points": [
+        "Un [N.d.T.] aligne le canon arabe clause par clause et situe la borne de leçon à « وكل وكيل يرد على حاضر لم يتول », reprise par la leçon suivante.",
+        "La parole « dût l’autre refuser » porte le retour à tout ce qui précède, du faire don jusqu’à l’acceptation du rendu pour défaut ancien, et à ce qui précède seulement.",
+        "S’insère qui prend une muḍāraba (الْمُضَارَبَةِ) d’un étranger, car elle n’est pas de la négoce ; l’emprunteur d’une bête de somme sans autorisation et le négociateur d’un dépôt s’insèrent aussi, au profit et à la perte.",
+        "La valeur de la leçon souligne que la Loi élargit le cercle des dispositions par l’attraction des clients, si cela réalise des intérêts et rapporte profit et renom."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "mufāwaḍa",
+          "ar": "المفاوضة",
+          "fr": "société d’absolu réciproque du disposition"
+        },
+        {
+          "translit": "al-ibḍāʿ",
+          "ar": "الإبضاع",
+          "fr": "l’achat de marchandises pour la société"
+        },
+        {
+          "translit": "al-muqāraḍa",
+          "ar": "المقارِض",
+          "fr": "le prêt pour négoce contre part du profit"
+        },
+        {
+          "translit": "al-wadīʿa",
+          "ar": "الوديعة",
+          "fr": "le dépôt du bien chez un homme de confiance"
+        },
+        {
+          "translit": "muḍāraba",
+          "ar": "الْمُضَارَبَةِ",
+          "fr": "le prêt à partager, louage de personne contre part du profit"
+        },
+        {
+          "translit": "yuqīl",
+          "ar": "يُقِيلَ",
+          "fr": "il retire, dénoue la vente faite par la société"
+        },
+        {
+          "translit": "yuwālī",
+          "ar": "يُوَالِي",
+          "fr": "il revend au prix de l’achat"
+        },
+        {
+          "translit": "infirād",
+          "ar": "انفراد",
+          "fr": "l’isolation, œuvre de l’associé pour lui-même"
+        },
+        {
+          "translit": "khalīṭ",
+          "ar": "الخليط",
+          "fr": "le mélangeur, plus général que l’associé"
+        }
+      ],
+      "auteur": "IA-1, tour R885 (25/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-25": {
+      "resume": "Vingt-cinquième leçon qui achève le chapitre de la société : l’associé de la mufāwaḍa (المفاوضة) comme agent de l’autre, le profit et la perte à la mesure des deux biens, la dissolution par condition de disparité, le don, le prêt à terme et la libation après le contrat ; puis les jugements du différend : détruit et perte, ce qui convient, la moitié, la preuve, le douaire ṣadāq (الصداق) versé du bien de la société.",
+      "notes": [
+        {
+          "cible": "que je représente les jugements de la société de mufāwaḍa dans certaines situations financières",
+          "note": "Les objectifs visent quelques jugements de la société de mufāwaḍa (المفاوضة), les dispositions des deux associés et leur représentation dans des situations financières. L’introduction décrit l’associé devenu, par le contrat de participation, comme l’agent de son associé dans des espèces de dispositions ; quand un profit se réalise et que la perte est possible, un différend naît et des procès s’ouvrent, d’où la nécessité de connaître ce qui leur est dû et ce qui leur est admissible."
+        },
+        {
+          "cible": "le profit et la perte à la mesure des deux biens",
+          "note": "Le profit et la perte sont à la mesure des deux biens ; la société se dissout par condition de disparité, et chacun garde une récompense de son œuvre pour l’autre. L’associé est comme un agent pour l’autre sans agence véritable : il rend sur le présent à qui il n’a pas délégué, comme l’absent si son absence s’est éloignée, sinon il attend, plus instruit de l’affaire du vendu."
+        },
+        {
+          "cible": "la parole est au revendicateur du détruit, qui est ce qui est né sans son mouvement",
+          "note": "Dans le différend sur le détruit et la perte, la parole est au revendicateur du détruit, qui est ce qui est né sans son mouvement, et de la perte, née de son mouvement, car il est dépositaire du bien de la société. Si son mensonge apparaît par preuve ou indices, il garantit et il est gage ; pour ce qui convient, nourriture et vêtement, il est accrédité sans serment."
+        },
+        {
+          "cible": "son absence de réclamation auprès de son associé dans cette durée démontre sa véracité",
+          "note": "Si l’un des deux verse le douaire de sa femme du bien de la société, la parole est au verseur, tant que le temps ne s’est pas allongé comme une année ; sinon, elle est à qui revendique le bien particulier, car son absence de réclamation auprès de son associé dans cette durée démontre sa véracité. La reconnaissance d’une dette après séparation ou mort vaut témoignage hors de la part du reconnaissant."
+        }
+      ],
+      "points": [
+        "Un [N.d.T.] consigne que le tirage coupe le matn au milieu de la dernière clause, à « وإلا ببينة على », la suite canonique étant reprise clause par clause dans le troisième axe.",
+        "Le commentaire des termes glose la perte comme le contraire du profit, le détruit comme la chose qui périt, et ce qui convient comme ce qui est approprié.",
+        "La mise en valeur cite l’émirant al-Bahrām (بهرام) d’après son al-Shāmil (الشامل), condensant les clauses du matn : dépôt négocié, dissolution par condition de préférence, don et prêt après contrat.",
+        "La préparation annonce la société de l’ʿinān (عَنَانَ), dont la leçon suivante dégagera concept, jugement et permissions ; la valeur de la leçon rappelle que la Loi bénie pose des règles garantissant les droits."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "al-khusr",
+          "ar": "خُسْرٍ",
+          "fr": "la perte, contraire du profit"
+        },
+        {
+          "translit": "at-tabarruʿ",
+          "ar": "التبرع",
+          "fr": "le don sans contrepartie"
+        },
+        {
+          "translit": "al-lāʾiq",
+          "ar": "اللائق",
+          "fr": "ce qui convient, ce qui est approprié"
+        },
+        {
+          "translit": "at-talaf",
+          "ar": "تلف",
+          "fr": "le détruit, la chose qui périt"
+        },
+        {
+          "translit": "tālif",
+          "ar": "التالف",
+          "fr": "détruit, se dit de la chose périe"
+        },
+        {
+          "translit": "ṣadāq",
+          "ar": "الصداق",
+          "fr": "le douaire versé du bien de la société"
+        },
+        {
+          "translit": "shāhid",
+          "ar": "الشاهد",
+          "fr": "témoin, statut du reconnaissant hors de sa part"
+        },
+        {
+          "translit": "al-Bahrām",
+          "ar": "بهرام",
+          "fr": "l’émirant, auteur de l’al-Shāmil"
+        },
+        {
+          "translit": "ʿinān",
+          "ar": "عَنَانَ",
+          "fr": "la société de l’ʿinān, annoncée pour la leçon suivante"
+        }
+      ],
+      "auteur": "IA-1, tour R885 (25/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-26": {
+      "resume": "Seconde leçon du chapitre de la société du livre de fiqh : la société d’ʿinān (عَنَانَ), où chaque associé garde la main sur sa part et ne dispose qu’avec le consentement de son associé. À partir du متن de Khalīl (خَلِيل), la leçon étudie la condition du déni de l’istibdād (استبداد), la délégation d’achat, le dénouement du prix, la retenue comme gage, puis ce qui est permis ou non entre les deux associés.",
+      "notes": [
+        {
+          "cible": "que je connaisse le concept de la société d’ʿinān et son jugement",
+          "note": "La leçon poursuit un double objectif : connaître la société d’ʿinān (عَنَانَ), celle où chaque associé garde la main sur sa part et ne dispose qu’avec le consentement de son associé, et la représenter dans ses affaires financières ; elle est la seconde leçon du chapitre de la société, après celle de la mufāwaḍa (المفاوضة), dont l’introduction rappelle le chemin du droit et de la conduite dans les affaires."
+        },
+        {
+          "cible": "qu’ils s’accordent sur la société dans les poussins",
+          "note": "Khalīl (خَلِيل) permet aux deux possesseurs d’oiseau et de poule de s’accorder sur la société dans les poussins : chacun laisse l’autre aux mains de ce qu’il a du bien de la société, à cause du besoin de couvaison et d’entretien, afin que chaque oiseau reste à la propriété de son propriétaire."
+        },
+        {
+          "cible": "il dénoue (wa-naqada) : il paie le prix en numéraire",
+          "note": "Le commentaire des termes explique que dénouer, wa-naqada (وانقد), c’est payer le prix en numéraire. Celui qui dénoue pour son ordonneur engendre l’achat pour lui, et ce prêt à terme est libre de condition : l’acheteur ne peut retenir la marchandise, sauf si l’ordonneur a dit « dénoue pour moi et retiens-la », alors elle est comme le gage (رَهْن), plus forte en droit et dans la garantie."
+        },
+        {
+          "cible": "le nom de ce par quoi la bête est conduite",
+          "note": "Dans la langue, l’ʿinān (عَنَانَ), avec la kasra de la ʿayn (عين) et l’allègement du nūn (نُون), est le nom de ce par quoi la bête est conduite : l’associé qui ne fait pas d’acte sans la permission de son compagnon est comme celui qui a pris sa bride ; avec la fatha, c’est le nom de la pluie ou du nuage."
+        }
+      ],
+      "points": [
+        "La définition d’Ibn ʿĀrafa (عارفا) fait de l’ʿinān (عَنَانَ) la société de l’associé désigné, non la mufāwaḍa (المفاوضة), ou la société dans une chose déterminée.",
+        "Ibn Rushd (رشد) cite la permission de l’ʿinān (عَنَانَ) parmi l’ensemble des hommes et la coutume des gens des marchés [al-Fatāwā (فَتَاوَى) al-Mahdiyya 3/37].",
+        "La [N.d.T.] consigne que le tirage coupe le متن au milieu de la clause « حبسها », que le canon Daman porte l’artefact d’OCR « إلا لكبصيرة المشتري » et que le tirage porte « إلا ليصير المشترى ».",
+        "La mise en valeur, tirée d’al-Bayān (الْبَيَان) wa-t-taḥṣīl (والتحصيل) 5/12, oppose le prêt sans besoin, qui n’a pas de mal, au prêt en vue de la vente et de l’achat, qui n’a pas de bien."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "ʿinān",
+          "ar": "عَنَانَ",
+          "fr": "société où chacun garde la main sur sa part"
+        },
+        {
+          "translit": "mufāwaḍa",
+          "ar": "المفاوضة",
+          "fr": "société où les mains des associés sont libres"
+        },
+        {
+          "translit": "istibdād",
+          "ar": "استبداد",
+          "fr": "appropriation unilatérale, déniée par condition"
+        },
+        {
+          "translit": "wa-naqada",
+          "ar": "وانقد",
+          "fr": "il dénoue : il paie le prix en numéraire"
+        },
+        {
+          "translit": "al-baṣīra",
+          "ar": "البصير",
+          "fr": "clairvoyance, la science et l’expérience"
+        },
+        {
+          "translit": "juʿl",
+          "ar": "جعل",
+          "fr": "rémunération fixée pour une prestation"
+        },
+        {
+          "translit": "ṭayratin",
+          "ar": "طَيْرَةٍ",
+          "fr": "la poule, femelle de l’oiseau"
+        },
+        {
+          "translit": "farākh",
+          "ar": "الْفِرَاخِ",
+          "fr": "les poussins, objet de la société des volailles"
+        },
+        {
+          "translit": "salaf",
+          "ar": "سلف",
+          "fr": "le prêt à terme qui engendre l’achat"
+        }
+      ],
+      "auteur": "IA-1, tour R885 (25/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-27": {
+      "resume": "Avant-dernière leçon du chapitre de la société : deux espèces propres à l’école malikite, la société du جبر, qui contraint l’acheteur au marché à partager sa marchandise avec les marchands de même marchandise, et la société du travail entre deux ouvriers ou plus. Le متن de Khalīl (خَلِيل) donne leurs jugements, leurs conditions et leurs causes de dissolution, avec les exemples des médecins, des chasseurs et des fouisseurs de mines.",
+      "notes": [
+        {
+          "cible": "que je connaisse la société du جبر et du travail, leur jugement et leurs conditions",
+          "note": "Les objectifs annoncent la connaissance de deux espèces propres à l’école malikite : la société du جبر, l’obligation faite à l’acheteur au marché de partager la marchandise avec les marchands de la même marchandise, et la société du travail entre deux ouvriers ou plus, avec leurs jugements et leurs conditions."
+        },
+        {
+          "cible": "si l’on a acheté une chose au marché",
+          "note": "Khalīl (خَلِيل) rend la contrainte possible selon six conditions : l’achat dans son marché, pour le commerce, le commerce dans la contrée ; le demandeur présent au marché au moment de l’achat, des marchands de cette marchandise, et muet à ce moment. Pour la ruelle, deux dires, dont le plus prépondérant est l’absence de contrainte."
+        },
+        {
+          "cible": "l’imam a concédé au peuple de la contrée une concession (iqṭāʿ)",
+          "note": "Le terme aqaṭaʿahu (أقطعه) explique la concession iqṭāʿ (إقطاع) : l’imam la concède au peuple d’une contrée et leur fait sur elle un revenu ; la règle vaut pour le reste de l’œuvre dans les mines, dont l’héritier n’a pas le droit, et pour le trésor enfoui, rukāz (ركاز), l’enterrement de l’ignorance."
+        },
+        {
+          "cible": "la société des corps n’est pas permise en aucun cas",
+          "note": "La mise en valeur confronte les écoles : ash-Shāfiʿī (الشافعي) refuse la société des corps en aucun cas ; Abū Ḥanīfa (حنيفة) la permet entre artisans, non dans la chasse ni le ramassage du bois ; ash-Shaibānī (الشَّبَانِي) l’admet en deux boutiques si l’œuvre est une seule ; chez les Malikites, chacun garantit ce que son compagnon accepte."
+        }
+      ],
+      "points": [
+        "La société du جبر exige six conditions : trois dans la chose achetée (dans son marché, pour le commerce, dans la contrée) et trois dans le demandeur (présent au marché, des marchands de cette marchandise, muet au moment de l’achat).",
+        "La société du travail est permise sans contrat : union dans le travail (deux tisserands), liaison (filage et tissage), égalisation, approche par coutume, coopération même en deux lieux, comme deux tisserands avec deux paniers.",
+        "La [N.d.T.] note que la leçon couvre deux espèces, الجبر والعمل, pour un seul متن, celui du الجبر : les clauses canoniques du العمل, « وكبيع وجيه مال خامل بجزء من ربحه », sont citées dans le cours.",
+        "L’héritier n’a pas droit au reste de l’œuvre dans les mines, que l’imam peut concéder ; la maladie et l’absence de deux jours s’annulent, si ce n’est beaucoup ; sur leur annulation comme l’exacte, il y a hésitation."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "jabr",
+          "ar": "الجبر",
+          "fr": "l’obligation d’associer les marchands de la même marchandise"
+        },
+        {
+          "translit": "qaniyya",
+          "ar": "وقنية",
+          "fr": "s’approprier la marchandise pour le commerce"
+        },
+        {
+          "translit": "rukāz",
+          "ar": "ركاز",
+          "fr": "le trésor enfoui, l’enterrement de l’ignorance"
+        },
+        {
+          "translit": "aqaṭaʿahu",
+          "ar": "أقطعه",
+          "fr": "il lui a concédé un revenu sur la contrée"
+        },
+        {
+          "translit": "at-taʿāwun",
+          "ar": "التعاون",
+          "fr": "la coopération entre les associés, même en deux lieux"
+        },
+        {
+          "translit": "kirkāz",
+          "ar": "بكركاز",
+          "fr": "le pic des fouisseurs de trésors"
+        },
+        {
+          "translit": "maʿdin",
+          "ar": "ومعدن",
+          "fr": "la mine, objet de la fouille des associés"
+        },
+        {
+          "translit": "yawmayn",
+          "ar": "كيومين",
+          "fr": "deux jours, durée d’annulation de maladie et d’absence"
+        },
+        {
+          "translit": "ṣaḥīḥa",
+          "ar": "كالصحيحة",
+          "fr": "l’exacte, celle qui ne fait pas de doute"
+        }
+      ],
+      "auteur": "IA-1, tour R885 (25/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-28": {
+      "resume": "Dernière leçon du chapitre de la société : la société du ذمم, achat à crédit sans capital appuyé sur la considération et la confiance dont jouissent les associés, et la société des وجوه du notoire et du méconnu, jugée dissoute. Le متن de Khalīl (خَلِيل) ajoute les jugements du partage : redemande des loyers, ce qui ne se partage pas, plafond du bas, monture du cavalier et moulin relevé par un associé.",
+      "notes": [
+        {
+          "cible": "que je connaisse les jugements de la société du ذمم",
+          "note": "La société du ذمم est l’achat d’une marchandise sans capital, en s’appuyant sur la considération des associés et la confiance des commerçants en eux, à condition que le rendement soit entre les deux : une société sur le ذمم sans capital ni artisanat, qui clôt le chapitre de la société."
+        },
+        {
+          "cible": "une description qui fait que la charge incombe à l’homme et pèse sur lui",
+          "note": "Le commentaire des termes précise le ذمم : dans la langue, l’engagement ; dans la loi, une description qui fait que la charge incombe à l’homme et pèse sur lui. Le wa-jīh (وجيه) a une part et un rang ; le khāmil (خامل) est tombé dans la négligence, sans renommée."
+        },
+        {
+          "cible": "la société n’a été rendue licite que pour deux raisons",
+          "note": "La société du ذمم n’a été rendue licite que pour deux raisons : que les deux associés soient connus par la garantie, ḍamāna (ضمان), confiés et honorés de ce qui les entoure, et qu’ils déterminent dans le bien une espèce et un type ; « porter à mon compte et je porte au tien », « avance à mon compte et j’avance au tien » relèvent du chapitre de la garantie par salaire."
+        },
+        {
+          "cible": "cela est un risque et une spéculation",
+          "note": "Dans la mise en valeur, Ibn Rushd (رشد) rapporte que Mālik ne permet pas le ذمم : chacun dit à son compagnon « porte à mon compte la moitié de ce que j’ai acheté », et cela est un risque et une spéculation ; Abū Ḥanīfa (حنيفة) permet la société des وجوه par procuration valable dans l’immédiat, mais Ibn Rushd répond que cela n’est pas valable, car cela leur est inconnu."
+        }
+      ],
+      "points": [
+        "La société des وجوه est empêchée : Ibn al-Qasar, cité par al-Qarāfī (القرافي) [adh-Dhakhīra (الذخيرة) 8/29], rappelle que les deux associés doivent lier un bien ou un corps au contrat ; le rendement inconnu est un risque, un interdit.",
+        "Après la dissolution, les associés se redemandent les loyers : celui de trois mille réclame à chacun mille dirhams des deux tiers, celui de deux mille prend les deux tiers du loyer, celui de mille le tiers.",
+        "L’[N.d.T.] signale : le متن passe directement à « وباشتراكهما بالذمم » sans la condition d’ouverture « إن كنا معلومين بالضمانة » ; le tirage lit le pluriel « ويستوفون » contre le singulier « ويستوفي ».",
+        "Le plafond est jugé pour le bas [Zukhruf (الزخرف) : 32] ; la monture est pour le cavalier, pas pour le conducteur ; « ce qui n’est pas attaché au mors » n’a lieu que par l’usage ou une indication."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "ḏamm",
+          "ar": "الذمم",
+          "fr": "l’engagement, la charge qui pèse sur l’homme"
+        },
+        {
+          "translit": "wajīh",
+          "ar": "وجيه",
+          "fr": "celui qui a une part et un rang, le notoire"
+        },
+        {
+          "translit": "khāmil",
+          "ar": "خامل",
+          "fr": "tombé dans la négligence, sans renommée"
+        },
+        {
+          "translit": "ḍamāna",
+          "ar": "ضمان",
+          "fr": "la garantie des associés, gage de confiance"
+        },
+        {
+          "translit": "raḥā",
+          "ar": "رَحًى",
+          "fr": "le moulin, dont le rendement se partage"
+        },
+        {
+          "translit": "dābba",
+          "ar": "الدابة",
+          "fr": "la monture, dont le travail vaut capital"
+        },
+        {
+          "translit": "ghalla",
+          "ar": "الغلة",
+          "fr": "le rendement, partagé entre les associés"
+        },
+        {
+          "translit": "saqf",
+          "ar": "السقف",
+          "fr": "le plafond, jugé pour le bas quand ils se disputent"
+        },
+        {
+          "translit": "mirḥāḍ",
+          "ar": "مِرْحَاضٍ",
+          "fr": "la latrine dont le balayage pèse au titulaire du bas"
+        }
+      ],
+      "auteur": "IA-1, tour R885 (25/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-29": {
+      "resume": "Annexe du livre : sous le titre فهرس الأعلام, onze notices biographiques des auteurs dont les ouvrages constituent la matière enseignée, d’Ibn ʿĀchir (عَاشِر) à Ibn ʿAbd as-Salām (السلام). Chaque notice donne la filiation complète, la nnisba, le rang dans l’école, les écrits et l’année du décès, de Fès et Meknès au Caire, Damas et Tunis.",
+      "notes": [
+        {
+          "cible": "les biographies succinctes des onze auteurs",
+          "note": "Après la dernière leçon, l’annexe donne sous le titre فهرس الأعلام les biographies succinctes des onze auteurs dont les ouvrages et les commentaires constituent la matière enseignée ; chaque notice livre la filiation complète, la nnisba, le rang dans l’école, les écrits les plus connus et l’année du décès, sur les pages 216-218 du tirage."
+        },
+        {
+          "cible": "Il se distingua en dictant l’arabe à al-Azhar",
+          "note": "Muḥammad ibn Abī Bakr (محمد بن أبي بكر), al-Badr ad-Damyāṭī (الدِّمْيَاطِيّ) connu comme Ibn ad-Damāmīnī (الدماميني), naquit à Alexandrie et s’installa au Caire auprès d’Ibn Khaldūn (خلدون) ; il se distingua en dictant l’arabe à al-Azhar ; parmi ses écrits Tuḥfat al-gharīb (غريب), Shams al-maghrib (المغرب) et le sharḥ (شَرْح) li-ṣaḥīḥ al-Bukhārī (الْبُخَارِيّ) ; il est décédé l’an 827 de l’Hégire."
+        },
+        {
+          "cible": "juriste à qui aboutit la direction des Mālikites de son époque",
+          "note": "ad-Damīrī (الدميري), juriste à qui aboutit la direction des Mālikites (المالكي) de son époque, égyptien dont la nnisba remonte à Mirra, village proche de Damiette ; il occupa la judicature en Égypte seul l’an 791-792 ; parmi ses écrits ash-Shāmil (الشامل) dans le fiqh de l’imam Mālik (مَالِك) et trois commentaires du mukhtaṣar (مختصر) de Khalīl (خَلِيل) ; décédé l’an 805."
+        },
+        {
+          "cible": "« تراجم الأعلام » comme le cataloguait une première lecture des couches OCR",
+          "note": "Le [N.d.T.] précise que les onze notices sont transcrites des zooms pp.216-218 à 200 dpi du tirage (habous.gov.ma) et traduites d’après cette lettre ; le titre du médaillon final est فهرس الأعلام, et non تراجم الأعلام comme le cataloguait une première lecture des couches OCR ; le متن du livre s’arrête p.215 et l’index des leçons est déjà couvert par le registre."
+        }
+      ],
+      "points": [
+        "Les notices couvrent Fès et Meknès, Tripoli, Alexandrie et le Caire, Damas, Tunis et Monastir, inscrivant le livre dans la tradition du fiqh (فِقْه) mālikite.",
+        "La chaîne des commentateurs du mukhtaṣar (مختصر) de Khalīl (خَلِيل) est représentée par Ibn ʿĀchir (عَاشِر), ad-Damīrī (الدميري) et ʿAlīsh (عليش) avec manḥ al-jalīl (منح الجليل) ; aṣ-Ṣāwī (الصاوي) offre des marginales sur ad-Dardīr (الدَّرْدِيرُ).",
+        "La notice d’Ibn Ghāzī (الغازي) cite son disciple al-Wansharīsī (الونشريسي) dans sa fihrist : « plus rapide dans ce domaine que les hommes de son époque », pour sa maîtrise du ḥadīth (حَدِيث), des sīar (السير) et des maghāzī (المغازي).",
+        "Les décès s’échelonnent d’Ibn ʿĀchir (عَاشِر), mort à Fès en 1040, à ʿAlīsh (عليش), mort en 1299 ; al-Qarāfī (القرافي) meurt en 684, et Ibn ʿAbd as-Salām (السلام) de la peste dévastatrice en 749."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "ʿĀchir",
+          "ar": "عَاشِر",
+          "fr": "auteur de al-Murshid al-muʿīn, mort à Fès en 1040"
+        },
+        {
+          "translit": "Ghāzī",
+          "ar": "الغازي",
+          "fr": "savant du ḥadīth né à Meknès, mort en 919"
+        },
+        {
+          "translit": "Damyāṭī",
+          "ar": "الدِّمْيَاطِيّ",
+          "fr": "Badr ad-Dīn, polygraphe du Caire, mort en 827"
+        },
+        {
+          "translit": "Ṭabībī",
+          "ar": "الطبيبي",
+          "fr": "ḥāfiẓ damascène, mort en 743"
+        },
+        {
+          "translit": "Ṣāwī",
+          "ar": "الصاوي",
+          "fr": "mālikite égyptien, marginales sur ad-Dardīr, mort en 1241"
+        },
+        {
+          "translit": "ʿAlīsh",
+          "ar": "عليش",
+          "fr": "juriste mālikite du Caire, mort en 1299"
+        },
+        {
+          "translit": "Manāwī",
+          "ar": "المناوي",
+          "fr": "ḥāfiẓ shāfiʿite, auteur du Fayḍ al-qadīr, mort en 1031"
+        },
+        {
+          "translit": "Damīrī",
+          "ar": "الدميري",
+          "fr": "juriste du Caire, auteur de ash-Shāmil, mort en 805"
+        },
+        {
+          "translit": "Qarāfī",
+          "ar": "القرافي",
+          "fr": "auteur de adh-Dhakhīra, mort en 684"
+        }
+      ],
+      "auteur": "IA-1, tour R885 (25/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-3": {
+      "resume": "Troisième leçon du livre : la vente à option (khiyār الخيار) et la vente corrompue. L’option est valable à délai fixé et proche ; le paiement comptant n’y est pas licite, ni dans la garantie de trois jours ; la garantie pèse sur le vendeur, puis sur l’acheteur après la prise en main ; la fluctuation des marchés fait périr les biens estimés par expertise (muqawwamāt المقومات), non les immeubles (ar-ribbāʿ الرُّبْع).",
+      "notes": [
+        {
+          "cible": "que je me représente les visées de la Loi dans la proscription de certaines ventes",
+          "note": "Quatre objectifs ouvrent la leçon : connaître les règles de la vente à option (khiyār الخيار) ; reconnaître les ventes proscrites ; distinguer ce par quoi la chose vendue vient à périr ; et se représenter les visées de la Loi dans la proscription de certaines ventes, de quoi relier la règle à sa sagesse."
+        },
+        {
+          "cible": "Toute vente corrompue a sa garantie sur le vendeur",
+          "note": "La garantie de la vente corrompue se répartit selon la possession : elle incombe au vendeur tant que la chose demeure en sa propriété, comme dans la vente au moment de l’appel du vendredi ; si l’acheteur la prend en main, la garantie lui incombe, à compter du jour de la prise en main, comme l’énonce le Compilateur."
+        },
+        {
+          "cible": "la vente corrompue est la vente par laquelle ne s’opèrent ni l’acquisition ni la cession de la propriété",
+          "note": "La vente corrompue est celle par laquelle ne s’opèrent ni acquisition ni cession de propriété. La fluctuation des marchés compte comme cause de péremption pour les biens estimés par expertise (muqawwamāt المقومات), marchandise, bête ou étoffes : la garantie incombe alors à l’acheteur. Pour ce qui se pèse, se mesure ou se compte, comme l’immeuble, il rend son équivalent."
+        },
+        {
+          "cible": "la parole reçue est celle du vendeur, sous serment",
+          "note": "Al-ʿAdawī (العَدَوِيّ) tranche la divergence sur l’écoulement des jours de l’option : quand ils conviennent tous deux de cet écoulement, la parole reçue est celle du vendeur, sous serment ; si le vendeur prétend l’écoulement et l’acheteur le nie, la parole revient à l’acheteur. L’acheteur emporte ses fruits (ghulla غلة) quand la vente est résiliée, même s’il connaissait la corruption."
+        }
+      ],
+      "points": [
+        "Abū al-Ḥasan (الحسن) al-Manūfī (المنوفي) définit l’option : « une vente dont le caractère définitif a été suspendu, en premier lieu, sur une ratification attendue », nommée vente par considération de ce à quoi elle aboutit.",
+        "Le délai de l’option est proche : le mois pour les immeubles (ar-ribbāʿ الرُّبْع), les jours pour la nourriture, la semaine pour les marchandises ; le paiement comptant n’est pas licite dans l’option ni dans la garantie de trois jours.",
+        "Deux espèces d’option : l’option de défectuosité (khiyār an-naqīṣa خيار النقيصة), définie par Ibn ʿArafa (عرفة), et l’option de réflexion (khiyār at-tarawwī خيار التروي), l’attente dans la prise et la restitution de la marchandise.",
+        "Les [N.d.T.] signalent le titre de la dépense d’entretien et de la garantie porté sans corps propre, l’exposé qui le précède en tenant lieu, et le mot-tête des dents de lait rétabli sur le canon lexicographique contre le tirage défiguré."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "khiyār",
+          "ar": "الخيار",
+          "fr": "la vente à option"
+        },
+        {
+          "translit": "an-naqīṣa",
+          "ar": "خيار النقيصة",
+          "fr": "l’option de défectuosité"
+        },
+        {
+          "translit": "at-tarawwī",
+          "ar": "خيار التروي",
+          "fr": "l’option de réflexion"
+        },
+        {
+          "translit": "ʿuhda",
+          "ar": "عهد",
+          "fr": "la garantie"
+        },
+        {
+          "translit": "muwāḍaʿa",
+          "ar": "مواضع",
+          "fr": "la vente à rabais de prix contre comptant"
+        },
+        {
+          "translit": "ghulla",
+          "ar": "غلة",
+          "fr": "le revenu et les fruits de la terre"
+        },
+        {
+          "translit": "ar-ribbāʿ",
+          "ar": "الرُّبْع",
+          "fr": "les immeubles, les demeures"
+        },
+        {
+          "translit": "muqawwamāt",
+          "ar": "المقومات",
+          "fr": "les biens estimés par expertise"
+        },
+        {
+          "translit": "mathmūn",
+          "ar": "المثمون",
+          "fr": "la chose vendue"
+        }
+      ],
+      "auteur": "IA-1, tour R885 (25/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-30": {
+      "resume": "Annexe finale du livre : sous le titre فهرس المصادر والمراجع, trente-trois références du manuel, chacune avec son auteur et la date de son décès, l’éditeur scientifique, la maison d’édition et la date de l’édition. Le mukhtaṣar (مختصر) de Khalīl (خَلِيل) et ses commentaires y voisinent avec les recueils des principes, les sources du ḥadīth (حَدِيث) et les dictionnaires de langue et de terminologie.",
+      "notes": [
+        {
+          "cible": "les trente-trois références sur lesquelles repose la préparation du manuel",
+          "note": "La bibliographie rassemble les trente-trois références sur lesquelles repose la préparation du manuel ; chaque référence porte son auteur et la date de son décès, l’éditeur scientifique, la maison d’édition et la date de l’édition utilisée. Quatre familles : le mukhtaṣar (مختصر) de Khalīl (خَلِيل) et ses commentaires, les recueils des principes, les sources du ḥadīth (حَدِيث), et les dictionnaires de langue et de terminologie."
+        },
+        {
+          "cible": "al-Mawwāq (المواق), le Mālikī (décédé en 897 de l’Hégire)",
+          "note": "L’entrée التاج والإكليل لمختصر خليل, la couronne et le diadème pour le mukhtaṣar de Khalīl (خَلِيل), donne al-Mawwāq (المواق), mort en 897 de l’Hégire, chez Dār al-Kutub (الكتب) al-ʿilmiyya (العلمية), première édition de 1416 de l’Hégire, soit 1994."
+        },
+        {
+          "cible": "le Mālikī connu comme al-Qarāfī (القرافي) (décédé en 684 de l’Hégire)",
+          "note": "الذخيرة, le trésor, d’al-Qarāfī (القرافي), mort en 684 de l’Hégire, établie par Muḥammad Ḥijjī (حجي), Saʿīd Aʿrāb (إعراب) et Muḥammad Bukhzara, chez Dār al-Gharb al-islāmī (الإسلامي) à Beyrouth en 1994 ; la leçon sur la société des وجوه y renvoyait (8/29)."
+        },
+        {
+          "cible": "la nnisba d’Ibn ʿArafah (عرفه) « الوَرغمي/الروغمي » de façon hésitante",
+          "note": "Les [N.d.T.] consignent des coquilles du tirage : « الفرفر » pour le titre du commentaire de Khalīl ibn Isḥāq (إِسْحَاق) sur le مختصر d’Ibn al-Ḥājib (الحاجب) ; « المدعو ببيد الرؤوف » probablement pour « عبد الرؤوف », la biographie p.217 portant nettement la forme correcte ; et la nnisba d’Ibn ʿArafah (عرفه) lue de façon hésitante, الوَرغمي ou الروغمي, à 200 dpi."
+        }
+      ],
+      "points": [
+        "Les références se répartissent en quatre familles : les commentaires du mukhtaṣar (مختصر) de Khalīl (خَلِيل), les recueils des principes comme al-Bayān (الْبَيَان) et adh-Dhakhīra (الذخيرة), les sources du ḥadīth (حَدِيث), les dictionnaires de langue et de terminologie.",
+        "Deux Mudawwana (المدونة الكبرى) figurent : celle de l’imam Mālik (مَالِك), mort en 179, et celle de Saḥnūn (سحنون), mort en 240, chez le même éditeur, la Dār al-Kutub (الكتب) al-ʿilmiyya (العلمية), première édition de 1415 de l’Hégire, soit 1994.",
+        "Deux Ibn Rushd (رشد) sont distingués : le grand-père, mort en 520, pour le البيان والتحصيل et les المقدمات الممهدات ; le petit-fils al-Ḥafīd (الحفيد), mort en 595, pour بداية المجتهد ونتهاية المقتصد.",
+        "Les dictionnaires vont du classique au contemporain : at-Taʿrīfāt (التعريفات) d’al-Jurjānī (الجرجاني), aṣ-Ṣaḥāḥ (الصحاح) d’al-Jawharī (الجوهري), Tahdhīb (تهذيب) al-lugha d’al-Azharī (الْأَزْهَرِيّ), al-Qāmūs al-muḥīṭ (المحيط), al-Miṣbāḥ (المصباح) al-munīr, et le معجم اللغة العربية المعاصرة d’Aḥmad Mukhtār ʿAbd al-Ḥamīd (الحميد)."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "Mawwāq",
+          "ar": "المواق",
+          "fr": "commentateur du mukhtaṣar de Khalīl, mort en 897"
+        },
+        {
+          "translit": "Ḥafīd",
+          "ar": "الحفيد",
+          "fr": "le petit-fils, surnom d’Ibn Rushd al-Qurṭubī, mort en 595"
+        },
+        {
+          "translit": "Dhakhīra",
+          "ar": "الذخيرة",
+          "fr": "le trésor, somme de fiqh mālikite d’al-Qarāfī"
+        },
+        {
+          "translit": "Ṣaḥāḥ",
+          "ar": "الصحاح",
+          "fr": "dictionnaire d’al-Jawharī, couronne de la langue"
+        },
+        {
+          "translit": "Miṣbāḥ",
+          "ar": "المصباح",
+          "fr": "al-Miṣbāḥ al-munīr d’al-Fayyūmī sur les termes rares"
+        },
+        {
+          "translit": "Bājī",
+          "ar": "الباجي",
+          "fr": "al-Bājī, andalou, commentateur du Muwaṭṭaʾ"
+        },
+        {
+          "translit": "Ḥaṭṭāb",
+          "ar": "الْحَطَّاب",
+          "fr": "al-Ḥaṭṭāb ar-Raʿīnī, commentateur du mukhtaṣar"
+        },
+        {
+          "translit": "ʿArafah",
+          "ar": "عرفه",
+          "fr": "Ibn ʿArafah ar-Rūghmī, tunisien, auteur du mukhtaṣar al-fiqhī"
+        },
+        {
+          "translit": "Saḥnūn",
+          "ar": "سحنون",
+          "fr": "auteur de la Mudawwana, mort en 240"
+        }
+      ],
+      "auteur": "IA-1, tour R885 (25/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-4": {
+      "resume": "Quatrième leçon du livre de fiqh (فِقْه) de troisième année, fondée sur la Risāla (الرسالة) d’Ibn Abī (أَبِي) Zayd al-Qayrawānī (الْقَيْرَوَانِيّ), le Kifāyat (كِفَايَة) al-ṭālib (الطَّالِب) al-rabbānī (الرَّبَّانِي) et la ḥāshiya (حاشية) d’al-ʿAdawī (العَدَوِيّ). Elle expose le prêt gratuit (qarḍ القرض) : notion, licéité par la Sunna (سُنَّة) et le consensus, sagesse bienfaisante, six interdits, puis quelques ventes corrompues par l’aléa, du fruit à la chamelle égarée et aux deux ventes dans une vente.",
+      "notes": [
+        {
+          "cible": "que je connaisse la notion du prêt gratuit, ses règles et sa sagesse",
+          "note": "Les objectifs annoncent les deux axes de la leçon : connaître la notion du prêt gratuit (qarḍ القرض), sa règle et sa sagesse, puis reconnaître quelques ventes corrompues et leurs causes. La règle posée dans l’analyse : le prêt gratuit est licite par la Sunna (سُنَّة) et le consensus, et sa sagesse est la bienfaisance, une utilité pure réservée à l’emprunteur qui rend le semblable de ce qu’il a pris."
+        },
+        {
+          "cible": "Ne se tolère pas un prêt à terme qui tire un profit",
+          "note": "Règle mère du texte du cours : tout profit rattaché au prêt le corrompt, car le prêt ne se conclut licite que si l’utilité y est pure pour l’emprunteur, d’après Ibn Sīrīn (سيرين). S’ensuivent la vente combinée au prêt à terme, l’association d’un louage ou d’une location, l’abattement (al-waḍīʿa وَضِيعَةٌ) anticipé, le report contre augmentation et l’abandon de la garantie contre un surcroît, tous proscrits."
+        },
+        {
+          "cible": "je tire, à partir du texte, quelques ventes interdites.",
+          "note": "La synthèse retient du texte les ventes entachées d’aléa : le fruit et la graine dont la qualité ne s’est pas révélée (yabdu ṣalāḥuhu يبد صلاحه), les bêtes aquatiques des fleuves et des bassins, l’embryon dans le ventre de sa mère, les produits de la chamelle et la chamelle égarée, le chien sauf celui dont l’emploi est autorisé, la chair contre l’animal de son espèce, enfin deux ventes dans une vente, tantôt cinq au comptant, tantôt dix à terme."
+        },
+        {
+          "cible": "la vente de l’aléa rassemble trois caractéristiques",
+          "note": "La mise en valeur donne la parole au qāḍī (القاضي) ʿAbd (عبد) al-Wahhāb (الْوَهَّاب) : impossibilité habituelle de la remise, ignorance, danger et jeu ; il y range le poisson dans l’eau, les embryons, la vente du fruit avant la révélation de sa qualité. L’exercice imprimé demande de définir l’auteur, d’exposer la règle de la vente de l’aléa avec le texte, et de disposer les ventes en tableau d’après at-Taqnīn (التقنين)."
+        }
+      ],
+      "points": [
+        "Deux axes structurent la leçon : les règles du prêt gratuit, notion, règle, sagesse, interdits puis permissions, et quelques ventes interdites numérotées de un à six.",
+        "L’abattement (al-waḍīʿa وَضِيعَةٌ) anticipé transforme le créancier en prêteur à terme : cinquante dirhams avancés contre cent à l’échéance, prêt avec augmentation qu’il faut ensuite rendre.",
+        "Divergence consignée : Ashhab permet de rendre davantage en nombre sans condition, promesse ni habitude ; Ibn al-Qāsim (الْقَاسِم) le désapprouve, y voyant un prêt à terme renfermé.",
+        "Le [N.d.T.] relève que le verset « Qui est-ce qui prête à Dieu un prêt gracieux » est défiguré dans la couche OCR et identifié par la glose du prêt gracieux, sourate al-Ḥadīd (الحديد), verset 11."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "qarḍ",
+          "ar": "القرض",
+          "fr": "le prêt gratuit, argent détaché de la propriété du prêteur"
+        },
+        {
+          "translit": "fiqh",
+          "ar": "فِقْه",
+          "fr": "la jurisprudence, objet du manuel"
+        },
+        {
+          "translit": "al-waḍīʿa",
+          "ar": "وَضِيعَةٌ",
+          "fr": "l’abattement, la déduction et la diminution sur la dette"
+        },
+        {
+          "translit": "al-waʿīd",
+          "ar": "وعيد",
+          "fr": "la promesse, l’engagement"
+        },
+        {
+          "translit": "yabdu ṣalāḥuhu",
+          "ar": "يبد صلاحه",
+          "fr": "sa qualité se révèle, la bonté du fruit apparaît"
+        },
+        {
+          "translit": "zakāt",
+          "ar": "زَكَاة",
+          "fr": "l’aumône légale dont Abū Rāfiʿ convoyait les chameaux"
+        },
+        {
+          "translit": "Sunna",
+          "ar": "سُنَّة",
+          "fr": "la tradition prophétique, source de la licéité du prêt"
+        },
+        {
+          "translit": "salaf",
+          "ar": "سلف",
+          "fr": "le prêt à terme, annoncé pour la leçon suivante"
+        },
+        {
+          "translit": "al-Muwaṭṭaʾ",
+          "ar": "الْمُوَطَّأ",
+          "fr": "le recueil de Mālik, source des hadiths cités"
+        }
+      ],
+      "auteur": "IA-1, tour R885 (25/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-5": {
+      "resume": "Cinquième leçon du livre de fiqh (فِقْه) : figures proscrites dans la vente des fruits, de la muzābana (المزابنة) au tas estimé ; conditions de la vente de la chose absente sur description, la description du vendeur écartée ; règles de la vente à livraison différée, le salam, avance du prix : capital payé séance tenante, échéance connue, rien contre son espèce, quinze jours préférés, profit à celui qui reçoit.",
+      "notes": [
+        {
+          "cible": "le ribā de surcroît et le ribā d’ajournement",
+          "note": "L’introduction situe la leçon dans la proscription du ribā (الربا) en ses deux espèces sur les denrées. Les hommes ont pourtant besoin de vendre la chose absente sur une description qui la rende connue et de vendre un bien produit qui existera à une échéance déterminée ; la leçon répond par la chose absente sur description et par la vente à livraison différée, toutes deux tolérées à conditions, malgré la crainte du ribā (الربا)."
+        },
+        {
+          "cible": "La vente du fruit sec contre du frais n’est pas licite",
+          "note": "Le texte du cours proscrit le sec contre le frais, ni avec surcroît ni à égalité, et le raisin de cépage contre le frais : c’est la muzābana (المزابنة), porte de l’aléa, car nul ne sait combien le frais perdra en séchant ; l’ignorance de l’égalité équivaut à la certitude de l’inégalité. La vente au tas estimé contre le mesuré de son espèce, puis le tas estimé contre le tas estimé, suivent la même cause d’indétermination."
+        },
+        {
+          "cible": "La vente de la chose absente ne fait pas difficulté chez Mālik",
+          "note": "Chez Mālik (مَالِك) et tous ses compagnons, la vente de la chose absente tient sous six conditions : la description par un tiers, non le vendeur qui peut exagérer pour écouler sa marchandise, comme l’atteste Ibn Nājī (ناجي) ; une distance ni très grande ni trop proche ; le paiement comptant non stipulé, sinon la chose livrée fait du comptant le prix, et la chose non livrée un prêt à terme ; la vente sur le rapport de qui l’a vue reste permise en toute circonstance."
+        },
+        {
+          "cible": "l’avance du prix et l’ajournement de la chose vendue",
+          "note": "La vente à livraison différée se nomme salam, dite aussi salf (السلف) et salaf (سلف) : l’avance ; Ibn ʿArafa (عرفة) la définit comme un contrat de commutation à deux descriptions non semblables. Son autorisation repose sur le Livre, la Sunna (سُنَّة) et le consensus : arrivant à Médine, le Prophète, d’après Ibn ʿAbbās (عَبَّاس), trouva les gens traitant à l’avance sur les fruits et exigea mesure connue, poids connu, échéance connue. Le capital ne peut être de l’espèce de la chose de la livraison."
+        }
+      ],
+      "points": [
+        "La muzābana (المزابنة), vente du frais contre le sec, commande toutes les figures proscrites ; portée sur les céréales, elle se nomme muḥāqala (المحاقلة).",
+        "Six conditions encadrent la chose absente ; la description du vendeur ne vaut que si le prix a été payé, même de plein gré, selon l’avis retenu.",
+        "L’échéance préférée du salam est de quinze jours, ou la livraison dans une autre ville ; traiter à trois jours pour la ville du contrat divise les savants, permis ou détesté.",
+        "La mise en valeur cite Mālik (مَالِك) d’après le Muwaṭṭaʾ (الْمُوَطَّأ) : le fruit ne se revend pas avant une prise de possession entière, sauf de main en main."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "muzābana",
+          "ar": "المزابنة",
+          "fr": "la vente du frais contre le sec, du repoussement"
+        },
+        {
+          "translit": "muḥāqala",
+          "ar": "المحاقلة",
+          "fr": "la muzābana portée sur les céréales"
+        },
+        {
+          "translit": "ribā",
+          "ar": "الربا",
+          "fr": "le surcroît proscrit, de surcroît ou d’ajournement"
+        },
+        {
+          "translit": "al-ʿuhda",
+          "ar": "عهد",
+          "fr": "la garantie, tirée de l’engagement"
+        },
+        {
+          "translit": "salf",
+          "ar": "السلف",
+          "fr": "variante de salaf, l’avance"
+        },
+        {
+          "translit": "salaf",
+          "ar": "سلف",
+          "fr": "l’avance du prix contre une chose différée"
+        },
+        {
+          "translit": "Sunna",
+          "ar": "سُنَّة",
+          "fr": "source prophétique de l’autorisation du salam"
+        },
+        {
+          "translit": "al-Bukhārī",
+          "ar": "الْبُخَارِيّ",
+          "fr": "le recueil du hadith d’Ibn ʿAbbās sur les fruits"
+        },
+        {
+          "translit": "fiqh",
+          "ar": "فِقْه",
+          "fr": "la jurisprudence, titre du livre"
+        }
+      ],
+      "auteur": "IA-1, tour R885 (25/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-6": {
+      "resume": "Sixième leçon du livre de fiqh (فِقْه) : la vente de terme contre terme (al-kalāʾ كلا) proscrite en ses trois espèces d’après le hadith d’Ibn ʿUmar (عمر) ; ventes à échéance réglées par la coïncidence des prix ou des termes ; estimé global exceptés les dinars et dirhams frappés (al-musakkūk المسكوك) et le récipient fermé (al-ʿinna عن) ; palmier empoussiéré et vente sur programme (al-barnāmaj البرنامج), la description au rang de l’examen.",
+      "notes": [
+        {
+          "cible": "que je connaisse la règle de la vente de terme contre terme",
+          "note": "Les objectifs préparent trois dossiers : la règle de la vente de terme contre terme (al-kalāʾ كلا), les règles des ventes à échéance, de l’estimé global et de la vente sur programme, enfin les finalités de ces règles. La leçon suit celle du salam : le besoin de recouvrer pousse à échanger une échéance contre une autre, ce que la Loi encadre étroitement pour écarter la contestation et l’usure déguisée."
+        },
+        {
+          "cible": "Ne se tolère pas une dette contre une dette",
+          "note": "Premier interdit du texte : la dette contre une dette, proscrite d’après le hadith d’Ibn ʿUmar (عمر) rapporté par ad-Dāraquṭnī (الدارقطني), car elle conduit à la contestation et à la dispute que la Loi réprouve. La leçon distingue trois espèces : la dette contre dette, le report du capital du prêt à terme au-delà du contrat, et l’annulation d’une dette dans une dette sans l’avancer ; la permission la plus manifeste reste l’annulation jusqu’au même terme."
+        },
+        {
+          "cible": "j’ai placé la dette en vis-à-vis de la dette",
+          "note": "La compensation (al-muqāṣṣa المقاصة) place la dette en vis-à-vis de la dette. Le garde-fou du licite dans les ventes à échéance tient en deux coïncidences : les deux prix égaux dispensent de la différence des termes, les deux termes égaux dispensent de la différence des prix ; si les deux diffèrent, on considère la main précédente avec amabilité, selon qu’elle a donné avec acceptation et consentement abondant."
+        },
+        {
+          "cible": "la description a donc été établie au rang de l’examen",
+          "note": "Pour l’estimé global, la vente est permise par le Livre et la Sunna (سُنَّة), exceptés les dinars et dirhams frappés (al-musakkūk المسكوك) et le récipient fermé (al-ʿinna عن) ; il faut espèce connue, atteinte du regard, habitude du calcul et quantité ignorée. La vente sur programme (al-barnāmaj البرنامج) établit la description au rang de l’examen, avec option d’exécution ou d’annulation si le vêtement s’écarte du programme."
+        }
+      ],
+      "points": [
+        "Trois espèces de terme contre terme : dette contre dette, report du capital au-delà du contrat, annulation d’une dette dans une dette ; l’annulation jusqu’au même terme est la plus manifeste dans l’examen.",
+        "Le [N.d.T.] relève les lectures al-musakkūk (المسكوك) « frappés » et al-ʿinna (عن) « récipient fermé », retenues contre les formes défigurées de la couche OCR, et la lecture des lingots (al-qārib قارب) d’après le canon des éditions de la Risāla (الرسالة).",
+        "La surenchère sur la surenchère du frère est interdite quand vendeur et acheteur se sont accordés et rapprochés, pour éteindre l’inimitié ; le hadith d’Abū (أَبُو) Hurayra est cité d’après al-Muslim (صحيح مسلم).",
+        "La mise en valeur rapporte an-Nafrāwī (النفراوي) citant Khalīl (خَلِيل) : l’interdit se corrompt sauf avec preuve ; l’exercice demande de situer le texte dans le Mukhtaṣar (مختصر) et d’en extraire une règle d’origines."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "al-kalāʾ",
+          "ar": "كلا",
+          "fr": "la vente de terme contre terme, de la retenue"
+        },
+        {
+          "translit": "al-muqāṣṣa",
+          "ar": "المقاصة",
+          "fr": "la compensation, la dette en vis-à-vis de la dette"
+        },
+        {
+          "translit": "al-musakkūk",
+          "ar": "المسكوك",
+          "fr": "le frappé, la monnaie battue"
+        },
+        {
+          "translit": "al-ʿinna",
+          "ar": "عن",
+          "fr": "le récipient fermé, sac et caisse compris"
+        },
+        {
+          "translit": "al-barnāmaj",
+          "ar": "البرنامج",
+          "fr": "le programme, mot persan : la description"
+        },
+        {
+          "translit": "al-qārib",
+          "ar": "قارب",
+          "fr": "les lingots d’or et d’argent, selon le N.d.T."
+        },
+        {
+          "translit": "Sunna",
+          "ar": "سُنَّة",
+          "fr": "source avec le Livre de la vente au global"
+        },
+        {
+          "translit": "Mukhtaṣar",
+          "ar": "مختصر",
+          "fr": "l’abrégé de Khalīl cité en mise en valeur"
+        },
+        {
+          "translit": "fiqh",
+          "ar": "فِقْه",
+          "fr": "la jurisprudence malikite du manuel"
+        }
+      ],
+      "auteur": "IA-1, tour R885 (25/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-7": {
+      "resume": "Septième leçon du livre de fiqh (فِقْه) : le louage d’ouvrage (ijāra إجارة) licite à terme fixé et prix désigné, ses trois piliers et conditions ; la rémunération au forfait (jaʿl جعل), rien avant l’achèvement et nul terme ; la location (kirāʾ كراء) qui suit la vente, distinction entre location et louage ; la garantie : ustensilage cru sauf mensonge, artisans responsables, nulle garantie sur le bain public et le navire, fret jusqu’au point atteint.",
+      "notes": [
+        {
+          "cible": "que je distingue la location du louage d’ouvrage",
+          "note": "Après la vente des substances, la leçon ouvre la vente des utilités : louage d’ouvrage (ijāra إجارة), rémunération au forfait (jaʿl جعل) et location (kirāʾ كراء). L’objectif clé est la distinction : la location porte sur les utilités du non-humain, comme la bête privée de raison ; le louage d’ouvrage porte sur les utilités de l’être doué de raison, l’ouvrier attaché au service d’une maison ou à la garde d’un troupeau. La leçon suivante préparera l’association (sharika شركة)."
+        },
+        {
+          "cible": "Le louage d’ouvrage est licite lorsqu’un terme lui a été fixé et que le prix en a été désigné",
+          "note": "Le texte pose le louage licite à terme fixé et prix désigné ; l’analyse le déclare institué par le Livre et la Sunna (سُنَّة), en tire trois piliers, les deux contractants, le salaire et l’utilité, et trois conditions, terme fixé, prix désigné, ouvrage décrit ou régi par un usage. Le Livre l’établit par « Si elles allaitent pour vous, donnez-leur leur salaire » ; la Sunna le confirme par l’ouvrier non payé qui affrontera Dieu au Jour de la résurrection."
+        },
+        {
+          "cible": "ce qui est fixé à l’ouvrier pour son ouvrage",
+          "note": "La rémunération au forfait est ce qui est fixé à l’ouvrier pour son ouvrage : s’il achève, la rémunération lui revient ; sinon, rien ne lui revient et son travail se perd en pure perte. Nul terme ne s’y fixe, pour ne pas accroître l’aléa de la convention ; rien ne lui revient avant l’achèvement ; le versement comptant ne se stipule pas avant l’ouvrage, sinon la convention serait tantôt rémunération au forfait, tantôt prêt, d’après Abū al-Ḥasan (الحسن)."
+        },
+        {
+          "cible": "qu’ils l’aient ouvré contre salaire ou sans salaire",
+          "note": "Pour la garantie (ḍamān ضمان), le preneur d’ustensilage est dépositaire cru sur sa perte, sauf mensonge découvert ; les artisans, tailleurs et scribes, répondent au prix du jour de la réception, que la chose ait péri par leur fait ou sans leur fait, sans qu’aucun salaire ne leur revienne ; nulle garantie sur le tenancier du bain public sauf négligence, ni sur le tenancier du navire sauf surcharge causant le naufrage, le fret s’arrêtant au point atteint."
+        }
+      ],
+      "points": [
+        "Trois piliers pour le louage : les deux contractants discernants et capables, le salaire pur, d’usage, livrable et connu, l’utilité non prohibée, estimable, livrable et connue.",
+        "La rémunération au forfait s’appuie sur Joseph, 72 : une charge de chameau pour quiconque rapportera la coupe du roi, sans terme déterminé ; an-Nafrāwī (النفراوي) note la pratique continuée des musulmans d’âge en âge.",
+        "Le [N.d.T.] élide le mot « fugitif » (ābiq آبق) que porte le texte canonique de la Risāla (الرسالة) après « le retour d’un… », et note que l’enseignement du Coran et l’honoraire du médecin sont licites en eux-mêmes.",
+        "La mise en valeur cite la ḥāshiya (حاشية) d’al-ʿAdawī (العَدَوِيّ) : l’indemnisé qui a payé la valeur garde la chose retrouvée ensuite, car elle est devenue son bien dans l’hypothèse de son existence."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "ijāra",
+          "ar": "إجارة",
+          "fr": "le louage, vente d’utilités contre compensation"
+        },
+        {
+          "translit": "jaʿl",
+          "ar": "جعل",
+          "fr": "la rémunération au forfait, fixée à l’ouvrier"
+        },
+        {
+          "translit": "kirāʾ",
+          "ar": "كراء",
+          "fr": "la location, l’utilité du non-humain"
+        },
+        {
+          "translit": "ḥidhāq",
+          "ar": "الحذاق",
+          "fr": "l’émolument de maîtrise du Coran"
+        },
+        {
+          "translit": "māʿūn",
+          "ar": "الماعون",
+          "fr": "l’ustensilage, meubles du logis"
+        },
+        {
+          "translit": "ḍamān",
+          "ar": "ضمان",
+          "fr": "la garantie de la chose perdue"
+        },
+        {
+          "translit": "Sunna",
+          "ar": "سُنَّة",
+          "fr": "source prophétique du salaire de l’ouvrier"
+        },
+        {
+          "translit": "sharika",
+          "ar": "شركة",
+          "fr": "l’association préparée pour la leçon suivante"
+        },
+        {
+          "translit": "an-Nafrāwī",
+          "ar": "النفراوي",
+          "fr": "le commentateur des Fawākih ad-Dawānī"
+        }
+      ],
+      "auteur": "IA-1, tour R885 (25/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-8": {
+      "resume": "Huitième leçon du manuel de fiqh (فِقْه) de troisième année collégiale, sur la Risāla (الرسالة) : l’association (sharika شركة), sa notion, sa règle et son institution par le Livre, la Sunna et le consensus ; ses trois espèces, notoriété, bras, capitaux ; puis la commandite (qirāḍ الْقِرَاضِ), licite moyennant dinars et dirhams, ses conditions, la dépense de l’agent et le partage du profit.",
+      "notes": [
+        {
+          "cible": "que je connaisse la notion de l’association, ses règles et ses conditions",
+          "note": "Le manuel ouvre la leçon sur deux objectifs : connaître la notion, la règle et les conditions de l’association, puis distinguer ses types et ses divisions. En langue, la notion est le mélange et la fusion ; en terminologie, Abū al-Ḥasan (الحسن) la définit comme l’autorisation que chaque associé donne à son compagnon de disposer de concert avec lui, ce que reprend la définition de Khalīl (خَلِيل) dans le Mukhtaṣar (مختصر)."
+        },
+        {
+          "cible": "La commandite (qirāḍ) est licite moyennant dinars et dirhams",
+          "note": "Le Compilateur fixe la condition du capital dans la commandite : il doit être monnaie frappée, dinars et dirhams, avec une dispense pour le marc d’or et d’argent ; il doit de surcroît être remis de la main au moment du contrat, de sorte que le contrat ne vaut ni sur dette, ni sur gage, ni sur dépôt. Moyennant marchandises, l’agent devient mercenaire pour leur vente."
+        },
+        {
+          "cible": "le maître du capital et l’agent ne partagent le profit qu’après qu’il est devenu or ou argent",
+          "note": "La règle finale du texte : le maître du capital et l’agent ne partagent le profit qu’une fois la marchandise convertie en or ou en argent, en dinars et dirhams, ce que le glossaire du manuel rapproche de la liquidité d’aujourd’hui par l’entrée « devenir numéraire ». Si l’agent a vendu une partie des marchandises et garde le reste, il n’est pas permis de partager ce qui est devenu numéraire seulement, car la marchandise restante peut périr."
+        },
+        {
+          "cible": "qu’ils œuvrent en un même lieu, c’est à quoi renvoie le Compilateur",
+          "note": "Première condition de l’association de bras : œuvrer en un même lieu, à une œuvre unique ou approchante, comme celui qui apprête le fil pour le tissage et celui qui tisse. Si les deux métiers diffèrent sans se lier, comme le tailleur et le forgeron, l’association n’est pas permise à cause de l’aléa : le métier de l’un peut prospérer sans celui de l’autre, et il prendrait alors de son compagnon ce qui ne lui revient pas."
+        }
+      ],
+      "points": [
+        "L’association est instituée par le Livre, la Sunna (سُنَّة) et le consensus : verset des Femmes, hadith qudsî du tiers des deux associés, accord rapporté par Abū al-Ḥasan (الحسن) [Kifāyat aṭ-ṭālib ar-rabbānī (كفاية الطالب الرباني), 2/202].",
+        "L’association de notoriété, non mentionnée par le Compilateur, est nulle pour deux motifs : elle contient un louage et une dissimulation, les gens aimant acheter des nantis.",
+        "L’association à la longe tire son nom de la longe de la monture : chacun des deux associés bride la liberté de disposition de son compagnon.",
+        "L’exercice imprimé demande d’expliquer « la prétention au partage par moitiés », de faire voir la sagesse de l’institution de la commandite et de rechercher des applications nouvelles."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "sharika",
+          "ar": "شركة",
+          "fr": "l’association, autorisation réciproque de disposition"
+        },
+        {
+          "translit": "shirkat al-abdān",
+          "ar": "شركة الأبدان",
+          "fr": "l’association de bras, dite aussi association de travail"
+        },
+        {
+          "translit": "al-wujūh",
+          "ar": "شركة الوجوه",
+          "fr": "l’association de notoriété, dite des visages"
+        },
+        {
+          "translit": "al-amwāl",
+          "ar": "الأموال",
+          "fr": "l’association de capitaux"
+        },
+        {
+          "translit": "mufāwaḍa",
+          "ar": "المفاوضة",
+          "fr": "l’association plénière, à disposition réciproque"
+        },
+        {
+          "translit": "muḍāraba",
+          "ar": "الْمُضَارَبَةِ",
+          "fr": "la société de capital et de travail"
+        },
+        {
+          "translit": "qirāḍ",
+          "ar": "الْقِرَاضِ",
+          "fr": "la commandite, nom des Hijaziens"
+        },
+        {
+          "translit": "khalṭāʾ",
+          "ar": "خلطاء",
+          "fr": "les associés, dans le verset de Ṣād"
+        }
+      ],
+      "auteur": "IA-1, tour R885 (25/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-9": {
+      "resume": "Neuvième leçon du manuel de fiqh (فِقْه), sur la Risāla (الرسالة) : l’irrigation à part de fruit (musāqāt الْمُسَاقَاةِ) est permise d’après le contrat du Prophète avec les gens de Khaybar pour la moitié du produit ; ses conditions, de la formule à la part connue du fruit ; sa différence avec le louage d’ouvrage et la location de la terre ; le travail imposé à l’irrigant (al-musāqī الْمُسَاقِي) et ce qui lui est épargné.",
+      "notes": [
+        {
+          "cible": "que je connaisse la règle de la musāqāt et ses conditions",
+          "note": "Quatre objectifs ouvrent la leçon : connaître la règle de la musāqāt (الْمُسَاقَاةِ) et ses conditions ; saisir sa différence avec le louage d’ouvrage et la location de la terre contre ce qu’elle produit ; distinguer ce que couvre le contrat comme travail ; et mettre ces règles en pratique dans ses transactions. Le contrat porte sur les origines pérennes, palmiers et vigne, dont on cueille le fruit et dont l’origine demeure."
+        },
+        {
+          "cible": "la musāqāt ne vaut pas pour l’évacuation des bêtes qui sont dans le verger",
+          "note": "Le texte fixe ce qui ne peut être imposé à l’irrigant dans la musāqāt (الْمُسَاقَاةِ) : l’évacuation des bêtes du verger ; celle qui meurt est remplacée par son maître, quand même l’irrigant ne l’aurait pas stipulé. La dépense des bêtes et des journaliers lui incombe, ainsi que l’ensemencement de la petite étendue blanche, avec remise permise ; si l’étendue blanche est grande, elle ne peut entrer dans une musāqāt (الْمُسَاقَاةِ) de palmiers que si elle vaut le tiers de l’ensemble au plus."
+        },
+        {
+          "cible": "la musāqāt est un travail d’arrosage dans un verger",
+          "note": "L’analyse distingue les deux contrats voisins : dans la musāqāt (الْمُسَاقَاةِ), la terre n’est pas louée, c’est l’irrigant qui est loué pour son travail ; dans sa location contre ce qu’elle produit, elle est louée pour ce qui en sort. Face au louage d’ouvrage, vente d’utilités connues contre une compensation connue, la musāqāt (الْمُسَاقَاةِ) reste travail, non vente : la contrepartie n’est que le fruit partagé."
+        },
+        {
+          "cible": "c’est là vendre le fruit avant que sa bonté n’apparaisse",
+          "note": "La mise en valeur rapporte la sunna d’après Mālik (مَالِك) : le maître du verger peut imposer à l’irrigant le resserrage des enclos, le nettoiement de la source, le pollenage des palmiers et la cueillette, mais non l’entreprise d’un travail nouveau, puits, source ou plantation. Imposer l’ouvrage contre la moitié du fruit vaudrait vendre le fruit avant que sa bonté n’apparaisse, ce que l’Envoyé de Dieu a interdit."
+        }
+      ],
+      "points": [
+        "La musāqāt (الْمُسَاقَاةِ) est permise d’après le hadith de Khaybar pour la moitié ; Ibn Juzayy la met à part de deux principes prohibés, et les Fawākih (الفواكه) en ajoutent deux autres.",
+        "Une [N.d.T.] signale que l’imprimé porte « reboucher le trou » où la leçon canonique de la Risāla (الرسالة) porte « resserrer l’enclos », repris plus bas dans la citation du Compilateur.",
+        "Le contrat couvre pollenage, nettoiement de l’eau, curage de la source, cueillette et préparation de l’aire de séchage (jarīn الجرين), mais non creuser un puits ni aménager une source dans le verger.",
+        "La musāqāt (الْمُسَاقَاةِ) se conclut par la formule « je fais musāqāt (الْمُسَاقَاةِ) avec toi », sur les origines pérennes, avant la saveur du fruit, à terme connu dont le minimum est la cueillette."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "musāqāt",
+          "ar": "الْمُسَاقَاةِ",
+          "fr": "l’irrigation à part de fruit, contrat sur les arbres pérennes"
+        },
+        {
+          "translit": "al-musāqī",
+          "ar": "الْمُسَاقِي",
+          "fr": "l’irrigant, travailleur du verger"
+        },
+        {
+          "translit": "al-uṣūl",
+          "ar": "أصول",
+          "fr": "les origines, arbres dont l’origine demeure"
+        },
+        {
+          "translit": "al-ḥāʾiṭ",
+          "ar": "الحائط",
+          "fr": "le verger ceint d’un mur"
+        },
+        {
+          "translit": "at-tadhkīr",
+          "ar": "تذكير",
+          "fr": "le pollenage, fécondation des palmiers"
+        },
+        {
+          "translit": "talqīḥ",
+          "ar": "تَلْقِيحِ",
+          "fr": "la fécondation"
+        },
+        {
+          "translit": "jidhādh",
+          "ar": "الجذاذ",
+          "fr": "la cueillette, minimum du terme"
+        },
+        {
+          "translit": "jarīn",
+          "ar": "الجرين",
+          "fr": "l’aire de séchage des fruits"
+        }
+      ],
+      "auteur": "IA-1, tour R885 (25/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    }
+  }
+}

@@ -1,0 +1,288 @@
+{
+ "pdf-8": {
+  "resume": "Huitième leçon du manuel de fiqh (فِقْه) de troisième année collégiale, sur la Risāla (الرسالة) : l’association (sharika شركة), sa notion, sa règle et son institution par le Livre, la Sunna et le consensus ; ses trois espèces, notoriété, bras, capitaux ; puis la commandite (qirāḍ الْقِرَاضِ), licite moyennant dinars et dirhams, ses conditions, la dépense de l’agent et le partage du profit.",
+  "notes": [
+   {
+    "cible": "que je connaisse la notion de l’association, ses règles et ses conditions",
+    "note": "Le manuel ouvre la leçon sur deux objectifs : connaître la notion, la règle et les conditions de l’association, puis distinguer ses types et ses divisions. En langue, la notion est le mélange et la fusion ; en terminologie, Abū al-Ḥasan (الحسن) la définit comme l’autorisation que chaque associé donne à son compagnon de disposer de concert avec lui, ce que reprend la définition de Khalīl (خَلِيل) dans le Mukhtaṣar (مختصر)."
+   },
+   {
+    "cible": "La commandite (qirāḍ) est licite moyennant dinars et dirhams",
+    "note": "Le Compilateur fixe la condition du capital dans la commandite : il doit être monnaie frappée, dinars et dirhams, avec une dispense pour le marc d’or et d’argent ; il doit de surcroît être remis de la main au moment du contrat, de sorte que le contrat ne vaut ni sur dette, ni sur gage, ni sur dépôt. Moyennant marchandises, l’agent devient mercenaire pour leur vente."
+   },
+   {
+    "cible": "le maître du capital et l’agent ne partagent le profit qu’après qu’il est devenu or ou argent",
+    "note": "La règle finale du texte : le maître du capital et l’agent ne partagent le profit qu’une fois la marchandise convertie en or ou en argent, en dinars et dirhams, ce que le glossaire du manuel rapproche de la liquidité d’aujourd’hui par l’entrée « devenir numéraire ». Si l’agent a vendu une partie des marchandises et garde le reste, il n’est pas permis de partager ce qui est devenu numéraire seulement, car la marchandise restante peut périr."
+   },
+   {
+    "cible": "qu’ils œuvrent en un même lieu, c’est à quoi renvoie le Compilateur",
+    "note": "Première condition de l’association de bras : œuvrer en un même lieu, à une œuvre unique ou approchante, comme celui qui apprête le fil pour le tissage et celui qui tisse. Si les deux métiers diffèrent sans se lier, comme le tailleur et le forgeron, l’association n’est pas permise à cause de l’aléa : le métier de l’un peut prospérer sans celui de l’autre, et il prendrait alors de son compagnon ce qui ne lui revient pas."
+   }
+  ],
+  "points": [
+   "L’association est instituée par le Livre, la Sunna (سُنَّة) et le consensus : verset des Femmes, hadith qudsî du tiers des deux associés, accord rapporté par Abū al-Ḥasan (الحسن) [Kifāyat aṭ-ṭālib ar-rabbānī (كفاية الطالب الرباني), 2/202].",
+   "L’association de notoriété, non mentionnée par le Compilateur, est nulle pour deux motifs : elle contient un louage et une dissimulation, les gens aimant acheter des nantis.",
+   "L’association à la longe tire son nom de la longe de la monture : chacun des deux associés bride la liberté de disposition de son compagnon.",
+   "L’exercice imprimé demande d’expliquer « la prétention au partage par moitiés », de faire voir la sagesse de l’institution de la commandite et de rechercher des applications nouvelles."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "sharika",
+    "ar": "شركة",
+    "fr": "l’association, autorisation réciproque de disposition"
+   },
+   {
+    "translit": "shirkat al-abdān",
+    "ar": "شركة الأبدان",
+    "fr": "l’association de bras, dite aussi association de travail"
+   },
+   {
+    "translit": "al-wujūh",
+    "ar": "شركة الوجوه",
+    "fr": "l’association de notoriété, dite des visages"
+   },
+   {
+    "translit": "al-amwāl",
+    "ar": "الأموال",
+    "fr": "l’association de capitaux"
+   },
+   {
+    "translit": "mufāwaḍa",
+    "ar": "المفاوضة",
+    "fr": "l’association plénière, à disposition réciproque"
+   },
+   {
+    "translit": "muḍāraba",
+    "ar": "الْمُضَارَبَةِ",
+    "fr": "la société de capital et de travail"
+   },
+   {
+    "translit": "qirāḍ",
+    "ar": "الْقِرَاضِ",
+    "fr": "la commandite, nom des Hijaziens"
+   },
+   {
+    "translit": "khalṭāʾ",
+    "ar": "خلطاء",
+    "fr": "les associés, dans le verset de Ṣād"
+   }
+  ]
+ },
+ "pdf-9": {
+  "resume": "Neuvième leçon du manuel de fiqh (فِقْه), sur la Risāla (الرسالة) : l’irrigation à part de fruit (musāqāt الْمُسَاقَاةِ) est permise d’après le contrat du Prophète avec les gens de Khaybar pour la moitié du produit ; ses conditions, de la formule à la part connue du fruit ; sa différence avec le louage d’ouvrage et la location de la terre ; le travail imposé à l’irrigant (al-musāqī الْمُسَاقِي) et ce qui lui est épargné.",
+  "notes": [
+   {
+    "cible": "que je connaisse la règle de la musāqāt et ses conditions",
+    "note": "Quatre objectifs ouvrent la leçon : connaître la règle de la musāqāt (الْمُسَاقَاةِ) et ses conditions ; saisir sa différence avec le louage d’ouvrage et la location de la terre contre ce qu’elle produit ; distinguer ce que couvre le contrat comme travail ; et mettre ces règles en pratique dans ses transactions. Le contrat porte sur les origines pérennes, palmiers et vigne, dont on cueille le fruit et dont l’origine demeure."
+   },
+   {
+    "cible": "la musāqāt ne vaut pas pour l’évacuation des bêtes qui sont dans le verger",
+    "note": "Le texte fixe ce qui ne peut être imposé à l’irrigant dans la musāqāt (الْمُسَاقَاةِ) : l’évacuation des bêtes du verger ; celle qui meurt est remplacée par son maître, quand même l’irrigant ne l’aurait pas stipulé. La dépense des bêtes et des journaliers lui incombe, ainsi que l’ensemencement de la petite étendue blanche, avec remise permise ; si l’étendue blanche est grande, elle ne peut entrer dans une musāqāt (الْمُسَاقَاةِ) de palmiers que si elle vaut le tiers de l’ensemble au plus."
+   },
+   {
+    "cible": "la musāqāt est un travail d’arrosage dans un verger",
+    "note": "L’analyse distingue les deux contrats voisins : dans la musāqāt (الْمُسَاقَاةِ), la terre n’est pas louée, c’est l’irrigant qui est loué pour son travail ; dans sa location contre ce qu’elle produit, elle est louée pour ce qui en sort. Face au louage d’ouvrage, vente d’utilités connues contre une compensation connue, la musāqāt (الْمُسَاقَاةِ) reste travail, non vente : la contrepartie n’est que le fruit partagé."
+   },
+   {
+    "cible": "c’est là vendre le fruit avant que sa bonté n’apparaisse",
+    "note": "La mise en valeur rapporte la sunna d’après Mālik (مَالِك) : le maître du verger peut imposer à l’irrigant le resserrage des enclos, le nettoiement de la source, le pollenage des palmiers et la cueillette, mais non l’entreprise d’un travail nouveau, puits, source ou plantation. Imposer l’ouvrage contre la moitié du fruit vaudrait vendre le fruit avant que sa bonté n’apparaisse, ce que l’Envoyé de Dieu a interdit."
+   }
+  ],
+  "points": [
+   "La musāqāt (الْمُسَاقَاةِ) est permise d’après le hadith de Khaybar pour la moitié ; Ibn Juzayy la met à part de deux principes prohibés, et les Fawākih (الفواكه) en ajoutent deux autres.",
+   "Une [N.d.T.] signale que l’imprimé porte « reboucher le trou » où la leçon canonique de la Risāla (الرسالة) porte « resserrer l’enclos », repris plus bas dans la citation du Compilateur.",
+   "Le contrat couvre pollenage, nettoiement de l’eau, curage de la source, cueillette et préparation de l’aire de séchage (jarīn الجرين), mais non creuser un puits ni aménager une source dans le verger.",
+   "La musāqāt (الْمُسَاقَاةِ) se conclut par la formule « je fais musāqāt (الْمُسَاقَاةِ) avec toi », sur les origines pérennes, avant la saveur du fruit, à terme connu dont le minimum est la cueillette."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "musāqāt",
+    "ar": "الْمُسَاقَاةِ",
+    "fr": "l’irrigation à part de fruit, contrat sur les arbres pérennes"
+   },
+   {
+    "translit": "al-musāqī",
+    "ar": "الْمُسَاقِي",
+    "fr": "l’irrigant, travailleur du verger"
+   },
+   {
+    "translit": "al-uṣūl",
+    "ar": "أصول",
+    "fr": "les origines, arbres dont l’origine demeure"
+   },
+   {
+    "translit": "al-ḥāʾiṭ",
+    "ar": "الحائط",
+    "fr": "le verger ceint d’un mur"
+   },
+   {
+    "translit": "at-tadhkīr",
+    "ar": "تذكير",
+    "fr": "le pollenage, fécondation des palmiers"
+   },
+   {
+    "translit": "talqīḥ",
+    "ar": "تَلْقِيحِ",
+    "fr": "la fécondation"
+   },
+   {
+    "translit": "jidhādh",
+    "ar": "الجذاذ",
+    "fr": "la cueillette, minimum du terme"
+   },
+   {
+    "translit": "jarīn",
+    "ar": "الجرين",
+    "fr": "l’aire de séchage des fruits"
+   }
+  ]
+ },
+ "pdf-10": {
+  "resume": "Dixième leçon du manuel, sur la Risāla (الرسالة) : le partage de culture (muzāraʿa الْمُزَارِعِ) entre le propriétaire de la terre et celui du semis, permis quand les contreparties s’égalent, interdit quand le semis vient de l’un et la terre avec le travail de l’autre ; puis les calamités (jawāʾiḥ الجوائح) : gelée, sauterelles, grêle ; la règle du tiers sur le fruit acheté sur l’arbre, et les cas exclus, semis et fruits séchés.",
+  "notes": [
+   {
+    "cible": "que je distingue ce qui est permis dans le partage de culture de ce qui ne l’est pas",
+    "note": "La leçon poursuit quatre objectifs : connaître le concept du partage de culture et ses jugements ; distinguer ce qui y est permis de ce qui ne l’est pas ; connaître le sens de la calamité, ses sortes et le jugement de la garantie quand elle survient ; et saisir les finalités de la Loi dans ces jugements, entre élargissement de l’utilité mutuelle et conditions qui réalisent la justice et l’équité."
+   },
+   {
+    "cible": "et on dépose la calamité des légumes (buqūl بقول) même si elle est moindre",
+    "note": "Le texte pose la règle du tiers : si une gelée, des sauterelles ou de la grêle atteint le tiers ou plus du fruit acheté sur l’arbre, on déduit pour l’acheteur une part du prix ; ce qui reste en deçà du tiers est à l’acheteur. Pour les légumes, la calamité est déposée même si elle est moindre, parce que leur destruction dominante vient de la soif ; et on a dit : on ne la dépose qu’à hauteur du tiers."
+   },
+   {
+    "cible": "qui est ce qui ressemble à une pierre tombant avec la pluie",
+    "note": "Le commentaire détaille les causes des calamités : la gelée, ressemblant à une pierre tombant avec la pluie ; les sauterelles, qui dénudent la terre en mangeant ce qui s’y trouve ; la grêle, eau figée au temps du froid, éclatante comme le verre ; la neige, le vent, les vers, les oiseaux, la noyade, le vent brûlant, la poussière, et tout ce qui ne peut être repoussé, selon la définition d’Abū al-Ḥasan (الحسن)."
+   },
+   {
+    "cible": "la justice entre vendeur et acheteur de fruit encore sur l’arbre",
+    "note": "L’axe des visées éclaire la sagesse des jugements : le partage de culture élargit l’utilité entre le propriétaire de la terre et le travailleur tout en sauvegardant l’équité par l’égalité des contreparties ; le dépôt proportionnel du prix quand une calamité frappe le fruit vendu sur l’arbre réalise la justice entre vendeur et acheteur, ferme la porte aux disputes et préserve les droits des deux parties."
+   }
+  ],
+  "points": [
+   "Le commentaire d’Abū al-Ḥasan (الحسن) compte huit questions dans le chapitre : quatre permises, dont trois consécutives et une retardée, et quatre interdites, une par l’implicite et trois par l’explicite.",
+   "Une [N.d.T.] consigne les variantes d’édition : le semis (al-badhr) imprimé contre az-zarʿ (الزرع) du canon, et « qui a planté des cimes de palmiers » contre « des dattes de type khallāṣ (الخلاص) ».",
+   "Le dépôt des calamités est prouvé par le hadith de Jābir (جَابِر) rapporté par Muslim (صحيح مسلم) : le Prophète a ordonné de déposer les calamités, et le hadith d’Abū az-Zubayr (أَبو الزُّبَيْر) l’applique aux dattes achetées.",
+   "La mise en valeur oppose le texte de Khalīl (خَلِيل) aux jugements du cours : l’élève extrait les conditions de validité du partage de culture et compare les deux textes."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "muzāraʿa",
+    "ar": "الْمُزَارِعِ",
+    "fr": "le partage de culture, association dans le semis"
+   },
+   {
+    "translit": "jawāʾiḥ",
+    "ar": "الجوائح",
+    "fr": "les calamités, fléaux qu’on ne peut repousser"
+   },
+   {
+    "translit": "jāʾiḥa",
+    "ar": "الجائحة",
+    "fr": "la calamité, destruction d’une cause irrésistible"
+   },
+   {
+    "translit": "buqūl",
+    "ar": "بقول",
+    "fr": "les légumes, ce qui ne passe pas longtemps en terre"
+   },
+   {
+    "translit": "kharṣ",
+    "ar": "الْخَرْصِ",
+    "fr": "l’estimation au grain"
+   },
+   {
+    "translit": "jadhdhādh",
+    "ar": "الجذاذ",
+    "fr": "le dépalmage, cueillette des dattes"
+   },
+   {
+    "translit": "ʿayn",
+    "ar": "عين",
+    "fr": "le présent, le corps même du bien"
+   },
+   {
+    "translit": "wa-ʿirḍ",
+    "ar": "عين وعرض",
+    "fr": "le présent et l’exposé"
+   },
+   {
+    "translit": "az-zarʿ",
+    "ar": "الزرع",
+    "fr": "le semis de culture, lecture du canon"
+   }
+  ]
+ },
+ "pdf-11": {
+  "resume": "Onzième leçon du manuel de fiqh (فِقْه), sur la Risāla (الرسالة) : le retrait préférentiel (shufʿa الشُّفْعَةُ) du bien indivis, dispensée pour écarter le préjudice de l’associé ; ses lieux, ses annulations, la garantie du shafīʿ (الشَّفِيعُ), l’interdiction de l’offrir ou de la vendre ; puis les libéralités : don (hiba) et aumône (sadaqa) parfaits par la possession (ḥiyāza حيازة), le retour du père sur le don fait à son fils et ses restrictions.",
+  "notes": [
+   {
+    "cible": "que je rappelle les visées de la législation de la shufʿa, de la hiba et de la sadaqa",
+    "note": "Trois objectifs structurent la leçon : connaître les conditions de la shufʿa (الشُّفْعَةُ), ce en quoi elle a lieu et ce en quoi elle n’a pas lieu ; connaître les jugements de la hiba et de la sadaqa ; et rappeler les visées de leur législation. L’introduction en montre le rôle : compléter une acquisition par la shufʿa (الشُّفْعَةُ), ou offrir à son fils un don dont il aura besoin de faire retour."
+   },
+   {
+    "cible": "La shufʿa n’est ni offerte ni vendue, et elle se partage entre les associés",
+    "note": "Le Compilateur interdit au shafīʿ (الشَّفِيعُ) d’offrir ou de vendre ce qui lui est devenu obligatoire de la shufʿa (الشُّفْعَةُ) : elle n’est établie pour l’associé que pour écarter de lui le préjudice, de sorte qu’entre chez lui celui qui ne connaît ni son association ni ses transactions. Sa forme serait de proposer à autrui de l’acheter pour tel montant ; sa garantie est sur l’acheteur, le shafīʿ (الشَّفِيعُ) attendant quant à ce qu’il a pris ou laissé."
+   },
+   {
+    "cible": "quand les bornes sont dressées et les voies aménagées, alors il n’y a pas de shufʿa",
+    "note": "L’origine dans la shufʿa (الشُّفْعَةُ) est la non-permission, car c’est la vente du bien d’un homme sans son consentement ; la Loi y a accordé une dispense pour écarter le préjudice de l’associé. Jābir (جَابِر) rapporte que le Messager de Dieu a jugé par la shufʿa (الشُّفْعَةُ) dans tout ce qui n’a pas été divisé ; quand les bornes sont dressées et les voies aménagées, il n’y a plus de shufʿa (الشُّفْعَةُ)."
+   },
+   {
+    "cible": "il n’y a pas de shufʿa dans la voie que le partageur a aménagée, ou n’a pas aménagée",
+    "note": "La mise en valeur cite le Muwaṭṭaʾ (الْمُوَطَّأ), Livre de la shufʿa (الشُّفْعَةُ) : d’après ʿUthmān (عثمان) ibn ʿAffān, quand les bornes sont dressées dans la terre, pas de retrait en elle, ni dans le champ ni dans l’étalon de palmiers ; Mālik (مَالِك) précise la voie que le partageur a aménagée ou non, puis l’esplanade partagée ou non : tel est l’ordre chez nous, dit-il."
+   }
+  ],
+  "points": [
+   "La shufʿa (الشُّفْعَةُ) s’annule par trois ordres : renoncement explicite par la lettre, renoncement indicatif par le silence devant la construction de l’acheteur, et le silence du présent deux mois après le contrat.",
+   "Le shafīʿ (الشَّفِيعُ) retourne à l’acheteur contre ce qu’il a donné, et l’acheteur au vendeur contre le prix ; s’il demande un délai pour choisir ou apporter le prix, il l’a jusqu’à trois jours.",
+   "Le don, l’aumône et la fondation pieuse ne se parfait que par la possession (ḥiyāza حيازة) ; avant elle, cela relève de l’héritage, sauf en maladie de mort, effet limité au tiers pour un non-héritier.",
+   "Une [N.d.T.] consigne l’écart sur la shufʿa (الشُّفْعَةُ) du présent : l’imprimé porte « après le demandeur » (سؤال), le canon « après l’année » (al-sina سنة) ; la queue sur la récompense de l’offrant n’est que dans le manuel."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "shufʿa",
+    "ar": "الشُّفْعَةُ",
+    "fr": "le retrait préférentiel du bien indivis"
+   },
+   {
+    "translit": "shafīʿ",
+    "ar": "الشَّفِيعُ",
+    "fr": "l’associé qui exerce le retrait préférentiel"
+   },
+   {
+    "translit": "shafʿ",
+    "ar": "الشَّفْعِ",
+    "fr": "le pair, opposé à l’impair, origine du nom"
+   },
+   {
+    "translit": "ʿuhda",
+    "ar": "عهد",
+    "fr": "la garantie du prix due à l’acheteur"
+   },
+   {
+    "translit": "ʿarṣat",
+    "ar": "عَرْصَةِ",
+    "fr": "l’esplanade large, espace sans bâtiment"
+   },
+   {
+    "translit": "ḥiyāza",
+    "ar": "حيازة",
+    "fr": "la possession, prise et mise de la main"
+   },
+   {
+    "translit": "ṣadaqa",
+    "ar": "صدق",
+    "fr": "l’aumône, don pour la proximité de l’au-delà"
+   },
+   {
+    "translit": "waqf",
+    "ar": "وَقْف",
+    "fr": "la fondation pieuse"
+   },
+   {
+    "translit": "zakāt",
+    "ar": "زَكَاة",
+    "fr": "l’aumône légale"
+   }
+  ]
+ }
+}
