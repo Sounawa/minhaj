@@ -1,0 +1,185 @@
+{
+ "pdf-mut23h39-649": {
+  "resume": "L’annexe des notices biographiques présente, sous forme de tableau, les dix savants al-aʿlām@@al-aʿlām@@ cités au fil du poème ʿUmdat@@ʿUmdat@@ al-bayān@@al-bayān@@, avec pour chacun leurs maîtres, leurs œuvres et leur année de décès. Elle fait toucher du doigt à l’élève la chaîne de la lecture au Maghreb@@Maghreb@@, de Nāfiʿ@@Nāfiʿ@@ à Warsh@@Warsh@@, et confirme l’attribution du commentaire Bahjat@@Bahjat@@ an-nāẓir@@an-nāẓir@@ wa-l-ʿiyān@@wa-l-ʿiyān@@ à al-Maṣṣārī.",
+  "notes": [
+   {
+    "cible": "Elle présente sous forme de tableau (colonnes « al-aʿlām الأَعْلَام » / « tarāǧimuhum تراجمهم » ) les savants cités dans le manuel.",
+    "note": "Deux colonnes structurent la fiche: les al-aʿlām@@al-aʿlām@@, c’est-à-dire les notables, et les tarāǧimuhum@@tarāǧimuhum@@, leurs biographies. Pour un élève de cinquième année, l’annexe sert de répertoire: chaque savant rencontré dans les leçons peut être identifié, daté, rattaché à une œuvre ou à une école de lecture. Ce va-et-vient entre leçon et annexe fixe la culture coranique du livre."
+   },
+   {
+    "cible": "il a lu auprès de soixante-dix des tābiʿūn (التابعون), et l’on voyageait à lui depuis le Maghreb, al-Andalus et tous les horizons; mort en 169 H, ou 170 H.",
+    "note": "La fiche de Nāfiʿ@@Nāfiʿ@@ installe le prestige de l’Imam de Médine: lecteur auprès de soixante-dix tābiʿūn@@tābiʿūn@@, il attire les voyageurs du Maghreb@@Maghreb@@ et d’al-Andalus. Comprendre ce rayonnement, c’est comprendre pourquoi le manuel, et le muṣḥaf@@muṣḥaf@@ scolaire marocain, suivent une lecture transmise par Nāfiʿ@@Nāfiʿ@@; la généalogie des maîtres justifie la voie choisie dès les premières pages."
+   },
+   {
+    "cible": "surnommé « Warš » par son maître Nāfiʿ, l’Imam des gens de son époque en la lecture dans les demeures égyptiennes, auteur de la voie d’Nāfiʿ par laquelle lit (لِي تُحْصَى) le Maghreb; né en 110 H, mort en 197 H.",
+    "note": "La fiche de Warsh@@Warsh@@ explique la voie du manuel: surnommé ainsi par son maître Nāfiʿ@@Nāfiʿ@@, il en transmet la lecture au Maghreb@@Maghreb@@ entier. La leçon peut ainsi relier le rasm étudié dans les chapitres à une chaîne humaine: Nāfiʿ@@Nāfiʿ@@ à Médine, Warsh@@Warsh@@ en Égypte, puis les Andalous et les Marocains qui l’ont adoptée jusqu’à aujourd’hui."
+   },
+   {
+    "cible": "Dix notables: trois Marocains modernes-classiques du commentaire (al-Maṣṣārī 1377 H, auteur de Bahǧat بهجة an-naẓar النَّظَر wa-l-ʿiyān بهجة النظر والعيان;Ibn ابن al-Qāḍī القاضي 1082 H, auteur de al-Ǧāmiʿ الجامع al-mufīd الجامع المفيد; al-Labbīb اللبيب, commentateur de ʿAqīlat عقيلة ash-Shāṭibī عقيلة الشاطبي), trois Marocains médiévaux (Ibn Naǧǧāḥ 496 H, at-Tassī 899 H, al-Faḫḫār 816 H), et les maîtres de la lecture (Nāfiʿ 169/170 H, Warš 197 H, al-Ġāzī 199 H, ad-Dānī 444 H).",
+    "note": "Le classement en trois familles guide la lecture de l’annexe: les commentateurs marocains modernes et classiques, avec al-Maṣṣārī, Ibn@@Ibn@@ al-Qāḍī@@al-Qāḍī@@ et al-Labbīb@@al-Labbīb@@ commentateur de l’œuvre dite ash-Shāṭibī@@ash-Shāṭibī@@; les Marocains médiévaux, dont Ibn@@Ibn@@ Naǧǧāḥ@@Naǧǧāḥ@@ et al-Faḫḫār@@al-Faḫḫār@@; enfin les maîtres de la lecture, ad-Dānī@@ad-Dānī@@ le Cordouan, al-Ġāzī@@al-Ġāzī@@ et Warsh@@Warsh@@. L’élève voit que le manuel relie l’école du šarḥ@@šarḥ@@ à celle de la transmission."
+   }
+  ],
+  "points": [
+   "L’annexe tarāǧim@@tarāǧim@@ al-aʿlām@@al-aʿlām@@ classe dix savants: commentateurs marocains, maîtres médiévaux et imams de la lecture.",
+   "Nāfiʿ@@Nāfiʿ@@, l’Imam de Médine, a lu auprès de soixante-dix tābiʿūn@@tābiʿūn@@ venus de tous les horizons.",
+   "La voie du manuel vient de Nāfiʿ@@Nāfiʿ@@ par Warsh@@Warsh@@, qui l’emporte sur celle d’al-Ġāzī@@al-Ġāzī@@.",
+   "Les dates claires (Ibn@@Ibn@@ al-Qāḍī@@al-Qāḍī@@ 999-1082, ad-Dānī@@ad-Dānī@@ 371-444, Warsh@@Warsh@@ 110-197) sont conservées telles quelles."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "tarāǧim",
+    "fr": "biographies des savants; titre de l’annexe"
+   },
+   {
+    "translit": "al-aʿlām",
+    "fr": "les notables, les savants; première colonne du tableau"
+   },
+   {
+    "translit": "tarāǧimuhum",
+    "fr": "leurs biographies; seconde colonne du tableau"
+   },
+   {
+    "translit": "ḍabṭ",
+    "fr": "vocalisation précise du texte coranique"
+   },
+   {
+    "translit": "šarḥ",
+    "fr": "commentaire d’un poème ou d’un texte"
+   },
+   {
+    "translit": "urǧūza",
+    "fr": "poème didactique en rāğaz"
+   },
+   {
+    "translit": "ḥāfiẓ",
+    "fr": "savant qui mémorise par cœur le Coran"
+   },
+   {
+    "translit": "tābiʿūn",
+    "fr": "génération des successeurs des Compagnons"
+   }
+  ]
+ },
+ "pdf-mut23h39-650": {
+  "resume": "La liste lāʾiḥat@@lāʾiḥat@@ al-maṣādir@@al-maṣādir@@ numérote huit sources du manuel: d’abord le muṣḥaf@@muṣḥaf@@ al-Muḥammadī@@al-Muḥammadī@@ selon la voie de Warsh@@Warsh@@ par al-ʾAzraq@@al-ʾAzraq@@; puis le commentaire Bahjat@@Bahjat@@ an-nāẓir@@an-nāẓir@@ wa-l-ʿiyān@@wa-l-ʿiyān@@ d’al-Maṣṣārī; trois classiques du rasm et du ḍabṭ@@ḍabṭ@@; enfin les deux œuvres d’ad-Dānī@@ad-Dānī@@. Chaque notice donne titre, auteur, vérificateur, éditeur et année.",
+  "notes": [
+   {
+    "cible": "Le muṣḥaf de référence du manuel est le al-Muḥammadī, voie de Warš d’Nāfiʿ par la voie d’al-ʾAzraq, fondation Muḥammad VI, ce qui confirme la lecture Warš suivie dans toutes les leçons.",
+    "note": "La première source est le muṣḥaf@@muṣḥaf@@ lui-même, l’al-Muḥammadī@@al-Muḥammadī@@ publié par la fondation Muḥammad@@Muḥammad@@ VI. En tête de liste, il déclare la matière première du cours: la voie de Warsh@@Warsh@@ transmise par al-ʾAzraq@@al-ʾAzraq@@. L’élève comprend ainsi que chaque leçon de rasm et de ḍabṭ@@ḍabṭ@@ travaille sur la copie qu’il a réellement sous les yeux."
+   },
+   {
+    "cible": "Bahǧat (بهجة) an-nāẓir (الناظر) wa-l-ʿiyān fī ḥall (حَلّ) ʿUmdat al-bayān",
+    "note": "La deuxième source est le commentaire suivi dans le livre: Bahjat@@Bahjat@@ an-nāẓir@@an-nāẓir@@ wa-l-ʿiyān@@wa-l-ʿiyān@@, ḥall@@ḥall@@ du poème ʿUmdat@@ʿUmdat@@ al-bayān@@al-bayān@@, d’al-Maṣṣārī@@al-Masārī@@ (t. 1377 H), imprimé à Fās@@Fās@@. Suivre cette liste, c’est savoir où chercher l’explication d’un vers mal compris; l’annexe des tarāǧim@@tarāǧim@@ donne, en miroir, la fiche biographique de cet auteur."
+   },
+   {
+    "cible": "al-Muḥkam (المحكم) fī naqṭ (نقط) al-maṣāḥif (الْمُحْكَمُ فِي نَقْطِ الْمَصَاحِفِ) (المحكم في نقط المصاحف) d’ʾAbī ʿAmr (عمر) ʿUṯmān (عثمان) b.Saʿīd (سَعِيد) ad-Dānī (الداني), vérification du docteur ʿIzzat (عزة) Ḥasan, édition Dār (دَار) al-Fikr (دار الفكر) (Dimašq دمشق), 2ᵉ édition 1407 H – 1986.",
+    "note": "Les numéros six et sept réunissent les deux œuvres d’ad-Dānī@@ad-Dānī@@: l’al-Muḥkam@@al-Muḥkam@@ sur le naqṭ@@naqṭ@@ des copies coraniques, et l’al-Miftaḥ@@al-Miftaḥ@@ sur la maʿrifat@@maʿrifat@@ des copies transmises dans les grandes villes. Ces classiques de Cordoue font remonter les règles du ḍabṭ@@ḍabṭ@@ à un grand maître andalou déjà présenté dans l’annexe biographique."
+   },
+   {
+    "cible": "Les huit sources couvrent: le muṣḥaf, le commentaire du poème (al-Maṣṣārī), trois classiques du rasm et du ḍabṭ (Ibn al-Qāḍī, al-Faḫḫār, al-Labbīb اللبيب), et les deux œuvres de référence d’ad-Dānī (al-Muḥkam المحكم, al-Miftaḥ المفتح).",
+    "note": "La huitième source réunit deux textes attribués à un cheikh de Fès@@Fās@@ [garblé] sur le rasm des ḥurūf@@ḥurūf@@ coraniques. Le bilan de la liste est limpide: une copie du Coran, un šarḥ@@šarḥ@@ du poème, trois classiques du rasm et du ḍabṭ@@ḍabṭ@@ (Ibn@@Ibn@@ al-Qāḍī@@al-Qāḍī@@, al-Faḫḫār@@al-Faḫḫār@@, al-Labbīb@@al-Labbīb@@), et les deux références d’ad-Dānī@@ad-Dānī@@. Toute la matière du manuel a donc une source imprimable et vérifiable."
+   }
+  ],
+  "points": [
+   "Huit sources numérotées couvrent le muṣḥaf@@muṣḥaf@@, le šarḥ@@šarḥ@@ du poème et les classiques du rasm et du ḍabṭ@@ḍabṭ@@.",
+   "L’al-Muḥammadī@@al-Muḥammadī@@, fondation Muḥammad@@Muḥammad@@ VI, fixe la lecture de Warsh@@Warsh@@ suivie dans tout le manuel.",
+   "D’ad-Dānī@@ad-Dānī@@, le manuel retient l’al-Muḥkam@@al-Muḥkam@@, sur le naqṭ@@naqṭ@@, et l’al-Miftaḥ@@al-Miftaḥ@@, sur les copies transmises.",
+   "Chaque notice associe titre, auteur, vérificateur, éditeur et année, modèle de référence bibliographique."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "lāʾiḥat",
+    "fr": "liste officielle; titre de l’annexe"
+   },
+   {
+    "translit": "al-maṣādir",
+    "fr": "les sources; seconde partie du titre"
+   },
+   {
+    "translit": "muṣḥaf",
+    "fr": "copie écrite du Coran"
+   },
+   {
+    "translit": "al-Muḥammadī",
+    "fr": "nom de la copie de référence du manuel"
+   },
+   {
+    "translit": "Warsh",
+    "fr": "lecture coranique suivie dans tout l’Occident musulman"
+   },
+   {
+    "translit": "ḥall",
+    "fr": "explication qui dénoue un poème; mot du titre du commentaire"
+   },
+   {
+    "translit": "naqṭ",
+    "fr": "ponctuation, pointage des lettres"
+   },
+   {
+    "translit": "maʿrifat",
+    "fr": "connaissance; mot du titre du septième ouvrage"
+   }
+  ]
+ },
+ "pdf-mut23h39-651": {
+  "resume": "En fin de volume, l’index, fihrist@@fihrist@@ al-mawḍūʿāt@@al-mawḍūʿāt@@, est un tableau à deux colonnes: al-mawḍūʿ@@al-mawḍūʿ@@ (sujet) et aṣ-ṣafḥah@@aṣ-ṣafḥah@@ (page). Il recense l’introduction, les quatorze chapitres du poème, du nūn@@nūn@@ à l’élision de la yāʾ@@yāʾ@@, puis les annexes: l’élève retrouve chaque leçon par titre et page.",
+  "notes": [
+   {
+    "cible": "Tableau à deux colonnes (« al-mawḍūʿ موضوع » / « aṣ-ṣafḥah الصفح » ).",
+    "note": "Deux colonnes suffisent: le sujet, al-mawḍūʿ@@al-mawḍūʿ@@, et la page, aṣ-ṣafḥah@@aṣ-ṣafḥah@@. Placé après les tarāǧim@@tarāǧim@@ des al-aʿlām@@al-aʿlām@@ et la liste des al-maṣādir@@al-maṣādir@@, cet index est le dernier maillon du manuel. Pour l’élève, il transforme le livre en outil consultable: on cherche un chapitre, on ouvre sa page, on revient à la leçon concernée."
+   },
+   {
+    "cible": "Le manuel couvre, après son introductions (p. 5-16), quatorze chapitres du poème: nūn (3 leçons), ṣād, ʿayn, fāʾ, qāf, sīn, šīn, ṣād, ḍād (2), ẓāʾ (4), et les trois chapitres de l’élision de la yāʾ (6 leçons), soit les 24 leçons décrites dans cette base (625-648); puis les trois annexes (649-651).",
+    "note": "L’index donne la carte du livre: quatre fiches d’introduction, puis quatorze chapitres du poème (nūn@@nūn@@, ṣād@@ṣād@@, ʿayn@@ʿayn@@, fāʾ@@fāʾ@@, qāf@@qāf@@, sīn@@sīn@@, šīn@@šīn@@, ḍād@@ḍād@@, ẓāʾ@@ẓāʾ@@), dont trois sur l’élision al-ḥaḏf@@al-ḥaḏf@@ de la yāʾ@@yāʾ@@, soit vingt-quatre leçons, et enfin les annexes. Cette carte aide l’enseignant à planifier l’année et l’élève à situer chaque lettre étudiée."
+   },
+   {
+    "cible": "La pagination imprimée concorde avec le bornage établi leçon par leçon: ḥudf al-yāʾ (يَا) wa-ʾiḥqāquhā p. 126/132 (644-645), sans adjugement p. 138/144 (646-647), pour la réunion des deux semblables p. 150 (648), annexes p. 155-160 (649-651).",
+    "note": "La concordance des pages est précieuse pour la classe: l’élision de la yāʾ@@yāʾ@@ avec son adjugement occupe les pages 126 et 132, sans adjugement les pages 138 et 144, la réunion des deux semblables la page 150, les annexes les pages 155 à 160. L’enseignant peut citer la page imprimée; l’élève retrouve la fiche correspondante dans la base."
+   },
+   {
+    "cible": "la ligne du chapitre du qāf (achèvement) est coupée en bas de p.159 [réserve]",
+    "note": "La restitution signale honnêtement ses limites: la fin du chapitre du qāf@@qāf@@ est coupée en bas de la page 159 [réserve], certains intitulés imprimés sont redondants ou garblés, comme un second chapitre du ṣād@@ṣād@@ à la page 83. Ces réserves n’empêchent pas l’usage: le bornage leçon par leçon, vérifié dans la base, correspond aux pages imprimées."
+   }
+  ],
+  "points": [
+   "L’index final, fihrist@@fihrist@@, donne sujet et page pour chaque chapitre et chaque annexe.",
+   "Quatorze chapitres de lettres, du nūn@@nūn@@ au ẓāʾ@@ẓāʾ@@, et trois chapitres d’élision de la yāʾ@@yāʾ@@.",
+   "La pagination imprimée confirme le bornage leçon par leçon établi dans la base numérique.",
+   "La ligne du qāf@@qāf@@ achèvement est coupée en bas de page 159 [réserve]."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "fihrist",
+    "fr": "index, table des matières"
+   },
+   {
+    "translit": "al-mawḍūʿāt",
+    "fr": "les sujets; titre de l’index"
+   },
+   {
+    "translit": "al-mawḍūʿ",
+    "fr": "le sujet; première colonne"
+   },
+   {
+    "translit": "aṣ-ṣafḥah",
+    "fr": "la page; seconde colonne"
+   },
+   {
+    "translit": "al-ḥaḏf",
+    "fr": "élision; objet des trois derniers chapitres"
+   },
+   {
+    "translit": "yāʾ",
+    "fr": "lettre de l’alphabet concernée par l’élision"
+   },
+   {
+    "translit": "nūn",
+    "fr": "première lettre des chapitres du poème"
+   },
+   {
+    "translit": "ḍabṭ",
+    "fr": "vocalisation; matière du livre indexé"
+   }
+  ]
+ }
+}
