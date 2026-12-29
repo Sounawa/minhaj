@@ -1,0 +1,185 @@
+{
+ "pdf-mut23h39-639": {
+  "resume": "Dix-septième leçon du livre de rasm et de ḍabṭ@@ḍabṭ@@ au fil de l’ʿUmdat@@ʿUmdat@@ al-bayān@@al-bayān@@ d’al-Wadghīrī@@al-Wadghīrī@@ : elle achève le chapitre de la wāw@@wāw@@ en traitant le reste des mots à alif@@alif@@ élidée et leurs muḥtarazāt@@muḥtarazāt@@, des pluriels sains aux exceptions à alif@@alif@@ maintenue, puis l’alif@@alif@@ terminale au ṭaraf@@ṭaraf@@ et le tracé de maṯwā@@maṯwā@@, selon le plan analyse@@taʿlīl@@, évaluation@@taqwīm@@ et enrichissement@@istithmār@@.",
+  "notes": [
+   {
+    "cible": "Les vers 200 à 205 portent les mots clés qu’y relèvent le manuel et son commentaire",
+    "note": "La leçon couvre les vers 200 à 205, derniers du chapitre de la wāw@@wāw@@. Le manuel n’en retient que les mots clés : la calligraphie diacritée dense du fascicule rend la transcription verbatim trop déformée, et chaque référence coranique imprimée est rétablie au cache coranique quand elle s’y retrouve, par lecture croisée avec le muṣḥaf@@muṣḥaf@@. Ce cadre fixe le ton : il ne s’agit pas de lire le poème, mais d’en extraire les mots à alif@@alif@@ élidée et leurs muḥtarazāt@@muḥtarazāt@@."
+   },
+   {
+    "cible": "la liste du pluriel féminin sain",
+    "note": "L’analyse@@taʿlīl@@ range les mots à alif@@alif@@ élidée en familles : le pluriel masculin sain, dont at-tawwābīn@@at-tawwābīn@@, admet des muḥtarazāt@@muḥtarazāt@@ qui sont ses formes singulières ; le pluriel féminin sain rassemble aš-šahawāt@@aš-šahawāt@@, ḫuṭuwāt@@ḫuṭuwāt@@, ṣalawāt@@ṣalawāt@@ et as-samāwāt@@as-samāwāt@@, toutes élidées après la wāw@@wāw@@. Pour chaque famille, la leçon donne un exemple coranique vérifié au cache et signale les références garblées restées en réserve, afin que l’élève distingue la règle de ses limites."
+   },
+   {
+    "cible": "l’organisateur marque le laisser aller (al-ḫanaf) là-dedans",
+    "note": "Sur les ṣalawāt@@ṣalawāt@@, l’organisateur pose le laisser aller, le ḥanf@@ḥanf@@ : l’élision vaut que le mot soit défini ou indéfini, ajouté à un nom ou à un pronom. À l’inverse, l’élision signalée, comme dans w-ʿudnā@@w-ʿudnā@@ ou bi-mawāqiʿ@@bi-mawāqiʿ@@, se lit en comptant l’alif@@alif@@ maintenue après la wāw@@wāw@@ ; l’organisateur s’en précautionne par le vers où l’alif@@alif@@ demeure, celui de tawāʿadtum@@tawāʿadtum@@. L’élève sépare ainsi la règle absolue de son exception signalée."
+   },
+   {
+    "cible": "l’organisateur la trace en alif maintenue",
+    "note": "Le jugement de l’alif@@alif@@ terminale après la wāw@@wāw@@ se résume en trois cas : dans al-maṯnā@@al-maṯnā@@ elle se maintient ; en dehors de al-maṯnā@@al-maṯnā@@, le reste des alifs@@alifs@@ terminales se trace en alif@@alif@@ ; et les deux mots du muqṣūr@@muqṣūr@@ munun, maṯwā@@maṯwā@@ et sawā@@sawā@@, se tracent parfois en alif@@alif@@. Quant à la forme muʾmal@@muʾmal@@ de maṯwā@@maṯwā@@, son alif@@alif@@ se maintient ; sa forme abstraite trace l’alif@@alif@@ au-dessus de la yāʾ@@yāʾ@@."
+   }
+  ],
+  "points": [
+   "La leçon suit le plan stable du livre : mise en route@@tamhīd@@, explication des termes, extraction des contenus des vers, analyse@@taʿlīl@@, évaluation@@taqwīm@@, enrichissement@@istithmār@@ et préparation préalable vers la leçon suivante.",
+   "L’analyse@@taʿlīl@@ classe les mots à alif@@alif@@ élidée après la wāw@@wāw@@ en six familles : pluriels sains masculin et féminin, élision signalée, exceptions à alif@@alif@@ maintenue, mots à alif@@alif@@ différentes de même sens, puis jugement de l’alif@@alif@@ terminale au ṭaraf@@ṭaraf@@.",
+   "Les pluriels féminins sains comme aš-šahawāt@@aš-šahawāt@@, ḫuṭuwāt@@ḫuṭuwāt@@ et ṣalawāt@@ṣalawāt@@ y sont élidées sous le laisser aller du ḥanf@@ḥanf@@, défini ou non, ajouté à un nom ou à un pronom.",
+   "L’alif@@alif@@ terminale après la wāw@@wāw@@ se maintient dans al-maṯnā@@al-maṯnā@@, se trace en alif@@alif@@ en dehors, et maṯwā@@maṯwā@@ du muʾmal@@muʾmal@@ demeure maintenue, sa forme abstraite plaçant l’alif@@alif@@ au-dessus de la yāʾ@@yāʾ@@."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "muḥtarazāt",
+    "fr": "les formes à précaution, apparentées à un mot et opposées à sa règle d’écriture"
+   },
+   {
+    "translit": "ḥanf",
+    "fr": "le laisser aller : l’élision prononcée que le mot soit défini, indéfini ou annexé"
+   },
+   {
+    "translit": "muṭlaq",
+    "fr": "tout à fait : l’élision généralisée avant tout examen des exceptions"
+   },
+   {
+    "translit": "muʾmal",
+    "fr": "se dit d’une lettre longue rendue apparente, maintenue contre l’élision"
+   },
+   {
+    "translit": "muqṣūr",
+    "fr": "le nom tronqué, terminé par une voyelle longue de rasm variable"
+   },
+   {
+    "translit": "maṯwā",
+    "fr": "le lieu où l’on demeure ; nom tronqué dont le tracé varie selon le régime"
+   },
+   {
+    "translit": "wāw",
+    "fr": "la lettre dont le chapitre porte le nom, achevé par cette leçon"
+   },
+   {
+    "translit": "tamhīd",
+    "fr": "la mise en route, première rubrique de chaque leçon du livre"
+   }
+  ]
+ },
+ "pdf-mut23h39-640": {
+  "resume": "Dix-huitième leçon du manuel de rasm et de ḍabṭ@@ḍabṭ@@ au fil de l’ʿUmdat@@ʿUmdat@@ al-bayān@@al-bayān@@ d’al-Wadghīrī@@al-Wadghīrī@@ : elle ouvre le chapitre de la yāʾ@@yāʾ@@ sur les vers 206 à 210. Pluriels féminins sains, règle du muṯnā@@muṯnā@@, exceptions signalées comme la forme du pronom du locuteur et qīmā@@qīmā@@ à l’accusatif : l’analyse@@taʿlīl@@, l’évaluation@@taqwīm@@ et l’enrichissement@@istithmār@@ conduisent l’élève du repérage à l’écriture appliquée des vers.",
+  "notes": [
+   {
+    "cible": "nous passons avec lui à un chapitre nouveau",
+    "note": "Le tamhīd@@tamhīd@@ relie la leçon à la précédente : après l’explicitation des mots à alif@@alif@@ élidée du chapitre de la wāw@@wāw@@, le cours ouvre le chapitre de la yāʾ@@yāʾ@@. Trois objectifs sont posés : connaître les mots à alif@@alif@@ élidée du chapitre, en extraire les muḥtarazāt@@muḥtarazāt@@ depuis les vers, et s’obliger à appliquer les règles de rasm en écrivant les vers coraniques. La leçon passe ainsi du repérage des mots à l’écriture disciplinée du muṣḥaf@@muṣḥaf@@."
+   },
+   {
+    "cible": "Les vers 206 à 210 portent les mots clés qu’y relèvent le manuel et son commentaire",
+    "note": "Les vers 206 à 210 portent les mots clés de la leçon. L’analyse@@taʿlīl@@ ouvre sur le pluriel féminin sain, comme rāsiyāt@@rāsiyāt@@, dont la règle est l’élision de l’alif@@alif@@ ; vient ensuite la règle du muṯnā@@muṯnā@@, où l’élision s’applique aux formes doubles comme al-ʾawwalīn@@al-ʾawwalīn@@, puis les mots élidées à exceptions signalées, enfin des mots à alif@@alif@@ différentes, absolues, comme al-qīmā@@al-qīmā@@ et bunyān@@bunyān@@. Chaque exemple est appuyé sur une référence coranique vérifiée ou laissée en réserve."
+   },
+   {
+    "cible": "l’alif élidée est celle qui est après sa deuxième yāʾ, en précaution de la première yāʾ selon une lecture de Warš",
+    "note": "Deux exceptions sont explicitées. L’une concerne les mots qui portent deux yāʾ@@yāʾ@@ : l’alif@@alif@@ élidée est celle qui suit la deuxième yāʾ@@yāʾ@@, en précaution de la première selon une lecture de Warš@@Warš@@. L’autre est qīmā@@qīmā@@, élidée quand elle vient à l’accusatif, la rubrique montrant aussi la forme précautionnée. Ces exceptions sont signalées par le vers de l’organisateur lui-même, pour que l’élève ne généralise pas l’élision."
+   },
+   {
+    "cible": "avec l’application de ce que j’ai appris des règles de rasm et de ses jugements",
+    "note": "L’enrichissement@@istithmār@@ fait écrire des vers entiers de la sourate ar-Raḥmān@@ar-Raḥmān@@ en appliquant les règles apprises : l’élève passe du tableau de mots aux vers du muṣḥaf@@muṣḥaf@@. La provenance reste à signaler : transcription établie sur le fascicule officiel de 1442 H par lecture croisée avec le muṣḥaf@@muṣḥaf@@, vers du poème transcrits par mots clés, références garblées en réserve, et document officiel du manuel demeurant la référence dès qu’il sera de nouveau accessible."
+   }
+  ],
+  "points": [
+   "Le chapitre de la yāʾ@@yāʾ@@ s’ouvre après l’achèvement de celui de la wāw@@wāw@@ : le tamhīd@@tamhīd@@ annonce les mots à alif@@alif@@ élidée du nouveau chapitre et leurs muḥtarazāt@@muḥtarazāt@@.",
+   "La première rubrique de l’analyse@@taʿlīl@@ traite le pluriel féminin sain, comme rāsiyāt@@rāsiyāt@@ et fattiāt@@fattiāt@@, dont l’alif@@alif@@ est élidée selon les règles générales.",
+   "La règle du muṯnā@@muṯnā@@ rassemble les formes doubles comme fatyān@@fatyān@@, fāntahā@@fāntahā@@ et al-ʾawwalīn@@al-ʾawwalīn@@, ce dernier portant aussi une élision signalée.",
+   "Les exceptions sont signalées par l’organisateur : la précaution de la première yāʾ@@yāʾ@@ sur une lecture de Warš@@Warš@@, et l’élision de qīmā@@qīmā@@ à l’accusatif."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "muṯnā",
+    "fr": "le duel ; ici la forme double dont la lettre longue finale se trouve élidée"
+   },
+   {
+    "translit": "ḫuṣṣa",
+    "fr": "être particularisé ; l’élision réservée à une forme précise"
+   },
+   {
+    "translit": "muḥtaraz",
+    "fr": "la forme à précaution, exception qui borne la règle d’élision"
+   },
+   {
+    "translit": "ʾiṭlāq",
+    "fr": "l’élision absolue, posée tout à fait avant les exceptions du vers suivant"
+   },
+   {
+    "translit": "Warš",
+    "fr": "le lecteur dont une lecture fonde ici la précaution de la première lettre du mot"
+   },
+   {
+    "translit": "tamhīd",
+    "fr": "la mise en route, qui relie la nouvelle leçon à la précédente"
+   },
+   {
+    "translit": "taqwīm",
+    "fr": "l’évaluation, qui fait rappeler, distinguer et expliciter les règles"
+   },
+   {
+    "translit": "istithmār",
+    "fr": "l’enrichissement, qui fait écrire des vers coraniques en appliquant le rasm"
+   }
+  ]
+ },
+ "pdf-mut23h39-641": {
+  "resume": "Dix-neuvième leçon du manuel de rasm et de ḍabṭ@@ḍabṭ@@ au fil de l’ʿUmdat@@ʿUmdat@@ al-bayān@@al-bayān@@ d’al-Wadghīrī@@al-Wadghīrī@@ : elle poursuit le chapitre de la yāʾ@@yāʾ@@ avec les vers 211 à 216. pluriels féminins sains comme maṭwiyāt@@maṭwiyāt@@, élision absolue de ar-rīḥ@@ar-rīḥ@@ sauf un endroit de ar-Rūm@@ar-Rūm@@, pluriel de ʿāʾyit@@ʿāʾyit@@ et exceptions dans Yūnus@@Yūnus@@, yāʾ@@yāʾ@@ d’appel et alifs@@alifs@@ muʾmal@@muʾmal@@ précédés d’une autre yāʾ@@yāʾ@@.",
+  "notes": [
+   {
+    "cible": "Nous avons connu ensemble, dans la leçon précédente, un groupe des mots à alif élidée du chapitre de la yāʾ",
+    "note": "Le tamhīd@@tamhīd@@ marque la continuité : la leçon précédente a connu un groupe des mots à alif@@alif@@ élidée du chapitre de la yāʾ@@yāʾ@@, et celle-ci en traite une part à travers les vers de la mise en vers 211 à 216. La démarche reste celle du livre : extraire les mots, déterminer leur famille, expliciter leurs muḥtarazāt@@muḥtarazāt@@, puis appliquer le jugement aux vers écrits par l’élève."
+   },
+   {
+    "cible": "De cette section viennent dans ces vers cinq mots, toutes de l’ordre du pluriel féminin sain dont la règle est l’élision de l’alif",
+    "note": "Cinq mots du pluriel féminin sain sont relevés dans ces vers, dont la règle est l’élision de l’alif@@alif@@. maṭwiyāt@@maṭwiyāt@@ est la première, avec une référence imprimée corrigée au cache ; le mot de la sourate al-ʿĀdiyāt@@al-ʿĀdiyāt@@, lu au qadḥ@@qadḥ@@, est vérifié lui aussi ; les autres exemples restent en réserve parce que l’impression est garblée. Le document officiel du manuel reste la référence dès qu’il sera de nouveau accessible ; la leçon enseigne la règle générale et la prudence du recroisement."
+   },
+   {
+    "cible": "c’est-à-dire « ar-rīḥ » élidée tout à fait (mutlaqan)",
+    "note": "ar-rīḥ@@ar-rīḥ@@ est élidée tout à fait@@muṭlaq@@, mais l’organisateur excepte le premier endroit de la sourate ar-Rūm@@ar-Rūm@@, qui sort de cet ʾiṭlāq@@ʾiṭlāq@@ ; il se précautionne du premier par le deuxième endroit, lequel est lui-même élidée. Ce jeu d’exceptions montre la méthode du commentaire : l’élision absolue est posée d’abord, puis bornée vers par vers, chaque borne appuyée sur un endroit précis du muṣḥaf@@muṣḥaf@@."
+   },
+   {
+    "cible": "sont les deuxième et troisième endroits de la sourate yūnis, car ils se tracent en alif selon l’analogie",
+    "note": "Le pluriel de ʿāʾyit@@ʿāʾyit@@ est élidé tout à fait, et son élision entre dans la règle du pluriel féminin sain ; mais les deuxième et troisième endroits de la sourate Yūnus@@Yūnus@@ se tracent en alif@@alif@@ selon l’analogie, et l’organisateur se précautionne du deuxième et du troisième par le premier, qui demeure au jugement tout à fait@@muṭlaq@@. La leçon apprend ainsi à exceptionner par l’endroit précis, non par la forme seule."
+   }
+  ],
+  "points": [
+   "Cinq mots du pluriel féminin sain, dont maṭwiyāt@@maṭwiyāt@@, sont élidées selon les règles générales, avec une référence vérifiée au cache pour la sourate al-ʿĀdiyāt@@al-ʿĀdiyāt@@ au qadḥ@@qadḥ@@.",
+   "ar-rīḥ@@ar-rīḥ@@ est élidée tout à fait, sauf le premier endroit de la sourate ar-Rūm@@ar-Rūm@@, qui sort de l’ʾiṭlāq@@ʾiṭlāq@@ et sert de précaution.",
+   "Le pluriel de ʿāʾyit@@ʿāʾyit@@ est élidé tout à fait, mais les deuxième et troisième endroits de la sourate Yūnus@@Yūnus@@ se tracent en alif@@alif@@ selon l’analogie.",
+   "La yāʾ@@yāʾ@@ d’appel a l’alif@@alif@@ élidée tout à fait, et le mot ʿaraf@@ʿaraf@@ est maintenu comme nom non arabe sujet à l’usage."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "maṭwiyāt",
+    "fr": "ce qui est replié ; pluriel féminin dont la lettre longue finale est élidée"
+   },
+   {
+    "translit": "ʿāʾyit",
+    "fr": "le mot dont le pluriel est élidé tout à fait, sauf deux endroits précis"
+   },
+   {
+    "translit": "ar-Rūm",
+    "fr": "la sourate dont un premier endroit est excepté de l’élision absolue du vent"
+   },
+   {
+    "translit": "Yūnus",
+    "fr": "la sourate dont deux endroits échappent à l’élision et se tracent selon l’analogie"
+   },
+   {
+    "translit": "qadḥ",
+    "fr": "le redressement, lecture particulière vérifiée au cache pour l’un des cinq mots"
+   },
+   {
+    "translit": "muʾmal",
+    "fr": "se dit d’une lettre longue rendue apparente, maintenue contre l’élision"
+   },
+   {
+    "translit": "istidlāl",
+    "fr": "l’établissement de la preuve, demandé pour chaque jugement depuis la mise en vers"
+   },
+   {
+    "translit": "ʾiṭlāq",
+    "fr": "l’élision absolue, posée avant les exceptions signalées"
+   }
+  ]
+ }
+}

@@ -1,0 +1,307 @@
+{
+ "15376": {
+  "resume": "L’entrée présente le manuel de graphie coranique et de @@ḍabṭ@@ de cinquième année, maillon des chapitres du poème @@ʿUmdat@@ @@bayān@@ de l’imam @@Idrīs@@ @@al-Wadghīrī@@, éclairé par le commentaire @@Bahjat@@ ; elle annonce une méthodologie reliée aux objectifs attendus et aux acquis antérieurs, pour maîtriser la vocalisation et exceller dans l’écriture coranique sur les @@alwāḥ@@.",
+  "notes": [
+   {
+    "cible": "voici votre livre, mes filles les élèves, mes fils les élèves, de rasm et ḍabṭ de la cinquième année de l’enseignement primaire traditionnel",
+    "note": "L’adresse aux élèves, filles et fils, fixe l’identité du support : un manuel de graphie coranique et de @@ḍabṭ@@ de cinquième année, présenté comme un maillon complétant les chapitres du poème @@ʿUmdat@@ @@bayān@@ de l’imam @@Idrīs@@ @@al-Wadghīrī@@. Le texte insiste sur la continuité avec l’étude déjà proposée auparavant : cette présentation s’inscrit dans une progression annuelle cohérente, du rappel des acquis vers l’ouverture de nouveaux chapitres d’élision."
+   },
+   {
+    "cible": "Pour bâtir les leçons de ce livre, nous avons adopté une méthodologie qui veille à relier les apprentissages aux objectifs attendus à ce niveau, ainsi qu’aux acquis consolidés au niveau précédent.",
+    "note": "La méthodologie annoncée relie les apprentissages aux objectifs attendus à ce niveau et aux acquis consolidés auparavant. Les leçons du manuel déploient cette exigence par une séquence constante : mise en route (le @@tamhīd@@), exposé des vers du poème, explication, puis activités d’application et d’enrichissement (l’@@istithmār@@). Ce gabarit facilite le travail du maître et rend prévisibles les attendus d’évaluation pour l’élève à chaque chapitre."
+   },
+   {
+    "cible": "le meilleur des auxiliaires pour maîtriser la graphie et la vocalisation du Noble Coran, et exceller dans son écriture sur les tablettes (alwāḥ ألواح)",
+    "note": "La finalité déclarée est la maîtrise de la graphie et de la vocalisation du Noble Coran, exercée sur les @@alwāḥ@@ selon la pratique reçue en cette science chez les imams. Le manuel se veut un auxiliaire simplifié et ordonné ; dans les leçons, la graphie et le @@ḍabṭ@@ s’exercent à côté de la mémorisation, de la récitation et de l’arrêt, conformément à la voie des maîtres de la lecture coranique du @@Maghreb@@."
+   },
+   {
+    "cible": "Rasm et ḍabṭ (ضبط) au fil du poème ʿUmdat (عمدة) al-bayān (بيان) d’Idrīs (أَدْرِي) al-Wadghīrī (الوَدْغِيرِيّ), avec le commentaire Bahǧat (بهجة) al-naẓar (النظر) wa-l-ʿiyān (والعيان) de Muḥammad (مُحَمَّدٌ) b. al-ʿArabī (الْعَرَبِيّ) al-Sassī (السيئ), 5ᵉ année de l’enseignement primaire traditionnel",
+    "note": "Les pages liminaires donnent l’attribution complète de l’ouvrage : le poème @@ʿUmdat@@ @@bayān@@, son auteur @@Idrīs@@ @@al-Wadghīrī@@, et le commentaire @@Bahjat@@, signé ici @@Muḥammad@@ b. @@al-ʿArabī@@ @@al-Sassī@@, alors que les en-têtes des leçons portent @@al-Masārī@@. Cette variation d’attribution, attestée dans les sources de la vague, mérite un recoupement avec la page de titre avant toute correction éditoriale."
+   }
+  ],
+  "points": [
+   "Le manuel relie explicitement chaque leçon aux objectifs attendus de la cinquième année et aux acquis consolidés au niveau précédent.",
+   "La présentation fixe l’identité de l’ouvrage : le poème @@ʿUmdat@@ @@bayān@@ de l’imam @@Idrīs@@ @@al-Wadghīrī@@, éclairé par le commentaire @@Bahjat@@, dans le cadre de l’enseignement primaire traditionnel.",
+   "Les @@alwāḥ@@ servent d’horizon pratique : l’élève doit exceller dans l’écriture coranique selon la pratique reçue chez les imams de cette science.",
+   "La table des chapitres annonce vingt-six chapitres, du chapitre de la @@nūn@@ aux chapitres de l’élision et de la restitution du @@yāʾ@@."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ḍabṭ",
+    "fr": "la vocalisation exacte du texte coranique"
+   },
+   {
+    "translit": "ʿUmdat",
+    "fr": "l’appui, premier terme du titre du poème"
+   },
+   {
+    "translit": "bayān",
+    "fr": "l’exposé, second terme du titre du poème"
+   },
+   {
+    "translit": "Idrīs",
+    "fr": "l’imam auteur du poème étudié"
+   },
+   {
+    "translit": "Bahjat",
+    "fr": "la joie, premier terme du titre du commentaire"
+   },
+   {
+    "translit": "alwāḥ",
+    "fr": "les tablettes d’écriture coranique"
+   },
+   {
+    "translit": "muṣḥaf",
+    "fr": "la copie écrite du Coran dont la graphie fait foi"
+   },
+   {
+    "translit": "nūn",
+    "fr": "lettre de l’alphabet ouvrant le premier chapitre"
+   }
+  ]
+ },
+ "15397": {
+  "resume": "Première leçon du chapitre de la @@nūn@@ : les vers du poème livrent des mots à @@alif@@ élidé, pluriels sains masculins et féminins réglés, puis cas qui échappent aux règles générales de l’@@ḥaḏf@@ ; la leçon classe ces formes, établit chacune par un verset du @@muṣḥaf@@, motive les restrictions, puis évalue l’extraction, la distinction et la motivation de l’élision avant l’écriture réglée des versets.",
+  "notes": [
+   {
+    "cible": "Je distingue, parmi les mots à alif élidé, les pluriels sains masculins et les pluriels sains féminins.",
+    "note": "Dès la phase d’extraction, l’élève doit séparer les mots à @@alif@@ élidé selon leur catégorie : pluriels sains masculins, pluriels sains féminins. Cette distinction structure toute l’analyse du chapitre, dont la règle de base fut posée au chapitre du @@hamza@@ ; le @@tamhīd@@ la rattache à la voie des maîtres de la lecture coranique du @@Maghreb@@, où la graphie accompagne la mémorisation, la récitation et l’arrêt."
+   },
+   {
+    "cible": "Tous ces mots sont à alif élidé parce qu’ils relèvent du pluriel sain masculin, dont la règle a été donnée au chapitre du hamza (هَمْزَة).",
+    "note": "Pour le pluriel sain masculin, la leçon cite @@al-mutanāfisūn@@, @@naṣirīn@@, @@nāẓirīn@@, @@nakibūn@@ et @@naṣiḥūn@@, tous écrits sans @@alif@@, avec des précautions remarquables : @@al-mutanāfisūn@@ au @@wāw@@ par précaution à l’égard de @@falyatanāfas@@, et @@al-munāfiqīn@@ écrit tantôt au @@yāʾ@@ tantôt au @@wāw@@. Chaque cas est ancré dans un verset précis du @@muṣḥaf@@, avec indication de la sourate et du numéro."
+   },
+   {
+    "cible": "et le mot aṣnāmakum dans Sa parole  : «  …Et par Allah  ! Je ruserai certes contre vos idoles une fois que vous serez partis  » (Sūrat al-Anbiyāʾ الأنبياء, 57), il l’a restreint par l’annexion pour en exclure par là la forme non annexée",
+    "note": "Face aux cas réguliers, la leçon donne des mots qui n’obéissent pas aux règles générales : manasikkum dans la sourate @@al-Baqara@@, puis @@anbiyāʾa@@, écrit dans le @@muṣḥaf@@ avec @@hamza@@ portée par le @@wāw@@, et @@aṣnāmakum@@, restreint par l’annexion pour exclure la forme non annexée des idoles. L’enseignant souligne la valeur précise de chaque restriction, appuyée sur son emplacement coranique exact."
+   },
+   {
+    "cible": "leur élision est une élision d’indication en faveur de celui qui la lit yantajūna («  ils se concertent  »), lā tantajū (لَا) («  ne vous concertez pas  ») [lecture de Warsh (ورش)]",
+    "note": "Le vers sur la dérivation de @@tanājī@@ vise une élision d’indication au profit de la lecture de @@Warsh@@, et l’auteur exclut de l’@@ḥaḏf@@ le dérivé du trilitère simple, qui garde son @@alif@@ selon la règle régulière. L’évaluation demande de motiver l’élision dans les deux mots de concertation, puis l’@@istithmār@@ fait écrire des versets de @@al-Mujādala@@ et de @@al-Nāziʿāt@@ en appliquant les règles acquises."
+   }
+  ],
+  "points": [
+   "La leçon classe les mots à @@alif@@ élidé en deux catégories : pluriels sains masculins et féminins réglés, puis mots qui échappent aux règles générales de l’@@ḥaḏf@@.",
+   "Chaque mot cité est établi par un verset précis du @@muṣḥaf@@, avec indication de la sourate et du numéro, selon la méthode constante du commentaire @@Bahjat@@.",
+   "Les restrictions, comme @@aṣnāmakum@@ annexé pour exclure la forme non annexée, montrent que l’@@ḥaḏf@@ obéit aussi à des choix précis de l’auteur du poème.",
+   "L’@@istithmār@@ fait écrire des versets entiers en appliquant les règles de la graphie coranique acquises, avant la mémorisation des vers suivants."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "nūn",
+    "fr": "lettre de l’alphabet, objet du chapitre"
+   },
+   {
+    "translit": "alif",
+    "fr": "lettre élidée dans les pluriels cités"
+   },
+   {
+    "translit": "ḥaḏf",
+    "fr": "l’élision régie par des règles générales"
+   },
+   {
+    "translit": "hamza",
+    "fr": "chapitre précédent, source de la règle du pluriel"
+   },
+   {
+    "translit": "al-mutanāfisūn",
+    "fr": "pluriel sain masculin, premier cas régulier cité"
+   },
+   {
+    "translit": "aṣnāmakum",
+    "fr": "vos idoles, mot annexé restreignant l’élision"
+   },
+   {
+    "translit": "tanājī",
+    "fr": "la conversation secrète réciproque"
+   },
+   {
+    "translit": "istithmār",
+    "fr": "l’enrichissement final par l’écriture de versets"
+   }
+  ]
+ },
+ "15832": {
+  "resume": "Leçon de continuation, dont la page porte la suite du chapitre du @@hamza@@ tandis que le corps poursuit le chapitre de la @@nūn@@ : nouveaux mots à @@alif@@ élidé, pluriels sains puis duel ; le commentaire délimite les exceptions où l’@@alif@@ demeure, comme @@jannātin@@ hors une sourate ou @@banāt@@ réduit à trois endroits ; l’évaluation demande de situer les occurrences, d’extraire les duels élidés et de citer les restrictions d’annexion.",
+  "notes": [
+   {
+    "cible": "Le mot nādimīn (graphie  : nādimīn sans alif أَلِف), comme dans Sa parole  : «  …Alors ceux-là regretteront leurs pensées secrètes  » (Sūrat سورة al-Mā-ida الْمَائِدَة, 52). Le mot al-munāfiqīn (المنافقين) : absolument [écrit au yāʾ (يَا) et au wāw (وَاو) (وَاو)], il a été traité dans la leçon précédente.",
+    "note": "Le pluriel sain masculin se poursuit avec @@nādimīn@@, écrit sans @@alif@@ dans la sourate @@al-Mā-ida@@, tandis que @@al-munāfiqīn@@, absolument élidé tantôt au @@yāʾ@@ tantôt au @@wāw@@, renvoie au traitement reçu dans la leçon précédente. La page de titre porte la suite du chapitre du @@hamza@@, tandis que le corps poursuit la @@nūn@@ : le rappel explicite évite toute redondance entre leçons et assure la continuité du chapitre."
+   },
+   {
+    "cible": "le mot jannātin (graphie  : jannātin sans alif) visé par sa parole [au poème] «  ’aynāka et jannātin, hors [celle] d’al-Shūrā",
+    "note": "Pour le pluriel sain féminin, deux sortes sont distinguées : des mots élidés absolument, comme @@muḥṣanāt@@ dans la sourate @@al-Nisāʾ@@ ; des mots élidés avec exceptions, comme @@jannātin@@, élidé partout sauf dans la sourate @@al-Shūrā@@ où l’@@alif@@ revient selon la règle régulière, et @@banāt@@, élidé en trois endroits seulement. Les emplacements précis servent d’indice de reconnaissance au service de la lecture du @@muṣḥaf@@."
+   },
+   {
+    "cible": "Le mot ithnāni (اثنان) (graphie  : ithnāni sans alif), comme  : «  …le testament sera attesté par deux hommes intègres d’entre vous…  » (Sūrat al-Mā-ida, 106).",
+    "note": "La règle du duel complète le tableau : les mots des deux yeux écrits sans @@alif@@ dans les sourates @@al-Kahf@@, @@al-Raḥmān@@ et @@Yūsuf@@, puis le mot de la preuve au duel dans la sourate @@al-Qaṣaṣ@@, enfin @@ithnāni@@, dont la graphie sans @@alif@@ est attestée dans la sourate @@al-Mā-ida@@. Chaque cas repose sur la citation du verset, méthode constante du commentaire @@Bahjat@@."
+   },
+   {
+    "cible": "Je cite les restrictions de l’élision de l’alif dans les deux mots a’nāqahum et nadaynāhu.",
+    "note": "Hors des règles, la leçon retient le mot des cous, annexé au @@mīm@@ du pluriel par précaution contre l’annexion à autre, avec les versets des sourates @@Ghāfir@@ et @@Sabāʾ@@ ; puis @@nadaynāhu@@, à @@alif@@ élidé après la première @@nūn@@, limité à deux endroits que la leçon délimite exactement, les autres occurrences gardant l’@@alif@@, comme l’appel de Noé dans la sourate @@Hūd@@."
+   }
+  ],
+  "points": [
+   "La leçon prolonge la précédente : elle expose un groupe restant de mots à @@alif@@ élidé après la @@nūn@@, sans refondre les acquis déjà posés.",
+   "Elle distingue le pluriel sain du duel, et délimite les exceptions où l’@@alif@@ est maintenu, comme @@jannātin@@ hors une sourate et @@banāt@@ en trois endroits.",
+   "Les restrictions d’annexion au @@mīm@@ du pluriel illustrent la précaution des auteurs face aux formes voisines du @@muṣḥaf@@, avec versets d’appui.",
+   "L’enrichissement passe par un tableau à remplir au cahier, qui mobilise en autonomie les acquis de la leçon avant la mémorisation des vers restants."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "nūn",
+    "fr": "lettre de l’alphabet, objet du chapitre"
+   },
+   {
+    "translit": "alif",
+    "fr": "lettre élidée dans les pluriels et duels cités"
+   },
+   {
+    "translit": "ḥaḏf",
+    "fr": "l’élision réglée de cette lettre"
+   },
+   {
+    "translit": "jannātin",
+    "fr": "les jardins, élision générale sauf une sourate"
+   },
+   {
+    "translit": "banāt",
+    "fr": "les filles, élision limitée à trois endroits"
+   },
+   {
+    "translit": "qanāṭīr",
+    "fr": "les trésors thésaurisés, mot hors règles"
+   },
+   {
+    "translit": "aʿnāqan",
+    "fr": "les cous, annexés à la lettre du pluriel"
+   },
+   {
+    "translit": "ithnāni",
+    "fr": "deux, mot du duel écrit avec élision"
+   }
+  ]
+ },
+ "pdf-mut23h39-623": {
+  "resume": "Première leçon du chapitre de la @@nūn@@, vers 124 à 127 du poème : le @@tamhīd@@ rattache l’étude de l’élision à la voie des maîtres de la lecture coranique du @@Maghreb@@ ; les vers livrent des mots à @@alif@@ élidé, répartis entre pluriels sains réglés et cas hors règles ; l’évaluation et l’@@istithmār@@ vérifient l’extraction, la motivation de l’élision et la copie réglée des versets.",
+  "notes": [
+   {
+    "cible": "Première leçon (1) du chapitre du nūn, vers 124 à 127 du poème, du manuel de rasm (graphie coranique) et de ḍabṭ (vocalisation) au fil du poème ʿUmdat (عمدة) al-bayān (عمدة البيان) d’Idrīs (إِدْرِيس) al-Wadghīrī",
+    "note": "L’en-tête fixe l’assise de la leçon : vers 124 à 127 du poème @@ʿUmdat@@ @@bayān@@ d’@@Idrīs@@ @@al-Wadghīrī@@, avec le commentaire @@Bahjat@@, à l’intention des élèves de cinquième année. Le @@tamhīd@@ rattache ensuite l’étude de l’élision au soin porté à la graphie coranique par les maîtres de la lecture du @@Maghreb@@, à côté de la mémorisation, de la récitation et de l’arrêt, au service du Livre de Dieu."
+   },
+   {
+    "cible": "Le mot al-mutanāfisūn (graphie du muṣḥaf مُصْحَف : al-mutanafisūn الْمُتَنَفِسُونَ), dans Sa parole  : «  …laissant un arôme de musc. À cela que aspirent ceux qui aspirent [à y accéder]  » (Sūrat سورة al-Muṭaffifīn الْمُطَفِّفِينَ (الْمُطَفِّفِينَ), 26), c’est-à-dire [écrit] au wāw (وَاو) (وَاو), en prenant ses précautions à l’égard de falyatanāfas (فَلْيَتَنَافَسِ) [dont l’alif est maintenu].",
+    "note": "Premier cas régulier, @@al-mutanāfisūn@@ est écrit au @@wāw@@ dans le @@muṣḥaf@@, par précaution à l’égard de @@falyatanāfas@@ dont l’@@alif@@ est maintenu ; le commentaire rapporte cette règle au chapitre du @@hamza@@. Suit la série des pluriels masculins élidés, @@naṣiḥūn@@, @@nakibūn@@, @@naṣirīn@@ et @@nāẓirīn@@, chacun établi par son verset, avec indication de la sourate et du numéro."
+   },
+   {
+    "cible": "Tous ces mots sont à alif élidé parce qu’ils relèvent du pluriel sain masculin, dont la règle a été donnée au chapitre du hamza (هَمْزَة).",
+    "note": "Le commentaire conclut que tous ces mots sont à @@alif@@ élidé parce qu’ils relèvent du pluriel sain masculin régi au chapitre du @@hamza@@ ; il traite ensuite le pluriel sain féminin, avec @@ḥasanāt@@, @@mubayyanātin@@ et d’autres formes élidées absolument. Cette architecture binaire, règle puis exceptions, structure les leçons du chapitre et prépare la suite sur les vers 128 à 131."
+   },
+   {
+    "cible": "leur élision est une élision d’indication en faveur de celui qui la lit yantajūna («  ils se concertent  »), lā tantajū (لَا) («  ne vous concertez pas  ») [lecture de Warsh (ورش)]",
+    "note": "L’élision d’indication profite à la lecture de @@Warsh@@ pour les dérivés de @@tanājī@@, tandis que le dérivé du trilitère simple garde son @@alif@@ selon la dérivation, le commentaire distinguant soigneusement les racines. L’évaluation demande de motiver l’élision dans les deux mots de concertation réciproque, et l’@@istithmār@@ fait écrire des versets de @@al-Muṭaffifīn@@ et de @@al-Mujādala@@ en appliquant les règles de la graphie coranique acquises."
+   }
+  ],
+  "points": [
+   "Le @@tamhīd@@ ancre le chapitre dans la voie des maîtres de la lecture coranique du @@Maghreb@@, où la graphie accompagne la mémorisation et la récitation.",
+   "L’analyse binaire oppose les mots réglés du pluriel sain aux mots hors règles, architecture conservée dans toute la série des leçons du chapitre.",
+   "Les citations versétées, de @@al-Muṭaffifīn@@ à @@al-Mujādala@@, ancrent chaque cas d’@@ḥaḏf@@ dans la graphie réelle du @@muṣḥaf@@.",
+   "L’évaluation vise trois compétences : extraire les mots élidés, citer les restrictions et motiver l’élision dans les deux mots de concertation réciproque."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "nūn",
+    "fr": "lettre de l’alphabet, objet du chapitre"
+   },
+   {
+    "translit": "alif",
+    "fr": "lettre élidée dans les mots cités"
+   },
+   {
+    "translit": "ḥaḏf",
+    "fr": "l’élision, règle générale ou exception"
+   },
+   {
+    "translit": "tamhīd",
+    "fr": "la mise en route ouvrant la leçon"
+   },
+   {
+    "translit": "al-mutanāfisūn",
+    "fr": "pluriel sain masculin, premier cas de la leçon"
+   },
+   {
+    "translit": "naṣirīn",
+    "fr": "pluriel sain masculin élidé, établi par verset"
+   },
+   {
+    "translit": "nāẓirīn",
+    "fr": "pluriel sain masculin élidé, autre cas attesté"
+   },
+   {
+    "translit": "mubayyanātin",
+    "fr": "pluriel sain féminin élidé absolument"
+   }
+  ]
+ },
+ "pdf-mut23h39-624": {
+  "resume": "Deuxième leçon du chapitre de la @@nūn@@, vers 128 à 131 du poème : nouveaux pluriels élidés, masculins et féminins, puis duel ; le commentaire délimite les exceptions où l’@@alif@@ demeure, @@jannātin@@ hors une sourate, @@banāt@@ limité à trois endroits, @@nadaynāhu@@ réduit à deux ; l’évaluation interroge les emplacements, l’extraction des duels et les restrictions d’annexion, avant un tableau d’@@istithmār@@.",
+  "notes": [
+   {
+    "cible": "Deuxième leçon (2) du chapitre du nūn, vers 128 à 131 du poème, du manuel de rasm (graphie coranique) et de ḍabṭ (vocalisation) au fil du poème ʿUmdat (عمدة) al-bayān (عمدة البيان) d’Idrīs (إِدْرِيس) al-Wadghīrī",
+    "note": "L’en-tête situe la leçon : vers 128 à 131 du poème @@ʿUmdat@@ @@bayān@@, avec le commentaire @@Bahjat@@, à l’intention des élèves de cinquième année. Le @@tamhīd@@ annonce l’exposé d’un groupe restant de mots à @@alif@@ élidé après la @@nūn@@ et pose trois questions directrices : les mots restants, les causes de l’élision, la distinction d’avec les équivalents à @@alif@@ maintenu."
+   },
+   {
+    "cible": "Le mot banāt (graphie  : banāt sans alif) : il est [écrit] avec élision de l’alif en trois endroits",
+    "note": "Le cas de @@banāt@@ illustre l’élision à emplacements limités : trois endroits seulement, dans les sourates @@al-Naḥl@@, @@al-Anʿām@@ et @@al-Ṭūr@@, tandis que toute autre occurrence garde l’@@alif@@ selon la règle régulière, comme dans @@Ṣāffāt@@ et @@al-Zukhruf@@. Le commentaire livre ainsi une véritable carte de la graphie, que l’évaluation invite l’élève à restituer."
+   },
+   {
+    "cible": "le mot nadaynāhu («  Nous l’appelâmes  »), à alif élidé après le premier nūn (نُون), en deux endroits",
+    "note": "Le duel et les restrictions ferment l’analyse : @@nadaynāhu@@, à @@alif@@ élidé après la première @@nūn@@, n’apparaît qu’en deux endroits que la leçon délimite, au-dessus du @@ṣād@@ et dans la sourate du Mont Sinaï ; ailleurs l’@@alif@@ demeure, comme l’appel de Noé dans @@Hūd@@ ; la précaution d’annexion au @@mīm@@ du pluriel exclut l’annexion à autre, selon @@Ghāfir@@ et @@Sabāʾ@@."
+   },
+   {
+    "cible": "Est mentionné de même le mot aknānan (أَكْنَانًا) (graphie  : aknānan sans alif), dans Sa parole  : «  …Et Il vous a procuré des abris dans les montagnes…  » (Sūrat al-Naḥl, 81).",
+    "note": "La leçon ajoute @@aknānan@@, écrit sans @@alif@@ dans la sourate @@al-Naḥl@@, pour les abris dans les montagnes. L’évaluation demande de situer les occurrences des deux mots vedettes, d’extraire les duels élidés et de citer les restrictions ; l’@@istithmār@@ propose un tableau à remplir au cahier, et la préparation préalable fait apprendre les vers restants du chapitre, du numéro 132 au numéro 135."
+   }
+  ],
+  "points": [
+   "La leçon délimite précisément les emplacements d’@@ḥaḏf@@, comme @@banāt@@ en trois endroits et @@nadaynāhu@@ en deux, véritable carte de la graphie coranique.",
+   "Le duel reçoit un traitement propre, distinct du pluriel sain, avec des graphies élidées attestées par des versets nommés avec leur sourate.",
+   "La précaution d’annexion au @@mīm@@ du pluriel montre comment l’auteur du poème neutralise les ambiguïtés de dérivation dans le @@muṣḥaf@@.",
+   "L’@@istithmār@@ sous forme de tableau, complété par la mémorisation des vers restants, prépare la fin du chapitre de la @@nūn@@."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "nūn",
+    "fr": "lettre de l’alphabet, objet du chapitre"
+   },
+   {
+    "translit": "alif",
+    "fr": "lettre dont l’élision est délimitée"
+   },
+   {
+    "translit": "ḥaḏf",
+    "fr": "l’élision réglée ou restreinte"
+   },
+   {
+    "translit": "banāt",
+    "fr": "les filles, élision en trois endroits"
+   },
+   {
+    "translit": "jannātin",
+    "fr": "les jardins, élision sauf une sourate"
+   },
+   {
+    "translit": "nadaynāhu",
+    "fr": "nous l’appelâmes, élision en deux endroits"
+   },
+   {
+    "translit": "aknānan",
+    "fr": "des abris, mot hors règles cité en fin de leçon"
+   },
+   {
+    "translit": "muḥṣanāt",
+    "fr": "pluriel sain féminin élidé absolument"
+   }
+  ]
+ }
+}

@@ -1,0 +1,2277 @@
+{
+  "livre": "rasm-wa-dabt-5ep",
+  "commentaires": {
+    "15376": {
+      "resume": "L’entrée présente le manuel de graphie coranique et de (ضبط) de cinquième année, maillon des chapitres du poème (عمدة) (بيان) de l’imam (إِدْرِيس) (الوَدْغِيرِي), éclairé par le commentaire (بَهْجَة) ; elle annonce une méthodologie reliée aux objectifs attendus et aux acquis antérieurs, pour maîtriser la vocalisation et exceller dans l’écriture coranique sur les (ألواح).",
+      "notes": [
+        {
+          "cible": "voici votre livre, mes filles les élèves, mes fils les élèves, de rasm et ḍabṭ de la cinquième année de l’enseignement primaire traditionnel",
+          "note": "L’adresse aux élèves, filles et fils, fixe l’identité du support : un manuel de graphie coranique et de (ضبط) de cinquième année, présenté comme un maillon complétant les chapitres du poème (عمدة) (بيان) de l’imam (إِدْرِيس) (الوَدْغِيرِي). Le texte insiste sur la continuité avec l’étude déjà proposée auparavant : cette présentation s’inscrit dans une progression annuelle cohérente, du rappel des acquis vers l’ouverture de nouveaux chapitres d’élision."
+        },
+        {
+          "cible": "Pour bâtir les leçons de ce livre, nous avons adopté une méthodologie qui veille à relier les apprentissages aux objectifs attendus à ce niveau, ainsi qu’aux acquis consolidés au niveau précédent.",
+          "note": "La méthodologie annoncée relie les apprentissages aux objectifs attendus à ce niveau et aux acquis consolidés auparavant. Les leçons du manuel déploient cette exigence par une séquence constante : mise en route (le تَمْهِيد), exposé des vers du poème, explication, puis activités d’application et d’enrichissement (l’ الاستِثْمَار). Ce gabarit facilite le travail du maître et rend prévisibles les attendus d’évaluation pour l’élève à chaque chapitre."
+        },
+        {
+          "cible": "le meilleur des auxiliaires pour maîtriser la graphie et la vocalisation du Noble Coran, et exceller dans son écriture sur les tablettes (alwāḥ ألواح)",
+          "note": "La finalité déclarée est la maîtrise de la graphie et de la vocalisation du Noble Coran, exercée sur les (ألواح) selon la pratique reçue en cette science chez les imams. Le manuel se veut un auxiliaire simplifié et ordonné ; dans les leçons, la graphie et le (ضبط) s’exercent à côté de la mémorisation, de la récitation et de l’arrêt, conformément à la voie des maîtres de la lecture coranique du (المغرب)."
+        },
+        {
+          "cible": "Rasm et ḍabṭ (ضبط) au fil du poème ʿUmdat (عمدة) al-bayān (بيان) d’Idrīs (أَدْرِي) al-Wadghīrī (الوَدْغِيرِيّ), avec le commentaire Bahǧat (بهجة) al-naẓar (النظر) wa-l-ʿiyān (والعيان) de Muḥammad (مُحَمَّدٌ) b. al-ʿArabī (الْعَرَبِيّ) al-Sassī (السيئ), 5ᵉ année de l’enseignement primaire traditionnel",
+          "note": "Les pages liminaires donnent l’attribution complète de l’ouvrage : le poème (عمدة) (بيان), son auteur (إِدْرِيس) (الوَدْغِيرِي), et le commentaire (بَهْجَة), signé ici (مُحَمَّدٌ) b. (الْعَرَبِيّ) (السيئ), alors que les en-têtes des leçons portent (المَسَارِيّ). Cette variation d’attribution, attestée dans les sources de la vague, mérite un recoupement avec la page de titre avant toute correction éditoriale."
+        }
+      ],
+      "points": [
+        "Le manuel relie explicitement chaque leçon aux objectifs attendus de la cinquième année et aux acquis consolidés au niveau précédent.",
+        "La présentation fixe l’identité de l’ouvrage : le poème (عمدة) (بيان) de l’imam (إِدْرِيس) (الوَدْغِيرِي), éclairé par le commentaire (بَهْجَة), dans le cadre de l’enseignement primaire traditionnel.",
+        "Les (ألواح) servent d’horizon pratique : l’élève doit exceller dans l’écriture coranique selon la pratique reçue chez les imams de cette science.",
+        "La table des chapitres annonce vingt-six chapitres, du chapitre de la (نُون) aux chapitres de l’élision et de la restitution du (يَا)."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "ḍabṭ",
+          "fr": "la vocalisation exacte du texte coranique",
+          "ar": "ضبط"
+        },
+        {
+          "translit": "ʿUmdat",
+          "fr": "l’appui, premier terme du titre du poème",
+          "ar": "عمدة"
+        },
+        {
+          "translit": "bayān",
+          "fr": "l’exposé, second terme du titre du poème",
+          "ar": "بيان"
+        },
+        {
+          "translit": "Idrīs",
+          "fr": "l’imam auteur du poème étudié",
+          "ar": "إِدْرِيس"
+        },
+        {
+          "translit": "Bahjat",
+          "fr": "la joie, premier terme du titre du commentaire",
+          "ar": "بَهْجَة"
+        },
+        {
+          "translit": "alwāḥ",
+          "fr": "les tablettes d’écriture coranique",
+          "ar": "ألواح"
+        },
+        {
+          "translit": "muṣḥaf",
+          "fr": "la copie écrite du Coran dont la graphie fait foi",
+          "ar": "مُصْحَف"
+        },
+        {
+          "translit": "nūn",
+          "fr": "lettre de l’alphabet ouvrant le premier chapitre",
+          "ar": "نُون"
+        }
+      ],
+      "auteur": "IA-1, tour R890 (29/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "15397": {
+      "resume": "Première leçon du chapitre de la (نُون) : les vers du poème livrent des mots à (أَلِف) élidé, pluriels sains masculins et féminins réglés, puis cas qui échappent aux règles générales de l’ (حَذْفُ) ; la leçon classe ces formes, établit chacune par un verset du (مُصْحَف), motive les restrictions, puis évalue l’extraction, la distinction et la motivation de l’élision avant l’écriture réglée des versets.",
+      "notes": [
+        {
+          "cible": "Je distingue, parmi les mots à alif élidé, les pluriels sains masculins et les pluriels sains féminins.",
+          "note": "Dès la phase d’extraction, l’élève doit séparer les mots à (أَلِف) élidé selon leur catégorie : pluriels sains masculins, pluriels sains féminins. Cette distinction structure toute l’analyse du chapitre, dont la règle de base fut posée au chapitre du (هَمْزَة) ; le (تَمْهِيد) la rattache à la voie des maîtres de la lecture coranique du (المغرب), où la graphie accompagne la mémorisation, la récitation et l’arrêt."
+        },
+        {
+          "cible": "Tous ces mots sont à alif élidé parce qu’ils relèvent du pluriel sain masculin, dont la règle a été donnée au chapitre du hamza (هَمْزَة).",
+          "note": "Pour le pluriel sain masculin, la leçon cite (المتنافسون), (نَصِرِين), (نَظِرِينْ), (نَكِبُونْ) et (نَصِحُونْ), tous écrits sans (أَلِف), avec des précautions remarquables : (المتنافسون) au (وَاو) par précaution à l’égard de (فَلْيَتَنَافَسِ), et (المنافقين) écrit tantôt au (يَا) tantôt au (وَاو). Chaque cas est ancré dans un verset précis du (مُصْحَف), avec indication de la sourate et du numéro."
+        },
+        {
+          "cible": "et le mot aṣnāmakum dans Sa parole  : «  …Et par Allah  ! Je ruserai certes contre vos idoles une fois que vous serez partis  » (Sūrat al-Anbiyāʾ الأنبياء, 57), il l’a restreint par l’annexion pour en exclure par là la forme non annexée",
+          "note": "Face aux cas réguliers, la leçon donne des mots qui n’obéissent pas aux règles générales : manasikkum dans la sourate (الْبَقَرَة), puis (الأنبياء), écrit dans le (مُصْحَف) avec (هَمْزَة) portée par le (وَاو), et (أَصْنَمَكُمْ), restreint par l’annexion pour exclure la forme non annexée des idoles. L’enseignant souligne la valeur précise de chaque restriction, appuyée sur son emplacement coranique exact."
+        },
+        {
+          "cible": "leur élision est une élision d’indication en faveur de celui qui la lit yantajūna («  ils se concertent  »), lā tantajū (لَا) («  ne vous concertez pas  ») [lecture de Warsh (ورش)]",
+          "note": "Le vers sur la dérivation de (التناجي) vise une élision d’indication au profit de la lecture de (ورش), et l’auteur exclut de l’ (حَذْفُ) le dérivé du trilitère simple, qui garde son (أَلِف) selon la règle régulière. L’évaluation demande de motiver l’élision dans les deux mots de concertation, puis l’ (الاستِثْمَار) fait écrire des versets de (الْمُجَادَلَةُ) et de (النازعات) en appliquant les règles acquises."
+        }
+      ],
+      "points": [
+        "La leçon classe les mots à (أَلِف) élidé en deux catégories : pluriels sains masculins et féminins réglés, puis mots qui échappent aux règles générales de l’ (حَذْفُ).",
+        "Chaque mot cité est établi par un verset précis du (مُصْحَف), avec indication de la sourate et du numéro, selon la méthode constante du commentaire (بَهْجَة).",
+        "Les restrictions, comme (أَصْنَمَكُمْ) annexé pour exclure la forme non annexée, montrent que l’ (حَذْفُ) obéit aussi à des choix précis de l’auteur du poème.",
+        "L’ (الاستِثْمَار) fait écrire des versets entiers en appliquant les règles de la graphie coranique acquises, avant la mémorisation des vers suivants."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "nūn",
+          "fr": "lettre de l’alphabet, objet du chapitre",
+          "ar": "نُون"
+        },
+        {
+          "translit": "alif",
+          "fr": "lettre élidée dans les pluriels cités",
+          "ar": "أَلِف"
+        },
+        {
+          "translit": "ḥaḏf",
+          "fr": "l’élision régie par des règles générales",
+          "ar": "حَذْفُ"
+        },
+        {
+          "translit": "hamza",
+          "fr": "chapitre précédent, source de la règle du pluriel",
+          "ar": "هَمْزَة"
+        },
+        {
+          "translit": "al-mutanāfisūn",
+          "fr": "pluriel sain masculin, premier cas régulier cité",
+          "ar": "المتنافسون"
+        },
+        {
+          "translit": "aṣnāmakum",
+          "fr": "vos idoles, mot annexé restreignant l’élision",
+          "ar": "أَصْنَمَكُمْ"
+        },
+        {
+          "translit": "tanājī",
+          "fr": "la conversation secrète réciproque",
+          "ar": "التناجي"
+        },
+        {
+          "translit": "istithmār",
+          "fr": "l’enrichissement final par l’écriture de versets",
+          "ar": "الاستِثْمَار"
+        }
+      ],
+      "auteur": "IA-1, tour R890 (29/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "15832": {
+      "resume": "Leçon de continuation, dont la page porte la suite du chapitre du (هَمْزَة) tandis que le corps poursuit le chapitre de la (نُون) : nouveaux mots à (أَلِف) élidé, pluriels sains puis duel ; le commentaire délimite les exceptions où l’ (أَلِف) demeure, comme (جَنَّاتٍ) hors une sourate ou (البنات) réduit à trois endroits ; l’évaluation demande de situer les occurrences, d’extraire les duels élidés et de citer les restrictions d’annexion.",
+      "notes": [
+        {
+          "cible": "Le mot nādimīn (graphie  : nādimīn sans alif أَلِف), comme dans Sa parole  : «  …Alors ceux-là regretteront leurs pensées secrètes  » (Sūrat سورة al-Mā-ida الْمَائِدَة, 52). Le mot al-munāfiqīn (المنافقين) : absolument [écrit au yāʾ (يَا) et au wāw (وَاو) (وَاو)], il a été traité dans la leçon précédente.",
+          "note": "Le pluriel sain masculin se poursuit avec (نادمين), écrit sans (أَلِف) dans la sourate (الْمَائِدَة), tandis que (المنافقين), absolument élidé tantôt au (يَا) tantôt au (وَاو), renvoie au traitement reçu dans la leçon précédente. La page de titre porte la suite du chapitre du (هَمْزَة), tandis que le corps poursuit la (نُون) : le rappel explicite évite toute redondance entre leçons et assure la continuité du chapitre."
+        },
+        {
+          "cible": "le mot jannātin (graphie  : jannātin sans alif) visé par sa parole [au poème] «  ’aynāka et jannātin, hors [celle] d’al-Shūrā",
+          "note": "Pour le pluriel sain féminin, deux sortes sont distinguées : des mots élidés absolument, comme (الْمُحْصَنَاتُ) dans la sourate (النساء) ; des mots élidés avec exceptions, comme (جَنَّاتٍ), élidé partout sauf dans la sourate (الشورى) où l’ (أَلِف) revient selon la règle régulière, et (البنات), élidé en trois endroits seulement. Les emplacements précis servent d’indice de reconnaissance au service de la lecture du (مُصْحَف)."
+        },
+        {
+          "cible": "Le mot ithnāni (اثنان) (graphie  : ithnāni sans alif), comme  : «  …le testament sera attesté par deux hommes intègres d’entre vous…  » (Sūrat al-Mā-ida, 106).",
+          "note": "La règle du duel complète le tableau : les mots des deux yeux écrits sans (أَلِف) dans les sourates (الكَهْف), (الرَّحْمَن) et (يُوسُفُ), puis le mot de la preuve au duel dans la sourate (القصص), enfin (اثنان), dont la graphie sans (أَلِف) est attestée dans la sourate (الْمَائِدَة). Chaque cas repose sur la citation du verset, méthode constante du commentaire (بَهْجَة)."
+        },
+        {
+          "cible": "Je cite les restrictions de l’élision de l’alif dans les deux mots a’nāqahum et nadaynāhu.",
+          "note": "Hors des règles, la leçon retient le mot des cous, annexé au (مِيم) du pluriel par précaution contre l’annexion à autre, avec les versets des sourates (غَافِرٌ) et (سبأ) ; puis (نَدَيْنَهُ), à (أَلِف) élidé après la première (نُون), limité à deux endroits que la leçon délimite exactement, les autres occurrences gardant l’ (أَلِف), comme l’appel de Noé dans la sourate (هُودٌ)."
+        }
+      ],
+      "points": [
+        "La leçon prolonge la précédente : elle expose un groupe restant de mots à (أَلِف) élidé après la (نُون), sans refondre les acquis déjà posés.",
+        "Elle distingue le pluriel sain du duel, et délimite les exceptions où l’ (أَلِف) est maintenu, comme (جَنَّاتٍ) hors une sourate et (البنات) en trois endroits.",
+        "Les restrictions d’annexion au (مِيم) du pluriel illustrent la précaution des auteurs face aux formes voisines du (مُصْحَف), avec versets d’appui.",
+        "L’enrichissement passe par un tableau à remplir au cahier, qui mobilise en autonomie les acquis de la leçon avant la mémorisation des vers restants."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "nūn",
+          "fr": "lettre de l’alphabet, objet du chapitre",
+          "ar": "نُون"
+        },
+        {
+          "translit": "alif",
+          "fr": "lettre élidée dans les pluriels et duels cités",
+          "ar": "أَلِف"
+        },
+        {
+          "translit": "ḥaḏf",
+          "fr": "l’élision réglée de cette lettre",
+          "ar": "حَذْفُ"
+        },
+        {
+          "translit": "jannātin",
+          "fr": "les jardins, élision générale sauf une sourate",
+          "ar": "جَنَّاتٍ"
+        },
+        {
+          "translit": "banāt",
+          "fr": "les filles, élision limitée à trois endroits",
+          "ar": "البنات"
+        },
+        {
+          "translit": "qanāṭīr",
+          "fr": "les trésors thésaurisés, mot hors règles",
+          "ar": "قناطير"
+        },
+        {
+          "translit": "aʿnāqan",
+          "fr": "les cous, annexés à la lettre du pluriel",
+          "ar": "أَعْنَاقًا"
+        },
+        {
+          "translit": "ithnāni",
+          "fr": "deux, mot du duel écrit avec élision",
+          "ar": "اثنان"
+        }
+      ],
+      "auteur": "IA-1, tour R890 (29/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h39-623": {
+      "resume": "Première leçon du chapitre de la (نُون), vers 124 à 127 du poème : le (تَمْهِيد) rattache l’étude de l’élision à la voie des maîtres de la lecture coranique du (المغرب) ; les vers livrent des mots à (أَلِف) élidé, répartis entre pluriels sains réglés et cas hors règles ; l’évaluation et l’ (الاستِثْمَار) vérifient l’extraction, la motivation de l’élision et la copie réglée des versets.",
+      "notes": [
+        {
+          "cible": "Première leçon (1) du chapitre du nūn, vers 124 à 127 du poème, du manuel de rasm (graphie coranique) et de ḍabṭ (vocalisation) au fil du poème ʿUmdat (عمدة) al-bayān (عمدة البيان) d’Idrīs (إِدْرِيس) al-Wadghīrī",
+          "note": "L’en-tête fixe l’assise de la leçon : vers 124 à 127 du poème (عمدة) (بيان) d’ (إِدْرِيس) (الوَدْغِيرِي), avec le commentaire (بَهْجَة), à l’intention des élèves de cinquième année. Le (تَمْهِيد) rattache ensuite l’étude de l’élision au soin porté à la graphie coranique par les maîtres de la lecture du (المغرب), à côté de la mémorisation, de la récitation et de l’arrêt, au service du Livre de Dieu."
+        },
+        {
+          "cible": "Le mot al-mutanāfisūn (graphie du muṣḥaf مُصْحَف : al-mutanafisūn الْمُتَنَفِسُونَ), dans Sa parole  : «  …laissant un arôme de musc. À cela que aspirent ceux qui aspirent [à y accéder]  » (Sūrat سورة al-Muṭaffifīn الْمُطَفِّفِينَ (الْمُطَفِّفِينَ), 26), c’est-à-dire [écrit] au wāw (وَاو) (وَاو), en prenant ses précautions à l’égard de falyatanāfas (فَلْيَتَنَافَسِ) [dont l’alif est maintenu].",
+          "note": "Premier cas régulier, (المتنافسون) est écrit au (وَاو) dans le (مُصْحَف), par précaution à l’égard de (فَلْيَتَنَافَسِ) dont l’ (أَلِف) est maintenu ; le commentaire rapporte cette règle au chapitre du (هَمْزَة). Suit la série des pluriels masculins élidés, (نَصِحُونْ), (نَكِبُونْ), (نَصِرِين) et (نَظِرِينْ), chacun établi par son verset, avec indication de la sourate et du numéro."
+        },
+        {
+          "cible": "Tous ces mots sont à alif élidé parce qu’ils relèvent du pluriel sain masculin, dont la règle a été donnée au chapitre du hamza (هَمْزَة).",
+          "note": "Le commentaire conclut que tous ces mots sont à (أَلِف) élidé parce qu’ils relèvent du pluriel sain masculin régi au chapitre du (هَمْزَة) ; il traite ensuite le pluriel sain féminin, avec (الْحَسَنَاتِ), (مُبَيَّنَاتٍ) et d’autres formes élidées absolument. Cette architecture binaire, règle puis exceptions, structure les leçons du chapitre et prépare la suite sur les vers 128 à 131."
+        },
+        {
+          "cible": "leur élision est une élision d’indication en faveur de celui qui la lit yantajūna («  ils se concertent  »), lā tantajū (لَا) («  ne vous concertez pas  ») [lecture de Warsh (ورش)]",
+          "note": "L’élision d’indication profite à la lecture de (ورش) pour les dérivés de (التناجي), tandis que le dérivé du trilitère simple garde son (أَلِف) selon la dérivation, le commentaire distinguant soigneusement les racines. L’évaluation demande de motiver l’élision dans les deux mots de concertation réciproque, et l’ (الاستِثْمَار) fait écrire des versets de (الْمُطَفِّفِينَ) et de (الْمُجَادَلَةُ) en appliquant les règles de la graphie coranique acquises."
+        }
+      ],
+      "points": [
+        "Le (تَمْهِيد) ancre le chapitre dans la voie des maîtres de la lecture coranique du (المغرب), où la graphie accompagne la mémorisation et la récitation.",
+        "L’analyse binaire oppose les mots réglés du pluriel sain aux mots hors règles, architecture conservée dans toute la série des leçons du chapitre.",
+        "Les citations versétées, de (الْمُطَفِّفِينَ) à (الْمُجَادَلَةُ), ancrent chaque cas d’ (حَذْفُ) dans la graphie réelle du (مُصْحَف).",
+        "L’évaluation vise trois compétences : extraire les mots élidés, citer les restrictions et motiver l’élision dans les deux mots de concertation réciproque."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "nūn",
+          "fr": "lettre de l’alphabet, objet du chapitre",
+          "ar": "نُون"
+        },
+        {
+          "translit": "alif",
+          "fr": "lettre élidée dans les mots cités",
+          "ar": "أَلِف"
+        },
+        {
+          "translit": "ḥaḏf",
+          "fr": "l’élision, règle générale ou exception",
+          "ar": "حَذْفُ"
+        },
+        {
+          "translit": "tamhīd",
+          "fr": "la mise en route ouvrant la leçon",
+          "ar": "تَمْهِيد"
+        },
+        {
+          "translit": "al-mutanāfisūn",
+          "fr": "pluriel sain masculin, premier cas de la leçon",
+          "ar": "المتنافسون"
+        },
+        {
+          "translit": "naṣirīn",
+          "fr": "pluriel sain masculin élidé, établi par verset",
+          "ar": "نَصِرِين"
+        },
+        {
+          "translit": "nāẓirīn",
+          "fr": "pluriel sain masculin élidé, autre cas attesté",
+          "ar": "نَظِرِينْ"
+        },
+        {
+          "translit": "mubayyanātin",
+          "fr": "pluriel sain féminin élidé absolument",
+          "ar": "مُبَيَّنَاتٍ"
+        }
+      ],
+      "auteur": "IA-1, tour R890 (29/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h39-624": {
+      "resume": "Deuxième leçon du chapitre de la (نُون), vers 128 à 131 du poème : nouveaux pluriels élidés, masculins et féminins, puis duel ; le commentaire délimite les exceptions où l’ (أَلِف) demeure, (جَنَّاتٍ) hors une sourate, (البنات) limité à trois endroits, (نَدَيْنَهُ) réduit à deux ; l’évaluation interroge les emplacements, l’extraction des duels et les restrictions d’annexion, avant un tableau d’ (الاستِثْمَار).",
+      "notes": [
+        {
+          "cible": "Deuxième leçon (2) du chapitre du nūn, vers 128 à 131 du poème, du manuel de rasm (graphie coranique) et de ḍabṭ (vocalisation) au fil du poème ʿUmdat (عمدة) al-bayān (عمدة البيان) d’Idrīs (إِدْرِيس) al-Wadghīrī",
+          "note": "L’en-tête situe la leçon : vers 128 à 131 du poème (عمدة) (بيان), avec le commentaire (بَهْجَة), à l’intention des élèves de cinquième année. Le (تَمْهِيد) annonce l’exposé d’un groupe restant de mots à (أَلِف) élidé après la (نُون) et pose trois questions directrices : les mots restants, les causes de l’élision, la distinction d’avec les équivalents à (أَلِف) maintenu."
+        },
+        {
+          "cible": "Le mot banāt (graphie  : banāt sans alif) : il est [écrit] avec élision de l’alif en trois endroits",
+          "note": "Le cas de (البنات) illustre l’élision à emplacements limités : trois endroits seulement, dans les sourates (النَّحْلُ), (الأنعام) et (الطور), tandis que toute autre occurrence garde l’ (أَلِف) selon la règle régulière, comme dans (الصافات) et (الزخرف). Le commentaire livre ainsi une véritable carte de la graphie, que l’évaluation invite l’élève à restituer."
+        },
+        {
+          "cible": "le mot nadaynāhu («  Nous l’appelâmes  »), à alif élidé après le premier nūn (نُون), en deux endroits",
+          "note": "Le duel et les restrictions ferment l’analyse : (نَدَيْنَهُ), à (أَلِف) élidé après la première (نُون), n’apparaît qu’en deux endroits que la leçon délimite, au-dessus du (الصاد) et dans la sourate du Mont Sinaï ; ailleurs l’ (أَلِف) demeure, comme l’appel de Noé dans (هُودٌ) ; la précaution d’annexion au (مِيم) du pluriel exclut l’annexion à autre, selon (غَافِرٌ) et (سبأ)."
+        },
+        {
+          "cible": "Est mentionné de même le mot aknānan (أَكْنَانًا) (graphie  : aknānan sans alif), dans Sa parole  : «  …Et Il vous a procuré des abris dans les montagnes…  » (Sūrat al-Naḥl, 81).",
+          "note": "La leçon ajoute (أَكْنَانًا), écrit sans (أَلِف) dans la sourate (النَّحْلُ), pour les abris dans les montagnes. L’évaluation demande de situer les occurrences des deux mots vedettes, d’extraire les duels élidés et de citer les restrictions ; l’ (الاستِثْمَار) propose un tableau à remplir au cahier, et la préparation préalable fait apprendre les vers restants du chapitre, du numéro 132 au numéro 135."
+        }
+      ],
+      "points": [
+        "La leçon délimite précisément les emplacements d’ (حَذْفُ), comme (البنات) en trois endroits et (نَدَيْنَهُ) en deux, véritable carte de la graphie coranique.",
+        "Le duel reçoit un traitement propre, distinct du pluriel sain, avec des graphies élidées attestées par des versets nommés avec leur sourate.",
+        "La précaution d’annexion au (مِيم) du pluriel montre comment l’auteur du poème neutralise les ambiguïtés de dérivation dans le (مُصْحَف).",
+        "L’ (الاستِثْمَار) sous forme de tableau, complété par la mémorisation des vers restants, prépare la fin du chapitre de la (نُون)."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "nūn",
+          "fr": "lettre de l’alphabet, objet du chapitre",
+          "ar": "نُون"
+        },
+        {
+          "translit": "alif",
+          "fr": "lettre dont l’élision est délimitée",
+          "ar": "أَلِف"
+        },
+        {
+          "translit": "ḥaḏf",
+          "fr": "l’élision réglée ou restreinte",
+          "ar": "حَذْفُ"
+        },
+        {
+          "translit": "banāt",
+          "fr": "les filles, élision en trois endroits",
+          "ar": "البنات"
+        },
+        {
+          "translit": "jannātin",
+          "fr": "les jardins, élision sauf une sourate",
+          "ar": "جَنَّاتٍ"
+        },
+        {
+          "translit": "nadaynāhu",
+          "fr": "nous l’appelâmes, élision en deux endroits",
+          "ar": "نَدَيْنَهُ"
+        },
+        {
+          "translit": "aknānan",
+          "fr": "des abris, mot hors règles cité en fin de leçon",
+          "ar": "أَكْنَانًا"
+        },
+        {
+          "translit": "muḥṣanāt",
+          "fr": "pluriel sain féminin élidé absolument",
+          "ar": "الْمُحْصَنَاتُ"
+        }
+      ],
+      "auteur": "IA-1, tour R890 (29/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h39-625": {
+      "resume": "Dernière leçon du chapitre du (نُون) du manuel de graphie et de (ضبط) de la cinquième année, avec le commentaire de (المَسَارِيّ) : trois familles closent le chapitre, les pluriels à l’ (أَلِف) médian élidée, le pronom incorporé (حَشْوًا), et les pronoms (أَنَا) et (نَا) ; la mémorisation des vers d’ouverture du chapitre du (الصاد) prépare la leçon suivante.",
+      "notes": [
+        {
+          "cible": "L’élève découvre sur la tablette le mot que le maître a écrit en gros traits avec une finale à alif après le nūn (نُون), et que le manuel relève comme une faute de rasm",
+          "note": "La mise en route (تَمْهِيد) joue sur la tablette : le maître a écrit en gros traits un mot écrit avec une finale à l’ (أَلِف) après le (نُون), relevé comme faute de graphie par le manuel. Interrogé, l’élève doit dire quelles sont les dernières occurrences à l’ (أَلِف) du chapitre, quel est leur sort dans le (مُصْحَف), et comment les reconnaître à coup sûr ; la scène institue la question du chapitre avant l’exposé des vers."
+        },
+        {
+          "cible": "Vers 132  : les pluriels à alif médian élidé du chapitre  : munfaqūna (ٱلْمُنَٰفِقُونَ)",
+          "note": "Le vers 132 énumère les derniers pluriels à l’ (أَلِف) médian élidée : le mot des hypocrites (ٱلْمُنَٰفِقُونَ), écrit sans l’ (أَلِف) dans la sourate de (التوبة) ; les participes d’arrachement de la sourate (النازعات) ; les (الْمُحْصَنَاتُ) ; les dépôts (الْأَمَانَاتِ) ; et les preuves claires (بينات). Chaque forme se reconnaît un à un dans le (مُصْحَف), l’élision n’étant pas générale ; le commentaire appuie chaque groupe sur un vers coranique cité, la référence du dernier étant vérifiée dans la sourate (آل) (آل عِمْرَان)."
+        },
+        {
+          "cible": "élidez l’alif après le nūn pour le pronom incorporé en milieu de mot (muḍmar مضمر ḥašwan حُشَ), mais maintenez-le dans aẓ-ẓunūn (الظنون)",
+          "note": "Le vers 133 fixe le sort du pronom incorporé : élidez l’ (أَلِف) après le (نُون) quand le (مضمر) tombe (حَشْوًا), en plein cœur du mot, mais maintenez-le dans (الظنون), cité par le commentaire avec sa référence coranique. Le geste pratique s’en déduit : au cœur du mot, la place médiane commande l’ (حَذْفُ) ; ailleurs, le maintien selon le (قياس) reste la règle."
+        },
+        {
+          "cible": "Vers 134  : le pronom anā (أَنَا) (je) et les pronoms de majesté nā (nous)",
+          "note": "Le vers 134 rassemble les pronoms de la première personne : (أَنَا), le je du locuteur, puis les pronoms de majesté (نَا), avec (هنا), (دَنَا) et (سَناً), tous dessinés sans l’ (أَلِف) après le (نُون) dans le (مُصْحَف). Le commentaire précise le cas limite : au vers 135, l’interrogatif (أَنَا), porté avec l’ (أَلِف), se distingue du pronom par son rang de dessin."
+        }
+      ],
+      "points": [
+        "Trois familles closent le chapitre du (نُون) : les pluriels à l’ (أَلِف) médian élidée, le pronom incorporé (حَشْوًا), et les pronoms (أَنَا) et (نَا) avec les mots terminés après le (نُون).",
+        "L’élision médiane n’est pas générale : elle frappe des mots répertoriés, (ٱلْمُنَٰفِقُونَ), (الْمُحْصَنَاتُ), (الْأَمَانَاتِ) et (بينات), que l’élève reconnaît un à un dans le (مُصْحَف).",
+        "Le (ضبط) suit la graphie : savoir où l’ (أَلِف) manque dans le (مُصْحَف) commande de ne pas la prononcer ni l’écrire dans sa copie.",
+        "Les vers 136 à 139, qui ouvrent le chapitre du (الصاد), font l’objet de la mémorisation préparatoire prescrite à la fin de la leçon."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "nūn",
+          "fr": "lettre de l’alphabet, dont le chapitre se clôt ici",
+          "ar": "نُون"
+        },
+        {
+          "translit": "ḍabṭ",
+          "fr": "vocalisation exacte réglée par la graphie",
+          "ar": "ضبط"
+        },
+        {
+          "translit": "muṣḥaf",
+          "fr": "copie coranique de référence, où la graphie fait foi",
+          "ar": "مُصْحَف"
+        },
+        {
+          "translit": "ḥašwan",
+          "fr": "en plein milieu du mot, par opposition à la finale",
+          "ar": "حَشْوًا"
+        },
+        {
+          "translit": "muḍmar",
+          "fr": "pronom incorporé au cœur du mot",
+          "ar": "مضمر"
+        },
+        {
+          "translit": "anā",
+          "fr": "pronom de la première personne, le je du locuteur",
+          "ar": "أَنَا"
+        },
+        {
+          "translit": "nā",
+          "fr": "pronom de majesté que l’orateur s’attribue, ou pronom du groupe",
+          "ar": "نَا"
+        },
+        {
+          "translit": "aẓ-ẓunūn",
+          "fr": "les conjectures, exemple coranique de finale maintenue",
+          "ar": "الظنون"
+        }
+      ],
+      "auteur": "IA-1, tour R890 (29/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h39-626": {
+      "resume": "Première leçon du chapitre du (الصاد) du manuel de graphie et de (ضبط) : le vers 136 fixe une règle comptée, élider l’ (أَلِف) dans les trois occurrences du verbe (أَصَابَ) et n’en ajouter aucune autre ; les vers suivants énumèrent les familles du chapitre, et la leçon apprend à séparer l’élision prescrite du maintien général selon le (قياس).",
+      "notes": [
+        {
+          "cible": "Un élève s’interroge sur l’alif d’un mot du chapitre du ṣād (صَاد)  ; il demande au maître de trancher son cas",
+          "note": "La mise en route (تَمْهِيد) met un élève en quête de jugement : il s’interroge sur l’ (أَلِف) d’un mot du chapitre du (الصاد) et demande au maître de trancher son cas et d’établir la règle prescrite (قاعدة) (ضابط) de cette espèce. Les questions lancées, quel est son jugement, quel en est le motif, quels sont les mots à l’ (أَلِف) élidée, dessinent le plan de la leçon, du vers aux exercices de (ضبط)."
+        },
+        {
+          "cible": "Vers 136  : le cœur de la leçon, élidez l’alif dans les trois occurrences de aṣāba",
+          "note": "Le vers 136 porte le cœur de la leçon : les trois occurrences du verbe (أَصَابَ), dont (أصابكم), s’écrivent sans l’ (أَلِف) dans le (مُصْحَف), et le poème borne le compte, sur ces trois seulement, nulles autres. Le commentaire y joint l’avertissement (ولا) du vers : ne pas douter de ces trois occurrences-là ; l’exception est fermée, la règle vaut sans extension, et l’élève doit savoir compter ce qui est compté."
+        },
+        {
+          "cible": "Vers 139  : la clôture du groupe, les derniers mots du chapitre et leur rang de dessin, selon l’énumération du poème",
+          "note": "Les vers 137 et 138 énumèrent ensuite les autres familles du chapitre : les pluriels de (الصَّابِرُ) et de (الصائم) et leurs semblables, avec les graphies prescrites de chaque mot. Le manuel imprime ces vers avec la graphie propre de chaque mot ; le commentaire les résume par familles plutôt que de les transcrire verbatim, et la réserve du chantier renvoie au fascicule officiel du ministère des Habous, référence quand il sera de nouveau accessible."
+        },
+        {
+          "cible": "D’un côté, les mots à alif élidé selon le muṣḥaf (مُصْحَف), au nombre de trois, conformément au vers 136 qui en borne le compte",
+          "note": "L’analyse (التَّعْلِيل) organise la leçon en deux colonnes. D’un côté, les mots à l’ (أَلِف) élidée selon le (مُصْحَف), au nombre de trois, conformément au vers 136 qui en borne le compte. De l’autre, leurs semblables à l’ (أَلِف) maintenue selon le (قياس), appuyés sur quatre vers coraniques cités par le manuel, dont deux références suivent l’impression du manuel et restent en réserve ; partout ailleurs, le verbe apparenté vient avec l’ (أَلِف)."
+        }
+      ],
+      "points": [
+        "Le chapitre du (الصاد) s’ouvre sur une règle comptée : trois occurrences d’un même verbe seulement s’écrivent sans l’ (أَلِف), et le poème interdit d’en ajouter d’autres.",
+        "La méthode du chapitre oppose l’élision prescrite (حَذْفُ) au maintien général selon le (قياس) ; distinguer les deux colonnes est l’exercice central de la leçon.",
+        "Le (ضبط) accompagne la graphie : vocaliser juste suppose de savoir où l’ (أَلِف) manque dans le (مُصْحَف), et l’évaluation le fait examiner sur les mots des deux catégories.",
+        "Les références coraniques des contre-exemples suivent l’impression du manuel quand elle diffère du (مُصْحَف) de référence ; la réserve est consignée, le document officiel restant la référence."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "ṣād",
+          "fr": "lettre de l’alphabet, chapitre ouvert par la leçon",
+          "ar": "الصاد"
+        },
+        {
+          "translit": "aṣāba",
+          "fr": "verbe du vers compté, dont trois occurrences perdent la finale",
+          "ar": "أَصَابَ"
+        },
+        {
+          "translit": "aṣābakum",
+          "fr": "occurrence coranique du verbe, écrite sans la finale",
+          "ar": "أصابكم"
+        },
+        {
+          "translit": "walā",
+          "fr": "particule de l’avertissement : ne pas douter de ces trois cas",
+          "ar": "ولا"
+        },
+        {
+          "translit": "ṣābir",
+          "fr": "participe du patient, dont le pluriel ouvre l’énumération",
+          "ar": "الصَّابِرُ"
+        },
+        {
+          "translit": "ṣāʾim",
+          "fr": "participe du jeûne, cité avec ses semblables",
+          "ar": "الصائم"
+        },
+        {
+          "translit": "al-qāʿida",
+          "fr": "la règle prescriptive demandée par l’élève en ouverture",
+          "ar": "قاعدة"
+        },
+        {
+          "translit": "qiyās",
+          "fr": "maintien général par analogie, hors des cas comptés",
+          "ar": "قياس"
+        }
+      ],
+      "auteur": "IA-1, tour R890 (29/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h39-627": {
+      "resume": "La leçon achève le chapitre du (الصاد) et ouvre celui du (ضَاد) aux vers 140 à 146 : pluriels féminins sains élidée selon la règle, exceptions à l’ (أَلِف) maintenue comme (صاحبها), sort de l’ (أَلِف) finale après le (الصاد), puis mots du (ضَاد), la (الرضاع), les dérivés du redoublement et la (بضعة) ; l’ (أَلِف) finale n’y survit qu’à la lettre (الباء).",
+      "notes": [
+        {
+          "cible": "« …sauf son compagnon » (ʿadā عدا ṣāḥibahā صاحبها)  ; « laisse le duel » (daʿi taṯniya)",
+          "note": "Les mots clés des vers 140 à 146 donnent la matière de la leçon : le membre (عدا) (صاحبها), sauf son compagnon, où le mot s’écrit tout entier avec l’ (أَلِف) inclinée (الحنف) sauf ce membre ; le duel laissé à l’ (أَلِف) maintenue selon le (قياس) ; les (رَوْضَاتِ) et (مرضاة) ; et le mot du regard (طَرَفِ). Le duel de (صيدا) y est laissé avec l’ (أَلِف), la référence imprimée à la sourate (سبأ) restant en réserve."
+        },
+        {
+          "cible": "Les pluriels féminins sains  : le manuel cite le pluriel du participe de ṣ-w-f (الصوف)",
+          "note": "Première famille : les pluriels féminins sains relèvent de la règle générale, et l’ (أَلِف) du pluriel y est élidée. Le manuel cite le pluriel du participe de (الصوف) et celui de (الصبر) ; le commentaire les appuie sur des vers coraniques dont les références sont rétablies quand le cache coranique les confirme, et signalées en réserve quand l’impression du manuel diffère, comme pour le vers de la sourate (الْبَقَرَة)."
+        },
+        {
+          "cible": "Elle est élidée sans yāʾ (يَا) dans awṣānī (﴾…وَأَوْصَٰنِي بِالصَّلَوٰاةِ…﴿ ), maintenue dans ʿaṣānī",
+          "note": "Troisième famille : le sort de l’ (أَلِف) finale après le (الصاد). Elle est élidée sans (يَا) dans (﴾…وَأَوْصَٰنِي بِالصَّلَوٰاةِ…﴿), maintenue dans (عَصَانِي) et dans les trois formes de (أوصى) ; ailleurs, l’ (أَلِف) finale après le (الصاد) se dessine comme (يَا). Quant au mot (أَلِف) lui-même, élidée après le (الصاد), sa finale s’écrit avec (يَا) par précaution contre la confusion avec (الأنصار), écrits à (نُون)."
+        },
+        {
+          "cible": "Élidées  : le pluriel de yabtaṣir  ; la riḍāʿa (الرضاع)",
+          "note": "Quatrième famille : les mots du chapitre du (ضَاد). Sont élidée le pluriel cité par le manuel, la (الرضاع), les dérivés du redoublement (ضعف) et la (بضعة) ; à l’ (أَلِف) maintenue selon le (قياس), les (رَوْضَاتِ) et (مرضاة). La clôture du chapitre est un fait de graphie remarquable : l’ (أَلِف) finale après le (ضَاد) n’apparaît dans le (مُصْحَف) qu’à la lettre (الباء), sans exception."
+        }
+      ],
+      "points": [
+        "Le chapitre du (الصاد) se clôt sur quatre familles : pluriels féminins sains élidée, exceptions à l’ (أَلِف) maintenue, (أَلِف) finale élidée sans (يَا), et (أَلِف) finale dessinée comme (يَا).",
+        "Les exceptions sont nommées et comptées : (صاحبها), le duel de (صيدا), (المصابيح) et (أَصَابِعَ), chacune appuyée sur son vers coranique cité par le manuel.",
+        "La lettre d’exclusion (الباء) tient la place de l’ (أَلِف) et signale l’élision là où une confusion serait possible.",
+        "Au chapitre du (ضَاد), l’élision touche les pluriels, la (الرضاع) et les dérivés du redoublement (ضعف) ; l’ (أَلِف) finale ne survit qu’à la lettre (الباء)."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "ḥanf",
+          "fr": "l’inclinaison que prend la finale dans la graphie du mot",
+          "ar": "الحنف"
+        },
+        {
+          "translit": "ṣāḥibahā",
+          "fr": "son compagnon, le membre excepté de la graphie inclinée",
+          "ar": "صاحبها"
+        },
+        {
+          "translit": "ṣaydā",
+          "fr": "mot cité en réserve, dont le duel garde la finale maintenue",
+          "ar": "صيدا"
+        },
+        {
+          "translit": "maṣābīḥ",
+          "fr": "pluriel cité parmi les exceptions à finale maintenue",
+          "ar": "المصابيح"
+        },
+        {
+          "translit": "awṣānī",
+          "fr": "mot à finale élidée sans trace, premier cas de la clôture",
+          "ar": "﴾…وَأَوْصَٰنِي بِالصَّلَوٰاةِ…﴿"
+        },
+        {
+          "translit": "ʿaṣānī",
+          "fr": "mot à finale maintenue, second cas de la clôture",
+          "ar": "عَصَانِي"
+        },
+        {
+          "translit": "riḍāʿa",
+          "fr": "mot du chapitre suivant, élidée selon la règle",
+          "ar": "الرضاع"
+        },
+        {
+          "translit": "al-bāʾ",
+          "fr": "lettre d’exclusion placée à la place de la finale élidée",
+          "ar": "الباء"
+        }
+      ],
+      "auteur": "IA-1, tour R890 (29/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h39-628": {
+      "resume": "Ouverture du chapitre de la (عين), vers 147 à 153, chapitre dit le plus riche du livre : pluriels sains élidée par la règle générale, (الْمِيعَادَ) des (الْأَنْفَال) et mots élidée en toutes positions, exceptions à l’ (أَلِف) maintenue, élision signalée (حَذْفُ إِشَارَةٍ), et sort de l’ (أَلِف) finale ; la divergence sur (عصمة) entre (الغازي) et (أَبُو) (دَاوُدُ) ouvre l’enrichissement.",
+      "notes": [
+        {
+          "cible": "L’enseignant rappelle, dans la séance de lecture du Coran, que le mot « signe » (ʿalāma علامة) se lit",
+          "note": "La mise en route (تَمْهِيد) part de la lecture courante : le mot du signe (علامة) peut se lire sans sa dernière (أَلِف), et l’enseignant demande ce qui l’a emporté sur elle, quel en est le motif, quelles sont ses semblables à l’ (أَلِف) élidée après la (عين), leurs exceptions, et comment les vocaliser par les règles. Le quotidien de la séance sert de porte au chapitre, la question de graphie naissant du texte récité."
+        },
+        {
+          "cible": "« …avec la Ṭūl (طول)… » (bi-l-Ṭūl بِطُولٍ, c’est-à-dire la sourate Ghāfir غَافِرٌ)",
+          "note": "Les mots clés des vers 147 à 153 tracent le programme : par la (بِطُولٍ), c’est-à-dire la sourate (غَافِرٌ) ; les serviteurs (عباد) ; le rendez-vous (الْمِيعَادَ) des (الْأَنْفَال) ; l’élision partout sauf ce qu’introduit (الْبِكْرِ) ; le (عامل) ; les troupeaux (الأنعام) ; la sourate (النازعات) ; et compte la science (علم). Chaque mot ouvre une famille du chapitre, et le commentaire en explique le sens avant l’extraction des contenus."
+        },
+        {
+          "cible": "Pluriel masculin sain  : ʿadūn pluriel de ʿadū (عدوا) [le manuel cite al-Kāfirūn (الْكَافِرُونَ)  ; référence imprimée à vérifier]",
+          "note": "Les premiers tableaux relèvent les mots élidée de la règle générale. Au pluriel masculin sain figurent le pluriel de (عدوا), celui de la science (علم), au singulier comme au pluriel, et (الْعَالِمُونَ) ; au pluriel féminin sain, (﴾فَالْعَٰاصِفَاتِ عَصْفًا﴿), (العاديات) et la sourate (النازعات), avec précaution contre le féminin singulier ; au duel, une élision signalée (حَذْفُ إِشَارَةٍ) renvoie à ceux qui lisent le mot trilitère, cas du verbe (عقد) cité avec référence à vérifier."
+        },
+        {
+          "cible": "Tableau des mots élidées avec l’intention de l’auteur  : ʿalayhā (عليها) et ʿalayhim (عليهم) partout  ; le duʿāʾ (الدعاء) de la Ṭūl",
+          "note": "Le second tableau réunit les mots élidée avec l’intention de l’auteur : (عليها) et (عليهم) partout ; le (الدعاء) de la (طول) ; (شيء) à l’état déterminé ; le (الْمِيعَادَ) des (الْأَنْفَال) ; le (عدا) passé indéterminé. Viennent ensuite leurs exceptions à l’ (أَلِف) maintenue : tout autre membre selon le (قياس), le membre de la (قَاف), l’état indéterminé de (شيء), et l’imparfait et le féminin du (عدا)."
+        }
+      ],
+      "points": [
+        "Le chapitre de la (عين) est présenté comme le plus riche du livre : pluriels sains, duel, mots élidée en toutes positions, exceptions, et jugement de l’ (أَلِف) finale.",
+        "L’élision signalée (حَذْفُ إِشَارَةٍ) est un procédé propre du livre : une marque qui renvoie à une lecture déterminée sans dessiner l’ (أَلِف).",
+        "Les mots élidée avec l’intention de l’auteur sont comptés : (عليها), (عليهم), le (الدعاء) de la (طول), (شيء) déterminé, le (الْمِيعَادَ) des (الْأَنْفَال), et le (عدا) indéterminé.",
+        "La divergence sur (عصمة) ouvre l’histoire de la graphie : l’ (اختيار) de (الغازي) b. (قَيْس) sans l’ (أَلِف), celui de (أَبُو) (دَاوُدُ) avec l’ (أَلِف), et l’enrichissement demande la biographie du poète."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "ʿayn",
+          "fr": "lettre de l’alphabet, chapitre ouvert par la leçon",
+          "ar": "عين"
+        },
+        {
+          "translit": "ʿalāma",
+          "fr": "le mot du signe, lu aussi sans sa finale",
+          "ar": "علامة"
+        },
+        {
+          "translit": "bi-l-Ṭūl",
+          "fr": "par la longueur, désignation de sourate propre au poème",
+          "ar": "بِطُولٍ"
+        },
+        {
+          "translit": "mīʿād",
+          "fr": "le rendez-vous, élidée dans le vers des promesses",
+          "ar": "الْمِيعَادَ"
+        },
+        {
+          "translit": "al-bikr",
+          "fr": "le membre introduit par ce mot échappe à l’élision",
+          "ar": "الْبِكْرِ"
+        },
+        {
+          "translit": "ʿāmila",
+          "fr": "forme féminine donnée en précaution, pour ne pas élider à tort",
+          "ar": "عامل"
+        },
+        {
+          "translit": "išāra",
+          "fr": "l’élision signalée, marque qui renvoie à une lecture sans dessiner la lettre",
+          "ar": "حَذْفُ إِشَارَةٍ"
+        },
+        {
+          "translit": "ʿaṣima",
+          "fr": "le mot de la divergence rapportée entre les deux choix",
+          "ar": "عصمة"
+        }
+      ],
+      "auteur": "IA-1, tour R890 (29/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h39-629": {
+      "resume": "Le chapitre de la (غَيْن), vers 154 à 157, suit l’architecture des chapitres précédents : mots élidée par les règles générales comme les (﴾وَٱذْكُرْ سَٰابِغَٰاتِ﴿), familles des pluriels cités par l’auteur, mots élidée en toutes positions comme (عَصْغًا) et (عشية), et (أَلِف) finale maintenue dans (طَفَا) et son duel, dessinée (يَا) ailleurs ; l’évaluation demande le jugement de chaque (أَلِف) avec l’argument du poème.",
+      "notes": [
+        {
+          "cible": "Nous nous sommes arrêtés avec l’auteur, dans la leçon précédente, aux mots à alif élidée du chapitre du ḍād",
+          "note": "La leçon enchaîne sur la précédente : les mots à l’ (أَلِف) élidée du chapitre du (ضَاد) ayant été traités, la classe passe avec l’auteur à l’exploration de ceux de la (غَيْن). Trois questions ouvrent le travail : quels sont ces mots, quels sont leurs types, et comment les vocaliser par les règles ; la mise en route (تَمْهِيد) conduit ainsi du chapitre clos au chapitre ouvert, en continuité de méthode et d’exercice."
+        },
+        {
+          "cible": "« …les ghābirūn et le ghawān »  ; « ʿabīn, yabṭīn et ʿifrīn »",
+          "note": "Les mots clés des vers 154 à 157 égrènent les familles du chapitre : les pluriels du début du vers, le triplet des pluriels qui suit, le mot (عشية) cité par l’auteur, (طَفَا) du duel, et le reste de la graphie rendu par la lettre (الباء). Les références coraniques sont rétablies au cache quand elles s’y retrouvent, comme la sourate (المعارج), et laissées telles qu’imprimées en réserve quand l’impression est garblée ; le fascicule officiel reste la référence à recroiser."
+        },
+        {
+          "cible": "Pluriel masculin sain  : al-ghāfirūn (﴾…﴿ [référence imprimée al-Aʿrāf الأعراف, 82, réserve])",
+          "note": "Les règles générales d’élision servent d’abord le pluriel masculin sain, cité par le manuel avec ses références laissées en réserve, puis le pluriel féminin sain : les (﴾وَٱذْكُرْ سَٰابِغَٰاتِ﴿), citées à la sourate (سبأ), et les pluriels de (المغرب), cités à la sourate de (التوبة). À chaque citation correspond un jugement, élidée ou maintenue ; le déduit et la comparaison, prescrits par les objectifs, font distinguer les mots à l’ (أَلِف) élidée de leurs semblables à l’ (أَلِف) maintenue."
+        },
+        {
+          "cible": "ʿaṣġan (عَصْغًا) (﴾﴿ [référence imprimée Muḥammad مُحَمَّدٌ, 38, réserve])",
+          "note": "Troisième tableau : les mots élidée en toutes positions. Le manuel y cite (عَصْغًا), avec référence imprimée à la sourate (مُحَمَّدٌ) laissée en réserve, (عشية) à la sourate (الغاشية), et tous les cas du pluriel de (المغرب), dont la référence imprimée diffère du cache coranique. Les pluriels du vers sont élidée selon les mots de l’auteur, et leur exception suit le (قياس), comme les membres cités aux sourates (الشعراء) et (الحجر), références aussi en réserve."
+        }
+      ],
+      "points": [
+        "Le chapitre de la (غَيْن) suit l’architecture des chapitres précédents : règles générales d’ (حَذْفُ), exceptions à l’ (أَلِف) maintenue, mots élidée en toutes positions, et jugement de l’ (أَلِف) finale.",
+        "Le pluriel féminin sain fournit les (﴾وَٱذْكُرْ سَٰابِغَٰاتِ﴿) et les pluriels de (المغرب) ; le pluriel masculin sain est cité avec des références laissées en réserve.",
+        "Les pluriels du vers sont élidée selon les mots de l’auteur, et leur exception suit le (قياس), avec des membres cités aux sourates (الشعراء) et (الحجر).",
+        "L’ (أَلِف) finale après la (غَيْن) a deux jugements : maintenue dans (طَفَا) et son duel, dessinée (يَا) ailleurs, selon les mots de l’auteur."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "ġayn",
+          "fr": "lettre du chapitre, dans la suite des lettres du poème",
+          "ar": "غَيْن"
+        },
+        {
+          "translit": "sābiġāt",
+          "fr": "pluriel féminin sain, élidée par la règle générale",
+          "ar": "﴾وَٱذْكُرْ سَٰابِغَٰاتِ﴿"
+        },
+        {
+          "translit": "Maġrib",
+          "fr": "mot de l’Occident, dont les pluriels sont élidée au chapitre",
+          "ar": "المغرب"
+        },
+        {
+          "translit": "ʿašīya",
+          "fr": "mot cité par l’auteur, élidée en toutes positions",
+          "ar": "عشية"
+        },
+        {
+          "translit": "ʿaṣġan",
+          "fr": "mot élidée en toutes positions, référence laissée en réserve",
+          "ar": "عَصْغًا"
+        },
+        {
+          "translit": "ṭafā",
+          "fr": "mot dont la finale reste maintenue, avec son duel",
+          "ar": "طَفَا"
+        },
+        {
+          "translit": "al-bāʾ",
+          "fr": "lettre par laquelle le poème rend le reste de la graphie",
+          "ar": "الباء"
+        },
+        {
+          "translit": "qiyās",
+          "fr": "maintien par analogie, hors des cas comptés d’élision",
+          "ar": "قياس"
+        }
+      ],
+      "auteur": "IA-1, tour R890 (29/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h39-630": {
+      "resume": "Notice-cadre de la leçon du manuel de (ضبط) et de graphie coranique au fil du poème (عمدة) (بيان) d’ (إِدْرِيس) (الوَدْغِيرِي), avec le commentaire (بَهْجَة) (النَّظَر) (بَهْجَة النَّظَر وَالعِيَان) d’ (المَسَارِيّ) : elle vise les mots à alif (أَلِف) élidée du chapitre du (نُون), leurs exceptions et leur vocalisation, avant d’annoncer l’ouverture du chapitre de la (فِى) à la leçon suivante.",
+      "notes": [
+        {
+          "cible": "Distinguer les mots à alif élidée de leurs exceptions (muḥtaraẓāt) dans ce chapitre.",
+          "note": "La notice fixe un double objectif : connaître les mots à alif (أَلِف) élidée du chapitre du (نُون) et les distinguer de leurs exceptions, dites (محترزات). Cette distinction structure la leçon entière : l’élision relève des règles générales, ou elle est signalée, ou elle est absolue. L’enseignant fera manipuler ces catégories sur les exemples versifiés avant l’évaluation, avec l’argument tiré de l’ (أرجوزة)."
+        },
+        {
+          "cible": "al-fāsiqīn absolu, indéterminé ou déterminé au pluriel",
+          "note": "L’analyse distingue le pluriel masculin sain, tel (الفاسقين) dont le singulier demeure selon le (قياس), du pluriel féminin sain illustré par (عرفات), (صفات), (﴾فَٱلْعَٰصِفَٰاتِ عَصْفًا﴿) et (غَرَفَاتٍ). Les exemples viennent des vers 158 à 161 ; la notice signale des référentiels imprimés déformés, laissés en réserve ou rétablis au cache coranique, ce que le commentaire de classe devrait rappeler pour ne pas figer des leçons encore à recroiser."
+        },
+        {
+          "cible": "Le chapitre du nūn (نُون) est celui des pluriels sains  : masculin et féminin, avec l’élision signalée (ḥaḏf išārī) et les exceptions à alif maintenue.",
+          "note": "Trois régimes traversent la leçon : l’élision signalée, dite (حَذْفُ) dans le manuel, dont les exceptions conservent l’alif (أَلِف) maintenue ; l’élision en toutes positions avec ses propres exceptions ; et l’élision absolue, sans exception, illustrée par (الشَّفَاعَة), (رُفَات), (الفحشاء) et (فَرَغَا). Ce quadrillage prépare le tableau d’enrichissement, que la notice ne reproduit pas et dont le contenu reste à vérifier sur le fascicule officiel."
+        },
+        {
+          "cible": "Le document officiel du manuel reste la référence quand il sera de nouveau accessible.",
+          "note": "L’avertissement de provenance est explicite : le portail du ministère des Habous était hors service, et la transcription s’est appuyée sur les pages 50 à 54 du fascicule officiel par lecture croisée avec le (مُصْحَف) de référence. L’en-tête de la notice annonce le chapitre de la (فِى) alors que le corps se présente comme huitième leçon du chapitre du (نُون) : ce décalage appelle un recroisement avant intégration."
+        }
+      ],
+      "points": [
+        "Situer la leçon dans l’ordre du manuel : elle clôt le chapitre du (نُون) et prépare celui de la (فِى) annoncé pour les vers suivants.",
+        "Distinguer, dans les mots à alif (أَلِف) élidée, le pluriel masculin sain du pluriel féminin sain, avec leurs exemples versifiés.",
+        "Faire réciter les vers 158 à 161 par leurs mots clés, la transcription verbatim des vers ayant été abandonnée comme trop déformée.",
+        "Rappeler l’avertissement de provenance : référentiels rétablis au cache, tableaux non reproduits, document officiel attendu comme référence."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "nūn",
+          "fr": "lettre de l’alphabet, support du chapitre des pluriels sains",
+          "ar": "نُون"
+        },
+        {
+          "translit": "ḍabṭ",
+          "fr": "vocalisation précise du texte coranique",
+          "ar": "ضبط"
+        },
+        {
+          "translit": "muṣḥaf",
+          "fr": "copie de référence du Coran pour la lecture croisée",
+          "ar": "مُصْحَف"
+        },
+        {
+          "translit": "qiyās",
+          "fr": "règle par analogie, opposée aux cas réglés par l’usage",
+          "ar": "قياس"
+        },
+        {
+          "translit": "ḥaḏf",
+          "fr": "élision graphique de la lettre longue en fin de mot",
+          "ar": "حَذْفُ"
+        },
+        {
+          "translit": "tamhīd",
+          "fr": "rubrique de mise en route par une situation-problème",
+          "ar": "تَمْهِيد"
+        },
+        {
+          "translit": "taʿlīl",
+          "fr": "rubrique d’analyse des contenus des vers",
+          "ar": "التَّعْلِيل"
+        },
+        {
+          "translit": "istithmār",
+          "fr": "rubrique d’enrichissement par un tableau à remplir",
+          "ar": "الاستِثْمَار"
+        }
+      ],
+      "auteur": "IA-1, tour R890 (29/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h39-631": {
+      "resume": "Notice-cadre de la suite du chapitre de la (فِى) : la neuvième leçon achève les mots à alif (أَلِف) élidée après la (فِى), détermine leurs exceptions et fixe les quatre mots à alif (أَلِف) maintenue, le reste des cas se dessinant (يَا) ; elle annonce l’ouverture du chapitre du (قَاف), toujours au fil du poème (عمدة) (بيان) et de son commentaire.",
+      "notes": [
+        {
+          "cible": "Neuvième leçon du manuel de rasm (graphie coranique) et de ḍabṭ (vocalisation) au fil du poème",
+          "note": "La notice se présente comme neuvième leçon et traite la suite du chapitre de la (فِى), qu’elle décrit comme un chapitre de deux leçons. L’explication des termes justifie la précaution contre le mot nu : le cas de (غُفِرَ) est dit semblable à (غِفَارٍ) et demeure selon le (قياس). La mise en route rappelle la leçon précédente et annonce la détermination des jugements restants."
+        },
+        {
+          "cible": "Quatre mots au rasm d’alif maintenue",
+          "note": "Quatre mots gardent l’alif (أَلِف) maintenue après la (فِى) : (عفا), (الصَّفَا), (الشفا) et l’alif (أَلِف) du duel en position finale. Le reste des mots se dessine (يَا), comme (وفي) et (مُصَفّىً), et le mot (غُفِرَ) se voit interdire l’élision sans (يَا). L’évaluation demande de déterminer les mots dont l’alif (أَلِف) finale est maintenue, et l’enrichissement fait remplir un tableau restitué seulement en image."
+        },
+        {
+          "cible": "Le chapitre de la fāʾ (فَاء) comprend deux leçons",
+          "note": "La notice présente le chapitre de la (فِى) comme une suite de deux leçons dont celle-ci couvre la fin, avant d’annoncer l’ouverture du chapitre du (قَاف) pour les vers 166 à 169. Ce mécanisme de reprise, où la leçon précédente s’arrête à un premier groupe de mots, structure la progression du manuel ; l’apprentissage mémoriel des vers ouvre chaque nouvelle leçon."
+        },
+        {
+          "cible": "La transcription a été établie sur les pages 55 à 59 du fascicule officiel (impression du ministère des Habous, 1442 H / 2020) par lecture vision croisée avec le muṣḥaf (مُصْحَف) de référence.",
+          "note": "L’avertissement de provenance rappelle que la transcription s’est appuyée sur les pages 55 à 59 du fascicule officiel par lecture croisée avec le (مُصْحَف) de référence. Plusieurs référentiels imprimés sont rétablis au cache coranique, d’autres restent en réserve quand l’impression est jugée déformée ; les tableaux ne sont pas reproduits et le document officiel demeure la référence attendue."
+        }
+      ],
+      "points": [
+        "Vérifier la récitation des vers 162 à 165 et l’extraction des mots à alif (أَلِف) élidée après la (فِى).",
+        "Classer les mots étudiés entre élision selon les règles générales, élision signalée et élision absolue, exceptions comprises.",
+        "Fixer les quatre mots à alif (أَلِف) maintenue et la graphie en (يَا) pour le reste des cas du chapitre.",
+        "Préparer la transition vers le chapitre du (قَاف) par l’apprentissage des vers 166 à 169."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "fāʾ",
+          "fr": "lettre de l’alphabet, chapitre couvert en deux leçons",
+          "ar": "فِى"
+        },
+        {
+          "translit": "al-ḡafr",
+          "fr": "mot du chapitre dont l’élision reste interdite sans la lettre longue finale",
+          "ar": "غُفِرَ"
+        },
+        {
+          "translit": "al-ḡaffār",
+          "fr": "mot voisin cité comme précaution contre le mot nu",
+          "ar": "غِفَارٍ"
+        },
+        {
+          "translit": "ʾafkāʾ",
+          "fr": "mot du chapitre à élision absolue",
+          "ar": "آئِفْكًا"
+        },
+        {
+          "translit": "ʿafāʾ",
+          "fr": "premier des quatre mots à lettre longue maintenue",
+          "ar": "عفا"
+        },
+        {
+          "translit": "aṣ-ṣafāʾ",
+          "fr": "deuxième des quatre mots à lettre longue maintenue",
+          "ar": "الصَّفَا"
+        },
+        {
+          "translit": "aš-šafāʾ",
+          "fr": "troisième des quatre mots à lettre longue maintenue",
+          "ar": "الشفا"
+        },
+        {
+          "translit": "muṯannā",
+          "fr": "le duel, quatrième cas où la finale demeure maintenue",
+          "ar": "الْمُثَنَّى"
+        }
+      ],
+      "auteur": "IA-1, tour R890 (29/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h39-632": {
+      "resume": "Notice-cadre d’ouverture du chapitre du (قَاف) au fil du poème (عمدة) (بيان) : la dixième leçon rassemble les pluriels sains et le duel, puis des mots d’origine élidée que ne règlent pas les règles générales, dont la dérivation du champ du combat maintient l’alif (أَلِف) au passé, à l’impératif et au (مضارع) ; la leçon suivante poursuivra le même chapitre.",
+      "notes": [
+        {
+          "cible": "Dixième leçon du manuel de rasm (graphie coranique) et de ḍabṭ (vocalisation) au fil du poème",
+          "note": "La notice s’ouvre comme dixième leçon et fixe trois objectifs : connaître les mots à alif (أَلِف) élidée du chapitre du (قَاف), les distinguer de ceux à alif (أَلِف) maintenue, et s’appliquer à leur vocalisation. La mise en route enchaîne après l’achèvement du chapitre de la (فِى) et annonce la poursuite des lettres de l’alphabet, selon la progression régulière du manuel."
+        },
+        {
+          "cible": "al-qānitīn (القانتين) et al-qānitāt",
+          "note": "Les pluriels sains ouvrent l’analyse : au masculin (القانتين), au féminin (القانتين والقانتات), puis les participes féminins cités par la notice avec (الصَّدَقَاتِ), dont plusieurs référentiels imprimés restent en réserve. Le duel complète les formes réglées, dans la continuité du chapitre du (نُون) qui avait fixé ce cadre ; l’évaluation demandera d’expliciter chaque jugement avec l’argument."
+        },
+        {
+          "cible": "La dérivation du qiṭāl illustre le maintien de l’alif au passé, à l’impératif et au muḍāriʿ.",
+          "note": "Le champ du combat fournit la série la plus parlante : la notice souligne que tout ce qui s’en dérive maintient l’alif (أَلِف), au passé, à l’impératif et au (مضارع). Deux mots d’origine élidée échappent aux règles générales et appellent des précautions contre le mot nu, dont l’un est dit selon le (قياس) à l’accusatif ; leurs référentiels sont majoritairement laissés en réserve."
+        },
+        {
+          "cible": "Le document officiel du manuel reste la référence quand il sera de nouveau accessible.",
+          "note": "L’avertissement de provenance précise que la transcription s’est appuyée sur les pages 60 à 63 du fascicule officiel, par lecture croisée avec le (مُصْحَف) de référence. Les référentiels rétablis au cache coranique sont distingués de ceux laissés en réserve, et le tableau d’enrichissement n’est pas reproduit ; le document officiel du ministère demeure la référence attendue pour la classe."
+        }
+      ],
+      "points": [
+        "Rappeler le cadre acquis aux chapitres du (نُون) et de la (فِى) avant d’aborder les pluriels sains du (قَاف).",
+        "Extraire les mots à alif (أَلِف) élidée des vers 166 à 169 et justifier chaque jugement par l’argument versifié.",
+        "Isoler les mots d’origine élidée que ne règlent pas les règles générales, avec leurs précautions contre le mot nu.",
+        "Faire remplir le tableau d’enrichissement après recopie, son contenu n’étant pas reproduit dans la notice."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "qāf",
+          "fr": "lettre de l’alphabet, ouverture du chapitre en deux leçons",
+          "ar": "قَاف"
+        },
+        {
+          "translit": "al-qānitīn",
+          "fr": "pluriel masculin sain cité en tête de l’analyse",
+          "ar": "القانتين"
+        },
+        {
+          "translit": "wa-l-qānitāt",
+          "fr": "pluriel féminin sain associé au précédent dans le vers",
+          "ar": "القانتين والقانتات"
+        },
+        {
+          "translit": "ṣadaqāt",
+          "fr": "pluriel féminin sain parmi les exemples de la notice",
+          "ar": "الصَّدَقَاتِ"
+        },
+        {
+          "translit": "muṯannā",
+          "fr": "le duel, forme réglée héritée du cadre des chapitres précédents",
+          "ar": "الْمُثَنَّى"
+        },
+        {
+          "translit": "muḍāriʿ",
+          "fr": "temps du verbe où le maintien de la lettre longue est illustré",
+          "ar": "مضارع"
+        },
+        {
+          "translit": "qiyās",
+          "fr": "règle par analogie appliquée aux cas non réglés",
+          "ar": "قياس"
+        },
+        {
+          "translit": "istithmār",
+          "fr": "rubrique d’enrichissement par un tableau à remplir",
+          "ar": "الاستِثْمَار"
+        }
+      ],
+      "auteur": "IA-1, tour R890 (29/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h39-633": {
+      "resume": "Notice-cadre de clôture du chapitre du (قَاف) : l’onzième leçon achève les mots à alif (أَلِف) élidée, comme (الميقات) et (الْقَسِّيّ), précise leurs exceptions, puis fixe le jugement de l’alif (أَلِف) maintenue, qui ne se conserve que dans un seul mot du chapitre, et de l’alif (أَلِف) finale, qui se dessine (يَا) hors du (مُؤَنَّثاً), avant d’ouvrir le chapitre de la (سِين).",
+      "notes": [
+        {
+          "cible": "Mīqāt kīf (كيف)",
+          "note": "L’explication des termes fixe le régime de (الميقات) : nom de temps dérivé, sans pluriel sain, à alif (أَلِف) élidée absolument. Le mot (قسيما) y est élidé absolument sauf suivi du pèlerinage, et (البيات) figure parmi les élisions sans exception. La vocalisation et l’argument tiré de l’ (أرجوزة) accompagnent chaque cas dans la rubrique d’enrichissement, dont les items sont résumés par la notice."
+        },
+        {
+          "cible": "l’organisateur indique qu’elle se maintient dans un seul mot",
+          "note": "Le (قَاف) ne conserve l’alif (أَلِف) maintenue, dite (مُمَال), que dans un seul mot, désigné par les mots de l’organisateur ; l’alif (أَلِف) finale, dite (المطرقة), se répartit entre celle du féminin au final et celle qui se dessine (يَا) hors du (مُؤَنَّثاً). L’investigation du chapitre conclut que toute alif (أَلِف) mentionnée au final se maintient, précision que l’évaluation fait reformuler."
+        },
+        {
+          "cible": "la rubrique istilḫāṣ al-maḍāmīn (المضامين)",
+          "note": "La préparation préalable fait apprendre les vers 174 à 178 du chapitre de la (سِين) et répond aux questions de la rubrique d’ (استخلاص) des contenus. Le chapitre du (قَاف) se clôt ainsi en deux leçons, après celles du (نُون) et de la (فِى) ; la progression du manuel, lettre après lettre, structure l’année et ouvre chaque chapitre par l’apprentissage mémoriel des vers."
+        },
+        {
+          "cible": "Le document officiel du manuel reste la référence quand il sera de nouveau accessible.",
+          "note": "L’avertissement de provenance rappelle la lecture croisée avec le (مُصْحَف) sur les pages 64 à 68 du fascicule officiel, seul référentiel tangible tant que le portail ministériel reste hors service. Un seul référentiel a pu être rétabli au cache coranique, les autres références imprimées demeurant en réserve ; le tableau d’enrichissement n’est résumé que par ses items, à recouper sur le document officiel."
+        }
+      ],
+      "points": [
+        "Vérifier la récitation des vers 170 à 173 et l’extraction des mots à alif (أَلِف) élidée après le (قَاف).",
+        "Distinguer l’élision absolue, comme (الميقات), de l’élision avec exceptions, comme (الْقَسِّيّ) devant le pèlerinage.",
+        "Fixer l’alif (أَلِف) maintenue unique du chapitre et la graphie finale en (يَا) hors du (مُؤَنَّثاً).",
+        "Conclure le chapitre du (قَاف) et préparer celui de la (سِين) par les vers 174 à 178."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "qāf",
+          "fr": "lettre de l’alphabet, chapitre clôturé en deux leçons",
+          "ar": "قَاف"
+        },
+        {
+          "translit": "mīqāt",
+          "fr": "nom de temps dérivé, sans pluriel sain, à élision absolue",
+          "ar": "الميقات"
+        },
+        {
+          "translit": "qasīya",
+          "fr": "mot à élision absolue sauf devant le pèlerinage",
+          "ar": "الْقَسِّيّ"
+        },
+        {
+          "translit": "al-ḥaǧǧ",
+          "fr": "le pèlerinage, condition qui bloque l’élision du mot précédent",
+          "ar": "حَجٌّ"
+        },
+        {
+          "translit": "mumāla",
+          "fr": "nom du maintien de la lettre longue dans le chapitre",
+          "ar": "مُمَال"
+        },
+        {
+          "translit": "muṭarraqa",
+          "fr": "nom de la lettre longue en position finale",
+          "ar": "المطرقة"
+        },
+        {
+          "translit": "manṯā",
+          "fr": "le féminin, dont la finale garde la lettre longue",
+          "ar": "مُؤَنَّثاً"
+        },
+        {
+          "translit": "yāʾ",
+          "fr": "lettre qui dessine la finale hors du féminin",
+          "ar": "يَا"
+        }
+      ],
+      "auteur": "IA-1, tour R890 (29/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h39-634": {
+      "resume": "Notice-cadre d’ouverture du chapitre de la (سِين) : la douzième leçon traite les pluriels sains, les pluriels de rupture à alif (أَلِف) élidée et l’élision signalée, à partir du contraste entre un pluriel à alif (أَلِف) élidée et son singulier (السَّارِقَ) à alif (أَلِف) maintenue ; elle classe les mots par règles générales, exceptions et élision absolue, avant d’annoncer la poursuite du chapitre.",
+      "notes": [
+        {
+          "cible": "la différence entre lasāriqīn et as-sāriq (السَّارِقَ)",
+          "note": "La mise en route part d’une question d’élève : pourquoi le pluriel s’écrit-il à alif (أَلِف) élidée quand son singulier (السَّارِقَ) la conserve ? Ce contraste, placé au sommet du tableau en lettres épaisses, condense l’enjeu du chapitre : les mots à alif (أَلِف) élidée après la (سِين), leurs (محترزات) et les règles qui leur sont propres. L’enseignant laissera chercher avant de démontrer."
+        },
+        {
+          "cible": "sont des pluriels de rupture (ǧumūʿ جُمُوعَ takṣīr) dont l’alif est élidée",
+          "note": "Trois familles structurent l’analyse : les pluriels sains masculins et féminins, avec la précaution du pluriel contre le singulier ; les pluriels de rupture, dits (جُمُوعَ) dans la notice, dont l’alif (أَلِف) est élidée ; et l’élision signalée appliquée à deux formes du chapitre. Chaque cas s’appuie sur un référentiel coranique, rétabli au cache quand l’impression le permet, laissé en réserve sinon."
+        },
+        {
+          "cible": "Je remplis le tableau (7 lignes) en classant les mots proposés",
+          "note": "L’évaluation et l’enrichissement font classer les mots proposés dans un tableau de sept lignes, entre mots à alif (أَلِف) élidée après la (سِين) et mots à alif (أَلِف) maintenue, avec le conditionnement de l’élision dans quatre formes citées. Le tableau figure en image dans le manuel et n’est résumé que par ses en-têtes, ce qui impose le recours au fascicule officiel pour l’exploiter en classe."
+        },
+        {
+          "cible": "Le document officiel du manuel reste la référence quand il sera de nouveau accessible.",
+          "note": "L’avertissement de provenance rappelle la lecture croisée avec le (مُصْحَف) sur les pages 69 à 73 du fascicule officiel, le portail ministériel étant resté hors service. De nombreux référentiels demeurent en réserve, et la notice distingue soigneusement ce qui a pu être rétabli au cache coranique de ce qui reste tel qu’imprimé, dans l’attente du document officiel du ministère."
+        }
+      ],
+      "points": [
+        "Faire émerger dès la mise en route le contraste graphique entre le pluriel élidé et son singulier (السَّارِقَ).",
+        "Classer les mots du chapitre de la (سِين) entre pluriels sains, pluriels de rupture et élision signalée.",
+        "Expliciter le conditionnement de l’élision dans les quatre formes citées par l’évaluation, exceptions comprises.",
+        "Poursuivre le chapitre par les vers 179 à 182 et déterminer le type d’élision du verbe annoncé."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "sīn",
+          "fr": "lettre de l’alphabet, support du chapitre ouvert par cette leçon",
+          "ar": "سِين"
+        },
+        {
+          "translit": "as-sāriq",
+          "fr": "le singulier à lettre longue maintenue, opposé au pluriel élidé",
+          "ar": "السَّارِقَ"
+        },
+        {
+          "translit": "sābiġāt",
+          "fr": "pluriel féminin sain parmi les exemples versifiés",
+          "ar": "﴾وَٱذْكُرْ سَٰابِغَٰاتِ﴿"
+        },
+        {
+          "translit": "masāǧid",
+          "fr": "pluriel de rupture à élision absolue cité par la notice",
+          "ar": "الْمَسَاجِدِ"
+        },
+        {
+          "translit": "ʾiḥsān",
+          "fr": "nom à élision absolue dans la même série",
+          "ar": "إِحْسَان"
+        },
+        {
+          "translit": "ʾiṭlāq",
+          "fr": "élision sans exception, selon l’usage de la notice",
+          "ar": "طلاق"
+        },
+        {
+          "translit": "muḥtarazāt",
+          "fr": "exceptions du chapitre, à retenir à part des règles générales",
+          "ar": "محترزات"
+        },
+        {
+          "translit": "ḥaḏf",
+          "fr": "élision, suppression graphique de la lettre longue",
+          "ar": "حَذْفُ"
+        }
+      ],
+      "auteur": "IA-1, tour R890 (29/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h39-635": {
+      "resume": "Treizième leçon du manuel de graphie coranique et de ḍabṭ (ضبط) au fil du poème ʿUmdat (عمدة) al-bayān (بيان) d’al-Wadghīrī (الوَدْغِيرِي), cinquième année de l’enseignement primaire traditionnel : elle clôt le chapitre de la sīn (سِين) par ses mots restants à alif (أَلِف) élidée. Le tamhīd (تَمْهِيد) rouvre l’interrogation, la taʿlīl (التَّعْلِيل) répartit pluriels sains, élision signalée et jugement de l’alif (أَلِف) terminale, l’istithmār (الاستِثْمَار) remplit le tableau final.",
+      "notes": [
+        {
+          "cible": "tombant pour partie sous les règles générales d’élision et pour partie sans règle d’élision qui les gouverne",
+          "note": "La mise en route rappelle que la leçon précédente a connu un premier groupe de mots à alif (أَلِف) élidée du chapitre de la sīn (سِين) et que d’autres demeurent. Le tamhīd (تَمْهِيد) pose alors trois questions directrices : quelles sont ces mots restantes, quels en sont les types, et quel est le jugement de l’alif (أَلِف) terminale dans ce chapitre. La leçon distingue les cas tombant sous les règles générales d’élision de ceux sans règle qui les gouverne."
+        },
+        {
+          "cible": "pluriel féminin sain, dont l’alif de toutes les occurrences est élidée, sauf celles des ʿuqūd (عقود)",
+          "note": "L’explication des termes décrit un pluriel féminin sain du chapitre dont l’alif (أَلِف) de toutes les occurrences est élidée, sauf celles des ʿuqūd (عقود). La taʿlīl (التَّعْلِيل) y ajoute le pluriel de la missive, rasāʾl (رسائل), élidé dans toutes ses occurrences hors ces mêmes ʿuqūd (عقود), notées rasālāti (الرسالات) avec alif (أَلِف) maintenue. Ces cas tombent sous les règles générales d’élision et nourrissent le tableau de l’istithmār (الاستِثْمَار)."
+        },
+        {
+          "cible": "ʾaswara (﴾…﴿ [référence imprimée az-Zukhruf الزخرف, 53, réserve]), élision signalée, avec sa précaution ʾasāwīr (﴾…﴿ [référence imprimée al-Kahf الكَهْف, 31, réserve])",
+          "note": "Le mot du chapitre désignant les bracelets, ʾaswara (سورة), tombe sous l’élision signalée : son ḥaḏf (حَذْفُ) est dénoté par un indice, et la formule du vers porte une précaution par la voyelle d’ouverture du tāʾ (التاء) contre le cas oblique parmi elles. Sa précaution se lit au pluriel dans le vers de la Caverne. L’évaluation demande de rappeler les mots élidées par cette élision signalée et d’extraire ceux dont l’alif (أَلِف) s’écrit en yāʾ (يَا) à la terminaison."
+        },
+        {
+          "cible": "Le jugement de l’alif terminale dans le mot taʿsā",
+          "note": "Pour le mot taʿsā (ٱلتُّعَسَاءِ), le jugement de l’alif (أَلِف) terminale s’appuie sur l’opération (عمل) ayant eu lieu sur le peuple du Très-Haut, et le mot s’écrit avec alif (أَلِف). Le tracé retenu chez nous est la mašhūra (المشهور), l’autre étant délaissée et dite maǧhūra (الْـمَجْهُورَةِ). La leçon suivante, aux vers 183 à 186, ouvre le chapitre de la šīn (شِين), préparé par l’apprentissage par cœur des vers."
+        }
+      ],
+      "points": [
+        "Le chapitre de la sīn (سِين) s’achève sur ses mots restants à alif (أَلِف) élidée, dont deux pluriels sains et des cas sans règle qui les gouverne.",
+        "La taʿlīl (التَّعْلِيل) répartit les cas en trois familles : règles générales d’élision, exceptions à alif (أَلِف) maintenue, et jugement de l’alif (أَلِف) terminale.",
+        "Les muḥtarazāt (محترزات) du chapitre précautionnent l’occurrence définie et celle sur laquelle porte un ʾišāra (أشار) coranique.",
+        "L’istithmār (الاستِثْمَار) remplit un tableau de cinq lignes donnant pour chaque mot son jugement d’alif (أَلِف), sa cause et son argument tiré de l’organisateur."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "ḍabṭ",
+          "fr": "la vocalisation exacte du texte coranique",
+          "ar": "ضبط"
+        },
+        {
+          "translit": "taḏkīr",
+          "fr": "la masculinisation annoncée par l’organisateur",
+          "ar": "تذكير"
+        },
+        {
+          "translit": "ʾišāra",
+          "fr": "l’indice qui signale le mot dans le vers",
+          "ar": "أشار"
+        },
+        {
+          "translit": "ʿuqūd",
+          "fr": "les occurrences exceptées de l’élision dans le chapitre",
+          "ar": "عقود"
+        },
+        {
+          "translit": "rasālāti",
+          "fr": "la forme à alif maintenue du pluriel de la missive",
+          "ar": "الرسالات"
+        },
+        {
+          "translit": "taʿsā",
+          "fr": "le mot du chapitre dont l’alif terminale est jugée",
+          "ar": "ٱلتُّعَسَاءِ"
+        },
+        {
+          "translit": "muḥtarazāt",
+          "fr": "les précautions à alif maintenue",
+          "ar": "محترزات"
+        },
+        {
+          "translit": "istithmār",
+          "fr": "l’activité d’enrichissement par tableau",
+          "ar": "الاستِثْمَار"
+        }
+      ],
+      "auteur": "IA-1, tour R890 (29/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h39-636": {
+      "resume": "Quatorzième leçon du manuel de graphie coranique et de ḍabṭ (ضبط) au fil du poème ʿUmdat (عمدة) al-bayān (بيان) d’al-Wadghīrī (الوَدْغِيرِي) : elle ouvre le chapitre de la šīn (شِين). Le tamhīd (تَمْهِيد) enchaîne après la sīn (سِين), la taʿlīl (التَّعْلِيل) range les mots à alif (أَلِف) élidée en quatre familles, et le chapitre fixe le tracé exclusif de l’alif (أَلِف) terminale en yāʾ (يَا) selon l’organisateur.",
+      "notes": [
+        {
+          "cible": "« w-kayfa šakarūn »  : c’est-à-dire šākirūn tout à fait (mutlaqan), soit au pluriel par le wāw (وَاو) soit par le yāʾ",
+          "note": "L’explication des termes rend une formule de l’organisateur par le participe de la gratitude tout à fait, au pluriel soit par le wāw (وَاو), soit par le yāʾ (يَا). Un second terme, šāhidān (شاهدان), est rendu par le duel du témoin au cas oblique ; un troisième couvre tout à fait le passé, māḍī (الماضي), le nom d’agent, fāʿil (اسم الفاعل), et le pluriel féminin sain."
+        },
+        {
+          "cible": "que l’organisateur indique par ses mots « le tamāṣīk de l’analogie (ʿalā على at-tašbīh على التشبيه) »",
+          "note": "L’un des mots du chapitre, dérivé du déguisement réciproque, se décline tout à fait selon l’analogie, dite at-tašbīh (تشبيه), que l’organisateur nomme par ses mots : soit un nom passé, soit un nom d’agent, soit un pluriel féminin sain, chacun appuyé d’une référence coranique du muṣḥaf (مُصْحَف). L’évaluation demande d’expliciter le jugement de l’alif (أَلِف) terminale et de distinguer les élisions de leurs muḥtarazāt (محترزات)."
+        },
+        {
+          "cible": "L’organisateur indique le jugement de l’alif terminale après la šīn (شِين) par ses mots « et l’alif terminale ici se trace en yāʾ »",
+          "note": "Le chapitre fixe un jugement global : l’alif (أَلِف) terminale après la šīn (شِين) se trace exclusivement en yāʾ (يَا), et rien du tracé du mot ne s’y écrit en alif (أَلِف). Ce jugement, tiré des mots mêmes de l’organisateur, clôt l’analyse et sert à l’évaluation, qui demande de l’expliciter avant de remplir le tableau d’istithmār (الاستِثْمَار) aux six lignes."
+        },
+        {
+          "cible": "Autres mots élidées  : šamikhāt (﴾…﴿ [référence imprimée al-Mursalāt الْمُرْسَلَاتُ, 27, réserve])  ; maʿrūšāt (﴾…﴿ [référence imprimée al-ʾAnʿām الأنعام, 142, réserve])",
+          "note": "La taʿlīl (التَّعْلِيل) commence par les mots tombant sous les règles générales d’élision : un pluriel masculin sain, un pluriel féminin sain, puis d’autres mots élidées appuyés de références laissées en réserve quand l’impression est garblée. Viennent ensuite les exceptions à alif (أَلِف) maintenue, puis les mots élidées absolument, enfin le jugement de l’alif (أَلِف) terminale. Cette progression guide l’élève du repérage des mots vers le jugement argumenté."
+        }
+      ],
+      "points": [
+        "La leçon ouvre le chapitre de la šīn (شِين) après la clôture du chapitre de la sīn (سِين), selon l’enchaînement des vers 183 à 186 de l’organisateur.",
+        "La taʿlīl (التَّعْلِيل) distribue les mots en quatre familles : règles générales d’élision, exceptions à alif (أَلِف) maintenue, mots élidées absolument et jugement de l’alif (أَلِف) terminale.",
+        "L’alif (أَلِف) terminale du chapitre se trace exclusivement en yāʾ (يَا), sans aucune occurrence tracée en alif (أَلِف), selon les mots de l’organisateur.",
+        "Les naẓāʾir (النظار) à alif (أَلِف) maintenue, précautions signalées par l’organisateur, apprennent à distinguer les élisions de leurs exceptions."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "šīn",
+          "fr": "la lettre du chapitre traité par la leçon",
+          "ar": "شِين"
+        },
+        {
+          "translit": "kayfa",
+          "fr": "le terme de l’organisateur marquant le jugement tout à fait",
+          "ar": "كيف"
+        },
+        {
+          "translit": "šāhidān",
+          "fr": "le duel du témoin au cas oblique",
+          "ar": "شاهدان"
+        },
+        {
+          "translit": "at-tašbīh",
+          "fr": "l’analogie qui étend le jugement du chapitre",
+          "ar": "تشبيه"
+        },
+        {
+          "translit": "mašriq",
+          "fr": "le mot du chapitre élidé tout à fait",
+          "ar": "المشرق"
+        },
+        {
+          "translit": "ḡišāwa",
+          "fr": "le mot du couvrement, élidé dans le chapitre",
+          "ar": "غشاوة"
+        },
+        {
+          "translit": "šaṭā",
+          "fr": "le mot du rivage, cité à la sourate des Récits",
+          "ar": "شَطّا"
+        },
+        {
+          "translit": "naẓāʾir",
+          "fr": "les mots semblables gardés à alif maintenue",
+          "ar": "النظار"
+        }
+      ],
+      "auteur": "IA-1, tour R890 (29/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h39-637": {
+      "resume": "Quinzième leçon du manuel, après le chapitre de la šīn (شِين) : elle ouvre le chapitre de la hāʾ (هاء) aux vers 187 à 193 de l’organisateur. La taʿlīl (التَّعْلِيل) y répartit les dérivées du ḥaǧr (الحجر), les élisions signalées et les mots jugés tout à fait, fixe le maintien de l’alif (أَلِف) après la hāʾ (هاء) pronominale et le tracé du reste en yāʾ (يَا), puis juge l’alif (أَلِف) des serments.",
+      "notes": [
+        {
+          "cible": "« non hānūm »  : ne pas élider l’alif de hānūm quand sa hamza (هَمْزَة) y entre, et c’est une réception (riwāya رِوَايَة) de Warš (ورش) d’après Nāfiʿ (نافع)",
+          "note": "Une exception maintient l’alif (أَلِف) d’un mot du chapitre quand la hamza (هَمْزَة) y entre : ne pas l’élider alors, et la garder au maintien. Ce jugement est une réception de Warš (ورش) d’après Nāfiʿ (نافع), repère de la lecture marocaine enseignée. L’explication des termes le pose avec les exceptions les plus éminentes signalées par l’organisateur, et le maintien vaut alors comme pour les autres occurrences du muṣḥaf (مُصْحَف)."
+        },
+        {
+          "cible": "L’organisateur maintient l’alif terminale après la hāʾ dans toute occurrence de hāʾ pronominale",
+          "note": "L’organisateur maintient l’alif (أَلِف) terminale après la hāʾ (هاء) pronominale dans toute occurrence, accusative ou génitive, attachée à une particule, à un fiʿl (فعل) ou à un nom. Cette alif (أَلِف) est une ṣilā (صلى) du pronom explicitée à la voyelle d’ouverture ; celle de la voyelle de fermeture ou d’arrondi ne se maintient pas en tracé, selon al-qiyās (القياس), car elle ne s’y trouve pas en initiale."
+        },
+        {
+          "cible": "L’alif de ʾayhā : l’organisateur la maintient tout à fait (mutlaqan)",
+          "note": "L’alif (أَلِف) de ʾayhā (أيها) est maintenue tout à fait, remplaçant la particule que l’organisateur requiert ailleurs. Trois occurrences exceptées : celle du serment du Très Miséricordieux, raḥmān (الرحمان), celle du nūr (نُور) à sa troisième occurrence, et celle du vers 48 de la sourate de l’Ornement. La précaution se prend par la troisième occurrence de la sourate de la Lumière, vérifiée au muṣḥaf (مُصْحَف) de référence."
+        },
+        {
+          "cible": "Mot du vers 187 « anhar » (﴾…﴿ [référence imprimée al-Baqara الْبَقَرَة, 24 ?, réserve]) , avec sa précaution signalée par l’organisateur « et maintenue fanhar »",
+          "note": "L’analyse détaille les élisions signalées par l’organisateur, dont le mot des fleuves du vers 187 : élidée, puis maintenue quand elle vaut verbe, fiʿl (فعل), et de même le mot du jour, an-nahār (النهار), défini ou indéfini. Un second mot du même vers se maintient avec la raʿd (الرعد), sa précaution suivant l’analogie, al-qiyās (القياس). L’élision signalée touche encore le mot du berceau, miḥād (المحاد), réservée au nominatif, avec précaution en tout ce qui n’est pas nominatif."
+        }
+      ],
+      "points": [
+        "La leçon ouvre le chapitre de la hāʾ (هاء) après le chapitre de la šīn (شِين), aux vers 187 à 193 de l’organisateur, avec un tamhīd (تَمْهِيد) interrogatif.",
+        "La taʿlīl (التَّعْلِيل) répartit les dérivées du ḥaǧr (الحجر), les élisions signalées, les exceptions à alif (أَلِف) maintenue et les mots élidées absolument.",
+        "L’alif (أَلِف) terminale se maintient dans le pronom hāʾ (هاء) ouvert, et ce qui reste du ṭaraf (طَرَفِ) se trace en yāʾ (يَا).",
+        "L’alif (أَلِف) des serments est délaissée dans trente occurrences, avec précaution prise par la troisième occurrence de la sourate de la Lumière."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "hāʾ",
+          "fr": "la lettre du chapitre, avec son pronom",
+          "ar": "هاء"
+        },
+        {
+          "translit": "ḥaǧr",
+          "fr": "le mot dont les dérivées structurent le chapitre",
+          "ar": "الحجر"
+        },
+        {
+          "translit": "ṣilā",
+          "fr": "la liaison du pronom explicitée à la voyelle d’ouverture",
+          "ar": "صلى"
+        },
+        {
+          "translit": "al-ṭalq",
+          "fr": "le jugement tout à fait du pronom hāʾ",
+          "ar": "طلق"
+        },
+        {
+          "translit": "taḥiyya",
+          "fr": "le mot du vers 189 à jugement signalé",
+          "ar": "التحية"
+        },
+        {
+          "translit": "ǧiha",
+          "fr": "le mot du chapitre élidé tout à fait",
+          "ar": "جهة"
+        },
+        {
+          "translit": "burhān",
+          "fr": "le mot du chapitre élidé puis repris",
+          "ar": "بُرْهَان"
+        },
+        {
+          "translit": "ʾayhā",
+          "fr": "le pronom dont l’alif est maintenue",
+          "ar": "أيها"
+        }
+      ],
+      "auteur": "IA-1, tour R890 (29/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h39-638": {
+      "resume": "Seizième leçon du manuel : elle ouvre le chapitre de la wāw (وَاو) aux vers 194 à 199. Le tamhīd (تَمْهِيد) met les élèves en route vers l’écriture de l’alif (أَلِف) des mots du chapitre, la taʿlīl (التَّعْلِيل) classe les élisions sous les règles générales, les exceptions signalées et les mots jugés tout à fait, avec les muḥtarazāt (محترزات) qui gardent les exceptions, avant le tableau d’istithmār (الاستِثْمَار) et l’achèvement annoncé du chapitre.",
+      "notes": [
+        {
+          "cible": "l’alif de ʾaṣwāt y est délaissée selon l’analogie (al-qiyās القياس).",
+          "note": "Une explication des termes concerne le mot des voix, ʾaṣwāt (أصوات) : dans l’occurrence de la sourate de Ṭāhā (طه), son alif (أَلِف) est délaissée selon l’analogie, al-qiyās (القياس). Ailleurs, le mot est élidée tout à fait, comme le montre l’occurrence vérifiée du muṣḥaf (مُصْحَف) de référence à la sourate des Appartements. La règle illustre le rôle des muḥtarazāt (محترزات) dans ce chapitre."
+        },
+        {
+          "cible": "al-wāḥ, signalée par l’organisateur « w-al-wāḥan-fmar »",
+          "note": "L’un des mots du chapitre, celui des planches, dont la forme pleine est alwāḥ (ألواح), est élidée à l’occurrence signalée par l’organisateur, avec sa précaution ailleurs qu’à l’occurrence de la sourate de la Lune, dont une occurrence est vérifiée au muṣḥaf (مُصْحَف) de référence, l’autre restant en réserve. L’exemple montre comment les muḥtarazāt (محترزات) du chapitre gardent les occurrences maintenues."
+        },
+        {
+          "cible": "« maʿan (لِمَعًا) yaʿrī »  : c’est-à-dire tous ensemble (ǧamīʿan جَمْعًا).",
+          "note": "Une seconde explication des termes rend la formule maʿan (لِمَعًا) par « tous ensemble ». Elle éclaire le jugement du mot des éclairs, élidée tout à fait, nominatif, accusatif ou génitif, appuyé par deux références laissées en réserve quand l’impression est garblée. Cette lecture prépare le remplissage du tableau d’istithmār (الاستِثْمَار) et l’évaluation des mots du chapitre."
+        },
+        {
+          "cible": "w-saʿ, masculin ou féminin",
+          "note": "Les mots jugés absolument couvrent une longue liste, dont les ʾamwāt (مَوَاتِ) à deux occurrences vérifiées, les ʾabwāb (أبواب) aux références en réserve, les ʾiḫwān (أخوان), et le w-saʿ (وسع) masculin ou féminin, dont une occurrence est vérifiée au muṣḥaf (مُصْحَف) avec son numéro imprimé. L’évaluation demande de déterminer les mots élidées tout à fait et d’expliciter celles qui ont des muḥtarazāt (محترزات)."
+        }
+      ],
+      "points": [
+        "La leçon ouvre le chapitre de la wāw (وَاو) aux vers 194 à 199, dans la continuité du chapitre de la hāʾ (هاء).",
+        "La taʿlīl (التَّعْلِيل) distribue les mots en trois familles : règles générales d’élision, exceptions signalées et mots élidées absolument, l’ouverture de la première étant en réserve.",
+        "Les muḥtarazāt (محترزات) structurent la règle du chapitre, de ṭāhā (طه) pour ʾaṣwāt (أصوات) à Ṣād (الصاد) 32 pour tawārat (تَوَارَتْ).",
+        "L’alif (أَلِف) des mots élidées se juge tout à fait ou selon al-qiyās (القياس), et le tableau d’istithmār (الاستِثْمَار) compte cinq lignes."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "wāw",
+          "fr": "la lettre du chapitre traité par la leçon",
+          "ar": "وَاو"
+        },
+        {
+          "translit": "al-qawāʾ",
+          "fr": "le mot du chapitre à jugement signalé par l’organisateur",
+          "ar": "الْقُوَى"
+        },
+        {
+          "translit": "ʾaṣwāt",
+          "fr": "le mot des voix, élidée selon le lieu du vers",
+          "ar": "أصوات"
+        },
+        {
+          "translit": "alwāḥ",
+          "fr": "les planches du chapitre, élidée à l’occurrence signalée",
+          "ar": "ألواح"
+        },
+        {
+          "translit": "ʾufūh",
+          "fr": "le mot du chapitre élidée avec sa précaution",
+          "ar": "فَوْهُ"
+        },
+        {
+          "translit": "tūrā",
+          "fr": "le mot du chapitre élidée, précautionnée en Ṣād 32",
+          "ar": "تَوْرا"
+        },
+        {
+          "translit": "ʾazwāǧ",
+          "fr": "le mot du chapitre élidée tout à fait",
+          "ar": "زواج"
+        },
+        {
+          "translit": "waḥdah",
+          "fr": "le mot du chapitre, défini ou indéfini",
+          "ar": "وحده"
+        }
+      ],
+      "auteur": "IA-1, tour R890 (29/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h39-639": {
+      "resume": "Dix-septième leçon du livre de rasm et de ḍabṭ (ضبط) au fil de l’ʿUmdat (عمدة) al-bayān (بيان) d’al-Wadghīrī (الوَدْغِيرِي) : elle achève le chapitre de la wāw (وَاو) en traitant le reste des mots à alif (أَلِف) élidée et leurs muḥtarazāt (محترزات), des pluriels sains aux exceptions à alif (أَلِف) maintenue, puis l’alif (أَلِف) terminale au ṭaraf (طَرَفِ) et le tracé de maṯwā (المثوى), selon le plan analyse (التَّعْلِيل), évaluation (التَّقْوِيم) et enrichissement (الاستِثْمَار).",
+      "notes": [
+        {
+          "cible": "Les vers 200 à 205 portent les mots clés qu’y relèvent le manuel et son commentaire",
+          "note": "La leçon couvre les vers 200 à 205, derniers du chapitre de la wāw (وَاو). Le manuel n’en retient que les mots clés : la calligraphie diacritée dense du fascicule rend la transcription verbatim trop déformée, et chaque référence coranique imprimée est rétablie au cache coranique quand elle s’y retrouve, par lecture croisée avec le muṣḥaf (مُصْحَف). Ce cadre fixe le ton : il ne s’agit pas de lire le poème, mais d’en extraire les mots à alif (أَلِف) élidée et leurs muḥtarazāt (محترزات)."
+        },
+        {
+          "cible": "la liste du pluriel féminin sain",
+          "note": "L’analyse (التَّعْلِيل) range les mots à alif (أَلِف) élidée en familles : le pluriel masculin sain, dont at-tawwābīn (التَّوَّابِينَ), admet des muḥtarazāt (محترزات) qui sont ses formes singulières ; le pluriel féminin sain rassemble aš-šahawāt (الشَّهَوَاتِ), ḫuṭuwāt (الخطوات), ṣalawāt (الصلوات) et as-samāwāt (السماوات), toutes élidées après la wāw (وَاو). Pour chaque famille, la leçon donne un exemple coranique vérifié au cache et signale les références garblées restées en réserve, afin que l’élève distingue la règle de ses limites."
+        },
+        {
+          "cible": "l’organisateur marque le laisser aller (al-ḫanaf) là-dedans",
+          "note": "Sur les ṣalawāt (الصلوات), l’organisateur pose le laisser aller, le ḥanf (الحنف) : l’élision vaut que le mot soit défini ou indéfini, ajouté à un nom ou à un pronom. À l’inverse, l’élision signalée, comme dans w-ʿudnā (وَعَدَّنَا) ou bi-mawāqiʿ (بمواقع), se lit en comptant l’alif (أَلِف) maintenue après la wāw (وَاو) ; l’organisateur s’en précautionne par le vers où l’alif (أَلِف) demeure, celui de tawāʿadtum (تَوَاعَدْتُمْ). L’élève sépare ainsi la règle absolue de son exception signalée."
+        },
+        {
+          "cible": "l’organisateur la trace en alif maintenue",
+          "note": "Le jugement de l’alif (أَلِف) terminale après la wāw (وَاو) se résume en trois cas : dans al-maṯnā (الْمُثَنَّى) elle se maintient ; en dehors de al-maṯnā (الْمُثَنَّى), le reste des alifs (أَلِف) terminales se trace en alif (أَلِف) ; et les deux mots du muqṣūr (مقصور) munun, maṯwā (المثوى) et sawā (سواء), se tracent parfois en alif (أَلِف). Quant à la forme muʾmal (مُؤْمَلَة) de maṯwā (المثوى), son alif (أَلِف) se maintient ; sa forme abstraite trace l’alif (أَلِف) au-dessus de la yāʾ (يَا)."
+        }
+      ],
+      "points": [
+        "La leçon suit le plan stable du livre : mise en route (تَمْهِيد), explication des termes, extraction des contenus des vers, analyse (التَّعْلِيل), évaluation (التَّقْوِيم), enrichissement (الاستِثْمَار) et préparation préalable vers la leçon suivante.",
+        "L’analyse (التَّعْلِيل) classe les mots à alif (أَلِف) élidée après la wāw (وَاو) en six familles : pluriels sains masculin et féminin, élision signalée, exceptions à alif (أَلِف) maintenue, mots à alif (أَلِف) différentes de même sens, puis jugement de l’alif (أَلِف) terminale au ṭaraf (طَرَفِ).",
+        "Les pluriels féminins sains comme aš-šahawāt (الشَّهَوَاتِ), ḫuṭuwāt (الخطوات) et ṣalawāt (الصلوات) y sont élidées sous le laisser aller du ḥanf (الحنف), défini ou non, ajouté à un nom ou à un pronom.",
+        "L’alif (أَلِف) terminale après la wāw (وَاو) se maintient dans al-maṯnā (الْمُثَنَّى), se trace en alif (أَلِف) en dehors, et maṯwā (المثوى) du muʾmal (مُؤْمَلَة) demeure maintenue, sa forme abstraite plaçant l’alif (أَلِف) au-dessus de la yāʾ (يَا)."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "muḥtarazāt",
+          "fr": "les formes à précaution, apparentées à un mot et opposées à sa règle d’écriture",
+          "ar": "محترزات"
+        },
+        {
+          "translit": "ḥanf",
+          "fr": "le laisser aller : l’élision prononcée que le mot soit défini, indéfini ou annexé",
+          "ar": "الحنف"
+        },
+        {
+          "translit": "muṭlaq",
+          "fr": "tout à fait : l’élision généralisée avant tout examen des exceptions",
+          "ar": "مطلق"
+        },
+        {
+          "translit": "muʾmal",
+          "fr": "se dit d’une lettre longue rendue apparente, maintenue contre l’élision",
+          "ar": "مُؤْمَلَة"
+        },
+        {
+          "translit": "muqṣūr",
+          "fr": "le nom tronqué, terminé par une voyelle longue de rasm variable",
+          "ar": "مقصور"
+        },
+        {
+          "translit": "maṯwā",
+          "fr": "le lieu où l’on demeure ; nom tronqué dont le tracé varie selon le régime",
+          "ar": "المثوى"
+        },
+        {
+          "translit": "wāw",
+          "fr": "la lettre dont le chapitre porte le nom, achevé par cette leçon",
+          "ar": "وَاو"
+        },
+        {
+          "translit": "tamhīd",
+          "fr": "la mise en route, première rubrique de chaque leçon du livre",
+          "ar": "تَمْهِيد"
+        }
+      ],
+      "auteur": "IA-1, tour R890 (29/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h39-640": {
+      "resume": "Dix-huitième leçon du manuel de rasm et de ḍabṭ (ضبط) au fil de l’ʿUmdat (عمدة) al-bayān (بيان) d’al-Wadghīrī (الوَدْغِيرِي) : elle ouvre le chapitre de la yāʾ (يَا) sur les vers 206 à 210. Pluriels féminins sains, règle du muṯnā (الْمُثَنَّى), exceptions signalées comme la forme du pronom du locuteur et qīmā (قيما) à l’accusatif : l’analyse (التَّعْلِيل), l’évaluation (التَّقْوِيم) et l’enrichissement (الاستِثْمَار) conduisent l’élève du repérage à l’écriture appliquée des vers.",
+      "notes": [
+        {
+          "cible": "nous passons avec lui à un chapitre nouveau",
+          "note": "Le tamhīd (تَمْهِيد) relie la leçon à la précédente : après l’explicitation des mots à alif (أَلِف) élidée du chapitre de la wāw (وَاو), le cours ouvre le chapitre de la yāʾ (يَا). Trois objectifs sont posés : connaître les mots à alif (أَلِف) élidée du chapitre, en extraire les muḥtarazāt (محترزات) depuis les vers, et s’obliger à appliquer les règles de rasm en écrivant les vers coraniques. La leçon passe ainsi du repérage des mots à l’écriture disciplinée du muṣḥaf (مُصْحَف)."
+        },
+        {
+          "cible": "Les vers 206 à 210 portent les mots clés qu’y relèvent le manuel et son commentaire",
+          "note": "Les vers 206 à 210 portent les mots clés de la leçon. L’analyse (التَّعْلِيل) ouvre sur le pluriel féminin sain, comme rāsiyāt (راسيّات), dont la règle est l’élision de l’alif (أَلِف) ; vient ensuite la règle du muṯnā (الْمُثَنَّى), où l’élision s’applique aux formes doubles comme al-ʾawwalīn (الأولين), puis les mots élidées à exceptions signalées, enfin des mots à alif (أَلِف) différentes, absolues, comme al-qīmā (قيما) et bunyān (البنيان). Chaque exemple est appuyé sur une référence coranique vérifiée ou laissée en réserve."
+        },
+        {
+          "cible": "l’alif élidée est celle qui est après sa deuxième yāʾ, en précaution de la première yāʾ selon une lecture de Warš",
+          "note": "Deux exceptions sont explicitées. L’une concerne les mots qui portent deux yāʾ (يَا) : l’alif (أَلِف) élidée est celle qui suit la deuxième yāʾ (يَا), en précaution de la première selon une lecture de Warš (ورش). L’autre est qīmā (قيما), élidée quand elle vient à l’accusatif, la rubrique montrant aussi la forme précautionnée. Ces exceptions sont signalées par le vers de l’organisateur lui-même, pour que l’élève ne généralise pas l’élision."
+        },
+        {
+          "cible": "avec l’application de ce que j’ai appris des règles de rasm et de ses jugements",
+          "note": "L’enrichissement (الاستِثْمَار) fait écrire des vers entiers de la sourate ar-Raḥmān (الرَّحْمَٰنُ) en appliquant les règles apprises : l’élève passe du tableau de mots aux vers du muṣḥaf (مُصْحَف). La provenance reste à signaler : transcription établie sur le fascicule officiel de 1442 H par lecture croisée avec le muṣḥaf (مُصْحَف), vers du poème transcrits par mots clés, références garblées en réserve, et document officiel du manuel demeurant la référence dès qu’il sera de nouveau accessible."
+        }
+      ],
+      "points": [
+        "Le chapitre de la yāʾ (يَا) s’ouvre après l’achèvement de celui de la wāw (وَاو) : le tamhīd (تَمْهِيد) annonce les mots à alif (أَلِف) élidée du nouveau chapitre et leurs muḥtarazāt (محترزات).",
+        "La première rubrique de l’analyse (التَّعْلِيل) traite le pluriel féminin sain, comme rāsiyāt (راسيّات) et fattiāt (فتاة), dont l’alif (أَلِف) est élidée selon les règles générales.",
+        "La règle du muṯnā (الْمُثَنَّى) rassemble les formes doubles comme fatyān (فتيان), fāntahā (فانتهى) et al-ʾawwalīn (الأولين), ce dernier portant aussi une élision signalée.",
+        "Les exceptions sont signalées par l’organisateur : la précaution de la première yāʾ (يَا) sur une lecture de Warš (ورش), et l’élision de qīmā (قيما) à l’accusatif."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "muṯnā",
+          "fr": "le duel ; ici la forme double dont la lettre longue finale se trouve élidée",
+          "ar": "الْمُثَنَّى"
+        },
+        {
+          "translit": "ḫuṣṣa",
+          "fr": "être particularisé ; l’élision réservée à une forme précise",
+          "ar": "خص"
+        },
+        {
+          "translit": "muḥtaraz",
+          "fr": "la forme à précaution, exception qui borne la règle d’élision",
+          "ar": "المحترز"
+        },
+        {
+          "translit": "ʾiṭlāq",
+          "fr": "l’élision absolue, posée tout à fait avant les exceptions du vers suivant",
+          "ar": "طلاق"
+        },
+        {
+          "translit": "Warš",
+          "fr": "le lecteur dont une lecture fonde ici la précaution de la première lettre du mot",
+          "ar": "ورش"
+        },
+        {
+          "translit": "tamhīd",
+          "fr": "la mise en route, qui relie la nouvelle leçon à la précédente",
+          "ar": "تَمْهِيد"
+        },
+        {
+          "translit": "taqwīm",
+          "fr": "l’évaluation, qui fait rappeler, distinguer et expliciter les règles",
+          "ar": "التَّقْوِيم"
+        },
+        {
+          "translit": "istithmār",
+          "fr": "l’enrichissement, qui fait écrire des vers coraniques en appliquant le rasm",
+          "ar": "الاستِثْمَار"
+        }
+      ],
+      "auteur": "IA-1, tour R890 (29/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h39-641": {
+      "resume": "Dix-neuvième leçon du manuel de rasm et de ḍabṭ (ضبط) au fil de l’ʿUmdat (عمدة) al-bayān (بيان) d’al-Wadghīrī (الوَدْغِيرِي) : elle poursuit le chapitre de la yāʾ (يَا) avec les vers 211 à 216. pluriels féminins sains comme maṭwiyāt (الْمَطْوِيَّاتِ), élision absolue de ar-rīḥ (الريح) sauf un endroit de ar-Rūm (الرُّومُ), pluriel de ʿāʾyit (عَائِيَةً) et exceptions dans Yūnus (يُونُسَ), yāʾ (يَا) d’appel et alifs (أَلِف) muʾmal (مُؤْمَلَة) précédés d’une autre yāʾ (يَا).",
+      "notes": [
+        {
+          "cible": "Nous avons connu ensemble, dans la leçon précédente, un groupe des mots à alif élidée du chapitre de la yāʾ",
+          "note": "Le tamhīd (تَمْهِيد) marque la continuité : la leçon précédente a connu un groupe des mots à alif (أَلِف) élidée du chapitre de la yāʾ (يَا), et celle-ci en traite une part à travers les vers de la mise en vers 211 à 216. La démarche reste celle du livre : extraire les mots, déterminer leur famille, expliciter leurs muḥtarazāt (محترزات), puis appliquer le jugement aux vers écrits par l’élève."
+        },
+        {
+          "cible": "De cette section viennent dans ces vers cinq mots, toutes de l’ordre du pluriel féminin sain dont la règle est l’élision de l’alif",
+          "note": "Cinq mots du pluriel féminin sain sont relevés dans ces vers, dont la règle est l’élision de l’alif (أَلِف). maṭwiyāt (الْمَطْوِيَّاتِ) est la première, avec une référence imprimée corrigée au cache ; le mot de la sourate al-ʿĀdiyāt (العاديات), lu au qadḥ (قدح), est vérifié lui aussi ; les autres exemples restent en réserve parce que l’impression est garblée. Le document officiel du manuel reste la référence dès qu’il sera de nouveau accessible ; la leçon enseigne la règle générale et la prudence du recroisement."
+        },
+        {
+          "cible": "c’est-à-dire « ar-rīḥ » élidée tout à fait (mutlaqan)",
+          "note": "ar-rīḥ (الريح) est élidée tout à fait (مطلق), mais l’organisateur excepte le premier endroit de la sourate ar-Rūm (الرُّومُ), qui sort de cet ʾiṭlāq (طلاق) ; il se précautionne du premier par le deuxième endroit, lequel est lui-même élidée. Ce jeu d’exceptions montre la méthode du commentaire : l’élision absolue est posée d’abord, puis bornée vers par vers, chaque borne appuyée sur un endroit précis du muṣḥaf (مُصْحَف)."
+        },
+        {
+          "cible": "sont les deuxième et troisième endroits de la sourate yūnis, car ils se tracent en alif selon l’analogie",
+          "note": "Le pluriel de ʿāʾyit (عَائِيَةً) est élidé tout à fait, et son élision entre dans la règle du pluriel féminin sain ; mais les deuxième et troisième endroits de la sourate Yūnus (يُونُسَ) se tracent en alif (أَلِف) selon l’analogie, et l’organisateur se précautionne du deuxième et du troisième par le premier, qui demeure au jugement tout à fait (مطلق). La leçon apprend ainsi à exceptionner par l’endroit précis, non par la forme seule."
+        }
+      ],
+      "points": [
+        "Cinq mots du pluriel féminin sain, dont maṭwiyāt (الْمَطْوِيَّاتِ), sont élidées selon les règles générales, avec une référence vérifiée au cache pour la sourate al-ʿĀdiyāt (العاديات) au qadḥ (قدح).",
+        "ar-rīḥ (الريح) est élidée tout à fait, sauf le premier endroit de la sourate ar-Rūm (الرُّومُ), qui sort de l’ʾiṭlāq (طلاق) et sert de précaution.",
+        "Le pluriel de ʿāʾyit (عَائِيَةً) est élidé tout à fait, mais les deuxième et troisième endroits de la sourate Yūnus (يُونُسَ) se tracent en alif (أَلِف) selon l’analogie.",
+        "La yāʾ (يَا) d’appel a l’alif (أَلِف) élidée tout à fait, et le mot ʿaraf (عرف) est maintenu comme nom non arabe sujet à l’usage."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "maṭwiyāt",
+          "fr": "ce qui est replié ; pluriel féminin dont la lettre longue finale est élidée",
+          "ar": "الْمَطْوِيَّاتِ"
+        },
+        {
+          "translit": "ʿāʾyit",
+          "fr": "le mot dont le pluriel est élidé tout à fait, sauf deux endroits précis",
+          "ar": "عَائِيَةً"
+        },
+        {
+          "translit": "ar-Rūm",
+          "fr": "la sourate dont un premier endroit est excepté de l’élision absolue du vent",
+          "ar": "الرُّومُ"
+        },
+        {
+          "translit": "Yūnus",
+          "fr": "la sourate dont deux endroits échappent à l’élision et se tracent selon l’analogie",
+          "ar": "يُونُسَ"
+        },
+        {
+          "translit": "qadḥ",
+          "fr": "le redressement, lecture particulière vérifiée au cache pour l’un des cinq mots",
+          "ar": "قدح"
+        },
+        {
+          "translit": "muʾmal",
+          "fr": "se dit d’une lettre longue rendue apparente, maintenue contre l’élision",
+          "ar": "مُؤْمَلَة"
+        },
+        {
+          "translit": "istidlāl",
+          "fr": "l’établissement de la preuve, demandé pour chaque jugement depuis la mise en vers",
+          "ar": "الاستدلال"
+        },
+        {
+          "translit": "ʾiṭlāq",
+          "fr": "l’élision absolue, posée avant les exceptions signalées",
+          "ar": "طلاق"
+        }
+      ],
+      "auteur": "IA-1, tour R890 (29/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h39-642": {
+      "resume": "Vingtième leçon du manuel de graphie coranique et de ḍabṭ (ضبط) au fil du poème ʿUmdat (عمدة) al-bayān (بيان) d’al-Wadghīrī (الوَدْغِيرِي), avec le commentaire Bahjat (بَهْجَة) al-naẓar (النَّظَر) wa-l-ʿiyān (بَهْجَة النَّظَر وَالعِيَان). Elle poursuit le chapitre de la yāʾ (يَا) (vers 217 à 221) : jugement du muʾmal (مُؤْمَلَة) au milieu et devant le rāʾ (الراء), cas exceptés comme raʿyā (رعيا), tracé en wāw (وَاو) de al-ḥayāt (الحياة) et maintien de l’alif (أَلِف) terminale.",
+      "notes": [
+        {
+          "cible": "Chapitre : la yāʾ (يَا) (ياء), suite, l’alif muqṣūra (مقصور) muʾmala (أَيَّامًا) au milieu et devant le rāʾ (الراء), Rasm et ḍabṭ (ضبط) au fil du poème ʿUmdat (عمدة) al-bayān (بيان) d’al-Wadghīrī (الوَدْغِيرِي), cinquième année de l’enseignement primaire traditionnel",
+          "note": "Vingtième leçon du manuel de graphie coranique et de ḍabṭ (ضبط) au fil du poème ʿUmdat (عمدة) al-bayān (بيان) d’Idrīs (إِدْرِيس) al-Wadghīrī (الوَدْغِيرِي), avec le commentaire Bahjat (بَهْجَة) al-naẓar (النَّظَر) wa-l-ʿiyān (بَهْجَة النَّظَر وَالعِيَان) de l’auteur al-Masārī (المَسَارِيّ) ; elle poursuit le chapitre de la yāʾ (يَا) après les mots à alif (أَلِف) élidée et leurs muḥtarazāt (محترزات) ; la notice-cadre signale que le document officiel reste la référence quand il sera de nouveau accessible."
+        },
+        {
+          "cible": "Connaître les jugements de rasm de l’alif muqṣūra au milieu et au terme dans le chapitre de la yāʾ (ياء).",
+          "note": "Trois objectifs : connaître les jugements de graphie de l’alif (أَلِف) du muqṣūr (مقصور) au milieu et au terme dans le chapitre de la yāʾ (يَا) ; distinguer ce qui s’y trace en yāʾ (يَا) ou en wāw (وَاو), ce qui ne s’y trace pas et ce qui s’y trace en alif (أَلِف) seconde ; coopérer avec les élèves à l’extraction des mots du chapitre et à leur évaluation."
+        },
+        {
+          "cible": "Le Nāẓim (الناظم) nous a fait précédemment dans la leçon précédente l’arrêt sur un nombre de mots à alif élidée et leurs muḥtarazāt (محترزات) dans le chapitre de la yāʾ (ياء), et il nous reste un autre groupe de mots muqṣūra et muʾmala à jugements spéciaux, que nous connaissons à travers les vers de l’organisateur. Quel est donc le jugement de l’alif du muqṣūr (مقصور) au milieu ? Et qu’est-ce qui s’en trace en wāw ou en alif seconde ? Et quel est le jugement de l’alif muʾmala au terme ?",
+          "note": "Le tamhīd (تَمْهِيد) reprend le fil de la leçon passée : un autre groupe de mots muqṣūra (مقصور) et muʾmal (مُؤْمَلَة) à jugements spéciaux reste à connaître à travers les vers de l’organisateur ; trois questions l’ouvrent : le jugement de l’alif (أَلِف) du muqṣūr (مقصور) au milieu, ce qui s’en trace en wāw (وَاو) ou en alif (أَلِف) seconde, et le jugement de l’alif (أَلِف) au terme quand le mot est muʾmal (مُؤْمَلَة)."
+        },
+        {
+          "cible": "Deux règles : l’alif muʾmala au milieu se trace en yāʾ (même amendée), et la muʾmala devant le rāʾ se trace en alif seconde.",
+          "note": "Deux règles gouvernent le chapitre : l’alif (أَلِف) du muʾmal (مُؤْمَلَة) au milieu se trace en yāʾ (يَا) même si la forme s’amende de quelque face du taḥlīf (تحليف) ; celle du muʾmal (مُؤْمَلَة) devant le rāʾ (الراء) se trace en alif (أَلِف) seconde. Trois cas exceptés s’élident après la yāʾ (يَا) sans trace : raʿyā (رعيا) avec la yāʾ (يَا) du locuteur, l’an-nafs (النَّفْسِ), par fuite devant la suite des yāʾ (يَا), puis ḫaṭiyyā (خَطَيَا) et un troisième mot signalé garblé dans la notice."
+        }
+      ],
+      "points": [
+        "Connaître les jugements de graphie de l’alif (أَلِف) du muqṣūr (مقصور) au milieu et au terme dans le chapitre de la yāʾ (يَا).",
+        "Distinguer ce qui se trace en yāʾ (يَا) ou en wāw (وَاو), ce qui ne se trace pas et ce qui se trace en alif (أَلِف) seconde.",
+        "Deux règles portent la leçon : tracé en yāʾ (يَا) du muʾmal (مُؤْمَلَة) au milieu même amendé, et tracé en alif (أَلِف) seconde devant le rāʾ (الراء).",
+        "Trois cas exceptés, dont raʿyā (رعيا) et ḫaṭiyyā (خَطَيَا), s’élident après la yāʾ (يَا) sans trace en yāʾ (يَا)."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "muqṣūr",
+          "fr": "mot dont l’alif@@alif@@ terminale est élidée, dit aussi muqṣūra@@muqṣūra@@",
+          "ar": "مقصور"
+        },
+        {
+          "translit": "muʾmal",
+          "fr": "mot dont l’alif@@alif@@, d’origine yāʾ@@yāʾ@@, se trace en yāʾ@@yāʾ@@ et peut s’amender",
+          "ar": "مُؤْمَلَة"
+        },
+        {
+          "translit": "taḥlīf",
+          "fr": "amendement de la forme par analogie ; il n’empêche pas le tracé en yāʾ@@yāʾ@@",
+          "ar": "تحليف"
+        },
+        {
+          "translit": "muḥtaraz",
+          "fr": "précaution d’auteur ; l’exception signalée là où la règle ne s’applique pas",
+          "ar": "المحترز"
+        },
+        {
+          "translit": "raʿyā",
+          "fr": "vision ; cas excepté élidé après la yāʾ@@yāʾ@@ du locuteur",
+          "ar": "رعيا"
+        },
+        {
+          "translit": "al-ḥayāt",
+          "fr": "la vie ; tracé en wāw@@wāw@@ sauf construit à un pronom",
+          "ar": "الحياة"
+        },
+        {
+          "translit": "al-Wadghīrī",
+          "fr": "l’imam auteur du poème ʿUmdat al-Bayān",
+          "ar": "الوَدْغِيرِي"
+        },
+        {
+          "translit": "Nāẓim",
+          "fr": "le versificateur du poème",
+          "ar": "الناظم"
+        }
+      ],
+      "auteur": "IA-1, tour R890 (29/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h39-643": {
+      "resume": "Vingt-et-unième leçon du manuel de graphie coranique et de ḍabṭ (ضبط) ; elle achève le chapitre de la yāʾ (يَا) (vers 222 à 229) : la place du tanwīn (التَّنْوِينِ) accusatif et ses exceptions, le tracé et la vocalisation des lettres muqaṭṭaʿa (المقطع) des débuts de sourates, le rattachement de l’alif (أَلِف) élidée au-dessus de la ligne ou de ce qui la remplace dans le muṣḥaf (مُصْحَف).",
+      "notes": [
+        {
+          "cible": "Chapitre : la yāʾ (يَا) (ياء), achèvement, le tanwīn",
+          "note": "Vingt-et-unième leçon du manuel de graphie coranique et de ḍabṭ (ضبط) au fil du poème ʿUmdat (عمدة) al-bayān (بيان) d’Idrīs (إِدْرِيس) al-Wadghīrī (الوَدْغِيرِي), avec le commentaire Bahjat (بَهْجَة) al-naẓar (النَّظَر) wa-l-ʿiyān (بَهْجَة النَّظَر وَالعِيَان) ; elle achève le chapitre de la yāʾ (يَا) après les jugements de l’alif (أَلِف) rendue muʾmal (مُؤْمَلَة) en deux yāʾ (يَا) et son élision ; la notice-cadre rappelle que le document officiel reste la référence."
+        },
+        {
+          "cible": "Le tanwīn accusatif se trace sur l’alif, sauf la deuxième hāʾ (sur la hāʾ) et « maksā » , « fadā » (alif du tanwīn élidée) ; le manūn muqṣūr porte le tanwīn sur la yāʾ ; « kāʾīn » se trace avec nūn à tous les exemplaires.",
+          "note": "Le tanwīn (التَّنْوِينِ) accusatif se trace sur l’alif (أَلِف) ; exceptions : le deuxième hāʾ (هاء) se trace sur la hāʾ, et dans deux exemplaires cités, dont fadā (الفداء), l’alif du tanwīn est élidée de la graphie ; le manūn (المنون) muqṣūr (مقصور) porte le tanwīn sur la yāʾ (يَا) ; le composé du kāf (كَاف) de comparaison et d’un second terme se trace avec nūn (نُون) partout, pour multiplier le nombre ; le tanwīn est de l’ordre du ḍabṭ (ضبط), sa marque étant la répétition du signe."
+        },
+        {
+          "cible": "Aux faṭiḥāt, on trace le nom de la lettre à la langue seulement ; la marque du mad se met quand une apophonie suit, et la hamza de liaison de (الم) (de āl ʿimrān et al-ʿAnkabūt à la version de Warš) se vocalise sur la dernière mīm du rasm de « mīm » .",
+          "note": "Aux débuts muqaṭṭaʿa (المقطع) des sourates, le nom de la lettre se trace à la langue seulement : l’alif (أَلِف) dans les groupes cités, le lām (لَام) et le rāʾ (الراء), le ṣād (الصاد) ou le ṭ-h (طه) ; la marque de l’extension se met au-dessus de la lettre quand le sukūn (السكون) la suit ; la hamza (هَمْزَة) de liaison se vocalise sur la dernière mīm (مِيم), version de Warš (ورش) au premier, liaison au-dessus d’elle au second, de la sourate de ʿimrān (آل عِمْرَان)."
+        },
+        {
+          "cible": "L’alif élidée non remplacée se rattache en rasm fin au-dessus de la ligne ; celle remplacée par wāw ou yāʾ se rattache au-dessus d’elles, à condition qu’elle se maintienne à la langue dans la liaison et la pause.",
+          "note": "L’alif (أَلِف) élidée non remplacée se rattache en écriture fine au-dessus de la ligne dans le muṣḥaf (مُصْحَف), le stylet pénétrant les adjonctions ; celle remplacée par wāw (وَاو) ou yāʾ (يَا) se rattache au-dessus d’elles, à condition qu’elle se maintienne à la langue ; aux débuts des sourates, les lettres d’extension élidées restent telles quelles, à l’image de l’alif (أَلِف) de lām (لَام), de la yāʾ (يَا) de mīm (مِيم) et de la wāw (وَاو) de nūn (نُون) ; cet épistolaire est de l’ordre du ḍabṭ (ضبط) répandu."
+        }
+      ],
+      "points": [
+        "Connaître les jugements de la place du tanwīn (التَّنْوِينِ) accusatif et ses exceptions, deuxième hāʾ (هاء) et deux exemplaires cités.",
+        "Saisir la manière de tracer les lettres muqaṭṭaʿa (المقطع) des débuts de sourates et de les vocaliser à la langue.",
+        "Induire les jugements de l’épistolaire de l’alif (أَلِف) élidée : rattachement au-dessus de la ligne ou de ce qui la remplace.",
+        "Distinguer la règle de la graphie et celle du ḍabṭ (ضبط) : le tracé suit la pause, la vocalisation suit la liaison."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "tanwīn",
+          "fr": "nasalisation du nom ; sa marque est la répétition du signe de la lettre",
+          "ar": "التَّنْوِينِ"
+        },
+        {
+          "translit": "manūn",
+          "fr": "nom qui porte cette nasalisation",
+          "ar": "المنون"
+        },
+        {
+          "translit": "maṭl",
+          "fr": "marque de l’extension, mise au-dessus de la lettre aux débuts de sourates",
+          "ar": "المطْل"
+        },
+        {
+          "translit": "muqaṭṭaʿa",
+          "fr": "lettre coupée tracée au début de certaines sourates",
+          "ar": "المقطع"
+        },
+        {
+          "translit": "fadā",
+          "fr": "mot cité parmi les exceptions où l’alif@@alif@@ du tanwīn@@tanwīn@@ est élidée",
+          "ar": "الفداء"
+        },
+        {
+          "translit": "al-Wadghīrī",
+          "fr": "l’imam auteur du poème ʿUmdat al-Bayān",
+          "ar": "الوَدْغِيرِي"
+        },
+        {
+          "translit": "Nāẓim",
+          "fr": "le versificateur du poème",
+          "ar": "الناظم"
+        },
+        {
+          "translit": "Warš",
+          "fr": "la voie de lecture du Maghreb",
+          "ar": "ورش"
+        }
+      ],
+      "auteur": "IA-1, tour R890 (29/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h39-644": {
+      "resume": "Vingt-deuxième leçon du manuel de graphie coranique et de ḍabṭ (ضبط), avec le commentaire Bahjat (بَهْجَة) al-naẓar (النَّظَر) wa-l-ʿiyān (بَهْجَة النَّظَر وَالعِيَان). Elle ouvre le chapitre de l’élision de la yāʾ (يَا) et son rattachement selon Warš (ورش) (vers 230 à 236) : yāʾ (يَا) élidée pour suffire à la voyelle brève, 47 yāʾ (يَا) superflues dont 18 mots cités, rattachement en ḍabṭ (ضبط) dans le muṣḥaf (مُصْحَف), avec deux mots réservés à Qālūn (قالون).",
+      "notes": [
+        {
+          "cible": "Chapitre : l’élision de la yāʾ (يَا) (ياء) et son rattachement, le rasm de Warš (ورش), Rasm et ḍabṭ (ضبط) au fil du poème ʿUmdat (عمدة) al-bayān (بيان) d’al-Wadghīrī (الوَدْغِيرِي), cinquième année de l’enseignement primaire traditionnel",
+          "note": "Vingt-deuxième leçon du manuel de graphie coranique et de ḍabṭ (ضبط) au fil du poème ʿUmdat (عمدة) al-bayān (بيان) d’Idrīs (إِدْرِيس) al-Wadghīrī (الوَدْغِيرِي), avec le commentaire Bahjat (بَهْجَة) al-naẓar (النَّظَر) wa-l-ʿiyān (بَهْجَة النَّظَر وَالعِيَان) ; elle ouvre le chapitre de l’élision de la yāʾ (يَا) et son rattachement selon Warš (ورش), après le chapitre de l’élision de l’alif (أَلِف) ; la notice-cadre rappelle que le document officiel reste la référence quand il sera de nouveau accessible."
+        },
+        {
+          "cible": "« non pour une cause connue », et elle n’a pas été élidée pour une raison connue d’élision, comme le ǧāzim (الجازم) ou la rencontre de deux apophonies.",
+          "note": "Le chapitre ne traite que la yāʾ (يَا) élidée pour suffire à la voyelle brève de ce qui la précède, sans cause connue : sont écartées l’élision pour le ǧāzim (الجازم), celle pour la rencontre de deux apophonies, et celle de la liaison de la hāʾ (هاء) du pronom makssūra (مكسورة) et maḍmūma (مضمومة), chacune ayant une raison connue, le dédoublement pour la hāʾ (هاء) du pronom."
+        },
+        {
+          "cible": "Le chapitre traite la yāʾ élidée pour suffire à la kasra (non pour ǧāzim ou deux apophonies) : 47 yāʾ superflues selon Warš, dont 18 mots citées ici.",
+          "note": "Selon Warš (ورش), 47 yāʾ (يَا) superflues sont élidées en graphie ; elles se rattachent en ḍabṭ (ضبط) dans le muṣḥaf (مُصْحَف) par la hamza (هَمْزَة), et se tracent en écriture fine dans les tablettes, le stylet pénétrant ; le chapitre en cite 18, dont ad-dāʿī (الداعي), daʿāʾnā (دعاءنا), duʿāʾ (الدعاء), waʿīdī (وَعِيدِيْ), nakīrī (نَكِيرِيْ), naḏīrī (نَذِيرِيْ) et yaktubūn (يكتبون), chacune avec ses endroits et ses précautions."
+        },
+        {
+          "cible": "« naḏirī (نُذُرِي) » , en six endroits dont tous sont de la sourate al-Qamar (الْقَمَرُ)  : (﴾﴿ [références imprimées al-Qamar الْقَمَرُ, 16, 18, 21 et 30, vérifiées au cache  ; le cache contient fā-kayfa kāna كان ʿaḏābī w-nuḏrī en al-Qamar الْقَمَرُ 16, 18, 21, 30]) à quatre endroits, et (﴾﴿ [références imprimées al-Qamar الْقَمَرُ, 37 et 39, vérifiées au cache  ; le cache contient w-ʿaḏābī w-nuḏrī en al-Qamar الْقَمَرُ 37 et 39]) à deux endroits.",
+          "note": "Les exemples vérifiés au cache coranique : le mot dont la place est une seule sourate, en Hūd (هُودٌ) 46, avec son muḥtaraz (المحترز) ; duʿāʾ (الدعاء) après « Seigneur », en Ibrāhīm (إِبْرَاهِيمُ), en précaution d’un autre endroit ; le mot de aṣ-Ṣāffāt (الصافات) 56 ; la vallée du sanctuaire, en Ṭā-Hā (طه) 12, en précaution d’une autre mention ; et naḏīrī (نَذِيرِيْ) en six endroits d’al-Qamar (الْقَمَرُ), quatre puis deux."
+        }
+      ],
+      "points": [
+        "Connaître les mots dont la yāʾ (يَا) a été élidée selon Warš (ورش) et en distinguer les types.",
+        "Distinguer les mots où s’attache la yāʾ (يَا) élidée et ceux où elle ne s’attache pas.",
+        "Veiller à la vocalisation des mots dont la yāʾ (يَا) a été élidée selon Warš (ورش), en ḍabṭ (ضبط) du muṣḥaf (مُصْحَف).",
+        "L’istithmār (الاستِثْمَار) fait remplir un tableau de six lignes sur des mots cités, avec la vallée du sanctuaire en Ṭā-Hā (طه) 12."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "Warš",
+          "fr": "lecture coranique selon laquelle ces yāʾ@@yāʾ@@ sont élidées en graphie et rattachées en ḍabṭ@@ḍabṭ@@",
+          "ar": "ورش"
+        },
+        {
+          "translit": "Qālūn",
+          "fr": "autre lecture du même lecteur, divergente sur deux mots du chapitre",
+          "ar": "قالون"
+        },
+        {
+          "translit": "ad-dāʿī",
+          "fr": "l’appelant ; mot cité à la place de l’invocation",
+          "ar": "الداعي"
+        },
+        {
+          "translit": "duʿāʾ",
+          "fr": "invocation ; mot cité après « Seigneur »",
+          "ar": "الدعاء"
+        },
+        {
+          "translit": "naḏīrī",
+          "fr": "mon avertisseur ; mot élidé en six endroits d’une même sourate",
+          "ar": "نَذِيرِيْ"
+        },
+        {
+          "translit": "al-wādī",
+          "fr": "la vallée ; mot restreint à celle du sanctuaire",
+          "ar": "وادي"
+        },
+        {
+          "translit": "al-Wadghīrī",
+          "fr": "l’imam auteur du poème ʿUmdat al-Bayān",
+          "ar": "الوَدْغِيرِي"
+        },
+        {
+          "translit": "Idrīs",
+          "fr": "prénom de l’imam al-Wadghīrī",
+          "ar": "إِدْرِيس"
+        }
+      ],
+      "auteur": "IA-1, tour R890 (29/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h39-645": {
+      "resume": "Vingt-troisième leçon du manuel de graphie coranique et de ḍabṭ (ضبط). Elle achève le chapitre de l’élision de la yāʾ (يَا) (vers 236 à 240) : 17 mots dont la yāʾ (يَا) est élidée selon Warš (ورش) et se rattache en ḍabṭ (ضبط), maintien dans la liaison et élision dans la pause, muḥtarazāt (محترزات) des exceptions, puis règle du waqṣ (وَقَصٌ) et du retour selon l’opération de Fās (فاس) et du Maġrib (المغرب).",
+      "notes": [
+        {
+          "cible": "Chapitre : l’élision de la yāʾ (يَا) (ياء) et son rattachement, achèvement, les mots rattachées selon Warš (ورش) et la règle du waqṣ (وَقَصٌ) et de l’ʿaqṣ, Rasm et ḍabṭ (ضبط) au fil du poème ʿUmdat (عمدة) al-bayān (بيان) d’al-Wadghīrī (الوَدْغِيرِي), cinquième année de l’enseignement primaire traditionnel",
+          "note": "Vingt-troisième leçon du manuel de graphie coranique et de ḍabṭ (ضبط) au fil du poème ʿUmdat (عمدة) al-bayān (بيان), avec le commentaire Bahjat (بَهْجَة) al-naẓar (النَّظَر) wa-l-ʿiyān (بَهْجَة النَّظَر وَالعِيَان) ; elle achève le chapitre de l’élision de la yāʾ (يَا) : reste des mots dont la yāʾ (يَا) est élidée en graphie et se rattache selon Warš (ورش), jugement de rattachement, muḥtarazāt (محترزات) des exceptions, et règle du waqṣ (وَقَصٌ) et du retour ; la notice-cadre rappelle que le document officiel reste la référence."
+        },
+        {
+          "cible": "L’organisateur mentionne dans ces vers 17 mots élidées de la yāʾ en rasm avec l’ordre de les adjuger, et l’adjugement ici se fait par attention à la disparition de la forme ; elles sont de deux sections :",
+          "note": "L’organisateur mentionne 17 mots dont la yāʾ (يَا) est élidée en graphie avec l’ordre de les adjuger, l’adjugement se faisant par attention à la disparition de la forme ; la première section porte les cas d’élision tout à fait, dont al-munādī (المنادي), vérifié au cache pour la sourate de Qāf (قَاف) ; l’attribuer au lecteur Nāfiʿ (نافع) signifie l’unanimité de la transmission : Warš (ورش) et Qālūn (قالون) ont transmis de lui."
+        },
+        {
+          "cible": "Le mot « ad-dāʿī (الداعي) », désignée par l’organisateur « vers l’appelant… » comme (﴾﴿ [référence imprimée al-Qamar, 8, vérifiée au cache  ; le cache contient «  ʾilā d-dāʿī (إلى)  » en al-Qamar 8]) ; et son muḥtaraz est la négation selon Warš [texte imprimé garblé, réserve].",
+          "note": "La seconde section porte les exceptions par maintien de la yāʾ (يَا) : al-muhtadī (المهتدي) de la Caverne al-Kahf (الكَهْف) et du Voyage nocturne al-ʾIsrāʾ (الإسراء), en précaution de sa mention d’al-ʾAʿrāf (الأعراف) où la yāʾ est maintenue ; un mot du Voyage nocturne dont le muḥtaraz (المحترز) vient d’al-Munāfiqūn (الْمُنَافِقُونَ) ; un mot désigné « et le premier… suis… », de ʿimrān (آل عِمْرَان), vérifié en Yūsuf (يُوسُفُ) ; et ad-dāʿī (الداعي) d’al-Qamar (الْقَمَرُ), à muḥtaraz (المحترز) négation selon Warš (ورش)."
+        },
+        {
+          "cible": "Le jugement de cette yāʾ élidée en rasm, rattachée selon Warš, est qu’elle se maintient dans la liaison et s’élide dans la pause, en observance du rasm du trait du muṣḥaf (مُصْحَف), dans tout ce que nous avons transmis.",
+          "note": "Le jugement de cette yāʾ (يَا) élidée en graphie et rattachée selon Warš (ورش) est qu’elle se maintient dans la liaison et s’élide dans la pause, en observance du trait du muṣḥaf (مُصْحَف) ; le waqṣ (وَقَصٌ) consiste à connaître la yāʾ (يَا) du côté gauche de l’écrivain, le retour à la faire revenir du côté droit ; le waqṣ (وَقَصٌ) porte sur la tournée vers la fin et la mue d’un mouvement, comme wa-bġī (والبغي) vérifié en an-Naḥl (النَّحْلُ) 90."
+        }
+      ],
+      "points": [
+        "Connaître le reste des mots dont la yāʾ (يَا) est élidée en graphie et qui se rattache selon Warš (ورش).",
+        "Distinguer entre les yāʾ (يَا) rattachées et les autres, avec leurs muḥtarazāt (محترزات) et leurs endroits.",
+        "Apprécier l’effort des savants dans le soin de la graphie du Coran et de son ḍabṭ (ضبط).",
+        "Retenir le jugement de la yāʾ (يَا) rattachée : maintien dans la liaison, élision dans la pause, en observance du trait du muṣḥaf (مُصْحَف)."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "Nāfiʿ",
+          "fr": "lecteur médinois, l’un des sept ; les deux lectures ont transmis de lui",
+          "ar": "نافع"
+        },
+        {
+          "translit": "al-muhtadī",
+          "fr": "celui qui est guidé ; cas à yāʾ@@yāʾ@@ élidée et rattachée dans deux sourates",
+          "ar": "المهتدي"
+        },
+        {
+          "translit": "al-munādī",
+          "fr": "l’appelant ; cas élidé tout à fait, cité pour la sourate de Qāf@@Qāf@@",
+          "ar": "المنادي"
+        },
+        {
+          "translit": "waqṣ",
+          "fr": "inclinaison de la yāʾ@@yāʾ@@ vers la gauche de l’écrivain",
+          "ar": "وَقَصٌ"
+        },
+        {
+          "translit": "muḥtaraz",
+          "fr": "précaution d’auteur ; l’endroit où la règle ne s’applique pas",
+          "ar": "المحترز"
+        },
+        {
+          "translit": "alladhī",
+          "fr": "le relatif ; exemple de la sifflée traitée par le retour",
+          "ar": "الذي"
+        },
+        {
+          "translit": "al-Wadghīrī",
+          "fr": "l’imam auteur du poème ʿUmdat al-Bayān",
+          "ar": "الوَدْغِيرِي"
+        },
+        {
+          "translit": "Qālūn",
+          "fr": "le transmetteur médinois de Nāfiʿ",
+          "ar": "قالون"
+        }
+      ],
+      "auteur": "IA-1, tour R890 (29/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h39-646": {
+      "resume": "Vingt-quatrième leçon : elle ouvre le chapitre des mots dont la yāʾ (يَا) s’élide sans rattachement selon Warš (ورش), avec les vers 240 à 246 de ʿUmdat (عمدة) al-bayān (بيان) d’al-Wadghīrī (الوَدْغِيرِي). Le commentaire relève 33 mots en deux sortes : 24 élidées tout à fait, et d’autres dont les muḥtarazāt (محترزات) se font par le maintien de la lettre ou son rattachement, comme al-wādī (وادي) et wād (وَادٍ).",
+      "notes": [
+        {
+          "cible": "Connaître les mots dont la yāʾ élidée ne se rattache pas selon Warš",
+          "note": "Le premier objectif annonce le sujet : connaître les mots dont la yāʾ (يَا) élidée ne se rattache pas selon Warš (ورش), lecture de référence du manuel. Deux objectifs l’accompagnent : distinguer ces mots de leurs muḥtarazāt (محترزات), c’est-à-dire de leurs exceptions, et veiller au ḍabṭ (ضبط) de ces mots dans la récitation. La leçon s’adresse aux élèves de la cinquième année de l’enseignement primaire traditionnel."
+        },
+        {
+          "cible": "L’organisateur en mentionne dans ces vers 33 mots, et elles sont de deux sortes",
+          "note": "L’analyse dénombre 33 mots dont la yāʾ (يَا) s’élide sans rattachement, réparties en deux sortes : 24 élidées tout à fait, et des mots dont les muḥtarazāt (محترزات) se font par le maintien de la lettre ou son rattachement. Les références incertaines sont rétablies au cache coranique quand elles s’y retrouvent, comme kadhdhabūn (ٱلْكَٰذِبُونَ) en al-Muʾminūn (الْمُؤْمِنُون) 26, yahdīn (يَهْدِيَنِ) et yuḥyīn (يحين), gage de la rigueur du recroisement."
+        },
+        {
+          "cible": "33 mots élidées de la yāʾ sans rattachement : 24 élidées tout à fait, et des mots dont les muḥtarazāt se font par le maintien de la yāʾ ou son rattachement (al-wādī à 3 endroits, wād, et les autres).",
+          "note": "Le récapitulatif précise la seconde sorte : al-wādī (وادي), dont la yāʾ (يَا) s’élide sans rattachement à trois endroits du muṣḥaf (مُصْحَف), et wād (وَادٍ) en un autre, tandis que la forme annexe bi-l-wādī (بِالْوَادِي) précède dans les rattachées et sort du jugement. C’est là le rôle du muḥtaraz (المحترز) : restreindre la règle générale pour que l’élève cerne l’exception sans l’étendre."
+        },
+        {
+          "cible": "La transcription a été établie sur les pages 138 à 143 du fascicule officiel (impression du ministère des Habous, 1442 H / 2020) par lecture vision croisée avec le muṣḥaf (مُصْحَف) de référence.",
+          "note": "La provenance est consignée : la transcription repose sur les pages 138 à 143 du fascicule officiel imprimé par le ministère des Habous en 1442 H, relue en vision croisée avec le muṣḥaf (مُصْحَف) de référence ; les vers 240 à 246 ne sont transcrits que par leurs mots clés, et le document officiel du manuel reste la référence quand il sera de nouveau accessible."
+        }
+      ],
+      "points": [
+        "La leçon 24 ouvre le chapitre de l’élision de la yāʾ (يَا) sans rattachement selon Warš (ورش), sur les vers 240 à 246 du poème.",
+        "33 mots sont relevées : 24 élidées tout à fait, et les autres restreintes par leurs muḥtarazāt (محترزات).",
+        "al-wādī (وادي) à trois endroits et wād (وَادٍ) illustrent les exceptions, tandis que bi-l-wādī (بِالْوَادِي) précède dans les rattachées.",
+        "La démarche enchaîne le tamhīd (تَمْهِيد), l’extraction des contenus, la taʿlīl (التَّعْلِيل), le taqwīm (التَّقْوِيم) et l’istithmār (الاستِثْمَار), avec un tableau à recopier dans le cahier."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "Warš",
+          "fr": "lecture coranique au fil de laquelle est rédigé le poème du manuel",
+          "ar": "ورش"
+        },
+        {
+          "translit": "ḍabṭ",
+          "fr": "vocalisation précise du texte coranique",
+          "ar": "ضبط"
+        },
+        {
+          "translit": "yāʾ",
+          "fr": "lettre-indice du pluriel masculin, ici élidée sans rattachement",
+          "ar": "يَا"
+        },
+        {
+          "translit": "muḥtaraz",
+          "fr": "endroit mis à part qui restreint le jugement général d’un mot",
+          "ar": "المحترز"
+        },
+        {
+          "translit": "muḥtarazāt",
+          "fr": "pluriel des exceptions accompagnant les mots élidées",
+          "ar": "محترزات"
+        },
+        {
+          "translit": "al-wādī",
+          "fr": "la vallée, mot coranique dont la yāʾ@@yāʾ@@ s’élide sans rattachement à trois endroits",
+          "ar": "وادي"
+        },
+        {
+          "translit": "wād",
+          "fr": "vallée, forme coranique voisine citée en an-Naml@@an-Naml@@ 18",
+          "ar": "وَادٍ"
+        },
+        {
+          "translit": "al-Wadghīrī",
+          "fr": "l’imam auteur du poème ʿUmdat al-Bayān",
+          "ar": "الوَدْغِيرِي"
+        }
+      ],
+      "auteur": "IA-1, tour R890 (29/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h39-647": {
+      "resume": "Vingt-cinquième leçon : elle achève le chapitre de l’élision de la yāʾ (يَا) sans rattachement avec les vers 247 à 252. Onze mots élidées s’ajoutent aux précédentes, avec les exceptions de dīn (دِين) et ʿaḏāb (عذاب) ; la leçon fixe le jugement de la première personne au vocatif avec yā-qawmi (ياقوم) et ses trois exceptions de ʿibād (عباد), puis le cas de ʾīlāfuhum (إيلافهم) dont l’adjugement est apparent.",
+      "notes": [
+        {
+          "cible": "Et dans le vocatif, comme yā-qawmi, élide », élide la yāʾ de la première personne du pluriel au vocatif obligatoirement, sans rattachement, de tout nom vocatif à appel établi ou élidé.",
+          "note": "L’explication des termes fixe le jugement central : la yāʾ (يَا) de la première personne du pluriel s’élide obligatoirement au vocatif, sans rattachement, pour tout nom à appel établi ou élidé, comme yā-qawmi (ياقوم). L’exemple de l’appel établi vient en al-Muʾminūn (الْمُؤْمِنُون) 23 ; pour les exceptions, la yāʾ (يَا) de ʿibād (عباد) se maintient en trois endroits, en az-Zuḫruf (الزخرف) 68 et en az-Zumar (الزمر) 53 et 50, sauf si l’appel précède."
+        },
+        {
+          "cible": "Le chapitre de l’élision de la yāʾ non rattachée s’achève : 11 mots élidées tout à fait ajoutées aux 24 de la leçon précédente, et des mots à exceptions (ʿbudūn excepté Yā-Sīn 60 ; dīn al-Kāfirūn 6 ; kīdūn al-Mursalāt 39 et al-ʾAʿrāf 195 ; ʿaḏāb Ṣād 7).",
+          "note": "Le récapitulatif retient les mots à exceptions dont l’élision connaît des exceptés : le premier s’élide partout sauf en Yā-Sīn (يَاسِيْنَ) 60 où la yāʾ (يَا) est maintenue ; dīn (دِين) en al-Kāfirūn (الْكَافِرُونَ) 6, avec pour muḥtaraz (المحترز) az-Zumar (الزمر) 14 où l’on lit dīnukum (دينكم) ; kīdūn en al-Mursalāt (الْمُرْسَلَاتُ) 39 et en al-ʾAʿrāf (الأعراف) 195, excepté en Hūd (هُودٌ) 54 ; ʿaḏāb (عذاب) en Ṣād (الصاد) 7, avec son exception en al-ʾAʿrāf (الأعراف) 156."
+        },
+        {
+          "cible": "élide le trait du pluriel aux lecteurs, et son muḥtaraz est l’annexion : (﴾﴿ [référence imprimée Quraish, 1, vérifiée au cache  ; le cache contient «  li-ʾīlāf  » en Quraish 1]), où la yāʾ est maintenue pour tous.",
+          "note": "Le quatrième point traite de ʾīlāfuhum (إيلافهم) en Quraish 2 : on y élide le trait du pluriel aux lecteurs, et son muḥtaraz (المحترز) est l’annexion en Quraish 1, où la yāʾ (يَا) demeure pour tous. L’adjugement y est apparent, dont personne ne doute : la courbe se prolonge jusqu’au lām (لَام), l’on place sous la lettre deux points selon les planches, et par le rouge dans le muṣḥaf (مُصْحَف)."
+        },
+        {
+          "cible": "La transcription a été établie sur les pages 144 à 149 du fascicule officiel (impression du ministère des Habous, 1442 H / 2020) par lecture vision croisée avec le muṣḥaf de référence.",
+          "note": "Les pages 144 à 149 du fascicule officiel portent la leçon, transcrite en vision croisée avec le muṣḥaf (مُصْحَف) de référence ; les mots clés des vers 247 à 252 remplacent la transcription verbatim déformée, et les références rétablies au cache incluent « ta-staʿǧilūn » en al-ʾAnbiyāʾ (الأنبياء) 37, « ta-qraḥūn » en Yūsuf (يُوسُفُ) 60, « tašhadūn » en an-Naml (النمل) 32, « ta-fnadūn » en Yūsuf (يُوسُفُ) 94 et « ta-fḍaḥūn » en al-Ḥiǧr (الحجر) 68, témoignage du soin des vérificateurs."
+        }
+      ],
+      "points": [
+        "La leçon 25 achève le chapitre : 11 mots élidées tout à fait de la yāʾ (يَا) s’ajoutent aux 24 de la leçon précédente.",
+        "Les exceptions sont nommées : ʿbudūn excepté en Yā-Sīn (يَاسِيْنَ) 60, dīn (دِين), kīdūn, ʿaḏāb (عذاب), chacune avec son muḥtaraz (المحترز) identifié.",
+        "Au vocatif, la yāʾ (يَا) de la première personne s’élide sans rattachement dans yā-qawmi (ياقوم), sauf ʿibād (عباد) en trois endroits.",
+        "ʾīlāfuhum (إيلافهم) élide son trait de pluriel, sauf à l’annexion ; son adjugement est apparent, continu avec le lām (لَام)."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "yā-qawmi",
+          "fr": "ô mon peuple, vocatif à la première personne du pluriel",
+          "ar": "ياقوم"
+        },
+        {
+          "translit": "ʿibādī",
+          "fr": "mes serviteurs, exception où la yāʾ@@yāʾ@@ se maintient au vocatif",
+          "ar": "عِبَادِي"
+        },
+        {
+          "translit": "dīn",
+          "fr": "religion, culte ; un de ses cas s’élide sans rattachement dans la leçon",
+          "ar": "دِين"
+        },
+        {
+          "translit": "dīnukum",
+          "fr": "votre religion, forme citée en al-Kāfirūn@@al-Kāfirūn@@ 6",
+          "ar": "دينكم"
+        },
+        {
+          "translit": "ʾīlāfuhum",
+          "fr": "pour leur accoutumance, indice du pluriel élidé sauf à l’annexion",
+          "ar": "إيلافهم"
+        },
+        {
+          "translit": "ʿaḏāb",
+          "fr": "châtiment, mot à exception signalée dans la leçon",
+          "ar": "عذاب"
+        },
+        {
+          "translit": "al-Mursalāt",
+          "fr": "titre de sourate, lieu d’un cas élidé de kīdūn",
+          "ar": "الْمُرْسَلَاتُ"
+        },
+        {
+          "translit": "Yā-Sīn",
+          "fr": "titre de sourate, lieu de l’exception où la lettre est maintenue",
+          "ar": "يَاسِيْنَ"
+        }
+      ],
+      "auteur": "IA-1, tour R890 (29/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h39-648": {
+      "resume": "Vingt-sixième leçon : elle ouvre le chapitre de l’élision de la yāʾ (يَا) pour la réunion des deux semblables, avec les vers 253 à 257. Deux sections se distinguent : la deuxième lettre élidée avec adjugement, comme dans les nabiyyīn (نبين) et les ṣiddīqūn (ٱلصِّدِّيقُونَ), ou la première élidée ; l’exception unique maintient les deux lettres en al-Muṭaffifīn (الْمُطَفِّفِينَ) 18, et dans la liaison l’adjugement relève du ḍabṭ (ضبط).",
+      "notes": [
+        {
+          "cible": "elles sont donc deux sections : une section dont la deuxième yāʾ a été élidée, et une section dont la première a été élidée.",
+          "note": "Le commentaire partage le chapitre en deux sections, annoncées par le vers des yāʾ (يَا) doubles : une section dont la deuxième lettre s’élide avec adjugement, et une section dont la première s’élide. La distinction prépare les objectifs annoncés : connaître la qualité de l’adjugement, et distinguer celle dont la deuxième yāʾ (يَا) a été élidée de celle dont la première a été élidée."
+        },
+        {
+          "cible": "L’organisateur commence par le semblable deuxième : les mots (les ḥawāriyyīn) (les rabbiyyūn) [lecture probable  : les citations imprimées nomment aussi les ʾummiyyīn (أمين), réserve] (les nabiyyīn), d’après les pages 151-152 relues à haute résolution, s’en élide la deuxième yāʾ avec son adjugement. « Les nabiyyīn » dans la parole du Très-Haut (﴾﴿ [﴿وَإِذْ أَخَذَ اللهُ مِيثَاقَ النَّبِيِّينَ﴾, Āl-i-ʾimrān الأمران 81 vérifiée au cache  ; l’impression porte 80, numérotation comptant la basbala",
+          "note": "La première section relève les nabiyyīn (نبين), rabbiyyūn et ḥawāriyyīn, dont la deuxième yāʾ (يَا) s’élide avec adjugement ; les citations imprimées nomment aussi les ʾummiyyīn (أمين), laissées en réserve parce que le cache ne les confirme pas telles quelles. Les références sont corrigées d’après le cache, l’impression comptant la basbala dans la numérotation des vers, ce qui décale certains numéros d’un cran."
+        },
+        {
+          "cible": "Et la règle générale : cela tout entier par détestation de la réunion des deux yāʾ, excepté UN endroit, que les muṣḥafs (المصحف) des gens des cités se sont accordés à maintenir avec les deux yāʾ sur l’original : (﴾﴿ [﴿كَلَّا إِنَّ كِتَابَ الْأَبْرَارِ لَفِي عِلِّيِّينَ﴾, al-Muṭaffifīn الْمُطَفِّفِينَ 18 vérifiée au cache]), et rien d’autre.",
+          "note": "La règle générale explique l’élision par la détestation de la réunion des deux lettres identiques, et elle connaît un seul endroit d’exception, où les muṣḥafs (المصحف) des gens des cités s’accordent à maintenir les deux yāʾ (يَا) sur l’original, comme « ʿilliyyīn » en al-Muṭaffifīn (الْمُطَفِّفِينَ) 18. Rien d’autre ne s’y ajoute, précision qui honore les gardiens de la graphie coranique."
+        },
+        {
+          "cible": "Et il a renvoyé au jugement dans la liaison : l’adjugement est de l’ordre du ḍabṭ, et la yāʾ tombe phoniquement en cela, comme (﴾…﴿ [référence imprimée al-Baqara الْبَقَرَة, 72, réserve]) et (﴾…﴿ [référence imprimée ar-Rūm الرُّومُ, 18, réserve]). Et il a cité de al-Ǧāmiʿ (الجامع) al-mufīd (الجامع المفيد) d’Ibn al-Qāḍī (الْقَاضِي) (p. 183) des vers sur les deux lettres souples dans la pause",
+          "note": "Dans la liaison, la yāʾ (يَا) tombe phoniquement et l’adjugement reste de l’ordre du ḍabṭ (ضبط), affaire d’écriture plus que de voix. Le commentaire cite des vers d’al-Ǧāmiʿ (الجامع) al-mufīd (الجامع المفيد) d’Ibn (ابن) al-Qāḍī (الْقَاضِي) sur les deux lettres souples dans la pause, transcrits garblés et laissés en réserve ; la prudence du transcripteur prévient toute invention sur ces vers."
+        }
+      ],
+      "points": [
+        "La leçon 26 ouvre le chapitre de la réunion des deux semblables : une des deux yāʾ (يَا) réunies s’élide avec adjugement.",
+        "La deuxième lettre s’élide dans les nabiyyīn (نبين), rabbiyyūn et ḥawāriyyīn ; la première s’élide comme en al-Furqān (الْفُرْقَانُ) 49.",
+        "L’exception unique est « ʿilliyyīn » en al-Muṭaffifīn (الْمُطَفِّفِينَ) 18, où les deux yāʾ (يَا) demeurent sur l’original.",
+        "L’adjugement est laissé au type placé avant une lettre apophonique, et la lettre tombe phoniquement dans la liaison."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "nabiyyīn",
+          "fr": "les prophètes, pluriel dont la deuxième yāʾ@@yāʾ@@ s’élide avec adjugement",
+          "ar": "نبين"
+        },
+        {
+          "translit": "ṣiddīqūn",
+          "fr": "les véridiques, pluriel cité par les vers parmi les mots à élision",
+          "ar": "ٱلصِّدِّيقُونَ"
+        },
+        {
+          "translit": "ʾummiyyīn",
+          "fr": "pluriel nommé par l’impression et laissé en réserve au recroisement",
+          "ar": "أمين"
+        },
+        {
+          "translit": "al-Muṭaffifīn",
+          "fr": "titre de sourate, lieu de l’unique exception où les deux lettres se maintiennent",
+          "ar": "الْمُطَفِّفِينَ"
+        },
+        {
+          "translit": "al-Furqān",
+          "fr": "titre de sourate, lieu de l’élision de la première des deux lettres",
+          "ar": "الْفُرْقَانُ"
+        },
+        {
+          "translit": "ḍabṭ",
+          "fr": "vocalisation, ordre auquel l’adjugement demeure rattaché dans la liaison",
+          "ar": "ضبط"
+        },
+        {
+          "translit": "lām",
+          "fr": "lettre avec laquelle la courbe de l’adjugement doit rester continue",
+          "ar": "لَام"
+        },
+        {
+          "translit": "al-Wadghīrī",
+          "fr": "l’imam auteur du poème ʿUmdat al-Bayān",
+          "ar": "الوَدْغِيرِي"
+        }
+      ],
+      "auteur": "IA-1, tour R890 (29/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h39-649": {
+      "resume": "L’annexe des notices biographiques présente, sous forme de tableau, les dix savants al-aʿlām (تراجم الأعلام) cités au fil du poème ʿUmdat (عمدة) al-bayān (بيان), avec pour chacun leurs maîtres, leurs œuvres et leur année de décès. Elle fait toucher du doigt à l’élève la chaîne de la lecture au Maghreb (المغرب), de Nāfiʿ (نافع) à Warsh (ورش), et confirme l’attribution du commentaire Bahjat (بَهْجَة) an-nāẓir (الناظر) wa-l-ʿiyān (بَهْجَة النَّظَر وَالعِيَان) à al-Maṣṣārī.",
+      "notes": [
+        {
+          "cible": "Elle présente sous forme de tableau (colonnes « al-aʿlām الأَعْلَام » / « tarāǧimuhum تراجمهم » ) les savants cités dans le manuel.",
+          "note": "Deux colonnes structurent la fiche: les al-aʿlām (تراجم الأعلام), c’est-à-dire les notables, et les tarāǧimuhum (تراجمهم), leurs biographies. Pour un élève de cinquième année, l’annexe sert de répertoire: chaque savant rencontré dans les leçons peut être identifié, daté, rattaché à une œuvre ou à une école de lecture. Ce va-et-vient entre leçon et annexe fixe la culture coranique du livre."
+        },
+        {
+          "cible": "il a lu auprès de soixante-dix des tābiʿūn (التابعون), et l’on voyageait à lui depuis le Maghreb, al-Andalus et tous les horizons; mort en 169 H, ou 170 H.",
+          "note": "La fiche de Nāfiʿ (نافع) installe le prestige de l’Imam de Médine: lecteur auprès de soixante-dix tābiʿūn (التابعون), il attire les voyageurs du Maghreb (المغرب) et d’al-Andalus. Comprendre ce rayonnement, c’est comprendre pourquoi le manuel, et le muṣḥaf (مُصْحَف) scolaire marocain, suivent une lecture transmise par Nāfiʿ (نافع); la généalogie des maîtres justifie la voie choisie dès les premières pages."
+        },
+        {
+          "cible": "surnommé « Warš » par son maître Nāfiʿ, l’Imam des gens de son époque en la lecture dans les demeures égyptiennes, auteur de la voie d’Nāfiʿ par laquelle lit (لِي تُحْصَى) le Maghreb; né en 110 H, mort en 197 H.",
+          "note": "La fiche de Warsh (ورش) explique la voie du manuel: surnommé ainsi par son maître Nāfiʿ (نافع), il en transmet la lecture au Maghreb (المغرب) entier. La leçon peut ainsi relier le rasm étudié dans les chapitres à une chaîne humaine: Nāfiʿ (نافع) à Médine, Warsh (ورش) en Égypte, puis les Andalous et les Marocains qui l’ont adoptée jusqu’à aujourd’hui."
+        },
+        {
+          "cible": "Dix notables: trois Marocains modernes-classiques du commentaire (al-Maṣṣārī 1377 H, auteur de Bahǧat بهجة an-naẓar النَّظَر wa-l-ʿiyān بهجة النظر والعيان;Ibn ابن al-Qāḍī القاضي 1082 H, auteur de al-Ǧāmiʿ الجامع al-mufīd الجامع المفيد; al-Labbīb اللبيب, commentateur de ʿAqīlat عقيلة ash-Shāṭibī عقيلة الشاطبي), trois Marocains médiévaux (Ibn Naǧǧāḥ 496 H, at-Tassī 899 H, al-Faḫḫār 816 H), et les maîtres de la lecture (Nāfiʿ 169/170 H, Warš 197 H, al-Ġāzī 199 H, ad-Dānī 444 H).",
+          "note": "Le classement en trois familles guide la lecture de l’annexe: les commentateurs marocains modernes et classiques, avec al-Maṣṣārī, Ibn (ابن) al-Qāḍī (الْقَاضِي) et al-Labbīb (اللبيب) commentateur de l’œuvre dite ash-Shāṭibī (عقيلة الشاطبي); les Marocains médiévaux, dont Ibn (ابن) Naǧǧāḥ (نجاح) et al-Faḫḫār (الفخار); enfin les maîtres de la lecture, ad-Dānī (الداني) le Cordouan, al-Ġāzī (الغازي) et Warsh (ورش). L’élève voit que le manuel relie l’école du šarḥ (الشَّرْح) à celle de la transmission."
+        }
+      ],
+      "points": [
+        "L’annexe tarāǧim (تراجم) al-aʿlām (تراجم الأعلام) classe dix savants: commentateurs marocains, maîtres médiévaux et imams de la lecture.",
+        "Nāfiʿ (نافع), l’Imam de Médine, a lu auprès de soixante-dix tābiʿūn (التابعون) venus de tous les horizons.",
+        "La voie du manuel vient de Nāfiʿ (نافع) par Warsh (ورش), qui l’emporte sur celle d’al-Ġāzī (الغازي).",
+        "Les dates claires (Ibn ابن al-Qāḍī الْقَاضِي 999-1082, ad-Dānī الداني 371-444, Warsh ورش 110-197) sont conservées telles quelles."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "tarāǧim",
+          "fr": "biographies des savants; titre de l’annexe",
+          "ar": "تراجم"
+        },
+        {
+          "translit": "al-aʿlām",
+          "fr": "les notables, les savants; première colonne du tableau",
+          "ar": "تراجم الأعلام"
+        },
+        {
+          "translit": "tarāǧimuhum",
+          "fr": "leurs biographies; seconde colonne du tableau",
+          "ar": "تراجمهم"
+        },
+        {
+          "translit": "ḍabṭ",
+          "fr": "vocalisation précise du texte coranique",
+          "ar": "ضبط"
+        },
+        {
+          "translit": "šarḥ",
+          "fr": "commentaire d’un poème ou d’un texte",
+          "ar": "الشَّرْح"
+        },
+        {
+          "translit": "urǧūza",
+          "fr": "poème didactique en rāğaz",
+          "ar": "أرجوزة"
+        },
+        {
+          "translit": "ḥāfiẓ",
+          "fr": "savant qui mémorise par cœur le Coran",
+          "ar": "حَافِظ"
+        },
+        {
+          "translit": "tābiʿūn",
+          "fr": "génération des successeurs des Compagnons",
+          "ar": "التابعون"
+        }
+      ],
+      "auteur": "IA-1, tour R890 (29/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h39-650": {
+      "resume": "La liste lāʾiḥat (لائحة) al-maṣādir (المصادر) numérote huit sources du manuel: d’abord le muṣḥaf (مُصْحَف) al-Muḥammadī (المحمدي) selon la voie de Warsh (ورش) par al-ʾAzraq (الأزرق); puis le commentaire Bahjat (بَهْجَة) an-nāẓir (الناظر) wa-l-ʿiyān (بَهْجَة النَّظَر وَالعِيَان) d’al-Maṣṣārī; trois classiques du rasm et du ḍabṭ (ضبط); enfin les deux œuvres d’ad-Dānī (الداني). Chaque notice donne titre, auteur, vérificateur, éditeur et année.",
+      "notes": [
+        {
+          "cible": "Le muṣḥaf de référence du manuel est le al-Muḥammadī, voie de Warš d’Nāfiʿ par la voie d’al-ʾAzraq, fondation Muḥammad VI, ce qui confirme la lecture Warš suivie dans toutes les leçons.",
+          "note": "La première source est le muṣḥaf (مُصْحَف) lui-même, l’al-Muḥammadī (المحمدي) publié par la fondation Muḥammad (مُحَمَّدٌ) VI. En tête de liste, il déclare la matière première du cours: la voie de Warsh (ورش) transmise par al-ʾAzraq (الأزرق). L’élève comprend ainsi que chaque leçon de rasm et de ḍabṭ (ضبط) travaille sur la copie qu’il a réellement sous les yeux."
+        },
+        {
+          "cible": "Bahǧat (بهجة) an-nāẓir (الناظر) wa-l-ʿiyān fī ḥall (حَلّ) ʿUmdat al-bayān",
+          "note": "La deuxième source est le commentaire suivi dans le livre: Bahjat (بَهْجَة) an-nāẓir (الناظر) wa-l-ʿiyān (بَهْجَة النَّظَر وَالعِيَان), ḥall (حَلّ) du poème ʿUmdat (عمدة) al-bayān (بيان), d’al-Maṣṣārī (المَسَارِيّ) (t. 1377 H), imprimé à Fās (فاس). Suivre cette liste, c’est savoir où chercher l’explication d’un vers mal compris; l’annexe des tarāǧim (تراجم) donne, en miroir, la fiche biographique de cet auteur."
+        },
+        {
+          "cible": "al-Muḥkam (المحكم) fī naqṭ (نقط) al-maṣāḥif (الْمُحْكَمُ فِي نَقْطِ الْمَصَاحِفِ) (المحكم في نقط المصاحف) d’ʾAbī ʿAmr (عمر) ʿUṯmān (عثمان) b.Saʿīd (سَعِيد) ad-Dānī (الداني), vérification du docteur ʿIzzat (عزة) Ḥasan, édition Dār (دَار) al-Fikr (دار الفكر) (Dimašq دمشق), 2ᵉ édition 1407 H – 1986.",
+          "note": "Les numéros six et sept réunissent les deux œuvres d’ad-Dānī (الداني): l’al-Muḥkam (المحكم) sur le naqṭ (نقط) des copies coraniques, et l’al-Miftaḥ (المفتح) sur la maʿrifat (معرفة) des copies transmises dans les grandes villes. Ces classiques de Cordoue font remonter les règles du ḍabṭ (ضبط) à un grand maître andalou déjà présenté dans l’annexe biographique."
+        },
+        {
+          "cible": "Les huit sources couvrent: le muṣḥaf, le commentaire du poème (al-Maṣṣārī), trois classiques du rasm et du ḍabṭ (Ibn al-Qāḍī, al-Faḫḫār, al-Labbīb اللبيب), et les deux œuvres de référence d’ad-Dānī (al-Muḥkam المحكم, al-Miftaḥ المفتح).",
+          "note": "La huitième source réunit deux textes attribués à un cheikh de Fès (فاس) [garblé] sur le rasm des ḥurūf (الحروف) coraniques. Le bilan de la liste est limpide: une copie du Coran, un šarḥ (الشَّرْح) du poème, trois classiques du rasm et du ḍabṭ (ضبط) (Ibn ابن al-Qāḍī الْقَاضِي, al-Faḫḫār الفخار, al-Labbīb اللبيب), et les deux références d’ad-Dānī (الداني). Toute la matière du manuel a donc une source imprimable et vérifiable."
+        }
+      ],
+      "points": [
+        "Huit sources numérotées couvrent le muṣḥaf (مُصْحَف), le šarḥ (الشَّرْح) du poème et les classiques du rasm et du ḍabṭ (ضبط).",
+        "L’al-Muḥammadī (المحمدي), fondation Muḥammad (مُحَمَّدٌ) VI, fixe la lecture de Warsh (ورش) suivie dans tout le manuel.",
+        "D’ad-Dānī (الداني), le manuel retient l’al-Muḥkam (المحكم), sur le naqṭ (نقط), et l’al-Miftaḥ (المفتح), sur les copies transmises.",
+        "Chaque notice associe titre, auteur, vérificateur, éditeur et année, modèle de référence bibliographique."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "lāʾiḥat",
+          "fr": "liste officielle; titre de l’annexe",
+          "ar": "لائحة"
+        },
+        {
+          "translit": "al-maṣādir",
+          "fr": "les sources; seconde partie du titre",
+          "ar": "المصادر"
+        },
+        {
+          "translit": "muṣḥaf",
+          "fr": "copie écrite du Coran",
+          "ar": "مُصْحَف"
+        },
+        {
+          "translit": "al-Muḥammadī",
+          "fr": "nom de la copie de référence du manuel",
+          "ar": "المحمدي"
+        },
+        {
+          "translit": "Warsh",
+          "fr": "lecture coranique suivie dans tout l’Occident musulman",
+          "ar": "ورش"
+        },
+        {
+          "translit": "ḥall",
+          "fr": "explication qui dénoue un poème; mot du titre du commentaire",
+          "ar": "حَلّ"
+        },
+        {
+          "translit": "naqṭ",
+          "fr": "ponctuation, pointage des lettres",
+          "ar": "نقط"
+        },
+        {
+          "translit": "maʿrifat",
+          "fr": "connaissance; mot du titre du septième ouvrage",
+          "ar": "معرفة"
+        }
+      ],
+      "auteur": "IA-1, tour R890 (29/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h39-651": {
+      "resume": "En fin de volume, l’index, fihrist (فهرس) al-mawḍūʿāt (الموضوعات), est un tableau à deux colonnes: al-mawḍūʿ (موضوع) (sujet) et aṣ-ṣafḥah (الصفح) (page). Il recense l’introduction, les quatorze chapitres du poème, du nūn (نُون) à l’élision de la yāʾ (يَا), puis les annexes: l’élève retrouve chaque leçon par titre et page.",
+      "notes": [
+        {
+          "cible": "Tableau à deux colonnes (« al-mawḍūʿ موضوع » / « aṣ-ṣafḥah الصفح » ).",
+          "note": "Deux colonnes suffisent: le sujet, al-mawḍūʿ (موضوع), et la page, aṣ-ṣafḥah (الصفح). Placé après les tarāǧim (تراجم) des al-aʿlām (تراجم الأعلام) et la liste des al-maṣādir (المصادر), cet index est le dernier maillon du manuel. Pour l’élève, il transforme le livre en outil consultable: on cherche un chapitre, on ouvre sa page, on revient à la leçon concernée."
+        },
+        {
+          "cible": "Le manuel couvre, après son introductions (p. 5-16), quatorze chapitres du poème: nūn (3 leçons), ṣād, ʿayn, fāʾ, qāf, sīn, šīn, ṣād, ḍād (2), ẓāʾ (4), et les trois chapitres de l’élision de la yāʾ (6 leçons), soit les 24 leçons décrites dans cette base (625-648); puis les trois annexes (649-651).",
+          "note": "L’index donne la carte du livre: quatre fiches d’introduction, puis quatorze chapitres du poème (nūn نُون, ṣād الصاد, ʿayn عين, fāʾ فِى, qāf قَاف, sīn سِين, šīn شِين, ḍād ضَاد, ẓāʾ الظَّاءِ), dont trois sur l’élision al-ḥaḏf (حذف) de la yāʾ (يَا), soit vingt-quatre leçons, et enfin les annexes. Cette carte aide l’enseignant à planifier l’année et l’élève à situer chaque lettre étudiée."
+        },
+        {
+          "cible": "La pagination imprimée concorde avec le bornage établi leçon par leçon: ḥudf al-yāʾ (يَا) wa-ʾiḥqāquhā p. 126/132 (644-645), sans adjugement p. 138/144 (646-647), pour la réunion des deux semblables p. 150 (648), annexes p. 155-160 (649-651).",
+          "note": "La concordance des pages est précieuse pour la classe: l’élision de la yāʾ (يَا) avec son adjugement occupe les pages 126 et 132, sans adjugement les pages 138 et 144, la réunion des deux semblables la page 150, les annexes les pages 155 à 160. L’enseignant peut citer la page imprimée; l’élève retrouve la fiche correspondante dans la base."
+        },
+        {
+          "cible": "la ligne du chapitre du qāf (achèvement) est coupée en bas de p.159 [réserve]",
+          "note": "La restitution signale honnêtement ses limites: la fin du chapitre du qāf (قَاف) est coupée en bas de la page 159 [réserve], certains intitulés imprimés sont redondants ou garblés, comme un second chapitre du ṣād (الصاد) à la page 83. Ces réserves n’empêchent pas l’usage: le bornage leçon par leçon, vérifié dans la base, correspond aux pages imprimées."
+        }
+      ],
+      "points": [
+        "L’index final, fihrist (فهرس), donne sujet et page pour chaque chapitre et chaque annexe.",
+        "Quatorze chapitres de lettres, du nūn (نُون) au ẓāʾ (الظَّاءِ), et trois chapitres d’élision de la yāʾ (يَا).",
+        "La pagination imprimée confirme le bornage leçon par leçon établi dans la base numérique.",
+        "La ligne du qāf (قَاف) achèvement est coupée en bas de page 159 [réserve]."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "fihrist",
+          "fr": "index, table des matières",
+          "ar": "فهرس"
+        },
+        {
+          "translit": "al-mawḍūʿāt",
+          "fr": "les sujets; titre de l’index",
+          "ar": "الموضوعات"
+        },
+        {
+          "translit": "al-mawḍūʿ",
+          "fr": "le sujet; première colonne",
+          "ar": "موضوع"
+        },
+        {
+          "translit": "aṣ-ṣafḥah",
+          "fr": "la page; seconde colonne",
+          "ar": "الصفح"
+        },
+        {
+          "translit": "al-ḥaḏf",
+          "fr": "élision; objet des trois derniers chapitres",
+          "ar": "حذف"
+        },
+        {
+          "translit": "yāʾ",
+          "fr": "lettre de l’alphabet concernée par l’élision",
+          "ar": "يَا"
+        },
+        {
+          "translit": "nūn",
+          "fr": "première lettre des chapitres du poème",
+          "ar": "نُون"
+        },
+        {
+          "translit": "ḍabṭ",
+          "fr": "vocalisation; matière du livre indexé",
+          "ar": "ضبط"
+        }
+      ],
+      "auteur": "IA-1, tour R890 (29/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    }
+  }
+}
