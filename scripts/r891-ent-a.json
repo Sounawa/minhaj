@@ -1,0 +1,275 @@
+{
+  "18646": {
+    "resume": "Présentation du manuel de sixième année : le poème ʿUmdat@@ʿUmdat@@ al-Bayān@@al-Bayān@@ d’Idrīs@@Idrīs@@ al-Wadghīrī@@al-Wadghīrī@@ y est commenté par Bahjat al-naẓar@@al-naẓar@@ wa-l-ʿiyān@@wa-l-ʿiyān@@, et ses leçons suivent des étapes fixes, depuis les objectifs jusqu’à la préparation de la leçon suivante. La finalité vise les ʿilal@@ʿilal@@ et l’écriture marocaine des muṣḥaf@@muṣḥaf@@ et des alwāḥ@@alwāḥ@@.",
+    "notes": [
+      {
+        "cible": "avec le souci de la rendre proche de l’apprenant(e) et de la présenter sous la forme la plus aisée et la plus belle parure",
+        "note": "La préparation des contenus repose sur le poème et son commentaire, pris comme matière des leçons ; l’intention avouée est de rendre l’ouvrage proche de l’apprenant(e), sous la forme la plus aisée et la plus belle parure. Ce choix explique le style des notices de ce manuel : chaque leçon reprend la règle établie par le commentaire, ses témoins du muṣḥaf@@muṣḥaf@@ et sa pratique, à la portée des élèves du primaire traditionnel."
+      },
+      {
+        "cible": "les leçons du livre selon des étapes éducatives qui partent de la définition des objectifs",
+        "note": "La séquence annoncée structure toutes les leçons du volume : définition des objectifs, entrée qui relie l’acquis au nouveau, exposé du matn avec explications et questions, analyse resserrée des axes, puis activités d’évaluation, d’exploitation et de développement des capacités ; la leçon se clôt sur une préparation préalable qui dispose l’apprenant(e) à participer à la construction de la leçon suivante."
+      },
+      {
+        "cible": "la pratique en usage chez les Marocains dans l’écriture des muṣḥaf et des tablettes",
+        "note": "La finalité énumérée relie le savoir et son usage: connaître des chapitres importants de la science du rasm, assimiler leurs ʿilal@@ʿilal@@ (leurs causes), comprendre leurs règles et maîtriser leurs prescriptions retrouvées dans les muṣḥaf@@muṣḥaf@@, puis les appliquer à l’écriture du texte coranique selon la pratique reçue chez les Marocains, tant pour les copies que pour les alwāḥ@@alwāḥ@@ des écoles."
+      },
+      {
+        "cible": "de l’imam Idrīs (إِدْرِيس) al-Wadghīrī, avec son commentaire Bahjat (بَهْجَة) al-naẓar (النَّظَر) wa-l-ʿiyān",
+        "note": "La page liminaire donne l’attribution complète : le poème est « le soutien de l’évidence sur les règles de l’écriture du Coran », le commentaire « la joie du regard et de la vision » ; l’auteur du poème est l’imam Idrīs@@Idrīs@@ al-Wadghīrī@@al-Wadghīrī@@ et le commentateur Muḥammad@@Muḥammad@@ ibn al-ʿArabī@@al-ʿArabī@@ al-Masārī@@al-Masārī@@. La table des matières annonce vingt-neuf entrées, des élisions du wāw@@wāw@@ et du nūn@@nūn@@ jusqu’aux sources et à l’index."
+      }
+    ],
+    "points": [
+      "Le livre relie chaque leçon à des étapes fixes : objectifs, mise en route, exposé du matn, analyse resserrée, évaluation et préparation de la suivante.",
+      "La finalité joint les ʿilal@@ʿilal@@ à leur application à l’écriture selon la pratique marocaine des muṣḥaf@@muṣḥaf@@ et des alwāḥ@@alwāḥ@@.",
+      "La table des matières annonce vingt-neuf entrées, des élisions du wāw@@wāw@@ et du nūn@@nūn@@ aux additions d’alif, aux sources et à l’index."
+    ],
+    "vocabulaire": [
+      {
+        "translit": "ḍabṭ",
+        "fr": "la vocalisation exacte du texte coranique",
+        "ar": ""
+      },
+      {
+        "translit": "ʿUmdat",
+        "fr": "l’appui, premier terme du titre du poème",
+        "ar": ""
+      },
+      {
+        "translit": "al-Bayān",
+        "fr": "l’évidence, second terme du titre du poème",
+        "ar": ""
+      },
+      {
+        "translit": "Idrīs",
+        "fr": "l’imam auteur du poème étudié",
+        "ar": ""
+      },
+      {
+        "translit": "Bahjat",
+        "fr": "la joie, premier terme du titre du commentaire",
+        "ar": ""
+      },
+      {
+        "translit": "muṣḥaf",
+        "fr": "la copie coranique où l’élève retrouve les prescriptions",
+        "ar": ""
+      },
+      {
+        "translit": "ʿilal",
+        "fr": "les causes et motifs de chaque règle de graphie",
+        "ar": ""
+      },
+      {
+        "translit": "alwāḥ",
+        "fr": "les tablettes sur lesquelles l’élève trace la restitution",
+        "ar": ""
+      }
+    ]
+  },
+  "pdf-mut23h3a-652": {
+    "resume": "Première leçon du volume : l’élision du wāw@@wāw@@ obéit à deux motifs, le contentement par la ḍamma@@ḍamma@@ dans les lexèmes d’usage abondant et la rencontre de deux wāw@@wāw@@ jumeaux. Témoins : verset 11 de la sourate 17 et verset 18 de la sourate 96. Sur la tablette, l’élidé d’origine est restitué en rouge, l’additif non restitué.",
+    "notes": [
+      {
+        "cible": "qu’il sache restituer l’élidé en rouge (ḥamrāʾ الْحَمْرَاءُ) sur la tablette selon la pratique",
+        "note": "Les objectifs assignés à la leçon sont triples : identifier les lieux d’élision du wāw@@wāw@@ dans le muṣḥaf@@muṣḥaf@@ des Maghrébins, distinguer les deux motifs de l’élision (le contentement par la ḍamma@@ḍamma@@, dit iktifāʾ@@iktifāʾ@@, ou la rencontre de deux lettres jumelles), et savoir restituer l’élidé en rouge sur la tablette selon la pratique ; la compétence visée est graphique autant que discriminante."
+      },
+      {
+        "cible": "le verset 11 de la sourate 17, où yazʿ est écrit sans wāw, le contentement portant sur la ḍamma du dāl",
+        "note": "Le premier motif est le contentement de la voyelle précédente dans les lexèmes familiers d’usage abondant : le verbe du verset 11 de la sourate 17 est écrit sans wāw@@wāw@@ parce que la ḍamma@@ḍamma@@ du dāl@@dāl@@ suffit au lecteur, et le second témoin, au verset 18 de la sourate 96, suit le même traitement. Le reste des lieux est renvoyé au recensement du commentaire, à consigner depuis l’édition Maʿkūl@@Maʿkūl@@ de 2022."
+      },
+      {
+        "cible": "est supprimé par répulsion pour la succession des deux graphies, après examen du second wāw",
+        "note": "Le second motif réunit deux wāw@@wāw@@ jumeaux dans un même mot : l’un est supprimé par répulsion pour la succession de deux graphies identiques, après examen du second wāw@@wāw@@, qui peut appartenir à la racine ou être additif comme le wāw@@wāw@@ du pluriel. Le détail des lieux figure au commentaire ; la leçon renvoie là encore à l’édition imprimée pour le recensement, sans restitution de mémoire."
+      },
+      {
+        "cible": "le wāw élidé d’origine est restitué en rouge sur la tablette au cours de la leçon, le rasm du muṣḥaf restant tel quel",
+        "note": "Sur la tablette, le wāw@@wāw@@ élidé d’origine est restitué en rouge au cours de la leçon, tandis que le rasm du muṣḥaf@@muṣḥaf@@ reste tel quel ; l’élément additif n’est pas restitué, et la vocalisation suit la liaison. Ce partage montre ce qu’il faut retenir : la copie coranique fait foi, la restitution rouge n’est qu’un exercice pédagogique qui rend visible l’élision sans altérer le rasm reçu."
+      }
+    ],
+    "points": [
+      "Deux motifs gouvernent l’élision du wāw@@wāw@@ : contentement par la ḍamma@@ḍamma@@ dans les lexèmes d’usage abondant, et rencontre de deux wāw@@wāw@@ jumeaux.",
+      "Les témoins sont le verset 11 de la sourate 17 et le verset 18 de la sourate 96, écrits sans wāw@@wāw@@ par contentement.",
+      "Sur la tablette, l’élidé d’origine est restitué en rouge, le rasm du muṣḥaf@@muṣḥaf@@ restant tel quel, l’additif non restitué."
+    ],
+    "vocabulaire": [
+      {
+        "translit": "wāw",
+        "fr": "la lettre élidée dans ce chapitre",
+        "ar": ""
+      },
+      {
+        "translit": "ḍamma",
+        "fr": "la voyelle qui tient lieu de la lettre élidée",
+        "ar": ""
+      },
+      {
+        "translit": "iktifāʾ",
+        "fr": "le contentement de la voyelle précédente, premier motif",
+        "ar": ""
+      },
+      {
+        "translit": "dāl",
+        "fr": "la lettre dont la voyelle contente le wāw du premier témoin",
+        "ar": ""
+      },
+      {
+        "translit": "ḥamrāʾ",
+        "fr": "le rouge de la restitution tracée sur la tablette",
+        "ar": ""
+      },
+      {
+        "translit": "muṣḥaf",
+        "fr": "la copie coranique dont le rasm fait foi",
+        "ar": ""
+      },
+      {
+        "translit": "yāʾ",
+        "fr": "la lettre du chapitre qui précède dans le poème",
+        "ar": ""
+      },
+      {
+        "translit": "Maʿkūl",
+        "fr": "l’éditeur du commentaire suivi par la leçon",
+        "ar": ""
+      }
+    ]
+  },
+  "pdf-mut23h3a-653": {
+    "resume": "Deuxième leçon : l’élision du nūn@@nūn@@ a un seul motif, la rencontre de deux nūn@@nūn@@ dont le second est additif; on se contente d’un seul par répulsion pour deux graphies jumelles. Chapitre étroit aux lieux recensés par le poème, après celui du wāw@@wāw@@; à la tablette, l’élidé est restitué en rouge, la copie restant telle quelle.",
+    "notes": [
+      {
+        "cible": "la rencontre de deux nūn dont l’un est un additif",
+        "note": "La leçon fixe un double objectif : identifier les lieux d’élision du nūn@@nūn@@ et en connaître le motif. Ce motif est unique, à la différence du chapitre du wāw@@wāw@@ : la rencontre de deux nūn@@nūn@@ dans un mot, dont l’un est un simple additif ; on se contente alors d’un seul, par répulsion pour la succession de deux graphies identiques dans le rasm."
+      },
+      {
+        "cible": "place vers les bays 263-265 environ, juste après le chapitre du wāw",
+        "note": "Les bays du matn ne sont pas restitués dans la notice : la leçon indique seulement leur place, vers les bays 263-265 du poème, juste après le chapitre du wāw@@wāw@@, et renvoie au recensement de l’édition imprimée de 2022. Cette mention atteste la méthode du manuel : aucun vers du poème n’est cité de mémoire, la source imprimée fait foi."
+      },
+      {
+        "cible": "lorsque deux nūn se côtoient dans un mot et que le second est un additif, on se contente d’un seul",
+        "note": "La règle posée par le commentaire est étroite : le poème n’ouvre ce chapitre que pour les lieux recensés, où deux nūn@@nūn@@ se côtoient et le second est additif. Pour chacun, le commentaire précise le mode de restitution en rouge à la leçon ; le recensement et son détail restent à consigner depuis l’édition imprimée, la notice n’en donne pas d’inventaire."
+      },
+      {
+        "cible": "la graphie du muṣḥaf (مُصْحَف) est conservée telle quelle, le nūn élidé est restitué en rouge à l’écrit",
+        "note": "Justification et pratique reprennent le chapitre précédent : comme pour le wāw@@wāw@@, la répulsion pour deux graphies jumelles fonde l’élision. À l’exercice, la graphie du muṣḥaf@@muṣḥaf@@ est conservée telle quelle et le nūn@@nūn@@ élidé est restitué en rouge à l’écrit ; l’élève distingue ainsi la copie coranique, qui fait foi, de la restitution pédagogique tracée sur la tablette pour rendre visible l’élision."
+      }
+    ],
+    "points": [
+      "Un seul motif fonde l’élision du nūn@@nūn@@ : deux nūn@@nūn@@ en un mot dont le second est additif.",
+      "Le chapitre est étroit aux lieux recensés par le poème, vers les bays 263-265, après le chapitre du wāw@@wāw@@.",
+      "La copie coranique est conservée telle quelle ; le nūn@@nūn@@ élidé seul est restitué en rouge à l’écrit."
+    ],
+    "vocabulaire": [
+      {
+        "translit": "nūn",
+        "fr": "la lettre élidée dont un exemplaire est additif",
+        "ar": ""
+      },
+      {
+        "translit": "wāw",
+        "fr": "la lettre du chapitre précédent, même traitement à la tablette",
+        "ar": ""
+      },
+      {
+        "translit": "muṣḥaf",
+        "fr": "la copie coranique conservée telle quelle",
+        "ar": ""
+      },
+      {
+        "translit": "matn",
+        "fr": "le poème dont les bays du chapitre restent à consigner",
+        "ar": ""
+      },
+      {
+        "translit": "Maʿkūl",
+        "fr": "l’éditeur du commentaire suivi par la leçon",
+        "ar": ""
+      },
+      {
+        "translit": "al-maḥḏūf",
+        "fr": "l’élidé, lettre supprimée du rasm et restituée en rouge",
+        "ar": ""
+      },
+      {
+        "translit": "ḥarf",
+        "fr": "la lettre, ici l’un des deux nūn jumeaux",
+        "ar": ""
+      },
+      {
+        "translit": "al-naẓar",
+        "fr": "le regard, terme du titre du commentaire suivi",
+        "ar": ""
+      }
+    ]
+  },
+  "pdf-mut23h3a-654": {
+    "resume": "Quand une lettre lām@@lām@@ se répète dans un mot dont une partie est additive, l’écriture suit le quantum du rasm. Témoins : le nom divin à deux lām sans alif intermédiaire, et le lām de génitif joint au nom divin, réduit à deux lām en ligne, verset 2 de la sourate 1.",
+    "notes": [
+      {
+        "cible": "quand le lām se répète dans un mot et qu’une partie en est additive, l’écriture suit le quantum du rasm",
+        "note": "La règle du chapitre : quand le lām@@lām@@ se répète dans un mot et qu’une partie en est additive, l’écriture suit le quantum du rasm coranique. Les témoins sont dits visibles à chaque page du muṣḥaf@@muṣḥaf@@ : le nom divin, écrit avec deux lām sans alif intermédiaire, et le lām de génitif joint au nom divin ; la répétition de la lettre ne se traduit donc pas toujours par un trait supplémentaire."
+      },
+      {
+        "cible": "le nom divin s’écrit avec deux lām sans alif (أَلِف) intermédiaire, ainsi au premier verset de la sourate 96",
+        "note": "Premier témoin : le nom divin s’écrit avec deux lām@@lām@@ sans alif intermédiaire, ainsi au premier verset de la sourate 96 ; l’alif placée après le premier lām est élidée dans le rasm. L’élève observe donc que la voyelle longue intermédiaire n’est pas tracée, la graphie reçue des copies faisant foi sans analogie ni addition."
+      },
+      {
+        "cible": "Le lām de génitif joint au nom divin se réduit à deux lām en ligne",
+        "note": "Second témoin : le lām@@lām@@ de génitif joint au nom divin, au verset 2 de la sourate 1, où tout le mot se réduit à deux lām en ligne. Le poème recense ensuite les lexèmes du même trait, particules d’emphase et outils d’interpellation ; ce recensement reste à consigner depuis l’édition imprimée, sans inventaire restitué de mémoire."
+      },
+      {
+        "cible": "Le différend rapporté sur certains lieux est discuté chez les commentateurs comme dans le Fatḥ (الفتح) al-manān (المنان) d’Ibn ʿĀshir",
+        "note": "La justification invoque l’allègement et la répulsion pour la triple succession d’une même graphie ; le rasm est un fait reçu, sans analogie. Sur certains lieux, un différend est rapporté et discuté chez les commentateurs, notamment dans le Fatḥ@@Fatḥ@@ al-manān@@al-manān@@ d’Ibn ʿĀshir@@ʿĀshir@@ ; la leçon renvoie là encore à l’édition imprimée pour les lieux du différend, s’ils y figurent."
+      }
+    ],
+    "points": [
+      "Quand le lām@@lām@@ se répète dans un mot dont une partie est additive, l’écriture suit le quantum du rasm coranique.",
+      "Le nom divin s’écrit avec deux lām@@lām@@ sans alif intermédiaire, dès le premier verset de la sourate 96.",
+      "Au verset 2 de la sourate 1, le lām@@lām@@ de génitif joint au nom divin se réduit à deux lām en ligne.",
+      "Motifs : l’allègement et la répulsion pour la triple succession d’une même graphie, fait reçu des copies, sans analogie."
+    ],
+    "vocabulaire": [
+      {
+        "translit": "lām",
+        "fr": "la lettre répétée dont une occurrence est additive",
+        "ar": ""
+      },
+      {
+        "translit": "alif",
+        "fr": "la lettre intermédiaire élidée dans le nom divin",
+        "ar": ""
+      },
+      {
+        "translit": "muṣḥaf",
+        "fr": "la copie coranique dont chaque page offre des témoins",
+        "ar": ""
+      },
+      {
+        "translit": "Fatḥ",
+        "fr": "l’ouvrage d’Ibn ʿĀshir cité pour le différend",
+        "ar": ""
+      },
+      {
+        "translit": "ʿĀshir",
+        "fr": "l’auteur du commentaire cité sur certains lieux",
+        "ar": ""
+      },
+      {
+        "translit": "matn",
+        "fr": "le poème dont les bays du chapitre restent à consigner",
+        "ar": ""
+      },
+      {
+        "translit": "al-maḥḏūf",
+        "fr": "l’élidé, ici l’alif du nom divin supprimée du rasm",
+        "ar": ""
+      },
+      {
+        "translit": "ḥarf",
+        "fr": "la lettre, unité dont l’écriture mesure le quantum",
+        "ar": ""
+      }
+    ]
+  }
+}

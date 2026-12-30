@@ -1,0 +1,2106 @@
+{
+  "livre": "rasm-wa-dabt-6ep",
+  "commentaires": {
+    "18646": {
+      "resume": "Présentation du manuel de sixième année : le poème ʿUmdat (عمدة) al-Bayān (بيان) d’Idrīs (إِدْرِيس) al-Wadghīrī (الوَدْغِيرِيّ) y est commenté par Bahjat al-naẓar (النظر) wa-l-ʿiyān (والعيان), et ses leçons suivent des étapes fixes, depuis les objectifs jusqu’à la préparation de la leçon suivante. La finalité vise les ʿilal (علل) et l’écriture marocaine des muṣḥaf (مُصْحَف) et des alwāḥ (ألواح).",
+      "notes": [
+        {
+          "cible": "avec le souci de la rendre proche de l’apprenant(e) et de la présenter sous la forme la plus aisée et la plus belle parure",
+          "note": "La préparation des contenus repose sur le poème et son commentaire, pris comme matière des leçons ; l’intention avouée est de rendre l’ouvrage proche de l’apprenant(e), sous la forme la plus aisée et la plus belle parure. Ce choix explique le style des notices de ce manuel : chaque leçon reprend la règle établie par le commentaire, ses témoins du muṣḥaf (مُصْحَف) et sa pratique, à la portée des élèves du primaire traditionnel."
+        },
+        {
+          "cible": "les leçons du livre selon des étapes éducatives qui partent de la définition des objectifs",
+          "note": "La séquence annoncée structure toutes les leçons du volume : définition des objectifs, entrée qui relie l’acquis au nouveau, exposé du matn avec explications et questions, analyse resserrée des axes, puis activités d’évaluation, d’exploitation et de développement des capacités ; la leçon se clôt sur une préparation préalable qui dispose l’apprenant(e) à participer à la construction de la leçon suivante."
+        },
+        {
+          "cible": "la pratique en usage chez les Marocains dans l’écriture des muṣḥaf et des tablettes",
+          "note": "La finalité énumérée relie le savoir et son usage: connaître des chapitres importants de la science du rasm, assimiler leurs ʿilal (علل) (leurs causes), comprendre leurs règles et maîtriser leurs prescriptions retrouvées dans les muṣḥaf (مُصْحَف), puis les appliquer à l’écriture du texte coranique selon la pratique reçue chez les Marocains, tant pour les copies que pour les alwāḥ (ألواح) des écoles."
+        },
+        {
+          "cible": "de l’imam Idrīs (إِدْرِيس) al-Wadghīrī, avec son commentaire Bahjat (بَهْجَة) al-naẓar (النَّظَر) wa-l-ʿiyān",
+          "note": "La page liminaire donne l’attribution complète : le poème est « le soutien de l’évidence sur les règles de l’écriture du Coran », le commentaire « la joie du regard et de la vision » ; l’auteur du poème est l’imam Idrīs (إِدْرِيس) al-Wadghīrī (الوَدْغِيرِيّ) et le commentateur Muḥammad (مُحَمَّدٌ) ibn al-ʿArabī (الْعَرَبِيّ) al-Masārī (المساري). La table des matières annonce vingt-neuf entrées, des élisions du wāw (وَاو) et du nūn (نُون) jusqu’aux sources et à l’index."
+        }
+      ],
+      "points": [
+        "Le livre relie chaque leçon à des étapes fixes : objectifs, mise en route, exposé du matn, analyse resserrée, évaluation et préparation de la suivante.",
+        "La finalité joint les ʿilal (علل) à leur application à l’écriture selon la pratique marocaine des muṣḥaf (مُصْحَف) et des alwāḥ (ألواح).",
+        "La table des matières annonce vingt-neuf entrées, des élisions du wāw (وَاو) et du nūn (نُون) aux additions d’alif, aux sources et à l’index."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "ḍabṭ",
+          "fr": "la vocalisation exacte du texte coranique",
+          "ar": "ضبط"
+        },
+        {
+          "translit": "ʿUmdat",
+          "fr": "l’appui, premier terme du titre du poème",
+          "ar": "عمدة"
+        },
+        {
+          "translit": "al-Bayān",
+          "fr": "l’évidence, second terme du titre du poème",
+          "ar": "بيان"
+        },
+        {
+          "translit": "Idrīs",
+          "fr": "l’imam auteur du poème étudié",
+          "ar": "إِدْرِيس"
+        },
+        {
+          "translit": "Bahjat",
+          "fr": "la joie, premier terme du titre du commentaire",
+          "ar": "بَهْجَة"
+        },
+        {
+          "translit": "muṣḥaf",
+          "fr": "la copie coranique où l’élève retrouve les prescriptions",
+          "ar": "مُصْحَف"
+        },
+        {
+          "translit": "ʿilal",
+          "fr": "les causes et motifs de chaque règle de graphie",
+          "ar": "علل"
+        },
+        {
+          "translit": "alwāḥ",
+          "fr": "les tablettes sur lesquelles l’élève trace la restitution",
+          "ar": "ألواح"
+        }
+      ],
+      "auteur": "IA-1, tour R891 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h3a-652": {
+      "resume": "Première leçon du volume : l’élision du wāw (وَاو) obéit à deux motifs, le contentement par la ḍamma (الضم) dans les lexèmes d’usage abondant et la rencontre de deux wāw (وَاو) jumeaux. Témoins : verset 11 de la sourate 17 et verset 18 de la sourate 96. Sur la tablette, l’élidé d’origine est restitué en rouge, l’additif non restitué.",
+      "notes": [
+        {
+          "cible": "qu’il sache restituer l’élidé en rouge (ḥamrāʾ الْحَمْرَاءُ) sur la tablette selon la pratique",
+          "note": "Les objectifs assignés à la leçon sont triples : identifier les lieux d’élision du wāw (وَاو) dans le muṣḥaf (مُصْحَف) des Maghrébins, distinguer les deux motifs de l’élision (le contentement par la ḍamma الضم, dit iktifāʾ الاكتفاء, ou la rencontre de deux lettres jumelles), et savoir restituer l’élidé en rouge sur la tablette selon la pratique ; la compétence visée est graphique autant que discriminante."
+        },
+        {
+          "cible": "le verset 11 de la sourate 17, où yazʿ est écrit sans wāw, le contentement portant sur la ḍamma du dāl",
+          "note": "Le premier motif est le contentement de la voyelle précédente dans les lexèmes familiers d’usage abondant : le verbe du verset 11 de la sourate 17 est écrit sans wāw (وَاو) parce que la ḍamma (الضم) du dāl (دَال) suffit au lecteur, et le second témoin, au verset 18 de la sourate 96, suit le même traitement. Le reste des lieux est renvoyé au recensement du commentaire, à consigner depuis l’édition Maʿkūl (مَعْكُول) de 2022."
+        },
+        {
+          "cible": "est supprimé par répulsion pour la succession des deux graphies, après examen du second wāw",
+          "note": "Le second motif réunit deux wāw (وَاو) jumeaux dans un même mot : l’un est supprimé par répulsion pour la succession de deux graphies identiques, après examen du second wāw (وَاو), qui peut appartenir à la racine ou être additif comme le wāw (وَاو) du pluriel. Le détail des lieux figure au commentaire ; la leçon renvoie là encore à l’édition imprimée pour le recensement, sans restitution de mémoire."
+        },
+        {
+          "cible": "le wāw élidé d’origine est restitué en rouge sur la tablette au cours de la leçon, le rasm du muṣḥaf restant tel quel",
+          "note": "Sur la tablette, le wāw (وَاو) élidé d’origine est restitué en rouge au cours de la leçon, tandis que le rasm du muṣḥaf (مُصْحَف) reste tel quel ; l’élément additif n’est pas restitué, et la vocalisation suit la liaison. Ce partage montre ce qu’il faut retenir : la copie coranique fait foi, la restitution rouge n’est qu’un exercice pédagogique qui rend visible l’élision sans altérer le rasm reçu."
+        }
+      ],
+      "points": [
+        "Deux motifs gouvernent l’élision du wāw (وَاو) : contentement par la ḍamma (الضم) dans les lexèmes d’usage abondant, et rencontre de deux wāw (وَاو) jumeaux.",
+        "Les témoins sont le verset 11 de la sourate 17 et le verset 18 de la sourate 96, écrits sans wāw (وَاو) par contentement.",
+        "Sur la tablette, l’élidé d’origine est restitué en rouge, le rasm du muṣḥaf (مُصْحَف) restant tel quel, l’additif non restitué."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "wāw",
+          "fr": "la lettre élidée dans ce chapitre",
+          "ar": "وَاو"
+        },
+        {
+          "translit": "ḍamma",
+          "fr": "la voyelle qui tient lieu de la lettre élidée",
+          "ar": "الضم"
+        },
+        {
+          "translit": "iktifāʾ",
+          "fr": "le contentement de la voyelle précédente, premier motif",
+          "ar": "الاكتفاء"
+        },
+        {
+          "translit": "dāl",
+          "fr": "la lettre dont la voyelle contente le wāw du premier témoin",
+          "ar": "دَال"
+        },
+        {
+          "translit": "ḥamrāʾ",
+          "fr": "le rouge de la restitution tracée sur la tablette",
+          "ar": "الْحَمْرَاءُ"
+        },
+        {
+          "translit": "muṣḥaf",
+          "fr": "la copie coranique dont le rasm fait foi",
+          "ar": "مُصْحَف"
+        },
+        {
+          "translit": "yāʾ",
+          "fr": "la lettre du chapitre qui précède dans le poème",
+          "ar": "يَا"
+        },
+        {
+          "translit": "Maʿkūl",
+          "fr": "l’éditeur du commentaire suivi par la leçon",
+          "ar": "مَعْكُول"
+        }
+      ],
+      "auteur": "IA-1, tour R891 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h3a-653": {
+      "resume": "Deuxième leçon : l’élision du nūn (نُون) a un seul motif, la rencontre de deux nūn (نُون) dont le second est additif; on se contente d’un seul par répulsion pour deux graphies jumelles. Chapitre étroit aux lieux recensés par le poème, après celui du wāw (وَاو); à la tablette, l’élidé est restitué en rouge, la copie restant telle quelle.",
+      "notes": [
+        {
+          "cible": "la rencontre de deux nūn dont l’un est un additif",
+          "note": "La leçon fixe un double objectif : identifier les lieux d’élision du nūn (نُون) et en connaître le motif. Ce motif est unique, à la différence du chapitre du wāw (وَاو) : la rencontre de deux nūn (نُون) dans un mot, dont l’un est un simple additif ; on se contente alors d’un seul, par répulsion pour la succession de deux graphies identiques dans le rasm."
+        },
+        {
+          "cible": "place vers les bays 263-265 environ, juste après le chapitre du wāw",
+          "note": "Les bays du matn ne sont pas restitués dans la notice : la leçon indique seulement leur place, vers les bays 263-265 du poème, juste après le chapitre du wāw (وَاو), et renvoie au recensement de l’édition imprimée de 2022. Cette mention atteste la méthode du manuel : aucun vers du poème n’est cité de mémoire, la source imprimée fait foi."
+        },
+        {
+          "cible": "lorsque deux nūn se côtoient dans un mot et que le second est un additif, on se contente d’un seul",
+          "note": "La règle posée par le commentaire est étroite : le poème n’ouvre ce chapitre que pour les lieux recensés, où deux nūn (نُون) se côtoient et le second est additif. Pour chacun, le commentaire précise le mode de restitution en rouge à la leçon ; le recensement et son détail restent à consigner depuis l’édition imprimée, la notice n’en donne pas d’inventaire."
+        },
+        {
+          "cible": "la graphie du muṣḥaf (مُصْحَف) est conservée telle quelle, le nūn élidé est restitué en rouge à l’écrit",
+          "note": "Justification et pratique reprennent le chapitre précédent : comme pour le wāw (وَاو), la répulsion pour deux graphies jumelles fonde l’élision. À l’exercice, la graphie du muṣḥaf (مُصْحَف) est conservée telle quelle et le nūn (نُون) élidé est restitué en rouge à l’écrit ; l’élève distingue ainsi la copie coranique, qui fait foi, de la restitution pédagogique tracée sur la tablette pour rendre visible l’élision."
+        }
+      ],
+      "points": [
+        "Un seul motif fonde l’élision du nūn (نُون) : deux nūn (نُون) en un mot dont le second est additif.",
+        "Le chapitre est étroit aux lieux recensés par le poème, vers les bays 263-265, après le chapitre du wāw (وَاو).",
+        "La copie coranique est conservée telle quelle ; le nūn (نُون) élidé seul est restitué en rouge à l’écrit."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "nūn",
+          "fr": "la lettre élidée dont un exemplaire est additif",
+          "ar": "نُون"
+        },
+        {
+          "translit": "wāw",
+          "fr": "la lettre du chapitre précédent, même traitement à la tablette",
+          "ar": "وَاو"
+        },
+        {
+          "translit": "muṣḥaf",
+          "fr": "la copie coranique conservée telle quelle",
+          "ar": "مُصْحَف"
+        },
+        {
+          "translit": "matn",
+          "fr": "le poème dont les bays du chapitre restent à consigner",
+          "ar": "مَتْن"
+        },
+        {
+          "translit": "Maʿkūl",
+          "fr": "l’éditeur du commentaire suivi par la leçon",
+          "ar": "مَعْكُول"
+        },
+        {
+          "translit": "al-maḥḏūf",
+          "fr": "l’élidé, lettre supprimée du rasm et restituée en rouge",
+          "ar": "المحذوف"
+        },
+        {
+          "translit": "ḥarf",
+          "fr": "la lettre, ici l’un des deux nūn jumeaux",
+          "ar": "حرف"
+        },
+        {
+          "translit": "al-naẓar",
+          "fr": "le regard, terme du titre du commentaire suivi",
+          "ar": "النظر"
+        }
+      ],
+      "auteur": "IA-1, tour R891 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h3a-654": {
+      "resume": "Quand une lettre lām (لَام) se répète dans un mot dont une partie est additive, l’écriture suit le quantum du rasm. Témoins : le nom divin à deux lām sans alif intermédiaire, et le lām de génitif joint au nom divin, réduit à deux lām en ligne, verset 2 de la sourate 1.",
+      "notes": [
+        {
+          "cible": "quand le lām se répète dans un mot et qu’une partie en est additive, l’écriture suit le quantum du rasm",
+          "note": "La règle du chapitre : quand le lām (لَام) se répète dans un mot et qu’une partie en est additive, l’écriture suit le quantum du rasm coranique. Les témoins sont dits visibles à chaque page du muṣḥaf (مُصْحَف) : le nom divin, écrit avec deux lām sans alif intermédiaire, et le lām de génitif joint au nom divin ; la répétition de la lettre ne se traduit donc pas toujours par un trait supplémentaire."
+        },
+        {
+          "cible": "le nom divin s’écrit avec deux lām sans alif (أَلِف) intermédiaire, ainsi au premier verset de la sourate 96",
+          "note": "Premier témoin : le nom divin s’écrit avec deux lām (لَام) sans alif intermédiaire, ainsi au premier verset de la sourate 96 ; l’alif placée après le premier lām est élidée dans le rasm. L’élève observe donc que la voyelle longue intermédiaire n’est pas tracée, la graphie reçue des copies faisant foi sans analogie ni addition."
+        },
+        {
+          "cible": "Le lām de génitif joint au nom divin se réduit à deux lām en ligne",
+          "note": "Second témoin : le lām (لَام) de génitif joint au nom divin, au verset 2 de la sourate 1, où tout le mot se réduit à deux lām en ligne. Le poème recense ensuite les lexèmes du même trait, particules d’emphase et outils d’interpellation ; ce recensement reste à consigner depuis l’édition imprimée, sans inventaire restitué de mémoire."
+        },
+        {
+          "cible": "Le différend rapporté sur certains lieux est discuté chez les commentateurs comme dans le Fatḥ (الفتح) al-manān (المنان) d’Ibn ʿĀshir",
+          "note": "La justification invoque l’allègement et la répulsion pour la triple succession d’une même graphie ; le rasm est un fait reçu, sans analogie. Sur certains lieux, un différend est rapporté et discuté chez les commentateurs, notamment dans le Fatḥ (الفتح) al-manān (المنان) d’Ibn ʿĀshir (عَاشِر) ; la leçon renvoie là encore à l’édition imprimée pour les lieux du différend, s’ils y figurent."
+        }
+      ],
+      "points": [
+        "Quand le lām (لَام) se répète dans un mot dont une partie est additive, l’écriture suit le quantum du rasm coranique.",
+        "Le nom divin s’écrit avec deux lām (لَام) sans alif intermédiaire, dès le premier verset de la sourate 96.",
+        "Au verset 2 de la sourate 1, le lām (لَام) de génitif joint au nom divin se réduit à deux lām en ligne.",
+        "Motifs : l’allègement et la répulsion pour la triple succession d’une même graphie, fait reçu des copies, sans analogie."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "lām",
+          "fr": "la lettre répétée dont une occurrence est additive",
+          "ar": "لَام"
+        },
+        {
+          "translit": "alif",
+          "fr": "la lettre intermédiaire élidée dans le nom divin",
+          "ar": "أَلِف"
+        },
+        {
+          "translit": "muṣḥaf",
+          "fr": "la copie coranique dont chaque page offre des témoins",
+          "ar": "مُصْحَف"
+        },
+        {
+          "translit": "Fatḥ",
+          "fr": "l’ouvrage d’Ibn ʿĀshir cité pour le différend",
+          "ar": "الفتح"
+        },
+        {
+          "translit": "ʿĀshir",
+          "fr": "l’auteur du commentaire cité sur certains lieux",
+          "ar": "عَاشِر"
+        },
+        {
+          "translit": "matn",
+          "fr": "le poème dont les bays du chapitre restent à consigner",
+          "ar": "مَتْن"
+        },
+        {
+          "translit": "al-maḥḏūf",
+          "fr": "l’élidé, ici l’alif du nom divin supprimée du rasm",
+          "ar": "المحذوف"
+        },
+        {
+          "translit": "ḥarf",
+          "fr": "la lettre, unité dont l’écriture mesure le quantum",
+          "ar": "حرف"
+        }
+      ],
+      "auteur": "IA-1, tour R891 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h3a-655": {
+      "resume": "La leçon présente la graphie du hamza en début de mot : le hamza initial s’écrit sur l’alif quelle que soit sa voyelle ; l’ouverture et la ḍamma (الضم) paraissent dans la vocalisation du muṣḥaf (مُصْحَف), la kasra y reçoit la marque d’inclinaison des Maghrébins, et les initiales qui dérogent au canon sont gardées sur leur forme reçue, le poème les signalant.",
+      "notes": [
+        {
+          "cible": "maîtriser la règle de la graphie du hamza en début de mot selon sa voyelle",
+          "note": "L’objectif central est de maîtriser la graphie du hamza initial selon sa voyelle, puis de reconnaître les initiales qui dérogent au canon. Le chapitre de la conformité du hamza s’ouvre après les chapitres des lettres additifs ; les bays sont à consigner depuis l’édition 2022, la matière de la leçon étant dressée d’après le commentaire Bahjat al-naẓar (النظر) wa-l-ʿiyān (والعيان) (édition Maʿkūl مَعْكُول 2022)."
+        },
+        {
+          "cible": "à la ḍamma (الضم), sur l’alif, témoin vérifié au verset 5 de la sourate 2",
+          "note": "La règle classe les trois voyelles : à l’ouverture, le hamza est sur l’alif et l’ouverture apparaît à la vocalisation ; à la ḍamma (الضم), il demeure sur l’alif ; à la kasra, il y reste avec la marque d’inclinaison dans la vocalisation des Maghrébins. Les témoins cités sont vérifiés : verset 7 de la sourate 17 pour l’ouverture et la kasra, verset 5 de la sourate 2 pour la ḍamma."
+        },
+        {
+          "cible": "l’alif est la station native du hamza initial ; la voyelle est rendue par la vocalisation sans altérer la lettre",
+          "note": "La justification donne la logique du rasm : l’alif est la station native du hamza initial, la voyelle étant rendue par la vocalisation sans altérer la lettre. Autrement dit, le siège ne change pas avec la voyelle ; seule l’inclinaison maghrébine distingue la kasra, et le matn réserve un traitement particulier aux initiales qu’il déclare divergentes."
+        },
+        {
+          "cible": "Les initiales qui dérogent au canon chez le réputé sont gardées sur leur forme reçue",
+          "note": "Le poème signale les initiales qui dérogent à ce canon dans le rasm chez le réputé : elles sont gardées sur leur forme reçue, sans être ramenées au siège ordinaire. Leur recensement est à consigner depuis l’édition 2022 ; la leçon n’en dresse pas la liste elle-même, méthode constante du manuel, qui renvoie aux recensements officiels de la source imprimée."
+        }
+      ],
+      "points": [
+        "Le hamza initial se pose sur l’alif aux trois voyelles ; seule la vocalisation du muṣḥaf (مُصْحَف) affiche l’ouverture, la ḍamma (الضم) et l’inclinaison.",
+        "À la kasra, la vocalisation maghrébine ajoute la marque d’inclinaison (l’imāla الإمالة), témoin au verset 7 de la sourate 17.",
+        "Les initiales dérogantes du canon restent sur leur forme reçue ; leur recensement est à consigner depuis l’édition imprimée."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "hamza",
+          "fr": "le signe du coup glottal, ici en position initiale du mot",
+          "ar": "هَمْزَة"
+        },
+        {
+          "translit": "alif",
+          "fr": "la première lettre, siège natif du hamza initial",
+          "ar": "أَلِف"
+        },
+        {
+          "translit": "ḍamma",
+          "fr": "la voyelle ou, rendue par la vocalisation sans changer le siège",
+          "ar": "الضم"
+        },
+        {
+          "translit": "imāla",
+          "fr": "l’inclinaison marquée à la kasra dans la vocalisation maghrébine",
+          "ar": "الإمالة"
+        },
+        {
+          "translit": "muṣḥaf",
+          "fr": "la copie coranique où l’on vérifie les témoins cités",
+          "ar": "مُصْحَف"
+        },
+        {
+          "translit": "matn",
+          "fr": "le poème didactique qui signale les initiales divergentes",
+          "ar": "مَتْن"
+        },
+        {
+          "translit": "ḥarf",
+          "fr": "la lettre, ici l’initiale qui garde sa forme reçue",
+          "ar": "حرف"
+        },
+        {
+          "translit": "nuqaṭ",
+          "fr": "les points de vocalisation qui rendent la voyelle visible",
+          "ar": "نقط"
+        }
+      ],
+      "auteur": "IA-1, tour R891 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h3a-656": {
+      "resume": "La leçon traite du hamza figuré en wāw (وَاو) lorsqu’il porte la ḍamma (الضم) ou quiescent précédé d’une lettre ḍammée (ضم), témoin au verset 7 de la sourate 17 ; elle enseigne les lieux limités où le hamza s’élide après quiescente, gardés comme rasm et signalés en rouge, et avertit que le wāw est siège du hamza, non lettre additive.",
+      "notes": [
+        {
+          "cible": "identifier les lieux où le hamza est figuré en wāw",
+          "note": "Les objectifs relient la leçon à la précédente sur l’initiale : il faut désormais identifier les lieux où le hamza est figuré en wāw (وَاو) et connaître ceux où il est élidé après lettre quiescente. Les bays du chapitre de la conformité du hamza sont à consigner depuis l’édition 2022, la comparaison avec la leçon précédente organisant la progression du bloc."
+        },
+        {
+          "cible": "où le hamza ḍammé (ضم) après sīn (سِين) quiescente est tracé sur le wāw",
+          "note": "La règle énonce deux cas : le hamza est figuré en wāw (وَاو) lorsqu’il porte la ḍamma (الضم), ou lorsqu’il est quiescent précédé d’une lettre ḍammée (ضم). Le témoin vérifié est cité au verset 7 de la sourate 17, où le hamza ḍammé (ضم) après sīn (سِين) quiescente est tracé sur le wāw, qui lui sert de siège."
+        },
+        {
+          "cible": "le siège suit la voyelle du hamza, et celle de l’avant-dernière en cas de quiescence",
+          "note": "La justification rattache la figuration à la voyelle : le siège suit la voyelle du hamza, et celle de l’avant-dernière en cas de quiescence, la ḍamma (الضم) appelant le wāw (وَاو). Quant à l’élision, elle est motivée par l’abondance de l’usage et l’assurance de la jonction, comme l’établissent les maîtres du rasm aux chapitres du hamza."
+        },
+        {
+          "cible": "figurer en wāw ne signifie pas écrire un wāw libre supplémentaire",
+          "note": "L’avertissement prévient une erreur fréquente : figurer en wāw (وَاو) n’ajoute pas un wāw libre au mot, le hamza étant tracé sur la forme du wāw comme siège. Quant aux lexèmes limités dont le hamza s’élide au voisinage d’une quiescente, leurs lieux sont gardés comme rasm et signalés en rouge à la leçon ; leur recensement est à consigner depuis l’édition imprimée."
+        }
+      ],
+      "points": [
+        "Le hamza ḍammé (ضم), ou quiescent après lettre ḍammée (ضم), est figuré en wāw (وَاو) ; témoin au verset 7 de la sourate 17.",
+        "Des lexèmes limités perdent leur hamza au voisinage d’une quiescente ; leurs lieux sont gardés comme rasm et signalés en rouge.",
+        "Dans ce cas, le wāw (وَاو) est siège du hamza, non lettre additive ; on n’écrit pas de wāw libre supplémentaire."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "wāw",
+          "fr": "la lettre qui sert de siège au hamza dans les cas de la leçon",
+          "ar": "وَاو"
+        },
+        {
+          "translit": "ḍamma",
+          "fr": "la voyelle ou qui appelle la figuration en wāw",
+          "ar": "الضم"
+        },
+        {
+          "translit": "ḍammée",
+          "fr": "la lettre voyellée ou qui précède un hamza quiescent",
+          "ar": "ضم"
+        },
+        {
+          "translit": "sīn",
+          "fr": "la lettre quiescente du témoin, devant un hamza tracé sur le wāw",
+          "ar": "سِين"
+        },
+        {
+          "translit": "al-maḥḏūf",
+          "fr": "ce qui est élidé, ici le hamza perdu au voisinage d’une quiescente",
+          "ar": "المحذوف"
+        },
+        {
+          "translit": "iktifāʾ",
+          "fr": "le fait de se contenter du siège appelé par la voyelle",
+          "ar": "الاكتفاء"
+        },
+        {
+          "translit": "matn",
+          "fr": "le poème dont les bays du chapitre sont à consigner",
+          "ar": "مَتْن"
+        },
+        {
+          "translit": "muṣḥaf",
+          "fr": "la copie coranique témoin au verset 7 de la sourate 17",
+          "ar": "مُصْحَف"
+        }
+      ],
+      "auteur": "IA-1, tour R891 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h3a-657": {
+      "resume": "La leçon fixe le statut du hamza qui vient après l’alif : il n’est pas figuré sur l’un des sièges mais tracé sur la ligne, car l’alif a une forme autonome qui ne supporte pas de siège ; témoins au verset 153 de la sourate 4 au milieu du mot et au verset 60 de la sourate 5 à la fin.",
+      "notes": [
+        {
+          "cible": "le hamza qui vient après l’alif n’est pas figuré sur l’un des sièges (karāsī الكراسي) mais tracé sur la ligne",
+          "note": "La règle vise le hamza qui vient après l’alif, au milieu comme en fin de mot : il n’est pas figuré sur l’un des sièges mais tracé sur la ligne, car l’alif a une forme autonome qui ne supporte pas de siège. L’objectif de la leçon est de maîtriser cette graphie au milieu comme à la fin du mot."
+        },
+        {
+          "cible": "au milieu du mot, au verset 153 de la sourate 4, le hamza après l’alif du madd",
+          "note": "Le témoin du milieu du mot est vérifié au verset 153 de la sourate 4 : le hamza après l’alif du madd y est sur la ligne, sans siège. La leçon donne les témoins avec leur sourate et leur verset pour ancrer la règle dans la lecture du muṣḥaf (مُصْحَف) et habituer l’élève à la vérification."
+        },
+        {
+          "cible": "la figuration sur siège est réservée au hamza voisin des lettres de douceur ou d’une lettre voyellée",
+          "note": "La justification précise le domaine de la figuration sur siège : elle est réservée au hamza voisin des lettres de douceur ou d’une lettre voyellée. L’alif ne se prête pas à servir de siège, donc le hamza demeure après lui sur la ligne ; cette forme autonome explique pourquoi la règle vaut au milieu comme à la fin du mot."
+        },
+        {
+          "cible": "à la fin du mot, au verset 60 de la sourate 5, le dernier hamza après l’alif également",
+          "note": "À la fin du mot, le dernier hamza après l’alif est également sur la ligne, témoin vérifié au verset 60 de la sourate 5. Ce qui déroge chez le réputé est signalé par le matn, et les lieux d’exception sont à consigner s’ils figurent au manuel ; la leçon ne dresse donc elle-même aucun inventaire des exceptions."
+        }
+      ],
+      "points": [
+        "Après l’alif, le hamza se trace sur la ligne au milieu et à la fin du mot, sans siège.",
+        "Témoins vérifiés : verset 153 de la sourate 4 au milieu du mot ; verset 60 de la sourate 5 à la fin.",
+        "L’alif, forme autonome, ne supporte pas de siège ; ce qui déroge chez le réputé est signalé par le matn."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "karāsī",
+          "fr": "les sièges sur lesquels le hamza se pose habituellement",
+          "ar": "الكراسي"
+        },
+        {
+          "translit": "alif",
+          "fr": "la lettre de forme autonome qui ne porte pas de siège",
+          "ar": "أَلِف"
+        },
+        {
+          "translit": "madd",
+          "fr": "l’allongement dont l’alif précède le hamza du témoin",
+          "ar": "الْمَدِّ"
+        },
+        {
+          "translit": "muṣḥaf",
+          "fr": "la copie coranique, témoin au verset 153 de la sourate 4",
+          "ar": "مُصْحَف"
+        },
+        {
+          "translit": "matn",
+          "fr": "le poème qui signale ce qui déroge chez le réputé",
+          "ar": "مَتْن"
+        },
+        {
+          "translit": "ḥarf",
+          "fr": "la lettre voisine qui décide du siège du hamza",
+          "ar": "حرف"
+        },
+        {
+          "translit": "ḍabṭ",
+          "fr": "la vocalisation précise qui accompagne la graphie étudiée",
+          "ar": "ضبط"
+        },
+        {
+          "translit": "al-marsūm",
+          "fr": "le tracé du mot, ici la ligne où demeure le hamza",
+          "ar": "مرسوم"
+        }
+      ],
+      "auteur": "IA-1, tour R891 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h3a-658": {
+      "resume": "La leçon traite du hamza quiescent au milieu du mot après lettre voyellée et du hamza final : le quiescent médian est figuré selon la voyelle prépondérante, témoin au verset 153 de la sourate 4 ; le quiescent final s’écrit sur la ligne à l’arrêt et se prononce comme une hāʾ (هاء) lors de la lecture en rond, pratique maghrébine signalée.",
+      "notes": [
+        {
+          "cible": "le hamza quiescent au milieu du mot après lettre voyellée est figuré en tenant compte de la voyelle de ce qui le précède",
+          "note": "La règle concerne le hamza quiescent au milieu du mot après lettre voyellée : il est figuré en tenant compte de la voyelle de ce qui le précède et de sa quiescence. L’objectif demande aussi de distinguer le hamza quiescent du hamza voyellé ; les bays sont à consigner depuis l’édition 2022."
+        },
+        {
+          "cible": "où le hamza quiescent après le sīn (سِين) quiescent est tracé sur la ligne",
+          "note": "Le témoin vérifié est cité au verset 153 de la sourate 4 : le hamza quiescent après le sīn (سِين) quiescent y est tracé sur la ligne, la voyelle de ce qui précède et la quiescence commandant le choix du siège. Ce témoin ancre la distinction demandée entre hamza quiescent et hamza voyellé."
+        },
+        {
+          "cible": "Le hamza quiescent final est écrit sur la ligne à l’arrêt et est prononcé comme une h chez nous lors de la lecture en rond",
+          "note": "Le hamza quiescent final s’écrit sur la ligne à l’arrêt ; chez nous, il se prononce comme une h lors de la lecture en rond, pratique maghrébine signalée par la leçon. Sa vocalisation finale est à consigner telle qu’au manuel, et le recensement des lieux et de leurs sièges est détaillé au commentaire, à consigner depuis l’édition 2022."
+        },
+        {
+          "cible": "Les Arabes ont subordonné le siège du hamza à la voyelle prépondérante entre la sienne et celle de la précédente",
+          "note": "La justification remonte aux Arabes : ils ont subordonné le siège du hamza à la voyelle prépondérante entre la sienne et celle de la précédente. Le quiescent après voyellée suit cette balance d’usage chez le rasm, ce qui fonde la règle médiane de la leçon et la distinction demandée avec le hamza voyellé."
+        }
+      ],
+      "points": [
+        "Le hamza quiescent médian suit la voyelle prépondérante entre la sienne et celle de la lettre précédente.",
+        "Le hamza quiescent final s’écrit sur la ligne à l’arrêt, prononcé comme une hāʾ (هاء) lors de la lecture en rond.",
+        "Le recensement des lieux et de leurs sièges est détaillé au commentaire ; il est à consigner depuis l’édition 2022."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "hāʾ",
+          "fr": "la lettre dont la forme rend le son du hamza final à l’arrêt",
+          "ar": "هاء"
+        },
+        {
+          "translit": "sīn",
+          "fr": "la lettre quiescente du témoin du verset 153",
+          "ar": "سِين"
+        },
+        {
+          "translit": "iktifāʾ",
+          "fr": "le contentement du siège, réglé par la voyelle prépondérante",
+          "ar": "الاكتفاء"
+        },
+        {
+          "translit": "muṣḥaf",
+          "fr": "la copie coranique où se vérifie le témoin médian",
+          "ar": "مُصْحَف"
+        },
+        {
+          "translit": "matn",
+          "fr": "le poème dont les bays sont à consigner",
+          "ar": "مَتْن"
+        },
+        {
+          "translit": "ḥarf",
+          "fr": "la lettre voyellée ou quiescente qui gouverne le siège",
+          "ar": "حرف"
+        },
+        {
+          "translit": "ḍabṭ",
+          "fr": "la vocalisation dont la leçon signale les marques finales",
+          "ar": "ضبط"
+        },
+        {
+          "translit": "nuqaṭ",
+          "fr": "les points de vocalisation qui marquent la voyelle prépondérante",
+          "ar": "نقط"
+        }
+      ],
+      "auteur": "IA-1, tour R891 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h3a-659": {
+      "resume": "L’unité inaugure les hamza finaux au nominatif : le hamza final élevé par la ḍamma (الضم) y est figuré en wāw (وَاو), son rasm épousant la forme voisine de la voyelle. Elle rappelle le canon de la leçon cinq et réserve la conduite à l’arrêt et à la liaison au recensement de l’édition imprimée.",
+      "notes": [
+        {
+          "cible": "Objectifs : connaître le chapitre étroit des hamza finaux ḍammés (ضم) et justifier leur figuration en wāw.",
+          "note": "Les objectifs bornent le chapitre : connaître les lieux où le hamza final porte la ḍamma (الضم) et justifier leur figuration en wāw (وَاو). La leçon demande donc une explication du siège, non un simple constat : la parenté de forme entre la voyelle et la lettre fonde la graphie. Le cadre reste étroit, et le commentaire Bahjat al-naẓar (النظر) wa-l-ʿiyān (والعيان) en recense les lieux limités."
+        },
+        {
+          "cible": "est figuré en wāw sur le siège, son rasm s’adaptant à la forme voisine de la ḍamma.",
+          "note": "La règle centrale de la leçon : quand le hamza final est élevé par la ḍamma (الضم), son siège devient wāw (وَاو), car le rasm s’adapte à la forme voisine de la voyelle ; la lettre épouse la forme de la ḍamma qui la porte. C’est le même canon que celui posé à la leçon cinq, ici appliqué au nominatif final, chez le réputé."
+        },
+        {
+          "cible": "comme établi à la leçon cinq : la ḍamma appelle le wāw ; le final élevé est maintenu sur ce canon chez le réputé.",
+          "note": "La justification renvoie explicitement à la leçon cinq : la ḍamma (الضم) appelle le wāw (وَاو) comme siège, et le hamza final ḍammé (ضم) demeure sur ce canon chez le réputé. La continuité entre les leçons importe : l’élève réutilise un acquis ancien pour lire une leçon nouvelle. Le chapitre reste cependant aux lieux limités, et le commentaire en fixe la liste et la conduite à l’arrêt et à la liaison."
+        },
+        {
+          "cible": "Chapitre étroit aux lieux limités que le commentaire recense, avec la conduite à l’arrêt et à la liaison.",
+          "note": "« Ce qu’il faut retenir » insiste sur l’étroitesse du chapitre : les lieux sont limités et c’est le commentaire qui les recense, avec la conduite à l’arrêt et à la liaison. L’enseignement est double : une règle brève, et une méthode où l’on ne restitue rien de mémoire. Les recensements marqués au fil du cours se consignent depuis la source imprimée, comme les bays du matn."
+        }
+      ],
+      "points": [
+        "Le hamza final élevé par la ḍamma (الضم) se figure en wāw (وَاو) sur le siège du mot.",
+        "La ḍamma (الضم) appelle le wāw (وَاو) : même canon que la leçon cinq, maintenu chez le réputé.",
+        "Chapitre étroit : lieux limités recensus par le commentaire, avec la conduite à l’arrêt et à la liaison."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "hamza",
+          "fr": "la lettre du coup glottal, dont la figuration varie selon la voyelle",
+          "ar": "هَمْزَة"
+        },
+        {
+          "translit": "wāw",
+          "fr": "la lettre servant de siège au hamza portant le son u",
+          "ar": "وَاو"
+        },
+        {
+          "translit": "ḍamma",
+          "fr": "la voyelle brève u, première des voyelles qui tranchent le siège",
+          "ar": "الضم"
+        },
+        {
+          "translit": "ḍammé",
+          "fr": "porteur de la voyelle u, comme le hamza final au nominatif",
+          "ar": "ضم"
+        },
+        {
+          "translit": "al-waṣl",
+          "fr": "la liaison à l’oral, opposée à l’arrêt dans la conduite du final",
+          "ar": "الوصل"
+        },
+        {
+          "translit": "karāsī",
+          "fr": "les sièges des lettres, dont le choix épouse ici la forme de la voyelle",
+          "ar": "الكراسي"
+        },
+        {
+          "translit": "matn",
+          "fr": "le poème versifié dont les vers se consignent depuis l’édition imprimée",
+          "ar": "مَتْن"
+        },
+        {
+          "translit": "muṣḥaf",
+          "fr": "la copie du Coran, référence des graphies du rasm maghrébin",
+          "ar": "مُصْحَف"
+        }
+      ],
+      "auteur": "IA-1, tour R891 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h3a-660": {
+      "resume": "L’unité enseigne la prépondérance des voyelles : si le hamza et la lettre précédente, tous deux voyellés, s’accordent, le siège est compagne, sur l’alif pour l’ouverture, le yāʾ (يَا) pour la kasra, le wāw (وَاو) pour la ḍamma (الضم) ; sinon, l’emporte la plus forte, la kasra. Un témoin du muṣḥaf (مُصْحَف) vérifie la règle.",
+      "notes": [
+        {
+          "cible": "Objectifs : maîtriser la règle de prépondérance entre les deux voyelles dans la figuration du hamza ; l’appliquer aux modèles reçus.",
+          "note": "Les objectifs font de la prépondérance la clé du chapitre : il faut confronter les voyelles du hamza et de la lettre précédente, puis appliquer le résultat aux modèles reçus. La leçon exige donc un raisonnement, pas un déchiffrage passif : l’élève doit savoir trancher entre deux voyelles concurrentes et justifier le siège retenu dans la figuration du hamza."
+        },
+        {
+          "cible": "si elles s’accordent, le hamza est figuré sur leur compagne, ouverture sur l’alif (أَلِف), kasra sur le yāʾ (يَا), ḍamma (الضم) sur le wāw",
+          "note": "Quand les deux voyelles s’accordent, le siège est compagne : l’ouverture porte le hamza sur l’alif, la kasra sur le yāʾ (يَا), la ḍamma (الضم) sur le wāw (وَاو). Chaque voyelle choisit la lettre qui lui ressemble, et la correspondance est totale. Le tableau est simple à retenir ; les modèles kasrés et ḍammés (ضم) en sont recensus au commentaire, à consigner depuis l’édition 2022."
+        },
+        {
+          "cible": "si elles diffèrent, il est figuré sur la plus forte, la kasra étant la plus forte selon le canon déployé dans les sièges.",
+          "note": "Quand les voyelles diffèrent, la plus forte l’emporte : la kasra est la plus forte selon le canon déployé dans les sièges, et le hamza se porte sur le yāʾ (يَا). La justification est remarquable : les Arabes ont fait du siège un suivi de la voyelle, le hamza, lettre légère, trahissant par la lettre la forme de sa voisine ; le rasm s’y conforme par réception."
+        },
+        {
+          "cible": "au verset 153 de la sourate 4, le hamza ouvert après sīn (سِين) ouvert est figuré alif.",
+          "note": "La leçon cite un témoin vérifié : au verset 153 de la sourate 4, le hamza ouvert après sīn (سِين) ouverte est figuré alif. Ce contrôle direct dans le muṣḥaf (مُصْحَف) ancre la règle : la prépondérance n’est pas une théorie, elle se lit dans une graphie attestée. La méthode du manuel privilégie ainsi les témoins vérifiés, tandis que le recensement complet des modèles reste à consigner depuis l’édition 2022."
+        }
+      ],
+      "points": [
+        "Voyelles accordées : siège compagne, sur l’alif, le yāʾ (يَا) ou le wāw (وَاو) selon la voyelle.",
+        "Voyelles différentes : la kasra, voyelle la plus forte, l’emporte selon le canon déployé dans les sièges.",
+        "Témoin vérifié au verset 153 de la sourate 4 : le hamza ouvert après sīn (سِين) est figuré alif."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "hamza",
+          "fr": "la lettre légère dont la graphie suit la voyelle voisine",
+          "ar": "هَمْزَة"
+        },
+        {
+          "translit": "ḍamma",
+          "fr": "la voyelle brève u, l’une des trois voyelles qui tranchent le siège",
+          "ar": "الضم"
+        },
+        {
+          "translit": "alif",
+          "fr": "la lettre servant de siège au hamza portant le son a",
+          "ar": "أَلِف"
+        },
+        {
+          "translit": "yāʾ",
+          "fr": "la lettre servant de siège au hamza portant le son i",
+          "ar": "يَا"
+        },
+        {
+          "translit": "sīn",
+          "fr": "la lettre s, celle du témoin vérifié cité par la leçon",
+          "ar": "سِين"
+        },
+        {
+          "translit": "Fatḥ",
+          "fr": "la voyelle brève a, dite de l’ouverture",
+          "ar": "الفتح"
+        },
+        {
+          "translit": "Dalīl",
+          "fr": "le témoin probant tiré de la copie coranique",
+          "ar": "دليل"
+        },
+        {
+          "translit": "karāsī",
+          "fr": "les sièges des lettres, dont le canon détermine la figuration",
+          "ar": "الكراسي"
+        }
+      ],
+      "auteur": "IA-1, tour R891 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h3a-661": {
+      "resume": "L’unité aborde un chapitre fin : le hamza ḍammé (ضم) après kasra et suivi du wāw (وَاو) du pluriel. La forme réunit trois éléments, kasra avant, ḍamma (الضم) sur le hamza, lettre du pluriel après ; les maîtres ont pesé la voyelle prépondérante tout en ménageant le wāw (وَاو) pour écarter la confusion. Le statut se détaille au matn.",
+      "notes": [
+        {
+          "cible": "Objectifs : aborder la règle fine du chapitre : hamza ḍammé précédé d’une kasra et suivi du wāw du pluriel.",
+          "note": "Les objectifs annoncent une règle fine : le hamza porte une ḍamma (الضم) alors qu’une kasra le précède et que le wāw (وَاو) du pluriel le suit. Trois signes se disputent la même lettre, et la leçon apprend à les peser. Le chapitre est présenté comme délicat ; l’élève doit mesurer combien la figuration exige ici un examen plus attentif que dans les cas ordinaires."
+        },
+        {
+          "cible": "cette forme réunit trois éléments : une kasra avant le hamza, une ḍamma (الضم) sur lui, et le wāw du pluriel après lui.",
+          "note": "La règle décrit une forme à trois éléments : une kasra avant le hamza, une ḍamma (الضم) sur lui, et le wāw (وَاو) du pluriel après lui. Les maîtres ont pesé dans la figuration la voyelle prépondérante, tout en ménageant le wāw du pluriel qui suit, pour que la lettre ne se prête pas à confusion. C’est l’un des chapitres les plus fins de la figuration."
+        },
+        {
+          "cible": "Le statut est détaillé au matn avec ses rares lieux (à consigner : détail et lieux depuis l’édition 2022).",
+          "note": "La leçon se termine par une consigne de méthode : le statut de cette forme est détaillé au matn avec ses rares lieux, à consigner depuis l’édition 2022. On ne restitue donc ni le détail ni la liste des lieux de mémoire ; l’élève revient à la source imprimée. Cette réserve est une marque de rigueur du manuel, qui sépare la règle générale de son inventaire."
+        },
+        {
+          "cible": "la voyelle prépondérante tout en ménageant le wāw du pluriel qui le suit pour que la lettre ne se prête pas à confusion.",
+          "note": "La justification procède en deux temps : d’abord la prépondérance de la voyelle forte, puis l’avertissement sur la fixité du wāw (وَاو) du pluriel, qu’il faut distinguer de la forme du hamza. L’avertissement protège l’élève contre une confusion naturelle entre deux lettres voisines par le tracé. Le chapitre est ainsi parmi les plus fins de la figuration, aux rares lieux que recense le commentaire."
+        }
+      ],
+      "points": [
+        "Forme à trois éléments : kasra avant le hamza, ḍamma (الضم) sur lui, wāw (وَاو) du pluriel après lui.",
+        "La voyelle prépondérante l’emporte, tout en ménageant le wāw (وَاو) du pluriel pour écarter toute confusion.",
+        "Chapitre parmi les plus fins de la figuration : rares lieux, détaillés au matn, à consigner depuis l’édition."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "hamza",
+          "fr": "la lettre dont la graphie fine risque la confusion avec la lettre du pluriel",
+          "ar": "هَمْزَة"
+        },
+        {
+          "translit": "ḍamma",
+          "fr": "la voyelle brève u portée par le hamza en ce chapitre",
+          "ar": "الضم"
+        },
+        {
+          "translit": "ḍammé",
+          "fr": "porteur de la voyelle u, ici après une kasra",
+          "ar": "ضم"
+        },
+        {
+          "translit": "wāw",
+          "fr": "la lettre du pluriel, ménagée après le hamza en ces lieux",
+          "ar": "وَاو"
+        },
+        {
+          "translit": "karāsī",
+          "fr": "les sièges parmi lesquels les maîtres ont pesé la figuration",
+          "ar": "الكراسي"
+        },
+        {
+          "translit": "matn",
+          "fr": "le poème où le statut de cette forme est détaillé",
+          "ar": "مَتْن"
+        },
+        {
+          "translit": "Bahjat",
+          "fr": "titre du commentaire qui guide la rédaction de la leçon",
+          "ar": "بَهْجَة"
+        },
+        {
+          "translit": "Maʿkūl",
+          "fr": "éditeur dont l’édition de 2022 sert de source aux consignes",
+          "ar": "مَعْكُول"
+        }
+      ],
+      "auteur": "IA-1, tour R891 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h3a-662": {
+      "resume": "L’unité traite de la succession de deux graphies : quand la prescription de la voyelle mènerait à une forme voisine d’une autre dans la ligne, le souci de distinction l’emporte chez le réputé. Le matn consacre des bays à ces lieux, à consigner depuis l’édition 2022 ; le motif est d’écarter l’équivoque, la lettre étant l’instrument de la réception.",
+      "notes": [
+        {
+          "cible": "Objectifs : discerner les cas où le siège du hamza semblerait coïncider avec une autre graphie ; connaître la visée du matn en ce chapitre.",
+          "note": "Les objectifs fixent le regard : il s’agit de discerner les cas où le siège du hamza semblerait coïncider avec une autre graphie, et de connaître la visée du matn en ce chapitre. L’élève apprend que le principe des sièges, fondé sur la voyelle, connaît une limite : quand la forme produite ressemble à une autre, la distinction prime sur l’automatisme de la règle."
+        },
+        {
+          "cible": "certains lieux mèneraient la prescription de la voyelle à une forme voisine d’une autre dans la ligne,",
+          "note": "La règle reconnaît une limite du principe : certains lieux mèneraient la prescription de la voyelle à une forme voisine d’une autre dans la ligne. Là, le commentaire ne tranche plus par la voyelle seule : il considère chez le réputé le souci de distinction et la vision du rasm reçu. La graphie du hamza devient ici un choix éclairé, non un reflet mécanique de la voyelle."
+        },
+        {
+          "cible": "Le matn consacre à cela des bays avec leurs lieux (à consigner : lieux et orientation de leur graphie depuis l’édition 2022).",
+          "note": "Le matn consacre à ces lieux des bays dont la leçon renvoie la consignation à l’édition 2022 : lieux et orientation de leur graphie se prennent à la source imprimée, jamais de mémoire. Cette réserve protège l’inventaire délicat du chapitre, où la moindre graphie engage la distinction. L’élève comprend que les vers du poème sont ici un répertoire technique, à relever avec soin."
+        },
+        {
+          "cible": "ce chapitre procède du souci d’écarter l’équivoque : la lettre est l’instrument de la réception,",
+          "note": "La justification éclaire la visée : ce chapitre procède du souci d’écarter l’équivoque, car la lettre est l’instrument de la réception. Ce qui s’y prête à confusion est fixé par les voies de distinction les plus assurées chez les copistes. Le rasm maghrébin apparaît ainsi comme une tradition réfléchie, où chaque graphie retient la forme la plus lisible et la mieux reçue."
+        }
+      ],
+      "points": [
+        "Quand la voyelle mènerait à une forme voisine d’une autre dans la ligne, la distinction l’emporte chez le réputé.",
+        "Le matn consacre des bays à ces lieux, avec l’orientation de leur graphie, à consigner depuis l’édition.",
+        "Motif du chapitre : écarter l’équivoque, la lettre est l’instrument de la réception chez les copistes."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "hamza",
+          "fr": "la lettre dont la graphie cherche à écarter l’équivoque",
+          "ar": "هَمْزَة"
+        },
+        {
+          "translit": "karāsī",
+          "fr": "les sièges dont le principe suit d’abord la voyelle",
+          "ar": "الكراسي"
+        },
+        {
+          "translit": "al-marsūm",
+          "fr": "le tracé reçu, objet du souci de distinction entre formes voisines",
+          "ar": "مرسوم"
+        },
+        {
+          "translit": "ḥarf",
+          "fr": "la lettre, instrument de la réception du rasm reçu",
+          "ar": "حرف"
+        },
+        {
+          "translit": "matn",
+          "fr": "le poème qui consacre des vers aux lieux de ce chapitre",
+          "ar": "مَتْن"
+        },
+        {
+          "translit": "muṣḥaf",
+          "fr": "la copie du Coran d’où proviennent les lieux discutés",
+          "ar": "مُصْحَف"
+        },
+        {
+          "translit": "sharḥ",
+          "fr": "le commentaire qui éclaire la visée du poème",
+          "ar": "شَرْح"
+        },
+        {
+          "translit": "Maʿkūl",
+          "fr": "éditeur de l’édition de 2022, source des consignes",
+          "ar": "مَعْكُول"
+        }
+      ],
+      "auteur": "IA-1, tour R891 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h3a-663": {
+      "resume": "La leçon fixe le statut de deux hamza qui se rencontrent dans un mot : le rasm représente les deux formes par évidence, le premier hamza sur la ligne, le second figuré par l’alif, pour écarter l’enchevêtrement ; la matière est dressée d’après le commentaire Bahjat al-naẓar (النظر) wa-l-ʿiyān (والعيان) (édition Maʿkūl مَعْكُول 2022), les bays du matn restant à consigner.",
+      "notes": [
+        {
+          "cible": "Objectifs : maîtriser la graphie du mot où deux hamza, ou deux formes de hamza, se rencontrent.",
+          "note": "L’objectif annonce le cœur de la leçon : la graphie du mot où deux hamza, ou deux formes de hamza, se rencontrent. La leçon y répond par une règle unique, éclairée par un témoin vérifié du muṣḥaf (مُصْحَف), et par une justification qui écarte l’enchevêtrement des deux formes voisines ; les lieux plus fins renvoient au commentaire, à consigner depuis l’édition imprimée."
+        },
+        {
+          "cible": "quand deux hamza, ou un hamza et ce qui s’assimile du madd, se rencontrent dans un mot",
+          "note": "La règle couvre deux cas : deux hamza réunis dans un même mot, ou un hamza suivi de ce qui s’assimile du madd. Dans les deux situations, le rasm œuvre à représenter les deux formes par évidence et distinction : la première reste sur la ligne, la seconde prend la forme la plus appropriée, le plus souvent un madd, sans deux hamza voisins écrits."
+        },
+        {
+          "cible": "au verset 14 de la sourate 2, le premier hamza est sur la ligne et le second représenté par l’alif",
+          "note": "Le témoin vérifié est cité avec sa référence exacte : au verset 14 de la sourate 2, le premier hamza demeure sur la ligne et le second est représenté par l’alif, sans que deux hamza voisins soient écrits. La leçon précise que ce témoin est vérifié à toutes les pages de lecture : l’élève rencontrera le procédé à chaque page du muṣḥaf (مُصْحَف) qu’il parcourt."
+        },
+        {
+          "cible": "la voisinage des deux formes gênerait la lecture ; le second est donc représenté par la forme la plus appropriée",
+          "note": "La justification écarte le risque d’enchevêtrement : la voisinage des deux formes gênerait la lecture, le second est donc représenté par la forme la plus appropriée, étant le plus souvent un madd. La leçon ajoute que les lieux joints à l’alif-lām (لَام) de définition et aux yāʾ (يَا) d’annexion sont détaillés au commentaire, à consigner depuis l’édition 2022."
+        }
+      ],
+      "points": [
+        "Deux hamza qui se rencontrent : le rasm représente les deux formes par évidence et distinction, jamais voisins écrits.",
+        "Au verset 14 de la sourate 2, le premier hamza est sur la ligne et le second représenté par l’alif.",
+        "La seconde forme est le plus souvent un madd, les lieux joints à l’alif-lām (لَام) de définition et aux yāʾ (يَا) d’annexion renvoient au commentaire."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "hamza",
+          "fr": "le signe de coupure dont la leçon traite la rencontre de deux formes dans un mot",
+          "ar": "هَمْزَة"
+        },
+        {
+          "translit": "alif",
+          "fr": "la lettre qui figure la seconde forme rencontrée, sans hamza voisin écrit",
+          "ar": "أَلِف"
+        },
+        {
+          "translit": "lām",
+          "fr": "la lettre de l’article de définition, citée parmi les lieux détaillés au commentaire",
+          "ar": "لَام"
+        },
+        {
+          "translit": "yāʾ",
+          "fr": "la lettre d’annexion jointe aux lieux renvoyés au commentaire",
+          "ar": "يَا"
+        },
+        {
+          "translit": "madd",
+          "fr": "l’allongement assimilé à la seconde forme, le plus souvent rencontré",
+          "ar": "الْمَدِّ"
+        },
+        {
+          "translit": "matn",
+          "fr": "le poème dont les bays restent à consigner depuis la source imprimée",
+          "ar": "مَتْن"
+        },
+        {
+          "translit": "muṣḥaf",
+          "fr": "le codex où le témoin est vérifié à toutes les pages de lecture",
+          "ar": "مُصْحَف"
+        },
+        {
+          "translit": "Maʿkūl",
+          "fr": "l’édition 2022 du commentaire, source imprimée de la matière de la leçon",
+          "ar": "مَعْكُول"
+        }
+      ],
+      "auteur": "IA-1, tour R891 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h3a-664": {
+      "resume": "La leçon recense les lieux d’élision du hamza de liaison, hamz al-waṣl (الوصل) : l’alif-lām (لَام) de définition, l’impératif du trilitère nu, l’impératif augmenté de quatre lettres et au-delà, et la série des noms nommés ; lié, sa prononciation tombe et sa marque, l’alif arquée, demeure dans le rasm ; les bays restent à consigner depuis l’édition Maʿkūl (مَعْكُول) 2022.",
+      "notes": [
+        {
+          "cible": "Objectifs : recenser les lieux d’élision du hamza de liaison à la jonction ; les maîtriser sur la tablette.",
+          "note": "L’objectif demande deux choses : recenser les lieux d’élision du hamza de liaison à la jonction, puis les maîtriser sur la tablette. Le chapitre est annoncé comme vaste, placé entre la figuration du hamza et les lettres additis ; ses bays restent à consigner depuis la source imprimée, sans restitution de mémoire."
+        },
+        {
+          "cible": "lié, sa prononciation tombe et sa marque accoutumée demeure dans le rasm",
+          "note": "La règle porte sur la jonction : séparé de ce qui le précède, le hamza de liaison se prononce ; lié, sa prononciation tombe et sa marque accoutumée demeure dans le rasm. Ses grands recensements sont donnés un à un, avec témoin vérifié pour chacun : l’alif-lām (لَام) de définition aux lām (لَام) lunaire et solaire, l’impératif du trilitère nu, l’impératif augmenté, la série des noms nommés."
+        },
+        {
+          "cible": "le hamza d’impératif du trilitère nu, témoin vérifié au premier verset de la sourate 96",
+          "note": "Les témoins sont vérifiés avec leurs références : l’impératif du trilitère nu au premier verset de la sourate 96 ; l’impératif du verbe augmenté de quatre lettres et au-delà au verset 61 de la sourate 2, exemples du quadrilitère et de l’hexalitère à consigner depuis le manuel ; et la série des noms nommés, dont le recensement accoutumé est déployé au matn, à consigner depuis l’édition 2022."
+        },
+        {
+          "cible": "les Arabes ont divisé le hamza en hamza de coupure et de liaison ; celui de liaison, léger d’emploi et abondant en rotation",
+          "note": "La justification rappelle que les Arabes ont divisé le hamza en hamza de coupure et de liaison : celui de liaison, léger d’emploi et abondant en rotation, s’est réduit en ligne à la marque de l’alif arquée, sans forme de hamza entière. C’est ce motif d’allègement qui explique la graphie du muṣḥaf (مُصْحَف) maghrébin à chaque jonction."
+        }
+      ],
+      "points": [
+        "Le hamza de liaison n’est prononcé que séparé de ce qui précède ; lié, sa marque, l’alif arquée, demeure.",
+        "Ses lieux : l’alif-lām (لَام) de définition, impératif du trilitère nu, impératif augmenté de quatre lettres et au-delà, noms nommés.",
+        "Hamza léger d’emploi et abondant en rotation : la ligne le réduit à la marque de l’alif arquée, sans forme entière."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "al-waṣl",
+          "fr": "le hamza de liaison, élidé en prononciation quand il est lié",
+          "ar": "الوصل"
+        },
+        {
+          "translit": "l’alif-lām",
+          "fr": "l’article de définition, premier lieu d’élision recensé par la leçon",
+          "ar": "لَام"
+        },
+        {
+          "translit": "lām",
+          "fr": "la lettre de l’article, lunaire ou solaire, témoin vérifié au verset 2 de la sourate 2",
+          "ar": "لَام"
+        },
+        {
+          "translit": "hamza",
+          "fr": "le signe dont la forme liée tombe en prononciation",
+          "ar": "هَمْزَة"
+        },
+        {
+          "translit": "alif",
+          "fr": "la lettre qui porte l’arc de liaison dans le rasm",
+          "ar": "أَلِف"
+        },
+        {
+          "translit": "matn",
+          "fr": "le poème où est déployé le recensement accoutumé des noms nommés",
+          "ar": "مَتْن"
+        },
+        {
+          "translit": "muṣḥaf",
+          "fr": "le codex où chaque témoin de la leçon est vérifié",
+          "ar": "مُصْحَف"
+        },
+        {
+          "translit": "Maʿkūl",
+          "fr": "l’édition 2022 du commentaire, source des recensements à consigner",
+          "ar": "مَعْكُول"
+        }
+      ],
+      "auteur": "IA-1, tour R891 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h3a-665": {
+      "resume": "Leçon de continuité : elle parachève le chapitre de l’élision du hamza de liaison. L’alif-lām (لَام) jointe aux pronoms relatifs et aux noms fixes garde une graphie pareille ; certains lieux, tranchés malgré l’identité de forme, restent à la coupure pour le différé de sens ; à l’encre rouge, le hamza lié est repris à la dictée d’enseignement, le rasm demeurant tel quel.",
+      "notes": [
+        {
+          "cible": "Objectifs : achever la maîtrise du chapitre : incidence de l’alif-lām (لَام) jointe, exceptions, travail à l’encre rouge.",
+          "note": "L’objectif achève la maîtrise du chapitre entamé : incidence de l’alif-lām (لَام) jointe, exceptions gardées à la coupure, travail à l’encre rouge. La leçon parachève la précédente en traitant ces finesses une à une ; ses bays restent à consigner depuis l’édition 2022, et le recensement des exceptions aussi, sans rien restituer de mémoire."
+        },
+        {
+          "cible": "l’incidence du hamza de liaison de l’alif-lām sur les pronoms relatifs et sur les noms fixes, leur graphie étant pareille",
+          "note": "Première finesse traitée : l’incidence du hamza de liaison de l’alif-lām (لَام) sur les pronoms relatifs et sur les noms fixes, leur graphie restant pareille. Le récapitulatif de la leçon le confirme : l’alif-lām de liaison jointe à ces mots garde une graphie identique, ce qui fixe l’attendu essentiel de cette première partie."
+        },
+        {
+          "cible": "gardés à la coupure pour le différéend de sens, telle la distinction entre le relatif et ses consoeurs chez le réputé",
+          "note": "Seconde finesse : certains lieux dont le hamza a été tranché malgré l’identité de forme restent gardés à la coupure pour le différé de sens, telle la distinction entre le relatif et ses consœurs chez le réputé. L’exception a son siège là où le sens a requis la graphie coupée par réception arrêtée ; le détail du sens différenciant est à consigner."
+        },
+        {
+          "cible": "le hamza lié est repris en rouge à la dictée d’enseignement, le rasm demeurant tel quel",
+          "note": "C’est le travail pratique de la leçon : l’alif de liaison porte l’arc, et le hamza lié est repris en rouge à la dictée d’enseignement, le rasm demeurant tel quel. La reprise en encre rouge, propre à la pratique maghrébine, rend sensible la prononciation tombée que la graphie conserve, sans jamais toucher au trait du rasm."
+        }
+      ],
+      "points": [
+        "L’alif-lām (لَام) de liaison jointe aux pronoms relatifs et aux noms fixes garde une graphie pareille.",
+        "Des lieux gardés à la coupure malgré l’identité de forme, pour le différé de sens chez le réputé.",
+        "L’alif de liaison porte l’arc ; le hamza lié repris en rouge à la dictée d’enseignement, le rasm tel quel."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "al-waṣl",
+          "fr": "le hamza de liaison dont la leçon achève les lieux d’élision",
+          "ar": "الوصل"
+        },
+        {
+          "translit": "l’alif-lām",
+          "fr": "l’article joint aux pronoms relatifs et aux noms fixes, graphie pareille",
+          "ar": "لَام"
+        },
+        {
+          "translit": "hamza",
+          "fr": "le signe lié repris en rouge à la dictée d’enseignement",
+          "ar": "هَمْزَة"
+        },
+        {
+          "translit": "alif",
+          "fr": "la lettre qui porte l’arc de liaison",
+          "ar": "أَلِف"
+        },
+        {
+          "translit": "matn",
+          "fr": "le poème dont les bays restent à consigner depuis l’édition",
+          "ar": "مَتْن"
+        },
+        {
+          "translit": "muṣḥaf",
+          "fr": "le codex dont la graphie demeure telle quelle sous la reprise rouge",
+          "ar": "مُصْحَف"
+        },
+        {
+          "translit": "Maʿkūl",
+          "fr": "l’édition 2022 qui fixe le recensement des exceptions à consigner",
+          "ar": "مَعْكُول"
+        },
+        {
+          "translit": "Bahjat",
+          "fr": "le commentaire qui détaille le sens différenciant chez le réputé",
+          "ar": "بَهْجَة"
+        }
+      ],
+      "auteur": "IA-1, tour R891 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h3a-666": {
+      "resume": "La leçon ouvre le chapitre des alif additis : l’alif séparative suit le wāw (وَاو) du pluriel dans les verbes, graphique et non prononcée ; des lexèmes reçoivent une alif adhésive par rasm purement reçu ; les alif de l’arrêt s’ajoutent à l’arrêt et non à la liaison ; la justification invoque trois motifs, dont la réception arrêtée des premiers muṣḥaf (مُصْحَف).",
+      "notes": [
+        {
+          "cible": "Objectifs : connaître le chapitre des alif additis et ses formes les plus répandues",
+          "note": "L’objectif fixe le programme : connaître le chapitre des alif additis et ses formes les plus répandues, à savoir l’alif séparative, les alif de l’arrêt et les alif adhérant aux lexèmes. Ce chapitre ouvre la série des lettres additis du manuel, vers les bays 285 et suivantes environ, texte à consigner depuis l’édition 2022."
+        },
+        {
+          "cible": "l’alif séparative est l’alif additive après le wāw (وَاو) du pluriel dans les verbes, qui sépare celui-ci d’un autre wāw",
+          "note": "La règle définit l’alif séparative : une alif additive après le wāw (وَاو) du pluriel dans les verbes, qui sépare celui-ci d’un autre wāw ; graphique et non prononcée, elle s’élide à certains arrêts. Elle répond au motif séparatif : empêcher que le pluriel ne se confonde avec autre chose, comme le précise la justification de la leçon."
+        },
+        {
+          "cible": "verset 61 de la sourate 2, verset 7 de la sourate 59 à deux reprises, verset 153 de la sourate 4",
+          "note": "Les témoins vérifiés sont cités avec références : verset 61 de la sourate 2, verset 7 de la sourate 59 à deux reprises, verset 153 de la sourate 4 ; dans tous, le wāw (وَاو) du pluriel est suivi de l’alif additive. Le même inventaire revient dans le récapitulatif final, preuve que ces lieux sont à maîtriser sur la tablette."
+        },
+        {
+          "cible": "alif ajoutés en fin (في) de mot à l’arrêt et non à la liaison, comme il est de règle dans certaines formes verbales",
+          "note": "Les alif de l’arrêt sont ajoutés en fin de mot à l’arrêt et non à la liaison, comme il est de règle dans certaines formes verbales ; leur fixation chez les Maghrébins est détaillée, lieux et mérite de l’arrêt face à la liaison à consigner. La justification y ajoute une réception arrêtée des premiers muṣḥaf (مُصْحَف)."
+        }
+      ],
+      "points": [
+        "L’alif séparative suit le wāw (وَاو) du pluriel dans les verbes : graphique, non prononcée, élidée à certains arrêts.",
+        "Témoins : verset 61 de la sourate 2, verset 7 de la sourate 59 à deux reprises, verset 153 de la sourate 4.",
+        "Des lexèmes reçoivent une alif adhésive par rasm purement reçu ; les alif de l’arrêt s’ajoutent à l’arrêt, non à la liaison."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "alif",
+          "fr": "la lettre dont les additions font l’objet du chapitre",
+          "ar": "أَلِف"
+        },
+        {
+          "translit": "wāw",
+          "fr": "la lettre du pluriel verbal suivie de l’alif séparative",
+          "ar": "وَاو"
+        },
+        {
+          "translit": "matn",
+          "fr": "le poème qui recense les lexèmes à alif adhésive",
+          "ar": "مَتْن"
+        },
+        {
+          "translit": "muṣḥaf",
+          "fr": "le premier codex dont la réception arrêtée justifie l’addition",
+          "ar": "مُصْحَف"
+        },
+        {
+          "translit": "Maʿkūl",
+          "fr": "l’édition 2022 qui fournit les recensements à consigner",
+          "ar": "مَعْكُول"
+        },
+        {
+          "translit": "Bahjat",
+          "fr": "le commentaire d’après lequel la matière de la leçon est dressée",
+          "ar": "بَهْجَة"
+        },
+        {
+          "translit": "al-naẓar",
+          "fr": "terme du titre du commentaire, le regard porté sur le rasm",
+          "ar": "النظر"
+        },
+        {
+          "translit": "wa-l-ʿiyān",
+          "fr": "terme du titre du commentaire, l’examen attentif du texte",
+          "ar": "والعيان"
+        }
+      ],
+      "auteur": "IA-1, tour R891 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h3a-667": {
+      "resume": "Leçon qui parachève l’addition des alif : à l’arrêt sur le verbe au wāw (وَاو) du pluriel, on se tait sur la ḍamma (الضم) précédente, le rasm du muṣḥaf (مُصْحَف) demeurant tel quel ; l’alif du pluriel est séparative, sans madd visé, le reste des lieux est fixé au matn, à consigner depuis l’édition Maʿkūl (مَعْكُول) 2022.",
+      "notes": [
+        {
+          "cible": "Objectifs : compléter le statut de l’alif séparative à la liaison et à l’arrêt ; aborder le reste des lieux de l’alif additive.",
+          "note": "Cette leçon parachève la précédente : elle complète le statut de l’alif séparative à la liaison et à l’arrêt, puis aborde le reste des lieux de l’alif additive. Comme le manuel est un scan sans couche texte, les bays du matn et les recensements officiels restent à consigner depuis l’édition Maʿkūl (مَعْكُول) 2022 : on ne restitue aucun texte de mémoire, gage de fidélité de la notice-cadre au commentaire."
+        },
+        {
+          "cible": "à l’arrêt sur le verbe terminé par le wāw (وَاو) du pluriel, on se tait sur la ḍamma (الضم) précédente",
+          "note": "La règle d’arrêt : sur le verbe terminé par le wāw (وَاو) du pluriel, on se tait sur la ḍamma (الضم) précédente au cours de la tablette, sans prononcer ni wāw ni alif, le rasm du muṣḥaf (مُصْحَف) demeurant tel quel. La formulation normative du manuel pour cet arrêt est marquée à consigner : la notice-cadre la réserve depuis l’édition Maʿkūl (مَعْكُول) 2022, sans restituer aucun texte de mémoire."
+        },
+        {
+          "cible": "Justification : comme au fondement du chapitre ; l’arrêt conserve chez les Maghrébins la ḍamma antérieure au wāw du pluriel",
+          "note": "La justification renvoie au fondement du chapitre : à l’arrêt, les Maghrébins conservent la ḍamma (الضم) antérieure au wāw (وَاو) du pluriel pour garder la face du mot. Autrement dit, si ni wāw ni alif ne se prononcent, la voyelle demeure pour que la forme reste reconnaissable ; le rasm du muṣḥaf (مُصْحَف) n’en est pas modifié, la leçon séparant nettement la lecture orale de la graphie écrite."
+        },
+        {
+          "cible": "L’alif qui suit le wāw du pluriel est séparative, sans madd visé, distinction exercée à l’écriture sur la tablette.",
+          "note": "L’alif qui suit le wāw (وَاو) du pluriel des verbes est séparative : elle ne vise aucun madd, à la différence de l’alif d’origine, et cette distinction sert de banc d’entraînement à l’écriture sur la tablette. Le reste des lieux recensés de l’addition est fixé au matn ; conformément à la méthode du manuel, ce recensement est à consigner depuis l’édition imprimée, jamais restitué de mémoire."
+        }
+      ],
+      "points": [
+        "À l’arrêt sur le verbe au wāw (وَاو) du pluriel, on se tait sur la ḍamma (الضم) précédente, ni wāw ni alif prononcés.",
+        "L’alif qui suit le wāw (وَاو) du pluriel est séparative, sans madd visé, distinction exercée à l’écriture sur la tablette.",
+        "Le reste des lieux recensés de l’addition est fixé au matn ; les bays restent à consigner depuis l’édition Maʿkūl (مَعْكُول) 2022."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "alif",
+          "fr": "lettre étudiée ici : l’alif séparative du pluriel, à distinguer de l’alif d’origine",
+          "ar": "أَلِف"
+        },
+        {
+          "translit": "wāw",
+          "fr": "lettre du pluriel des verbes, terminaison sur laquelle porte la règle d’arrêt",
+          "ar": "وَاو"
+        },
+        {
+          "translit": "ḍamma",
+          "fr": "voyelle conservée à l’arrêt chez les Maghrébins pour garder la face du mot",
+          "ar": "الضم"
+        },
+        {
+          "translit": "muṣḥaf",
+          "fr": "copie coranique du rasm maghrébin, dont la graphie demeure telle quelle à l’arrêt",
+          "ar": "مُصْحَف"
+        },
+        {
+          "translit": "madd",
+          "fr": "allongement visé par une lettre ; l’alif séparative n’en vise aucun",
+          "ar": "الْمَدِّ"
+        },
+        {
+          "translit": "matn",
+          "fr": "corps du poème étudié, dont les bays de la leçon sont à consigner",
+          "ar": "مَتْن"
+        },
+        {
+          "translit": "iktifāʾ",
+          "fr": "fait de se taire sur une voyelle à l’arrêt, ici sur la ḍamma du pluriel",
+          "ar": "الاكتفاء"
+        },
+        {
+          "translit": "alwāḥ",
+          "fr": "tablettes d’écriture des élèves, banc d’entraînement de la distinction apprise en leçon",
+          "ar": "ألواح"
+        }
+      ],
+      "auteur": "IA-1, tour R891 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h3a-668": {
+      "resume": "Leçon sur l’addition du yāʾ (يَا) : cette lettre s’ajoute en des lieux précis connus par réception des muṣḥaf (مُصْحَف) des grandes villes, sans analogie ; les maîtres du rasm ont le plus souvent allégué l’imāla (الإمالة) et l’évidence linéaire du mot ; le recensement des lexèmes versifiés et leur vocalisation restent à consigner depuis l’édition Maʿkūl (مَعْكُول) 2022.",
+      "notes": [
+        {
+          "cible": "Objectifs : savoir que le yāʾ s’ajoute dans des lieux recensés ; en connaître les motifs.",
+          "note": "Deux objectifs : savoir que le yāʾ (يَا) s’ajoute dans des lieux recensés, puis en connaître les motifs. La leçon pose d’emblée la méthode : ce chapitre n’est pas un canon où les mots s’enregistrent par analogie, mais un recensement reçu ; les bays du matn dédiés à cette addition restent d’ailleurs à consigner depuis l’édition Maʿkūl (مَعْكُول) 2022."
+        },
+        {
+          "cible": "le yāʾ fait partie des lettres que le rasm ajoute en des lieux précis, connus par réception des muṣḥaf (مُصْحَف) des grandes villes.",
+          "note": "Le yāʾ (يَا) fait partie des lettres que le rasm ajoute en des lieux précis, connus par réception des muṣḥaf (مُصْحَف) des grandes villes : le chapitre n’est donc pas un canon où l’on enregistre des mots par analogie, c’est un recensement et une réception. Les lieux versifiés par le nāẓim (النَّاظِم) sont précisément les lexèmes reçus de nos muṣḥaf, et le recensement de ces lexèmes, avec leur vocalisation, reste à consigner."
+        },
+        {
+          "cible": "les maîtres du rasm ont le plus souvent justifié les yāʾ additis par deux choses : l’inclinaison (imāla الإمالة) selon laquelle le mot se lit",
+          "note": "Les maîtres du rasm ont le plus souvent justifié les yāʾ (يَا) additis par deux choses. Première raison : l’imāla (الإمالة) selon laquelle le mot se lit chez certains, la graphie y épousant sa forme. Seconde raison : l’évidence linéaire de la forme du mot, pour qu’il ne se confonde pas avec un autre. Tout cela est arrêté, sans analogie : les motifs sont reçus, non déduits."
+        },
+        {
+          "cible": "Le commentaire expose les lexèmes versifiés avec leurs modes de vocalisation par inclinaison et autres.",
+          "note": "Le commentaire Bahjat expose les lexèmes versifiés avec leurs modes de vocalisation, par inclinaison et autres : l’élève découvre que la même addition peut se lire diversement selon les lexèmes. Le recensement détaillé et ces modes de vocalisation demeurent à consigner depuis l’édition Maʿkūl (مَعْكُول) 2022, la leçon se bornant à poser la règle, ses motifs et la méthode de réception."
+        }
+      ],
+      "points": [
+        "Le yāʾ (يَا) s’ajoute en des lieux précis connus par réception des muṣḥaf (مُصْحَف) des grandes villes, sans analogie.",
+        "Motifs le plus souvent allégués : l’imāla (الإمالة) dont la graphie épouse la forme, et l’évidence linéaire du mot pour ne pas se confondre.",
+        "Les lieux versifiés par le nāẓim (النَّاظِم) sont les lexèmes reçus ; leur recensement et leur vocalisation restent à consigner."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "yāʾ",
+          "fr": "lettre ajoutée par le rasm en des lieux précis recensés, objet du chapitre",
+          "ar": "يَا"
+        },
+        {
+          "translit": "ʿilal",
+          "fr": "motifs allégués pour justifier une addition, ici les deux raisons des yāʾ",
+          "ar": "علل"
+        },
+        {
+          "translit": "imāla",
+          "fr": "inclinaison de lecture selon laquelle le mot se lit, première raison alléguée",
+          "ar": "الإمالة"
+        },
+        {
+          "translit": "nāẓim",
+          "fr": "auteur du poème, qui a versifié les lieux de l’addition",
+          "ar": "النَّاظِم"
+        },
+        {
+          "translit": "muṣḥaf",
+          "fr": "copies coraniques des grandes villes dont la réception fait connaître les lieux",
+          "ar": "مُصْحَف"
+        },
+        {
+          "translit": "al-amṣār",
+          "fr": "les grandes villes, d’où proviennent les muṣḥaf qui ont reçu ces graphies",
+          "ar": "الأمصار"
+        },
+        {
+          "translit": "matn",
+          "fr": "corps du poème, dont les bays de l’addition du yāʾ sont à consigner",
+          "ar": "مَتْن"
+        },
+        {
+          "translit": "Maʿkūl",
+          "fr": "édition 2022 du commentaire, source des recensements à consigner",
+          "ar": "مَعْكُول"
+        }
+      ],
+      "auteur": "IA-1, tour R891 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h3a-669": {
+      "resume": "Leçon sur l’addition du wāw (وَاو), pareille à celle du yāʾ (يَا) : elle est ajoutée comme lettre dans des lexèmes recensés de réception connue, sans analogie ; le nāẓim (النَّاظِم) a compté leurs lieux, le commentaire expose leur vocalisation et leur conduite à l’arrêt, l’inventaire restant à consigner depuis l’édition Maʿkūl (مَعْكُول) 2022.",
+      "notes": [
+        {
+          "cible": "Objectifs : savoir que le wāw, de même, s’ajoute dans des lexèmes recensés ; y ramener l’expérience du chapitre du yāʾ (يَا).",
+          "note": "Deux objectifs : savoir que le wāw (وَاو) s’ajoute, de même, dans des lexèmes recensés, et y ramener l’expérience du chapitre du yāʾ (يَا). La leçon procède donc en miroir de la précédente : mêmes principes de réception, sans analogie, autre recensement. Les bays du matn de cette addition restent à consigner depuis l’édition Maʿkūl (مَعْكُول) 2022, conformément à la méthode du manuel."
+        },
+        {
+          "cible": "le wāw est comme le yāʾ en ce chapitre : elle est ajoutée comme lettre dans des lexèmes recensés de réception connue, sans analogie.",
+          "note": "Le wāw (وَاو) est comme le yāʾ (يَا) en ce chapitre : elle est ajoutée comme lettre dans des lexèmes recensés de réception connue, sans analogie. La règle n’ouvre donc aucune extension : ce qui est ajouté l’est parce que la réception l’atteste, et rien ne s’ajoute au-delà des lieux comptés. Le nāẓim (النَّاظِم) a d’ailleurs compté ces lieux dans le poème, la notice se contentant de les présenter."
+        },
+        {
+          "cible": "Le nāẓim (النَّاظِم) a compté leurs lieux ; le commentaire expose leur vocalisation et leur conduite à l’arrêt",
+          "note": "Le nāẓim (النَّاظِم) a compté les lieux de ces wāw (وَاو) additives ; le commentaire, lui, expose leur vocalisation et leur conduite à l’arrêt, savoir comment la lettre ajoutée se comporte quand on s’arrête sur le mot. Ce recensement et ces conduites sont à consigner depuis l’édition Maʿkūl (مَعْكُول) 2022 : la notice-cadre livre la règle et renvoie à la source imprimée pour l’inventaire."
+        },
+        {
+          "cible": "l’addition regarde la forme du mot et la face de sa lecture chez les Maghrébins dans la lecture transmise ;",
+          "note": "La justification : l’addition regarde la forme du mot et la face de sa lecture chez les Maghrébins, dans la lecture transmise ; ce qui est gardé comme additif l’est par arrêt reçu, non par raisonnement. La pratique maghrébine préservée dans le muṣḥaf (مُصْحَف) vaut donc preuve : la forme écrite et la face de la lecture se soutiennent l’une l’autre, sans autre autorité que la réception."
+        }
+      ],
+      "points": [
+        "Le wāw (وَاو) est comme le yāʾ (يَا) : ajoutée comme lettre dans des lexèmes recensés de réception connue, sans analogie.",
+        "Le nāẓim (النَّاظِم) a compté leurs lieux ; le commentaire expose leur vocalisation et leur conduite à l’arrêt, à consigner.",
+        "L’addition regarde la forme du mot et la face de sa lecture chez les Maghrébins ; ce qui est gardé l’est par arrêt reçu."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "wāw",
+          "fr": "lettre ajoutée comme les yāʾ dans des lexèmes recensés, objet du chapitre",
+          "ar": "وَاو"
+        },
+        {
+          "translit": "yāʾ",
+          "fr": "lettre du chapitre précédent, modèle auquel la leçon ramène l’expérience",
+          "ar": "يَا"
+        },
+        {
+          "translit": "ḥarf",
+          "fr": "lettre : l’addition du wāw est une addition de lettre dans des lexèmes recensés",
+          "ar": "حرف"
+        },
+        {
+          "translit": "nāẓim",
+          "fr": "poète qui a compté les lieux de ces additions dans le poème",
+          "ar": "النَّاظِم"
+        },
+        {
+          "translit": "muṣḥaf",
+          "fr": "copie coranique où la forme du mot et la face de la lecture se vérifient",
+          "ar": "مُصْحَف"
+        },
+        {
+          "translit": "matn",
+          "fr": "corps du poème, dont les bays de l’addition du wāw sont à consigner",
+          "ar": "مَتْن"
+        },
+        {
+          "translit": "Maʿkūl",
+          "fr": "édition 2022 du commentaire, source du recensement à consigner",
+          "ar": "مَعْكُول"
+        },
+        {
+          "translit": "ʿilal",
+          "fr": "motifs de l’addition : la forme du mot et la face de sa lecture",
+          "ar": "علل"
+        }
+      ],
+      "auteur": "IA-1, tour R891 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h3a-670": {
+      "resume": "Double chapitre : des lexèmes à yāʾ (يَا) tracé redoublé en ligne selon la réception des premiers muṣḥaf (مُصْحَف), puis les mots écrits séparément, liés par le sens mais disjoints dans la graphie ; deux témoins au verset 7 de la sourate 59, dont kay, écrit avec l’alif tronquée dans tout le Coran ; danger : confondre lié et disjoint.",
+      "notes": [
+        {
+          "cible": "reconnaître les lexèmes dont le yāʾ se redouble en ligne ; ouvrir le chapitre des mots écrits séparément",
+          "note": "Deux objectifs : reconnaître les lexèmes dont le yāʾ (يَا) se redouble en ligne, puis ouvrir le chapitre des mots écrits séparément par ses règles les plus répandues. La leçon tient donc les deux chantiers : un premier point sur les lexèmes à yāʾ redoublé, un second qui amorce la série des mots coupés et liés, détaillée aux leçons suivantes."
+        },
+        {
+          "cible": "le premier point concerne des lexèmes particuliers dont le yāʾ est tracé redoublé en ligne selon la réception des premiers muṣḥaf",
+          "note": "Le premier point concerne des lexèmes particuliers dont le yāʾ (يَا) est tracé redoublé en ligne selon la réception des premiers muṣḥaf (مُصْحَف) : la double graphie n’est pas une fantaisie d’écriture, elle atteste une réception ancienne. Le recensement de ces lexèmes est à consigner depuis l’édition Maʿkūl (مَعْكُول) 2022, la notice-cadre n’en dressant pas l’inventaire de mémoire."
+        },
+        {
+          "cible": "deux témoins vérifiés chez nous : le mot ḏī, disjoint sans exception de ce qui le suit, au verset 7 de la sourate 59",
+          "note": "Deux témoins vérifiés chez nous ouvrent le chapitre des mots écrits séparément : au verset 7 de la sourate 59, le premier mot se disjoint sans exception de ce qui le suit ; le second, kay, s’écrit avec l’alif tronquée et disjoint de ce qui suit dans tout le Coran, au même verset. Ces deux cas vérifiés ancrent la règle dans le muṣḥaf (مُصْحَف) lui-même."
+        },
+        {
+          "cible": "la variation linéaire des mots a été choisie comme rasm à fin (في) de distinction,",
+          "note": "La justification cerne le danger du chapitre : confondre lié et disjoint. La variation linéaire des mots a été choisie comme rasm à fin de distinction, et ses lieux sont recensés par réception : la graphie séparée ou liée ne relève donc pas du caprice, elle marque une différence reçue. L’élève apprend à vérifier chaque cas dans le muṣḥaf (مُصْحَف) plutôt qu’à extrapoler depuis la prononciation."
+        }
+      ],
+      "points": [
+        "Des lexèmes particuliers portent le yāʾ (يَا) tracé redoublé en ligne selon la réception des premiers muṣḥaf (مُصْحَف), recensement à consigner.",
+        "Le mot disjoint sans exception de ce qui le suit, et kay écrit avec l’alif tronquée, deux témoins du même verset.",
+        "Danger du chapitre : confondre lié et disjoint ; la variation linéaire a été choisie comme rasm à fin de distinction."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "yāʾ",
+          "fr": "lettre qui se trace redoublée en ligne dans des lexèmes particuliers reçus",
+          "ar": "يَا"
+        },
+        {
+          "translit": "alif",
+          "fr": "lettre tronquée avec laquelle kay s’écrit, disjoint de ce qui suit",
+          "ar": "أَلِف"
+        },
+        {
+          "translit": "muṣḥaf",
+          "fr": "copie coranique où se vérifient les deux témoins cités par la leçon",
+          "ar": "مُصْحَف"
+        },
+        {
+          "translit": "maṣāḥif",
+          "fr": "premières copies coraniques, source de la réception qui fixe la double graphie",
+          "ar": "المصاحف"
+        },
+        {
+          "translit": "al-Qurʾān",
+          "fr": "le Coran, où kay s’écrit avec l’alif tronquée dans tout le texte",
+          "ar": "القرآن"
+        },
+        {
+          "translit": "matn",
+          "fr": "corps du poème, dont les bays des deux chapitres sont à consigner",
+          "ar": "مَتْن"
+        },
+        {
+          "translit": "Maʿkūl",
+          "fr": "édition 2022 du commentaire, source des recensements à consigner",
+          "ar": "مَعْكُول"
+        },
+        {
+          "translit": "ʿilal",
+          "fr": "motif du rasm à fin de distinction entre lié et disjoint",
+          "ar": "علل"
+        }
+      ],
+      "auteur": "IA-1, tour R891 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h3a-671": {
+      "resume": "Ouverture du chapitre des mots liés, pendant des disjoints : mots formant avec le suivant une unité de sens ou d’usage. Témoin ferme : mā (مَا) du blâme, écrite liée au verbe au verset 90 de la sourate 2 ; en regard, le mā interrogatif disjoint au verset 7 de la sourate 59. Le critère de prononciation et de sens vise la maîtrise.",
+      "notes": [
+        {
+          "cible": "Objectifs : ouvrir le chapitre des mots liés par leurs témoins les plus assurés ; le confronter aux disjoints déjà vus.",
+          "note": "La leçon ouvre le chapitre avec les témoins les plus assurés des mots liés, puis le confronte aux disjoints déjà vus pour faire sentir le pendant. La matière est dressée d’après le commentaire Bahjat, édition Maʿkūl (مَعْكُول) 2022 ; les bays du matn et les recensements marqués restent à consigner depuis la source imprimée."
+        },
+        {
+          "cible": "au verset 90 de la sourate 2, mā est écrite liée au verbe en ligne",
+          "note": "Le témoin le plus ferme des liés est la mā (مَا) de l’usage du blâme et de son pendant : au verset 90 de la sourate 2, elle est écrite liée au verbe en ligne, et la leçon ramène le lieu de son confrère chez le réputé. La graduation des autres unités liées de la série reste à consigner depuis l’édition 2022."
+        },
+        {
+          "cible": "le mā interrogatif où l’interruption est servie, au verset 7 de la sourate 59, mā est séparée du verbe",
+          "note": "En regard du lié, le cas disjoint : la mā (مَا) interrogative, où l’interruption est servie par la séparation. Au verset 7 de la sourate 59, elle est séparée du verbe dans le muṣḥaf (مُصْحَف). Les deux versets servent ainsi de pendant l’un à l’autre : l’unité de sens entraîne la lettre jointe, l’usage interrogatif laisse la séparation."
+        },
+        {
+          "cible": "ce dont la prononciation et le sens courent comme un seul mot est lié ; ce où l’interruption sert est disjoint",
+          "note": "La justification pose le critère à la maîtrise : ce dont la prononciation et le sens courent comme un seul mot est lié ; ce où l’interruption sert est disjoint. Recensement et réception priment tout dans l’arrêt de ces graphies. La leçon se clôt par ce qu’il faut retenir, critère et témoins opposés du lié et du disjoint."
+        }
+      ],
+      "points": [
+        "Les liés forment avec le suivant une unité de sens ou d’usage, que la lettre réunit, en pendant des disjoints.",
+        "mā (مَا) du blâme est écrite liée au verbe (sourate 2, verset 90) ; le mā interrogatif reste disjoint (sourate 59, verset 7).",
+        "Critère : ce dont la prononciation et le sens courent comme un seul mot est lié ; recensement et réception priment."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "mā",
+          "fr": "particule du témoin, écrite liée au verbe ou disjointe selon l’usage",
+          "ar": "مَا"
+        },
+        {
+          "translit": "muṣḥaf",
+          "fr": "le Coran copié, où les versets témoins sont vérifiés",
+          "ar": "مُصْحَف"
+        },
+        {
+          "translit": "matn",
+          "fr": "le poème commenté, dont les bays restent à consigner",
+          "ar": "مَتْن"
+        },
+        {
+          "translit": "Bahjat",
+          "fr": "le commentaire qui fournit la matière de la leçon",
+          "ar": "بَهْجَة"
+        },
+        {
+          "translit": "Maʿkūl",
+          "fr": "l’édition de référence du commentaire, datée de 2022",
+          "ar": "مَعْكُول"
+        },
+        {
+          "translit": "ḥarf",
+          "fr": "la lettre qui réunit les mots formant une unité",
+          "ar": "حرف"
+        },
+        {
+          "translit": "al-waṣl",
+          "fr": "la liaison du mot à son suivant dans la ligne",
+          "ar": "الوصل"
+        },
+        {
+          "translit": "al-marsūm",
+          "fr": "le tracé du mot, lié ou disjoint selon le recensement",
+          "ar": "مرسوم"
+        }
+      ],
+      "auteur": "IA-1, tour R891 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h3a-672": {
+      "resume": "La leçon progresse avec les outils-particules : an et ses sœurs, in et ses sœurs, leurs voisines de préposition et de négation ; leurs lieux de liaison et d’interruption suivent l’emploi. Le nāẓim (النَّاظِم) les a versifiés branche par branche, branches à consigner. Deux moteurs de la gradation du rasm : l’abondance d’usage et la crainte de la confusion.",
+      "notes": [
+        {
+          "cible": "progresser dans le chapitre avec les outils-particules : an et ses sœurs, in et ses sœurs",
+          "note": "La leçon avance dans le chapitre avec les outils-particules, an et ses sœurs, in et ses sœurs, et les lieux d’interruption et de liaison entre elles. La matière est dressée d’après le commentaire Bahjat, édition Maʿkūl (مَعْكُول) 2022 ; les bays du matn restent à consigner depuis la source imprimée, aucun texte n’étant restitué de mémoire."
+        },
+        {
+          "cible": "les particules où l’enseignement s’embrouille : an et in avec leurs sœurs ainsi que leurs voisines de préposition et de négation",
+          "note": "La règle place au cœur du chapitre les particules où l’enseignement s’embrouille : an et in avec leurs sœurs, ainsi que leurs voisines de préposition et de négation. Leurs lieux de liaison et d’interruption suivent leur emploi ; le partage du rasm entre lié et disjoint y cherche la clarté de lecture."
+        },
+        {
+          "cible": "leurs lieux de liaison et d’interruption suivent leur emploi, et le nāẓim (النَّاظِم) les a versifiés branche par branche",
+          "note": "Le nāẓim (النَّاظِم) a versifié ces lieux de liaison et d’interruption branche par branche : chaque particule a ses branches, et la leçon renvoie au poème pour les parcourir. Ces branches et la graphie de chaque particule sont marquées à consigner depuis l’édition 2022 ; la leçon n’en donne pas la liste."
+        },
+        {
+          "cible": "l’abondance d’usage et la crainte de la confusion sont les deux moteurs de la gradation du rasm ici",
+          "note": "L’abondance d’usage et la crainte de la confusion sont les deux moteurs de la gradation du rasm ici, ainsi qu’il est arrêté du chapitre. La justification précise le partage : ce qui peut se tenir seul est rangé au disjoint, ce qui ne s’achève que par autrui au lié, en quête de clarté de lecture."
+        }
+      ],
+      "points": [
+        "Les outils-particules du chapitre : an et in avec leurs sœurs, et leurs voisines de préposition et de négation.",
+        "Leurs lieux de liaison et d’interruption suivent l’emploi ; le nāẓim (النَّاظِم) les a versifiés branche par branche.",
+        "Deux moteurs de la gradation du rasm ici : l’abondance d’usage et la crainte de la confusion."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "nāẓim",
+          "fr": "le poète qui a versifié les lieux de chaque particule",
+          "ar": "النَّاظِم"
+        },
+        {
+          "translit": "Naẓm",
+          "fr": "le poème versifié, parcouru branche par branche",
+          "ar": "النَّظْم"
+        },
+        {
+          "translit": "matn",
+          "fr": "le texte du poème dont les bays sont à consigner",
+          "ar": "مَتْن"
+        },
+        {
+          "translit": "Bahjat",
+          "fr": "le commentaire qui éclaire les particules du chapitre",
+          "ar": "بَهْجَة"
+        },
+        {
+          "translit": "Maʿkūl",
+          "fr": "l’édition de référence du commentaire, datée de 2022",
+          "ar": "مَعْكُول"
+        },
+        {
+          "translit": "al-waṣl",
+          "fr": "la liaison au suivant, un des deux lieux du rasm",
+          "ar": "الوصل"
+        },
+        {
+          "translit": "ḥukm",
+          "fr": "ce qui est arrêté du chapitre sur la gradation",
+          "ar": "حكم"
+        },
+        {
+          "translit": "muṣḥaf",
+          "fr": "le Coran copié dont la graphie est ici réglée",
+          "ar": "مُصْحَف"
+        }
+      ],
+      "auteur": "IA-1, tour R891 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h3a-673": {
+      "resume": "Pour consolider le trésor du disjoint vérifié et saisir une autre face de l’interruption, la leçon ajoute un témoin ferme : le syntagme « fils du chemin », cité en composition d’usage, reste tracé disjoint dans le muṣḥaf (مُصْحَف), verset 7 de la sourate 59. La composition idiomatique n’emporte pas la liaison linéaire ; la lettre suit l’arrêt reçu, non l’appréciation du sens.",
+      "notes": [
+        {
+          "cible": "Objectifs : consolider le trésor du disjoint vérifié ; saisir une autre face de l’interruption.",
+          "note": "La leçon consolide le trésor du disjoint vérifié et saisit une autre face de l’interruption : un mot peut former une composition d’usage sans être écrit lié pour autant. La matière est dressée d’après le commentaire Bahjat, édition Maʿkūl (مَعْكُول) 2022 ; les bays du matn restent à consigner depuis la source imprimée."
+        },
+        {
+          "cible": "le syntagme « fils du chemin », cité en motif de composition d’usage",
+          "note": "Le témoin ferme ajouté à ce qui a été vu est le syntagme « fils du chemin », cité en motif de composition d’usage : la langue le porte comme une expression faite, pourtant il reste tracé disjoint dans le muṣḥaf (مُصْحَف). La composition appartient au sens, la graphie au recensement reçu ; le reste de la série est à consigner depuis l’édition 2022."
+        },
+        {
+          "cible": "est tracé disjoint dans le muṣḥaf (مُصْحَف), verset 7 de la sourate 59, preuve que la composition idiomatique n’emporte pas la liaison linéaire",
+          "note": "Le muṣḥaf (مُصْحَف) trace disjoint le syntagme au verset 7 de la sourate 59 : preuve que la composition idiomatique n’emporte pas la liaison linéaire. L’unité de sens ne suffit pas à lier la lettre ; il faut ce qui est établi par le recensement des disjoints, et la leçon poursuit ce recensement au fil de la série."
+        },
+        {
+          "cible": "la lettre suit l’arrêt là où il est établi, non l’appréciation du sens",
+          "note": "La justification avertit que la règle du sens compositionnel ne modifie pas le rasm reçu : la lettre suit l’arrêt là où il est établi, non l’appréciation du sens. L’unité ressentie dans la langue ne déplace donc pas la graphie ; ce qu’il faut retenir oppose l’arrêt reçu au sentiment de la composition."
+        }
+      ],
+      "points": [
+        "La leçon poursuit le recensement des disjoints et ajoute un témoin ferme à ceux déjà vérifiés.",
+        "Le syntagme « fils du chemin », composition d’usage, reste tracé disjoint au verset 7 de la sourate 59.",
+        "La composition idiomatique n’emporte pas la liaison linéaire : la lettre suit l’arrêt reçu, non l’appréciation du sens."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "muṣḥaf",
+          "fr": "le Coran copié où le syntagme est vérifié disjoint",
+          "ar": "مُصْحَف"
+        },
+        {
+          "translit": "matn",
+          "fr": "le poème dont les bays restent à consigner",
+          "ar": "مَتْن"
+        },
+        {
+          "translit": "Bahjat",
+          "fr": "le commentaire qui fournit le témoin et sa justification",
+          "ar": "بَهْجَة"
+        },
+        {
+          "translit": "Maʿkūl",
+          "fr": "l’édition de référence du commentaire, datée de 2022",
+          "ar": "مَعْكُول"
+        },
+        {
+          "translit": "al-marsūm",
+          "fr": "le tracé du mot, disjoint ici malgré le sens",
+          "ar": "مرسوم"
+        },
+        {
+          "translit": "al-waṣl",
+          "fr": "la liaison linéaire que la composition n’emporte pas",
+          "ar": "الوصل"
+        },
+        {
+          "translit": "ḥarf",
+          "fr": "la lettre qui suit l’arrêt reçu, non le sens",
+          "ar": "حرف"
+        },
+        {
+          "translit": "ḥukm",
+          "fr": "l’arrêt établi qui fixe la graphie du mot",
+          "ar": "حكم"
+        }
+      ],
+      "auteur": "IA-1, tour R891 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h3a-674": {
+      "resume": "La leçon recapte le restant de la série des liés et disjoints et le rassemble en canons pratiques d’entraînement pour le travail sur la tablette. Ce qui est arrêté lié dans le matn des premiers muṣḥaf (مُصْحَف) s’écrit lié ; ce qui est arrêté disjoint s’écrit disjoint ; le non documenté relève du canon grammatical général, sans rattachement au rasm recensé.",
+      "notes": [
+        {
+          "cible": "Objectifs : réunir les règles éparses du chapitre en un seul canon ordonné pour le travail sur la tablette.",
+          "note": "Les règles éparses du chapitre sont réunies en un seul canon ordonné pour le travail sur la tablette, où s’exerce l’élève. La matière est dressée d’après le commentaire Bahjat, édition Maʿkūl (مَعْكُول) 2022 ; les bays du matn, marqués à consigner depuis la source imprimée, ne sont jamais restitués de mémoire."
+        },
+        {
+          "cible": "ce qui est arrêté lié dans le matn des premiers muṣḥaf (مُصْحَف) s’écrit lié aujourd’hui, sans le disjoint par imitation",
+          "note": "Premier canon : ce qui est arrêté lié dans le matn des premiers muṣḥaf (مُصْحَف) s’écrit lié aujourd’hui, sans le disjoindre par imitation ; et en miroir, ce qui est arrêté disjoint s’écrit disjoint, sans le lier. L’écrit d’aujourd’hui suit l’arrêté reçu, il n’invente ni liaison ni séparation."
+        },
+        {
+          "cible": "ce qui n’est pas documenté dans le chapitre recensé est traité dans l’enseignement courant par le canon grammatical général",
+          "note": "Ce qui n’est pas documenté dans le chapitre recensé est traité dans l’enseignement courant par le canon grammatical général : il n’est pas rattaché au rasm recensé tant que la chose n’est pas rapportée des copistes de référence. La frontière protège le recensé, elle distingue l’arrêté de l’analogie courante."
+        },
+        {
+          "cible": "sécuriser la frontière entre le chapitre recensé, arrêté, et le chapitre de l’orthographe analogique courante",
+          "note": "La justification donne le but : sécuriser la frontière entre le chapitre recensé, arrêté, et le chapitre de l’orthographe analogique courante, pour que l’arrêté ne se mêle pas à l’effort personnel. Les branches de chaque point renvoient aux bays qui les riment, branches et exemples rimés à consigner depuis l’édition 2022."
+        }
+      ],
+      "points": [
+        "Ce qui est arrêté lié dans le matn des premiers muṣḥaf (مُصْحَف) s’écrit lié ; ce qui est arrêté disjoint s’écrit disjoint.",
+        "Ce qui n’est pas documenté relève du canon grammatical général, sans rattachement au rasm recensé sans rapport des copistes de référence.",
+        "Objectif final : sécuriser la frontière entre l’arrêté reçu et l’effort personnel, pour le travail sur la tablette."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "matn",
+          "fr": "le poème où l’arrêté lié ou disjoint est constaté",
+          "ar": "مَتْن"
+        },
+        {
+          "translit": "maṣāḥif",
+          "fr": "les premiers Corans copiés, témoins de l’arrêt",
+          "ar": "المصاحف"
+        },
+        {
+          "translit": "Bahjat",
+          "fr": "le commentaire qui rassemble les canons de la leçon",
+          "ar": "بَهْجَة"
+        },
+        {
+          "translit": "Maʿkūl",
+          "fr": "l’édition de référence du commentaire, datée de 2022",
+          "ar": "مَعْكُول"
+        },
+        {
+          "translit": "alwāḥ",
+          "fr": "la tablette de travail où s’exerce l’élève",
+          "ar": "ألواح"
+        },
+        {
+          "translit": "ḥukm",
+          "fr": "le canon arrêté qui gouverne chaque graphie",
+          "ar": "حكم"
+        },
+        {
+          "translit": "al-marsūm",
+          "fr": "le tracé du mot, lié ou disjoint selon l’arrêt",
+          "ar": "مرسوم"
+        },
+        {
+          "translit": "al-waṣl",
+          "fr": "la liaison appliquée là où l’arrêté la porte",
+          "ar": "الوصل"
+        }
+      ],
+      "auteur": "IA-1, tour R891 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h3a-675": {
+      "resume": "Cette leçon clôt le chapitre des mots écrits séparément et liés : les lieux des liés et des disjoints sont fixés à la suite selon l’ordre des lettres ou des outils, dans un tableau final à consigner depuis l’édition Maʿkūl (مَعْكُول) ; dictée et répétition sur la tablette tiennent une large part, car le sens seul ne préserve pas l’élève.",
+      "notes": [
+        {
+          "cible": "Objectifs : clore le chapitre par une révision d’ensemble : classement du contenu étudié parmi les recensements du coupé et du lié.",
+          "note": "L’objectif affiché est de clore le chapitre par une révision d’ensemble : l’élève classe le contenu étudié parmi les recensements du coupé et du lié. Ce retour synthétique prépare la garde du mémorisé : les formes séparées et liées doivent être retrouvées sans hésitation, et la dictée sur la tablette y prépare la main."
+        },
+        {
+          "cible": "Bays du matn : (à consigner : texte des bays, édition Maʿkūl 2022).",
+          "note": "Comme dans les autres leçons, les bays du matn ne sont pas restitués : la leçon renvoie au texte des bays de l’édition Maʿkūl (مَعْكُول) 2022, à consigner depuis la source imprimée. Ce renvoi est une information fiable sur la méthode du manuel : aucun texte n’est cité de mémoire dans la matière dressée d’après le commentaire."
+        },
+        {
+          "cible": "les lieux des liés et ceux des disjoints y sont fixés à la suite, selon l’ordre des lettres ou celui des outils",
+          "note": "La règle fixe les lieux des liés et ceux des disjoints à la suite, selon l’ordre des lettres ou celui des outils, tel qu’arrêté par le matn ; le tableau final de mémorisation, dressé dans l’ordre du manuel, est lui aussi à consigner depuis l’édition imprimée, pour affermir la garde du mémorisé."
+        },
+        {
+          "cible": "Le critère du sens seul ne préserve pas de l’erreur si le lié et le disjoint sont fondés sur l’appréciation.",
+          "note": "La justification donne au chapitre sa portée pratique : le critère du sens seul ne préserve pas de l’erreur quand le lié et le disjoint sont fondés sur l’appréciation. D’où la règle de la main : la dictée et la répétition sur la tablette ont ici leur large part, jusqu’à l’affermissement des formes dans la main de l’élève."
+        }
+      ],
+      "points": [
+        "La leçon clôt le chapitre : les lieux des liés et des disjoints sont fixés à la suite, selon l’ordre des lettres ou des outils.",
+        "La dictée et la répétition sur la tablette ont leur large part jusqu’à l’affermissement des formes dans la main de l’élève.",
+        "Ce chapitre a le plus besoin de la règle de la main : le sens seul ne préserve pas de l’erreur."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "matn",
+          "fr": "le texte du poème, repère des recensements officiels du chapitre",
+          "ar": "مَتْن"
+        },
+        {
+          "translit": "Maʿkūl",
+          "fr": "l’éditeur dont l’édition 2022 du commentaire est la source de la leçon",
+          "ar": "مَعْكُول"
+        },
+        {
+          "translit": "Bahjat",
+          "fr": "la joie, premier terme du titre du commentaire suivi",
+          "ar": "بَهْجَة"
+        },
+        {
+          "translit": "al-naẓar",
+          "fr": "le regard, second terme du titre du commentaire",
+          "ar": "النظر"
+        },
+        {
+          "translit": "wa-l-ʿiyān",
+          "fr": "et la vision, dernier terme du titre du commentaire",
+          "ar": "والعيان"
+        },
+        {
+          "translit": "muṣḥaf",
+          "fr": "la copie écrite du Coran où s’observent les graphies séparées et liées",
+          "ar": "مُصْحَف"
+        },
+        {
+          "translit": "alwāḥ",
+          "fr": "les tablettes d’exercice, support de la dictée et de la répétition",
+          "ar": "ألواح"
+        },
+        {
+          "translit": "ʿUmdat",
+          "fr": "l’appui, premier terme du titre du poème étudié",
+          "ar": "عمدة"
+        }
+      ],
+      "auteur": "IA-1, tour R891 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h3a-676": {
+      "resume": "Leçon du canon maghrébin du tāʾ (التاء) féminin : la lettre est écrite libérée, prononcée t à la liaison et h à l’arrêt ; témoins verset 153 de la sourate 4, verset 7 de la sourate 17 ; les premiers muṣḥaf (مُصْحَف) écrivaient la lettre ouverte en totalité ; les bays du matn restent à consigner depuis l’édition Maʿkūl (مَعْكُول).",
+      "notes": [
+        {
+          "cible": "Objectifs : maîtriser le canon maghrébin de la graphie du tāʾ féminin et ses conduites à l’arrêt et à la liaison.",
+          "note": "L’objectif fixe le canon maghrébin de la graphie du tāʾ (التاء) féminin : la lettre est écrite libérée, prononcée t à la liaison et h à l’arrêt. L’élève doit en maîtriser les deux conduites, à l’arrêt et à la liaison, avant de rencontrer les témoins coraniques qui établissent ce principe dans le muṣḥaf (مُصْحَف)."
+        },
+        {
+          "cible": "leur place est après les chapitres des coupés et liés, vers la fin يَفْنَى الْمَاءُ du poème avant la conclusion",
+          "note": "Les bays du chapitre du tāʾ (التاء) absolu restent à consigner depuis l’édition Maʿkūl (مَعْكُول) 2022 : leur place est annoncée après les chapitres des coupés et liés, vers la fin du poème, avant la conclusion. Aucun texte n’est restitué de mémoire ; la leçon renvoie à la source imprimée."
+        },
+        {
+          "cible": "avec la nunation, verset 7 de la sourate 17, où le tāʾ nuné demeure ouvert avec la prononciation du h conservée à l’arrêt",
+          "note": "Trois témoins vérifiés appuient le principe : le verbe au verset 153 de la sourate 4 ; le nom au milieu du mot, même verset ; et le tāʾ (التاء) nuné au verset 7 de la sourate 17, qui demeure ouvert avec la prononciation du h conservée à l’arrêt. Ce qui déroge, s’il figure au manuel, est signalé par le matn."
+        },
+        {
+          "cible": "les premiers muṣḥaf (مُصْحَف) écrivaient les tāʾ féminins ouverts à peu près en totalité",
+          "note": "La justification remonte aux premiers muṣḥaf (مُصْحَف) : ils écrivaient les tāʾ (التاء) féminins ouverts à peu près en totalité, la prononciation les inclinant en h à l’arrêt par usage arabe. La lettre est donc restée sur ce principe, et la vocalisation des tablettes de la leçon considère le h comme simple marque d’arrêt."
+        }
+      ],
+      "points": [
+        "Le tāʾ (التاء) féminin est écrit libéré : prononcé t à la liaison et h à l’arrêt, selon le canon maghrébin.",
+        "Témoins vérifiés : verset 153 de la sourate 4 pour le verbe, verset 7 de la sourate 17 pour le tāʾ (التاء) nuné demeuré ouvert.",
+        "Les premiers muṣḥaf (مُصْحَف) écrivaient les tāʾ (التاء) ouverts en totalité ; la vocalisation des tablettes considère le h comme marque d’arrêt."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "tāʾ",
+          "fr": "la lettre du féminin, écrite libérée dans le rasm maghrébin",
+          "ar": "التاء"
+        },
+        {
+          "translit": "hāʾ",
+          "fr": "le son de l’arrêt conservé quand le tāʾ reste ouvert",
+          "ar": "هاء"
+        },
+        {
+          "translit": "ḍabṭ",
+          "fr": "la vocalisation exacte, ici alignée sur le h de l’arrêt",
+          "ar": "ضبط"
+        },
+        {
+          "translit": "muṣḥaf",
+          "fr": "la copie coranique, témoin des tāʾ féminins ouverts",
+          "ar": "مُصْحَف"
+        },
+        {
+          "translit": "matn",
+          "fr": "le poème qui signale ce qui déroge au principe",
+          "ar": "مَتْن"
+        },
+        {
+          "translit": "Maʿkūl",
+          "fr": "l’éditeur de référence du commentaire, édition 2022",
+          "ar": "مَعْكُول"
+        },
+        {
+          "translit": "alwāḥ",
+          "fr": "les tablettes où la vocalisation de la leçon est dressée",
+          "ar": "ألواح"
+        },
+        {
+          "translit": "al-maghribī",
+          "fr": "l’adjectif du canon maghrébin qui régit la graphie du féminin",
+          "ar": "المغربي"
+        }
+      ],
+      "auteur": "IA-1, tour R891 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h3a-677": {
+      "resume": "Conclusion du poème : la leçon évoque les bonnes manières du porteur du Coran, le savoir comme un dépôt transmis aux générations, mis en moule rimé pour fixer le rasm ; elle montre le nāẓim (النَّاظِم) fidèle à ses devanciers, notamment l’auteur du Mawrid al-Ẓamʾān (الظَّمْآنِ), avec la fierté de ses lignées, et invite à l’humilité envers les savants.",
+      "notes": [
+        {
+          "cible": "Objectifs : évoquer les bonnes manières du porteur du Coran : le savoir est une décharge qui se distribue, et l’humilité accompagne la maîtrise.",
+          "note": "L’objectif éducatif clôt le poème : les bonnes manières du porteur du Coran sont évoquées, le savoir étant une décharge qui se distribue, et l’humilité accompagnant la maîtrise. L’élève apprend que la science ne se garde pas pour soi : elle se transmet avec les manières héritées des savants. La maîtrise technique débouche ici sur une éducation des manières."
+        },
+        {
+          "cible": "ce savoir est un dépôt transmis aux générations, mis en moule rimé facile afin que les étudiants le mémorisent",
+          "note": "Selon la dirāsa (دراسة) du commentateur savant, le nāẓim (النَّاظِم), après avoir achevé les chapitres du poème, y a exprimé que ce savoir est un dépôt transmis aux générations, mis en moule rimé facile afin que les étudiants le mémorisent et que se facilite la fixation du rasm du Coran."
+        },
+        {
+          "cible": "Le nāẓim s’est tenu à ce qui fut convenu ou pratiqué sainement, suivant ses devanciers, notamment l’auteur du Mawrid",
+          "note": "La leçon rapporte que le nāẓim (النَّاظِم) s’est contenté de ce qui fut convenu ou de ce dont la pratique fut saine, en suivant ses devanciers de cet art, notamment l’auteur du Mawrid al-Ẓamʾān (الظَّمْآنِ), imam des sciences des lectures ; il a exprimé l’attache du poème à sa personne, le maître Idrīs (إِدْرِيس) al-Wadghīrī (الوَدْغِيرِيّ), avec la fierté de ses nobles lignées."
+        },
+        {
+          "cible": "à consigner : texte des bays de la première conclusion depuis l’édition Maʿkūl 2022, derniers bays du poème, vers 376 et suivantes",
+          "note": "Les derniers bays du poème, vers 376 et suivantes, restent à consigner depuis l’édition Maʿkūl (مَعْكُول) 2022 ; aucun texte n’est restitué de mémoire. La direction éducative fait lire la conclusion des deux poèmes en écoute d’abord, puis s’arrête sur les manières héritées : reconnaître la finitude, espérer l’utilité, et l’humilité envers les savants."
+        }
+      ],
+      "points": [
+        "Le savoir est un dépôt transmis aux générations ; le moule rimé en facilite la mémorisation et la fixation du rasm du Coran.",
+        "Le nāẓim (النَّاظِم) s’est tenu à ce qui fut convenu ou pratiqué sainement, suivant ses devanciers, notamment l’auteur du Mawrid al-Ẓamʾān (الظَّمْآنِ).",
+        "Manières du porteur du Coran : reconnaître la finitude, espérer l’utilité, et garder l’humilité envers les savants."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "dirāsa",
+          "fr": "l’étude savante du commentateur qui éclaire la conclusion",
+          "ar": "دراسة"
+        },
+        {
+          "translit": "nāẓim",
+          "fr": "l’auteur du poème, qui y attache son nom et ses lignées",
+          "ar": "النَّاظِم"
+        },
+        {
+          "translit": "Mawrid",
+          "fr": "la source, premier terme du titre de l’ouvrage suivi par le nāẓim",
+          "ar": "مَوْرِدِ"
+        },
+        {
+          "translit": "al-Ẓamʾān",
+          "fr": "l’assoiffé, second terme du titre de l’ouvrage des lectures",
+          "ar": "الظَّمْآنِ"
+        },
+        {
+          "translit": "Idrīs",
+          "fr": "le maître auteur du poème, nommé dans la conclusion",
+          "ar": "إِدْرِيس"
+        },
+        {
+          "translit": "al-Wadghīrī",
+          "fr": "la filiation de l’auteur du poème, exprimée avec fierté",
+          "ar": "الوَدْغِيرِيّ"
+        },
+        {
+          "translit": "Maʿkūl",
+          "fr": "l’éditeur de l’édition 2022 d’où viennent les bays",
+          "ar": "مَعْكُول"
+        },
+        {
+          "translit": "al-Qurʾān",
+          "fr": "le Coran, dont la conclusion rappelle la fixation du rasm",
+          "ar": "القرآن"
+        }
+      ],
+      "auteur": "IA-1, tour R891 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h3a-678": {
+      "resume": "La leçon achève la conclusion du poème : le nāẓim (النَّاظِم) y fixe le mois de dhū (ذو) al-qaʿda (القعدة) 1229, les trois cent quatre-vingt-sept bays et la lignée du maître Idrīs (إِدْرِيس) al-Wadghīrī (الوَدْغِيرِيّ) al-Bakrāwī (البكراوي), demande l’excuse au lecteur et scelle par la prière sur le Messager ; les derniers bays restent à consigner depuis l’édition imprimée.",
+      "notes": [
+        {
+          "cible": "Objectifs : clore le poème en évoquant ses dernières significations : l’excuse, la supplication et la prière sur le Prophète, paix et salut sur lui.",
+          "note": "Cette clôture annonce les derniers mouvements du poème : l’excuse, la supplication et la prière sur le Prophète, paix et salut sur lui. La leçon les donne comme les significations finales à sentir, avant la clôture du livre ; le cours s’achève sur l’attitude du poète plutôt que sur une règle nouvelle de graphie ou de vocalisation."
+        },
+        {
+          "cible": "(à consigner : texte des derniers bays de la conclusion depuis l’édition Maʿkūl مَعْكُول 2022, fin في du poème jusqu’à la bay 387).",
+          "note": "Les bays de la conclusion ne sont pas reproduits dans la leçon : ils sont marqués « à consigner » depuis l’édition imprimée, de la fin du poème jusqu’à la bay 387. Cette mention protège le texte officiel : aucun vers restitué de mémoire, la source papier demeure l’unique référence pour recopier les derniers bays du matn."
+        },
+        {
+          "cible": "son nom et sa lignée, le maître Idrīs (أَدْرِي) al-Wadghīrī (الوَدْغِيرِيّ) al-Bakrāwī (البكراوي), selon la coutume des anciens",
+          "note": "La conclusion, selon la dirāsa (دراسة) de l’édition, livre les données d’achèvement : le mois de dhū (ذو) al-qaʿda (القعدة) mil deux cent vingt-neuf de l’hégire, le nombre des bays, trois cent quatre-vingt-sept, puis le nom et la lignée du poète selon la coutume des anciens ; suivent l’excuse adressée au lecteur et l’exhortation à la supplication pour l’auteur."
+        },
+        {
+          "cible": "Le sceau comme l’ouverture : prière et salut sur le Messager de Dieu, sa famille et ses compagnons.",
+          "note": "Le sceau est donné comme l’ouverture du poème : prière et salut sur le Messager de Dieu, sa famille et ses compagnons. La direction éducative invite l’élève à prier sur le Prophète à la clôture du livre, à l’exemple de son poète, et à sentir par la conclusion le prix du savoir et les manières de sa quête."
+        }
+      ],
+      "points": [
+        "L’achèvement du poème est daté : dhū (ذو) al-qaʿda (القعدة) 1229 de l’hégire, pour trois cent quatre-vingt-sept bays.",
+        "L’excuse au lecteur sollicite indulgence et pardon ; l’exhortation appelle à la supplication pour l’auteur.",
+        "Le poète se nomme Idrīs (إِدْرِيس) al-Wadghīrī (الوَدْغِيرِيّ) al-Bakrāwī (البكراوي) ; le sceau rejoint l’ouverture par la prière sur le Messager."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "dhū",
+          "fr": "le possesseur, ouverture du nom du mois d’achèvement du poème",
+          "ar": "ذو"
+        },
+        {
+          "translit": "al-qaʿda",
+          "fr": "le mois du calendrier où le poème s’achève",
+          "ar": "القعدة"
+        },
+        {
+          "translit": "nāẓim",
+          "fr": "l’auteur qui compose et ordonne le poème en vers",
+          "ar": "النَّاظِم"
+        },
+        {
+          "translit": "matn",
+          "fr": "le texte versifié du poème, ici ses derniers bays",
+          "ar": "مَتْن"
+        },
+        {
+          "translit": "dirāsa",
+          "fr": "l’étude savante qui éclaire l’édition du commentaire",
+          "ar": "دراسة"
+        },
+        {
+          "translit": "Idrīs",
+          "fr": "l’imam auteur du poème, nommé dans la conclusion",
+          "ar": "إِدْرِيس"
+        },
+        {
+          "translit": "al-Wadghīrī",
+          "fr": "nom de lignée du poète, donné selon la coutume des anciens",
+          "ar": "الوَدْغِيرِيّ"
+        },
+        {
+          "translit": "al-Bakrāwī",
+          "fr": "second nom de lignée du poète",
+          "ar": "البكراوي"
+        }
+      ],
+      "auteur": "IA-1, tour R891 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h3a-679": {
+      "resume": "La leçon dresse la liste des sources du manuel : le poème ʿUmdat (عمدة) al-Bayān (بيان) et son commentaire Bahjat al-Naẓar (النظر), la tradition du ḍabṭ (ضبط) d’al-Dānī (الداني) et al-Kharrāz (الخراز) à al-Tanasī (تُنْسِي), les anciens traités, les poèmes maghrébins tardifs et les biographies ; la liste officielle du livre ministériel reste à consigner depuis l’exemplaire papier.",
+      "notes": [
+        {
+          "cible": "Note méthodologique : cette liste rassemble les sources principales employées dans la construction du contenu du manuel",
+          "note": "La liste est présentée comme un relevé des sources principales employées dans la construction du manuel, telles que citées par le nāẓim (النَّاظِم), par la dirāsa (دراسة) et par la première section de l’édition. La liste officielle du livre ministériel imprimé reste « à consigner » depuis l’exemplaire papier : la leçon la renvoie à la source imprimée, sans la reconstituer."
+        },
+        {
+          "cible": "ʿUmdat (عمدة) al-Bayān (الْبَيَان) fī (فِي) ḥukm (حكم) al-maḥḏūf (المحذوف) fī l-Qurʾān",
+          "note": "Le fondement du livre est listé avec ses données : le poème ʿUmdat (عمدة) al-Bayān (بيان) fī (فِي) ḥukm (حكم) al-maḥḏūf (المحذوف) fī l-Qurʾān (القرآن) du maître Idrīs (إِدْرِيس) al-Wadghīrī (الوَدْغِيرِيّ) al-Bakrāwī (البكراوي), 387 bays, achevé en dhū (ذو) al-qaʿda (القعدة) 1229 ; son commentaire Bahjat al-Naẓar (النظر) wa-l-ʿIyān (والعيان) est de Muḥammad (مُحَمَّدٌ) b. al-ʿArabī (الْعَرَبِيّ) al-Baqqālī (الْبَقَّالِيِّ) al-Masārī (المساري) (m. 1377), édition et dirāsa (دراسة) de Maʿkūl (مَعْكُول) en octobre 2022."
+        },
+        {
+          "cible": "al-Muqniʿ (المقنع) d’Abū (أَبُو) ʿAmr (عمر) ʿUthmān (عثمان) b. Saʿīd (سَعِيد) al-Dānī (الداني) (m. 444), fondement du chapitre du rasm.",
+          "note": "L’al-Muqniʿ (المقنع) d’al-Dānī (الداني) est posé comme fondement du chapitre du rasm ; suivent l’al-ʿAqīla (الْعَقِيلَةِ) atrāb (أتراب) al-qaṣāʾid (القصائد) de l’imam al-Shāṭibī (الشاطبي) avec son commentaire, Mawrid al-Ẓamʾān (الظَّمْآنِ) d’al-Kharrāz (الخراز) et le Ṭarāz (الطراز) fī (فِي) sharḥ (شَرْح) ḍabṭ (ضبط) d’al-Tanasī (تُنْسِي) ; les anciens traités du ḍabṭ, du Ḥukm (حكم) fī nuqaṭ (نقط) ḥarf (حرف) d’al-Dānī (الداني) au Kifāyat (كفاية) al-ṭālib (الطالب) d’al-Masārī (المساري), complètent la liste."
+        },
+        {
+          "cible": "Poèmes maghrébins tardifs : Kashf (كشف) al-ghumā (غما) wa-l-rayn de Muḥammad al-ʿĀqib (الْعَاقِبُ) (m. 1312)",
+          "note": "Les poèmes maghrébins tardifs sont représentés par le Kashf al-ghumā (غما) wa-l-rayn de Muḥammad (مُحَمَّدٌ) al-ʿĀqib (الْعَاقِبُ) et son commentaire ; parmi les œuvres du nāẓim (النَّاظِم) figure l’al-Tawḍīḥ (التَّوْضِيح) wa-l-bayān (وبيان) fī (فِي) maqraʾ (مقرأ) al-imām (الإمام) Nāfiʿ (نافع), à l’usage des débutants et des maîtres. Les biographies et l’histoire ajoutent Salwat al-anfās (الأنفاس) et l’al-Nubūgh (النبوغ) al-maghribī (المغربي) fī l-khaṭṭ (خط) al-ʿarabī (العربي) de ʿAbd (عبد) Allāh (اللَّه) Kannūn (كنون)."
+        }
+      ],
+      "points": [
+        "La liste assemble les sources citées par le nāẓim (النَّاظِم), par la dirāsa (دراسة) et par la première section de l’édition.",
+        "Le fondement du livre est ʿUmdat (عمدة) al-Bayān (بيان) et son commentaire Bahjat al-Naẓar (النظر), édition et dirāsa (دراسة) de Maʿkūl (مَعْكُول) en 2022.",
+        "La tradition citée court d’al-Dānī (الداني) et al-Kharrāz (الخراز) à al-Tanasī (تُنْسِي), avec les anciens traités du ḍabṭ (ضبط) et les poèmes maghrébins tardifs."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "ʿUmdat",
+          "fr": "l’appui, premier terme du titre du poème fondateur du livre",
+          "ar": "عمدة"
+        },
+        {
+          "translit": "al-Bayān",
+          "fr": "l’exposé, second terme du titre du poème",
+          "ar": "بيان"
+        },
+        {
+          "translit": "al-maḥḏūf",
+          "fr": "la lettre élidée, dont la règle dans le Coran fait l’objet du poème",
+          "ar": "المحذوف"
+        },
+        {
+          "translit": "ḥukm",
+          "fr": "la règle, le jugement énoncé sur chaque cas de graphie",
+          "ar": "حكم"
+        },
+        {
+          "translit": "ḍabṭ",
+          "fr": "la vocalisation exacte du texte coranique",
+          "ar": "ضبط"
+        },
+        {
+          "translit": "dirāsa",
+          "fr": "l’étude savante qui accompagne l’édition du commentaire",
+          "ar": "دراسة"
+        },
+        {
+          "translit": "al-Muqniʿ",
+          "fr": "l’ouvrage ancien posé comme fondement du chapitre du rasm",
+          "ar": "المقنع"
+        },
+        {
+          "translit": "Bahjat",
+          "fr": "la joie, premier terme du titre du commentaire",
+          "ar": "بَهْجَة"
+        }
+      ],
+      "auteur": "IA-1, tour R891 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "pdf-mut23h3a-680": {
+      "resume": "L’index ferme le livre : il recense, dans l’ordre des leçons, le mode d’emploi, les compétences du rasm et du ḍabṭ (ضبط), la répartition périodique et hebdomadaire, puis les vingt-sept leçons des élisions, du hamza et des additions, la graphie du tāʾ (التاء) féminin, les sources et l’index ; les identifiants 652 à 680 correspondent aux entrées du texte arabe.",
+      "notes": [
+        {
+          "cible": "Index des sujets du livre de graphie et de vocalisation pour la sixième année de l’enseignement primaire traditionnel, dans l’ordre des leçons",
+          "note": "L’index ouvre par les rubriques d’ensemble : le mode d’emploi du livre, les compétences de l’enseignement du rasm et du ḍabṭ (ضبط) en sixième année, la répartition périodique et hebdomadaire. Viennent ensuite les leçons, puis la liste des sources et références et le présent index, dans l’ordre du manuel."
+        },
+        {
+          "cible": "chapitres de l’élision du wāw (وَاو), du nūn (نُون), du lām (لَام) redoublé",
+          "note": "L’ordre des leçons suit les chapitres du manuel : l’élision du wāw (وَاو), du nūn (نُون) et du lām (لَام) redoublé ; puis la figuration du hamza en tête de mot, ses états médians et finaux, jusqu’au hamza ḍammé (ضم) après kasra suivi du wāw du pluriel et à la succession de deux graphies, avec les lieux d’élision du hamza de liaison."
+        },
+        {
+          "cible": "addition des alif et suite ; addition du yāʾ (يَا) ; addition du wāw",
+          "note": "Les additions de lettres ont leurs chapitres propres : addition des alif, addition du yāʾ (يَا) et addition du wāw (وَاو), puis ce qui s’écrit de deux yāʾ et l’ouverture des coupés. Les chapitres des coupés et des liés se déploient en quatre suivis, avant la graphie du tāʾ (التاء) féminin, puis les conclusions du poème."
+        },
+        {
+          "cible": "L’index sert de repérage aux chapitres du rasm et du ḍabṭ pour toute l’année.",
+          "note": "L’index est un outil de repérage : les identifiants 652 à 680 correspondent aux entrées du texte arabe, dans l’ordre du manuel, ce qui permet de rejoindre un chapitre du rasm ou du ḍabṭ (ضبط) à tout moment de l’année. L’élève y retrouve la progression suivie depuis le mode d’emploi jusqu’aux sources, sans recherche hors du livre."
+        }
+      ],
+      "points": [
+        "L’index énumère le mode d’emploi du livre, les compétences de l’année et la répartition périodique et hebdomadaire.",
+        "La suite reproduit l’ordre des leçons : élisions, chapitres du hamza, additions des lettres, coupés et liés, tāʾ (التاء) féminin, conclusions et sources.",
+        "Les identifiants 652 à 680 renvoient aux entrées du texte arabe et servent de repérage aux chapitres toute l’année."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "ḍabṭ",
+          "fr": "la vocalisation exacte du texte coranique",
+          "ar": "ضبط"
+        },
+        {
+          "translit": "wāw",
+          "fr": "la lettre objet des chapitres d’élision et d’addition",
+          "ar": "وَاو"
+        },
+        {
+          "translit": "nūn",
+          "fr": "la lettre élidée dans les premiers chapitres de l’année",
+          "ar": "نُون"
+        },
+        {
+          "translit": "lām",
+          "fr": "la lettre redoublée dont l’élision est enseignée",
+          "ar": "لَام"
+        },
+        {
+          "translit": "hamza",
+          "fr": "la lettre dont la figuration traverse les états médians et finaux",
+          "ar": "هَمْزَة"
+        },
+        {
+          "translit": "alif",
+          "fr": "la lettre ajoutée selon le chapitre des additions",
+          "ar": "أَلِف"
+        },
+        {
+          "translit": "yāʾ",
+          "fr": "la lettre ajoutée, jusqu’à l’écriture de deux yāʾ",
+          "ar": "يَا"
+        },
+        {
+          "translit": "tāʾ",
+          "fr": "la lettre du féminin, graphie traitée avant les conclusions",
+          "ar": "التاء"
+        }
+      ],
+      "auteur": "IA-1, tour R891 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    }
+  }
+}
