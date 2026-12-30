@@ -1,0 +1,2052 @@
+{
+ "muqaddima": {
+  "resume": "Présentation de la matière pour la deuxième année du cycle traditionnel (taʿlīm تَعْلِيم ʿatīq عَتِيق) : elle annonce le tafsīr (تَفْسِير), ses conditions et ses bienséances, son développement historique, sa division entre exégèse transmise (bi-l-maʾthūr بالمأثور) et exégèse discursive (bi-l-raʾy بري), puis la traduction du Noble Coran et les exégèses juridique, cosmologique et allusive (ishārī الإشاري).",
+  "notes": [
+   {
+    "cible": "la discipline des sciences du Coran offre une entrée méthodique dans les sciences du Livre de Dieu : l’exégèse (tafsīr تَفْسِير)",
+    "note": "Cette première phrase fixe l’objet de l’année : le tafsīr (تَفْسِير), présenté comme l’entrée méthodique dans les sciences du Livre de Dieu ; la présentation annonce aussitôt sa notion, ses conditions et ses bienséances, c’est-à-dire les convenances de l’exégète, avant d’indiquer le plan historique et les divisions que les leçons suivantes déploieront."
+   },
+   {
+    "cible": "son développement à l’époque prophétique, puis au temps des Compagnons et des Successeurs, et à l’ère de la mise par écrit",
+    "note": "La présentation dessine d’emblée la progression historique du commentaire : l’époque du Messager de Dieu, paix et salut sur lui, puis les Compagnons et les Successeurs, enfin l’ère de la mise par écrit (tadwīn تدوين) ; ce fil historique structure le programme de l’année et prépare l’élève à situer chaque étape de la science exégétique dans son temps, avant l’étude des méthodes et des sources."
+   },
+   {
+    "cible": "sa division en exégèse transmise (bi-l-maʾthūr بالمأثور) et en exégèse discursive (bi-l-raʾy بري)",
+    "note": "Distinction capitale annoncée dès l’ouverture : l’exégèse transmise (bi-l-maʾthūr بالمأثور) s’appuie sur ce qui est rapporté et transmis, tandis que l’exégèse discursive (bi-l-raʾy بري) procède de l’effort d’interprétation ; les deux voies, leurs méthodes et leurs sources seront examinées l’une après l’autre, ce qui demande à l’élève de ne pas les confondre dès la première leçon de concept."
+   },
+   {
+    "cible": "La discipline aborde ensuite la traduction du Noble Coran et son statut juridique, ainsi que l’exégèse juridique, cosmologique et allusive (ishārī الإشاري)",
+    "note": "La seconde partie du programme porte sur la traduction du Noble Coran et son statut juridique, puis sur les exégèses juridique, cosmologique et allusive (ishārī الإشاري) ; la présentation en donne la finalité pédagogique : former chez l’élève la capacité de se représenter avec rigueur l’histoire de la science exégétique et de ses écoles, capacité exercée tout au long des leçons et des activités éducatives."
+   }
+  ],
+  "points": [
+   "La discipline est située en deuxième année du cycle intermédiaire de l’enseignement traditionnel (taʿlīm تَعْلِيم ʿatīq عَتِيق).",
+   "L’exégèse transmise (bi-l-maʾthūr بالمأثور) et l’exégèse discursive (bi-l-raʾy بري) forment la grande division annoncée par la présentation.",
+   "La présentation annonce enfin la traduction du Noble Coran, son statut juridique et les exégèses juridique, cosmologique et allusive (ishārī الإشاري)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "tafsīr",
+    "fr": "l’exégèse : exposé des sens du Coran, objet central de l’année",
+    "ar": "تَفْسِير"
+   },
+   {
+    "translit": "taʿlīm",
+    "fr": "l’enseignement traditionnel dispensé dans ce cycle",
+    "ar": "تَعْلِيم"
+   },
+   {
+    "translit": "ʿatīq",
+    "fr": "caractérise l’enseignement traditionnel du cycle collégial",
+    "ar": "عَتِيق"
+   },
+   {
+    "translit": "bi-l-maʾthūr",
+    "fr": "l’exégèse transmise, fondée sur la tradition rapportée",
+    "ar": "بالمأثور"
+   },
+   {
+    "translit": "bi-l-raʾy",
+    "fr": "l’exégèse discursive, procédant de l’opinion raisonnée",
+    "ar": "بري"
+   },
+   {
+    "translit": "raʾy",
+    "fr": "l’opinion personnelle raisonnée sur laquelle s’appuie l’exégèse discursive",
+    "ar": "الرأي"
+   },
+   {
+    "translit": "tadwīn",
+    "fr": "la mise par écrit, ère où les sciences du Coran sont consignées",
+    "ar": "تدوين"
+   },
+   {
+    "translit": "ishārī",
+    "fr": "l’exégèse allusive, qui vise les allusions du texte",
+    "ar": "الإشاري"
+   }
+  ],
+  "auteur": "IA-1, tour R893 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "18643": {
+  "resume": "La présentation du manuel rappelle les acquis de première année : la descente, la révélation (waḥy الوحي), la collecte et la graphie du Coran ; puis elle annonce le programme : définition, naissance et divisions du tafsīr (تَفْسِير), méthodes, sources, principes et tendances, traduction du Noble Coran ; elle nomme l’al-Manāhil (مَنَاهِل) de al-Zarqānī (الزَّرْقَانِيّ) comme source adoptée et liste les compétences attendues.",
+  "notes": [
+   {
+    "cible": "la descente (nuzūl نزول) du Coran, la révélation (waḥy الوحي), le mecquois et le médinois, la collecte du Coran et son histoire",
+    "note": "Le rappel des acquis est explicite : en première année, l’élève a étudié le sens des sciences du Coran, la descente (nuzūl نزول), la révélation (waḥy الوحي), le mecquois et le médinois, la collecte, l’ordre des versets et des sourates, l’écriture et sa graphie ; le niveau deux prolonge ce socle en le dirigeant vers la science du tafsīr (تَفْسِير), présentée comme le chapitre qui couronne ces acquis."
+   },
+   {
+    "cible": "le Manāhil (مَنَاهِل) al-ʿirfān fī ʿulūm al-Qurʾān (مَنَاهِل العِرْفَان فِي عُلُوم القُرْآن) de Muḥammad (مُحَمَّدٌ) ʿAbd al-ʿAẓīm al-Zarqānī (m. 1367 H)",
+    "note": "Témoin précieux pour situer la source : le manuel adopte le Manāhil (مَنَاهِل) al-ʿirfān (العِرْفَان) de al-Zarqānī (الزَّرْقَانِيّ), mort en 1367 H, en adaptant ses matières et en les reformulant dans un style éducatif qui facilite l’acquisition des apprentissages, satisfait l’avidité scientifique et accroît le capital de savoir, tout en enrichissant la matière à partir d’autres sources spécialisées en la question."
+   },
+   {
+    "cible": "une méthode éducative fondée sur la progression graduelle dans la leçon et sur l’ordonnancement de ses éléments",
+    "note": "Dimension pédagogique affirmée : la construction des leçons et des activités repose sur la progression graduelle et l’ordonnancement des éléments, selon une pédagogie attentive à la facilité et à la diversité, tant dans les leçons théoriques que dans les activités éducatives ; l’élève doit donc aborder chaque leçon dans l’ordre voulu, pour consolider ses apprentissages et renforcer ses acquis scientifiques et pratiques."
+   },
+   {
+    "cible": "connaître ce qu’est la science du tafsīr (تَفْسِير) et son importance, en tant que chapitre (mabḥath المبحث) des sciences du Coran",
+    "note": "Les compétences attendues donnent la mesure de l’année : connaître la science du tafsīr (تَفْسِير) et son importance comme mabḥath (المبحث) des sciences du Coran, appréhender les types de tafsīr et les méthodes des exégètes, distinguer entre la traduction valable et les autres, puis mettre en œuvre les acquis nouveaux dans l’intelligence du Noble Coran et en tirer parti dans la vie concrète."
+   }
+  ],
+  "points": [
+   "Le livre adopté est l’al-Manāhil (مَنَاهِل) al-ʿirfān (العِرْفَان) de al-Zarqānī (الزَّرْقَانِيّ), adapté et reformulé dans un style éducatif.",
+   "Le sommaire va de l’évaluation diagnostique au tafsīr (تَفْسِير), ses époques, ses divisions et ses méthodes, jusqu’à la traduction du Noble Coran.",
+   "À l’issue du niveau, l’élève doit distinguer la traduction valable et mettre ses acquis au service de l’intelligence du Noble Coran."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "tafsīr",
+    "fr": "l’exégèse, chapitre central de cette deuxième année",
+    "ar": "تَفْسِير"
+   },
+   {
+    "translit": "al-Zarqānī",
+    "fr": "l’auteur du Manāhil, mort en 1367 H, source adoptée du manuel",
+    "ar": "الزَّرْقَانِيّ"
+   },
+   {
+    "translit": "waḥy",
+    "fr": "la révélation, étudiée en première année et rappelée à l’ouverture",
+    "ar": "الوحي"
+   },
+   {
+    "translit": "nuzūl",
+    "fr": "la descente du Coran, acquis de première année",
+    "ar": "نزول"
+   },
+   {
+    "translit": "tadwīn",
+    "fr": "l’ère de la mise par écrit des sciences du Coran",
+    "ar": "تدوين"
+   },
+   {
+    "translit": "raʾy",
+    "fr": "l’opinion raisonnée, support de l’exégèse discursive",
+    "ar": "الرأي"
+   },
+   {
+    "translit": "maʿtūr",
+    "fr": "la tradition rapportée, support de l’exégèse transmise",
+    "ar": "مَعْتُور"
+   },
+   {
+    "translit": "mabḥath",
+    "fr": "le chapitre, la section au sein des sciences du Coran",
+    "ar": "المبحث"
+   }
+  ],
+  "auteur": "IA-1, tour R893 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "19057": {
+  "resume": "La leçon deux expose le concept du tafsīr (تَفْسِير) : sa définition selon al-Zarqānī (الزَّرْقَانِيّ) et al-Zarkachī (الزركشي), sa différence d’avec le taʾwīl (التأويل), son importance et le besoin qu’on en a, témoigné par al-Suyūṭī (السُّيُوطِيّ) dans l’al-Itqān (الِاتْقَان) ; elle énumère les conditions de l’exégète et ses convenances, dont la sincérité et la remise (tafwīḍ التفويض) à Dieu.",
+  "notes": [
+   {
+    "cible": "science qui expose les sens du Noble Coran en tant qu’ils indiquent la volonté de Dieu, Puissant et Majestueux",
+    "note": "La définition retenue fait du tafsīr (تَفْسِير) la science qui expose les sens du Coran en tant qu’ils indiquent la volonté de Dieu, Puissant et Majestueux ; les textes la confirment : Ibn Juzayy y voit l’explication du Coran et l’exposé de son sens, par une formule explicite qui rend ce que le naṣṣ (النص) requiert, ce que son ichāra (أشار) indique ou sa portée évidente (faḥwā فحوى) renferme, dans l’al-Tashīl (التسهيل), 1/15."
+   },
+   {
+    "cible": "le tafsīr (تَفْسِير) est distinct du taʾwīl, pour les différences suivantes :",
+    "note": "Le tableau des différences oppose nettement les deux notions : le tafsīr (تَفْسِير) est le plus souvent fondé sur l’audition et la transmission (samāʾ السماء, riwāya رِوَايَة), tandis que le taʾwīl (التأويل) procède de l’effort personnel et de la déduction (ijtihād اجتهاد, istinbāṭ استنباط) ; pour un verset donné, le tafsīr est un, alors que le taʾwīl se multiplie selon les sens que le verset peut porter, au-delà de ce qui vient d’abord à l’esprit."
+   },
+   {
+    "cible": "Ce besoin se fait plus pressant encore à mesure que le temps passe et que l’on s’éloigne de l’époque prophétique",
+    "note": "L’importance et le besoin sont établis avec un témoin de choix : al-Suyūṭī (السُّيُوطِيّ), dans l’al-Itqān (الِاتْقَان) (2/14-15), rapporte que le Coran est descendu en langue arabe au temps des plus éloquents des Arabes, qui interrogeaient pourtant le Prophète, paix et salut sur lui, et conclut que nous sommes les plus pressés d’avoir besoin du tafsīr (تَفْسِير), car plusieurs sens, l’éloquence du style et les causes de la descente échappent au commun."
+   },
+   {
+    "cible": "Le commentaire du Noble Coran comporte des conditions qui doivent se réunir en l’exégète, parmi lesquelles",
+    "note": "Les conditions exigées de l’exégète vont de la maîtrise de la langue à la balāgha (البلاغة), aux lectures coraniques (qirāʾāt قراءة) et à la Sunna prophétique ; les convenances y ajoutent la sincérité et la remise (tafwīḍ التفويض) à Dieu, le dépouillement de la passion et la mise en application des sens ; l’élève retient que les sens généraux, accessibles à tous, restent commandés pour la méditation et le rappel (tadhakkur), degré inférieur du tafsīr (تَفْسِير)."
+   }
+  ],
+  "points": [
+   "Le tafsīr (تَفْسِير) est la science où l’on recherche ce que le Coran indique de la volonté de Dieu, selon la capacité humaine.",
+   "Pour un même verset, le tafsīr (تَفْسِير) est un et fondé sur la transmission, tandis que le taʾwīl (التأويل) se multiplie selon les sens portés.",
+   "À ces conditions s’ajoutent des convenances : sincérité du dessein, remise (tafwīḍ التفويض) à Dieu, dépouillement de la passion."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "tafsīr",
+    "fr": "l’exégèse : exposé des sens du Coran indiquant la volonté de Dieu",
+    "ar": "تَفْسِير"
+   },
+   {
+    "translit": "taʾwīl",
+    "fr": "l’interprétation qui vise au-delà du sens immédiat ce que la formule peut porter",
+    "ar": "التأويل"
+   },
+   {
+    "translit": "al-mutabādir",
+    "fr": "ce qui vient d’abord à l’esprit à l’audition de la formule",
+    "ar": "المتبادر"
+   },
+   {
+    "translit": "samāʾ",
+    "fr": "l’audition et la transmission reçue, sur quoi repose l’exposé des sens",
+    "ar": "السماء"
+   },
+   {
+    "translit": "ijtihād",
+    "fr": "l’effort personnel de déduction, propre à l’interprétation",
+    "ar": "اجتهاد"
+   },
+   {
+    "translit": "balāgha",
+    "fr": "la rhétorique, condition de l’exégète pour connaître les figures des sens",
+    "ar": "البلاغة"
+   },
+   {
+    "translit": "tafwīḍ",
+    "fr": "la remise à Dieu de ce que visent Ses versets, convenance de l’exégète",
+    "ar": "التفويض"
+   },
+   {
+    "translit": "tadhakkur",
+    "fr": "le rappel, fruit de la méditation du Coran accessible à tous",
+    "ar": "تذكر"
+   }
+  ],
+  "auteur": "IA-1, tour R893 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "19058": {
+  "resume": "Évaluation diagnostique ouvrant l’année : trois activités remémorent les mabāḥith (مباحث) étudiés en première année : les causes de la descente (asbāb أسباب al-nuzūl نزول) selon al-Zarkachī (الزركشي), la connaissance du mecquois et du médinois selon al-Zarqānī (الزَّرْقَانِيّ), la collecte du Coran par Zayd ibn Thābit (ثابت) ; une préparation préalable annonce le tafsīr (تَفْسِير) et le taʾwīl (التأويل).",
+  "notes": [
+   {
+    "cible": "Les exégètes ont pris soin de cela dans leurs livres et y ont consacré des ouvrages particuliers",
+    "note": "Première activité : à partir du texte de al-Zarkachī (الزركشي) (al-Burhān البرهان, 1/22), l’élève expose les causes de la descente (asbāb أسباب al-nuzūl نزول), cite les savants qui y ont consacré des ouvrages, dont al-Wāḥidī (الواحدي) le plus célèbre, et réfute celui qui prétend que cela ne présente aucun profit sous prétexte que cela tient lieu d’histoire : utilités du visage de la sagesse et de la spécification de la règle par la cause."
+   },
+   {
+    "cible": "Il n’est aucune voie d’accès à la connaissance du mecquois et du médinois, hormis ce qui est rapporté des Compagnons et des Successeurs",
+    "note": "Deuxième activité : la citation de al-Zarqānī (الزَّرْقَانِيّ) (Manāhil مَنَاهِل, 1/196) établit que rien n’est venu du Prophète, paix et salut sur lui, qui expose le mecquois et le médinois, les musulmans de son temps assistant à la révélation (waḥy الوحي) et à la descente (tanzīl التنزيل) ; l’élève doit ensuite extraire du texte les voies de connaissance des sourates et expliquer l’avis qui fait autorité (rājiḥ الراجح) étudié au niveau précédent."
+   },
+   {
+    "cible": "Abū (أَبُو) Bakr m’envoya chercher au moment du massacre des gens de al-Yamāma (اليمامة)",
+    "note": "Troisième activité : le récit de Zayd ibn Thābit (ثابت) rapporté par al-Bukhari expose la première collecte du Coran ; le carnage du jour de al-Yamāma (اليمامة) fait craindre que le Coran ne s’en aille avec les lecteurs ; Zayd, jeune homme raisonnable qui écrivait la révélation pour l’Envoyé de Dieu, paix et salut sur lui, traque le Coran depuis les tiges (al-ʿusub عسب), les pierres plates (al-likhāf اللِّخَاف) et les poitrines des hommes, puis les feuillets passent à Ḥafṣa (حفص)."
+   },
+   {
+    "cible": "Je définis le tafsīr (تَفْسِير) et le distingue du taʾwīl (التأويل).",
+    "note": "La préparation préalable donne la clé de l’unité suivante : définir le tafsīr (تَفْسِير) et le distinguer du taʾwīl (التأويل), rechercher les conditions qui doivent se réunir en l’exégète ; l’évaluation diagnostique remplissait ainsi son rôle : remémorer les principaux chapitres (mabāḥith مباحث) étudiés, affermir les connaissances et développer les compétences, puis mettre à profit les acquis antérieurs et bien les employer dans l’année qui commence."
+   }
+  ],
+  "points": [
+   "L’évaluation diagnostique ouvre l’année en remémorant les causes de la descente (asbāb أسباب al-nuzūl نزول) selon le texte de al-Zarkachī (الزركشي).",
+   "La connaissance du mecquois et du médinois ne tient qu’à ce que les Compagnons et les Successeurs en ont rapporté.",
+   "Zayd ibn Thābit (ثابت) collecta le Coran depuis les tiges de palmier-dattier (al-ʿusub عسب), les pierres plates (al-likhāf اللِّخَاف) et les poitrines des hommes."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "asbāb",
+    "fr": "les causes de la descente des versets",
+    "ar": "أسباب"
+   },
+   {
+    "translit": "waḥy",
+    "fr": "la révélation dont les Compagnons furent témoins oculaires",
+    "ar": "الوحي"
+   },
+   {
+    "translit": "tanzīl",
+    "fr": "la descente du Coran, observée par les Compagnons du vivant du Prophète",
+    "ar": "التنزيل"
+   },
+   {
+    "translit": "rājiḥ",
+    "fr": "l’avis qui fait autorité parmi les opinions des savants",
+    "ar": "الراجح"
+   },
+   {
+    "translit": "al-Wāḥidī",
+    "fr": "le compilateur le plus célèbre des ouvrages sur les causes de la descente",
+    "ar": "الواحدي"
+   },
+   {
+    "translit": "al-Burhān",
+    "fr": "le grand ouvrage de sciences du Coran cité en ouverture de l’évaluation",
+    "ar": "البرهان"
+   },
+   {
+    "translit": "istaḥarra",
+    "fr": "le carnage fit rage : expression du récit de la collecte à expliquer",
+    "ar": "اسْتَحَرَّ"
+   },
+   {
+    "translit": "mabāḥith",
+    "fr": "les chapitres des sciences du Coran que l’évaluation remémore",
+    "ar": "مباحث"
+   }
+  ],
+  "auteur": "IA-1, tour R893 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "19059": {
+  "resume": "La leçon trois présente le tafsīr (تَفْسِير) au temps de l’Envoyé de Dieu, paix et salut sur lui, et de ses Compagnons : ses grands exégètes, surtout Ibn ʿAbbās (عَبَّاس), Ibn Masʿūd (مَسْعُود), ʿAlī (عَلِيّ) et Ubayy ibn Kaʿb (كعب) ; ses caractéristiques, commentaire sélectif, faible divergence, absence de mise par écrit (tadwīn تدوين), fondement sur la transmission (riwāya رِوَايَة).",
+  "notes": [
+   {
+    "cible": "Je prends connaissance des noms de certains exégètes parmi les Compagnons.",
+    "note": "Ce premier objectif annonce la démarche de la leçon : dresser les noms des exégètes parmi les Compagnons, puis distinguer le tafsīr (تَفْسِير) des deux époques et prendre modèle sur leur incarnation des sens du Coran. La rubrique d’évaluation (taqwīm التَّقْوِيم) interroge l’inégalité des récits rapportés des uns et des autres, et la préparation préalable ouvre sur la leçon à venir, celle des Successeurs."
+   },
+   {
+    "cible": "je me munis d’un cordon noir et d’un cordon blanc que je plaçai sous mon oreiller",
+    "note": "Le premier texte, tiré du Ṣaḥīḥ (صحيح) d’al-Bukhari, livre du jeûne, montre le tafsīr (تَفْسِير) en acte : ʿAdī (عدي) ibn Ḥātim (حاتم) avait pris les deux cordons au pied de la lettre, et l’Envoyé de Dieu, paix et salut sur lui, l’orienta vers le noir de la nuit et le blanc du jour. La rubrique de compréhension explique ensuite le lexique du récit, du cordon (ʿiqāl عِقَالٍ) à l’expression de la distinction entre les deux fils."
+   },
+   {
+    "cible": "soit enfin par l’opinion (raʾy الرأي) et l’effort personnel (ijtihād اجتهاد) dont Dieu les avait privilégiés",
+    "note": "La leçon distingue trois canaux du commentaire compagnon : la transmission (riwāya رِوَايَة) reçue de l’Envoyé de Dieu, paix et salut sur lui, le témoignage des causes de descente des versets, et l’opinion (raʾy الرأي) éclairée par l’effort personnel (ijtihād اجتهاد) dont Dieu les privilégia. Cette tripartition éclaire les divisions du tafsīr (تَفْسِير) étudiées plus loin dans le manuel, sans prêter aux Compagnons une distinction postérieure entre transmission et opinion."
+   },
+   {
+    "cible": "l’absence de mise par écrit du tafsīr (تَفْسِير) : la mise par écrit (tadwīn تدوين) ne commença en effet qu’au deuxième siècle de l’hégire",
+    "note": "Parmi les caractéristiques de l’étape, la leçon relève le commentaire limité à ce dont l’intelligence était malaisée, la divergence qui n’y était pas fréquente, le contentement du sens global des versets, l’absence de mise par écrit (tadwīn تدوين) jusqu’au deuxième siècle de l’hégire, et le fondement sur la transmission (riwāya رِوَايَة) : le tafsīr (تَفْسِير) y était une branche des branches du hadith, non une science autonome."
+   }
+  ],
+  "points": [
+   "L’audition directe et l’éloquence native donnent au tafsīr (تَفْسِير) des Compagnons la préséance sur celui de quiconque vint après eux.",
+   "Le commentaire compagnon procède par transmission reçue du Messager, par témoignage des causes de descente, ou par opinion éclairée.",
+   "Parmi les figures : l’interprète du Coran, le serviteur du Messager sixième de six, le cousin gendre quatrième calife, le meilleur récitateur."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "tafsīr",
+    "fr": "le commentaire exposant les sens du Coran",
+    "ar": "تَفْسِير"
+   },
+   {
+    "translit": "tamhīd",
+    "fr": "l’introduction de la leçon, qui en motive l’étude",
+    "ar": "تَمْهِيد"
+   },
+   {
+    "translit": "charḥ",
+    "fr": "l’explication des termes difficiles des textes",
+    "ar": "الشرح"
+   },
+   {
+    "translit": "istikhlāṣ",
+    "fr": "l’extraction des contenus des textes",
+    "ar": "استخلاص"
+   },
+   {
+    "translit": "taḥlīl",
+    "fr": "l’analyse structurée du contenu de la leçon",
+    "ar": "التَّحْلِيل"
+   },
+   {
+    "translit": "taqwīm",
+    "fr": "l’évaluation des acquis par des questions",
+    "ar": "التَّقْوِيم"
+   },
+   {
+    "translit": "istithmār",
+    "fr": "l’exploitation, recherche guidée en fin de leçon",
+    "ar": "الاستِثْمَار"
+   },
+   {
+    "translit": "riwāya",
+    "fr": "la transmission, fondement du tafsīr de cette époque",
+    "ar": "رِوَايَة"
+   }
+  ],
+  "auteur": "IA-1, tour R893 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "19061": {
+  "resume": "La leçon quatre suit le tafsīr (تَفْسِير) à l’époque des Successeurs (tābiʿūn التابعون) : les Compagnons dispersés dans les métropoles y transmirent le savoir et s’y formèrent des générations (ṭabaqāt طبقات) d’exégètes, mecquoise, médinoise et irakienne ; la leçon dresse leurs chefs de file, Mujāhid (مجاهد) en tête, puis les caractéristiques d’une étape fondée sur la tradition (maʿtūr مَعْتُور).",
+  "notes": [
+   {
+    "cible": "Je prends connaissance des générations d’exégètes parmi les Successeurs.",
+    "note": "Ce premier objectif annonce la carte de la leçon : les générations (ṭabaqāt طبقات) d’exégètes parmi les Successeurs (tābiʿūn التابعون), nées de la dispersion des Compagnons dans les métropoles après la mort du Prophète, paix et salut sur lui. Les deux objectifs suivants ajoutent l’appréhension des caractéristiques du tafsīr (تَفْسِير) de l’étape et la prise de modèle sur la moralité des Successeurs dans leur rapport au Livre de Dieu."
+   },
+   {
+    "cible": "il fut le plus sûr de ceux qui rapportèrent d’Ibn ʿAbbās",
+    "note": "Chef de file de l’école mecquoise, Mujāhid (مجاهد) ibn Jabr obtient les certificats les plus fermes : al-Chāfiʿī (الشافعي) et al-Bukhari, piliers du savoir, s’appuyèrent sur son tafsīr (تَفْسِير), et Al-Nawawī (النووي) enseigne que, lorsque le commentaire te vient de Mujāhid, il te suffit. Sufyān (سُفْيَان) al-Thawrī (الثوري), de son côté, prescrit de prendre le tafsīr de quatre Successeurs nommément désignés."
+   },
+   {
+    "cible": "bi-lāzimihi (بلازمه) (« par son concomitant ») : par ce qui accompagne nécessairement le sens auquel le terme est institué",
+    "note": "L’explication (charḥ الشرح) éclaire la langue du texte d’Ibn Kathir : la divergence (tabāyun التباين) n’est qu’un désaccord d’expressions ; parler par son concomitant (bi-lāzimihi بلازمه), comme désigner le mur par le plafond, ou par son équivalent (bi-naẓīrihi بنظيره), garde un sens unique. L’élève apprend ainsi à ne pas confondre divergence de termes et divergence d’avis."
+   },
+   {
+    "cible": "la plus grande part en fut un tafsīr (تَفْسِير) fondé sur la tradition (maʿtūr مَعْتُور) rapportée de l’Envoyé de Dieu",
+    "note": "Première caractéristique : la conservation du caractère de transmission, la plus grande part du tafsīr (تَفْسِير) étant fondé sur la tradition (maʿtūr مَعْتُور). Mais les Successeurs n’ont pas été témoins de l’époque de la prophétie : ce qui est rapporté d’eux relève plus vraisemblablement de leur opinion personnelle ; s’ajoutent la rareté de la chaîne authentique et la divergence des avis de certains exégètes, d’où les certificats de fiabilité (thiqa) accumulés pour chaque chef de file."
+   }
+  ],
+  "points": [
+   "Les Successeurs se répartissent en trois générations, de La Mecque, de Médine et d’Irak, chacune rattachée à un Compagnon de référence.",
+   "La dispersion des Compagnons dans les métropoles multiplia les générations d’exégètes et assura la conservation du savoir par réception.",
+   "Les dires divergents des Successeurs tiennent souvent à l’expression : parler par le concomitant ou par l’équivalent garde un sens unique."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "tābiʿūn",
+    "fr": "les Successeurs, génération après les Compagnons",
+    "ar": "التابعون"
+   },
+   {
+    "translit": "ṭabaqāt",
+    "fr": "les générations d’exégètes formées par pays",
+    "ar": "طبقات"
+   },
+   {
+    "translit": "tabāyun",
+    "fr": "la divergence, simple désaccord d’expressions",
+    "ar": "التباين"
+   },
+   {
+    "translit": "bi-lāzimihi",
+    "fr": "par le concomitant : nommer une chose par ce qui l’accompagne nécessairement",
+    "ar": "بلازمه"
+   },
+   {
+    "translit": "bi-naẓīrihi",
+    "fr": "par l’équivalent : nommer une chose par son semblable",
+    "ar": "بنظيره"
+   },
+   {
+    "translit": "thiqa",
+    "fr": "sûr et digne de foi en transmission",
+    "ar": "ثقة"
+   },
+   {
+    "translit": "maʿtūr",
+    "fr": "fondé sur la tradition rapportée",
+    "ar": "مَعْتُور"
+   },
+   {
+    "translit": "taʾwīl",
+    "fr": "l’interprétation des sens du Coran",
+    "ar": "التأويل"
+   }
+  ],
+  "auteur": "IA-1, tour R893 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "19147": {
+  "resume": "La leçon cinq retrace la mise par écrit (tadwīn تدوين) du tafsīr (تَفْسِير) : empêché du temps du Prophète par crainte de mélange avec le Coran, consigné d’abord parmi les chapitres du noble hadith, il s’émancipe au troisième siècle en science autonome, puis se diversifie ; la leçon cite Ibn Khaldūn (خلدون) et dresse les figures de chaque étape.",
+  "notes": [
+   {
+    "cible": "Je prends connaissance des étapes de la mise par écrit de la science du tafsīr (تَفْسِير).",
+    "note": "Ce premier objectif inscrit la leçon cinq dans la continuité : connaître les étapes de la mise par écrit (tadwīn تدوين) de la science du tafsīr (تَفْسِير), en dégager les caractéristiques, et se laisser guider par les méthodes des exégètes dans l’intelligence des versets. L’exploitation (istithmār الاستِثْمَار) demandera de recopier un tableau des étapes, de leurs figures et de leurs caractéristiques."
+   },
+   {
+    "cible": "quiconque écrit de moi autre chose que le Coran, qu’il l’efface. Transmettez de moi, nul gêne à cela",
+    "note": "Première cause de l’absence d’écrit : l’Envoyé de Dieu, paix et salut sur lui, interdit d’écrire de lui autre chose que le Coran, tant que la révélation descendait, par crainte de mélange ; le hadith est cité du Ṣaḥīḥ (صحيح) de Muslim, avec la remarque rapportée par Hammām (همام), l’un des transmetteurs de la chaîne. Les Compagnons demeurèrent sur cet usage : réception orale, non mise par écrit (tadwīn تدوين)."
+   },
+   {
+    "cible": "Beaucoup en fut alors consigné, et les traditions (āthār آثار) qui s’y rapportent furent rapportées des Compagnons et des Successeurs",
+    "note": "Le texte de la leçon est tiré de la Muqaddima d’Ibn Khaldūn (خلدون) : les connaissances devinrent des sciences, les livres furent mis par écrit, et cela aboutit à al-Ṭabarī (الطبري), al-Wāqidī (الوَاقِدِيّ) et al-Thaʿālibī (الثعالبي), qui écrivirent les traditions (āthār آثار) rapportées des Compagnons et des Successeurs. La référence est donnée avec la page, p. 481."
+   },
+   {
+    "cible": "il fut le premier à traiter de l’orientation des dires et de la préférence (tarjīḥ الترجيح) des uns sur les autres",
+    "note": "À partir du troisième siècle, le tafsīr (تَفْسِير) devient une science subsistant par elle-même, séparée du noble hadith : Ibn Jarīr (جرير) al-Ṭabarī (الطبري) y inaugure l’orientation des dires et la préférence (tarjīḥ الترجيح), avec l’analyse grammaticale (iʿrāb إعراب) et la déduction (istinbāṭ استنباط). S’ensuivent la limitation à la tradition rapportée (maʿtūr مَعْتُور), puis l’expansion : abrégés, étendus et moyens, fondés sur la raison (maʿqūl المعقول) ou sur la tradition, selon la spécialité de chaque auteur."
+   }
+  ],
+  "points": [
+   "Le tafsīr (تَفْسِير) ne fut pas mis par écrit du vivant du Prophète, paix et salut sur lui, par crainte de mélange.",
+   "L’écrit commence parmi les chapitres du hadith au deuxième siècle, puis le tafsīr (تَفْسِير) s’émancipe en ouvrages propres au troisième.",
+   "al-Ṭabarī (الطبري) inaugure l’orientation des dires, la préférence (tarjīḥ الترجيح), avec l’analyse grammaticale et la déduction."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "tadwīn",
+    "fr": "la mise par écrit du savoir",
+    "ar": "تدوين"
+   },
+   {
+    "translit": "āthār",
+    "fr": "les traditions rapportées du Prophète, des Compagnons et des Successeurs",
+    "ar": "آثار"
+   },
+   {
+    "translit": "al-ṣadr",
+    "fr": "la première génération, celle du Prophète et de ses Compagnons",
+    "ar": "صدر"
+   },
+   {
+    "translit": "maʿtūr",
+    "fr": "fondé sur la tradition rapportée",
+    "ar": "مَعْتُور"
+   },
+   {
+    "translit": "maʿqūl",
+    "fr": "fondé sur la raison",
+    "ar": "المعقول"
+   },
+   {
+    "translit": "tarjīḥ",
+    "fr": "la préférence d’un dire sur un autre",
+    "ar": "الترجيح"
+   },
+   {
+    "translit": "iʿrāb",
+    "fr": "l’analyse grammaticale des versets",
+    "ar": "إعراب"
+   },
+   {
+    "translit": "istinbāṭ",
+    "fr": "la déduction des sens",
+    "ar": "استنباط"
+   }
+  ],
+  "auteur": "IA-1, tour R893 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "19157": {
+  "resume": "La leçon six, activité éducative, fait découvrir l’intérêt des Maghrébins pour le tafsīr (تَفْسِير), brillant dès le troisième siècle de l’hégire : pionniers comme Yaḥyā (يَحْيَى) ibn Sallām (السلام), notices d’Ibn Juzayy sur les exégètes du Maghreb et d’al-Andalus, puis une rencontre scientifique organisée en groupes d’élèves, du plan de travail à la publication du rapport dans le journal mural.",
+  "notes": [
+   {
+    "cible": "Je m’exerce à la compétence du dialogue et de l’acceptation de l’avis d’autrui.",
+    "note": "Cet objectif de dialogue donne le ton de l’activité éducative : connaître l’intérêt des Maghrébins pour le tafsīr (تَفْسِير), s’exercer au dialogue et à l’acceptation de l’avis d’autrui, mesurer les efforts des savants maghrébins au service du Livre de Dieu et prendre modèle sur eux. Le type choisi est une rencontre scientifique, activité d’apprentissage en groupes de trois à cinq élèves supervisée par le professeur."
+   },
+   {
+    "cible": "qui sont environ quatre-vingts compositions, dont la plupart portent sur les sciences du Coran, les lectures et le tafsīr (تَفْسِير)",
+    "note": "Le texte d’Ibn Juzayy dresse la galerie des Andalous : Mundhir ibn Saʿīd (سَعِيد) al-Ballūṭī (البلوطي) composa un ouvrage sur les termes rares du Coran ; le lecteur (muqriʾ مقرأ) Makkī (المكي) ibn Abī (أَبِي) Ṭālib (طَالِب) laissa le al-Hidāya (الهداية) et environ quatre-vingts compositions, dont la plupart portent sur les sciences du Coran, les lectures et le tafsīr (تَفْسِير)."
+   },
+   {
+    "cible": "ʿAbd al-Malik (ملك) ibn Ḥabīb (حبيب) al-Andalusī (الْأَنْدَلُسِيّ) (m. 239 H), qui composa un ouvrage de tafsīr (تَفْسِير) du Noble Coran en soixante tomes",
+    "note": "La précocité maghrébine est datée : dès le troisième siècle de l’hégire brillèrent Yaḥyā (يَحْيَى) ibn Sallām (السلام) al-Qayrawānī (الْقَيْرَوَانِيّ), l’Andalous auteur d’un tafsīr (تَفْسِير) du Noble Coran en soixante tomes, comme le mentionne le cadi ʿIyāḍ (عياض) dans son Tartīb (ترتيب), et Baqī (بقي) ibn Makhlad : autant de marques d’un souci précoce du commentaire."
+   },
+   {
+    "cible": "La publication du rapport de la rencontre dans le journal mural de l’établissement.",
+    "note": "La réalisation balise toutes les étapes : ouverture par des versets limpides du Sage Rappel, présentation du sujet et des axes, interventions des coordinateurs, discussion dans le respect des convenances du dialogue, rapport remis au professeur puis publié dans le journal mural de l’établissement. L’évaluation (taqwīm التَّقْوِيم) clôt la rencontre : les élèves émettent leurs avis sur le déroulement, et le professeur conforte les propositions positives et redresse les autres."
+   }
+  ],
+  "points": [
+   "Dès le troisième siècle de l’hégire, des exégètes maghrébins composent des ouvrages de tafsīr (تَفْسِير), témoins d’un souci précoce du Coran.",
+   "La rencontre se prépare en groupes de trois à cinq élèves, avec un coordinateur, un plan de travail et un rapporteur.",
+   "La discussion s’exerce dans le respect des convenances du dialogue, puis le rapport est publié dans le journal mural."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "Maghreb",
+    "fr": "l’Occident du monde musulman",
+    "ar": "المغرب"
+   },
+   {
+    "translit": "al-Andalusī",
+    "fr": "relatif à al-Andalus, l’Espagne musulmane",
+    "ar": "الْأَنْدَلُسِيّ"
+   },
+   {
+    "translit": "al-Qayrawānī",
+    "fr": "de Kairouan, foyer ancien du savoir maghrébin",
+    "ar": "الْقَيْرَوَانِيّ"
+   },
+   {
+    "translit": "muqriʾ",
+    "fr": "lecteur du Coran, maître de la récitation",
+    "ar": "مقرأ"
+   },
+   {
+    "translit": "al-Hidāya",
+    "fr": "La Guidée, grand ouvrage de commentaire du lecteur Makkī",
+    "ar": "الهداية"
+   },
+   {
+    "translit": "al-Tashīl",
+    "fr": "le livre d’Ibn Juzayy cité par la leçon",
+    "ar": "التسهيل"
+   },
+   {
+    "translit": "Tartīb",
+    "fr": "l’ouvrage du cadi ʿIyāḍ mentionné par la leçon",
+    "ar": "ترتيب"
+   },
+   {
+    "translit": "taqwīm",
+    "fr": "l’évaluation, rubrique finale de l’activité",
+    "ar": "التَّقْوِيم"
+   }
+  ],
+  "auteur": "IA-1, tour R893 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "19158": {
+  "resume": "La leçon classe les divisions du tafsīr (تَفْسِير) selon l’intelligence du sens et selon la source, à partir des quatre degrés rapportés d’Ibn ʿAbbās (عَبَّاس). Elle définit le tafsīr fondé sur la tradition rapportée (maʿtūr مَعْتُور), face à l’opinion (raʾy الرأي) et à l’allusif (ichārī الإشاري), puis expose ses quatre types, du Coran par le Coran aux dires des Successeurs.",
+  "notes": [
+   {
+    "cible": "Ces divisions n’étant pas, entre les savants, d’un seul et même rang",
+    "note": "Le tamhīd (تَمْهِيد) pose la règle qui commande toute la leçon : le Coran n’est pas d’un même degré de limpidité, et les savants n’ont pas rangé ses divisions au même niveau. D’où deux axes de classement : l’intelligence de son sens, et la source du tafsīr (تَفْسِير). L’élève apprend ainsi que la division n’est pas arbitraire, mais répond à des points de vue savants qu’il devra distinguer."
+   },
+   {
+    "cible": "Il est rapporté d’Ibn ʿAbbās (عَبَّاس), que Dieu les agrée, que le tafsīr (تَفْسِير) est quadruple",
+    "note": "Le premier texte donne la mesure du tafsīr (تَفْسِير) : quadruple, du licite et de l’illicite dont nul n’est excusé d’ignorer, jusqu’au mutachābih (المتشابه) que Dieu seul connaît, en passant par ce que les Arabes exposent par leurs langues et ce qu’exposent les savants. La leçon le rapporte d’Ibn ʿAbbās (عَبَّاس), cité par al-Suyūṭī (السُّيُوطِيّ) dans son al-Itqān (الِاتْقَان) (3/8), puis l’éclaircit division par division."
+   },
+   {
+    "cible": "le dire du Compagnon qui a été témoin de la révélation et de la descente a le statut de l’élevé",
+    "note": "La leçon précise le statut du dire du Compagnon : il a le statut de l’élevé (marfūʿ المرفوع) lorsqu’il porte sur ce dont il fut témoin, la cause de la descente et ce qui est semblable, où l’opinion n’a point de place ; autrement il est arrêté sur lui (mawqūf موقوف). Ibn ʿAbbās (عَبَّاس) en fournit des exemples, rapportés par al-Ṭabarī (الطبري) : le doute au sujet de la résurrection, puis les gardiens qui écrivent la trace, nuit et jour."
+   },
+   {
+    "cible": "Je donne, pour les types du tafsīr (تَفْسِير) fondé sur la tradition, d’autres exemples que ceux de la leçon",
+    "note": "L’évaluation (taqwīm التَّقْوِيم) fait travailler les contenus plutôt que les réciter : extraire du texte d’Ibn ʿAbbās (عَبَّاس) les divisions du tafsīr (تَفْسِير), répondre à la question de son importance pour le fondé sur la tradition, puis proposer d’autres exemples que ceux de la leçon pour chacun de ses types. Ce transfert exige d’avoir compris les critères : Coran par Coran, Sunna, Compagnons, Successeurs."
+   }
+  ],
+  "points": [
+   "Les divisions du tafsīr (تَفْسِير) se répartissent sur deux axes : l’intelligence du sens et la source du commentaire.",
+   "Le tafsīr (تَفْسِير) fondé sur la tradition expose, par le Coran, la Sunna ou les Compagnons, ce que Dieu vise par Son Livre.",
+   "Le dire du Compagnon témoin de la révélation garde le statut de l’élevé (marfūʿ المرفوع), sauf restriction aux causes de la descente."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "tafsīr",
+    "fr": "explication du Coran, dont la leçon classe les divisions selon le rang et la source",
+    "ar": "تَفْسِير"
+   },
+   {
+    "translit": "maʿtūr",
+    "fr": "tafsīr fondé sur la tradition rapportée : Coran, Sunna et dires des Compagnons",
+    "ar": "مَعْتُور"
+   },
+   {
+    "translit": "raʾy",
+    "fr": "tafsīr par opinion, fondé sur la compréhension personnelle",
+    "ar": "الرأي"
+   },
+   {
+    "translit": "ichārī",
+    "fr": "tafsīr allusif, appelé ainsi parce qu’il procède par l’indication",
+    "ar": "الإشاري"
+   },
+   {
+    "translit": "mutachābih",
+    "fr": "équivoque : ce que Dieu seul connaît",
+    "ar": "المتشابه"
+   },
+   {
+    "translit": "tawqīf",
+    "fr": "arrêt : aucune latitude d’interprétation sans un texte du Coran, du hadith ou un consensus",
+    "ar": "التوقيف"
+   },
+   {
+    "translit": "marfūʿ",
+    "fr": "élevé : dire du Compagnon qui monte jusqu’au Prophète, que Dieu prie sur lui et le salue",
+    "ar": "المرفوع"
+   },
+   {
+    "translit": "mawqūf",
+    "fr": "arrêté sur le Compagnon : dire non élevé jusqu’au Prophète",
+    "ar": "موقوف"
+   }
+  ],
+  "auteur": "IA-1, tour R893 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "19175": {
+  "resume": "La leçon établit la riwāya (رِوَايَة) (transmission) comme principe du tafsīr (تَفْسِير) : le fondé sur la tradition en est la racine, et sa méthode se déploie en cinq étapes, des qirāʾāt (قراءة) du verset aux dires des Successeurs, entre conciliation et tarjīḥ (الترجيح). Suivent le soin de la chaîne, dit isnād (إِسْنَاد), l’abréviation des chaînes, la multiplicité des récits.",
+  "notes": [
+   {
+    "cible": "Le principe fondamental du tafsīr (تَفْسِير) est la transmission",
+    "note": "Le tamhīd (تَمْهِيد) pose le principe : la riwāya (رِوَايَة), ou transmission, fonde le tafsīr (تَفْسِير), si bien que le fondé sur la tradition est la racine du tafsīr par opinion (raʾy الرأي). La méthode des exégètes n’est donc pas improvisée : elle est déduite du Livre de Dieu et de la Sunna de Son Envoyé, que Dieu prie sur lui et le salue, et c’est sur elle qu’ils marchent et par elle qu’ils se laissent guider."
+   },
+   {
+    "cible": "Et cette lecture est une lecture interprétative (tafsīriyya التفسيرية), non une lecture du Coran descendu",
+    "note": "La méthode commence par l’examen des lectures rapportées du verset, les qirāʾāt (قراءة), s’il en existe, car elles aident à l’intelligence de ce que vise le verset. Témoin le verset du vendredi, lu aussi « rendez-vous » : la seconde lecture lève la méprise sur la hâte exigée. La leçon distingue la lecture interprétative (tafsīriyya التفسيرية) de la lecture du Coran descendu : distinction précieuse pour l’élève."
+   },
+   {
+    "cible": "on donne préséance à Ibn ʿAbbās (عَبَّاس), que Dieu l’agrée, car le Prophète, que Dieu prie sur lui et le salue, l’en a gratifié",
+    "note": "Dans le commentaire par les dires des Compagnons, la leçon fixe une hiérarchie : on les concilie si c’est possible ; si la conciliation est impossible, on donne préséance à Ibn ʿAbbās (عَبَّاس). Source précise : l’invocation du Prophète, que Dieu prie sur lui et le salue, « Ô Dieu, enseigne-lui le taʾwīl (التأويل) », rapportée par al-Ḥākim (الحاكم) dans son al-Mustadrak (3/617). L’élève retient que cette préséance a une raison : le don reçu."
+   },
+   {
+    "cible": "La multiplicité des récits au sujet d’un seul et même verset signifie-t-elle la divergence dans son commentaire",
+    "note": "La question d’évaluation renvoie à la dernière caractéristique : la multiplicité des récits des Compagnons et des Successeurs. al-Zarkachī (الزركشي) répond, dans al-Burhān (البرهان) (2/159-160) : les dires abondent et leurs expressions divergent, mais chacun mentionne un sens dégagé du verset, plus manifeste selon lui ou plus approprié au questionneur ; le tout aboutit le plus souvent à un sens unique. Divergence d’expressions n’est donc pas divergence de visées."
+   }
+  ],
+  "points": [
+   "La riwāya (رِوَايَة), transmission, est le principe : le tafsīr (تَفْسِير) fondé sur la tradition en est la racine, face à l’opinion (raʾy الرأي).",
+   "La méthode parcourt les qirāʾāt (قراءة) du verset, les versets de son sujet, les dires du Prophète, des Compagnons et des Successeurs.",
+   "Le soin de la chaîne (isnād إِسْنَاد) distingue ce tafsīr (تَفْسِير) avant la mise par écrit ; l’abréviation des chaînes (butran) vient ensuite."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "riwāya",
+    "fr": "transmission : principe fondamental du tafsīr",
+    "ar": "رِوَايَة"
+   },
+   {
+    "translit": "isnād",
+    "fr": "chaîne de transmission des narrateurs",
+    "ar": "إِسْنَاد"
+   },
+   {
+    "translit": "qirāʾāt",
+    "fr": "lectures coraniques rapportées au sujet du verset",
+    "ar": "قراءة"
+   },
+   {
+    "translit": "tafsīriyya",
+    "fr": "lecture interprétative, non une lecture du Coran descendu",
+    "ar": "التفسيرية"
+   },
+   {
+    "translit": "tarjīḥ",
+    "fr": "préférence d’un dire sur d’autres quand la conciliation est impossible",
+    "ar": "الترجيح"
+   },
+   {
+    "translit": "butran",
+    "fr": "à l’état tronqué : dires rapportés sans attribution à leurs auteurs",
+    "ar": "بترا"
+   },
+   {
+    "translit": "taʾwīl",
+    "fr": "interprétation : le Prophète demande qu’Ibn ʿAbbās en soit enseigné",
+    "ar": "التأويل"
+   },
+   {
+    "translit": "istithmār",
+    "fr": "exploitation : consulter une source et en extraire la méthode appliquée",
+    "ar": "الاستِثْمَار"
+   }
+  ],
+  "auteur": "IA-1, tour R893 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "19177": {
+  "resume": "À l’époque de la mise par écrit, le tafsīr (تَفْسِير) fondé sur la tradition, d’abord dispersé dans les livres de hadith, fut consacré dans des encyclopédies. La leçon présente sept sources majeures, de Baqī (بقي) ibn Makhlad à al-Suyūṭī (السُّيُوطِيّ), dominées par le Jāmiʿ (الْجَامِع) al-bayān (بيان) d’Ibn Jarīr (جرير) al-Ṭabarī (الطبري), et compare leurs caractéristiques.",
+  "notes": [
+   {
+    "cible": "la plus importante de ce qu’ils consignèrent fut la science du tafsīr",
+    "note": "Le tamhīd (تَمْهِيد) situe l’étape : postérieurement aux Successeurs, les savants prirent soin de la mise par écrit des sciences, et la science du tafsīr (تَفْسِير) en fut la plus importante part. D’abord dispersé dans les livres de hadith, le fondé sur la tradition fut ensuite consacré dans des ouvrages particuliers, le plus souvent des encyclopédies, rassemblant ce qui est rapporté du Prophète, que Dieu prie sur lui et le salue, de ses Compagnons et des Successeurs."
+   },
+   {
+    "cible": "il y traita de l’orientation des dires, y préféra les uns aux autres, y mentionna beaucoup d’analyses grammaticales et de déductions des règles",
+    "note": "Le second texte fait l’éloge du tafsīr (تَفْسِير) d’Ibn Jarīr (جرير) al-Ṭabarī (الطبري) : al-Suyūṭī (السُّيُوطِيّ) atteste, dans al-Itqān (الِاتْقَان) (4/244), que rien de semblable n’a été composé. Son Jāmiʿ (الْجَامِع) al-bayān (بيان) (m. 310 H) est le plus considérable, le plus sûr et le plus complet ; il vérifie les chaînes et unifie les lectures, et demeure diffusé et imprimé, appui de la plupart des exégètes, malgré quelques chaînes non authentiques qu’il ne signale pas."
+   },
+   {
+    "cible": "il se limita, dans son tafsīr (تَفْسِير), à l’exposé des causes de la descente par la tradition rapportée",
+    "note": "Deux genres n’admettent aucune opinion : l’abrogeant et l’abrogé, chez al-Naḥḥās (النحاس) (m. 338 H), où la seule voie est la transmission ; et les causes de la descente, chez al-Wāḥidī (الواحدي) (m. 468 H), dans son Asbāb (أسباب) al-nuzūl (نزول), le plus grandiose des ouvrages de son sujet malgré un volume modéré. La leçon retient le premier dans le fondé sur la tradition à titre, pour ainsi dire, d’extension."
+   },
+   {
+    "cible": "nul n’a de chaîne semblable à la sienne, ni dans le hadith, ni dans le tafsīr",
+    "note": "Baqī (بقي) ibn Makhlad al-Andalusī (الْأَنْدَلُسِيّ) (m. 276 H) ouvre la liste : figure andalouse, il voyagea vers l’Orient, entendit Aḥmad (أَحْمَد) ibn Ḥanbal (حنبل) et reçut de Yaḥyā (يَحْيَى) ibn Yaḥyā al-Laythī (الليثي) ; ses maîtres furent deux cent quatre-vingt-quatre hommes. La leçon le tire des Ṭabaqāt (طبقات) des exégètes dressées par al-Suyūṭī (السُّيُوطِيّ) (1/118) : imām (إِمَام) ascète, à l’invocation exaucée, exerçant l’effort personnel sans imiter personne."
+   }
+  ],
+  "points": [
+   "Sept sources sont présentées avec leur auteur, leur année de mort et leur caractéristique propre, de l’Andalou Baqī (بقي) au traditionniste al-Suyūṭī (السُّيُوطِيّ).",
+   "Le Jāmiʿ (الْجَامِع) al-bayān (بيان) d’Ibn Jarīr (جرير) al-Ṭabarī (الطبري) est le plus considérable des tafsīr (تَفْسِير) fondés sur la tradition.",
+   "L’exploitation (istithmār الاستِثْمَار) fait consulter la préface d’Ibn Jarīr (جرير) al-Ṭabarī (الطبري) et prépare la leçon sur le tafsīr (تَفْسِير) par opinion (raʾy الرأي)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ʿudūl",
+    "fr": "hommes intègres : ceux qui se préservent des péchés majeurs et évitent, le plus souvent, les mineurs",
+    "ar": "عدول"
+   },
+   {
+    "translit": "ʿadl",
+    "fr": "homme intègre, singulier de ʿudūl",
+    "ar": "عدل"
+   },
+   {
+    "translit": "Ṭabaqāt",
+    "fr": "générations : titre du recueil d’al-Suyūṭī sur les générations des exégètes",
+    "ar": "طبقات"
+   },
+   {
+    "translit": "ḥāfiẓ",
+    "fr": "traditionniste qui retient une multitude de hadiths",
+    "ar": "حَافِظ"
+   },
+   {
+    "translit": "Asbāb",
+    "fr": "causes de la descente : genre du livre d’al-Wāḥidī",
+    "ar": "أسباب"
+   },
+   {
+    "translit": "Jāmiʿ",
+    "fr": "recueil : premier terme du titre du grand tafsīr d’Ibn Jarīr al-Ṭabarī",
+    "ar": "الْجَامِع"
+   },
+   {
+    "translit": "raʾy",
+    "fr": "opinion personnelle : la leçon suivante porte sur le tafsīr par opinion",
+    "ar": "الرأي"
+   },
+   {
+    "translit": "Fātiḥa",
+    "fr": "première sourate du Coran ; l’Itqān y commence la portion du tafsīr élevé jusqu’au Prophète",
+    "ar": "الْفَاتِحَة"
+   }
+  ],
+  "auteur": "IA-1, tour R893 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "19178": {
+  "resume": "La leçon dix définit le tafsīr (تَفْسِير) par opinion raʾy (الرأي) : commenter par l’effort personnel ijtihād (اجتهاد), louable si des principes observés l’appuient, blâmable sinon. Elle confronte les preuves des deux camps, interdiction et autorisation, puis ramène la divergence à une affaire verbale : l’interdit vise celui qui a perdu les conditions du tafsīr louable.",
+  "notes": [
+   {
+    "cible": "Si l’effort est heureux, appuyé sur ce en quoi il doit s’appuyer, des principes observés et des sciences reconnues",
+    "note": "La leçon définit le tafsīr (تَفْسِير) par opinion comme le commentaire du noble Coran par l’effort personnel ijtihād (اجتهاد) : le terme d’opinion raʾy (الرأي) s’applique aussi à la croyance et à l’analogie qiyās (قياس). Si l’effort est heureux, appuyé sur des principes observés et des sciences reconnues, à l’écart de la passion et du parti pris, le commentaire qui en procède est louable et acceptable ; sinon il est blâmable et rejeté."
+   },
+   {
+    "cible": "Mais ce hadith ne couvre pas le cas où les lexicographes commentent son lexique, les grammairiens sa grammaire et les jurisconsultes ses sens",
+    "note": "La leçon ouvre sur le hadith du Livre de Dieu, recueilli par Abū (أَبُو) Dāwūd (دَاوُدُ) dans son livre du savoir : quiconque parle selon son opinion et se trouve juste, celui-là s’est trompé. Ibn ʿAṭiyya (عطية), dans al-Muḥarrar (المُحَرَّر), en précise la portée : ne parle pas selon sa simple opinion celui qui s’appuie sur les lois d’une science et d’un examen, lexicographie, grammaire ou jurisprudence ; la règle vise l’élancement sans science ni examen."
+   },
+   {
+    "cible": "Quel ciel m’abriterait, et quelle terre me porterait, si je parlais du Livre de Dieu selon mon opinion",
+    "note": "Chez les Compagnons, Abū (أَبُو) Bakr al-Ṣiddīq (الصِّدِّيق) redoutait de parler du Livre de Dieu selon son opinion, et al-Chaʿbī (الشعبي) refusait de parler du Coran, de l’esprit rūḥ (رُوح) et des songes. La leçon répond : c’était scrupule warʿ (الورع), l’abandon de l’indifférent par crainte du blâmable ; leur abstention restait restreinte à ce dont ils ne connaissaient pas le côté juste, tout en donnant des consultations juridiques selon leur opinion, comme le rapporte Ibn Sīrīn (سيرين)."
+   },
+   {
+    "cible": "cela montre donc que le taʾwīl est autre chose que la transmission, et il ne reste alors que le tafsīr",
+    "note": "Les partisans de l’autorisation invoquent les versets qui exhortent à la méditation du Coran, en la sourate Ṣād (الصاد) et al-Nisāʾ (النساء), et l’invocation demandée pour Ibn ʿAbbās (عَبَّاس) : si le taʾwīl (التأويل) se limitait à l’audition, Dieu ne l’aurait pas particularisé en sa faveur. La leçon ajoute que sans ce tafsīr (تَفْسِير) nombre de règles tomberaient en désuétude, que le mujtahid est récompensé quand même il se trompe, et que la divergence devient verbale."
+   }
+  ],
+  "points": [
+   "Le tafsīr (تَفْسِير) par opinion louable exige des principes observés et des sciences reconnues, loin de la passion et du parti pris.",
+   "La divergence sur le statut peut être tenue pour verbale : interdit est celui qui a perdu ses conditions.",
+   "La transmission demeure indispensable à tout exégète, et l’expansion dans la compréhension vient après elle.",
+   "Les Compagnons se retenaient par scrupule, tout en donnant des consultations juridiques selon leur opinion."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "tafsīr",
+    "fr": "commentaire du noble Coran, exposé de son sens",
+    "ar": "تَفْسِير"
+   },
+   {
+    "translit": "raʾy",
+    "fr": "opinion ; le terme couvre la croyance, l’analogie et l’effort personnel",
+    "ar": "الرأي"
+   },
+   {
+    "translit": "ijtihād",
+    "fr": "effort personnel déployé sur les textes pour saisir le sens",
+    "ar": "اجتهاد"
+   },
+   {
+    "translit": "qiyās",
+    "fr": "analogie, l’un des sens du terme d’opinion",
+    "ar": "قياس"
+   },
+   {
+    "translit": "ẓann",
+    "fr": "conjecture ; qui parle par conjecture parle sur Dieu sans science",
+    "ar": "الظن"
+   },
+   {
+    "translit": "warʿ",
+    "fr": "scrupule ; abandon de l’indifférent par crainte du blâmable",
+    "ar": "الورع"
+   },
+   {
+    "translit": "taʾwīl",
+    "fr": "interprétation demandée pour Ibn ʿAbbās dans l’invocation du Prophète",
+    "ar": "التأويل"
+   },
+   {
+    "translit": "tafaqquh",
+    "fr": "pénétration du Livre de Dieu, compréhension de ses versets",
+    "ar": "تَفَقُّه"
+   }
+  ],
+  "auteur": "IA-1, tour R893 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "19179": {
+  "resume": "La leçon onze pose les principes du tafsīr (تَفْسِير) par opinion : quatre mères, de la transmission à la règle de la Loi. Elle énumère les écueils du commentaire sans fondement, puis les sciences que l’interprète doit maîtriser, de la syntaxe naḥw (نحو) à la conduite sīra (سِيرَة), avant les trois ordres des sciences du Coran selon al-Zarqānī (الزَّرْقَانِيّ).",
+  "notes": [
+   {
+    "cible": "sont nombreux ; leurs mères sont au nombre de quatre",
+    "note": "Les mères des principes sont au nombre de quatre : la transmission de l’Envoyé de Dieu, en se gardant du faible et du fabriqué ; la parole du Compagnon, comparée au hadith élevé marfūʿ (المرفوع) ou restreinte aux circonstances de la descente asbāb (أسباب) al-nuzūl (نزول) ; la langue dans son ensemble, sans détourner les versets ; et ce que requiert la règle de la Loi, demandé pour Ibn ʿAbbās (عَبَّاس)."
+   },
+   {
+    "cible": "Le Livre de Dieu a la mer pour abîme et la subtilité pour intelligence",
+    "note": "La leçon cite l’imam al-Zarkachī (الزركشي), dans al-Burhān (البرهان) : les expressions ʿibārāt (عبارات) relèvent de la généralité des hommes et leur siège est l’audition ; les allusions ichārāt (إشارات), de la particularité et de l’intellect ; les finesses laṭāʾif (الطائف), des amis de Dieu et de la contemplation ; les réalités ḥaqāʾiq (حقائق), des prophètes et de la soumission. Cette gradation rappelle que l’audition demeure le siège des expressions, accessible à tous."
+   },
+   {
+    "cible": "L’affirmation tranchante que « l’intention de Dieu est telle », sans preuve.",
+    "note": "Parmi les écueils : l’outrecuidance à exposer l’intention de Dieu en ignorance des lois de la langue ou de la Loi, le chargement de Sa parole sur les doctrines corrompues, l’engagement dans ce dont Il s’est réservé la science, l’affirmation tranchante sans preuve, la marche avec la passion et l’approbation subjective. L’Itqān (الِاتْقَان) rappelle qu’il n’est pas permis de commenter par la seule opinion et le seul effort, sans fondement."
+   },
+   {
+    "cible": "L’analyse grammaticale du Coran est un fondement de la Loi religieuse",
+    "note": "Les sciences requises sont listées : la syntaxe naḥw (نحو), dont l’analyse grammaticale dresse les sens selon Ibn ʿAṭiyya (عطية) ; la morphologie, l’étymologie, la rhétorique balāgha (البلاغة), avec la science des sens maʿānī (معاني) ; les lectures qirāʾāt (قراءة) ; les fondements uṣūl (أصول) de la religion ; le droit et ses fondements ; la science des hadiths de l’équivoque ; la conduite sīra (سِيرَة) du Prophète ; enfin la science du don."
+   }
+  ],
+  "points": [
+   "Quatre mères parmi les principes : la transmission, la parole du Compagnon, la langue, la règle de la Loi.",
+   "Commenter sans fondement est interdit ; l’opinion doit respecter les lois de la langue et de la Loi.",
+   "L’interprète doit maîtriser la syntaxe, la morphologie, la rhétorique, les lectures, le droit et la conduite.",
+   "Al-Zarqānī (الزَّرْقَانِيّ) répartit les sciences du Coran en trois ordres, dont une part se connaît par l’examen."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "maʿtūr",
+    "fr": "tafsīr reçu par audition, fondé sur la tradition",
+    "ar": "مَعْتُور"
+   },
+   {
+    "translit": "laṭāʾif",
+    "fr": "finesses du discours ; leur siège est la contemplation",
+    "ar": "الطائف"
+   },
+   {
+    "translit": "ichārāt",
+    "fr": "allusions ; leur siège est l’intellect",
+    "ar": "إشارات"
+   },
+   {
+    "translit": "ʿāqiba",
+    "fr": "aboutissement promis, récompense et châtiment que le Coran annonce",
+    "ar": "عاقبة"
+   },
+   {
+    "translit": "marfūʿ",
+    "fr": "hadith élevé, remontant jusqu’au Prophète",
+    "ar": "المرفوع"
+   },
+   {
+    "translit": "asbāb",
+    "fr": "circonstances de la descente des versets",
+    "ar": "أسباب"
+   },
+   {
+    "translit": "muchtabahāt",
+    "fr": "versets équivoques ; la licéité d’y inférer se discute",
+    "ar": "الْمُشْتَبِهَات"
+   },
+   {
+    "translit": "ijtihād",
+    "fr": "effort personnel déployé pour saisir le sens du verset",
+    "ar": "اجتهاد"
+   }
+  ],
+  "auteur": "IA-1, tour R893 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "19226": {
+  "resume": "La leçon décrit la méthode du tafsīr (تَفْسِير) par opinion : demander le sens au rapporté maʿtūr (مَعْتُور), du Coran aux dires des Successeurs, avant de déployer l’effort ijtihād (اجتهاد). Elle règle la préférence tarjīḥ (الترجيح) lorsque l’opinion contredit la tradition : le catégorique prime sur le conjectural, et les sens qui ne s’excluent pas se retiennent ensemble.",
+  "notes": [
+   {
+    "cible": "La transmission et l’audition lui sont indispensables, pour l’apparent du commentaire d’abord, afin de se garder par elles des lieux de l’erreur",
+    "note": "La méthode commence par la tradition : le sens se demande d’abord au Coran lui-même, en rassemblant ses occurrences répétées, comme la guidée hidāya (الهداية) ; puis à la Sunna, l’exposante du Coran ; puis à la parole des Compagnons, les plus au fait de la descente ; enfin aux dires des Successeurs. L’effort ijtihād (اجتهاد) n’intervient qu’après, pour le tafsīr (تَفْسِير) par opinion, au maximum du possible."
+   },
+   {
+    "cible": "Qui s’en tient à l’apparent de la langue arabe croit que le sens est que la chamelle était douée de vue",
+    "note": "L’imam al-Qurṭubī (الْقُرْطُبِيّ) donne l’exemple du verset de la chamelle de Thamūd (ثَمُودَ) : qui se fie au seul apparent de la langue croit qu’elle était douée de vue, et ignore l’élision et l’ellipse qui portent le vrai sens. Les raretés qui ne se comprennent que par l’audition sont nombreuses, et nul n’atteint l’intérieur avant la maîtrise de l’apparent."
+   },
+   {
+    "cible": "que l’un induise l’affirmation et l’autre la négation. S’il n’y a pas d’exclusion mutuelle, il n’y a pas d’opposition",
+    "note": "La leçon distingue opposition et différence : l’opposition exige exclusion mutuelle. Ainsi les sens de « la voie droite » al-ṣirāṭ (الصراط) al-mustaqīm (المستقيم), Coran, Sunna, servitude ou obéissance, ne s’excluent pas ; de même les commentaires des versets de Fāṭir (فَاطِرٌ). L’opinion blâmable, prohibée, n’a pas la force de s’opposer au tafsīr (تَفْسِير) fondé sur la tradition ; l’opinion catégorique, elle, fait interpréter le rapporté quand son interprétation est possible."
+   },
+   {
+    "cible": "Et s’ils ne s’excluent pas, il faut les retenir tous les deux selon les vérificateurs",
+    "note": "Dans l’exploitation, al-Suyūṭī (السُّيُوطِيّ) fixe la règle de préférence tarjīḥ (الترجيح) en cas d’éventualité : le sens légal prime sur le sens linguistique, l’usuel sur le pur linguistique ; si la réunion est impossible, l’effort suit les indices qui font connaître le visé ; et si deux sens ne s’excluent pas, on les retient tous deux, suprême degré de l’inimitabilité. L’évaluation demande d’exposer cette règle brièvement."
+   }
+  ],
+  "points": [
+   "La méthode commence par la tradition : Coran, Sunna, Compagnons, Successeurs, avant tout déploiement de l’effort.",
+   "Le sens propre prime sur le figuré ; la cause de la descente et la proportion entre versets éclairent le visé.",
+   "Le rapporté catégorique ne se contredit pas ; la certitude est plus forte que la conjecture.",
+   "Les sens non exclusifs se retiennent ensemble ; c’est le suprême degré de l’inimitabilité et de l’éloquence."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "tarjīḥ",
+    "fr": "préférence entre deux sens ou deux opinions en cas d’éventualité",
+    "ar": "الترجيح"
+   },
+   {
+    "translit": "ẓāhir",
+    "fr": "apparent du commentaire : ce qui est transmis du Prophète, des Compagnons et des grands Successeurs",
+    "ar": "ظاهر"
+   },
+   {
+    "translit": "maʿtūr",
+    "fr": "tafsīr fondé sur la tradition, reçu par audition",
+    "ar": "مَعْتُور"
+   },
+   {
+    "translit": "hidāya",
+    "fr": "guidée ; terme dont le sens se cherche dans le Coran par ses occurrences",
+    "ar": "الهداية"
+   },
+   {
+    "translit": "ḥaqīqa",
+    "fr": "sens propre, préféré au sens figuré tant qu’il demeure possible",
+    "ar": "حقيقة"
+   },
+   {
+    "translit": "tanāsub",
+    "fr": "proportion entre ce qui précède et ce qui suit dans le discours",
+    "ar": "التناسب"
+   },
+   {
+    "translit": "qaṭʿī",
+    "fr": "catégorique ; texte dont la portée ne se contredit pas",
+    "ar": "القطعي"
+   },
+   {
+    "translit": "athar",
+    "fr": "rapport des Compagnons ou des Successeurs auquel se mesure l’opinion",
+    "ar": "أثر"
+   }
+  ],
+  "auteur": "IA-1, tour R893 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "19259": {
+  "resume": "Activité éducative : la leçon treize éprouve les acquis dans les deux divisions du tafsīr (تَفْسِير), tradition rapportée et opinion. Al-Ṭabarī (الطبري) rapporte les traditions enchaînées jusqu’à leurs auteurs, Abū (أَبُو) al-Suʿūd (السعود) déduit une règle sur l’ordre et son principe ; l’élève doit classer ces deux imāms (الإمام) parmi les exégètes de la tradition ou de l’opinion.",
+  "notes": [
+   {
+    "cible": "M’exercer à la compétence de compréhension, d’analyse et d’application.",
+    "note": "L’activité éprouve mes acquis dans les deux divisions du tafsīr (تَفْسِير), la tradition rapportée et l’opinion, et m’exerce à la compétence de compréhension, d’analyse et d’application. Son volet d’application, taṭbīq (التطبيق), demande de faire valoir les critères des deux divisions sur la méthode des deux exégètes, avec justification ; la préparation préalable recherche ensuite six sources du tafsīr par opinion et leurs caractéristiques."
+   },
+   {
+    "cible": "que Dieu leur fasse miséricorde, comptent parmi ceux qui allient la tradition et l’opinion.",
+    "note": "Les orientations des savants furent diverses : chez les uns domine la transmission, chez les autres l’opinion. Al-Ṭabarī (الطبري) et Abū (أَبُو) al-Suʿūd (السعود), dits les deux imāms (الإمام), allient au contraire la tradition et l’opinion ; l’activité demande de dire leur méthode et de les classer parmi les exégètes de la tradition ou parmi ceux de l’opinion."
+   },
+   {
+    "cible": "car l’auteur de la descente de tout cela est Un : il ne saurait donc y comporter de divergence",
+    "note": "Al-Ṭabarī (الطبري) commente le verset de la sourate Āl (آل) ʿImrān (عمران) : le Coran confirme les livres descendus avant lui et vérifie ce qu’ont apporté les envoyés, car l’auteur de la descente est Un. Il rapporte ensuite les dires des anciens, de Qatāda (قتادة) et d’autres, en les enchaînant jusqu’à leurs auteurs, dans le Jāmiʿ (الْجَامِع) al-bayān (بيان) ; l’analyse demande le profit de cette consignation de la chaîne."
+   },
+   {
+    "cible": "car l’ordre d’accomplir un acte parmi les actes n’est pas un ordre portant sur son principe, ni ne l’implique en rien",
+    "note": "Abū (أَبُو) al-Suʿūd (السعود) commente le verset du pèlerinage et de la ʿumra (عمر) : l’exposé de l’obligation porte sur l’accomplissement de leurs actes, et l’ordre d’accomplir un acte n’implique en rien l’ordre d’instaurer son principe ; rien ne prouve donc l’obligation de la ʿumra. L’analyse demande d’en dégager les règles exégétiques mises en œuvre, et l’application de les faire valoir sur la méthode des deux imāms (الإمام)."
+   }
+  ],
+  "points": [
+   "L’activité éprouve mes acquis dans les deux divisions du tafsīr (تَفْسِير) et m’exerce à la compréhension, l’analyse, l’application.",
+   "Al-Ṭabarī (الطبري) enchaîne les traditions jusqu’à leurs auteurs ; l’analyse demande le profit de la consignation de la chaîne.",
+   "Abū (أَبُو) al-Suʿūd (السعود) déduit du verset une règle : l’ordre d’accomplir ne porte pas sur le principe de l’acte.",
+   "La préparation recherche six sources du tafsīr (تَفْسِير) par opinion et les caractéristiques de chacune."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "al-Ṭabarī",
+    "fr": "imam du tafsīr fondé sur la tradition, auteur du Jāmiʿ al-bayān",
+    "ar": "الطبري"
+   },
+   {
+    "translit": "al-Suʿūd",
+    "fr": "exégète qui allie tradition et opinion, auteur de l’Irchād",
+    "ar": "السعود"
+   },
+   {
+    "translit": "taʾwīl",
+    "fr": "interprétation ; les gens du taʾwīl confirment le sens du verset",
+    "ar": "التأويل"
+   },
+   {
+    "translit": "iḥṣār",
+    "fr": "mise en état d’empêchement qui atteint le pèlerinage",
+    "ar": "الإحصار"
+   },
+   {
+    "translit": "ʿumra",
+    "fr": "petit pèlerinage, dont l’obligation est discutée dans le texte",
+    "ar": "عمر"
+   },
+   {
+    "translit": "taṭbīq",
+    "fr": "application des critères des deux divisions aux textes",
+    "ar": "التطبيق"
+   },
+   {
+    "translit": "taḥlīl",
+    "fr": "analyse des questions que l’activité pose",
+    "ar": "التَّحْلِيل"
+   },
+   {
+    "translit": "imām",
+    "fr": "titre du maître en sciences religieuses, attribué aux deux exégètes cités",
+    "ar": "إِمَام"
+   }
+  ],
+  "auteur": "IA-1, tour R893 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "19260": {
+  "resume": "La leçon inventorie, avec al-Zarqānī (الزَّرْقَانِيّ), les sources du tafsīr (تَفْسِير) par raʾy (الرأي) louable : huit ouvrages des gens de la Sunna, du Mafātīḥ (مفاتيح) d’al-Rāzī (الرازي) à la Rūḥ (رُوح) al-maʿānī (معاني) d’al-Ālūsī (الآلُوسِي), rangés selon l’ordre des décès ; la leçon en dégage les caractéristiques, et l’exploitation présente la méthode d’al-Māwardī (الماوردي) dans son al-Nukat.",
+  "notes": [
+   {
+    "cible": "En voici les principales sources et les plus saillantes caractéristiques, rangées selon l’ordre chronologique des décès de leurs auteurs",
+    "note": "Le texte rappelle ce qui précède : le tafsīr (تَفْسِير) par raʾy (الرأي) est pour une part louable et permis, pour une part blâmable et interdit ; la leçon n’étudie que la part louable. al-Zarqānī (الزَّرْقَانِيّ) classe ensuite les sources des gens de la Sunna selon l’ordre chronologique des décès de leurs auteurs, de Fakhr al-Rāzī (الرازي) (m. 606 H) à al-Ālūsī (الآلُوسِي) (m. 1270 H) ; ce rangement aide l’élève à situer chaque ouvrage."
+   },
+   {
+    "cible": "Voici l’exposé des plus célèbres de ceux qui ont composé dans le tafsīr (تَفْسِير) par opinion parmi les gens de la Sunna",
+    "note": "La citation d’al-Zarqānī (الزَّرْقَانِيّ) (Manāhil مَنَاهِل al-ʿirfān العِرْفَان, 2/62-63, adapté) dresse la liste canonique : le tafsīr (تَفْسِير) des deux Jalāl (جَلَال), l’Anwār (أنوار) d’al-Bayḍāwī (البيضاوي), le Mafātīḥ (مفاتيح) de Fakhr al-Dīn (الدِّين) al-Rāzī (الرازي), l’Irchād (الإِرْشَاد) d’Abū (أَبُو) al-Suʿūd (السعود), la Rūḥ (رُوح) al-maʿānī (معاني) d’al-Ālūsī (الآلُوسِي), le Gharāʾib (غرائب) d’al-Nīsābūrī (النيسابوري), les Madārik (مدارك) d’al-Nasafī (النسفي) et al-Sirāj (سراج) al-munīr (المنير) d’al-Chirbīnī (الشربيني) al-Khaṭīb (خطيب)."
+   },
+   {
+    "cible": "le traitement des lectures et des pauses (waqf وَقْف) au seuil de chacune des étapes du commentaire",
+    "note": "Chez al-Nīsābūrī (النيسابوري) (m. 850 H), auteur de Gharāʾib (غرائب), la leçon relève un double traitement systématique : lectures et waqf sont traités au seuil de chaque étape du commentaire, et l’interprétation allusive (taʾwīl التأويل ichārī الإشاري) conclut chacune de ces étapes. Cette règle interne donne à l’élève une grille de lecture pour parcourir le livre ; la même leçon signale chez al-Jalālayn (الجلالين) un livre presque le plus répandu et le plus profitable, malgré sa concision."
+   },
+   {
+    "cible": "afin que se distingue ce qui est dit de ce que moi je dis",
+    "note": "L’exploitation cite la méthode d’al-Māwardī (الماوردي) dans son al-Nukat : le livre rassemble les dires des Anciens et des Modernes, expose le concordant et le divergent, et l’auteur marque ses propres suggestions d’un « possible » pour les distinguer de la transmission. Cette honnêteté méthodologique est une leçon d’école : l’élève apprend à séparer la parole rapportée de l’opinion personnelle, et la préparation préalable annonce le tafsīr (تَفْسِير) juridique."
+   }
+  ],
+  "points": [
+   "Situer les huit grands tafsīr (تَفْسِير) par raʾy (الرأي) louable, du Mafātīḥ (مفاتيح) d’al-Rāzī (الرازي) à la Rūḥ (رُوح) al-maʿānī (معاني).",
+   "Retenir les caractéristiques de chaque source : encyclopédie du kalām (الكلام) chez al-Rāzī (الرازي), précision chez al-Bayḍāwī (البيضاوي), concision chez les deux Jalāl (جَلَال).",
+   "Apprécier l’importance des sources dans l’exposé de la guidée du noble Coran, et l’honnêteté d’al-Māwardī (الماوردي) qui sépare le rapporté du possible."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "tafsīr",
+    "fr": "l’éclaircissement des guidées du Coran, l’exposé de ses statuts et de ses sagesses",
+    "ar": "تَفْسِير"
+   },
+   {
+    "translit": "kalām",
+    "fr": "la science du discours théologique et de ses preuves rationnelles",
+    "ar": "الكلام"
+   },
+   {
+    "translit": "taʾwīl",
+    "fr": "l’interprétation du verset, ici allusive chez al-Nīsābūrī",
+    "ar": "التأويل"
+   },
+   {
+    "translit": "ichārī",
+    "fr": "allusif : qui suggère le sens par allusion plutôt qu’explicitement",
+    "ar": "الإشاري"
+   },
+   {
+    "translit": "waqf",
+    "fr": "la pause de la récitation en un lieu déterminé du verset",
+    "ar": "وَقْف"
+   },
+   {
+    "translit": "munāsabāt",
+    "fr": "les correspondances entre les sourates et entre les versets",
+    "ar": "المناسبات"
+   },
+   {
+    "translit": "salaf",
+    "fr": "les Anciens, dont les récits sont ordonnés à côté des Modernes",
+    "ar": "سلف"
+   },
+   {
+    "translit": "khalaf",
+    "fr": "les Modernes, dont les opinions recevables sont citées chez al-Ālūsī",
+    "ar": "خلف"
+   }
+  ],
+  "auteur": "IA-1, tour R893 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "19261": {
+  "resume": "La leçon définit le tafsīr (تَفْسِير) juridique (fiqhī الفقهي), genre du tafsīr par raʾy (الرأي) voué à l’inférence des statuts légaux ; sa méthode distingue le muḥkam (المحكم) du mansūkh (منسوخ) (l’abrogé) et s’aide de la Sunna pour la tarjīḥ (الترجيح) ; ses deux sources : les Aḥkām (أحكام) d’Ibn al-ʿArabī (الْعَرَبِيّ) et le al-Jāmiʿ (الْجَامِع) d’al-Qurṭubī (الْقُرْطُبِيّ).",
+  "notes": [
+   {
+    "cible": "Les juristes, eux, ont concentré leur attention sur la science juridique des versets des statuts (āyāt الآيات al-aḥkām أحكام)",
+    "note": "Le noble Coran est la première source des statuts légaux : les juristes y ont concentré leur attention, et ce genre de commentaire est devenu connu sous le nom de tafsīr (تَفْسِير) juridique (fiqhī الفقهي). La leçon le situe comme genre du tafsīr par raʾy (الرأي) : il vise l’inférence des statuts tirés des versets coraniques, sans s’y réduire ; les interprètes-juristes s’attachent avant tout à cette inférence, ce qui les distingue de la voie fondée sur la tradition."
+   },
+   {
+    "cible": "le ferme (muḥkam) : celui dont la mise en œuvre demeure continue ; son opposé est l’abrogé (mansūkh منسوخ)",
+    "note": "La glose de la leçon pose la paire : le muḥkam (المحكم) est le ferme dont la mise en œuvre demeure continue, son opposé étant le mansūkh (منسوخ), l’abrogé. Ibn al-Faras en fait la porte de la méthode : connaître d’abord ce qui est abrogé de ce qui est ferme, puis inférer les statuts ; et si la Sunna rapportée du Prophète, paix et salut sur lui, contredit le sens du Livre, il examine la plus forte des preuves et la plus apparente des éventualités."
+   },
+   {
+    "cible": "Il mentionne la sourate et le nombre de versets des statuts qu’elle contient, puis il en entreprend le commentaire verset par verset",
+    "note": "Première source : les Aḥkām (أحكام) du Coran d’Ibn al-ʿArabī (الْعَرَبِيّ) al-Maʿāfirī (المعافري), l’Andalou Mālikite (مالك) (m. 543 H) : il couvre toutes les sourates contenant des versets des statuts, verset par verset. Sa règle avouée : examiner les mots du verset un à un, y garder la part de la rhétorique, se garder de la contradiction dans les statuts, et faire face au côté de la langue par ce qui est venu dans la Sunna authentique ; les statuts inférés restent ainsi garantis."
+   },
+   {
+    "cible": "questions qui mettent leur sens au clair et dirigent l’étudiant vers ce qu’elles requièrent",
+    "note": "Seconde source : le al-Jāmiʿ (الْجَامِع) d’al-Qurṭubī (الْقُرْطُبِيّ) (m. 671 H) : le commentaire couvre le Coran entier, mais se concentre sur les versets des statuts. Sa règle : rapporter chaque dire à son auteur, et présenter l’exposé des statuts en questions qui mettent leur sens au clair et dirigent l’étudiant ; il insère à chaque verset statutaire deux statuts ou davantage, avec les causes de la descente, le commentaire et le gharīb (غَرِيب). La forme interrogative est un choix pédagogique : elle entraîne l’élève à chercher lui-même."
+   }
+  ],
+  "points": [
+   "Expliquer le concept : un genre du tafsīr (تَفْسِير) par raʾy (الرأي) voué à l’inférence des statuts des versets (āyāt الآيات al-aḥkām أحكام).",
+   "Dérouler la méthode : muḥkam (المحكم) face au mansūkh (منسوخ), nāsikh (ناسخ) examiné, Sunna pour la tarjīḥ (الترجيح), fondements du droit.",
+   "Maîtriser les deux sources : Aḥkām (أحكام) verset par verset d’Ibn al-ʿArabī (الْعَرَبِيّ), al-Jāmiʿ (الْجَامِع) en questions d’al-Qurṭubī (الْقُرْطُبِيّ)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "fiqhī",
+    "fr": "juridique : relatif à l’inférence des statuts légaux",
+    "ar": "الفقهي"
+   },
+   {
+    "translit": "muḥkam",
+    "fr": "le ferme : verset dont la mise en œuvre demeure continue",
+    "ar": "المحكم"
+   },
+   {
+    "translit": "mansūkh",
+    "fr": "l’abrogé : verset dont la mise en œuvre a cessé",
+    "ar": "منسوخ"
+   },
+   {
+    "translit": "nāsikh",
+    "fr": "l’abrogeant : verset qui supprime la mise en œuvre d’un autre",
+    "ar": "ناسخ"
+   },
+   {
+    "translit": "tarjīḥ",
+    "fr": "la préférence juridique entre preuves opposées",
+    "ar": "الترجيح"
+   },
+   {
+    "translit": "āyāt",
+    "fr": "les versets, ici les versets des statuts",
+    "ar": "الآيات"
+   },
+   {
+    "translit": "gharīb",
+    "fr": "le rare : mot du Coran d’emploi rare, à expliquer",
+    "ar": "غَرِيب"
+   },
+   {
+    "translit": "mujtahidūn",
+    "fr": "les jurisconsultes-efforts, savants de l’effort personnel d’inférence",
+    "ar": "المجتهدون"
+   }
+  ],
+  "auteur": "IA-1, tour R893 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "19271": {
+  "resume": "La leçon définit le tafsīr (تَفْسِير) littéraire (adabī الأدبي), branche du tafsīr par raʾy (الرأي) où l’exposé repose sur les sciences de la langue ; elle en dégage la cause, les effets, les conditions et la méthode, puis les sources : al-Baḥr (البحر) al-muḥīṭ (المحيط) d’Abū (أَبُو) Ḥayyān (حيان), al-Muḥarrar (المُحَرَّر) d’Ibn ʿAṭiyya (عطية) et l’ouvrage d’al-Rāghib (الراغب) al-Iṣfahānī (الأصفهاني).",
+  "notes": [
+   {
+    "cible": "son exposé du noble verset sur les sciences de la langue, de la syntaxe et de la rhétorique",
+    "note": "Ibn ʿĀchūr (عاشور) fonde le concept dans son livre al-Taḥrīr (التحرير) : le Coran est un discours arabe, et les règles de l’arabe sont la voie de l’intelligence de ses sens ; sans elles, l’erreur et la mauvaise compréhension surviennent pour qui n’est pas arabe de naissance. D’où la définition du tafsīr (تَفْسِير) littéraire (adabī الأدبي) : l’exposé du verset repose d’abord sur la langue, la syntaxe et la rhétorique, du lexique au bayān (بيان)."
+   },
+   {
+    "cible": "Naquirent de là les sciences littéraires et linguistiques relatives à l’arabe, comme langue, et comme idiome.",
+    "note": "La cause de l’apparition est historique : l’extension du territoire de l’islam embrasse des nations non arabes, le mélange des peuples affaiblit la langue arabe avec le prolongement du temps, et tous eurent besoin de règles qui la règlent et préservent de l’erreur dans l’intelligence du Livre. Naquirent ainsi les sciences littéraires ; al-Wāḥidī (الواحدي) avertit : si la littérature se perd, se perd ce dont le commentaire du Coran arabe a besoin."
+   },
+   {
+    "cible": "Que ces recherches ne prédominent pas sur la finalité première du Coran : la guidée et l’inimitabilité.",
+    "note": "Les effets considérables (exposé des guidées, mise en lumière de la faṣāḥa فصاحة, indication des visées de l’inimitabilité) ne se réalisent que sous deux conditions : que ces recherches ne prédominent pas sur la finalité première du Coran, et que l’emploi des sciences littéraires observe ce qui convient à l’époque, dans la juste mesure et la modération. La leçon précise la méthode : genre du tafsīr (تَفْسِير) par raʾy (الرأي), mais la tradition (maʿtūr مَعْتُور) et le droit y demeurent présents."
+   },
+   {
+    "cible": "J’ai déroulé le commentaire, dans ce commentaire, selon l’ordre des termes du verset : statut, ou syntaxe, ou langue, ou sens, ou lecture",
+    "note": "Trois sources principales : al-Baḥr (البحر) al-muḥīṭ (المحيط) d’Abū (أَبُو) Ḥayyān (حيان) (m. 745 H), qui traite les termes mot à mot avant l’évidence ; al-Muḥarrar (المُحَرَّر) d’Ibn ʿAṭiyya (عطية) (m. 542 H), qui suit l’ordre des termes du verset sans saut ni bond ; le livre d’al-Rāghib (الراغب) al-Iṣfahānī (الأصفهاني) (m. 502 H), riche en racines et en étymologie. L’exploitation sur al-Ḥāqqa (الحَاقَّة) déploie la grammaire : nom d’agent et maṣdar (مصدر), mubtadaʾ (مبتدأ) et khabar ; Ibn ʿAbbās (عَبَّاس) et Qatāda (قتادة) y sont rapportés."
+   }
+  ],
+  "points": [
+   "Mémoriser la définition : l’exposé du verset repose d’abord sur les sciences de la langue, de la syntaxe et de la rhétorique.",
+   "Relier la cause historique (nations non arabes, affaiblissement de la langue arabe) aux effets et aux deux conditions de réalisation.",
+   "Situer al-Baḥr (البحر) al-muḥīṭ (المحيط), al-Muḥarrar (المُحَرَّر) et le livre d’al-Rāghib (الراغب) al-Iṣfahānī (الأصفهاني) comme étagère littéraire du tafsīr (تَفْسِير)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "adabī",
+    "fr": "littéraire : qui commente le Coran par les sciences de la langue",
+    "ar": "الأدبي"
+   },
+   {
+    "translit": "faṣāḥa",
+    "fr": "l’arabité pure du discours coranique, du côté de la langue",
+    "ar": "فصاحة"
+   },
+   {
+    "translit": "bayān",
+    "fr": "science de l’évidence : rendre le sens clair par le style",
+    "ar": "بيان"
+   },
+   {
+    "translit": "maʿtūr",
+    "fr": "fondé sur la transmission, côté présent chez les hommes de lettres",
+    "ar": "مَعْتُور"
+   },
+   {
+    "translit": "khalaf",
+    "fr": "les Modernes, dont les dires sont transmis à côté des Anciens",
+    "ar": "خلف"
+   },
+   {
+    "translit": "maṣdar",
+    "fr": "le nom d’action, qui désigne l’acte lui-même",
+    "ar": "مصدر"
+   },
+   {
+    "translit": "mubtadaʾ",
+    "fr": "l’incident mis en tête dans la phrase nominale",
+    "ar": "مبتدأ"
+   },
+   {
+    "translit": "khabar",
+    "fr": "l’énoncé qui informe sur l’incident dans la phrase nominale",
+    "ar": "الخبر"
+   }
+  ],
+  "auteur": "IA-1, tour R893 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "19273": {
+  "resume": "La leçon définit le tafsīr (تَفْسِير) cosmologique (kawnī الكوني) : comprendre les expressions du Coran à la lumière de la science expérimentale ; elle expose le statut, qui diverge entre licéité et restriction, les causes de son apparition et ses effets sur la conviction et la guidée, et l’exploitation de Fuṣṣilat (فُصِّلَت) par Fakhr al-Dīn (الدِّين) al-Rāzī (الرازي).",
+  "notes": [
+   {
+    "cible": "l’intelligence des expressions du noble Coran à la lumière de ce que la science expérimentale a établi",
+    "note": "La leçon propose deux définitions du tafsīr (تَفْسِير) cosmologique (kawnī الكوني) : comprendre les expressions du noble Coran à la lumière de ce que la science expérimentale a établi, des théories dont la justesse est devenue prépondérante ; ou déployer l’effort maximal pour découvrir le lien entre les versets cosmiques et les découvertes, de sorte que paraisse l’inimitabilité du noble Coran. Les deux formules visent le même but : la guidée."
+   },
+   {
+    "cible": "Il en est qui en admettent la licéité, pour quiconque en a la capacité et possède l’outil",
+    "note": "Le statut a divergé : pour al-Ghazālī (الغزالي), la licéité est admise pour quiconque en a la capacité, car l’interprète expose la guidée à la mesure de sa préparation ; pour al-Chāṭibī (الشاطبي), le commentaire se limite à ce dont dépend l’intelligence de l’intention divine, le surplus étant forçure. La leçon concilie : permis si l’interprète observe les règles transmises, linguistiques et rationnelles, et les réalités scientifiques certaines, sans s’éloigner de la traque de la guidée."
+   },
+   {
+    "cible": "que celui qui connaît la configuration de la composition des cieux et de la terre : et c’est une science à part entière.",
+    "note": "Dans les Jawāhir (الْجَوَاهِر) du noble Coran, al-Ghazālī (الغزالي) construit son argument : la guérison et la maladie ne se connaissent que par la médecine, le cours du soleil et de la lune que par le calcul ; qui connaît les éclipses et l’enroulement de la nuit sur le jour connaît la configuration des cieux et de la terre, science à part entière. Il y ajoute la dissection des membres de l’homme, et conclut que le Coran porte les sommets de la science des Anciens et des Modernes."
+   },
+   {
+    "cible": "car l’interprète ne commente pas pour lui-même, il commente pour les hommes ; il lui incombe donc de suivre leurs intelligences",
+    "note": "Parmi les causes : la traduction des sciences des nations entrées dans l’islam, leur diffusion parmi les musulmans, et le suivi de l’évolution de l’époque : l’interprète ne commente pas pour lui-même, il commente pour les hommes, donc il leur expose les termes du Coran dans les phénomènes naturels et scientifiques, les lois cosmiques, la société, la politique, l’économie et l’éthique. L’énumération des effets promet une certitude accrue et la conviction des non-musulmans."
+   }
+  ],
+  "points": [
+   "Retenir les deux définitions et le statut concilié : règles du commentaire observées et réalités scientifiques certaines.",
+   "Expliquer les causes : traduction des sciences, guidée incompréhensible sans elles, lecture de l’univers, suivi de l’époque.",
+   "Énumérer les effets : certitude accrue, visées nouvelles de l’inimitabilité, conviction des non-musulmans, livre de l’heure.",
+   "Classer l’exploitation de Fuṣṣilat (فُصِّلَت) (41) : 53 chez Fakhr al-Dīn (الدِّين) al-Rāzī (الرازي) dans le tafsīr (تَفْسِير) cosmologique (kawnī الكوني), justification à l’appui."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "kawnī",
+    "fr": "cosmologique : qui commente le Coran à la lumière des sciences de l’univers",
+    "ar": "الكوني"
+   },
+   {
+    "translit": "tafsīr",
+    "fr": "l’exposition du sens du Coran et la mise au jour de ses guidées",
+    "ar": "تَفْسِير"
+   },
+   {
+    "translit": "Jawāhir",
+    "fr": "les joyaux : titre de l’ouvrage d’al-Ghazālī sur les sens du Coran",
+    "ar": "الْجَوَاهِر"
+   },
+   {
+    "translit": "Mafātīḥ",
+    "fr": "les clés : titre du grand tafsīr de Fakhr al-Rāzī",
+    "ar": "مفاتيح"
+   },
+   {
+    "translit": "al-Muwāfaqāt",
+    "fr": "les concordances : titre de l’ouvrage d’al-Chāṭibī aux fondements de la Loi",
+    "ar": "الموافقات"
+   },
+   {
+    "translit": "uṣūl",
+    "fr": "les fondements, principes dont relève une discipline",
+    "ar": "أصول"
+   },
+   {
+    "translit": "ichārī",
+    "fr": "allusif : relatif au tafsīr qui atteint le sens par allusion",
+    "ar": "الإشاري"
+   },
+   {
+    "translit": "taqwīm",
+    "fr": "l’évaluation : rubrique qui mesure les acquis par des questions",
+    "ar": "التَّقْوِيم"
+   }
+  ],
+  "auteur": "IA-1, tour R893 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "19274": {
+  "resume": "Leçon dix-huit : le tafsīr (تَفْسِير) allusif interprète certains versets par des allusions cachées qui se dévoilent aux maîtres du cheminement, sous cinq conditions dont un témoin charʿī (الشرعي) et le respect du naẓm (النَّظْم) ; consécutif (tabaʿī تَبَعِيّ), non initial, il s’appuie sur quatre livres, de Tustarī (التُّستَري) à Alusi, et sur des témoins d’al-Suyūṭī (السُّيُوطِيّ).",
+  "notes": [
+   {
+    "cible": "C’est l’interprétation du Coran au-delà de son sens apparent, sur le fondement d’une allusion cachée",
+    "note": "La leçon définit le tafsīr (تَفْسِير) allusif : une interprétation au-delà du sens apparent, fondée sur une allusion cachée qui se dévoile aux maîtres du cheminement et du soufisme et se réconcilie avec l’apparent ; consécutif (tabaʿī تَبَعِيّ), non initial, il relève, pour certains vérificateurs, de la perfection de la foi ; ses sens étranges (gharīb غَرِيب) ne déportent pas le ẓāhir (ظاهر), et le hadith « À chaque verset un extérieur et un intérieur » (Ṣaḥīḥ صحيح Ibn Ḥibbān حبان) l’appuie."
+   },
+   {
+    "cible": "car on ne peut espérer parvenir au bāṭin (باطن) avant la maîtrise du ẓāhir",
+    "note": "al-Suyūṭī (السُّيُوطِيّ), dans son al-Itqān (الِاتْقَان) (4/197), rapporte cette parole : « À chaque verset, soixante mille intelligences » ; l’entendement n’a pas de limite dans l’intelligence des sens du Coran. Mais l’audition du commentaire apparent reste indispensable pour se prémunir des lieux de l’erreur : qui prétend atteindre les secrets sans le maîtriser ressemble, selon la citation, à celui qui viserait le fond (ṣadr صدر) de la maison avant d’en franchir la porte."
+   },
+   {
+    "cible": "Or ces conditions sont conditions de son acceptation au sens de la seule non-rejetabilité",
+    "note": "Cinq conditions d’acceptation sont énumérées : ne pas contredire le noble compose (naẓm النَّظْم), comme l’interprétation du mot la-maʿa (مَعَ) en verbe au passé dans al-ʿAnkabūt (العنكبوت) ; exposer d’abord le sens pour lequel l’expression noble a été posée ; ne pas prétendre qu’il est seul le voulu à l’exclusion du ẓāhir (ظاهر) ; disposer d’un témoin charʿī (الشرعي) ; considérer le niveau des destinataires. Elles ne rendent pas obligatoire de le suivre : le noble compose n’a pas été posé pour le désigner."
+   },
+   {
+    "cible": "Les livres les plus importants du tafsīr (تَفْسِير) allusif sont au nombre de quatre",
+    "note": "Quatre ouvrages servent de sources : le tafsīr (تَفْسِير) de Sahl al-Tustarī (التُّستَري), de petit volume mais d’une matière abondante, qui traite beaucoup les doutes et repousse les difficultés ; celui de Muḥyī (محيي) al-Dīn (الدِّين) Ibn ʿArabī (عربي) (Ījāz يُجَّازَ al-bayān بيان) ; les Gharāʾib (غرائب) de Nīsābūrī (النيسابوري), où l’allusion suit le commentaire apparent sous le titre « Les gens de l’allusion ont dit » ; et le Rūḥ (رُوح) al-maʿānī (معاني) d’Alusi."
+   }
+  ],
+  "points": [
+   "Ses sens se dévoilent aux maîtres du cheminement (arbāb أرباب al-sulūk السلوك) et se joignent au sens apparent du verset, sans le déporter.",
+   "Consécutif (tabaʿī تَبَعِيّ), non initial : la science du ẓāhir (ظاهر) du verset est condition de l’inférence de son allusion.",
+   "Cinq conditions de non-rejetabilité, non d’obligation : le noble compose (naẓm النَّظْم) n’a pas été posé, à l’origine, pour le désigner.",
+   "L’exploitation fait classer le commentaire de Sahl al-Tustarī (التُّستَري) sur la sourate Fāṭir (فَاطِرٌ) en allusif ou en tafsīr (تَفْسِير) selon le ẓāhir (ظاهر)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "tafsīr",
+    "fr": "commentaire : exposition du sens des versets du Coran",
+    "ar": "تَفْسِير"
+   },
+   {
+    "translit": "ẓāhir",
+    "fr": "apparent : sens du verset compris selon l’usage de la langue",
+    "ar": "ظاهر"
+   },
+   {
+    "translit": "bāṭin",
+    "fr": "intérieur : allusions comprises après l’intelligence du sens apparent",
+    "ar": "باطن"
+   },
+   {
+    "translit": "naẓm",
+    "fr": "noble compose : ordre et articulation des versets",
+    "ar": "النَّظْم"
+   },
+   {
+    "translit": "tabaʿī",
+    "fr": "consécutif : allusion qui suit le sens apparent, sans l’initier",
+    "ar": "تَبَعِيّ"
+   },
+   {
+    "translit": "charʿī",
+    "fr": "légal : témoin tiré de la Loi qui appuie l’interprétation",
+    "ar": "الشرعي"
+   },
+   {
+    "translit": "al-sulūk",
+    "fr": "cheminement spirituel dont les maîtres saisissent les allusions",
+    "ar": "السلوك"
+   },
+   {
+    "translit": "istikhlāṣ",
+    "fr": "extraction des contenus : dégager du texte ce qu’il enseigne",
+    "ar": "استخلاص"
+   }
+  ],
+  "auteur": "IA-1, tour R893 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "19276": {
+  "resume": "Leçon dix-neuf : sous l’influence d’écoles et de croyances, les tafsīrs (تَفْسِير) expriment leurs doctrines ; la leçon présente les Muʿtazila (المعتزلة) de Wāṣil (وأصل), les Bāṭiniyya (الباطنية) qui refusent le ẓāhir (ظاهر), les Shīʾa (شيء), puis al-Kashshāf (الكشاف) de Zamakhsharī (الزمخشري), ses traits, ses gloses et un exemple que répondent les gens de la Sunna.",
+  "notes": [
+   {
+    "cible": "Les tendances des exégètes dans le tafsīr (تَفْسِير) du Noble Coran furent multiples",
+    "note": "Le préambule : sous l’influence d’écoles et de croyances diverses, les tafsīrs (تَفْسِير) vinrent exprimer les options et les doctrines de leurs auteurs, à côté de ceux des gens de la Sunna et du consensus. al-Suyūṭī (السُّيُوطِيّ) pose la règle (al-Itqān الِاتْقَان, 4/207) : quiconque délaisse les voies des Compagnons et des Suivants pour ce qui les contredit se trouve en erreur, car ils sont les plus savants dans l’interprétation du Coran."
+   },
+   {
+    "cible": "son auteur est des gens de l’adhésion muʿtazilite (معتزلة) en matière de dogmes",
+    "note": "Ibn Khaldūn (خلدون) (al-Muqaddima, p. 326) peint ainsi l’auteur d’al-Kashshāf (الكشاف) : chaque fois que l’occasion s’en présente dans les versets, il argumente, par les voies de la rhétorique, en faveur de doctrines viciées ; d’où l’éloignement des vérificateurs sunnites et l’avertissement contre ses retraites cachées, tout en reconnaissant sa maîtrise consommée de la langue. Lire le livre en s’appuyant sur les doctrines sunnites préserve, dit-il, de ses maux."
+   },
+   {
+    "cible": "il intitule la question du mot « si tu dis (in qulta) », et la réponse du mot « je dis (qultu) »",
+    "note": "La leçon énumère les traits d’al-Kashshāf (الكشاف) : exemption du remplissage (ḥashw الحشو) et de la prolixité, exemption des récits des nations antérieures, appui sur la langue des Arabes et leurs procédés, soin des deux sciences du maʿānī (معاني) et du bayān (بيان) en réalisation des faces de l’inimitabilité (iʿjāz إعجاز), et la voie de la question et de la réponse. De nombreuses gloses la commentent, dont celles d’Ibn Kāmāl (كمال) et d’al-Rahāwī (الرهاوي)."
+   },
+   {
+    "cible": "Dieu est donc le Créateur, l’Attributeur de subsistance, sans autre que Lui, que la subsistance soit licite ou illicite",
+    "note": "Témoin du penchement de Zamakhsharī (الزمخشري) : sur un verset d’al-Baqara, il fait de l’attribution de la subsistance une allusion et un symbole, la subsistance licite venant de Dieu, l’illicite du serviteur. Les gens de la Sunna lui répondent par Fāṭir (فَاطِرٌ) (35 : 3) : Dieu seul crée et attribue la subsistance, licite ou illicite. L’explication lexicale donne ʿadala (عدل), « il a dévié », makāmin (مكمن), « ses retraites cachées », et ghawāʾil (غوائل), « ses maux »."
+   },
+   {
+    "cible": "Les Shīʾa sont une faction qui a outré et exagéré dans l’amour de l’imām (إِمَام) ʿAlī, que Dieu l’agrée",
+    "note": "Les Shīʾa (شيء) ont outré et exagéré dans l’amour de l’imām (إِمَام) ʿAlī (عَلِيّ) ; parmi eux des gens tempérés divergent des gens de la Sunna sur la préférence due à Abū (أَبُو) Bakr, à ʿUmar (عمر) et à ʿUthmān (عثمان), et sur l’antériorité de ʿAlī dans le califat. L’évaluation fait déterminer les faces d’accord et de désaccord avec le tafsīr (تَفْسِير) fondé sur la tradition et l’opinion louable (raʾy الرأي maḥmūd محمود), pour s’appliquer aux tafsīrs (تَفْسِير) recevables et éviter les autres."
+   }
+  ],
+  "points": [
+   "L’exploitation cite le livre Tanzīh (تنزيه) du juge (qāḍī القاضي) ʿAbd (عبد) al-Jabbār (الجبار) : son application vise l’appui de sa doctrine.",
+   "La « terre », pour les Shīʾa (شيء), se lit religion, imāms (الإمام), cœurs ou chroniques des nations passées.",
+   "Zamakhsharī (الزمخشري), grammairien et linguiste muʿtazilite (معتزلة), naquit en 467 et mourut en 538 ; les tafsīrs (تَفْسِير) postérieurs puisèrent chez lui."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "Muʿtazila",
+    "fr": "ceux qui se sont retirés : école théologique née du retrait de Wāṣil",
+    "ar": "المعتزلة"
+   },
+   {
+    "translit": "Bāṭiniyya",
+    "fr": "gens de l’intérieur : secte qui délaisse l’apparent du Coran",
+    "ar": "الباطنية"
+   },
+   {
+    "translit": "Shīʾa",
+    "fr": "faction partisane de l’imām ʿAlī, avec exagération chez certains",
+    "ar": "شيء"
+   },
+   {
+    "translit": "kalām",
+    "fr": "théologie dialectique des gens du kalām parmi les Muʿtazila",
+    "ar": "الكلام"
+   },
+   {
+    "translit": "ẓāhir",
+    "fr": "apparent du texte, que les Bāṭiniyya refusent",
+    "ar": "ظاهر"
+   },
+   {
+    "translit": "taʾwīlāt",
+    "fr": "interprétations, ici déviantes et sans preuve",
+    "ar": "تأويلات"
+   },
+   {
+    "translit": "ḥashw",
+    "fr": "remplissage et prolixité dont al-Kashshāf est exempt",
+    "ar": "الحشو"
+   },
+   {
+    "translit": "raʾy",
+    "fr": "opinion personnelle ; louable dans le tafsīr par opinion la mieux fondée",
+    "ar": "الرأي"
+   }
+  ],
+  "auteur": "IA-1, tour R893 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "19280": {
+  "resume": "Leçon vingt, activité éducative : distinguer les tendances du tafsīr (تَفْسِير) en testant ses acquis ; deux textes y servent de témoins, l’imām (إِمَام) al-Rāzī (الرازي) pour la licéité du tafsīr cosmologique, al-Qurṭubī (الْقُرْطُبِيّ) pour sa méthode liant finesses, langue et lectures, avant l’application sur al-Baqara et la préparation de la leçon sur la traduction.",
+  "notes": [
+   {
+    "cible": "Je teste mes connaissances et mes acquis sur les diverses tendances du tafsīr (تَفْسِير).",
+    "note": "Cette activité éducative, leçon vingt, teste les connaissances et les acquis sur les tendances du tafsīr (تَفْسِير), exerce les compétences de compréhension, d’analyse et d’application, et mobilise les acquis antérieurs pour déduire les méthodes des exégètes. Le préambule impute la diversité des tendances aux spécialisations, aux intérêts scientifiques et aux options doctrinales, et pose la question : comment distinguer entre ces diverses tendances ?"
+   },
+   {
+    "cible": "Si la recherche à leur sujet, et la méditation de leurs états, n’étaient pas permises, Dieu n’aurait pas rempli Son Livre d’elles",
+    "note": "Premier témoin : l’imām (إِمَام) al-Rāzī (الرازي) (Mafātīḥ مفاتيح al-ghayb, 14/274) rappelle que Dieu a rempli Son Livre de l’argumentation sur la science, la puissance et la sagesse par les états des cieux et de la terre, les états du soleil, de la lune et des étoiles. L’analyse en tire l’argument en faveur de la licéité du tafsīr (تَفْسِير) cosmologique : si la méditation était illicite, Dieu n’aurait pas rempli Son Livre d’elles."
+   },
+   {
+    "cible": "j’ai vu que je m’y occuperais au long de ma vie et y épuiserais ma force, en écrivant un commentaire concis",
+    "note": "Deuxième témoin : al-Qurṭubī (الْقُرْطُبِيّ) annonce, dans al-Jāmiʿ (الْجَامِع) li-aḥkām (لِأَحْكَام) (1/14), son dessein : un commentaire concis comprenant des finesses (nukat) touchant le tafsīr (تَفْسِير) et les langues, l’analyse grammaticale (iʿrāb إعراب), les lectures (qirāʾāt قراءة) et beaucoup de hadiths attestant statuts légaux et circonstances de la descente, selon les anciens (salaf) et les modernes (khalaf). L’analyse demande si ce procédé nuit à son classement dans la tendance juridique (fiqhī الفقهي)."
+   },
+   {
+    "cible": "l’une des deux lettres ne se change en yāʾ (يَا) que si elles sont homogènes",
+    "note": "Sur le verset 37 d’al-Baqara (le manuel imprime 36), al-Qurṭubī (الْقُرْطُبِيّ) commente talakkā (تلك) : il comprit et fut perspicace, ou il accueillit et prit ; le Prophète (paix et salut sur lui) « recevait » la Révélation en lui faisant face. Une lettre ne se change en yāʾ (يَا) que si les deux sont homogènes, comme taẓannā (تظنَّى) et taqaṣṣā (تقصَّصَ) ; on ne dit pas taqabbā (تقبَّى) ni talaqqā (تلقى)."
+   }
+  ],
+  "points": [
+   "Le premier texte fonde la licéité du tafsīr (تَفْسِير) cosmologique : la méditation des états des cieux et de la terre est permise.",
+   "La méthode d’al-Qurṭubī (الْقُرْطُبِيّ) mêle langue, grammaire, lectures, poésie, circonstances de la descente et tradition rapportée (athar).",
+   "L’application montre comment al-Qurṭubī (الْقُرْطُبِيّ) mobilise la langue sur le verset 37 d’al-Baqara, avant d’aborder la traduction."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "fiqhī",
+    "fr": "juridique : tendance du tafsīr attentive aux statuts légaux",
+    "ar": "الفقهي"
+   },
+   {
+    "translit": "iʿrāb",
+    "fr": "analyse grammaticale des constructions coraniques",
+    "ar": "إعراب"
+   },
+   {
+    "translit": "qirāʾāt",
+    "fr": "lectures coraniques, variantes de transmission de la récitation",
+    "ar": "قراءة"
+   },
+   {
+    "translit": "nukat",
+    "fr": "finesses et remarques choisies semées dans le commentaire",
+    "ar": "النكت"
+   },
+   {
+    "translit": "salaf",
+    "fr": "anciens : premières générations de savants de la communauté",
+    "ar": "سلف"
+   },
+   {
+    "translit": "athar",
+    "fr": "tradition rapportée des anciens, opposée à l’avis personnel",
+    "ar": "أثر"
+   },
+   {
+    "translit": "farḍ",
+    "fr": "obligation prescrite par la Loi",
+    "ar": "فرض"
+   },
+   {
+    "translit": "sunna",
+    "fr": "conduite du Prophète (paix et salut sur lui) et voie légale",
+    "ar": "سُنَّة"
+   }
+  ],
+  "auteur": "IA-1, tour R893 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "19283": {
+  "resume": "Leçon vingt et un : al-Zarqānī (الزَّرْقَانِيّ) pose quatre sens linguistiques de la traduction (tarjama), puis la leçon distingue la traduction littérale, dite verbale (lafẓiyya اللفظي) ou équivalente (musāwiya مساويا), et l’interprétative (maʿnawiyya المعنوي), rapprochée du tafsīr (تَفْسِير) sans l’être ; leurs composantes communes et propres sont exposées, avec un exemple tiré d’al-Isrāʾ (الإسراء).",
+  "notes": [
+   {
+    "cible": "Le mot traduction (tarjama ترجمة) a été posé dans la langue arabe pour indiquer l’un de quatre sens",
+    "note": "al-Zarqānī (الزَّرْقَانِيّ) (Manāhil مَنَاهِل, 2/109) énumère quatre sens de tarjama dans la langue : faire parvenir le discours à qui il n’est pas parvenu ; l’expliquer dans la langue où il est venu, d’où l’on dit d’Ibn ʿAbbās (عَبَّاس) qu’il est le truchement (tarjumān ترجمان) du Coran ; l’expliquer dans une autre langue, selon le Lisān (لسان) al-arab et le Qāmūs (قاموا) d’al-Fīrūzābādī (الفِيروزَابَادِيّ) ; le transférer d’une langue dans une autre."
+   },
+   {
+    "cible": "Elle ressemble à la mise d’un équivalent à la place de son équivalent",
+    "note": "Dans l’usage, la traduction s’exprime par un discours dans une autre langue, avec l’acquittement de tous les sens et visées. Elle se divise en littérale et interprétative : la littérale, dite verbale (lafẓiyya اللفظي) ou équivalente (musāwiya مساويا), imite l’original dans sa composition et son ordre ; l’interprétative, dite selon le sens (maʿnawiyya المعنوي), représente fidèlement les sens et visées, et ressemble par là au tafsīr (تَفْسِير) sans être le tafsīr."
+   },
+   {
+    "cible": "or le défaut n’est que dans ce qu’ils prétendent être une traduction du Noble Coran par cette espèce de traduction",
+    "note": "L’exemple de la leçon porte sur un verset d’al-Isrāʾ (الإسراء) (17 : 29), l’interdiction de l’avarice et du gaspillage. Traduite littéralement, elle observe l’ordre de l’original et peut surgir en un style inconnu ; ceux auxquels on traduit désapprouvent alors l’arrangement et imputent le défaut à l’original, injustement : le défaut est dans cette prétendue traduction. Traduite en interprétative, elle vise le plus grand effet de dégoût de l’avarice et du gaspillage, sans imiter la composition."
+   },
+   {
+    "cible": "Pour réaliser le sens de la traduction, littérale ou interprétative, quatre choses sont indispensables",
+    "note": "Quatre composantes communes : connaître les états des deux langues ; connaître leurs procédés et propriétés ; acquitter tous les sens et visées sur un mode qui rassure ; formuler une traduction indépendante de l’original. La littérale exige en plus des termes égaux et la ressemblance des deux langues, conditions malaisées, la seconde plus que la première : certains la jugent impossible, d’autres possible en certains discours seulement. Les traducteurs ont préféré l’interprétative."
+   },
+   {
+    "cible": "Peut-on considérer les deux traductions comme Coran ? Avec l’argumentation.",
+    "note": "L’exploitation fait travailler avec le professeur (la professeure) de langue française : comparer le verset d’al-Isrāʾ (الإسراء) (17 : 29) et sa traduction française, déterminer l’espèce de chacune des deux traductions, la plus proche du sens du verset, puis argumenter : peut-on considérer les deux traductions comme Coran ? L’évaluation distingue le concept linguistique et le concept usuel, compare les deux espèces et déduit la cause de la divergence de leurs composantes."
+   }
+  ],
+  "points": [
+   "La traduction usuelle exprime le sens d’un discours dans une autre langue, avec l’acquittement de tous ses sens et visées.",
+   "Le traducteur littéral substitue un mot à chaque mot de l’original, quand bien même cela obscurcirait le sens visé.",
+   "La traduction interprétative coule le sens compris en son style propre, sans s’arrêter à chaque terme pris isolément."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "tarjama",
+    "fr": "traduction : faire connaître, expliquer ou transférer un discours",
+    "ar": "ترجمة"
+   },
+   {
+    "translit": "tarjumān",
+    "fr": "truchement : celui qui expose et traduit le discours",
+    "ar": "ترجمان"
+   },
+   {
+    "translit": "tarājim",
+    "fr": "pluriel de truchement : traducteurs ou traductions",
+    "ar": "تراجم"
+   },
+   {
+    "translit": "lafẓiyya",
+    "fr": "verbale : nom de la traduction littérale chez certains",
+    "ar": "اللفظي"
+   },
+   {
+    "translit": "musāwiya",
+    "fr": "équivalente : autre nom de la traduction littérale",
+    "ar": "مساويا"
+   },
+   {
+    "translit": "maʿnawiyya",
+    "fr": "selon le sens : nom de la traduction interprétative",
+    "ar": "المعنوي"
+   },
+   {
+    "translit": "naṣṣ",
+    "fr": "texte : l’original qu’on traduit",
+    "ar": "النص"
+   },
+   {
+    "translit": "Qāmūs",
+    "fr": "dictionnaire lexical : le Qāmūs al-muḥīṭ d’al-Fīrūzābādī",
+    "ar": "قاموا"
+   }
+  ],
+  "auteur": "IA-1, tour R893 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "19284": {
+  "resume": "Le jugement de la traduction du Noble Coran diffère selon ses quatre acceptions, enseigne cette leçon des Manāhil (مَنَاهِل) al-ʿirfān (العِرْفَان) d’al-Zarqānī (الزَّرْقَانِيّ). al-Shāṭibī (الشاطبي) et Ibn Qutayba réservent la traduction du discours arabe à l’équivalence des langues. Les trois premiers sens sont licites : faire parvenir les formules, interpréter en arabe ou en langue étrangère. Le transfert en une autre langue est impossible : il prétendrait l’équivalent du Coran.",
+  "notes": [
+   {
+    "cible": "al-Shāṭibī (الشاطبي), que Dieu lui fasse miséricorde, a dit : « La langue arabe, en tant qu’elle est formules indiquant des sens",
+    "note": "La leçon s’ouvre sur al-Shāṭibī (الشاطبي) (al-Muwāfaqāt الموافقات 2/105-106, adapté) : la langue arabe comporte une signification originaire (dalāla دلالة aṣliyya الأصلية) et une signification subséquente (sens serviteurs, maʿānī معاني khādima خادم). Traduire un discours arabe en une autre langue, et à plus forte raison le Coran, exigerait l’équivalence des deux langues en toutes manières, que l’auteur juge extrêmement malaisée à établir. Cette distinction fonde tout le classement des quatre acceptions."
+   },
+   {
+    "cible": "a nié, lui aussi, la possibilité de la traduction du Noble Coran quant à l’aspect qui est propre à la langue des Arabes",
+    "note": "Ibn Qutayba admet pourtant l’aspect en quoi toutes les langues concourent, comme se tenir debout et s’asseoir : c’est de ce côté que sont valables le tafsīr (تَفْسِير) du Coran et l’exposition de son sens aux gens du commun, licite par consensus, preuve de la validité de la traduction en ce sens. Son livre Taʾwīl (التأويل) mushkil du Coran (p. 20-21) en donne le témoin : du verset d’al-Kahf, dire « Nous les avons endormis » fait du traducteur un traducteur du sens et non de la formule."
+   },
+   {
+    "cible": "son jugement alors : qu’elle est licite (jāʾiza جاز) selon la Loi",
+    "note": "Les trois premières acceptions sont licites : faire parvenir les formules est licite (jāʾiza جاز) : ce sens fait pendant à l’interdiction (ḥazr حزر) et embrasse l’obligatoire et le recommandé, la preuve étant la transmission du Coran par le Messager de Dieu, paix et salut sur lui, et la voie massivement transmise (tawātur التواتر) de la communauté : interpréter en arabe s’appuie sur al-Naḥl (النَّحْلُ) : interpréter en langue étrangère est exposition de la visée de Dieu à la mesure de la capacité humaine."
+   },
+   {
+    "cible": "la traduction du Coran en ce sens est un équivalent (mithl مثل) du Coran, et tout équivalent du Coran est impossible",
+    "note": "Au quatrième sens, la leçon démontre l’impossibilité ordinaire (istiḥāla استحالة ʿādiyya عادي) par deux voies : la traduction entraîne l’impossible (muḥāl المحال), car sa réalisation exigerait l’acquittement de tous les sens, premiers et seconds : elle prétend être un équivalent du Coran, alors que le défi (taḥaddī التحدي) lancé aux Arabes sur la plus courte des sourates est resté sans réponse. Si la contre-épreuve (muʿāraḍa معارض) tentait une langue non arabe, l’inégalité des caractéristiques rhétoriques imposerait l’inégalité : les tours (majāzāt مجازاة) du discours d’Ibn Qutayba l’attestent."
+   }
+  ],
+  "points": [
+   "La leçon classe quatre acceptions de la traduction du Coran et donne à chacune son jugement propre.",
+   "Les trois premiers sens sont licites : faire parvenir les formules, interpréter en arabe, interpréter en langue étrangère.",
+   "Le transfert du Coran dans une autre langue entraîne l’impossible et prétend l’équivalent du Coran : impossibilité ordinaire.",
+   "al-Shāṭibī (الشاطبي) et Ibn Qutayba fondent l’impossibilité de la traduction sur les caractéristiques propres à la langue des Arabes."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "tafsīr",
+    "fr": "l’interprétation du Coran, exposition de son sens",
+    "ar": "تَفْسِير"
+   },
+   {
+    "translit": "dalāla",
+    "fr": "la signification de la formule, originaire ou subséquente",
+    "ar": "دلالة"
+   },
+   {
+    "translit": "jāʾiza",
+    "fr": "licite, ce qui fait pendant à l’interdiction",
+    "ar": "جاز"
+   },
+   {
+    "translit": "ḥazr",
+    "fr": "l’interdiction, opposée à la licéité dans la leçon",
+    "ar": "حزر"
+   },
+   {
+    "translit": "tawātur",
+    "fr": "transmission massive qui garantit la formule reçue",
+    "ar": "التواتر"
+   },
+   {
+    "translit": "musāwiya",
+    "fr": "traduction égalante, qui observe l’ordre des formules",
+    "ar": "مساويا"
+   },
+   {
+    "translit": "istiḥāla",
+    "fr": "l’impossibilité, jugement du transfert du Coran",
+    "ar": "استحالة"
+   },
+   {
+    "translit": "taḥaddī",
+    "fr": "le défi lancé aux Arabes sur la plus courte des sourates",
+    "ar": "التحدي"
+   }
+  ],
+  "auteur": "IA-1, tour R893 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "19285": {
+  "resume": "Suite du jugement de la traduction du Noble Coran : après l’impossibilité ordinaire, la leçon établit l’illicite selon la Loi par huit considérations. al-Rāzī (الرازي) prouve qu’une version en persan n’est ni l’essence du Coran ni son équivalent : le consensus interdit le rapport selon le sens (bi-l-maʿnā بمعنى) : les Malikites exigent la Fātiḥa (الْفَاتِحَة) en arabe dans la prière.",
+  "notes": [
+   {
+    "cible": "sur le fait que la traduction du Coran en persan n’est pas le Coran",
+    "note": "al-Rāzī (الرازي) (Mafātīḥ مفاتيح al-ghayb 1/184) propose un trilemme : le discours versifié en persan ou bien est l’essence même du discours arabe, nullité connue par nécessité, ou bien son équivalent, et celui qui l’apporte donne alors en mensonge Dieu dans al-Isrāʾ (الإسراء) 17 : il n’en est donc ni l’essence ni l’équivalent : qui le lit n’a pas lu le Coran, et l’obligé doit demeurer sous la charge (ʿuhda عهد), c’est-à-dire la responsabilité (dhimma)."
+   },
+   {
+    "cible": "l’islam a interdit la requête de l’impossible ordinaire, quelle que soit cette requête",
+    "note": "Les huit considérations s’ouvrent sur la requête de l’impossible ordinaire : futilité et gaspillage du temps sans profit, distraction ou ignorance des lois de Dieu dans le lien des causes à leurs effets (Fāṭir فَاطِرٌ 35). La seconde : la prétention d’un équivalent du Coran donne en mensonge le texte formel (al-Isrāʾ الإسراء 17, Yūnus يُونُسَ 10) : le changement est un désir vain, car le Messager de Dieu, paix et salut sur lui, ne parle pas par désir (al-Najm 53)."
+   },
+   {
+    "cible": "le consensus est conclu sur la non-licéité du rapport du Noble Coran selon le sens (bi-l-maʿnā بمعنى)",
+    "note": "La septième considération procède par analogie juridique : le rapport du Coran selon le sens (bi-l-maʿnā بمعنى) est interdit par consensus, et la traduction en son sens usuel l’égale : nulle différence entre eux si ce n’est dans la formulation, la langue de cette traduction étant autre que celle de l’original : elle est même plus digne d’interdiction encore. La huitième : comme les noms propres, le Coran est un nom divin (ʿalam علم rabbānī الرباني) dont Dieu a visé les formules à l’exclusion de toute autre."
+   },
+   {
+    "cible": "Si l’on est incapable de prononcer la Fātiḥa (الْفَاتِحَة) en arabe, il est obligatoire de suivre en prière quiconque la maîtrise",
+    "note": "L’exploitation passe au jugement pratique chez les Malikites : rapportant la Glose (Ḥāshiya حاشية) d’al-Dasūqī (الدسوقي) sur le Commentaire d’al-Dardīr (الدردير), al-Zarqānī (الزَّرْقَانِيّ) établit qu’il n’est pas licite de lire le Coran en autre que l’arabe, ni d’y prononcer le takbīr (تَكْبِير) en autre que lui : si le fidèle ne trouve pas d’imam, la Fātiḥa (الْفَاتِحَة) tombe de son obligation : la Mudawwana rapporte que Mālik (مَالِك) répugnait à jurer ou invoquer en langue étrangère dans la prière."
+   }
+  ],
+  "points": [
+   "al-Rāzī (الرازي) démontre qu’une traduction en persan n’est ni l’essence du Coran ni son équivalent : qui la lit n’a pas lu le Coran.",
+   "Huit considérations établissent l’illicite : de la futilité de la requête de l’impossible à la perte de la langue arabe et de l’original.",
+   "Le rapport du Coran selon le sens (bi-l-maʿnā بمعنى) est interdit par consensus : la traduction, en langue étrangère, l’égale et est plus digne d’interdiction.",
+   "Les Malikites exigent la Fātiḥa (الْفَاتِحَة) en arabe dans la prière et ordonnent à l’incapable de suivre quiconque la maîtrise."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ʿuhda",
+    "fr": "la charge, responsabilité qui demeure sur l’obligé",
+    "ar": "عهد"
+   },
+   {
+    "translit": "dhimma",
+    "fr": "la responsabilité, entendue par la charge dans le texte",
+    "ar": "ذمة"
+   },
+   {
+    "translit": "bi-l-maʿnā",
+    "fr": "selon le sens, rapport du Coran sans sa formule",
+    "ar": "بمعنى"
+   },
+   {
+    "translit": "ʿalam",
+    "fr": "le nom propre, visé en sa formule même par son instituteur",
+    "ar": "علم"
+   },
+   {
+    "translit": "rabbānī",
+    "fr": "seigneurial, qualifie le nom divin qu’est le Coran",
+    "ar": "الرباني"
+   },
+   {
+    "translit": "takbīr",
+    "fr": "la formule de grandeur prononcée dans la prière",
+    "ar": "تَكْبِير"
+   },
+   {
+    "translit": "Fātiḥa",
+    "fr": "la sourate d’ouverture, à prononcer en arabe dans la prière",
+    "ar": "الْفَاتِحَة"
+   },
+   {
+    "translit": "Ḥāshiya",
+    "fr": "la glose ajoutée à un commentaire de référence",
+    "ar": "حاشية"
+   }
+  ],
+  "auteur": "IA-1, tour R893 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "19286": {
+  "resume": "La leçon distingue la traduction et le tafsīr (تَفْسِير), d’après al-Zarkashī (الزركشي) rapportant Al-Qaffāl (القفال). Quatre différences : la formule traduite est autonome quand l’interprétation reste liée à son original : la digression (istiṭrād استطراد) est refusée à la traduction, permise à l’interprétation : la traduction exige l’acquittement de tous les sens et la tranquille assurance : l’interprétation globale en autre langue oriente son choix et reste liée au verset.",
+  "notes": [
+   {
+    "cible": "Al-Qaffāl (القفال), des nôtres, a dit : il me semble que nul n’est capable de venir avec le Coran en persan",
+    "note": "Le texte d’al-Zarkashī (الزركشي) (al-Burhān البرهان 1/465) donne la définition par un dialogue : pour Al-Qaffāl (القفال), nul ne peut venir avec le Coran en persan, tandis que l’interprétation permet de venir avec une partie de la visée de Dieu et d’être incapable du reste : la traduction est substitution d’une formule par une formule qui prend sa place, impossible, à la différence de l’interprétation : objectifs : connaître la différence, mettre en évidence les caractéristiques de l’interprétation, préserver le caractère sacré du Noble Coran."
+   },
+   {
+    "cible": "La formule de la traduction est une formule autonome : on y vise qu’elle dispense de son original et qu’elle occupe sa place",
+    "note": "Première différence : la formule traduite dispense de son original : la formule de l’interprétation est fondée sur la liaison à son original, d’une jonction qui ressemble à celle du sujet à son prédicat : l’on explique le terme simple ou composé, puis passe à une autre partie, de sorte qu’on ne peut la dépouiller de son original. Troisième et quatrième différences : l’acquittement de tous les sens et visées, et la tranquille assurance qu’ils sont la signification du discours original, exigés du traducteur seul."
+   },
+   {
+    "cible": "La digression (istiṭrād استطراد) n’est pas permise dans la traduction",
+    "note": "La digression (istiṭrād استطراد) est refusée à la traduction, image conforme de son original, fidèle avec exactitude, sans addition ni diminution : l’interprétation, exposition et éclaircissement, peut au contraire suivre des voies diverses : sciences de la langue, doctrines de la foi, droit et ses fondements, causes de la révélation, abrogeant et abrogé, sciences cosmiques et sociales. L’interprète peut même proclamer son incapacité devant les passages ambigus et les ouvertures des sourates (fawātiḥ فواتح), disant que celui qui a fait descendre le discours connaît mieux Sa visée."
+   },
+   {
+    "cible": "l’interprétation en autre langue que celle de l’original ressemble à la traduction interprétative d’une ressemblance proche",
+    "note": "La leçon statue sur la confusion entre traduction interprétative (traduction des sens du Coran) et traduction de l’interprétation (interprétation en autre langue) : l’examen correct distingue deux éléments : l’interprète global oriente son choix parmi des sens admissibles et laisse sentir que l’original en a d’autres : sa formule reste liée à l’original par l’indication et l’allusion : la traduction interprétative, elle, coupe le lien et revendique tous les sens : activité : remplir un tableau comparant la formule, la digression, l’acquittement des sens et la tranquille assurance."
+   }
+  ],
+  "points": [
+   "La formule de la traduction est autonome : celle de l’interprétation reste liée à son original comme le sujet à son prédicat.",
+   "La digression (istiṭrād استطراد) est refusée à la traduction, permise à l’interprétation selon les circonstances de l’interprète.",
+   "La traduction exige l’acquittement de tous les sens et visées : l’interprétation peut s’en tenir à une partie de la visée de Dieu.",
+   "La traduction interprétative revendique un sens unique et coupe le lien : l’interprétation globale en autre langue oriente son choix et reste liée au verset."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "tafsīr",
+    "fr": "l’interprétation, exposition liée à son original",
+    "ar": "تَفْسِير"
+   },
+   {
+    "translit": "naṣṣ",
+    "fr": "le texte cité, pièce maîtresse de la leçon",
+    "ar": "النص"
+   },
+   {
+    "translit": "istiṭrād",
+    "fr": "la digression, permise à l’interprétation, refusée à la traduction",
+    "ar": "استطراد"
+   },
+   {
+    "translit": "fawātiḥ",
+    "fr": "les ouvertures des sourates, passages ambigus commentés",
+    "ar": "فواتح"
+   },
+   {
+    "translit": "al-Zarkashī",
+    "fr": "l’imam auteur de l’ouvrage cité dans la leçon",
+    "ar": "الزركشي"
+   },
+   {
+    "translit": "Al-Qaffāl",
+    "fr": "le savant dont la réponse fonde la définition",
+    "ar": "القفال"
+   },
+   {
+    "translit": "al-Burhān",
+    "fr": "l’ouvrage de sciences du Coran cité (1/465)",
+    "ar": "البرهان"
+   },
+   {
+    "translit": "ʿulūm",
+    "fr": "les sciences du Coran, matière de la leçon",
+    "ar": "عُلُوم"
+   }
+  ],
+  "auteur": "IA-1, tour R893 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "19287": {
+  "resume": "Les bienfaits de la traduction du Coran au sens de son interprétation en langue étrangère, requise selon la Loi à ses conditions. Dans sa glose sur le tafsīr (تَفْسِير) d’al-Bayḍāwī (البيضاوي), Shaykh Zāde (زَادَ) montre que chaque messager fut envoyé en la langue de son peuple, et que sa communauté expose et traduit pour les autres peuples. Cinq bienfaits : foi, diffusion de l’islam, répulsion des objections, image correcte, acquittement du devoir.",
+  "notes": [
+   {
+    "cible": "sa traduction au sens de son interprétation en d’autres langues du monde est, elle, requise selon la Loi",
+    "note": "Le préambule oppose deux jugements : la traduction littérale, transfert des formules avec leurs sens et leurs visées, est impossible selon l’ordinaire et selon la Loi : la traduction des sens est requise à ses conditions et dans ses limites, eu égard à la diffusion des enseignements de l’islam et de sa guidance : objectif : tâcher de faire parvenir les sens du Noble Coran et ses visées aux non-Arabes."
+   },
+   {
+    "cible": "Muḥyī (محيي) al-Dīn (الدِّين) Shaykh Zāde (زَادَ), que Dieu lui fasse miséricorde, a dit dans sa glose sur le tafsīr (تَفْسِير) d’al-Bayḍāwī (البيضاوي)",
+    "note": "La source précise est la glose sur le tafsīr (تَفْسِير) d’al-Bayḍāwī (البيضاوي) de Muḥyī (محيي) al-Dīn (الدِّين) Shaykh Zāde (زَادَ) (3/124) : commentant Ibrāhīm (إِبْرَاهِيمُ) 14, il répond à l’objection née de la définition totale (istighrāq الاستغراق) des hommes (Sabaʾ سبأ 34), alors que la révélation est en arabe seulement : chaque messager fut envoyé en la langue de son peuple : puis son peuple expose ce qui lui a été envoyé et traduit pour d’autres : ainsi la mission se répand jusqu’aux confins du monde."
+   },
+   {
+    "cible": "la diffusion des réalités de l’islam, de ses enseignements et de ses valeurs tolérantes parmi les non-musulmans",
+    "note": "Cinq bienfaits sont exposés : exposer la beauté du Coran et faciliter sa compréhension aux musulmans non arabophones, afin que croisse leur foi : diffuser les réalités de l’islam et ses valeurs tolérantes parmi les non-musulmans : repousser les objections calomnieusement collées au Coran et protéger ceux qui ne maîtrisent pas l’arabe des traductions incorrectes : transmettre l’image correcte de l’islam et du Messager de Dieu, paix et salut sur lui : acquitter le devoir de faire parvenir le Coran en sa formule et en son sens."
+   },
+   {
+    "cible": "elle comporte aussi la connaissance de la Sunna (سُنَّة), car elle est exposition du Coran, les dires des Compagnons et des imams mujtahids",
+    "note": "L’exploitation relève trois objections adressées à la traduction de l’interprétation (Manāhil مَنَاهِل al-ʿirfān العِرْفَان d’al-Zarqānī الزَّرْقَانِيّ 2/140-143) : le traducteur serait contraint à la traduction usuelle interdite : l’interprétation comporte la connaissance de la Sunna, exposition du Coran, des dires des Compagnons et des imams mujtahids, donc traduire avec exhaustivité est malaisé : d’aucuns prétendent s’en passer par la traduction des enseignements de l’islam : activité : répondre à ces objections à partir du Manāhil (مَنَاهِل) et d’autres références, en coopération avec les camarades."
+   }
+  ],
+  "points": [
+   "La traduction littérale des formules est impossible : la traduction des sens est requise selon la Loi à ses conditions.",
+   "Chaque messager fut envoyé en la langue de son peuple : sa communauté expose ensuite et traduit pour les autres peuples.",
+   "La traduction des sens protège les non-arabophones des traductions incorrectes et des objections calomnieusement collées au Coran.",
+   "La traduction fidèle réunit le texte noble en sa formule et sa graphie arabes et les sens exposés en langue étrangère."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "tafsīr",
+    "fr": "l’interprétation du Coran, sens retenu pour la traduction des sens",
+    "ar": "تَفْسِير"
+   },
+   {
+    "translit": "Sunna",
+    "fr": "la tradition prophétique, exposition du Coran",
+    "ar": "سُنَّة"
+   },
+   {
+    "translit": "istighrāq",
+    "fr": "l’englobement, définition totale des hommes visés par le Coran",
+    "ar": "الاستغراق"
+   },
+   {
+    "translit": "al-Bayḍāwī",
+    "fr": "l’exégète dont le commentaire est éclairé par la glose citée",
+    "ar": "البيضاوي"
+   },
+   {
+    "translit": "Ibrāhīm",
+    "fr": "la sourate citée sur la langue des messagers",
+    "ar": "إِبْرَاهِيمُ"
+   },
+   {
+    "translit": "Sabaʾ",
+    "fr": "la sourate citée sur l’envoi à la totalité des hommes",
+    "ar": "سبأ"
+   },
+   {
+    "translit": "Manāhil",
+    "fr": "le livre d’où les leçons de la matière sont tirées",
+    "ar": "مَنَاهِل"
+   },
+   {
+    "translit": "al-Zarqānī",
+    "fr": "l’auteur de l’ouvrage dont sont tirées les leçons (2/140-143)",
+    "ar": "الزَّرْقَانِيّ"
+   }
+  ],
+  "auteur": "IA-1, tour R893 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "19288": {
+  "resume": "Activité éducative de la leçon vingt-six, une étude appliquée sur des modèles de traduction du Noble Coran, à la lumière du Manāhil (مَنَاهِل) al-ʿirfān (العِرْفَان) de al-Zarqānī (الزَّرْقَانِيّ), pour la deuxième année du cycle traditionnel (ʿatīq عَتِيق). Le tamhīd (تَمْهِيد) présente la traduction comme le plus important moyen de transmettre les sens du Coran et sa guidée à l’humanité.",
+  "notes": [
+   {
+    "cible": "Affermir mes apprentissages et mettre à profit mes acquis dans les sciences du Coran.",
+    "note": "Premier objectif de l’activité : consolider ce qui a été appris aux leçons précédentes plutôt que d’introduire une matière nouvelle. L’élève de la deuxième année du cycle collégial traditionnel (ʿatīq عَتِيق) réinvestit ses connaissances sur un cas concret, la traduction du Noble Coran, ce qui transforme les notions des sciences du Coran en compétences observables, selon la démarche du Manāhil (مَنَاهِل) al-ʿirfān (العِرْفَان) de al-Zarqānī (الزَّرْقَانِيّ)."
+   },
+   {
+    "cible": "Une étude appliquée sur des modèles de traduction du Noble Coran(les sourates al-Fātiḥa الْفَاتِحَة et al-Ikhlāṣ الْإِخْلَاص).",
+    "note": "Le sujet de l’activité est une étude appliquée sur des modèles de traduction du Noble Coran portant sur deux sourates brèves : al-Fātiḥa (الْفَاتِحَة) et al-Ikhlāṣ (الْإِخْلَاص). Ce choix permet de comparer plusieurs traductions sur des textes courts, puis de juger chaque rendu à la lumière des critères et des déterminants établis par la leçon sur la traduction, et de mettre à profit les acquis des leçons précédentes."
+   },
+   {
+    "cible": "le plus important des moyens de transmission des sens du Noble Coran et de faire connaître ses finalités",
+    "note": "Le tamhīd (تَمْهِيد) pose la règle : la traduction du Noble Coran, entendue comme son commentaire dans des langues étrangères, est le plus important des moyens de transmission des sens du Coran et de faire connaître ses finalités, pour porter la guidée de l’islam et ses enseignements à l’humanité tout entière. Cette affirmation relie l’activité appliquée aux critères et aux déterminants qui précèdent."
+   },
+   {
+    "cible": "Me parer des valeurs du dialogue, de la coopération, de la communication et du bon management.",
+    "note": "L’activité veut aussi parer l’élève de valeurs humaines : le dialogue, la coopération, la communication et le bon management. Le travail sur des modèles de traduction se prête à une réalisation partagée, où chacun compare ses rendus et en discute ; l’évaluation peut alors porter autant sur la conduite du travail commun que sur la maîtrise des sens du Noble Coran."
+   }
+  ],
+  "points": [
+   "L’activité fait affermir les acquis des leçons précédentes par une étude appliquée sur des modèles de traduction du Noble Coran.",
+   "Le tamhīd (تَمْهِيد) présente la traduction comme le moyen le plus important de transmettre les sens du Coran et de faire connaître ses finalités.",
+   "Les modèles retenus sont la sourate al-Fātiḥa (الْفَاتِحَة) et la sourate al-Ikhlāṣ (الْإِخْلَاص), textes courts propres à la comparaison des traductions.",
+   "Les activités de préparation et de réalisation s’appuient sur des fiches distribuées par le professeur ou la professeure, à consulter dans le manuel."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "tamhīd",
+    "fr": "introduction de la leçon, qui présente le sujet avant l’activité",
+    "ar": "تَمْهِيد"
+   },
+   {
+    "translit": "ʿatīq",
+    "fr": "nom donné à l’enseignement traditionnel du cycle collégial",
+    "ar": "عَتِيق"
+   },
+   {
+    "translit": "al-Fātiḥa",
+    "fr": "première sourate du Noble Coran, retenue comme modèle de traduction",
+    "ar": "الْفَاتِحَة"
+   },
+   {
+    "translit": "al-Ikhlāṣ",
+    "fr": "sourate brève du Noble Coran, retenue elle aussi comme modèle de traduction",
+    "ar": "الْإِخْلَاص"
+   },
+   {
+    "translit": "Manāhil",
+    "fr": "premier mot du titre du manuel de référence de la matière",
+    "ar": "مَنَاهِل"
+   },
+   {
+    "translit": "al-ʿirfān",
+    "fr": "la connaissance, second mot du titre du manuel de al-Zarqānī",
+    "ar": "العِرْفَان"
+   },
+   {
+    "translit": "ʿulūm",
+    "fr": "les sciences, au pluriel, dans le titre du manuel des sciences du Coran",
+    "ar": "عُلُوم"
+   },
+   {
+    "translit": "al-Zarqānī",
+    "fr": "auteur du Manāhil al-ʿirfān, référence des leçons de la matière",
+    "ar": "الزَّرْقَانِيّ"
+   }
+  ],
+  "auteur": "IA-1, tour R893 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "19289": {
+  "resume": "Liste des sources et références adoptées pour les leçons de sciences du Coran de la deuxième année du cycle collégial traditionnel (ʿatīq عَتِيق), tirée du Manāhil (مَنَاهِل) al-ʿirfān (العِرْفَان) de al-Zarqānī (الزَّرْقَانِيّ). Elle ouvre sur le Noble Coran en riwāya (رِوَايَة) de Warch d’après Nāfiʿ (نافع), puis énumère trente références mêlant tafsīr (تَفْسِير), ʿulūm (عُلُوم) du Coran, hadith et fiqh.",
+  "notes": [
+   {
+    "cible": "Liste des sources et références adoptées pour les leçons de sciences du Coran de la deuxième année du cycle collégial traditionnel",
+    "note": "Cette leçon ne développe aucun thème nouveau : elle liste les références adoptées pour toutes les leçons de l’année, telles que le manuel les énonce. La démarche est éducative : l’élève apprend qu’une matière savante s’appuie sur des ouvrages identifiés, avec leur auteur, sa date de mort et son édition, ici d’après le Manāhil (مَنَاهِل) al-ʿirfān (العِرْفَان) de al-Zarqānī (الزَّرْقَانِيّ)."
+   },
+   {
+    "cible": "de Warch d’après Nāfiʿ (نافع), l’édition publiée par la fondation Muḥammad (مُحَمَّدٌ) VI pour la publication du Noble Muṣḥaf",
+    "note": "La première des trente références est le Noble Coran lui-même, dans la riwāya (رِوَايَة) de Warch d’après Nāfiʿ (نافع) ; son édition est celle de la fondation Muḥammad (مُحَمَّدٌ) VI pour la publication du Noble Muṣḥaf (المصحف), sous l’égide du ministère marocain des Habous et des Affaires islamiques. Placer le texte coranique en tête de liste fixe la base de toute leçon."
+   },
+   {
+    "cible": "Abū (أَبُو) Jaʿfar (جعفر) al-Ṭabarī (الطبري) (mort en 310 H)",
+    "note": "Les grandes sommes du tafsīr (تَفْسِير) occupent le cœur de la liste : le Jāmiʿ (الْجَامِع) al-bayān (بيان) de al-Ṭabarī (الطبري) (mort en 310 H), le commentaire de al-Qurṭubī (الْقُرْطُبِيّ) (mort en 671 H), le tafsīr d’Ibn Kathīr (كثير) (mort en 774 H) et al-Baḥr (البحر) al-muḥīṭ (المحيط) de Abū (أَبُو) Ḥayyān (حيان) (mort en 745 H), aux côtés d’instruments comme al-Itqān (الِاتْقَان) de al-Suyūṭī (السُّيُوطِيّ) et al-Burhān (البرهان) de al-Zarkashī (الزركشي)."
+   },
+   {
+    "cible": "dans la transmission de Saḥnūn (سحنون) d’après Abū (أَبُو) l-Qāsim",
+    "note": "La liste ne se limite pas à l’exégèse : elle comprend des recueils de hadith, du Ṣaḥīḥ (صحيح) de al-Bukhari aux collections de Muslim, de Abū (أَبُو) Dāwūd (دَاوُدُ) et de al-Tirmidhī (التِّرْمِذِيّ), et des sources juridiques malikites comme al-Mudawwana de Mālik (مَالِك), transmise par Saḥnūn (سحنون). L’élève découvre ainsi que l’étude du Coran s’appuie aussi sur la sunna et sur le fiqh de l’école malikite."
+   }
+  ],
+  "points": [
+   "La leçon dresse la liste des sources et références adoptées pour toutes les leçons de sciences du Coran de l’année.",
+   "La première source est le Noble Coran en riwāya (رِوَايَة) de Warch d’après Nāfiʿ (نافع), publié par la fondation Muḥammad (مُحَمَّدٌ) VI.",
+   "La liste mêle sommes de tafsīr (تَفْسِير), instruments de ʿulūm (عُلُوم) du Coran, recueils de hadith et sources juridiques malikites.",
+   "Chaque référence est donnée avec son auteur, sa date de mort en années de l’hégire et les indications de son édition."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "riwāya",
+    "fr": "transmission de la récitation du Coran, ici celle de Warch d’après Nāfiʿ",
+    "ar": "رِوَايَة"
+   },
+   {
+    "translit": "Nāfiʿ",
+    "fr": "lecteur du Coran dont Warch transmet la récitation",
+    "ar": "نافع"
+   },
+   {
+    "translit": "Muṣḥaf",
+    "fr": "copie du Noble Coran, objet de l’édition de la fondation Muḥammad VI",
+    "ar": "المصحف"
+   },
+   {
+    "translit": "al-Itqān",
+    "fr": "somme de al-Suyūṭī, mort en 911 H, sur les sciences du Coran",
+    "ar": "الِاتْقَان"
+   },
+   {
+    "translit": "tafsīr",
+    "fr": "commentaire du Coran, genre des grandes sommes citées dans la liste",
+    "ar": "تَفْسِير"
+   },
+   {
+    "translit": "Taʾwīl",
+    "fr": "interprétation du Coran, mot du titre de l’ouvrage d’Ibn Qutayba",
+    "ar": "التأويل"
+   },
+   {
+    "translit": "al-Qurṭubī",
+    "fr": "auteur du grand commentaire juridique du Coran, mort en 671 H",
+    "ar": "الْقُرْطُبِيّ"
+   },
+   {
+    "translit": "al-Ṭabarī",
+    "fr": "auteur du Jāmiʿ al-bayān, commentaire du Coran, mort en 310 H",
+    "ar": "الطبري"
+   }
+  ],
+  "auteur": "IA-1, tour R893 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ }
+}

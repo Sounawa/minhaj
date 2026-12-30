@@ -1,0 +1,274 @@
+{
+ "muqaddima": {
+  "resume": "Présentation de la matière pour la deuxième année du cycle traditionnel (taʿlīm@@taʿlīm@@ ʿatīq@@ʿatīq@@) : elle annonce le tafsīr@@tafsīr@@, ses conditions et ses bienséances, son développement historique, sa division entre exégèse transmise (bi-l-maʾthūr@@bi-l-maʾthūr@@) et exégèse discursive (bi-l-raʾy@@bi-l-raʾy@@), puis la traduction du Noble Coran et les exégèses juridique, cosmologique et allusive (ishārī@@ishārī@@).",
+  "notes": [
+   {
+    "cible": "la discipline des sciences du Coran offre une entrée méthodique dans les sciences du Livre de Dieu : l’exégèse (tafsīr تَفْسِير)",
+    "note": "Cette première phrase fixe l’objet de l’année : le tafsīr@@tafsīr@@, présenté comme l’entrée méthodique dans les sciences du Livre de Dieu ; la présentation annonce aussitôt sa notion, ses conditions et ses bienséances, c’est-à-dire les convenances de l’exégète, avant d’indiquer le plan historique et les divisions que les leçons suivantes déploieront."
+   },
+   {
+    "cible": "son développement à l’époque prophétique, puis au temps des Compagnons et des Successeurs, et à l’ère de la mise par écrit",
+    "note": "La présentation dessine d’emblée la progression historique du commentaire : l’époque du Messager de Dieu, paix et salut sur lui, puis les Compagnons et les Successeurs, enfin l’ère de la mise par écrit (tadwīn@@tadwīn@@) ; ce fil historique structure le programme de l’année et prépare l’élève à situer chaque étape de la science exégétique dans son temps, avant l’étude des méthodes et des sources."
+   },
+   {
+    "cible": "sa division en exégèse transmise (bi-l-maʾthūr بالمأثور) et en exégèse discursive (bi-l-raʾy بري)",
+    "note": "Distinction capitale annoncée dès l’ouverture : l’exégèse transmise (bi-l-maʾthūr@@bi-l-maʾthūr@@) s’appuie sur ce qui est rapporté et transmis, tandis que l’exégèse discursive (bi-l-raʾy@@bi-l-raʾy@@) procède de l’effort d’interprétation ; les deux voies, leurs méthodes et leurs sources seront examinées l’une après l’autre, ce qui demande à l’élève de ne pas les confondre dès la première leçon de concept."
+   },
+   {
+    "cible": "La discipline aborde ensuite la traduction du Noble Coran et son statut juridique, ainsi que l’exégèse juridique, cosmologique et allusive (ishārī الإشاري)",
+    "note": "La seconde partie du programme porte sur la traduction du Noble Coran et son statut juridique, puis sur les exégèses juridique, cosmologique et allusive (ishārī@@ishārī@@) ; la présentation en donne la finalité pédagogique : former chez l’élève la capacité de se représenter avec rigueur l’histoire de la science exégétique et de ses écoles, capacité exercée tout au long des leçons et des activités éducatives."
+   }
+  ],
+  "points": [
+   "La discipline est située en deuxième année du cycle intermédiaire de l’enseignement traditionnel (taʿlīm@@taʿlīm@@ ʿatīq@@ʿatīq@@).",
+   "L’exégèse transmise (bi-l-maʾthūr@@bi-l-maʾthūr@@) et l’exégèse discursive (bi-l-raʾy@@bi-l-raʾy@@) forment la grande division annoncée par la présentation.",
+   "La présentation annonce enfin la traduction du Noble Coran, son statut juridique et les exégèses juridique, cosmologique et allusive (ishārī@@ishārī@@)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "tafsīr",
+    "fr": "l’exégèse : exposé des sens du Coran, objet central de l’année",
+    "ar": ""
+   },
+   {
+    "translit": "taʿlīm",
+    "fr": "l’enseignement traditionnel dispensé dans ce cycle",
+    "ar": ""
+   },
+   {
+    "translit": "ʿatīq",
+    "fr": "caractérise l’enseignement traditionnel du cycle collégial",
+    "ar": ""
+   },
+   {
+    "translit": "bi-l-maʾthūr",
+    "fr": "l’exégèse transmise, fondée sur la tradition rapportée",
+    "ar": ""
+   },
+   {
+    "translit": "bi-l-raʾy",
+    "fr": "l’exégèse discursive, procédant de l’opinion raisonnée",
+    "ar": ""
+   },
+   {
+    "translit": "raʾy",
+    "fr": "l’opinion personnelle raisonnée sur laquelle s’appuie l’exégèse discursive",
+    "ar": ""
+   },
+   {
+    "translit": "tadwīn",
+    "fr": "la mise par écrit, ère où les sciences du Coran sont consignées",
+    "ar": ""
+   },
+   {
+    "translit": "ishārī",
+    "fr": "l’exégèse allusive, qui vise les allusions du texte",
+    "ar": ""
+   }
+  ]
+ },
+ "18643": {
+  "resume": "La présentation du manuel rappelle les acquis de première année : la descente, la révélation (waḥy@@waḥy@@), la collecte et la graphie du Coran ; puis elle annonce le programme : définition, naissance et divisions du tafsīr@@tafsīr@@, méthodes, sources, principes et tendances, traduction du Noble Coran ; elle nomme l’al-Manāhil@@al-Manāhil@@ de al-Zarqānī@@al-Zarqānī@@ comme source adoptée et liste les compétences attendues.",
+  "notes": [
+   {
+    "cible": "la descente (nuzūl نزول) du Coran, la révélation (waḥy الوحي), le mecquois et le médinois, la collecte du Coran et son histoire",
+    "note": "Le rappel des acquis est explicite : en première année, l’élève a étudié le sens des sciences du Coran, la descente (nuzūl@@nuzūl@@), la révélation (waḥy@@waḥy@@), le mecquois et le médinois, la collecte, l’ordre des versets et des sourates, l’écriture et sa graphie ; le niveau deux prolonge ce socle en le dirigeant vers la science du tafsīr@@tafsīr@@, présentée comme le chapitre qui couronne ces acquis."
+   },
+   {
+    "cible": "le Manāhil (مَنَاهِل) al-ʿirfān fī ʿulūm al-Qurʾān (مَنَاهِل العِرْفَان فِي عُلُوم القُرْآن) de Muḥammad (مُحَمَّدٌ) ʿAbd al-ʿAẓīm al-Zarqānī (m. 1367 H)",
+    "note": "Témoin précieux pour situer la source : le manuel adopte le Manāhil@@Manāhil@@ al-ʿirfān@@al-ʿirfān@@ de al-Zarqānī@@al-Zarqānī@@, mort en 1367 H, en adaptant ses matières et en les reformulant dans un style éducatif qui facilite l’acquisition des apprentissages, satisfait l’avidité scientifique et accroît le capital de savoir, tout en enrichissant la matière à partir d’autres sources spécialisées en la question."
+   },
+   {
+    "cible": "une méthode éducative fondée sur la progression graduelle dans la leçon et sur l’ordonnancement de ses éléments",
+    "note": "Dimension pédagogique affirmée : la construction des leçons et des activités repose sur la progression graduelle et l’ordonnancement des éléments, selon une pédagogie attentive à la facilité et à la diversité, tant dans les leçons théoriques que dans les activités éducatives ; l’élève doit donc aborder chaque leçon dans l’ordre voulu, pour consolider ses apprentissages et renforcer ses acquis scientifiques et pratiques."
+   },
+   {
+    "cible": "connaître ce qu’est la science du tafsīr (تَفْسِير) et son importance, en tant que chapitre (mabḥath المبحث) des sciences du Coran",
+    "note": "Les compétences attendues donnent la mesure de l’année : connaître la science du tafsīr@@tafsīr@@ et son importance comme mabḥath@@mabḥath@@ des sciences du Coran, appréhender les types de tafsīr et les méthodes des exégètes, distinguer entre la traduction valable et les autres, puis mettre en œuvre les acquis nouveaux dans l’intelligence du Noble Coran et en tirer parti dans la vie concrète."
+   }
+  ],
+  "points": [
+   "Le livre adopté est l’al-Manāhil@@al-Manāhil@@ al-ʿirfān@@al-ʿirfān@@ de al-Zarqānī@@al-Zarqānī@@, adapté et reformulé dans un style éducatif.",
+   "Le sommaire va de l’évaluation diagnostique au tafsīr@@tafsīr@@, ses époques, ses divisions et ses méthodes, jusqu’à la traduction du Noble Coran.",
+   "À l’issue du niveau, l’élève doit distinguer la traduction valable et mettre ses acquis au service de l’intelligence du Noble Coran."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "tafsīr",
+    "fr": "l’exégèse, chapitre central de cette deuxième année",
+    "ar": ""
+   },
+   {
+    "translit": "al-Zarqānī",
+    "fr": "l’auteur du Manāhil, mort en 1367 H, source adoptée du manuel",
+    "ar": ""
+   },
+   {
+    "translit": "waḥy",
+    "fr": "la révélation, étudiée en première année et rappelée à l’ouverture",
+    "ar": ""
+   },
+   {
+    "translit": "nuzūl",
+    "fr": "la descente du Coran, acquis de première année",
+    "ar": ""
+   },
+   {
+    "translit": "tadwīn",
+    "fr": "l’ère de la mise par écrit des sciences du Coran",
+    "ar": ""
+   },
+   {
+    "translit": "raʾy",
+    "fr": "l’opinion raisonnée, support de l’exégèse discursive",
+    "ar": ""
+   },
+   {
+    "translit": "maʿtūr",
+    "fr": "la tradition rapportée, support de l’exégèse transmise",
+    "ar": ""
+   },
+   {
+    "translit": "mabḥath",
+    "fr": "le chapitre, la section au sein des sciences du Coran",
+    "ar": ""
+   }
+  ]
+ },
+ "19057": {
+  "resume": "La leçon deux expose le concept du tafsīr@@tafsīr@@ : sa définition selon al-Zarqānī@@al-Zarqānī@@ et al-Zarkachī@@al-Zarkachī@@, sa différence d’avec le taʾwīl@@taʾwīl@@, son importance et le besoin qu’on en a, témoigné par al-Suyūṭī@@al-Suyūṭī@@ dans l’al-Itqān@@al-Itqān@@ ; elle énumère les conditions de l’exégète et ses convenances, dont la sincérité et la remise (tafwīḍ@@tafwīḍ@@) à Dieu.",
+  "notes": [
+   {
+    "cible": "science qui expose les sens du Noble Coran en tant qu’ils indiquent la volonté de Dieu, Puissant et Majestueux",
+    "note": "La définition retenue fait du tafsīr@@tafsīr@@ la science qui expose les sens du Coran en tant qu’ils indiquent la volonté de Dieu, Puissant et Majestueux ; les textes la confirment : Ibn Juzayy y voit l’explication du Coran et l’exposé de son sens, par une formule explicite qui rend ce que le naṣṣ@@naṣṣ@@ requiert, ce que son ichāra@@ichāra@@ indique ou sa portée évidente (faḥwā@@faḥwā@@) renferme, dans l’al-Tashīl@@al-Tashīl@@, 1/15."
+   },
+   {
+    "cible": "le tafsīr (تَفْسِير) est distinct du taʾwīl, pour les différences suivantes :",
+    "note": "Le tableau des différences oppose nettement les deux notions : le tafsīr@@tafsīr@@ est le plus souvent fondé sur l’audition et la transmission (samāʾ@@samāʾ@@, riwāya@@riwāya@@), tandis que le taʾwīl@@taʾwīl@@ procède de l’effort personnel et de la déduction (ijtihād@@ijtihād@@, istinbāṭ@@istinbāṭ@@) ; pour un verset donné, le tafsīr est un, alors que le taʾwīl se multiplie selon les sens que le verset peut porter, au-delà de ce qui vient d’abord à l’esprit."
+   },
+   {
+    "cible": "Ce besoin se fait plus pressant encore à mesure que le temps passe et que l’on s’éloigne de l’époque prophétique",
+    "note": "L’importance et le besoin sont établis avec un témoin de choix : al-Suyūṭī@@al-Suyūṭī@@, dans l’al-Itqān@@al-Itqān@@ (2/14-15), rapporte que le Coran est descendu en langue arabe au temps des plus éloquents des Arabes, qui interrogeaient pourtant le Prophète, paix et salut sur lui, et conclut que nous sommes les plus pressés d’avoir besoin du tafsīr@@tafsīr@@, car plusieurs sens, l’éloquence du style et les causes de la descente échappent au commun."
+   },
+   {
+    "cible": "Le commentaire du Noble Coran comporte des conditions qui doivent se réunir en l’exégète, parmi lesquelles",
+    "note": "Les conditions exigées de l’exégète vont de la maîtrise de la langue à la balāgha@@balāgha@@, aux lectures coraniques (qirāʾāt@@qirāʾāt@@) et à la Sunna prophétique ; les convenances y ajoutent la sincérité et la remise (tafwīḍ@@tafwīḍ@@) à Dieu, le dépouillement de la passion et la mise en application des sens ; l’élève retient que les sens généraux, accessibles à tous, restent commandés pour la méditation et le rappel (tadhakkur), degré inférieur du tafsīr@@tafsīr@@."
+   }
+  ],
+  "points": [
+   "Le tafsīr@@tafsīr@@ est la science où l’on recherche ce que le Coran indique de la volonté de Dieu, selon la capacité humaine.",
+   "Pour un même verset, le tafsīr@@tafsīr@@ est un et fondé sur la transmission, tandis que le taʾwīl@@taʾwīl@@ se multiplie selon les sens portés.",
+   "À ces conditions s’ajoutent des convenances : sincérité du dessein, remise (tafwīḍ@@tafwīḍ@@) à Dieu, dépouillement de la passion."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "tafsīr",
+    "fr": "l’exégèse : exposé des sens du Coran indiquant la volonté de Dieu",
+    "ar": ""
+   },
+   {
+    "translit": "taʾwīl",
+    "fr": "l’interprétation qui vise au-delà du sens immédiat ce que la formule peut porter",
+    "ar": ""
+   },
+   {
+    "translit": "al-mutabādir",
+    "fr": "ce qui vient d’abord à l’esprit à l’audition de la formule",
+    "ar": ""
+   },
+   {
+    "translit": "samāʾ",
+    "fr": "l’audition et la transmission reçue, sur quoi repose l’exposé des sens",
+    "ar": ""
+   },
+   {
+    "translit": "ijtihād",
+    "fr": "l’effort personnel de déduction, propre à l’interprétation",
+    "ar": ""
+   },
+   {
+    "translit": "balāgha",
+    "fr": "la rhétorique, condition de l’exégète pour connaître les figures des sens",
+    "ar": ""
+   },
+   {
+    "translit": "tafwīḍ",
+    "fr": "la remise à Dieu de ce que visent Ses versets, convenance de l’exégète",
+    "ar": ""
+   },
+   {
+    "translit": "tadhakkur",
+    "fr": "le rappel, fruit de la méditation du Coran accessible à tous",
+    "ar": ""
+   }
+  ]
+ },
+ "19058": {
+  "resume": "Évaluation diagnostique ouvrant l’année : trois activités remémorent les mabāḥith@@mabāḥith@@ étudiés en première année : les causes de la descente (asbāb@@asbāb@@ al-nuzūl@@al-nuzūl@@) selon al-Zarkachī@@al-Zarkachī@@, la connaissance du mecquois et du médinois selon al-Zarqānī@@al-Zarqānī@@, la collecte du Coran par Zayd ibn Thābit@@Thābit@@ ; une préparation préalable annonce le tafsīr@@tafsīr@@ et le taʾwīl@@taʾwīl@@.",
+  "notes": [
+   {
+    "cible": "Les exégètes ont pris soin de cela dans leurs livres et y ont consacré des ouvrages particuliers",
+    "note": "Première activité : à partir du texte de al-Zarkachī@@al-Zarkachī@@ (al-Burhān@@al-Burhān@@, 1/22), l’élève expose les causes de la descente (asbāb@@asbāb@@ al-nuzūl@@al-nuzūl@@), cite les savants qui y ont consacré des ouvrages, dont al-Wāḥidī@@al-Wāḥidī@@ le plus célèbre, et réfute celui qui prétend que cela ne présente aucun profit sous prétexte que cela tient lieu d’histoire : utilités du visage de la sagesse et de la spécification de la règle par la cause."
+   },
+   {
+    "cible": "Il n’est aucune voie d’accès à la connaissance du mecquois et du médinois, hormis ce qui est rapporté des Compagnons et des Successeurs",
+    "note": "Deuxième activité : la citation de al-Zarqānī@@al-Zarqānī@@ (Manāhil@@Manāhil@@, 1/196) établit que rien n’est venu du Prophète, paix et salut sur lui, qui expose le mecquois et le médinois, les musulmans de son temps assistant à la révélation (waḥy@@waḥy@@) et à la descente (tanzīl@@tanzīl@@) ; l’élève doit ensuite extraire du texte les voies de connaissance des sourates et expliquer l’avis qui fait autorité (rājiḥ@@rājiḥ@@) étudié au niveau précédent."
+   },
+   {
+    "cible": "Abū (أَبُو) Bakr m’envoya chercher au moment du massacre des gens de al-Yamāma (اليمامة)",
+    "note": "Troisième activité : le récit de Zayd ibn Thābit@@Thābit@@ rapporté par al-Bukhari expose la première collecte du Coran ; le carnage du jour de al-Yamāma@@al-Yamāma@@ fait craindre que le Coran ne s’en aille avec les lecteurs ; Zayd, jeune homme raisonnable qui écrivait la révélation pour l’Envoyé de Dieu, paix et salut sur lui, traque le Coran depuis les tiges (al-ʿusub@@al-ʿusub@@), les pierres plates (al-likhāf@@al-likhāf@@) et les poitrines des hommes, puis les feuillets passent à Ḥafṣa@@Ḥafṣa@@."
+   },
+   {
+    "cible": "Je définis le tafsīr (تَفْسِير) et le distingue du taʾwīl (التأويل).",
+    "note": "La préparation préalable donne la clé de l’unité suivante : définir le tafsīr@@tafsīr@@ et le distinguer du taʾwīl@@taʾwīl@@, rechercher les conditions qui doivent se réunir en l’exégète ; l’évaluation diagnostique remplissait ainsi son rôle : remémorer les principaux chapitres (mabāḥith@@mabāḥith@@) étudiés, affermir les connaissances et développer les compétences, puis mettre à profit les acquis antérieurs et bien les employer dans l’année qui commence."
+   }
+  ],
+  "points": [
+   "L’évaluation diagnostique ouvre l’année en remémorant les causes de la descente (asbāb@@asbāb@@ al-nuzūl@@al-nuzūl@@) selon le texte de al-Zarkachī@@al-Zarkachī@@.",
+   "La connaissance du mecquois et du médinois ne tient qu’à ce que les Compagnons et les Successeurs en ont rapporté.",
+   "Zayd ibn Thābit@@Thābit@@ collecta le Coran depuis les tiges de palmier-dattier (al-ʿusub@@al-ʿusub@@), les pierres plates (al-likhāf@@al-likhāf@@) et les poitrines des hommes."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "asbāb",
+    "fr": "les causes de la descente des versets",
+    "ar": ""
+   },
+   {
+    "translit": "waḥy",
+    "fr": "la révélation dont les Compagnons furent témoins oculaires",
+    "ar": ""
+   },
+   {
+    "translit": "tanzīl",
+    "fr": "la descente du Coran, observée par les Compagnons du vivant du Prophète",
+    "ar": ""
+   },
+   {
+    "translit": "rājiḥ",
+    "fr": "l’avis qui fait autorité parmi les opinions des savants",
+    "ar": ""
+   },
+   {
+    "translit": "al-Wāḥidī",
+    "fr": "le compilateur le plus célèbre des ouvrages sur les causes de la descente",
+    "ar": ""
+   },
+   {
+    "translit": "al-Burhān",
+    "fr": "le grand ouvrage de sciences du Coran cité en ouverture de l’évaluation",
+    "ar": ""
+   },
+   {
+    "translit": "istaḥarra",
+    "fr": "le carnage fit rage : expression du récit de la collecte à expliquer",
+    "ar": ""
+   },
+   {
+    "translit": "mabāḥith",
+    "fr": "les chapitres des sciences du Coran que l’évaluation remémore",
+    "ar": ""
+   }
+  ]
+ }
+}
