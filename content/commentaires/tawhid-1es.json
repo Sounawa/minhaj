@@ -1,0 +1,2110 @@
+{
+  "livre": "tawhid-1es",
+  "commentaires": {
+    "13978": {
+      "resume": "Première leçon du livre : présenter Ibn Abī (أَبِي) Zayd al-Qayrawānī (الْقَيْرَوَانِيّ), né à Qayrawān (الْقَيْرَوَان) en 310 et mort en 386, puis mesurer l’importance de sa Risāla (الرسالة) : après le Muwaṭṭaʾ (المُوَطَّأ) et la Mudawwana, aucune œuvre malikite n’obtint pareil agrément ; quatre mille questions et quatre cents hadiths, une entrée rassemblant les chapitres, prochaine à mémoriser.",
+      "notes": [
+        {
+          "note": "Le préambule justifie la présentation de l’auteur : les sciences rapportées (naqliyya) exigent de connaître celui qui prononce et la probité (ʿadāla عدالة) de celui qui transmet ; la parole d’Ibn Sīrīn (سيرين) (« cette science est religion ») fonde la règle : agir ou répondre à consultation (fatwā الفتوى) sur la foi de livres dont on ignore les auteurs n’est pas permis.",
+          "cible": "« Cette science est religion: regardez donc de qui vous prenez votre religion. »"
+        },
+        {
+          "note": "Le matn de la leçon cite le commentateur Abū (أَبُو) l-Ḥasan (الحسن) : « les mérites du Shaykh et sa conduite sont connus » ; l’explication (sharḥ شَرْح) en tire trois termes : manāqib (مناقب), pluriel de manqaba, la qualité louable ; l’acquisition, l’obtention et la constitution du savoir ; masāʾil (مسائل), les ramifications du droit (furūʾ فروى al-fiqh). L’élève apprend à définir avant d’extraire.",
+          "cible": "Les mérites (manāqib مناقب) du Shaykh (الشيخ) et sa conduite sont connus"
+        },
+        {
+          "note": "La leçon fixe la fiche d’identité : Abū (أَبُو) Muḥammad (مُحَمَّدٌ) ʿAbd (عبد) Allāh (اللَّه), fils d’Abī (أَبِي) Zayd ʿAbd al-Raḥmān (الرَّحْمَن), al-Nafzī (النفزي) al-Qayrawānī (الْقَيْرَوَانِيّ), imam des malikites en son temps, né à Qayrawān (الْقَيْرَوَان) en 310 de l’Hégire ; il mémorisa le Coran en sa jeunesse, puis étudia les sciences de l’islam et de la langue arabe ; les sources rapportent qu’il composa la Risāla (الرسالة) à dix-sept ans.",
+          "cible": "Il naquit à Qayrawān (الْقَيْرَوَان) en l’an (لَن) 310 de l’Hégire"
+        },
+        {
+          "note": "Après le Muwaṭṭaʾ (المُوَطَّأ) et la Mudawwana, aucun livre malikite n’obtint, dit la leçon, ce que la Risāla (الرسالة) obtint d’agrément, de renommée et d’expansion : concision et précision, quatre mille questions et quatre cents hadiths, envoi au shaykh Abū (أَبُو) Bakr al-Abharī (الأبهري) qui ordonna de la vendre de son pesant d’or, trois cents dinars et demi ; traduite en anglais et en français.",
+          "cible": "en droit mālikite, après le Muwaṭṭaʾ (المُوَطَّأ) et la Mudawwana (المدونة الكبرى), de livre qui ait obtenu ce qu’obtint la Risāla d’agrément"
+        }
+      ],
+      "points": [
+        "La présentation de l’auteur précède le livre : sciences rapportées, probité du transmetteur, et parole d’Ibn Sīrīn (سيرين).",
+        "Né à Qayrawān (الْقَيْرَوَان) en 310 H., mort en 386 H., Ibn Abī (أَبِي) Zayd composa la Risāla (الرسالة) à dix-sept ans.",
+        "Le livre, entre Muwaṭṭaʾ (المُوَطَّأ) et la Mudawwana, porte quatre mille questions et quatre cents hadiths ; traduit en anglais et en français."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "manāqib",
+          "fr": "les mérites, qualités louables de l’auteur",
+          "ar": "مناقب"
+        },
+        {
+          "translit": "masāʾil",
+          "fr": "les questions, ramifications du droit",
+          "ar": "مسائل"
+        },
+        {
+          "translit": "furūʾ",
+          "fr": "les branches du droit, ramifiées depuis le fiqh",
+          "ar": "فروى"
+        },
+        {
+          "translit": "fatwā",
+          "fr": "la consultation juridique que le savant répond",
+          "ar": "الفتوى"
+        },
+        {
+          "translit": "ʿadāla",
+          "fr": "la probité, condition du transmetteur",
+          "ar": "عدالة"
+        },
+        {
+          "translit": "sharḥ",
+          "fr": "l’explication qui éclaire le matn",
+          "ar": "شَرْح"
+        },
+        {
+          "translit": "taqwīm",
+          "fr": "l’évaluation finale de la leçon, par des questions",
+          "ar": "التَّقْوِيم"
+        },
+        {
+          "translit": "istithmār",
+          "fr": "l’exploitation, ouverture sur la leçon suivante",
+          "ar": "الاستِثْمَار"
+        }
+      ],
+      "auteur": "IA-1, tour R892 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "13980": {
+      "resume": "Introduction générale du livre : le Tawḥīd (التوحيد) y est présenté comme auxiliaire éducatif des élèves de première année ; son objet, première obligation du redevable : connaître Dieu, dieu un et unique ; l’approche est éducative interactive ; le sommaire déroule les leçons, du décret au Bassin, et les compétences attendues sont énoncées.",
+      "notes": [
+        {
+          "note": "La mise entre les mains des élèves définit le livre comme un auxiliaire éducatif : la matière religieuse qu’il porte compte parmi les plus importantes, et l’élève y est tenu d’accéder peu à peu, jusqu’à ce que s’achève en lui la connaissance nécessaire de ses principes, et qu’il savoure ses implications et ses significations ; la science du Tawḥīd (التوحيد) s’apprend par étapes.",
+          "cible": "c’est un auxiliaire éducatif en une matière scientifique qui compte parmi les plus importantes des matières religieuses"
+        },
+        {
+          "note": "L’importance de la matière tient à son objet : la première obligation de tout redevable (mukallaf) est de connaître Dieu, Puissant et Élevé, comme dieu un, unique et singulier ; s’ensuit la foi aux anges, aux prophètes et aux envoyés, et au monde de l’invisible. Les juristes nomment ces masses théologie, prophétologie (nubuwwāt نبوات) et réalités rapportées (samʿiyyāt السمعيات).",
+          "cible": "croire en Lui comme dieu un, unique, singulier (fardan ṣamad الصمد), Seigneur des mondes et Créateur de l’ensemble des cosmos"
+        },
+        {
+          "note": "La construction du contenu repose sur une approche éducative interactive : activités d’enseignement-apprentissage pour acquérir la connaissance de la science du Tawḥīd (التوحيد), comprendre ses secrets, réaliser ses fins, et rendre proches les notions des savants de cet art, que certains nomment le Grand Droit (al-fiqh al-akbar) ; l’espoir est attaché à l’effort et au zèle de l’élève, en constance et en application.",
+          "cible": "une approche éducative interactive, porteuse d’activités d’enseignement-apprentissage visant à vous faire acquérir la connaissance de la science du Tawḥīd"
+        },
+        {
+          "note": "Les compétences attendues de l’apprenant(e) : faire présent le sens de la foi en Dieu, dieu un et unique, paré des attributs de majesté, de beauté et de perfection ; réaliser cette foi dans sa vie personnelle ; réaliser la foi au monde de l’invisible, dont la nouvelle est authentique dans la Sunna ; exposer le rapport du choix du détenteur de l’autorité (walī ولي al-amr) avec le credo, pour la sécurité spirituelle et la paix sociale.",
+          "cible": "faire présent le sens de la foi en Dieu comme dieu un, unique, paré des attributs de majesté, de beauté et de perfection"
+        }
+      ],
+      "points": [
+        "Le livre met entre les mains des élèves un auxiliaire éducatif pour la science du Tawḥīd (التوحيد), parmi les plus importantes matières religieuses.",
+        "L’objet de la matière est la première obligation du redevable : connaître Dieu, Puissant et Élevé, comme dieu un, unique et singulier.",
+        "Les trois masses du credo, théologie, prophétologie (nubuwwāt نبوات) et réalités rapportées (samʿiyyāt السمعيات), fixent le vocabulaire des juristes."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "Tawḥīd",
+          "fr": "l’unicité divine, matière du livre",
+          "ar": "التوحيد"
+        },
+        {
+          "translit": "ikhlāṣ",
+          "fr": "la sincérité, réalisée en parole et en acte",
+          "ar": "الإخلاص"
+        },
+        {
+          "translit": "nubuwwāt",
+          "fr": "la prophétologie, masse du credo",
+          "ar": "نبوات"
+        },
+        {
+          "translit": "samʿiyyāt",
+          "fr": "les réalités rapportées, crues sur informateur",
+          "ar": "السمعيات"
+        },
+        {
+          "translit": "al-wāḥid",
+          "fr": "l’Un, nom de Dieu cité en la doxologie d’ouverture",
+          "ar": "الْوَاحِد"
+        },
+        {
+          "translit": "al-aḥad",
+          "fr": "l’Unique, joint à al-wāḥid dans la même doxologie",
+          "ar": "الواحد الأحد"
+        },
+        {
+          "translit": "al-fiqh",
+          "fr": "le droit ; le Grand Droit nomme cette science chez certains",
+          "ar": "فِقْه"
+        },
+        {
+          "translit": "walī",
+          "fr": "le détenteur de l’autorité, dont le rapport au credo est exposé",
+          "ar": "ولي"
+        }
+      ],
+      "auteur": "IA-1, tour R892 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "14002": {
+      "resume": "La leçon livre le chapitre de ce que prononcent les langues et croient les cœurs : la foi par le cœur et la profession par la langue, que Dieu est un dieu unique ; Coran et Sunna attestent Son unicité ; le matn énonce ses transcendances, ni semblable ni égal, ni enfant ni père ni épouse, et Son éternité sans commencement ni achèvement.",
+      "notes": [
+        {
+          "note": "Le matn pose la définition : la foi par le cœur, et la profession par la langue, que Dieu est un dieu unique ; le chapitre est celui de ce que prononcent les langues et croient les cœurs (afʾida أفاد), pluriel de fuʾād (فؤاد), comme l’établit l’explication (sharḥ شَرْح). Croire en cœur et professer en langue : le siège de la foi est double, et la leçon le fait extraire du matn.",
+          "cible": "Au nombre de ce qu’il faut croire : la foi par le cœur, et la profession par la langue, que Dieu est un dieu unique."
+        },
+        {
+          "note": "L’unicité est attestée par trois versets donnés avec leurs références : (Āl آل ʿImrān عمران, 18), (al-Shūrā الشورى, 11, extrait) et (al-Aʿrāf الأعراف, 54, extrait), pour l’essence, les attributs et les actes ; la Sunna ajoute le hadith des quatre-vingt-dix-neuf noms, cent moins un, clos par « Il est l’Impair, qui aime l’impair », donné du Ṣaḥīḥ (صحيح) d’al-Bukhārī (الْبُخَارِيّ), Livre des invocations, teneur attestée chez Muslim (2677).",
+          "cible": "La preuve de Son unicité, Puissant et Élevé, en Son essence, Ses attributs et Ses actes est le noble Coran"
+        },
+        {
+          "note": "La transcendance est énoncée en deux degrés : Dieu n’a ni pareil ni semblable en Son essence, ni égal en Ses attributs, ni enfant, ni père, ni épouse (ṣāḥiba صاحب, la femme), ni associé ; naẓīr (نظير) est rendu semblable et pair ; al-Shūrā (الشورى), 11, al-Ikhlāṣ (الْإِخْلَاص), 4 et 3-4, al-Nisāʾ (النساء), 170 et al-Jinn, 3 éclairent la déclaration : tout ce que se représentent les pensées est trop saint pour ressembler à l’Un, le Dominateur.",
+          "cible": "L’auteur, que Dieu lui fasse miséricorde, dit : « ni de semblable à Lui, ni d’égal à Lui. »"
+        },
+        {
+          "note": "À Sa primauté (awwaliyya) il n’est pas de commencement, ni à Sa postériorité d’achèvement : al-Ḥadīd (الحديد), 3 et l’invocation rapportée de ʿImrān (عمران) b. Ḥuṣayn (حصين) le confirment ; survenance (ḥudūth حدوث) et anéantissement (fanāʾ الفناء) Lui sont impossibles. La fin de l’existence de l’homme est l’unicité de Dieu et la réserve de l’adoration à Lui seul, Maître absolu (al-Ṣamad الصمد) : par là l’homme s’affranchit de toute entrave.",
+          "cible": "« qu’à Sa primauté il n’est pas de commencement, ni à Sa postériorité d’achèvement. »"
+        }
+      ],
+      "points": [
+        "La foi est par le cœur, la profession par la langue : Dieu est un dieu unique, sans autre dieu que Lui.",
+        "Dieu n’a ni pareil ni semblable, ni égal, ni enfant, ni père, ni épouse, ni associé : le matn énumère ces transcendances.",
+        "Il est le Premier sans commencement et le Dernier sans terme : survenance (ḥudūth حدوث) et anéantissement (fanāʾ الفناء) Lui sont impossibles.",
+        "Le préambule rappelle le détournement avant la mission : idoles, étoiles, lumière et ténèbres, et l’envoi du Sceau des prophètes pour ramener au credo correct."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "afʾida",
+          "fr": "les cœurs, pluriel de fuʾād",
+          "ar": "أفاد"
+        },
+        {
+          "translit": "fuʾād",
+          "fr": "le cœur, siège de la croyance",
+          "ar": "فؤاد"
+        },
+        {
+          "translit": "naẓīr",
+          "fr": "l’égal, le semblable que Dieu n’a pas",
+          "ar": "نظير"
+        },
+        {
+          "translit": "ilāh",
+          "fr": "le dieu, l’adoré, défini par l’explication",
+          "ar": "آلَاهُ"
+        },
+        {
+          "translit": "maʾlūh",
+          "fr": "l’adoré, sens rendu par le mot ilāh",
+          "ar": "مألوه"
+        },
+        {
+          "translit": "taʾkīd",
+          "fr": "l’affermissement, figure de « il n’est pas d’autre dieu que Lui »",
+          "ar": "التأكيد"
+        },
+        {
+          "translit": "ḥudūth",
+          "fr": "la survenance, impossible à Dieu",
+          "ar": "حدوث"
+        },
+        {
+          "translit": "al-Ṣamad",
+          "fr": "le Maître absolu, riche de tout autre que Lui",
+          "ar": "الصمد"
+        }
+      ],
+      "auteur": "IA-1, tour R892 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "16691": {
+      "resume": "Deuxième leçon tirée de l’introduction de la Risāla (الرسالة) d’Ibn Abī (أَبِي) Zayd al-Qayrawānī (الْقَيْرَوَانِيّ) : elle expose le motif de la rédaction, la demande du shaykh Muḥriz (محرز) d’une somme abrégée des matières obligées de la religion, dénombre les contenus du livre, définit la louange et la gratitude, puis présente les meilleurs des cœurs et la charge des conseillers.",
+      "notes": [
+        {
+          "cible": "Tu m’as demandé d’écrire pour toi une somme abrégée des matières obligées de la religion",
+          "note": "La demande du shaykh Muḥriz (محرز) constitue le motif de la rédaction : après la louange de Dieu et la prière sur notre maître Muḥammad (مُحَمَّدٌ), paix et bénédiction sur lui, l’auteur promet une somme abrégée des matières obligées de la religion, pauvre en mots et riche en sens : ce que prononcent les langues, croient les cœurs et accomplissent les membres, pour que le bien s’enracine dans les cœurs des enfants des croyants."
+        },
+        {
+          "cible": "Toute affaire de conséquence où l’on ne commence pas par : “ Louange à Dieu ”, est amputée (ajdham) »",
+          "note": "Témoin scripturaire du chapitre : le hadith d’Abū (أَبُو) Hurayra, rapporté du Prophète, paix et bénédiction sur lui, référencé dans les Sunan d’Abū Dāwūd (دَاوُدُ), Livre des bons usages, référence conforme, n° 4840 : l’affaire de conséquence sans louange est amputée, c’est-à-dire coupée, pauvre en bénédiction ; d’où l’obligation d’ouvrir les œuvres pies par la basmala et la parole de louange, en conquête de bénédiction."
+        },
+        {
+          "cible": "les meilleurs des cœurs, les plus aptes à retenir et les plus proches du bien",
+          "note": "Règle du texte fondateur : le cœur que le mal n’a pas devancé reçoit bien ce qui lui parvient de bien, mais si la croyance du mal l’a devancé, grande est la ruse à l’extirper ; les conseillers et les guides ont ensuite une charge triple : conduire le bien aux cœurs des enfants des croyants pour qu’il s’y enracine, les éveiller du sommeil de l’ignorance aux repères de la religion, et les avertir des limites de la Loi."
+        },
+        {
+          "cible": "la religion (dīn دِين) vient de dāna (دان) yadīnu (دان يدين), “ il obéit ”",
+          "note": "Dimension pédagogique : dans la rubrique d’exploitation (istithmār الاستِثْمَار), la leçon dérive la religion (dīn دِين) de dāna (دان), « il obéit », et dégage la Loi (sharīʿa الشريعة) comme ce par quoi on adore Dieu ; l’élève définit les deux notions, expose leur différence avec des preuves du Livre et de la Sunna, puis dégage le plus important des actes des membres, avant de préparer la leçon suivante sur le credo et la science du kalām (الكلام)."
+        }
+      ],
+      "points": [
+        "Le motif de la rédaction fut la demande du shaykh Muḥriz (محرز) : écrire une somme abrégée des matières obligées de la religion.",
+        "La Risāla (الرسالة) couvre les matières obligées des langues, des cœurs et des membres, sunna attestées, surérogatoires, convenances et principes du droit.",
+        "Le cœur que le mal n’a pas devancé est le plus apte au bien ; les conseillers l’y conduisent pour qu’il s’y enracine."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "tawḥīd",
+          "fr": "le monothéisme : matière de la leçon, unifier Dieu dans la croyance et l’adoration",
+          "ar": "تَوْحِيد"
+        },
+        {
+          "translit": "Risāla",
+          "fr": "l’épître d’Ibn Abī Zayd, somme abrégée des matières obligées de la religion",
+          "ar": "الرسالة"
+        },
+        {
+          "translit": "Muḥriz",
+          "fr": "le shaykh Muḥriz, disciple d’Ibn Abī Zayd dont la demande est le motif de la rédaction",
+          "ar": "محرز"
+        },
+        {
+          "translit": "ḥamd",
+          "fr": "la louange : description par le beau, acte du cœur, de la langue ou des membres",
+          "ar": "الحمد"
+        },
+        {
+          "translit": "dīn",
+          "fr": "la religion, de dāna « il obéit » : le commerce avec Dieu, ce par quoi on L’adore",
+          "ar": "دِين"
+        },
+        {
+          "translit": "sharīʿa",
+          "fr": "la Loi de Dieu : ce par quoi on L’adore, offices de la religion en paroles et en actes",
+          "ar": "الشريعة"
+        },
+        {
+          "translit": "wadāʾiʿ",
+          "fr": "les dépôts : ce que Dieu a confié de Ses lois, à garder et à préserver",
+          "ar": "الوداع"
+        },
+        {
+          "translit": "istithmār",
+          "fr": "l’exploitation : rubrique finale qui tire profit de la leçon par la définition et la preuve",
+          "ar": "الاستِثْمَار"
+        }
+      ],
+      "auteur": "IA-1, tour R892 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "16712": {
+      "resume": "Troisième leçon : elle définit la science du Tawḥīd (التوحيد) au sens propre et en la Loi, la nomme science des principes de la religion et science du kalām (الكلام), en montre le rang éminent et l’effet sur la droiture de l’individu et la réforme de la société, puis définit le credo comme chose nouée au cœur.",
+      "notes": [
+        {
+          "cible": "C’est une science qui traite des questions de la croyance, comme la survenance du monde",
+          "note": "Définition : au sens propre, la science que la chose est une ; en la Loi, la science par laquelle on est capable d’établir les doctrines religieuses acquises de leurs preuves certaines, définition adaptée des Mawāqif (مواقف) de al-Ījī (يجيء) (1/31) ; elle traite l’existence de Dieu, ce qui Lui est dû, impossible et possible parmi les attributs, ce qui est dû aux envoyés, et les réalités rapportées (samʿiyyāt السمعيات) jusqu’aux états du retour."
+        },
+        {
+          "cible": "le credo est l’appui ferme et le fondement solide sur lequel se dresse l’édifice de l’islam",
+          "note": "Importance : la science du Tawḥīd (التوحيد) a un rang éminent, car sa fin est la connaissance de l’existence du Créateur et de Ses attributs de perfection ; le Coran prit un soin extrême à réformer le credo et le purifier des doutes : la leçon cite la parole « Ne prenez pas deux dieux, [il n’en est qu’]Un. Certes, Il est un dieu unique : craignez-Moi donc. » (al-Naḥl النَّحْلُ, 51)."
+        },
+        {
+          "cible": "les matières que le redevable doit tenir pour vraies d’une adhésion ferme",
+          "note": "Notion de credo : ʿaqīda (عقيدة) est un schème faʿīla (فعيل) au sens de mafʿūla (مفعول), « chose nouée », de pluriel ʿaqāʾid (عقائد) : des matières tenues pour vraies d’adhésion ferme, chez qui elles deviennent certitude (yaqīn اليقين) que n’ébranle aucun doute, comme si le croyant en avait noué le nœud à son cœur ; la leçon relève aussi les noms milla, Loi, sharīʿa (الشريعة) et voie droite (ṣirāṭ الصراط mustaqīm الصراط المستقيم)."
+        },
+        {
+          "cible": "un credo aux repères clairs, aux preuves lumineuses, aux constructions saines",
+          "note": "Témoignage de l’exploitation : le cadi ʿAbd (عبد) al-Wahhāb (الْوَهَّاب) loue le credo de l’imam Ibn Abī (أَبِي) Zayd al-Qayrawānī (الْقَيْرَوَانِيّ), surnommé le petit Mālik (مَالِك) ; il en fit l’ouverture de la Risāla (الرسالة), dressée sur la proposition de son disciple le shaykh Muḥriz (محرز) b. Khalaf al-Bukrī (البكري) ; la leçon renvoie au commentaire du credo, p. 7, citation intégrale et conforme, et l’élève en mentionne quelques traits distinctifs."
+        }
+      ],
+      "points": [
+        "La science du Tawḥīd (التوحيد) se nomme aussi science des principes de la religion (uṣūl أصول al-dīn أصول الدين) et science du kalām (الكلام).",
+        "Le credo est l’appui ferme de l’édifice de l’islam : sa santé conditionne la droiture de l’individu et la réforme de la société.",
+        "ʿAqīda (عقيدة) est un schème faʿīla (فعيل) au sens de mafʿūla (مفعول) : une croyance nouée au cœur, certitude que nul doute n’ébranle."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "Tawḥīd",
+          "fr": "le monothéisme : science des principes de la religion, des plus nobles sciences",
+          "ar": "التوحيد"
+        },
+        {
+          "translit": "kalām",
+          "fr": "la science dialectique : autre nom de la science du Tawḥīd chez les théologiens",
+          "ar": "الكلام"
+        },
+        {
+          "translit": "ʿaqīda",
+          "fr": "le credo : croyance nouée au cœur, ferme, que nul doute n’ébranle",
+          "ar": "عقيدة"
+        },
+        {
+          "translit": "ʿaqāʾid",
+          "fr": "pluriel de ʿaqīda : les credos religieux rapportés au Livre et à la Sunna",
+          "ar": "عقائد"
+        },
+        {
+          "translit": "yaqīn",
+          "fr": "la certitude : adhésion si ferme qu’elle apaise le cœur et où l’âme se repose",
+          "ar": "اليقين"
+        },
+        {
+          "translit": "samʿiyyāt",
+          "fr": "les réalités rapportées par ouïe : foi aux anges, aux livres, aux états du retour",
+          "ar": "السمعيات"
+        },
+        {
+          "translit": "uṣūl",
+          "fr": "les principes, matières-mères : comme dans « principes de la religion » et « principes du droit »",
+          "ar": "أصول"
+        },
+        {
+          "translit": "iʿdād",
+          "fr": "la préparation préalable : rubrique finale qui prépare la leçon suivante",
+          "ar": "الإعداد"
+        }
+      ],
+      "auteur": "IA-1, tour R892 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "16715": {
+      "resume": "Cinquième leçon : selon la plupart des ashʿarites (شَعرْتَ), les décrivants n’atteignent point la réalité de Son attribut et les méditants n’embrassent point Son affaire ; puis elle dégage des manifestations de la grandeur divine à partir du verset du Kursī (الكرسي) et du hadith rapporté par Abū (أَبُو) Dharr, et explique al-ʿAlī (علي), le Très-Haut, et al-ʿAẓīm (العظيم), l’Immense.",
+      "notes": [
+        {
+          "cible": "Connaître le sens de la transcendance (tanazzuh) et de la sanctification (taqdīs) envers Dieu Très-Haut.",
+          "note": "Objectifs : connaître le sens de la transcendance et de la sanctification envers Dieu, saisir que l’embrassement (iḥāṭa أحاط) de Son affaire est impossible, réaliser la grandeur du Créateur par la méditation de Ses créatures ; la leçon suit la plupart des ashʿarites (شَعرْتَ) : la première obligation du redevable est la connaissance de Dieu, visée par Ses attributs qu’indiquent Ses signes en les âmes et aux horizons (Fuṣṣilat فُصِّلَت, 53), non la réalité de Son essence."
+        },
+        {
+          "cible": "tirent considération de Ses signes, et ne méditent pas la quiddité (māhiyya الماهية) de Son essence",
+          "note": "Règle du texte fondateur : les méditants et les contemplateurs n’embrassent point Son affaire et Sa dispensation ; chaque jour, Il est en une affaire : donner la vie et la mort, honorer et humilier, appauvrir et enrichir (al-Raḥmān الرَّحْمَن, 29) ; ils tirent considération (yaʿtabiru يعتبر) des signes sans méditer la quiddité (māhiyya الماهية) de Son essence : s’ils Le connaissent, c’est du côté de l’établissement et de la transcendance, non de l’embrassement et de la détermination."
+        },
+        {
+          "cible": "embrasse les cieux et la terre, et leur garde ne L’accable point",
+          "note": "Manifestation de grandeur : la leçon cite le verset du Kursī (الكرسي) (al-Baqara, 255, extraits) ; le Kursī est une créature immense : les cieux et la terre, auprès de lui, sont comme un anneau jeté dans un désert, et le Kursī, auprès du Trône, est comme un anneau jeté dans un désert ; d’où le hadith rapporté par Abū (أَبُو) Dharr dans le Ṣaḥīḥ (صحيح) d’Ibn Ḥibbān (حبان), ordonné par Ibn Balbān (بلبان) (3/69), citation intégrale et conforme."
+        },
+        {
+          "cible": "les intelligences ont une limite et une fin (في), et n’embrassent point ce qui est sans fin",
+          "note": "Argument de l’impossibilité : la connaissance des attributs et la saisie de leurs réalités n’ont pour nous nulle voie, car les intelligences sont impuissantes et n’embrassent point ce qui est sans fin ; kunh peut viser la réalité (ḥaqīqa حقيقة) ou la limite (ghāya الغاية) ; la leçon l’appuie de la parole « Gloire à ton Seigneur, le Seigneur de la puissance, au-dessus de ce qu’ils décrivent ! » (al-Ṣāffāt الصافات, 180), puis de Ṭā-Hā (طه) 110, à plus forte raison pour l’essence."
+        }
+      ],
+      "points": [
+        "Les décrivants n’atteignent pas la réalité de Son attribut : les intelligences ont une limite et n’embrassent point ce qui est sans fin.",
+        "Le méditant tire considération des signes des âmes et des horizons, connaissant du côté de l’établissement et de la transcendance, non de l’embrassement.",
+        "Le Kursī (الكرسي) embrasse les cieux et la terre ; auprès du Trône, il est comme un anneau jeté dans un désert."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "iḥāṭa",
+          "fr": "l’embrassement : le fait de cerner une affaire tout entière, impossible ici pour la créature",
+          "ar": "أحاط"
+        },
+        {
+          "translit": "māhiyya",
+          "fr": "la quiddité : la réponse à la question « qu’est-ce ? », que nul ne saisit de l’essence divine",
+          "ar": "الماهية"
+        },
+        {
+          "translit": "ḥaqīqa",
+          "fr": "la réalité d’une chose : premier sens possible de kunh, non atteint des décrivants",
+          "ar": "حقيقة"
+        },
+        {
+          "translit": "ghāya",
+          "fr": "la limite, le terme : second sens possible de kunh, nulle limite atteignable des attributs",
+          "ar": "الغاية"
+        },
+        {
+          "translit": "Kursī",
+          "fr": "le Kursī : créature immense embrassant les cieux et la terre, plus petit que le Trône",
+          "ar": "الكرسي"
+        },
+        {
+          "translit": "yaʿtabiru",
+          "fr": "il tire considération : le méditant tire leçon des signes de Dieu sans méditer Son essence",
+          "ar": "يعتبر"
+        },
+        {
+          "translit": "ashʿarites",
+          "fr": "les théologiens de l’école ashʿarite dont la leçon rapporte la position majoritaire",
+          "ar": "شَعرْتَ"
+        },
+        {
+          "translit": "iʿtibār",
+          "fr": "la considération : examen des ouvrages de Dieu d’où l’on infère le Créateur",
+          "ar": "اعتبار"
+        }
+      ],
+      "auteur": "IA-1, tour R892 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "16716": {
+      "resume": "Sixième leçon : elle présente des plus beaux noms de Dieu indiquant Ses attributs, le Savant, le Bien-Informé, le Disposant, le Puissant, l’Audiant, le Voyant, le Très-Haut, le Grand, avec la règle des noms d’attestation (tawqīfiyya توقيفي), puis explique l’établissement sur le Trône et la présence (maʿiyya مَعِي) par la science, avant les fruits de vigilance et d’invocation.",
+      "notes": [
+        {
+          "cible": "Connaître quelques-uns des plus beaux noms de Dieu et leurs implications.",
+          "note": "Objectifs : connaître quelques-uns des plus beaux noms de Dieu et leurs implications, les distinguer, puis s’en parer dans sa vie ; le consensus se forma sur l’obligation de connaître Dieu, l’Elevé, par Ses noms et Ses attributs rapportés dans le Coran et la Sunna ; les intelligences ne saisissent point Son essence, mais Il ordonna, Puissant et Élevé, de méditer Ses créatures pour en inférer Son existence."
+        },
+        {
+          "cible": "car les noms de Dieu Très-Haut sont d’attestation (tawqīfiyya توقيفي), on ne Le nomme, Puissant et Élevé, que de ce dont Il Se nomma Lui-même",
+          "note": "Règle des noms : al-ʿĀlim (عالم), dérivé de la science (ʿilm علم), attribut par lequel se dévoilent toutes les choses sues, nécessaires, possibles et impossibles ; de Ses noms aussi al-ʿAllām (علام) et al-ʿAlīm (عليم) ; Il ne se nomme ni connaissant (ʿārif عَارِفٍ), ni pénétrant (fatīn الفئتين), ni intelligent (ʿāqil عاقل), ni sage-de (dārī الداري) : les noms de Dieu sont d’attestation, du Coran, de la parole du prophète, sur lui la prière et le salut, ou du consensus."
+        },
+        {
+          "cible": "attribut éternel établi en Son essence, l’Elevé, par lequel adviennent l’institué et l’anéanti du possible",
+          "note": "Puissance, ouïe et vue : al-Qadīr (القدير) est un attribut éternel, établi en Son essence, qui ne se rapporte qu’aux possibles, universellement, selon la volonté ; schème d’intensité eu égard à la multitude des objets de Sa puissance, appuyé des versets al-Baqara 106 et al-Kahf 45 ; al-Samīʿ (السَّمِيع) et al-Baṣīr (السميع البصير) : l’oïe et la vue par lesquels se dévoile l’existant, sans ressemblance aux essences et aux attributs (al-Zukhruf, 80 ; al-Shūrā الشورى, 11, extrait)."
+        },
+        {
+          "cible": "Sa surélévation revient donc au sens de la royauté et de l’empire, non à une surélévation sensible",
+          "note": "Établissement et présence : Sa surélévation sur Son Trône est de possession, de royauté et d’empire, non sensible, obligée par l’impossibilité de la ressemblance aux survenus ; le Trône est une créature immense, et majīd (المجيد) est épithète du Trône (al-Naml, 26 ; al-Burūj الْبُرُوجُ, 15, extrait) ; la présence (maʿiyya مَعِي) par Sa science embrasse l’ensemble des êtres (al-Mujādala الْمُجَادَلَةُ, 7, extrait), sans cohabitation de l’essence en le lieu : Sa science est un attribut éternel qui ne quitte pas l’essence."
+        }
+      ],
+      "points": [
+        "Le Savant, le Bien-Informé, le Disposant, le Puissant, l’Audiant et le Voyant figurent parmi les plus beaux noms indiquant Ses attributs.",
+        "Les noms de Dieu sont d’attestation : on ne Le nomme que par le Coran, la parole du prophète ou le consensus.",
+        "Établi sur Son Trône par la royauté et l’empire, Dieu est en tout lieu par Sa science qui embrasse l’ensemble des êtres."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "al-ʿĀlim",
+          "fr": "le Savant : attribut par lequel se dévoile toute chose sue, nécessaire, possible, impossible",
+          "ar": "عالم"
+        },
+        {
+          "translit": "al-Khabīr",
+          "fr": "le Bien-Informé : le Savant des recoins cachés auxquels nul autre que Lui n’atteint",
+          "ar": "الخبير"
+        },
+        {
+          "translit": "al-Qadīr",
+          "fr": "le Puissant : attribut éternel se rapportant universellement à l’ensemble des possibles",
+          "ar": "القدير"
+        },
+        {
+          "translit": "al-Samīʿ",
+          "fr": "l’Audiant : Son ouïe se rapporte à tout existant, sur un mode que Lui seul connaît",
+          "ar": "السَّمِيع"
+        },
+        {
+          "translit": "al-Baṣīr",
+          "fr": "le Voyant : attribut qui se rapporte à tout existant sur le mode de la pleine clarté",
+          "ar": "السميع البصير"
+        },
+        {
+          "translit": "tawqīfiyya",
+          "fr": "d’attestation : les noms de Dieu ne se prennent que du Coran, du prophète ou du consensus",
+          "ar": "توقيفي"
+        },
+        {
+          "translit": "tadbīr",
+          "fr": "la disposition : envers Dieu, arrêt définitif de l’affaire, exécution et décret selon Sa volonté",
+          "ar": "تدبير"
+        },
+        {
+          "translit": "maʿiyya",
+          "fr": "la présence : ici par la science qui embrasse toute chose, non par l’essence dans le lieu",
+          "ar": "مَعِي"
+        }
+      ],
+      "auteur": "IA-1, tour R892 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "16718": {
+      "resume": "La septième leçon du tawḥīd (تَوْحِيد), tirée de la Risāla (الرسالة) d’Ibn Abī (أَبِي) Zayd, établit que la science divine embrasse toute chose : science du secret de l’âme, proximité dépassant la veine du cou, feuille qui tombe, établissement sur le Trône, noms les plus beaux. L’établissement est classé parmi l’équivoque : proximité de science, non de distance.",
+      "notes": [
+        {
+          "cible": "c’est elle qu’on vise ici : c’est proximité de science, non proximité de distance",
+          "note": "La leçon précise que la proximité visée est une extension de la science, de la volonté et de la puissance en tous les états : proximité de science, non de distance. Elle s’appuie sur le verset d’al-Wāqiʿa (الواقع) (85), rendu tel que la leçon le donne, où Dieu est plus proche du serviteur que ceux qui l’entourent. Le schéma vise à écarter toute comparaison corporelle."
+        },
+        {
+          "cible": "Et parmi Ses signes : qu’Il vous créa de terre, puis, voilà que vous êtes hommes qui vous répandez. » (al-Rūm الروم, 20)",
+          "note": "Pour la création de l’homme, la leçon invoque al-Rūm (الروم) (20) et al-Taghābun (التَّغَابُنُ) (3) ; pour la science du secret de l’âme, Qāf (قَاف) (16) ; pour l’embrassement de toute chose, al-Anʿām (الأنعام) (59) avec les clefs de l’invisible, et Ghāfir (غَافِرٌ) (19) sur la trahison des yeux. Les références sont rendues telles que la leçon les donne, après restauration des emplacements vides."
+        },
+        {
+          "cible": "L’établissement, envers Lui, l’Elevé, est du ressort de l’équivoque (mutashābih المتشابه), comme la Face, l’Œil et la Main.",
+          "note": "L’établissement (istiwāʾ الاستواء) reçoit, en la langue, les sens d’empire et de conquête, d’achèvement de la jeunesse, de station debout et d’installation, appuyés par Ṭā-Hā (طه) (5) et al-Aʿrāf (الأعراف) (54). Sur l’équivoque, la leçon expose deux écoles : remise du sens à Dieu après la certitude de la transcendance, ou interprétation valide par le contexte et l’usage ; Abū (أَبُو) l-Ḥasan (الحسن) y lit une hauteur de rang et de dignité, non de lieu."
+        },
+        {
+          "cible": "Sa proximité, en effet, ne ressemble pas à la proximité des corps, comme Son essence ne ressemble pas à l’essence des corps.",
+          "note": "L’exploitation cite le shaykh Aḥmad (أَحْمَد) Zarrūq (زروق) rapportant al-Ghazālī (الغزالي) : Dieu embrasse toute chose en science, est au-dessus de toute chose, et Sa proximité ne ressemble pas à celle des corps. Les fruits attendus sont la vigilance et le remise-à-Dieu (tawakkul), qui greffe la soumission au Créateur et réalise la servitude envers Dieu Très-Haut."
+        }
+      ],
+      "points": [
+        "Les objectifs demandent de connaître les manifestations de l’embrassement de Sa science et d’éprouver Sa proximité en mon comportement.",
+        "La leçon classe l’établissement sur le Trône parmi l’équivoque : remise du sens à Dieu, ou interprétation selon les indices et l’usage.",
+        "L’exploitation convoque Zarrūq (زروق) citant al-Ghazālī (الغزالي) : Dieu embrasse toute chose en science et demeure au-dessus de toute chose, sans ressembler aux corps."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "tawḥīd",
+          "fr": "le monothéisme, matière du livre et objet de la leçon",
+          "ar": "تَوْحِيد"
+        },
+        {
+          "translit": "Risāla",
+          "fr": "l’épître d’où la leçon tire son texte de base",
+          "ar": "الرسالة"
+        },
+        {
+          "translit": "matn",
+          "fr": "le texte de base cité puis expliqué dans chaque leçon",
+          "ar": "مَتْن"
+        },
+        {
+          "translit": "tūswisu",
+          "fr": "le fait de chuchoter, la suggestion secrète de l’âme",
+          "ar": "توسوس"
+        },
+        {
+          "translit": "warīd",
+          "fr": "la veine du cou, image coranique de la proximité divine",
+          "ar": "الوريد"
+        },
+        {
+          "translit": "istiwāʾ",
+          "fr": "l’établissement divin sur le Trône, classé parmi l’équivoque",
+          "ar": "الاستواء"
+        },
+        {
+          "translit": "mutashābih",
+          "fr": "le verset équivoque, remis à Dieu ou interprété selon les règles",
+          "ar": "المتشابه"
+        },
+        {
+          "translit": "al-ḥusnā",
+          "fr": "les noms les plus beaux, d’attestation, non limités au nombre rapporté",
+          "ar": "الحسنى"
+        }
+      ],
+      "auteur": "IA-1, tour R892 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "16720": {
+      "resume": "La huitième leçon du tawḥīd (تَوْحِيد) affirme la pré-éternité des noms et attributs de Dieu : Dieu parla à Mūsā (مُوسَى) de Sa parole, attribut de Son essence, et Se manifesta au mont, qui s’aplatit sous Sa majesté. Le Coran, parole subsistant en Son essence, n’est ni créé ni attribut d’une créature : tel est le madhhab des gens de la Sunna.",
+      "notes": [
+        {
+          "cible": "Tel est le madhhab (مذهب) des gens de la Sunna (سُنَّة), parmi lesquels les Ashʿarites, que Dieu leur fasse miséricorde.",
+          "note": "Dieu Se nomma de Ses noms et Se décrivit de Ses attributs dans la pré-éternité, sans cesse : la pré-éternité signifie que Son essence, Ses noms et Ses attributs n’ont point de commencement, la permanence qu’ils n’ont point de fin. Ce sont des attributs de négation (ṣifāt صفات al-salb) qui nient l’avènement (ḥudūth حدوث) : les contingents (ḥawādith الحوادث) ne sauraient subsister en Lui."
+        },
+        {
+          "cible": "et Dieu parla à Mūsā (مُوسَى) en propre (taklīman تكليم). » (al-Nisāʾ النساء, 164)",
+          "note": "L’adresse est réalité (ḥaqīqa حقيقة) : le renforcement du verbe par le masdar écarte la métaphore. Dieu créa en Mūsā (مُوسَى) une intelligence et une ouïe par lesquelles il entendit une parole qui n’est ni son ni lettre, entendue de toute direction ; la vision ne Lui advint pas, selon la majorité. Distingué par le nom d’al-Kalīm (الكليم), il fut adressé sans l’intermédiaire du Livre ni de l’ange."
+        },
+        {
+          "cible": "La communauté fut unanime sur le fait que Dieu Très-Haut parla à Mūsā (مُوسَى) ; elle divergea sur la modalité",
+          "note": "Unanimité sur le fait de l’adresse, divergence sur la modalité, qui relève de l’équivoque (mutashābih المتشابه) : les prédécesseurs (salaf) dirent : « Nous croyons à la parole, et ne nous exposons pas à la modalité ». Les fruits généralisent l’éducation : foi aux réalités équivoques venues de Dieu, avec remise de leur sens et de leur modalité, ou interprétation selon les règles correctes chez les savants."
+        },
+        {
+          "cible": "chez les savants des fondements de la religion (uṣūl al-dīn أصول الدين), le sens subsistant en Son essence, l’Elevé, transcendant la lettre et le son",
+          "note": "Le Coran désigne, chez les spécialistes des fondements du droit (uṣūl أصول al-fiqh), l’énoncé (lafẓ لفظ) fait descendre sur le Prophète Muḥammad (مُحَمَّدٌ), paix et salut sur lui ; chez les savants des fondements de la religion, le sens subsistant en Son essence. S’il était créé, il périrait comme les substances (jawāhir الجواهر) et s’épuiserait comme les accidents (aʿrāḍ الأعراض) : il est donc interdit de proférer que le Coran est créé."
+        }
+      ],
+      "points": [
+        "Les objectifs demandent de connaître la pré-éternité des attributs et des noms, et de la distinguer des attributs advenus de la créature.",
+        "La formule lam yazal établit, par la négation de la négation, la permanence et la continuité des attributs divins.",
+        "L’exploitation tire des versets d’al-Ḥashr (الحشر) les noms les plus beaux, après la parabole du mont qui s’humilie et se fend par crainte de Dieu."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "ḥudūth",
+          "fr": "l’avènement, nié de Dieu et de Ses attributs",
+          "ar": "حدوث"
+        },
+        {
+          "translit": "ḥawādith",
+          "fr": "les contingents, ce qui advient et ne saurait subsister en Lui",
+          "ar": "الحوادث"
+        },
+        {
+          "translit": "taklīman",
+          "fr": "en propre : l’adresse divine réelle et directe à Moïse",
+          "ar": "تكليم"
+        },
+        {
+          "translit": "al-Kalīm",
+          "fr": "l’Interlocuteur, nom distinguant Moïse pour cette adresse sans intermédiaire",
+          "ar": "الكليم"
+        },
+        {
+          "translit": "ḥaqīqa",
+          "fr": "la réalité, par opposition à la métaphore, pour l’adresse divine",
+          "ar": "حقيقة"
+        },
+        {
+          "translit": "mutashābihāt",
+          "fr": "les réalités équivoques, objets de la foi et de la remise",
+          "ar": "المتشابهات"
+        },
+        {
+          "translit": "wa-tajallā",
+          "fr": "Il Se manifesta : apparition de Sa lumière, sans modalité ni comparaison",
+          "ar": "وَتَجَلَّى"
+        },
+        {
+          "translit": "aʿrāḍ",
+          "fr": "les accidents, avec les substances, périssables par nature",
+          "ar": "الأعراض"
+        }
+      ],
+      "auteur": "IA-1, tour R892 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "16721": {
+      "resume": "La neuvième leçon du tawḥīd (تَوْحِيد) enseigne la foi au décret (qaḍāʾ قَضَاء) et à la prédestination (qadar), en leur bien et leur mal. Le décret est attribut d’essence ; la prédestination, des attributs d’action. Les mesures des choses sont en la main de Dieu, leur surgissement procède de Son décret, et l’agrément des deux est obligatoire.",
+      "notes": [
+        {
+          "cible": "la volonté des choses par Dieu en la pré-éternité, telles qu’elles sont et tant qu’elles sont",
+          "note": "Le décret (qaḍāʾ قَضَاء) reçoit en la langue les sens d’achèvement, de jugement, de création et de mesurage ; en le terme, volonté des choses par Dieu en la pré-éternité, il est un attribut d’essence. La prédestination (qadar) est la production (ījād إيجاد) des choses selon une mesure déterminée, conforme à ce dont Sa science a précédé : elle remonte aux attributs d’action."
+        },
+        {
+          "cible": "et que tu crois à la prédestination, son bien et son mal »",
+          "note": "Selon le hadith de Jibrīl (جبريل) rapporté dans le Ṣaḥīḥ (صحيح) de Muslim (Livre de la Foi, chapitre de la question de Jibrīl), croire au décret et à la prédestination est obligatoire, et l’agrément des deux aussi, de tout responsable : délaisser la contestation et l’objection, et croire à l’établissement de la sagesse et de la justice, ce lien exécutoire (al-taʿalluq التعلق al-tanjīzī التعلق التنجيزي) de Sa volonté et de Sa puissance au possible."
+        },
+        {
+          "cible": "Le décret et la prédestination sont deux réalités solidaires, dont l’une ne se sépare point de l’autre",
+          "note": "Ibn Manẓūr (مَنْظُور) décrit le décret et la prédestination comme deux réalités solidaires : la prédestination au rang de fondation, le décret au rang d’édifice ; quiconque entreprend de les séparer entreprend de démolir l’édifice. La foi à la prédestination s’accomplit par le bien et le mal, le doux et l’amer : profit, dommage, délectation, peine."
+        },
+        {
+          "cible": "l’obéissance [advient] par Son décret, Sa prédestination, Son amour, Son agrément et Son commandement",
+          "note": "Tous les contingents adviennent par la volonté (machīʾa المشي), le décret et la prédestination de Dieu, qu’ils soient bien ou mal : l’obéissance avec Son amour et Son agrément, la désobéissance sans contrainte, nul ne Lui désobéit par force. Le châtiment s’ensuit de la désobéissance, la remise étant possible, car le désobéissant contredit le commandement lors même qu’il s’accorde à Sa volonté."
+        }
+      ],
+      "points": [
+        "Les objectifs demandent de connaître le sens du décret et de la prédestination, de les distinguer et d’en faire vivre l’effet.",
+        "La foi à la prédestination, son bien et son mal, est un pilier des six piliers : sans elle, la foi n’est point valide.",
+        "L’exploitation interroge le hadith de Jābir (جَابِر) chez at-Tirmidhī (الترمذي) : la prédestination est-elle constitutive ou complémentaire de la foi ?"
+      ],
+      "vocabulaire": [
+        {
+          "translit": "qaḍāʾ",
+          "fr": "le décret : volonté des choses par Dieu en la pré-éternité",
+          "ar": "قَضَاء"
+        },
+        {
+          "translit": "qadar",
+          "fr": "la prédestination : production des choses selon une mesure déterminée",
+          "ar": "قَدَر"
+        },
+        {
+          "translit": "ījād",
+          "fr": "la production des choses, rattachée aux attributs d’action",
+          "ar": "إيجاد"
+        },
+        {
+          "translit": "maṣdar",
+          "fr": "le surgissement : lieu du procéder et de la survenue",
+          "ar": "مصدر"
+        },
+        {
+          "translit": "machīʾa",
+          "fr": "la volonté divine, d’où adviennent tous les contingents",
+          "ar": "المشي"
+        },
+        {
+          "translit": "al-taʿalluq",
+          "fr": "le lien : rattachement de la volonté et de la puissance au possible",
+          "ar": "التعلق"
+        },
+        {
+          "translit": "al-tanjīzī",
+          "fr": "exécutoire : qualifie ce lien qui rend le décret effectif",
+          "ar": "التعلق التنجيزي"
+        },
+        {
+          "translit": "Jibrīl",
+          "fr": "l’ange de la question fameuse sur les piliers de la foi",
+          "ar": "جبريل"
+        }
+      ],
+      "auteur": "IA-1, tour R892 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "16722": {
+      "resume": "La dixième leçon du tawḥīd (تَوْحِيد) présente la guidance et l’égarement : nulle parole ni acte des serviteurs que le décret n’ait établi et que la science divine n’ait précédés. Dieu égare qui Il veut et l’abandonne par Sa justice ; Il guide qui Il veut et le fait réussir par Sa faveur, faveur ou justice, selon la présentation de l’école.",
+      "notes": [
+        {
+          "cible": "le décret est la volonté de Dieu, attachée de toute éternité à tout ce qui sera",
+          "note": "Toute parole et tout acte des serviteurs furent décrétés et précédés par la science : Dieu sait les choses en leur généralité et leur détail, et le décret est Sa volonté attachée de toute éternité à tout ce qui sera. La leçon renvoie à sa formule précédente, « Il a su toute chose avant son être », et présente la science comme attribut pré-éternel subsistant en l’essence du Nécessaire étant."
+        },
+        {
+          "cible": "Il sait ce qui entre en la terre et ce qui en sort, ce qui descend du ciel et ce qui y monte",
+          "note": "Le témoin principal est l’extrait d’al-Ḥadīd (الحديد) (4) ; la leçon enchaîne al-Taghābun (التَّغَابُنُ) (4), al-Shūrā (الشورى) (12) et al-Ṭalāq (الطلاق) (12), série de versets où la science embrassante est visée. Elle appuie encore sur l’āya (أي) d’al-Mulk (14) : le secret est une créature, et le Subtil, le Bien-Informé, est le Sachant des réalités subtiles des choses."
+        },
+        {
+          "cible": "Il égare qui Il veut, et l’abandonne par Sa justice ; et Il guide qui Il veut, et le fait réussir par Sa faveur.",
+          "note": "L’égarement procède de Sa justice, la guidance de Sa faveur : abandonner, c’est égarer et délaisser son secours ; guider, c’est diriger, faire réussir et faire connaître. La leçon juge qu’il n’y a point de divergence entre les musulmans et les prédécesseurs guidés : nul n’est guidé que par Sa guidance, nul n’est égaré que par Son égarement, versets d’al-Anʿām (الأنعام) (39), Ibrāhīm (إِبْرَاهِيمُ) (27), al-Fāṭir (فَاطِرٌ) (8), al-Kahf (17) et al-Zumar (37) à l’appui."
+        },
+        {
+          "cible": "et que le bien qui procède de l’homme est faveur de Dieu et réussite dont il Lui doit la gratitude.",
+          "note": "Les fruits éduquent à la remise et à la soumission au décret, à la vigilance envers un Maître qui sait tous les états, et à la gratitude pour le bien qui procède de l’homme. La leçon scelle l’enseignement par la prière d’Ibn ʿAṭāʾ (عطاء) Allāh (اللَّه) : les beautés procèdent de la faveur divine, les laideurs de Sa justice, et à Dieu l’argument contre le serviteur, citation rendue telle quelle d’après son recueil de sagesses."
+        }
+      ],
+      "points": [
+        "Les objectifs demandent de saisir que tout procède de la science de Dieu, et de distinguer Son décret de Sa volonté.",
+        "Le sharḥ (شَرْح) définit guider comme diriger, faire réussir et faire connaître, et abandonner comme égarer en délaissant son secours.",
+        "L’évaluation demande des preuves que la science de Dieu embrasse le détail, et d’autres que guidance et égarement sont en Sa main."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "hidāya",
+          "fr": "la guidance : diriger, faire réussir, faire connaître",
+          "ar": "الهداية"
+        },
+        {
+          "translit": "ḍalāl",
+          "fr": "l’égarement, opéré par Dieu selon Sa justice",
+          "ar": "الضلال"
+        },
+        {
+          "translit": "tawfīq",
+          "fr": "la réussite, faveur divine accordée à l’obéissance",
+          "ar": "تَوْفِيق"
+        },
+        {
+          "translit": "khidhlān",
+          "fr": "l’abandon : délaissement du secours, par Sa justice",
+          "ar": "الْخَذْلانُ"
+        },
+        {
+          "translit": "al-Laṭīf",
+          "fr": "le Subtil : Longanime, Sachant, Bienfaiteur, Bienfaisant",
+          "ar": "اللَّطِيف"
+        },
+        {
+          "translit": "āya",
+          "fr": "le verset coranique, témoin invoqué par la leçon",
+          "ar": "أي"
+        },
+        {
+          "translit": "al-Mulk",
+          "fr": "la sourate d’où vient le verset sur le Savoir du Créateur",
+          "ar": "ملك"
+        },
+        {
+          "translit": "machīʾa",
+          "fr": "la volonté divine, identifiée au décret attaché à tout ce qui sera",
+          "ar": "المشي"
+        }
+      ],
+      "auteur": "IA-1, tour R892 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "16723": {
+      "resume": "La leçon pose la croyance correcte touchant la volonté divine (machīʾa المشي), la félicité et l’infortune : chaque serviteur est facilité vers ce dont la science et la prédestination de Dieu ont précédé, rien n’advient en Son royaume sans Sa volonté, nul n’est dispensé à Son égard, et l’élève suit les causes de la félicité.",
+      "notes": [
+        {
+          "cible": "Connaître la croyance correcte au sujet de la volonté divine, de la félicité et de l’infortune.",
+          "note": "L’objectif annonce le cœur doctrinal de la leçon : la croyance correcte touchant la volonté divine et le couple de la félicité et de l’infortune. La leçon le déploie par le matn de l’auteur, son explication (sharḥ شَرْح), l’extraction des contenus et l’analyse, jusqu’à l’évaluation (taqwīm التَّقْوِيم) qui demande d’exposer la facilitation et le sens de la volonté avec appui de la transmission et de la raison."
+        },
+        {
+          "cible": "saʿīd (سعيد) (heureux) : la félicité, le profit qui s’attache en la dernière demeure ; et l’heureux est le musulman.",
+          "note": "Le lexique de la leçon fixe les termes : l’infortune est le dommage qui s’attache à l’homme en la dernière demeure, et l’heureux, le saʿīd (سعيد), est défini comme le musulman ; le riche, le ghanī (الغني), désigne l’autosuffisance et l’absence de besoin, glose qui prépare le texte fondateur sur la richesse de Dieu et l’indigence de toute créature envers Lui."
+        },
+        {
+          "cible": "« Chacun est facilité pour ce en vue de quoi il fut créé. »",
+          "note": "Le hadith d’ʿImrān (عمران) b. Ḥuṣayn (حصين), rapporté par le Ṣaḥīḥ (صحيح) d’al-Bukhārī (الْبُخَارِيّ) (7551, Livre du Tawḥīd التوحيد), appuie la facilitation : chaque homme est conduit à l’infortune ou à la félicité par l’accomplissement de ce qui y mène. Le sens de « de Sa science et de Sa prédestination » est la volonté de Dieu, la science et la prédestination visant ici les choses sues et les choses voulues."
+        },
+        {
+          "cible": "les obéissances [adviennent] par Sa volonté, Son amour, Son agrément et Son commandement ; et les désobéissances par Sa volonté",
+          "note": "La distinction est celle de l’école des imams de la Sunna rapportée du Qāḍī (القاضي) ʿAbd (عبد) al-Wahhāb (الْوَهَّاب) : Dieu veut tout ce qui advient en Son empire, mais les obéissances procèdent de Sa volonté, de Son amour, de Son agrément et de Son commandement, tandis que les désobéissances procèdent de Sa volonté sans amour ni agrément ni commandement ; volonté et machīʾa (المشي) sont synonymes, de même que l’agrément et l’amour."
+        }
+      ],
+      "points": [
+        "Chaque serviteur est facilité vers la félicité ou l’infortune dont la science et la prédestination de Dieu ont précédé en la pré-éternité.",
+        "N’advient point en le royaume de Dieu ce qu’Il ne veut pas ; Il est le Créateur des essences, des attributs et des actes.",
+        "Les œuvres se jugent à leurs scellés : l’élève suit les causes de la félicité, sans s’enorgueillir de son œuvre."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "machīʾa",
+          "fr": "la volonté divine, qui embrasse tout ce qui advient en l’empire de Dieu",
+          "ar": "المشي"
+        },
+        {
+          "translit": "qaḍāʾ",
+          "fr": "le décret divin dont la science a précédé pour chaque serviteur",
+          "ar": "قَضَاء"
+        },
+        {
+          "translit": "saʿīd",
+          "fr": "l’heureux, celui dont la félicité s’attache en la dernière demeure",
+          "ar": "سعيد"
+        },
+        {
+          "translit": "ghanī",
+          "fr": "le riche, l’autosuffisant, glosé du texte pour préparer la richesse de Dieu",
+          "ar": "الغني"
+        },
+        {
+          "translit": "matn",
+          "fr": "le texte de l’auteur que la leçon explique et fait extraire",
+          "ar": "مَتْن"
+        },
+        {
+          "translit": "sharḥ",
+          "fr": "l’explication qui fixe les termes du texte, infortune, félicité, richesse",
+          "ar": "شَرْح"
+        },
+        {
+          "translit": "Jawharat",
+          "fr": "le poème de doctrine cité en exploitation, avec sa doctrine de l’acquisition",
+          "ar": "جوهرة"
+        },
+        {
+          "translit": "Al-Laqqānī",
+          "fr": "l’auteur de la Jawhara et de son commentaire, cité en fin de leçon",
+          "ar": "اللقاني"
+        }
+      ],
+      "auteur": "IA-1, tour R892 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "16732": {
+      "resume": "La leçon déplie la seigneurie (rubūbiyya الربوبية) de Dieu sur les mondes : Seigneur des serviteurs et de leurs œuvres, déterminant leurs mouvements et leurs termes, envoyant les messagers pour l’établissement de l’argument ; elle distingue le messager du prophète et expose la finalité de l’envoi, annonce, avertissement et enseignement, avec l’acquisition qui rattache l’acte au serviteur.",
+      "notes": [
+        {
+          "cible": "Connaître le sens de la seigneurie (rubūbiyya الربوبية) et ce qu’elle exige.",
+          "note": "Le premier objectif pose la seigneurie, la rubūbiyya (الربوبية), dont la leçon déploie les manifestations : seigneurie sur les serviteurs et leurs œuvres, détermination de leurs mouvements et de leurs termes, envoi des messagers. Un second objectif saisit le sens du possible au sujet de Dieu, car l’envoi des prophètes est du possible dont il est obligatoire de croire la survenue."
+        },
+        {
+          "cible": "rabb (Seigneur) : le Créateur, le Possesseur, le Maître, Celui qui subsiste [par soi], Celui qui répare.",
+          "note": "La glose fixe les termes du matn : le Seigneur est le Créateur, le Possesseur, le Maître, Celui qui subsiste par soi et qui répare ; les termes, les ājāl (الآجال), sont le pluriel de ajal, la durée et le temps ; et l’argument, la ḥujja (حَجٌّ), est la preuve démonstrative établie sur les serviteurs après l’exposé de leurs droits."
+        },
+        {
+          "cible": "Les œuvres des serviteurs sont création et innovation de Dieu Très-Haut, et acquisition (kasb) et contiguïté de la part du serviteur",
+          "note": "L’acquisition, le kasb, est la contiguïté du maqdūr (مقدور), le décrété, à la puissance advenue : le serviteur n’est ni producteur de ses actes ni leur créateur, Dieu seul étant l’Agent qui choisit. Il attribue pourtant l’œuvre à Son serviteur et le récompense par générosité et faveur de Sa part, comme l’atteste le verset d’al-Naḥl (النَّحْلُ), 32."
+        },
+        {
+          "cible": "le messager est un homme à qui une Loi fut révélée, et à qui il fut ordonné de la transmettre",
+          "note": "La leçon distingue le messager, le rasūl (رَسُول), à qui une Loi fut révélée avec l’ordre de la transmettre, du prophète qui renouvelle la Loi d’un autre, comme Yūshaʿ (يوشع) b. Nūn (نُون) ; l’envoi des prophètes et des messagers est du possible, le premier étant Adam et le dernier Muḥammad (مُحَمَّدٌ), paix et bénédiction sur lui, et sa finalité est l’établissement de l’argument, l’excuse coupée après l’exposé."
+        }
+      ],
+      "points": [
+        "La seigneurie embrasse les serviteurs, leurs œuvres, leurs mouvements et leurs termes : le Créateur, l’Éducateur et le Roi juge l’ensemble des créatures.",
+        "Les œuvres sont création de Dieu et acquisition du serviteur : ni producteur ni créateur de ses actes, il en est récompensé par faveur.",
+        "L’envoi des messagers, du possible, établit l’argument : réussit quiconque accepte l’appel, et périt quiconque ne l’accepte point."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "rubūbiyya",
+          "fr": "la seigneurie de Dieu sur les serviteurs et ce qu’elle exige de croyance",
+          "ar": "الربوبية"
+        },
+        {
+          "translit": "rabb",
+          "fr": "le Seigneur, créateur, possesseur et éducateur, Celui qui répare",
+          "ar": "رب"
+        },
+        {
+          "translit": "ājāl",
+          "fr": "les termes, pluriel désignant la durée et le temps de chaque créature",
+          "ar": "الآجال"
+        },
+        {
+          "translit": "ḥujja",
+          "fr": "l’argument, preuve démonstrative établie sur les serviteurs après l’exposé",
+          "ar": "حَجٌّ"
+        },
+        {
+          "translit": "rasūl",
+          "fr": "le messager à qui une Loi fut révélée avec l’ordre de la transmettre",
+          "ar": "رَسُول"
+        },
+        {
+          "translit": "maqdūr",
+          "fr": "le décrété, objet de l’acquisition à la puissance advenue",
+          "ar": "مقدور"
+        },
+        {
+          "translit": "Sharḥ",
+          "fr": "l’explication de la leçon, qui fixe les termes du texte",
+          "ar": "شَرْح"
+        },
+        {
+          "translit": "istithmār",
+          "fr": "l’exploitation finale, où deux versets de seigneurie et d’envoi sont médités",
+          "ar": "الاستِثْمَار"
+        }
+      ],
+      "auteur": "IA-1, tour R892 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "16734": {
+      "resume": "La leçon établit le scellement de la mission par notre maître Muḥammad (مُحَمَّدٌ), dernier des envoyés, annonciateur et avertisseur, lampe lumineuse, et la descente de Son Livre sage, miracle permanent, qui expose la religion droite et guide vers le chemin droit ; l’élève apprend les caractères du Prophète et la fonction des prédicateurs.",
+      "notes": [
+        {
+          "cible": "Connaître les attributs du Sceau des prophètes et des messagers.",
+          "note": "L’objectif place la leçon sous le signe du scellement : connaître les attributs du Sceau des prophètes, saisir la finalité de l’envoi de notre maître Muḥammad (مُحَمَّدٌ), paix et bénédiction sur lui, et faire siens ses caractères. La leçon y répond par le matn, l’explication (sharḥ شَرْح) et l’analyse, puis l’évaluation (taqwīm التَّقْوِيم) demande par quoi la mission fut décrite."
+        },
+        {
+          "cible": "le chemin droit (al-ṣirāṭ الصراط al-mustaqīm الصراط المستقيم) : la voie droite et le sentier égal.",
+          "note": "Les gloses éclairent le matn : l’avertissement, la nadhāra (النذارة), est la mise en garde et l’intimidation ; la prophétie procède de nabaʾ (النبأ), la nouvelle, ou de l’élévation ; la lampe, le sirājan (سِرَاجًا), est un flambeau ; exposer, sharaḥa (الشرح), signifie faire comprendre ; et le chemin droit est la voie droite et le sentier égal."
+        },
+        {
+          "cible": "soit le sceau des révélations célestes, l’attestent le Livre, la Sunna (سُنَّة) et le consensus.",
+          "note": "Le scellement, au sens de l’achèvement, est attesté par trois voies : le Livre, par le verset du Sceau des prophètes (al-Aḥzāb الْأَحْزَابُ, 40) ; la Sunna, par le hadith à ʿAlī (عَلِيّ) b. Abī (أَبِي) Ṭālib (طَالِب) : « Tu es de moi au rang de Hārūn (هارون) auprès de Mūsā (مُوسَى), sauf qu’il n’est point de prophète après moi » (Muslim 2404) ; et le consensus qui se noua sur cela."
+        },
+        {
+          "cible": "tandis que sa lumière, sur lui paix et bénédiction, ne s’interrompt jamais et ne décline point : elle est continue.",
+          "note": "La comparaison du Prophète, paix et bénédiction sur lui, à la lampe lumineuse exprime l’universalité de sa mission : sa faveur ne fut point limitée à un peuple plutôt qu’à un autre, et sa lumière ne s’interrompt jamais, au contraire du soleil et de la lune. Les versets d’al-Anʿām (الأنعام), 19, et d’al-Furqān (الْفُرْقَانُ), 1, l’attestent : avertir vous et quiconque il atteint, pour les mondes."
+        }
+      ],
+      "points": [
+        "Puis Il scella la mission, l’avertissement et la prophétie par Muḥammad (مُحَمَّدٌ), dernier des envoyés : nul ne se tient en sa place.",
+        "Annonciateur par la récompense et le Paradis, avertisseur par le châtiment et le Feu, il invite vers Dieu par Sa permission, lampe lumineuse.",
+        "Son Livre sage est le miracle permanent : il expose Sa religion droite et guide vers le chemin droit, qui est l’islam."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "nadhāra",
+          "fr": "l’avertissement, la mise en garde et l’intimidation",
+          "ar": "النذارة"
+        },
+        {
+          "translit": "nabaʾ",
+          "fr": "la nouvelle, l’une des origines proposées du mot prophétie",
+          "ar": "النبأ"
+        },
+        {
+          "translit": "sirājan",
+          "fr": "la lampe, flambeau dont la lumière ne décline jamais",
+          "ar": "سِرَاجًا"
+        },
+        {
+          "translit": "sharaḥa",
+          "fr": "exposer, c’est-à-dire faire comprendre la religion droite",
+          "ar": "الشرح"
+        },
+        {
+          "translit": "al-ṣirāṭ",
+          "fr": "le chemin, premier terme du nom du chemin droit",
+          "ar": "الصراط"
+        },
+        {
+          "translit": "mustaqīm",
+          "fr": "le droit, second terme désignant la voie droite et le sentier égal",
+          "ar": "الصراط المستقيم"
+        },
+        {
+          "translit": "qawīm",
+          "fr": "la droite, en laquelle il n’y a point de torsion",
+          "ar": "القويم"
+        },
+        {
+          "translit": "matn",
+          "fr": "le texte de l’auteur que les gloses et l’analyse déploient",
+          "ar": "مَتْن"
+        }
+      ],
+      "auteur": "IA-1, tour R892 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "16735": {
+      "resume": "La leçon enseigne la foi en la survenue de l’Heure (al-sāʿa الساعة), en la résurrection et le rassemblement, puis les privilèges de la communauté : les bonnes actions multipliées, les péchés majeurs passés outre par le repentir et les mineurs pardonnés moyennant l’évitement des majeurs ; Dieu ne pardonne pas l’association, et le désobéissant demeure tributaire de Sa volonté.",
+      "notes": [
+        {
+          "cible": "Connaître les réalités invisibles dont la foi est obligatoire.",
+          "note": "L’objectif ouvre sur les réalités invisibles dont la foi est obligatoire pour tout responsable légal : Dieu, Ses anges, Ses Livres, Ses messagers et le Dernier Jour. Les trois objectifs suivants visent les espèces de péchés et leur pardon, les effets de cette foi dans la vie, et l’évitement des péchés par le repentir et la préservation d’y tomber."
+        },
+        {
+          "cible": "on l’a nommée « Heure » (al-sāʿa الساعة) pour la proximité de son affaire.",
+          "note": "L’Heure, qui est la résurrection, désigne l’achèvement des jours du bas-monde et leur extinction ; on l’a nommée, al-sāʿa (الساعة), pour la proximité de son affaire, comme l’attestent al-Naḥl (النَّحْلُ), 77, et Luqmān (لُقْمَانُ), 34, verset des cinq inconnaissables que Dieu Seul connaît. Le Prophète, paix et bénédiction sur lui, a annoncé cinq signes majeurs accordés : le soleil levant de son couchant, la Bête, Gog et Magog, la descente de ʿĪsā (عِيسَى) et l’Antéchrist (al-Dajjāl الدَّجَّالِ)."
+        },
+        {
+          "cible": "Les savants y ont avancé plusieurs arguments, dont l’analogie de la restitution sur la production première, vers quoi l’auteur pointe par sa parole",
+          "note": "La résurrection fait l’unanimité des musulmans ; l’analogie de la restitution sur la production première, appuyée par al-Aʿrāf (الأعراف), 29, « comme Il vous a commencés, vous retournerez », montre que de même qu’Il vous a produits du néant à l’être, Il vous produira après votre mort pour le rassemblement. La leçon appuie encore de nombreux versets, dont Yā-Sīn (يَاسِيْنَ), 50 : ils ne pourront ni faire de recommandation, ni retourner vers les leurs."
+        },
+        {
+          "cible": "quiconque forme le projet d’une bonne action sans l’accomplir, Dieu la lui inscrit auprès de Lui comme bonne action entière",
+          "note": "La multiplication honore cette communauté, en honneur à notre Prophète, paix et bénédiction sur lui : Dieu agrée d’elle le peu et la rétribue du beaucoup. Le hadith du Voyage nocturne (miʿrāj المعراج) donne cinq prières valant cinquante (Bukhārī الْبُخَارِيّ, 349) ; le hadith qudsī (قُدْسِيّ) d’Ibn ʿAbbās (عَبَّاس) (Bukhārī 6491) inscrit la bonne action de dix à sept cents fois et davantage ; les péchés majeurs sont passés outre par le repentir, les mineurs pardonnés moyennant l’évitement des majeurs."
+        }
+      ],
+      "points": [
+        "L’Heure vient sans nul doute : son échéance relève des cinq inconnaissables que Dieu Très-Haut Seul connaît, avec cinq signes majeurs accordés.",
+        "Dieu multiplie les bonnes actions jusqu’à sept cents, passe outre les majeurs par le repentir et pardonne les mineurs moyennant l’évitement des majeurs.",
+        "Dieu ne pardonne pas l’association ; le croyant désobéissant est renvoyé à Sa volonté : s’Il veut, Il pardonne ; s’Il veut, Il châtie."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "al-sāʿa",
+          "fr": "l’Heure, nommée ainsi pour la proximité de son affaire",
+          "ar": "الساعة"
+        },
+        {
+          "translit": "al-qiyāma",
+          "fr": "la résurrection, l’achèvement des jours du bas-monde",
+          "ar": "الْقِيَامَةُ"
+        },
+        {
+          "translit": "yabʿathu",
+          "fr": "il ressuscite, redonne la vie et rassemble pour le jugement",
+          "ar": "يبعث"
+        },
+        {
+          "translit": "ḍāʿafa",
+          "fr": "il a multiplié, rendu abondantes les bonnes actions des croyants",
+          "ar": "ضاعف"
+        },
+        {
+          "translit": "ṣafaḥa",
+          "fr": "il a passé outre, fait grâce des péchés majeurs",
+          "ar": "صفحة"
+        },
+        {
+          "translit": "miʿrāj",
+          "fr": "le Voyage nocturne lors duquel la prière fut prescrite",
+          "ar": "المعراج"
+        },
+        {
+          "translit": "qudsī",
+          "fr": "hadith rapporté du Seigneur, ici sur l’inscription des actions",
+          "ar": "قُدْسِيّ"
+        },
+        {
+          "translit": "taḥlīl",
+          "fr": "l’analyse qui déplie les contenus de la leçon",
+          "ar": "التَّحْلِيل"
+        }
+      ],
+      "auteur": "IA-1, tour R892 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "16736": {
+      "resume": "Quinzième leçon : certains croyants désobéissants sont châtiés au Feu puis en sortent par leur foi et par l’intercession du Prophète, paix et salut sur lui ; la leçon numère cinq intercessions, de la suprême, al-ʿuẓmā (الشفاعة العظمى), au Stationnement, jusqu’à l’allègement du châtiment d’Abū (أَبُو) Ṭālib (طَالِب), et refuse d’excommunier le croyant pécheur selon la Jawharat al-tawḥīd (جوهرة التوحيد) d’al-Laqqānī (اللقاني).",
+      "notes": [
+        {
+          "cible": "Connaître la station louée (al-maqām المقام al-maḥmūd المقام المحمود) du Prophète ﷺ auprès de son Seigneur.",
+          "note": "Les objectifs ouvrent la leçon : connaître la station louée, al-maqām (المقام) al-maḥmūd (المقام المحمود), propre au Prophète auprès de son Seigneur ; mettre devant les yeux le devenir des désobéissants, ʿuṣṣāt (عصاة), dans l’au-delà ; et s’acquitter des ordres de Dieu et écarter Ses interdits pour obtenir Son agrément. Cette triple visée prépare les questions du préambule sur la réalité de l’intercession."
+        },
+        {
+          "cible": "Il est de la croyance obligatoire que certains désobéissants parmi les monothéistes seront atteints par le châtiment de Dieu Très-Haut",
+          "note": "Le devenir est gradué : le châtiment suit la graduation des désobéissances, puis Dieu fait sortir du Feu ces monothéistes en raison de leur foi et les fait entrer au Paradis ; le commentaire lit « le fait entrer, par elle, en Son jardin » comme l’espèce de Son jardin, car les jardins sont sept, du Firdaws à la Demeure de la Paix, dār (دَار) al-Salām (دار السلام). La foi reste donc la cause de la sortie."
+        },
+        {
+          "cible": "le Feu dévore du fils d’Adam toute chose hormis la trace de la prosternation",
+          "note": "Le témoin scripturaire, Ṣaḥīḥ (صحيح) Muslim, n° 182, d’Abū (أَبُو) Hurayra : les anges reconnaissent dans le Feu ceux qui disent : il n’y a de dieu que Dieu, à la trace de la prosternation ; ils sortent calcinés, l’eau de la vie leur est répandue et ils repoussent comme la graine dans le limon du torrent. La référence est donnée telle que la leçon la cite, Kitāb (كتاب) al-Īmān (اليمان)."
+        },
+        {
+          "cible": "son intercession pour faire sortir du Feu les croyants qui y sont entrés, les prophètes, les anges et les croyants y participent avec lui.",
+          "note": "La quatrième des cinq intercessions laisse aux prophètes, aux anges et aux croyants une participation à la sortie du Feu ; la première, l’intercession suprême pour les gens du Stationnement lors du compte, ḥisāb (الحساب), est propre au Prophète, comme la cinquième : alléger le châtiment de son oncle Abū (أَبُو) Ṭālib (طَالِب). L’exploitation cite la Jawharat d’al-Laqqānī (اللقاني) : on ne déclare pas mécréant un croyant pour un péché."
+        }
+      ],
+      "points": [
+        "Le châtiment des désobéissants monothéistes est gradué selon leurs désobéissances, puis la foi les fait sortir du Feu.",
+        "L’intercession est fermement établie pour notre maître Muḥammad (مُحَمَّدٌ), paix et salut sur lui, en faveur des auteurs de péchés majeurs et mineurs.",
+        "Toute œuvre, fût-elle du poids d’une dharra, atome, sera vue et rétribuée dans ce bas-monde et dans l’au-delà."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "shafāʿa",
+          "fr": "intercession : demander le bien pour autrui et solliciter pour lui aide et assistance",
+          "ar": "الشَّفَاعَة"
+        },
+        {
+          "translit": "ʿiqāb",
+          "fr": "châtiment : rétribution par le mal, saisie du pécheur pour son péché",
+          "ar": "عقاب"
+        },
+        {
+          "translit": "mithqāl",
+          "fr": "instrument de pesée ; le mithqāl d’une chose est son poids",
+          "ar": "مثقال"
+        },
+        {
+          "translit": "dharra",
+          "fr": "atome : partie parvenue au terme extrême de la petitesse",
+          "ar": "ذر"
+        },
+        {
+          "translit": "al-maqām",
+          "fr": "station : le rang loué du Prophète auprès de son Seigneur",
+          "ar": "المقام"
+        },
+        {
+          "translit": "ʿuṣṣāt",
+          "fr": "les désobéissants, croyants pécheurs dont la leçon décrit le devenir",
+          "ar": "عصاة"
+        },
+        {
+          "translit": "al-ʿuẓmā",
+          "fr": "l’intercession suprême pour les gens du Stationnement, propre au Prophète",
+          "ar": "الشفاعة العظمى"
+        },
+        {
+          "translit": "lawāʾ",
+          "fr": "étendard de la louange détenu par le Prophète au Jour de la Résurrection",
+          "ar": "لواء"
+        }
+      ],
+      "auteur": "IA-1, tour R892 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "16738": {
+      "resume": "Seizième leçon : le Paradis est créé et existant, préparé demeure d’éternité pour les alliés de Dieu, awliyāʾ (الأولياء), croyants parmi hommes et djinns ; le plus grand honneur y est la contemplation de la Noble Visage ; la leçon établit le privilège d’Adam, descendu vers la terre conformément à la science antérieure, et son vicariat, khilāfa (خلاف), fermement établi.",
+      "notes": [
+        {
+          "cible": "Réaliser la servitude envers Dieu Très-Haut, pour être gratifié de Sa vision, exalté soit-Il, au Paradis.",
+          "note": "Le troisième objectif relie la fin de l’homme à sa récompense : réaliser la servitude envers Dieu pour être gratifié, au Paradis, de la contemplation de Sa Noble Visage ; les deux premiers objectifs font connaître les délices du Paradis, ses habitants, et l’éternité des croyants en la Demeure des délices. Toute la leçon déploie ces trois visées, du matn à l’évaluation finale."
+        },
+        {
+          "cible": "s’en tenir au sens apparent des textes est donc obligatoire, telle est la doctrine des gens de la Sunna (سُنَّة)",
+          "note": "Le commentaire ancre la doctrine : le Paradis et le Feu sont créés et existent à présent, rien n’est préparé sinon ce qui est déjà existant et ferme ; la plupart des savants tiennent le Paradis au-dessus des sept cieux et sous le Trône, d’après la sidrat al-muntahā (سِدْرَةِ المُنْتَهَى) et le Jardin du refuge. La leçon en tire l’obligation du sens apparent des textes, voie des gens de la Sunna."
+        },
+        {
+          "cible": "rien de ce qui leur a été donné ne leur est plus cher que la contemplation de leur Seigneur",
+          "note": "Le hadith de Ṣuhaib (صحب), Ṣaḥīḥ (صحيح) Muslim, Kitāb (كتاب) al-Īmān (اليمان), n° 181 : quand les gens du Paradis sont entrés, Dieu demande s’ils désirent quelque chose à ajouter ; puis Il lève le voile sur leurs regards, comme se découvre la lune en la nuit du plein lune, ainsi qu’il est venu par plus de vingt des plus éminents Compagnons. La vision l’emporte sur toute autre donation."
+        },
+        {
+          "cible": "walī se prête à être un fiʿīl (فعيل) au sens de fāʾil (فَأَلَّ)",
+          "note": "La glose lexicale des alliés : awliyāʾ (الأولياء) est le pluriel de walī (ولي) ; celui-ci se prête au sens d’agent, l’obéissance s’étant enchaînée sans défaillir, et au sens de patient, Dieu prenant en charge la sauvegarde et la protection et faisant durer la réussite vers Son obéissance. Ce sont ces alliés croyants, parmi les hommes et les djinns, pour qui le Paradis fut préparé comme demeure d’éternité."
+        }
+      ],
+      "points": [
+        "Le Paradis et le Feu sont créés et existent à présent, préparés chacun pour ses gens selon le Livre.",
+        "La contemplation de la Noble Visage est le plus grand honneur du Paradis, promesse venue pour l’au-delà.",
+        "Adam, prophète et vicaire, préservé de la désobéissance qui entraîne la faute, fut descendu par le décret antérieur."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "aʿadda",
+          "fr": "a préparé : disposé et facilité, dit du Paradis comme demeure d’éternité",
+          "ar": "أعد"
+        },
+        {
+          "translit": "ahbaṭa",
+          "fr": "fit descendre : dit d’Adam descendu du Paradis vers la terre",
+          "ar": "أُهْبِطَ"
+        },
+        {
+          "translit": "awliyāʾ",
+          "fr": "alliés de Dieu : pluriel de walī, les croyants pour qui le Paradis fut préparé",
+          "ar": "الأولياء"
+        },
+        {
+          "translit": "walī",
+          "fr": "allié : agent dont l’obéissance s’est enchaînée, ou patient que Dieu prend en charge",
+          "ar": "ولي"
+        },
+        {
+          "translit": "nāḍira",
+          "fr": "resplendissante, au ḍād : la fraîcheur radieuse, beauté et grâce des visages",
+          "ar": "نَاضِرَةٌ"
+        },
+        {
+          "translit": "nāẓira",
+          "fr": "regardante, au ẓāʾ : le regard, vision par les clairvoyances intérieures et les yeux",
+          "ar": "الناظر"
+        },
+        {
+          "translit": "sidrat",
+          "fr": "sidra : l’arbre au terme supérieur des cieux, auprès du Jardin du refuge",
+          "ar": "سِدْرَةِ"
+        },
+        {
+          "translit": "khilāfa",
+          "fr": "vicariat : celui d’Adam sur terre, fermement établi par le verset cité de la Baqara",
+          "ar": "خلاف"
+        }
+      ],
+      "auteur": "IA-1, tour R892 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "16741": {
+      "resume": "Dix-septième leçon : Dieu vient au Jour de la Résurrection, attribut détourné du sens littéral selon l’unanimité, et les anges rang sur rang, pour présenter les nations, les compter, punir et récompenser ; le commentaire distingue le secret des anciens, l’interprétation des mutakallimūn (الْمُتَكَلِّمُونَ) et la voie d’al-Ashʿarī (الأشعري), puis précise l’ordre des scènes : présentation, compte, châtiment ou récompense.",
+      "notes": [
+        {
+          "cible": "Connaître les scènes de la présentation et du compte au Jour de la Résurrection.",
+          "note": "Les objectifs fixent la méthode : connaître les scènes de la présentation et du compte au Jour de la Résurrection, et mettre devant les yeux ces terreurs à travers ce dont le Noble Coran ou la Sunna prophétique ont informé ; le commentaire glose ensuite qiyāma (القيامة) comme la levée des tombeaux, et ʿarḍ (عرض) comme l’apparition devant l’assemblée, clés de lecture du matn."
+        },
+        {
+          "cible": "l’attribution du venir à Lui, exalté soit-Il, est, à l’unanimité, détournée de son sens littéral : directions, lieux et transfert étant impossibles de Lui",
+          "note": "Sur le venir : les anciens vertueux en font un secret bien gardé qui ne s’interprète point, Mālik (مَالِك) commande de le réciter comme il est venu, sans le comment ; la majorité des mutakallimūn (الْمُتَكَلِّمُونَ) l’interprète par la manifestation, d’autres en font un attribut détourné du sens littéral, comme la descente, nuzūl (نزول), ou l’établissement, istiwāʾ (الاستواء) : telle est la doctrine d’Abū (أَبُو) l-Ḥasan (الحسن) al-Ashʿarī (الأشعري)."
+        },
+        {
+          "cible": "les serviteurs de Dieu, honorés par l’obéissance à Lui, qui ne désobéissent point à Dieu en ce qu’Il leur commande",
+          "note": "L’attribution du venir aux anges demeure sur son sens littéral : Al-malak vise les serviteurs de Dieu honorés par l’obéissance, corps subtils et lumineux capables de se figurer en des formes différentes, ni femelles ni mâles ; rangés cernant les créatures, l’Appelant est entendu d’eux et le regard les traverse, selon le verset d’al-Fajr 22."
+        },
+        {
+          "cible": "Comment Dieu prendra-t-Il les créatures à compte ? » Il dit : « Comme Il les pourvoit en un jour.",
+          "note": "La réplique d’ʿAlī (عَلِيّ), rapportée par Ibn ʿAṭiyya (عطية) en son al-Muḥarrar (المُحَرَّر) al-wajīz (المُحَرَّر الوَجِيز), répond : comme Il les pourvoit en un jour ; le Vrai est sarīʿ (سريع) au compte malgré la multitude des œuvres. La présentation vient d’abord, puis le compte, puis le châtiment ou la récompense ; la première œuvre dont on est pris à compte est la prière, et la première affaire tranchée est celle du sang."
+        }
+      ],
+      "points": [
+        "Le venir de Dieu au Jour de la Résurrection est affirmé comme attribut, détourné du sens littéral impossible.",
+        "Les anges viennent rang sur rang, rangées cernant les créatures, leur venir restant sur le sens littéral.",
+        "La position juste rassemble l’animal en général pour la présentation, et non les seuls fils d’Adam."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "qiyāma",
+          "fr": "résurrection : la levée des tombeaux, le jour où les gens se tiennent debout pour le Seigneur des mondes",
+          "ar": "القيامة"
+        },
+        {
+          "translit": "ʿarḍ",
+          "fr": "présentation : l’apparition devant l’assemblée, mise à part des présentés et examen de leurs états",
+          "ar": "عرض"
+        },
+        {
+          "translit": "Al-malak",
+          "fr": "l’ange : serviteur de Dieu honoré par l’obéissance, qui ne désobéit point à ce qui lui est commandé",
+          "ar": "ملك"
+        },
+        {
+          "translit": "mutakallimūn",
+          "fr": "théologiens dialecticiens : la majorité a interprété le venir par la manifestation",
+          "ar": "الْمُتَكَلِّمُونَ"
+        },
+        {
+          "translit": "istiwāʾ",
+          "fr": "établissement : attribut à détourner du sens littéral, cité à côté du venir",
+          "ar": "الاستواء"
+        },
+        {
+          "translit": "nuzūl",
+          "fr": "descente : attribut dont l’affirmation est obligatoire, détourné du sens littéral",
+          "ar": "نزول"
+        },
+        {
+          "translit": "sarīʿ",
+          "fr": "prompt : Dieu est prompt au compte des créatures malgré leur grand nombre",
+          "ar": "سريع"
+        },
+        {
+          "translit": "ḍarūriyya",
+          "fr": "science nécessaire : celle que Dieu crée dans les cœurs lors du compte des œuvres",
+          "ar": "الضروري"
+        }
+      ],
+      "auteur": "IA-1, tour R892 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "16742": {
+      "resume": "Dix-huitième leçon : les balances sont dressées pour la pesée des feuillets des œuvres, balance sensible à deux plateaux selon l’unanimité, dont la lourdeur désigne les prospères ; les feuillets, ṣaḥāʾif (صحائف), sont remis avec les œuvres, en la main droite pour un compte aisé, derrière le dos pour brûler dans le Brasier ; la leçon distingue balances et feuillets.",
+      "notes": [
+        {
+          "cible": "Mettre devant les yeux que l’œuvre salutaire conduit à la prise du feuillet par la droite, au jour du compte.",
+          "note": "Les objectifs articulent la leçon : connaître la manière de la pesée des œuvres des serviteurs, distinguer entre les balances et les feuillets, et mettre devant les yeux que l’œuvre salutaire conduit à la prise du feuillet par la droite. La glose ouvre le vocabulaire : mawāzīn (الموازين), pluriel de mīzān (الميزان), l’instrument avec quoi l’on pèse, ṣaḥāʾif (صحائف), pluriel de ṣaḥīfa (الصحيفة), la feuille écrite."
+        },
+        {
+          "cible": "unanimement d’accord sur l’existence d’une balance sensible, qui a deux plateaux et une langue",
+          "note": "La règle de la balance : les gens de la vérité sont unanimes sur une balance sensible, à deux plateaux et une langue, où sont pesés les feuillets pour que paraisse le gagnant et le perdant ; la position juste en fait une balance unique, le pluriel al-mawāzīn (الموازين) porté sur les choses pesées ou pour magnifier le rang et inciter aux obéissances. Le verset d’al-Anbiyāʾ (الأنبياء) 47 sert de fondement."
+        },
+        {
+          "cible": "Deux paroles, légères sur la langue, lourdes dans la Balance, aimées du Tout-Miséricordieux",
+          "note": "Les témoins de la pesée : le hadith d’Abū (أَبُو) Hurayra, deux paroles légères sur la langue mais lourdes dans la Balance, cité d’al-Bukhārī (الْبُخَارِيّ) ; la purification, moitié de la foi, et la louange qui emplit la Balance, d’Abū Mālik (مَالِك) al-Ashʿarī (الأشعري) ; enfin le beau caractère, chose la plus lourde dans la Balance, transmis par al-Bayhaqī (الْبَيْهَقِيّ). La leçon cite ces références telles qu’elle les donne."
+        },
+        {
+          "cible": "aisé, facile, où l’on n’est pas convoqué au détail, ni exposé à ce qui l’afflige",
+          "note": "La remise des feuillets : ce sont les responsables d’entre les nations qui les reçoivent, livres où les anges ont écrit leurs œuvres ; Dieu crée alors une science nécessaire, ḍarūriyya (الضروري), par laquelle ils comprennent ce qu’ils firent. Le compte aisé épargne la convocation au détail ; la main droite annonce la joie du retour vers les siens, le livre derrière le dos l’anéantissement invoqué puis le Brasier, selon al-Inshiqāq (الْإِنْشِقَاقُ) 7-12."
+        }
+      ],
+      "points": [
+        "Les gens de la vérité unanimes sur une balance sensible, à deux plateaux et une langue, pesant les feuillets.",
+        "Suivre le vrai ici-bas alourdit la Balance, suivre le faux l’allège, selon la parole d’al-Ṣiddīq (الصِّدِّيق).",
+        "Remise des feuillets : la droite reçoit un compte aisé, derrière le dos le Brasier attend les criminels."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "tuḍaʿu",
+          "fr": "sont placées : dressées, érigées, préparées, dit des balances",
+          "ar": "تضع"
+        },
+        {
+          "translit": "mawāzīn",
+          "fr": "balances : pluriel porté sur les choses pesées, ou pour magnifier le rang et avertir",
+          "ar": "الموازين"
+        },
+        {
+          "translit": "mīzān",
+          "fr": "balance : instrument avec quoi l’on pèse une chose pour connaître sa quantité",
+          "ar": "الميزان"
+        },
+        {
+          "translit": "ṣaḥāʾif",
+          "fr": "feuillets : la feuille écrite, le papier, le registre des œuvres",
+          "ar": "صحائف"
+        },
+        {
+          "translit": "ṣaḥīfa",
+          "fr": "feuillet : singulier des feuillets où les anges ont écrit les œuvres",
+          "ar": "الصحيفة"
+        },
+        {
+          "translit": "yaṣlawna",
+          "fr": "brûlent : sont rôtis, consumés, dit de ceux qui reçoivent leur livre derrière le dos",
+          "ar": "يُصَلُّونَ"
+        },
+        {
+          "translit": "ḍarūriyya",
+          "fr": "science nécessaire : créée par Dieu lors de la remise des feuillets pour comprendre ce qu’ils firent",
+          "ar": "الضروري"
+        },
+        {
+          "translit": "al-Ṣiddīq",
+          "fr": "Abū Bakr : sa parole sur les balances lourdes par le suivi du vrai",
+          "ar": "الصِّدِّيق"
+        }
+      ],
+      "auteur": "IA-1, tour R892 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "16785": {
+      "resume": "La dix-neuvième leçon établit la foi au Pont (ṣirāṭ الصراط) comme vérité obligatoire : les serviteurs le traversent à la mesure de leurs œuvres, sauvés, gradués en la vitesse du salut ; d’autres y précipitent. Les hadiths d’al-Bukhārī (الْبُخَارِيّ) et de Muslim déplient la gradation des passants, et l’exploitation poétique grave la règle en la mémoire de l’élève.",
+      "notes": [
+        {
+          "cible": "Connaître le concept du Pont (ṣirāṭ) selon la Loi.",
+          "note": "Le premier objectif ancre la croyance : connaître le concept du Pont selon la Loi, vérité que la doctrine sunnite tient pour obligatoire. La leçon y ajoute deux visées : saisir la graduation des gens dans la vitesse de la traversée, et s’incorporer les vertus morales qui conduisent au passage sain. Croyance, compréhension des rangs et préparation par les œuvres composent l’agenda de l’élève pour cette scène du Jour de la Résurrection."
+        },
+        {
+          "cible": "les serviteurs le traversent à la mesure de leurs œuvres, sauvés, gradués en la vitesse du salut sur lui",
+          "note": "Le commentaire glose le nom du Pont par « la voie », puis explique « gradués » (mutafāwit متفاوت) : inégaux en mérite, en compétition ; le verbe rendu par « il perdit » signifie anéantir, faire choir. La traversée se fait à la mesure des œuvres : les uns sauvés, les autres précipités ; le passage embrasse croyants et mécréants, et son moment vient après le compte."
+        },
+        {
+          "cible": "le Pont est alors jeté entre les deux versants de la Géhenne",
+          "note": "Témoin majeur de la croyance : d’après Abū (أَبُو) Hurayra, le Prophète, paix et salut sur lui, décrit le Pont jeté entre les deux versants de la Géhenne, se présentant comme le premier des messagers à passer, avec sa communauté, la parole des messagers ce jour-là étant « Ô Dieu, salut, salut ! ». La référence imprimée : Ṣaḥīḥ (صحيح) d’al-Bukhārī (الْبُخَارِيّ), Kitāb (كتاب) al-Adhān (الأذان), hadith 806, texte vérifié mot à mot par la leçon."
+        },
+        {
+          "cible": "En trois stations, nul ne se souvient que de lui-même",
+          "note": "La leçon retient aussi le récit de la Mère des croyants ʿĀʾisha (عَائِشَة), que Dieu l’agrée : à la Balance, au Livre et au Pont, nul ne se souvient que de lui-même, tant sont grands l’effroi et l’épouvante. Elle cite le Mustadrak d’al-Ḥākim (الحاكم), en son Kitāb (كتاب) al-aḥwāl (أحوال), et précise les états des précipités : l’un éraflé puis relâché, l’autre précipité dans le Feu, d’après le hadith d’Abū (أَبُو) Saʿīd (سَعِيد) al-Khuḍrī (الْخُضْرِيّ)."
+        }
+      ],
+      "points": [
+        "La foi au Pont est obligatoire selon la doctrine sunnite : nul n’entre au Paradis sans passer sur la Géhenne (Maryam, 71).",
+        "Les serviteurs traversent à la mesure de leurs œuvres, après le compte : les uns comme l’éclair ou le vent, d’autres précipités par leurs péchés.",
+        "L’exploitation transcrit cinq vers d’al-Maqqarī (المقري) sur le Pont, les fait mémoriser et demande de présenter deux savants cités : Muslim et al-Ḍarīr (الضرير)."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "ṣirāṭ",
+          "fr": "le Pont dressé sur la Géhenne, que les serviteurs traversent à la mesure de leurs œuvres",
+          "ar": "الصراط"
+        },
+        {
+          "translit": "mutafāwit",
+          "fr": "gradués : inégaux en mérite, en compétition dans la vitesse du passage",
+          "ar": "متفاوت"
+        },
+        {
+          "translit": "matn",
+          "fr": "le texte de l’auteur commenté par la leçon",
+          "ar": "مَتْن"
+        },
+        {
+          "translit": "taqwīm",
+          "fr": "l’évaluation : définir le Pont, ses attributs, la manière de la traversée",
+          "ar": "التَّقْوِيم"
+        },
+        {
+          "translit": "istithmār",
+          "fr": "l’exploitation : cinq vers poétiques à transcrire, mémoriser et expliquer",
+          "ar": "الاستِثْمَار"
+        },
+        {
+          "translit": "al-Maqqarī",
+          "fr": "l’auteur des cinq vers cités en l’exploitation",
+          "ar": "المقري"
+        },
+        {
+          "translit": "al-Ḥākim",
+          "fr": "l’auteur du Mustadrak, recueil du récit des trois stations",
+          "ar": "الحاكم"
+        },
+        {
+          "translit": "al-Khuḍrī",
+          "fr": "le Compagnon rapporteur des hadiths des passants sur le Pont",
+          "ar": "الْخُضْرِيّ"
+        }
+      ],
+      "auteur": "IA-1, tour R892 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "16786": {
+      "resume": "La vingtième leçon établit la foi au Bassin (ḥawḍ حوض) du Prophète : sa communauté y vient, quiconque en boit n’a plus soif, et en est chassé quiconque altéra ou changea. Les transmissions récurrentes (tawātur التواتر) fondent la conviction ; les hadiths décrivent vaisseaux, eau et dimensions, tandis que quatre vers d’al-Ḍarīr (الضرير) gravent la règle.",
+      "notes": [
+        {
+          "cible": "Connaître qui est éloigné et chassé du Bassin du Prophète ﷺ.",
+          "note": "Le second objectif porte la pointe pédagogique de la leçon : connaître qui est éloigné et chassé du Bassin du Prophète, paix et salut sur lui. Les deux autres visées l’encadrent : connaître le Bassin lui-même, puis accomplir les œuvres salutaires pour obtenir l’honneur de la venue. La leçon articule ainsi croyance, discernement des chassés et exhortation de l’élève à l’obéissance légale."
+        },
+        {
+          "cible": "ḥawḍ (حوض) (bassin) : le lieu où l’eau s’assemble ; pluriel : aḥwāḍ (أحواض) et ḥiyāḍ (الحياض).",
+          "note": "L’explication ouvre par la glose des termes : le Bassin (ḥawḍ حوض), lieu où l’eau s’assemble, avec ses deux pluriels cités ; le lieu de l’abreuvement glosé par « le lieu où l’on vient à l’eau » ; puis le verbe du matn rendu par « est chassé », éloigné et repoussé. Ces gloses arment l’élève pour lire le matn de la foi au Bassin, à ses visiteurs et à ses chassés."
+        },
+        {
+          "cible": "les transmissions à son sujet sont récurrentes (tawātur التواتر), les auteurs des recueils de santé en ont produit les hadiths",
+          "note": "La croyance obligatoire s’appuie sur la récurrence des transmissions, la production des hadiths par les auteurs des recueils et l’unanimité des anciens vertueux, qui implorent Dieu de les en abreuver. Le hadith d’Abū (أَبُو) Dharr, dans le Ṣaḥīḥ (صحيح) de Muslim (hadith 2300), déplie les attributs : vaisseaux plus nombreux que les étoiles, vaisseaux du Paradis, deux canaux du Paradis, eau plus blanche que le lait et plus douce que le miel, l’étendue allant d’Amman à Ayla."
+        },
+        {
+          "cible": "quiconque apostasia de la religion de Dieu, ou y innova ce que Dieu n’agrée pas et n’a pas autorisé",
+          "note": "Est chassé du Bassin quiconque altéra et changea en la Législation : l’apostat de la religion de Dieu, ou l’innovateur de ce que Dieu n’agrée pas ; et les plus durement chassés sont ceux qui exhibent les péchés majeurs et prennent les désobéissances à la légère. Les preuves citées : le hadith d’Asmāʾ (أسماء) bt. Abī (أَبِي) Bakr, gens retranchés avant lui, et celui d’Abū (أَبُو) Hurayra, sur la marque blanche des traces de l’ablution."
+        }
+      ],
+      "points": [
+        "La foi au Bassin est une croyance obligatoire : transmissions récurrentes, hadiths des recueils et unanimité des anciens vertueux à implorer l’abreuvement.",
+        "La communauté de la réponse y vient à sa sortie des tombeaux, altérée : le sens apparent la place avant la Balance et le compte.",
+        "En est chassé quiconque altéra ou changea en la Loi, surtout celui qui exhibe les péchés majeurs, règle que grave le poète al-Ḍarīr (الضرير)."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "ḥawḍ",
+          "fr": "le Bassin : lieu où l’eau s’assemble, donné en propre au Prophète",
+          "ar": "حوض"
+        },
+        {
+          "translit": "aḥwāḍ",
+          "fr": "premier pluriel de bassin, cité en la glose de la leçon",
+          "ar": "أحواض"
+        },
+        {
+          "translit": "ḥiyāḍ",
+          "fr": "second pluriel de bassin, cité avec le premier",
+          "ar": "الحياض"
+        },
+        {
+          "translit": "mawrid",
+          "fr": "le lieu où l’on vient à l’eau pour l’abreuver",
+          "ar": "مَوْرِدِ"
+        },
+        {
+          "translit": "yuʾdhā",
+          "fr": "est chassé : éloigné et repoussé du Bassin",
+          "ar": "يُؤذى"
+        },
+        {
+          "translit": "tawātur",
+          "fr": "la transmission récurrente qui fonde la conviction de l’existence du Bassin",
+          "ar": "التواتر"
+        },
+        {
+          "translit": "ummat",
+          "fr": "la communauté de la réponse, celle qui suit la Législation",
+          "ar": "أمة"
+        },
+        {
+          "translit": "al-Tirmidhī",
+          "fr": "l’auteur des Sunan cité pour le Bassin de chaque prophète",
+          "ar": "التِّرْمِذِيّ"
+        }
+      ],
+      "auteur": "IA-1, tour R892 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "16787": {
+      "resume": "La vingt-et-unième leçon définit la foi (īmān إِيمَان) : parole de la langue, sincérité du cœur et œuvre des membres ; elle croît par l’accroissement des œuvres et décroît par leur décroissance. La parole ne s’achève que par l’œuvre, ni parole ni œuvre que par l’intention, ni rien que par la conformité à la Sunna. L’exploitation distingue la foi de l’islam.",
+      "notes": [
+        {
+          "cible": "elle croît par l’accroissement des œuvres et décroît par leur décroissance, en elles est la décroissance, et par elles l’accroissement",
+          "note": "Le matn déplie quatre bénéfices : la réalité de la foi, parole de la langue, sincérité du cœur et œuvre des membres ; sa croissance et sa décroissance ; la condition de l’intention ; la conformité à la Sunna. Les gloses précisent chaque terme : la foi est la crédence, la sincérité (ikhlāṣ الإخلاص) la limpidité, abandon du faire-voir, les membres le pluriel des organes, l’intention la visée et la résolution."
+        },
+        {
+          "cible": "Quant à la seule articulation, elle ne suffit pas, à l’unanimité des gens de la Sunna.",
+          "note": "Sur la parole, la leçon déplie la divergence : condition absolue, ou moitié requise tant qu’il n’y a ni empêchement, comme la mort qui surprend après la résolution de la proférer, ni excuse, comme la contrainte ; et telle est la position juste. L’œuvre des membres est requise à titre d’achèvement : partie de la foi achevée, non de la foi absolue ; le verset d’al-Baqara 143 atteste cette application, « votre foi » y signifiant votre prière."
+        },
+        {
+          "cible": "la croissance et la décroissance remontent aux fruits de la foi, non à la crédence même",
+          "note": "Trois positions s’affrontent : la foi ne croît ni ne décroît, sens simple cardiaque ; elle croît et décroît par ses fruits, non par la crédence même, et c’est là-dessus que l’auteur procède ; elle croît et ne décroît pas, selon l’extension légale. Les versets d’al-Fatḥ (الْفَتْحُ) 4, d’al-Muddaththir 31 et d’al-Tawba 124 portent la croissance ; l’hésitation sur la décroissance est rapportée de Mālik (مَالِك)."
+        },
+        {
+          "cible": "L’intention est l’âme de l’œuvre, et la sincérité l’âme de l’intention.",
+          "note": "Ni parole ni œuvre que par l’intention : le hadith « Les œuvres ne sont que par les intentions », ouverture des deux Ṣaḥīḥ (صحيح) (Bukhārī الْبُخَارِيّ 1 ; Muslim 1907), fonde la règle, avec le verset du culte pur d’al-Bayyina 5. L’intention est l’élixir des œuvres, selon Zarrūq (زروق) ; le quatrième bénéfice subordonne tout à la conformité à la Sunna, appuyée sur le verset d’al-Ḥashr (الحشر) 7 et le testament d’Abū (أَبُو) Dāwūd (دَاوُدُ) (hadith 4607)."
+        }
+      ],
+      "points": [
+        "La foi est parole de la langue, sincérité du cœur et œuvre des membres : elle croît avec les œuvres et décroît avec leur décroissance.",
+        "La parole est moitié requise sauf empêchement ou excuse, et la seule articulation ne suffit pas, à l’unanimité des gens de la Sunna.",
+        "Ni parole ni œuvre que par l’intention, ni rien que par la conformité à la Sunna ; l’exploitation distingue la foi de l’islam."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "īmān",
+          "fr": "la foi : parole de la langue, sincérité du cœur, œuvre des membres",
+          "ar": "إِيمَان"
+        },
+        {
+          "translit": "ikhlāṣ",
+          "fr": "la sincérité : limpidité, abandon du faire-voir en l’obéissance",
+          "ar": "الإخلاص"
+        },
+        {
+          "translit": "jawāriḥ",
+          "fr": "les membres de l’homme, pluriel glosé par la leçon",
+          "ar": "الجوارح"
+        },
+        {
+          "translit": "jāriḥa",
+          "fr": "l’unité du membre, singulier cité en glose",
+          "ar": "جارحة"
+        },
+        {
+          "translit": "taḥlīl",
+          "fr": "l’analyse, qui déplie les quatre bénéfices du matn",
+          "ar": "التَّحْلِيل"
+        },
+        {
+          "translit": "Mālik",
+          "fr": "l’imam auprès duquel est rapportée l’hésitation sur la décroissance",
+          "ar": "مَالِك"
+        },
+        {
+          "translit": "Zarrūq",
+          "fr": "le commentateur cité sur l’intention, élixir des œuvres",
+          "ar": "زروق"
+        },
+        {
+          "translit": "al-ʿArabī",
+          "fr": "l’auteur du texte d’exploitation sur la foi et l’islam",
+          "ar": "الْعَرَبِيّ"
+        }
+      ],
+      "auteur": "IA-1, tour R892 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "16795": {
+      "resume": "La vingt-deuxième leçon interdit d’excommunier un gens-de-la-qibla pour un péché : seule la rupture d’une donnée notoire de la religion ou la licitation d’un péché l’entraîne. Elle établit la vie des martyrs et le sort des âmes, bienheureuses ou infortunées, puis l’épreuve de la tombe par l’interrogation de deux anges, appuyée sur la transmission récurrente (tawātur التواتر).",
+      "notes": [
+        {
+          "cible": "Avoir présent à l’esprit l’épreuve de la tombe et l’interrogation des deux anges, et s’y préparer par l’œuvre salutaire.",
+          "note": "Le troisième objectif donne la tonalité de la leçon : avoir présent à l’esprit l’épreuve de la tombe et l’interrogation des deux anges, et s’y préparer par l’œuvre salutaire. Le préambule le soutient par la prière prophétique demandant protection contre l’épreuve du Feu, de la tombe, de la richesse et de la pauvreté, et contre l’épreuve de l’Antéchrist (al-Dajjāl الدَّجَّالِ), dans le Ṣaḥīḥ (صحيح) d’al-Bukhārī (الْبُخَارِيّ) (hadith 6377)."
+        },
+        {
+          "cible": "nul musulman n’est déclaré mécréant pour un péché, qu’il soit mineur ou majeur",
+          "note": "La règle : nul musulman n’est déclaré mécréant pour un péché, sauf s’il renie une donnée notoire de la religion par nécessité, telle l’obligation de la prière ou de la zakāt (زَكَاة), ou rend licite un péché, ou porte la main sur ce qui est sacré. Telle est l’école des gens de la Sunna, contre les kharidjites, qui déclarent mécréant l’auteur de toute faute majeure, et contre les muʿtazilites (المعتزلة), qui le tiennent pervers (fāsiq فاسق) en une station médiane."
+        },
+        {
+          "cible": "la mort n’est pas anéantissement pur, elle est passage d’un état à un état",
+          "note": "Les âmes subsistent après la mort : elle est passage d’un état à un état, non anéantissement pur. Délectées (nāʾima نَامَ), les âmes des gens de la félicité sont comblées par la vue de leur demeure au Paradis (hadith d’Ibn ʿUmar عمر, Ṣaḥīḥ صحيح d’al-Bukhārī الْبُخَارِيّ 1379) ; celles des infortunés sont châtiées par la vue de leur demeure au Feu (Ghāfir غَافِرٌ 46). Les martyrs vivent auprès de leur Seigneur : leur vie est réelle, selon le Jumhūr (الجمهور)."
+        },
+        {
+          "cible": "Les deux anges furent nommés Munkar et Nakīr parce que leur création ne ressemble à la création d’aucune des créatures",
+          "note": "Les croyants sont éprouvés en leurs tombes par l’interrogation de Munkar, avec fatha du kāf (كَاف), et Nakīr (نَكِيرِ), dont la création prodigieuse ne ressemble à celle d’aucune créature. La preuve : le verset d’Ibrāhīm (إِبْرَاهِيمُ) 27 sur la parole ferme, et des récits parvenus au degré du tawātur (التواتر) : le hadith d’al-Barāʾ (البراء) b. ʿĀzib (عازب) (Ṣaḥīḥ صحيح d’al-Bukhārī الْبُخَارِيّ, hadith 4699) et celui d’Anas, interrogatoire du serviteur déposé en sa tombe (hadith 1374)."
+        }
+      ],
+      "points": [
+        "Nul musulman n’est excommunié pour un péché : y portent seules la rupture d’une donnée notoire de la religion ou la licitation d’un péché.",
+        "Les martyrs sont vivants auprès de leur Seigneur, les âmes des bienheureux subsistent délectées, celles des infortunés sont châtiées jusqu’au Jour du Jugement.",
+        "Éprouvés en leurs tombes par deux anges à la création prodigieuse, les croyants ont pour preuve le verset d’Ibrāhīm (إِبْرَاهِيمُ) 27 et des récits récurrents."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "nāʾima",
+          "fr": "délectées : vivant dans l’aisance et l’agrément",
+          "ar": "نَامَ"
+        },
+        {
+          "translit": "yubʿathūn",
+          "fr": "ils seront ressuscités : envoyés et remis debout",
+          "ar": "يبعثون"
+        },
+        {
+          "translit": "yuftatanūn",
+          "fr": "éprouvés : soumis à l’épreuve et à l’examen",
+          "ar": "يُفْتَتَنُونَ"
+        },
+        {
+          "translit": "al-qibla",
+          "fr": "la direction de la prière, qui nomme les gens de la Qibla",
+          "ar": "القبلة"
+        },
+        {
+          "translit": "fāsiq",
+          "fr": "le pervers : nom donné à l’auteur d’une faute majeure en la station médiane",
+          "ar": "فاسق"
+        },
+        {
+          "translit": "dirākā",
+          "fr": "percevantes : les âmes, vivantes et subsistantes après la mort",
+          "ar": "دِرَاكاً"
+        },
+        {
+          "translit": "Nakīr",
+          "fr": "l’un des deux anges de l’interrogation de la tombe",
+          "ar": "نَكِيرِ"
+        },
+        {
+          "translit": "tawātur",
+          "fr": "la transmission récurrente, degré atteint par les récits de l’épreuve de la tombe",
+          "ar": "التواتر"
+        }
+      ],
+      "auteur": "IA-1, tour R892 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "16798": {
+      "resume": "Vingt-troisième leçon du tawḥīd (تَوْحِيد) : la foi aux anges gardiens qui inscrivent les œuvres des serviteurs, et la foi en ce que l’Ange de la mort saisit les âmes sur l’autorisation de son Seigneur ; la leçon appuie ces croyances du Coran et des hadiths authentiques et dégage le bénéfice de l’inscription : la prévenance (luṭf لطف) de Dieu.",
+      "notes": [
+        {
+          "cible": "Connaître l’existence d’anges gardiens qui inscrivent les œuvres des serviteurs.",
+          "note": "L’objectif ouvre la foi aux anges : connaître l’existence d’anges gardiens qui inscrivent les œuvres des serviteurs, établir que l’Ange de la mort est chargé de la saisie des âmes, et avoir présent à l’esprit la surveillance de Dieu Très-Haut sur ma conduite. La leçon, tirée de l’introduction de la Risāla (الرسالة) avec le commentaire Kifāyat (كِفَايَة) al-ṭālib (الطَّالِب) al-rabbānī (كِفَايَة الطَّالِب الرَّبَّانِي), s’adresse aux élèves de la première année de l’enseignement secondaire traditionnel."
+        },
+        {
+          "cible": "il est, sur les serviteurs, hommes et djinns, croyants et mécréants, mâles et femelles, depuis le moment de l’imposition légale",
+          "note": "La règle est universelle : il est sur les serviteurs, hommes et djinns, croyants et mécréants, mâles et femelles, depuis le moment de l’imposition légale (taklīf تكليف), des gardiens et des scribes, du fait de l’arrivée du texte à ce sujet dans le Noble Coran et les hadiths authentiques. Ces gardiens sont dits ḥafazah (حَفَّزَهُ), pluriel de ḥāfiẓ (حَافِظ) : préserver la chose, la protéger et l’empêcher de l’altération et de la perte."
+        },
+        {
+          "cible": "Des anges se relaient en vous : des anges de nuit et des anges de jour ; ils se rejoignent à la prière de l’aube",
+          "note": "Le témoin le plus développé est le hadith d’al-Bukhārī (الْبُخَارِيّ) dans le Kitāb (كتاب) al-Tawḥīd (التوحيد), la narration 555 selon la leçon, avec celle de 7486 : des anges de nuit et des anges de jour se relaient et se rejoignent à la prière de l’aube et à celle de l’après-midi, puis montent vers Lui ceux qui ont passé la nuit parmi les serviteurs, et Il les interroge, Lui qui sait mieux qu’eux."
+        },
+        {
+          "cible": "La réponse : l’attribution du retrait à Dieu Très-Haut, car Il est l’agent au sens véritable",
+          "note": "La distinction terminologique répond au rapprochement des versets : le retrait (tawaffī توفي) s’attribue à Dieu Très-Haut, agent au sens véritable (al-fāʿil الفاعل), à l’Ange de la mort, exécutant immédiat de la saisie, et aux anges, auxiliaires qui participent à l’extraire du corps. La formule de la leçon : qābiḍ (القابض), lui saisit ; muʿālijūn (معالجون), eux opèrent ; elle réconcilie al-Zumar 42, al-Anʿām (الأنعام) 62 et al-Sajda 11."
+        }
+      ],
+      "points": [
+        "La foi aux anges gardiens est due pour tout serviteur, homme et djinn, croyant et mécréant, depuis le moment de l’imposition légale (taklīf تكليف).",
+        "Le bénéfice de l’inscription est la prévenance (luṭf لطف) de Dieu Très-Haut : l’homme se retient des désobéissances et la preuve s’établit contre lui.",
+        "Le retrait des âmes s’attribue à Dieu comme agent véritable, à l’Ange de la mort comme exécutant immédiat, aux anges comme auxiliaires.",
+        "L’exploitation cite al-ʿArabī (الْعَرَبِيّ) al-Lawh et dresse les anges, de Gabriel (Jibrīl جبريل) de la révélation à Riḍwān (رضوان) gardien du Paradis."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "ḥafazah",
+          "fr": "les gardiens commis sur les serviteurs pour inscrire leurs œuvres",
+          "ar": "حَفَّزَهُ"
+        },
+        {
+          "translit": "ḥāfiẓ",
+          "fr": "le gardien au singulier : celui qui préserve la chose et l’empêche de la perte",
+          "ar": "حَافِظ"
+        },
+        {
+          "translit": "yaqbiḍ",
+          "fr": "il saisit, il retient : dit de l’Ange de la mort à l’égard des âmes",
+          "ar": "يقبض"
+        },
+        {
+          "translit": "al-arwāḥ",
+          "fr": "les âmes, ce par quoi les vivants ont la vie",
+          "ar": "أرواح"
+        },
+        {
+          "translit": "taklīf",
+          "fr": "l’imposition légale des charges, moment d’où la garde est due",
+          "ar": "تكليف"
+        },
+        {
+          "translit": "mubāḥ",
+          "fr": "l’acte indifférent, ni ordonné ni interdit, inscrit lui aussi par les scribes",
+          "ar": "مباح"
+        },
+        {
+          "translit": "luṭf",
+          "fr": "la prévenance divine envers les serviteurs, bénéfice de l’inscription des œuvres",
+          "ar": "لطف"
+        },
+        {
+          "translit": "tawaffī",
+          "fr": "le retrait de l’âme, attribué à Dieu et aux anges selon les lieux du Coran",
+          "ar": "توفي"
+        }
+      ],
+      "auteur": "IA-1, tour R892 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "16800": {
+      "resume": "Vingt-quatrième leçon du tawḥīd (تَوْحِيد) : la meilleure des générations est celle de ceux qui virent le Messager de Dieu et crurent en lui, puis ceux qui les suivent, puis leurs suiveurs ; les meilleurs des Compagnons sont les quatre califes bien guidés, dont la leçon donne l’ordre, l’allégeance, les durées de califat et les mérites.",
+      "notes": [
+        {
+          "cible": "Connaître la hiérarchie des générations et la cause de l’excellence de la génération du Prophète ﷺ et de ses Compagnons.",
+          "note": "L’objectif pose la hiérarchie des générations et la cause de l’excellence de la génération du Prophète, paix et salut sur lui, et de ses Compagnons ; la leçon veut saisir la supériorité des califes bien guidés et prendre pour modèle leur conduite. Le préambule montre le Messager ayant transmis le message, acquitté le dépôt et conseillé la Communauté, rejoignant le Compagnon suprême, al-Rafīq (الرفيق) al-Aʾlā (لا), et laissant une génération porteuse de la transmission de la religion."
+        },
+        {
+          "cible": "On a divergé sur la mesure du siècle (qarn), plusieurs avis, dont le plus solide : cent années.",
+          "note": "La hiérarchie : la génération des Compagnons, puis les Suivants (tābiʿūn التابعون) qui virent les Compagnons, puis leurs suiveurs ; sur la mesure du siècle (qarn), plusieurs avis, dont le plus solide : cent années. Témoins : la parole de Dieu (Āl آل ʿImrān عمران 110) et le hadith d’ʿImrān (عمران) b. Ḥuṣayn (حصين) du Ṣaḥīḥ (صحيح) d’al-Bukhārī (الْبُخَارِيّ), hadith 6695, avec la réserve du narrateur : des gens font des vœux sans les acquitter et témoignent sans être appelés."
+        },
+        {
+          "cible": "tous intègres (ʿudūl عدول), par la certification que Dieu Très-Haut en fit",
+          "note": "La supériorité des Compagnons est catégorique : tous intègres (ʿudūl عدول), par la certification divine et par le choix de la compagnie du Messager de Dieu. Les meilleurs sont les gens de al-Ḥudaybiyya (الحديبية), qui lui prêtèrent serment d’allégeance sous l’arbre (al-Fatḥ الْفَتْحُ 18) ; puis les gens de Badr, puis les dix annoncés du Paradis, dont les meilleurs sont les quatre califes, nommés khulafāʾ (الخلفاء) parce qu’ils succédèrent au Messager de Dieu dans les jugements."
+        },
+        {
+          "cible": "Il fut le premier à porter le titre de commandeur des croyants (amīr أمير al-muʾminīn أمير المؤمنين).",
+          "note": "Les notices dressent les quatre : Abū (أَبُو) Bakr al-Ṣiddīq (الصِّدِّيق), allégeance le jour même de la mort du Prophète par consensus, deux ans trois mois et trois jours de califat ; ʿUmar (عمر), désigné par Abū (أَبُو) Bakr, premier porteur du titre d’amīr (أمير) al-muʾminīn (المؤمنين), dix ans six mois et cinq nuits ; ʿUthmān (عثمان), Dhū (ذو) l-Nūrayn (ذو النورين), douze ans moins douze jours ; ʿAlī (عَلِيّ), kunya d’Abū (أَبُو) Turāb (التراب), quatre ans et neuf mois."
+        }
+      ],
+      "points": [
+        "La meilleure des générations est celle des Compagnons ; puis ceux qui les suivent, puis leurs suiveurs, avec un siècle de cent années.",
+        "Les meilleurs des Compagnons sont les gens de al-Ḥudaybiyya (الحديبية), puis les gens de Badr, puis les dix annoncés du Paradis.",
+        "Les Compagnons sont tous intègres (ʿudūl عدول), par la certification divine et le choix de la compagnie du Messager de Dieu.",
+        "Les quatre califes sont donnés dans l’ordre : Abū (أَبُو) Bakr, ʿUmar (عمر), ʿUthmān (عثمان), ʿAlī (عَلِيّ), que Dieu les agrée tous."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "yalūnahum",
+          "fr": "ceux qui les suivent : ils viennent après eux sans séparation",
+          "ar": "يَلُونَهُمْ"
+        },
+        {
+          "translit": "al-mahdiyyūn",
+          "fr": "guidés dans la droite voie : droits et droits en leur conduite",
+          "ar": "المَهْدِيُّونَ"
+        },
+        {
+          "translit": "tābiʿūn",
+          "fr": "les Suivants, génération qui vit les Compagnons et les suivit",
+          "ar": "التابعون"
+        },
+        {
+          "translit": "al-Ḥudaybiyya",
+          "fr": "le lieu du serment sous l’arbre, où la supériorité des Compagnons fut attestée",
+          "ar": "الحديبية"
+        },
+        {
+          "translit": "ʿudūl",
+          "fr": "intègres et justes : qualité établie pour tous les Compagnons",
+          "ar": "عدول"
+        },
+        {
+          "translit": "khulafāʾ",
+          "fr": "les califes, nommés ainsi parce qu’ils succédèrent au Messager de Dieu",
+          "ar": "الخلفاء"
+        },
+        {
+          "translit": "al-Ṣiddīq",
+          "fr": "le très véridique, surnom du premier calife",
+          "ar": "الصِّدِّيق"
+        },
+        {
+          "translit": "al-Fārūq",
+          "fr": "celui qui distingue le vrai du faux, surnom du second calife",
+          "ar": "الفَارُوقُ"
+        }
+      ],
+      "auteur": "IA-1, tour R892 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "16801": {
+      "resume": "Vingt-cinquième leçon du tawḥīd (تَوْحِيد) : les convenances envers les Compagnons (que Dieu les agrée) : les mentionner en la plus belle mention, se taire sur ce qui opposa des dissensions entre eux, leur chercher les plus belles issues et penser d’eux le meilleur ; ce qui advint entre eux fut effort d’interprétation (ijtihād اجتهاد), l’excellence étant établie pour tous.",
+      "notes": [
+        {
+          "cible": "Avoir présent à l’esprit l’obligation de vénérer les Compagnons et de penser d’eux le meilleur.",
+          "note": "L’objectif met en avant la station des Compagnons et l’obligation de les vénérer et de penser d’eux le meilleur. La mention en la plus belle des mentions est commandée, pour l’acquittement de l’ordre de les magnifier et de les aimer ; le Prophète, paix et salut sur lui, mit en garde de ne pas les prendre pour cible après lui, dans le hadith du Ṣaḥīḥ (صحيح) d’Ibn Ḥibbān (حبان), celui-là même de Tirmidhī (الترمذي) 3862 selon la leçon."
+        },
+        {
+          "cible": "lorsqu’il ﷺ faisait ses ablutions, ils s’empressaient vers son eau, au point d’en venir presque à se disputer",
+          "note": "Le second motif de l’amour est la beauté de leur compagnie du Prophète de la miséricorde : ils s’empressaient vers son eau d’ablutions, recueillaient chaque cheveu qui tombait de lui, baissaient leurs voix et ne fixaient pas leur regard, par vénération. Témoin de cette magnification : l’ambassade de ʿUrwa (عُرْوَةَ) b. Masʿūd (مَسْعُود) auprès de César, de Chosroès et du Négus, rapportée par al-Bayhaqī (الْبَيْهَقِيّ) dans al-Sunan."
+        },
+        {
+          "cible": "il est obligatoire, à tout musulman, d’interpréter selon la plus belle interprétation ce qui fut transmis d’eux par voie authentique",
+          "note": "Sur les dissensions, le silence est obligatoire, et l’interprétation selon la plus belle est due pour ce qui fut transmis par voie authentique. Ainsi du talion contre les assassins de ʿUthmān (عثمان) : ʿAlī (عَلِيّ) jugea que la stabilité de l’ordre primait, donnant la priorité au général ; Muʿāwiya (مُعَاوِيَة) exigeait le talion avant l’allégeance. Les gens de la Sunna en conviennent : effort d’interprétation (ijtihād اجتهاد), deux récompenses à qui atteint le juste, une à qui le manque."
+        },
+        {
+          "cible": "avec la force de leur science, l’enracinement de leur pied en la religion et la proximité de leur époque de celle des Compagnons",
+          "note": "La leçon éduque à la pudeur des imams : Mālik (مَالِك) et les savants, avec la force de leur science et la proximité de leur époque de celle des Compagnons, ne s’engageaient point en cela. Le juste est de détourner le regard, de tenir pour vrai l’effort d’interprétation en ce qui advint, l’excellence étant établie pour tous selon le hadith 3650 d’al-Bukhārī (الْبُخَارِيّ) ; l’exploitation médite le hadith du Mustadrak d’al-Ḥākim (الحاكم) sur le peuple qui croit sans avoir vu."
+        }
+      ],
+      "points": [
+        "Trois convenances envers les Compagnons (que Dieu les agrée) : la plus belle mention, le silence sur les dissensions, l’excuse et la bonne supposition.",
+        "L’amour des Compagnons est obligatoire pour trois motifs : leur caractère et leur conseil, leur belle compagnie du Prophète, l’amour que Dieu leur porte.",
+        "La dissension entre ʿAlī (عَلِيّ) et Muʿāwiya (مُعَاوِيَة) s’interprète comme effort d’interprétation (ijtihād اجتهاد) : deux récompenses à ʿAlī, une récompense à Muʿāwiya.",
+        "Les Compagnons sont comme l’œil : le remède de l’œil est de ne pas y toucher (rapport d’Abū أَبُو Saʿīd سَعِيد al-Khuḍrī الْخُضْرِيّ)."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "ijtihād",
+          "fr": "l’effort d’interprétation, qualité reconnue aux dissensions entre Compagnons",
+          "ar": "اجتهاد"
+        },
+        {
+          "translit": "yuẓann",
+          "fr": "qu’on suppose, qu’on tienne pour vrai : les plus belles voies à leur sujet",
+          "ar": "يظن"
+        },
+        {
+          "translit": "al-Ṣaḥāba",
+          "fr": "les Compagnons du Messager de Dieu, à mentionner en la plus belle des mentions",
+          "ar": "الصحابة"
+        },
+        {
+          "translit": "Muʿāwiya",
+          "fr": "le Compagnon qui exigeait le talion avant l’allégeance au jour de la dissension",
+          "ar": "مُعَاوِيَة"
+        },
+        {
+          "translit": "al-Jamal",
+          "fr": "la journée du Chameau, dissension interprétée par le même principe",
+          "ar": "جُمْلَةً"
+        },
+        {
+          "translit": "Uḥud",
+          "fr": "la montagne citée dans le hadith qui interdit d’insulter les Compagnons",
+          "ar": "أحد"
+        },
+        {
+          "translit": "ʿUrwa",
+          "fr": "le Compagnon ambassadeur auprès des rois, témoin de la magnification du Prophète",
+          "ar": "عُرْوَةَ"
+        },
+        {
+          "translit": "al-Khuḍrī",
+          "fr": "le Compagnon auteur du rapport de l’œil et de son remède",
+          "ar": "الْخُضْرِيّ"
+        }
+      ],
+      "auteur": "IA-1, tour R892 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "16802": {
+      "resume": "Vingt-sixième leçon du tawḥīd (تَوْحِيد) : l’obéissance aux imams des musulmans, détenteurs de leurs affaires et leurs savants, est obligatoire ; suivre les vertueux prédécesseurs et demander pardon pour eux ; abandonner la dispute (mirāʾ المراء) et la controverse en religion et toute innovation ; la leçon classe les innovations en cinq catégories, de l’obligatoire à l’interdite.",
+      "notes": [
+        {
+          "cible": "L’obéissance aux imams des musulmans et aux détenteurs de leurs affaires est obligatoire, en creed et en acte",
+          "note": "Le statut est ferme : l’obéissance aux imams des musulmans est obligatoire, en croyance et en acte, par l’exécution de leurs ordres et l’arrêt devant leurs interdits. L’auteur a réuni les deux exégèses d’ulī (إِلَيَّ) l-amr, gouverneurs et savants, en la parole de Dieu Très-Haut (al-Nisāʾ النساء 59) : par les détenteurs du commandement s’établissent les règles, se réforment les états et se conservent les honneurs et les biens ; leur obéir est obéir à Dieu et à Son Messager."
+        },
+        {
+          "cible": "Il est au musulman d’écouter et d’obéir en ce qu’il aime comme en ce qu’il déteste, tant qu’il ne lui est pas commandé une désobéissance",
+          "note": "La limite vient du hadith d’Ibn ʿUmar (عمر) rapporté par Muslim, hadith 1839 selon la leçon : ni écoute ni obéissance en la désobéissance. Suivre la voie des vertueux prédécesseurs, Compagnons et Suivants, relève des obligations légales, qu’ils l’aient reçue du Prophète ou qu’elle remonte à leur istinbāṭ (استنباط), leur dérivation ; Mālik (مَالِك) œuvrait selon l’accord des gens de Médine, et la fin de la Risāla (الرسالة) proclame : dans le suivi des vertueux prédécesseurs est le salut."
+        },
+        {
+          "cible": "Il n’est personne, dans la Communauté, qui n’ait envers eux une dette, en sa religion et en son monde d’ici-bas",
+          "note": "La demande de pardon pour les vertueux prédécesseurs est une obligation, pour le droit qu’ils ont sur ceux qui vinrent après eux (al-Ḥashr الحشر 10) : nul n’échappe à leur dette. La dispute (mirāʾ المراء) et la controverse (jidāl الجدال), elles, logent le doute dans le cœur et font paraître rivalité, orgueil, envie et rancune ; Mālik (مَالِك) dit de cette controverse qu’elle n’est rien de la religion, la réfutation du faux demeurant permise sans obstination."
+        },
+        {
+          "cible": "Le sens de « ce qui n’en est pas »",
+          "note": "L’abandon de ce qu’ont innové les innovateurs est obligatoire par le Livre et la Sunna : hadith de ʿĀʾisha (عَائِشَة) (al-Bukhārī الْبُخَارِيّ 2697) et de Jābir (جَابِر) (Muslim 867, toute innovation est égarement). Le sens de « ce qui n’en est pas » s’entend des visées (maqāṣid مقاصد) et des règles ; les vers d’Ibn Ghāzī (الغازي) classent les innovations en cinq, de l’obligatoire, tel l’écrit de la science et les points du muṣḥaf (مُصْحَف), à l’interdite."
+        }
+      ],
+      "points": [
+        "L’obéissance aux détenteurs de l’autorité et aux savants est obligatoire en croyance et en acte, hors toute désobéissance.",
+        "Suivre les vertueux prédécesseurs et demander pardon pour eux est une dette de chacun au prorata de ce qui lui parvint d’eux.",
+        "La dispute et la controverse en religion logent le doute dans le cœur ; leur abandon est une obligation légale.",
+        "L’abandon de ce qu’ont innové les innovateurs est obligatoire ; les innovations se répartissent en cinq, de l’obligatoire à l’interdite."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "aʾimmat",
+          "fr": "les imams : ceux qui se chargent des affaires des musulmans",
+          "ar": "أئمة"
+        },
+        {
+          "translit": "wulāt",
+          "fr": "les détenteurs : ceux qui prennent en charge les affaires d’autrui",
+          "ar": "الوُلَاة"
+        },
+        {
+          "translit": "iqtifāʾ",
+          "fr": "la poursuite des traces, c’est-à-dire le suivi des prédécesseurs",
+          "ar": "اقتفاء"
+        },
+        {
+          "translit": "mirāʾ",
+          "fr": "la dispute : la controverse et le contentieux en religion",
+          "ar": "المراء"
+        },
+        {
+          "translit": "jidāl",
+          "fr": "la controverse, dont l’abandon est obligatoire avec celui de la dispute",
+          "ar": "الجدال"
+        },
+        {
+          "translit": "aḥdatha",
+          "fr": "a innové, a forgé : dit de ce que les innovateurs introduisent",
+          "ar": "أَحْدَثَ"
+        },
+        {
+          "translit": "istinbāṭ",
+          "fr": "la dérivation, source légitime des règles chez les vertueux prédécesseurs",
+          "ar": "استنباط"
+        },
+        {
+          "translit": "muṣḥaf",
+          "fr": "la copie écrite du Coran, dont les points furent une innovation utile",
+          "ar": "مُصْحَف"
+        }
+      ],
+      "auteur": "IA-1, tour R892 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "16805": {
+      "resume": "Cette unité liste les notices biographiques des figures citées dans les leçons du Tawḥīd (التوحيد) : douze ulémas et imams, depuis al-Manūfī (المنوفي), auteur du commentaire retenu, jusqu’à Ibn ʿAṭiyya (عطية), l’exégète de Grenade. Chaque notice donne le nom, l’école, les œuvres célèbres et la date du décès, pour ancrer la chaîne des commentateurs de la Risāla (الرسالة).",
+      "notes": [
+        {
+          "cible": "il a six commentaires de la Risāla, dont le plus célèbre est Kifāyat al-ṭālib al-rabbānī",
+          "note": "La première notice présente al-Manūfī (المنوفي), l’auteur du commentaire adopté pour ce livre : six commentaires de la Risāla (الرسالة) à son actif, dont le plus célèbre est Kifāyat (كِفَايَة) al-ṭālib (الطَّالِب) al-rabbānī (كِفَايَة الطَّالِب الرَّبَّانِي), plus d’autres œuvres, et la date du décès, 939 H. Le portrait se réduit au nécessaire : nom complet, œuvre de référence, année ; méthode reprise par toutes les notices suivantes."
+        },
+        {
+          "cible": "sur le commentaire d’Abū (أَبُو) l-Ḥasan de la Risāla, une ḥāshiya sur l’Alfiyya (ألفية) d’al-ʿIrāqī",
+          "note": "Al-ʿAdawī (العدوي) est présenté comme malikite établi en Égypte, connu comme al-Ṣaʿīdī (الصعيدي) : ses nombreux ouvrages incluent une ḥāshiya (حاشية) sur le commentaire laissé par Abū (أَبُو) l-Ḥasan (الحسن) et une autre sur l’Alfiyya par al-ʿIrāqī (العِرَاقِيّ). Le terme glose éclaire le genre : la ḥāshiya commente un commentaire, chaîne savante que l’élève découvre entre le manuel, la Risāla (الرسالة) et la tradition."
+        },
+        {
+          "cible": "né en 97 H à Kūfa (الكوفة), en Irak; mort en 161 H, à soixante-trois ans",
+          "note": "Sufyān (سُفْيَان) al-Thawrī (الثوري) est la seule figure datée à la naissance comme au décès : né en 97 H à Kūfa (الكوفة), en Irak, mort en 161 H à soixante-trois ans. Le manuel le donne comme imâm célèbre de la génération des suiveurs des Suivants, pris pour modèle. Cette notice soutient la leçon sur la hiérarchie des générations, où l’élève apprend à situer chaque figure."
+        },
+        {
+          "cible": "[C’est lui que vise le vers de la leçon dix-neuf, identification documentée: al-Tanbīh wa-l-irshād, p. 236.]",
+          "note": "Al-Ḍarīr (الضرير), originaire de Saraqusṭa (سرقسطة) (Saragosse), en Andalus, établi à Marrakech, reçoit une note éditoriale : le vers de la leçon dix-neuf le vise, identification documentée dans Al-Tanbīh (التَّنْبِيه) wa-l-irshād (إرشاد), page 236. Le manuel relie ainsi la notice à une leçon précise du livre ; l’élève apprend qu’une figure citée se retrouve par son œuvre et son époque."
+        }
+      ],
+      "points": [
+        "Douze notices se lisent comme un répertoire : nom, école, œuvres, date du décès en années de l’hégire, rien de plus.",
+        "Les dates courent de 422 H pour le qāḍī (القاضي) ʿAbd (عبد) al-Wahhāb (الْوَهَّاب) à 1241 H pour al-Ṣāwī (الصاوي), sur cinq siècles de commentaire.",
+        "Chaque notice se limite aux éléments donnés : le manuel ne complète ni les biographies ni les listes d’œuvres."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "tarājim",
+          "fr": "notices biographiques des savants",
+          "ar": "تراجم"
+        },
+        {
+          "translit": "Kifāyat",
+          "fr": "suffisance : titre du commentaire principal du livre",
+          "ar": "كِفَايَة"
+        },
+        {
+          "translit": "ḥāshiya",
+          "fr": "glose savante apposée à un commentaire",
+          "ar": "حاشية"
+        },
+        {
+          "translit": "qāḍī",
+          "fr": "juge",
+          "ar": "القاضي"
+        },
+        {
+          "translit": "ʿārif",
+          "fr": "connaisseur de Dieu par expérience spirituelle",
+          "ar": "عَارِفٍ"
+        },
+        {
+          "translit": "ḥāfiẓ",
+          "fr": "traditionniste gardien des hadiths",
+          "ar": "حَافِظ"
+        },
+        {
+          "translit": "tafsīr",
+          "fr": "exégèse du texte coranique",
+          "ar": "تَفْسِير"
+        },
+        {
+          "translit": "ustādh",
+          "fr": "maître, professeur",
+          "ar": "الأستاذ"
+        }
+      ],
+      "auteur": "IA-1, tour R892 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "16806": {
+      "resume": "Le manuel liste les sources et références des leçons du Tawḥīd (التوحيد) : le Noble Coran en transmission de Warsh, des livres de croyance, d’exégèse et de hadith, et des commentaires de la Risāla (الرسالة). Chaque entrée nomme l’auteur, l’éditeur et la date ; une note sur le muṣḥaf (مُصْحَف) maghrébin explique les écarts de numérotation des versets.",
+      "notes": [
+        {
+          "cible": "Le Noble Coran, transmission de Warsh (ورش) ʿan (عن) Nāfiʿ (نافع), selon le décompte du muṣḥaf (مُصْحَف).",
+          "note": "La première source est le Noble Coran, en transmission de Warsh ʿan (عن) Nāfiʿ (نافع), selon le décompte du muṣḥaf (مُصْحَف). Le manuel précise que le muṣḥaf de référence est le muṣḥaf maghrébin, d’où les écarts de numérotation des versets par rapport au décompte de Ḥafṣ (حفص), documentés au fil des leçons ; les textes cités suivent la leçon du corpus. L’élève comprend ainsi pourquoi les numéros diffèrent parfois."
+        },
+        {
+          "cible": "Tafsīr (تَفْسِير) Ibn Kathīr, d’Abū (أَبُو) l-Fidāʾ (الفداء) Ismāʿīl (إِسْمَاعِيل) b. Kathīr (كثير) al-Dimashqī",
+          "note": "L’exégèse repose sur trois titres : le Tafsīr (تَفْسِير) de Ibn Kathīr (كثير), donné avec son éditeur et sa date ; al-Jāmiʿ (الْجَامِع) li-aḥkām (لِأَحْكَام) al-Qurʾān (الجَامِع لِأَحْكَام القُرْآن) par al-Qurṭubī (الْقُرْطُبِيّ) ; et Al-Muḥarrar (المُحَرَّر) al-wajīz (المُحَرَّر الوَجِيز) d’Ibn ʿAṭiyya (عطية), présent aussi dans les notices. Chaque entrée porte ses coordonnées, Beyrouth ou Dār (دَار) Ṭayba (طيبة), pour apprendre à citer précisément."
+        },
+        {
+          "cible": "Ṣaḥīḥ d’al-Bukhārī, d’Abū (أَبُو) ʿAbd Allāh (اللَّه) Muḥammad (مُحَمَّدٌ) b. Ismāʿīl al-Bukhārī (الْبُخَارِيّ)",
+          "note": "Les recueils de hadith forment le bloc le plus fourni : le Ṣaḥīḥ (صحيح) signé al-Bukhārī (الْبُخَارِيّ) et le Ṣaḥīḥ Muslim avec leurs éditions datées ; les Sunan de Abū (أَبُو) Dāwūd (دَاوُدُ) et de l’imam al-Tirmidhī (التِّرْمِذِيّ) ; Al-Sunan al-kubrā (السنن الكبرى) par al-Bayhaqī (الْبَيْهَقِيّ) et Al-Mustadrak ʿalā (على) l-ṣaḥīḥayn (المستدرك على الصحيحين) par al-Ḥākim (الحاكم), avec les éditeurs scientifiques nommés. L’élève voit ainsi le socle hadithique des leçons."
+        },
+        {
+          "cible": "sur le commentaire d’Abū (أَبُو) l-Ḥasan de la Risāla, intitulé Kifāyat al-ṭālib al-rabbānī",
+          "note": "Les commentaires de la Risāla (الرسالة) jalonnent la liste : la ḥāshiya (حاشية) d’al-ʿAdawī (العَدَوِيّ) sur le commentaire laissé par Abū (أَبُو) l-Ḥasan (الحسن), les commentaires de Zarrūq (زروق) et de Qāsim (القاسم) al-Tanūkhī (التنوخي), et Kifāyat (كِفَايَة) al-ṭālib (الطَّالِب) al-rabbānī (كِفَايَة الطَّالِب الرَّبَّانِي) lui-même. Autour, la Jawharat al-tawḥīd (جوهرة التوحيد) par Ibrāhīm (إِبْرَاهِيمُ) al-Laqānī (اللقاني), les livres de croyance par al-Maqqarī (المقري) et par al-Ḍarīr (الضرير), plus les lexiques : l’élève identifie chaque outil employé en classe."
+        }
+      ],
+      "points": [
+        "La première source est le Noble Coran en transmission de Warsh, ce qui explique les écarts de numérotation avec le décompte de Ḥafṣ (حفص).",
+        "Chaque référence donne auteur, éditeur, lieu et année : l’élève s’entraîne à citer les livres avec leurs coordonnées.",
+        "La liste réunit exégèse, recueils de hadith, livres de croyance, lexiques et commentaires de la Risāla (الرسالة), sans ajouter aucun titre absent du manuel."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "muṣḥaf",
+          "fr": "copie codifiée du Coran selon un décompte",
+          "ar": "مُصْحَف"
+        },
+        {
+          "translit": "Warsh",
+          "fr": "lecture coranique médinoise, base du muṣḥaf maghrébin",
+          "ar": "ورش"
+        },
+        {
+          "translit": "Ḥafṣ",
+          "fr": "lecture coranique dont le décompte domine en Orient",
+          "ar": "حفص"
+        },
+        {
+          "translit": "Ṣaḥīḥ",
+          "fr": "recueil de hadiths réputé authentique",
+          "ar": "صحيح"
+        },
+        {
+          "translit": "Sunan",
+          "fr": "recueil de hadiths classé par chapitres de droit",
+          "ar": "السنن الكبرى"
+        },
+        {
+          "translit": "ḥāshiya",
+          "fr": "glose savante apposée à un commentaire",
+          "ar": "حاشية"
+        },
+        {
+          "translit": "matn",
+          "fr": "texte de base mémorisé, ici celui de la Risāla",
+          "ar": "مَتْن"
+        },
+        {
+          "translit": "Al-Mustadrak",
+          "fr": "recueil qui vient compléter les deux recueils authentiques",
+          "ar": "المستدرك على الصحيحين"
+        }
+      ],
+      "auteur": "IA-1, tour R892 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    },
+    "muqaddima": {
+      "resume": "La matière du Tawḥīd (التوحيد) s’ouvre sur l’introduction de la Risāla (الرسالة) d’Ibn Abī (أَبِي) Zayd al-Qayrawānī (الْقَيْرَوَانِيّ), juriste du Maghreb, avec le commentaire Kifāyat (كِفَايَة) al-ṭālib (الطَّالِب) al-rabbānī (كِفَايَة الطَّالِب الرَّبَّانِي) d’Abū (أَبُو) l-Ḥasan (الحسن) ; elle annonce la doctrine des gens de la Sunna selon l’imam Mālik (مَالِك) : attributs, décret, invisibles, droits des envoyés et des Compagnons.",
+      "notes": [
+        {
+          "note": "La page d’ouverture fixe l’assise du livre : la matière de l’enseignement secondaire traditionnel (taʿlīm تَعْلِيم ʿatīq تَعْلِيم عَتِيق) s’ouvre sur l’introduction de la Risāla (الرسالة) d’Ibn Abī (أَبِي) Zayd al-Qayrawānī (الْقَيْرَوَانِيّ), juriste du Maghreb et imam des malikites de son époque, mort en 386 H. ; dès l’ouverture, l’ouvrage nomme le matn et son commentaire.",
+          "cible": "sur l’introduction de la Risāla (الرسالة) de l’imam Abū (أَبُو) Muḥammad (مُحَمَّدٌ) ʿAbd (عبد) Allāh (اللَّه) b.Abī (أَبِي) Zayd al-Qayrawānī (الْقَيْرَوَانِيّ) (m. 386 H.)"
+        },
+        {
+          "note": "Le programme de la matière est énuméré en quatre masses : la nécessité des attributs de Dieu, Puissant et Majestueux, et l’impossibilité de leurs contraires ; le décret et la prédestination (qaḍāʾ قَضَاء et qadar) ; la foi en la totalité des réalités invisibles ; ce qui est dû aux envoyés et aux Compagnons. Cette liste donne à l’élève la carte du chapitre du tawḥīd (تَوْحِيد) selon l’école de l’imam Mālik (مَالِك).",
+          "cible": "les attributs de Dieu, Puissant et Majestueux, leur nécessité et l’impossibilité de leurs contraires; le décret et la prédestination (qaḍāʾ قَضَاء wa-l-qadar القضاء والقدر)"
+        },
+        {
+          "note": "Le livre est lu avec le commentaire Kifāyat (كِفَايَة) al-ṭālib (الطَّالِب) al-rabbānī (كِفَايَة الطَّالِب الرَّبَّانِي) d’Abū (أَبُو) l-Ḥasan (الحسن), dont le titre est rendu par « Le suffisant du disciple voué au Seigneur » ; la page précise que ce commentaire est celui qui est agréé dans l’enseignement traditionnel marocain. La lecture du matn s’appuie ainsi sur un commentaire reçu, non sur une lecture libre.",
+          "cible": "avec le commentaire Kifāyat (كِفَايَة) al-ṭālib (الطَّالِب) al-rabbānī (كِفَايَة الطَّالِب الرَّبَّانِي) [« Le suffisant du disciple voué au Seigneur »] d’Abū l-Ḥasan (الحسن)"
+        },
+        {
+          "note": "La clôture de la phrase, « en une langue pédagogique simplifiée », fixe le ton du manuel : la doctrine des gens de la Sunna selon l’école de l’imam Mālik (مَالِك) est donnée aux élèves sans pesanteur technique. Le commentaire suit cette ligne : les quatre masses de la matière, attributs, décret, invisibles, droits des envoyés et des Compagnons, sont à saisir telles quelles, avant toute discussion plus fine.",
+          "cible": "ce qui est dû aux envoyés et aux Compagnons, en une langue pédagogique simplifiée"
+        }
+      ],
+      "points": [
+        "La matière de première année du secondaire traditionnel s’ouvre sur l’introduction de la Risāla (الرسالة) d’Ibn Abī (أَبِي) Zayd al-Qayrawānī (الْقَيْرَوَانِيّ) (m. 386 H.).",
+        "Le commentaire agréé dans l’enseignement traditionnel marocain est la Kifāyat (كِفَايَة) al-ṭālib (الطَّالِب) al-rabbānī (كِفَايَة الطَّالِب الرَّبَّانِي) d’Abū (أَبُو) l-Ḥasan (الحسن).",
+        "La doctrine sunnite selon l’imam Mālik (مَالِك) couvre les attributs, le décret et la prédestination, les invisibles, les droits des envoyés et des Compagnons."
+      ],
+      "vocabulaire": [
+        {
+          "translit": "Tawḥīd",
+          "fr": "l’unicité divine, objet et titre de la matière",
+          "ar": "التوحيد"
+        },
+        {
+          "translit": "Risāla",
+          "fr": "l’épitre d’Ibn Abī Zayd dont l’introduction porte le chapitre",
+          "ar": "الرسالة"
+        },
+        {
+          "translit": "Kifāyat",
+          "fr": "le suffisant, premier terme du titre du commentaire",
+          "ar": "كِفَايَة"
+        },
+        {
+          "translit": "al-ṭālib",
+          "fr": "le disciple, second terme du titre du commentaire",
+          "ar": "الطَّالِب"
+        },
+        {
+          "translit": "al-rabbānī",
+          "fr": "voué au Seigneur, dernier terme du titre du commentaire",
+          "ar": "كِفَايَة الطَّالِب الرَّبَّانِي"
+        },
+        {
+          "translit": "l-Ḥasan",
+          "fr": "Abū l-Ḥasan, commentateur agréé de la Risāla",
+          "ar": "الحسن"
+        },
+        {
+          "translit": "taʿlīm",
+          "fr": "l’enseignement traditionnel dit ʿatīq du cycle secondaire",
+          "ar": "تَعْلِيم"
+        },
+        {
+          "translit": "Sunna",
+          "fr": "la voie prophétique ; ses gens sont les sunnites",
+          "ar": "سُنَّة"
+        }
+      ],
+      "auteur": "IA-1, tour R892 (30/12/2026)",
+      "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+    }
+  }
+}
