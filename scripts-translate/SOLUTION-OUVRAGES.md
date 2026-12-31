@@ -126,3 +126,45 @@ voyant « Production autonome » battant dans le pied de page du site).
   par l'expérience — run_count s'incrémente, zéro exécution). Le moteur vit dans la
   machine (superviseur v4). Le cron « MÉMOIRE OUVRAGES » vaut donc comme STOCKAGE
   DURABLE lisible, et comme sonde de réparation éventuelle du canal.
+
+## 8. ADDENDUM R894 (2026-12-31) — LE PORTAIL EST REVENU : ÉTAT VÉRIFIÉ
+
+> Vérification exhaustive demandée par l'utilisateur (« TU PEUX VERIFIER TOUTES
+> LES SOURCES ») le jour de la réouverture. 1009 sources sondées (double passe,
+> re-sondée après recyclage du bac avec résultats identiques). Détail machine :
+> `content/verif-sources-2026-12-31.json` ; journal : `scripts-translate/verif-sources-R894.txt`.
+
+- **Le portail est revenu EN FORME** : accueil 200 (nouvelle version Drupal,
+  simple_sitemap), sitemap.xml 200 — mais **1591 URLs SANS AUCUNE page de
+  curriculum** (المواعيد 658, الاصلاح 178, التوريد 158…).
+- **La section officielle التعليم العتيق est « en construction »** (constat
+  serveur sur مواقع-الوزارة/التعليم-العتيق-ومحو-الأمية) — curriculum NON republié.
+- **100 % des sources curriculum enregistrées restent MORTES** :
+  185/185 pages de l'ancien arbre (source-tree.json) → 404 ;
+  816/816 pdfUrl `/images/2024|2025|2026|2017` → 404 (arbres définitivement morts,
+  le re-mapping se fera sur la NOUVELLE structure quand elle paraîtra).
+- **Les 522 sandbox ne sont PAS des pannes** : accueil/sitemap passent, les pages
+  à slugs arabes lourdes répondent 522 en direct sandbox mais chargent via fetch
+  serveur (WebFetch) → blocage/throttling IP du sandbox, contre-sonder côté serveur.
+- **Sources officielles VIVANTES vérifiées ce jour (les seules)** :
+  - `sira-3es` → PDF Google Drive `1B9eKUiN1vR5-_Rxx-z0WkKV3qVbEn5Rx` :
+    **md5 20ee2f12abcf3af6b5ef0795bffad628 ≡ content/textbooks/sira-3-thanawi.pdf
+    versionné** (47 652 986 o, 140 p.) — la copie du dépôt EST l'original officiel.
+  - `fiqh-2es` → PDF Google Drive `1d0gjskFIfIgFrFzoiqhB4G3sw21h_AN3` :
+    200, 59 184 631 o, 236 p., md5 39dcb3b5e197b19fe800a581ceb5022b (non versionné,
+    empreinte consignée). Les deux sont des scans sans couche texte.
+- **Fidélité du contenu hébergé** : faraid-tanawi-2 ↔ PDF officiel versionné
+  (`faraid-2-thanawi-text.pdf`, couche texte 228 891 o) — passages verbatim du
+  préambule ministériel retrouvés ; les textes CMS du portail diffèrent
+  rédactionnellement du livre imprimé (concordance partielle attendue) ;
+  **zéro indice de fabrication** (détail : scripts/r894-fidelite-resultats.json).
+- **Wayback** : archive.org + web.archive.org bloqués réseau sandbox ce tour ;
+  côté serveur, pas d'instantané du PDF الرسم-و-الضبط-الخامس-ابتدائي testé.
+- **SONDE NOUVELLE** : `scripts-translate/veille-republication.sh` — à lancer à
+  chaque tour avec le canari ; verdict REPUB|REPUBLIE (exit 10) dès que des liens
+  كتب/دروس/PDF apparaissent sur la section → lancer le re-crawl + re-mapping des
+  888 pdfOnly puis des 969 docIds CMS. État de base 31-12 : EN-CONSTRUCTION (522
+  direct sandbox → contre-sonder côté serveur avant tout verdict définitif).
+- **Les routes A (archive.org) / B (page_reader) / C (doublons) restent la matière
+  de secours** ; la Route A était bloquée réseau au tour R894 (suspendue localement,
+  non invalidée).

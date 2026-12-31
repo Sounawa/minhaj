@@ -1,0 +1,38 @@
+VÉRIFICATION DES SOURCES — R894 — 2026-12-31
+Contexte : portail habous.gov.ma de retour (nouvelle version). Mission utilisateur : vérifier TOUTES les sources.
+
+1) CANARI + REPRISE (règle cx')
+   PORTE|OUVERTE — bannière de maintenance absente ; accueil 200 (101 262 o).
+   Sonde C reprise-portail.sh : les 5 anciens arbres /images/* → 404.
+
+2) SONDE EXHAUSTIVE (1007 sources)
+   arbre (185 pages du vieil arbre source-tree.json) : 185/185 → 404
+   pdf habous (816 pdfUrl distincts /images/2024|2025|2026|2017) : 816/816 → 404
+   pdf drive.google (2) : 2/2 → 200
+   état : accueil 200 ; sitemap.xml 200 (1591 URLs) ; bibliothèque numérique, sous-site atiq, direction atiq, search → 522 direct sandbox
+
+3) CONTRE-SONDES SERVEUR (WebFetch)
+   المكتبة الرقمية : charge côté serveur — sections أحدث الإصدارات/المحاور ; liens التعليم العتيق (id=15) et منصة مدرسة ابن يوسف (id=101)
+   مواقع-الوزارة/التعليم-العتيق-ومحو-الأمية : « la section est actuellement en construction » — curriculum NON republié
+   → les 522 sont un blocage/throttling IP du sandbox, pas une panne du portail
+
+4) SITEMAP NOUVEAU PORTAIL
+   1591 URLs : المواعيد 658, الاصلاح 178, التوريد 158, البناء 138, الأشغال 132… AUCUNE page de كتب/دروس التعليم العتيق
+
+5) PDF GOOGLE DRIVE OFFICIELS
+   sira-3es 1B9eKUiN1vR5-_Rxx-z0WkKV3qVbEn5Rx : 200, 47 652 986 o, 140 pages, md5 20ee2f12abcf3af6b5ef0795bffad628
+     ≡ md5 IDENTIQUE à content/textbooks/sira-3-thanawi.pdf versionné → la copie du dépôt EST l'original officiel vivant
+   fiqh-2es 1d0gjskFIfIgFrFzoiqhB4G3sw21h_AN3 : 200, 59 184 631 o, 236 pages, md5 39dcb3b5e197b19fe800a581ceb5022b (non versionné, empreinte consignée)
+   Les deux : scans PyPDF3 sans couche texte.
+
+6) FIDÉLITÉ DU CONTENU HÉBERGÉ
+   faraid-tanawi-2 ↔ faraid-2-thanawi-text.pdf (versionné, couche texte 228 891 o) : passages verbatim du préambule ministériel retrouvés ;
+   textes CMS du portail ≠ livre imprimé rédactionnellement — concordance partielle attendue, 0 indice de fabrication.
+   faraid-3-thanawi.pdf, sira-3-thanawi.pdf : scans sans couche texte → confrontation textuelle impossible sans OCR.
+
+7) WAYBACK
+   archive.org + web.archive.org bloqués réseau sandbox ce tour ; côté serveur : pas d'instantané du PDF الرسم-و-الضبط testé.
+
+CONCLUSION : portail revenu EN FORME mais curriculum non republié (page officielle « en construction »).
+100 % des sources curriculum enregistrées restent mortes (185 pages + 816 PDF). Sources officielles vivantes vérifiées : 2 PDF Google Drive.
+Détail machine complet : content/verif-sources-2026-12-31.json (1007 résultats + synthèse).
