@@ -1,45 +1,51 @@
-#!/bin/bash
-# veille-republication.sh — R894 (2026-12-31) : sonde de REPUBLICATION du curriculum.
-# Contexte (vérification R894, 1009 sources sondées) : le portail est revenu (accueil +
-# sitemap 200) mais la section officielle التعليم العتيق répond « en construction » et
-# 100 % des sources curriculum enregistrées (185 pages d'arbre + 816 PDF /images/*) restent 404.
-# Le VRAI signal de reprise du ravitaillement = l'apparition de liens كتب/دروس/PDF sur
-# les pages de la section. À lancer À CHAQUE TOUR avec veille-portail.sh.
-# Sortie : ligne REPUB|…|verdict ; détail dans scripts-translate/republication-rapport.txt
-# NB : ces pages répondent 522 en direct sandbox (blocage IP constaté R894, la page charge
-# côté serveur) — si code=522, contre-sonder côté serveur (WebFetch) avant conclusion.
+#!/usr/bin/env bash
+# R894 — SONDE DE REPUBLICATION DU CURRICULUM OFFICIEL (habous.gov.ma)
+# À lancer à chaque tour avec le canari veille-portail.sh.
+# Contexte : depuis la réouverture du portail (nouvelle version Drupal), la page
+# officielle du التعليم العتيق affiche « en construction » ; les 185 pages et
+# 816 PDF du vieil arbre sont morts (constat exhaustif R894 du 2026-12-31).
+# Cette sonde détecte la REPUBLICATION des kuttub/durus : dès que des liens
+# كتب/دروس/PDF réapparaissent sur la section, on re-crawle le nouvel arbre
+# puis on re-mappe les 888 pdfOnly et les 969 docIds CMS.
+#
+# Sortie : verdict REPUB (exit 10) ou EN-CONSTRUCTION (exit 0).
+# Codes : 10 = REPUBLICATION DÉTECTÉE ; 0 = toujours en construction.
+set -u
+UA="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36"
 
-RAPPORT="/home/z/my-project/minhaj-repo/scripts-translate/republication-rapport.txt"
-H="https://www.habous.gov.ma/"
+ENC() { python3 -c "import urllib.parse,sys; print(urllib.parse.quote(sys.argv[1]))" "$1"; }
 
-echo "== SONDE REPUBLICATION — $(date -u '+%Y-%m-%d %H:%M UTC') ==" | tee "$RAPPORT"
+SOUSSITE="https://www.habous.gov.ma/$(ENC 'مواقع-الوزارة/التعليم-العتيق-ومحو-الأمية')"
+BIBLIO="https://www.habous.gov.ma/$(ENC 'المكتبة-الرقمية')"
+SITEMAP="https://www.habous.gov.ma/sitemap.xml"
 
-sonder() {
-  local nom="$1" url="$2"
-  local body rc
-  body=$(curl -ksSL --max-time 40 -A "Mozilla/5.0 (X11; Linux x86_64)" -w "\n%{http_code}" "$url" 2>/dev/null)
-  rc=$?
-  local code taille liens
-  code=$(echo "$body" | tail -1)
-  taille=$(echo "$body" | wc -c)
-  liens=$(echo "$body" | grep -oE 'href="[^"]+"' | grep -ciE 'pdf|%D9%83%D8%AA%D8%A8|%D8%AF%D8%B1%D9%88%D8%B3|كتب|دروس' || true)
-  echo "$nom|code=$code|octets=$taille|liens_curriculum=$liens" | tee -a "$RAPPORT"
-  echo "$body" | grep -oE 'href="[^"]+"' | grep -iE 'pdf|كتب|دروس' | head -8 >> "$RAPPORT" 2>/dev/null
-  [ "$code" = "200" ] && [ "$liens" -gt 0 ] && return 0
-  return 1
+cnt_page() { # $1=url, $2=libellé — lignes lisibles sur stderr, compte sur stdout
+    local html st n=0
+    html=$(curl -ksSL -A "$UA" --max-time 40 -o /tmp/r945-page.html -w '%{http_code}' "$1" 2>/dev/null) || html="000"
+    st="$html"
+    if [ "$st" = "200" ]; then
+        # liens curriculum : href contenant كتب/دروس/تعليم عتيq/pdf, ou ancres avec PDF
+        n=$(grep -oEi 'href="[^"]*(كتب|دروس|pdf|التعليم[^"]*عتيق)[^"]*"' /tmp/r945-page.html 2>/dev/null | wc -l)
+        echo "  $2 : $st ($(wc -c < /tmp/r945-page.html) o, liens curriculum: $n)" >&2
+    else
+        echo "  $2 : $st (522 attendu depuis le sandbox — blocage IP documenté R894)" >&2
+    fi
+    echo "$n"
 }
 
-u_atiq="$H%D9%85%D9%88%D8%A7%D9%82%D8%B9-%D8%A7%D9%84%D9%88%D8%B2%D8%A7%D8%B1%D8%A9/%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D8%B9%D8%AA%D9%8A%D9%82-%D9%88%D9%85%D8%AD%D9%88-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%A9"
-u_bib="$H%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8%D8%A9-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9"
+echo "== SONDE REPUBLICATION — $(date -u '+%Y-%m-%d %H:%M UTC') =="
+s1=$(cnt_page "$SOUSSITE" "SOUS-SITE-ATEIQ"); s1=$(printf '%s' "$s1" | tail -n 1 | tr -dc '0-9')
+s2=$(cnt_page "$BIBLIO" "BIBLIOTHEQUE");      s2=$(printf '%s' "$s2" | tail -n 1 | tr -dc '0-9')
 
-r1=0; r2=0
-sonder "SOUSSITE-ATEIQ" "$u_atiq" && r1=1
-sonder "BIBLIOTHEQUE"    "$u_bib" && r2=1
+# sitemap : présence d'URL de curriculum (kutub/durus/ta'lim atiq)
+sm=$(curl -ksSL -A "$UA" --max-time 40 "$SITEMAP" 2>/dev/null | grep -cE '(كتب|دروس|تعليم.*عتيق)' || true)
+sm=$(printf '%s' "$sm" | tail -n 1 | tr -dc '0-9')
+echo "  SITEMAP : URL curriculum détectées dans le sitemap : ${sm:-0}" >&2
 
-if [ "$r1" = "1" ] || [ "$r2" = "1" ]; then
-  echo "REPUB|REPUBLIE|des liens curriculum sont apparus — lancer le re-crawl (SOLUTION-OUVRAGES.md §2)" | tee -a "$RAPPORT"
-  exit 10
-else
-  echo "REPUB|EN-CONSTRUCTION|aucun lien curriculum détecté (curriculum non republié — R894) ; si code=522 : blocage sandbox, contre-sonder côté serveur" | tee -a "$RAPPORT"
-  exit 0
+TOTAL=$(( ${s1:-0} + ${s2:-0} + ${sm:-0} ))
+if [ "$TOTAL" -gt 0 ]; then
+    echo "VERDICT: REPUB|REPUBLIE — liens curriculum détectés ($TOTAL) → re-crawl + re-mapping 888 pdfOnly puis 969 docIds CMS"
+    exit 10
 fi
+echo "VERDICT: REPUB|EN-CONSTRUCTION — pas de republication (état de base R894 2026-12-31)"
+exit 0

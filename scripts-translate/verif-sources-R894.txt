@@ -5,7 +5,7 @@ Contexte : portail habous.gov.ma de retour (nouvelle version). Mission utilisate
    PORTE|OUVERTE — bannière de maintenance absente ; accueil 200 (101 262 o).
    Sonde C reprise-portail.sh : les 5 anciens arbres /images/* → 404.
 
-2) SONDE EXHAUSTIVE (1007 sources)
+2) SONDE EXHAUSTIVE (1009 sources : 185 arbre + 818 pdf + 6 états)
    arbre (185 pages du vieil arbre source-tree.json) : 185/185 → 404
    pdf habous (816 pdfUrl distincts /images/2024|2025|2026|2017) : 816/816 → 404
    pdf drive.google (2) : 2/2 → 200
@@ -35,4 +35,4 @@ Contexte : portail habous.gov.ma de retour (nouvelle version). Mission utilisate
 
 CONCLUSION : portail revenu EN FORME mais curriculum non republié (page officielle « en construction »).
 100 % des sources curriculum enregistrées restent mortes (185 pages + 816 PDF). Sources officielles vivantes vérifiées : 2 PDF Google Drive.
-Détail machine complet : content/verif-sources-2026-12-31.json (1007 résultats + synthèse).
+Détail machine complet : content/verif-sources-2026-12-31.json (1009 résultats + synthèse).
