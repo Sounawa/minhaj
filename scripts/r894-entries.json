@@ -1,0 +1,2053 @@
+{
+ "muqaddima": {
+  "resume": "Cette présentation situe la matière : la troisième année achève le cycle intermédiaire par des leçons tirées du Manāhil (مَنَاهِل) al-ʿirfān (العِرْفَان) de al-Zarqānī (الزَّرْقَانِيّ) ; elle annonce les quatre chapitres de l’année, caractère inimitable du Coran (iʿjāz إعجاز), abrogation (naskh), lectures coraniques (qirāʾāt قراءة) avec leurs conditions de recevabilité et mérite des lecteurs ; des activités d’évaluation et de soutien encadrent le tout avant le cycle secondaire.",
+  "notes": [
+   {
+    "cible": "s’achève par des leçons tirées du Manāhil (مَنَاهِل) al-ʿirfān (العِرْفَان) fī ʿulūm (عُلُوم) al-Qurʾān (مَنَاهِل العِرْفَان فِي عُلُوم القُرْآن)",
+    "note": "La source du manuel est donnée d’emblée : le Manāhil (مَنَاهِل) al-ʿirfān (العِرْفَان) fī (فِي) ʿulūm (عُلُوم) al-Quran de Muḥammad (مُحَمَّدٌ) ʿAbd (عبد) al-ʿAẓīm (العظيم) al-Zarqānī (الزَّرْقَانِيّ), savant mort en 1367 de l’hégire, l’un des manuels les plus profitables de son domaine. La troisième année achève ainsi un parcours entamé en première année et prolongé par le tafsīr (تَفْسِير) en deuxième année : le livre reprend la matière de la somme en la rapprochant du niveau des élèves."
+   },
+   {
+    "cible": "Les leçons traitent du caractère inimitable du Coran (iʿjāz إعجاز) et de ses espèces, de l’abrogation (naskh النسخ) et de ses règles",
+    "note": "Le programme couvre deux chapitres majeurs annoncés ici : l’inimitabilité du Coran et ses espèces, puis l’abrogation avec ses règles. Ces deux chapitres prolongent la formation des deux années précédentes : après la graphie et la révélation, après le tafsīr (تَفْسِير) et ses méthodes, l’élève aborde les questions qui gardent l’exégète de l’erreur dans l’inférence des statuts juridiques."
+   },
+   {
+    "cible": "conditions de leur recevabilité et statut de leurs divergences, et du mérite des lecteurs du Coran, avec des activités d’évaluation et de soutien",
+    "note": "Le second grand bloc porte sur les lectures coraniques : leur définition, les conditions de leur recevabilité, le statut de leurs divergences et le mérite des lecteurs. Chaque chapitre est encadré par des activités d’évaluation et des ateliers de soutien, méthode constante du manuel pour consolider les apprentissages et préparer l’autonomie de l’élève avant le cycle secondaire."
+   }
+  ],
+  "points": [
+   "La matière de troisième année est tirée du Manāhil (مَنَاهِل) al-ʿirfān (العِرْفَان) de al-Zarqānī (الزَّرْقَانِيّ), adaptée au niveau du cycle intermédiaire traditionnel.",
+   "Le programme réunit quatre chapitres : l’inimitabilité du Coran, l’abrogation (naskh), les lectures coraniques (qirāʾāt قراءة) et le mérite des lecteurs.",
+   "Les activités d’évaluation et de soutien accompagnent chaque chapitre pour consolider les apprentissages et développer l’autonomie.",
+   "L’élève achève avant le cycle secondaire une représentation méthodique de l’ensemble des sciences coraniques."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "Manāhil",
+    "fr": "titre de la somme source du manuel, les sources de la gnose dans les sciences du Coran",
+    "ar": "مَنَاهِل"
+   },
+   {
+    "translit": "al-Zarqānī",
+    "fr": "auteur du Manāhil, savant mort en 1367 de l’hégire",
+    "ar": "الزَّرْقَانِيّ"
+   },
+   {
+    "translit": "iʿjāz",
+    "fr": "le caractère inimitable du Coran, premier chapitre de l’année",
+    "ar": "إعجاز"
+   },
+   {
+    "translit": "naskh",
+    "fr": "l’abrogation légale, second chapitre du programme",
+    "ar": "النسخ"
+   },
+   {
+    "translit": "qirāʾāt",
+    "fr": "les lectures coraniques, troisième chapitre de l’année",
+    "ar": "قراءة"
+   },
+   {
+    "translit": "ʿulūm",
+    "fr": "les sciences du Coran, discipline du cycle intermédiaire traditionnel",
+    "ar": "عُلُوم"
+   },
+   {
+    "translit": "Muḥammad",
+    "fr": "prénom de l’auteur du Manāhil, ʿAbd al-ʿAẓīm al-Zarqānī",
+    "ar": "مُحَمَّدٌ"
+   },
+   {
+    "translit": "tafsīr",
+    "fr": "l’exégèse du Coran, objet des acquis de deuxième année prolongés ici",
+    "ar": "تَفْسِير"
+   }
+  ],
+  "auteur": "IA-1, tour R894 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "18644": {
+  "resume": "La présentation du manuel s’adresse aux élèves : le livre prolonge leurs apprentissages antérieurs et s’appuie sur le Manāhil (مَنَاهِل) de al-Zarqānī (الزَّرْقَانِيّ), dont il retient les chapitres profitables à ce niveau et qu’il enrichit de références ; le contenu mêle leçons théoriques et activités ; les compétences exigent de mettre en œuvre ces chapitres dans l’exégèse (tafsīr تَفْسِير) et l’inférence (istinbāṭ استنباط), et de prendre pour modèle le Prophète et ses Compagnons.",
+  "notes": [
+   {
+    "cible": "ce livre, qui constitue le prolongement de vos apprentissages antérieurs dans le module des sciences du Coran, et un support éducatif",
+    "note": "La lettre liminaire place le manuel dans la continuité du module : première année, le sens des sciences du Coran ; deuxième année, le tafsīr (تَفْسِير) et ses divisions ; troisième année, les chapitres clos du programme. Le livre est présenté comme un support éducatif qui développe les capacités cognitives et méthodologiques de l’élève et le prépare aux compétences visées, non comme une simple somme de notions."
+   },
+   {
+    "cible": "Nous avons fondé l’élaboration de ses contenus sur le Manāhil al-ʿirfān fī ʿulūm al-Qurʾān de Muḥammad (مُحَمَّدٌ) ʿAbd al-ʿAẓīm al-Zarqānī (mort en 1367/1948)",
+    "note": "L’élaboration est déclarée fondée sur le Manāhil (مَنَاهِل) al-ʿirfān (العِرْفَان) fī (فِي) ʿulūm (عُلُوم) al-Quran de al-Zarqānī (الزَّرْقَانِيّ), avec deux retouches assumées : la concentration sur les chapitres (mabāḥith مباحث) profitables à ce niveau d’études, et l’enrichissement par des références complémentaires pour rapprocher la matière et faciliter les contenus. L’élève apprend ainsi qu’un manuel scolaire est une adaptation raisonnée d’une source savante."
+   },
+   {
+    "cible": "le contenu du livre s’est diversifié à travers des leçons théoriques et des activités d’apprentissage formulées dans un style captivant",
+    "note": "La pédagogie du manuel repose sur l’alternance des leçons théoriques et des activités d’apprentissage, selon une méthodologie éducative qui assiste la construction des apprentissages et la mobilisation des acquis. Les activités de soutien visent l’apprentissage autonome, la coopération et la communication, et l’éducation aux valeurs aboutit à adopter des positions positives dans la vie."
+   },
+   {
+    "cible": "capable de mettre en œuvre les chapitres des sciences du Coran dans l’exégèse (tafsīr تَفْسِير) et l’inférence (istinbāṭ استنباط)",
+    "note": "La compétence terminale relie explicitement les sciences du Coran au tafsīr (تَفْسِير) et à l’istinbāṭ (استنباط) : connaître l’abrogation (naskh) garde l’élève de l’erreur dans l’intelligence des textes de la révélation, et la connaissance des lectures (qirāʾāt قراءة) affine son oreille de lecteur. Le savoir est finalisé par la pratique exégétique et inférentielle, au terme du cycle intermédiaire."
+   },
+   {
+    "cible": "soucieux(se) de prendre pour modèle le Prophète, que Dieu prie sur lui et le salue, et ses nobles Compagnons",
+    "note": "La dernière compétence est éducative : prendre pour modèle le Prophète, paix et salut sur lui, et ses nobles Compagnons dans le soin porté au noble Coran, en psalmodie comme en œuvre. L’année se clôt ainsi sur une finalité de comportement et non seulement de savoir, conformément à l’esprit de l’enseignement traditionnel."
+   }
+  ],
+  "points": [
+   "Le manuel prolonge les apprentissages de première et deuxième années et prépare le cycle secondaire.",
+   "Sa matière est fondée sur le Manāhil (مَنَاهِل) de al-Zarqānī (الزَّرْقَانِيّ), restreinte aux chapitres profitables et enrichie de références.",
+   "Leçons théoriques et activités d’apprentissage alternent pour construire, mobiliser et évaluer les acquis.",
+   "Les compétences visées finalisent le savoir par l’exégèse (tafsīr تَفْسِير), l’inférence (istinbāṭ استنباط) et l’éducation aux valeurs."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "Manāhil",
+    "fr": "somme source du manuel, fondement déclaré de l’élaboration des contenus",
+    "ar": "مَنَاهِل"
+   },
+   {
+    "translit": "al-Zarqānī",
+    "fr": "auteur de la somme source, mort en 1367 de l’hégire ou 1948",
+    "ar": "الزَّرْقَانِيّ"
+   },
+   {
+    "translit": "mabāḥith",
+    "fr": "les chapitres de la matière, retenus ici selon leur profit pour ce niveau",
+    "ar": "مباحث"
+   },
+   {
+    "translit": "tafsīr",
+    "fr": "l’exégèse du Coran, compétence finale du parcours de trois années",
+    "ar": "تَفْسِير"
+   },
+   {
+    "translit": "istinbāṭ",
+    "fr": "l’inférence des statuts juridiques à partir des textes de la révélation",
+    "ar": "استنباط"
+   },
+   {
+    "translit": "naskh",
+    "fr": "l’abrogation, chapitre gardien de l’intelligence des textes",
+    "ar": "النسخ"
+   },
+   {
+    "translit": "qirāʾāt",
+    "fr": "les lectures coraniques, grand bloc du sommaire de l’année",
+    "ar": "قراءة"
+   },
+   {
+    "translit": "iʿjāz",
+    "fr": "le caractère inimitable du Coran, premier chapitre du sommaire",
+    "ar": "إعجاز"
+   }
+  ],
+  "auteur": "IA-1, tour R894 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "19271": {
+  "resume": "La leçon présente l’exégèse littéraire (al-tafsīr تَفْسِير al-adabī الأدبي) : notion, importance, cause de son émergence, effets, conditions, méthode et sources. Elle fonde l’explicitation du verset sur les sciences de la langue, de la syntaxe (naḥw نحو) et de la rhétorique (balāgha البلاغة) ; ses effets portent sur les sens, la pureté d’élocution (faṣāḥa فصاحة) et l’inimitabilité (iʿjāz إعجاز) du style.",
+  "notes": [
+   {
+    "cible": "Ibn ʿĀchūr (عاشور), que Dieu lui fasse miséricorde, a dit: « Le Coran est une parole arabe",
+    "note": "Le texte fondateur est tiré du al-Taḥrīr (التحرير) wa-l-tanwīr (والتنوير) d’Ibn ʿĀchūr (عاشور) : le Coran étant une parole arabe, les règles de l’arabe, à savoir le fonds lexical (matn), la morphologie (taṣrīf التصريف), la syntaxe, les sens et l’expression (bayān بيان), sont la voie de l’intelligence de ses sens ; faute de quoi surviennent l’erreur et le contresens pour quiconque n’est pas arabe de naissance."
+   },
+   {
+    "cible": "l’exégète fonde en premier lieu, dans l’explicitation du verset, sur les sciences de la langue, de la syntaxe et de la rhétorique",
+    "note": "La définition fait des sciences de la langue la voie majeure pour tâter les orientations (hidāyāt هدايات) du noble Coran : schèmes des mots, désinences finales, signifiés des vocables, sens des constructions et distinction des styles. Al-Wāḥidī (الواحدي) annonce que la syntaxe et la belle littérature sont les deux colonnes de la connaissance de l’exégèse, et que la saisie des sens et le goût de la rhétorique (balāgha البلاغة) ne sont accessibles au non-Arabe que par cette voie."
+   },
+   {
+    "cible": "Au nombre des causes de l’émergence de l’orientation littéraire dans l’exégèse figurent l’expansion de l’aire de l’islam, qui embrassa des nations non arabes",
+    "note": "La cause historique est l’expansion de l’islam à des peuples non arabes : le contact prolongé affaiblit la langue arabe et crée le besoin de règles qui la règlent et préservent de l’erreur dans l’intelligence du Livre et de la Sunna. Naquirent alors les sciences littéraires et linguistiques. Al-Wāḥidī (الواحدي) ajoute que si la belle littérature se perd, se perd ce dont l’exégèse a besoin, la science du Coran descendu dans la langue des Arabes."
+   },
+   {
+    "cible": "Que ces chapitres ne prévalent pas sur le premier visé du Coran, à savoir l’orientation (hidāya الهداية) et l’inimitabilité (iʿjāz).",
+    "note": "Les effets de l’exégèse littéraire, explicitation des sens, mise en lumière de la pureté d’élocution (faṣāḥa فصاحة) et indication de l’inimitabilité (iʿjāz إعجاز) du côté du style, ne se réalisent que sous deux conditions : que les chapitres linguistiques ne prévalent pas sur l’orientation (hidāya الهداية) et l’inimitabilité, et que leur mobilisation observe l’époque et le milieu, en juste mesure et en modération."
+   },
+   {
+    "cible": "L’exégèse littéraire est un type d’exégèse fondée sur l’opinion personnelle (tafsīr تَفْسِير bi-l-raʿy بالرعي), une branche de celle-ci qui marche sur ses traces",
+    "note": "La méthode est explicitée : l’exégèse littéraire est une branche du tafsīr (تَفْسِير) fondé sur l’opinion (bi-l-raʿy بالرعي) qui marche sur ses traces, mais le plus grand soin va à la langue et à ses sciences, sans omission de la tradition reçue ni du droit (fiqh). Parmi ses repères : commencer par les sens lexicaux et les statuts syntaxiques, soigner les lectures (qirāʾāt قراءة) employées comme anomales (chādhdha الشاذ), expliquer par l’expression et transmettre les dires des Anciens et des Postérieurs."
+   }
+  ],
+  "points": [
+   "L’exégèse littéraire fonde l’explicitation du verset sur les sciences de la langue, de la syntaxe (naḥw نحو) et de la rhétorique (balāgha البلاغة).",
+   "Ses effets : explicitation des sens, mise en lumière de la pureté d’élocution (faṣāḥa فصاحة), indication de l’inimitabilité (iʿjāz إعجاز) du style.",
+   "Ses sources majeures : l’exégèse d’Abū (أَبُو) Hayyan al-Andalusī (الْأَنْدَلُسِيّ), le al-Muḥarrar (المُحَرَّر) al-wajīz (الوَجِيز) d’Ibn ʿAṭiyya (عطية) et le Tafsīr (تَفْسِير) d’al-Rāghib (الراغب).",
+   "Deux conditions la gardent : la préséance de l’orientation (hidāya الهداية) et de l’inimitabilité sur les chapitres linguistiques, et la mesure selon l’époque."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "tafsīr",
+    "fr": "l’exégèse du Coran, ici dans son orientation littéraire",
+    "ar": "تَفْسِير"
+   },
+   {
+    "translit": "balāgha",
+    "fr": "la rhétorique arabe, science du style éloquent",
+    "ar": "البلاغة"
+   },
+   {
+    "translit": "faṣāḥa",
+    "fr": "la pureté d’élocution, propriété de la langue du Coran",
+    "ar": "فصاحة"
+   },
+   {
+    "translit": "iʿjāz",
+    "fr": "l’inimitabilité du Coran, visée première que l’angle littéraire doit servir",
+    "ar": "إعجاز"
+   },
+   {
+    "translit": "naḥw",
+    "fr": "la syntaxe arabe, colonne de la connaissance de l’exégèse",
+    "ar": "نحو"
+   },
+   {
+    "translit": "iʿrāb",
+    "fr": "l’analyse casuelle, souci du grammairien exégète",
+    "ar": "إعراب"
+   },
+   {
+    "translit": "chādhdha",
+    "fr": "lecture anomale, éclairée par la science de l’arabe",
+    "ar": "الشاذ"
+   },
+   {
+    "translit": "matn",
+    "fr": "le fonds lexical de la langue arabe, première des sciences de la langue",
+    "ar": "مَتْن"
+   }
+  ],
+  "auteur": "IA-1, tour R894 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "19308": {
+  "resume": "La leçon définit l’abrogation (naskh) : dans la langue, suppression et annulation ou transport ; comme terme technique, la levée d’un statut juridique par un discours légal postérieur, avec ses trois conditions. Elle la distingue du badāʾ (بدأ), impossible de Dieu, et de la spécification (takhṣīṣ تخصيص), restriction du général qui n’annule jamais sa force probante.",
+  "notes": [
+   {
+    "cible": "Ibn ʿAṭiyya (عطية), que Dieu lui fasse miséricorde, a dit: « L’abrogation est admissible de Dieu Très-Haut au regard de la raison",
+    "note": "Le texte fondateur d’Ibn ʿAṭiyya (عطية), dans le al-Muḥarrar (المُحَرَّر) al-wajīz (الوَجِيز), établit la rationalité de l’abrogation : aucune impossibilité n’en découle, aucun attribut divin n’en change, et les commandements ne sont pas rattachés à la Volonté au point que l’abrogation impliquerait un changement de la Volonté. Dieu sait jusqu’à quel terme se termine Son premier statut et son abrogation par le second."
+   },
+   {
+    "cible": "Et comme terme technique: la levée d’un statut juridique par un discours légal postérieur à lui.",
+    "note": "La définition technique s’anatomise en un genre et trois conditions : la levée exclut la spécification qui ne lève pas le statut ; d’un statut juridique exclut l’institution originaire des obligations cultuelles (barāʾa براءة aṣliyya الأصلية) et les statuts recommandé (mandūb المندوب) et répréhensible (makrūh مكروه) ; par un discours légal exclut la preuve rationnelle, le consensus (ijmāʿ الإجماع) et l’analogie (qiyās قياس) ; postérieur exclut la mise à part (istitnāʾ الِاسْتِنَاءِ) et les restrictions."
+   },
+   {
+    "cible": "Le badāʾ, qui implique science après ignorance et apparition après occultation, est impossible de Dieu Très-Haut",
+    "note": "La distinction d’avec le badāʾ (بدأ) est théologique : impliquant science après ignorance, le badāʾ est inadmissible du Connaisseur de l’invisible et du visible. L’abrogation n’est qu’un remplacement dans l’objet su (maʿlūm معلوم), non dans la science, une altération dans la créature, non dans le Créateur ; elle est l’explicitation du terme du statut dont la permanence s’était fixée en nos illusions par voie de tolérance (tarākhī التراخي)."
+   },
+   {
+    "cible": "Comme terme technique: la restriction du général à certains de ses individus; elle advient par l’exclusion, moyennant une preuve autre",
+    "note": "La spécification (takhṣīṣ تخصيص) est définie comme restriction du général : le statut exclu n’était pas visé par le général à l’origine, au contraire de l’abrogé qui était textuellement visé. Elle ne porte pas sur un commandement adressé à un seul obligé, alors que l’abrogation peut porter sur des statuts propres au Prophète, paix et salut sur lui ; et elle n’annule jamais la force probante du général, qui demeure en ce qui reste de ses individus."
+   },
+   {
+    "cible": "L’abrogation n’advient que par le Livre et la Sunna (سُنَّة), au contraire de la spécification, qui advient par eux et par autre qu’eux",
+    "note": "Dernières différences : l’abrogation n’advient que par le Livre et la Sunna, la spécification admet la preuve sensible et rationnelle ; l’abrogation ne porte pas sur les énoncés informatifs (akhbār الأخبار) mais seulement sur les statuts qui requièrent l’acte ou son abandon, tandis que la spécification porte sur les énoncés informatifs et sur le reste. Le schéma organisateur demandé en évaluation fixe ces contrastes."
+   }
+  ],
+  "points": [
+   "Terme technique : la levée d’un statut juridique par un discours légal postérieur, genre et trois conditions vérifiés.",
+   "Le badāʾ (بدأ) implique science après ignorance et est impossible de Dieu, parfait en Sa science de toute éternité.",
+   "La spécification (takhṣīṣ تخصيص) restreint le général sans annuler sa force probante et ne porte pas sur l’individu unique.",
+   "L’abrogation ne porte que sur les statuts, non sur les énoncés informatifs (akhbār الأخبار), et n’advient que par le Livre et la Sunna."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "naskh",
+    "fr": "l’abrogation, levée d’un statut juridique par un discours légal postérieur",
+    "ar": "النسخ"
+   },
+   {
+    "translit": "nāsikh",
+    "fr": "l’abrogeant, le discours légal postérieur qui lève le statut",
+    "ar": "ناسخ"
+   },
+   {
+    "translit": "mansūkh",
+    "fr": "l’abrogé, le statut antérieur levé par le discours postérieur",
+    "ar": "منسوخ"
+   },
+   {
+    "translit": "badāʾ",
+    "fr": "l’apparition après l’occultation, impossible de Dieu Très-Haut",
+    "ar": "بدأ"
+   },
+   {
+    "translit": "takhṣīṣ",
+    "fr": "la spécification, restriction du général à certains de ses individus",
+    "ar": "تخصيص"
+   },
+   {
+    "translit": "ijmāʿ",
+    "fr": "le consensus des savants, exclu des voies de l’abrogation",
+    "ar": "الإجماع"
+   },
+   {
+    "translit": "qiyās",
+    "fr": "l’analogie juridique, exclu de l’abrogation comme de ses objets",
+    "ar": "قياس"
+   },
+   {
+    "translit": "makrūh",
+    "fr": "le répréhensible, statut hors du champ de l’abrogation",
+    "ar": "مكروه"
+   }
+  ],
+  "auteur": "IA-1, tour R894 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "19330": {
+  "resume": "Évaluation diagnostique de troisième année : trois activités mobilisent les acquis de deuxième année. Le texte d’Ibn Khaldūn (خلدون) fait extraire les étapes de la science de l’exégèse (tafsīr تَفْسِير) depuis la transmission prophétique ; le classement d’exégèses oppose la transmission (riwāya رِوَايَة) à la raison (dirāya الدراية) ; le texte de al-Zarqānī (الزَّرْقَانِيّ) réactive la question de la traduction du Coran ; la préparation préalable lance le chapitre de l’abrogation (naskh).",
+  "notes": [
+   {
+    "cible": "explicitait ce qui était laissé global, distinguait l’abrogeant de l’abrogé et en faisait connaître ses Compagnons",
+    "note": "L’activité d’ouverture mobilise le récit d’Ibn Khaldūn (خلدون) : le Prophète, paix et salut sur lui, explicitait le global, distinguait l’abrogeant et l’abrogé, et instruisait ses Compagnons ; la science passa aux Successeurs (tābiʿūn التابعون) puis se consigna en livres, jusqu’aux traditions (āthār آثار) de al-Ṭabarī (الطبري) et de ses semblables. Ce rappel de deuxième année sert de rampe au chapitre de l’abrogation (naskh) qui ouvre le programme."
+   },
+   {
+    "cible": "J’expose la différence entre l’exégèse par transmission (riwāya رِوَايَة) et l’exégèse par raison (dirāya الدراية), et je cite les caractéristiques de chacune.",
+    "note": "Le classement demandé réactive la division du tafsīr (تَفْسِير) fondé sur la transmission (riwāya رِوَايَة) et sur l’opinion : l’élève doit ranger l’exégèse de al-Ṭabarī (الطبري), l’Al-Durr al-manthūr (المنثور) de al-Suyūṭī (السُّيُوطِيّ) du côté de la transmission, et les sommes de al-Rāzī (الرازي), d’al-Bayḍāwī (البيضاوي) ou d’al-Ālūsī (الآلُوسِي) du côté de la raison (dirāya الدراية), avec les caractéristiques de chacune."
+   },
+   {
+    "cible": "La traduction du Coran, littérale ou interprétative, n’est pas son exégèse en langue arabe ou en langue étrangère",
+    "note": "Le texte de al-Zarqānī (الزَّرْقَانِيّ) réactive le chapitre de la traduction étudié en deuxième année : la « traduction » est un équivoque lexical, tantôt transmettre les énoncés, tantôt exécuter l’exégèse ; la différence entre littérale et interprétative n’est que formelle, tenant à l’ordre de l’original. L’élève en dégage les statuts divergés et les bienfaits, consolidant ses acquis avant les chapitres nouveaux."
+   },
+   {
+    "cible": "La différence entre l’abrogation, le badāʾ (بدأ) et la spécification (takhṣīṣ تخصيص).",
+    "note": "La préparation préalable désigne le programme qui suit : définir l’abrogation (naskh) comme terme technique, puis la distinguer du badāʾ (بدأ) et de la spécification (takhṣīṣ تخصيص). L’évaluation diagnostique remplit ainsi sa fonction : mesurer les acquis de la deuxième année et préparer les outils conceptuels de la leçon une de la matière."
+   }
+  ],
+  "points": [
+   "Trois activités mobilisent les acquis : étapes du tafsīr (تَفْسِير), classement des exégèses, statuts de la traduction.",
+   "Le texte d’Ibn Khaldūn (خلدون) rappelle la transmission du sens de la descente à la consignation écrite.",
+   "Le classement oppose l’exégèse par transmission (riwāya رِوَايَة) et par raison (dirāya الدراية).",
+   "La préparation préalable annonce l’abrogation (naskh) et sa distinction d’avec le badāʾ (بدأ) et la spécification."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "tafsīr",
+    "fr": "l’exégèse du Coran, science dont l’évaluation mobilise l’histoire",
+    "ar": "تَفْسِير"
+   },
+   {
+    "translit": "riwāya",
+    "fr": "l’exégèse par transmission, fondée sur ce que rapportent les Anciens",
+    "ar": "رِوَايَة"
+   },
+   {
+    "translit": "dirāya",
+    "fr": "l’exégèse par raison, fondée sur l’effort de compréhension",
+    "ar": "الدراية"
+   },
+   {
+    "translit": "tābiʿūn",
+    "fr": "les Successeurs, seconde génération porteuse de la science exégétique",
+    "ar": "التابعون"
+   },
+   {
+    "translit": "āthār",
+    "fr": "les traditions rapportées des Compagnons et des Successeurs",
+    "ar": "آثار"
+   },
+   {
+    "translit": "tawḥīd",
+    "fr": "l’unicité divine, premier objet pour lequel le Coran fut descendu",
+    "ar": "تَوْحِيد"
+   },
+   {
+    "translit": "naskh",
+    "fr": "l’abrogation, chapitre lancé par la préparation préalable",
+    "ar": "النسخ"
+   },
+   {
+    "translit": "badāʾ",
+    "fr": "l’apparition après l’occultation, notion à distinguer de l’abrogation",
+    "ar": "بدأ"
+   }
+  ],
+  "auteur": "IA-1, tour R894 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "19331": {
+  "resume": "La leçon établit le statut juridique de l’abrogation (naskh) : la majorité (jumhūr الجمهور) des savants la fonde sur des preuves transmises (naqliyya), quatre versets, et sur des preuves rationnelles (ʿaqliyya عقلية), la clôture de la mission prophétique ; elle exige cinq conditions, dont la postériorité de la preuve levante et la contradiction inconciliable ; sa sagesse réside dans la gradualité de l’éducation de la communauté, la facilité et l’épreuve de l’obligé.",
+  "notes": [
+   {
+    "cible": "qu’ayant accordé aux gens en échange ce qui leur est alors plus profitable",
+    "note": "Le commentaire d’Ibn ʿĀchūr (عاشور) dans le al-Taḥrīr (التحرير) wa-l-tanwīr (والتنوير) manifeste la sagesse extrême de l’abrogeant : Dieu n’a levé un statut qu’en accordant en échange ce qui est plus profitable ou semblable ; c’est une manifestation de la seigneurialité (rubūbiyya الربوبية), Il élève les créatures avec douceur, et le visé à travers tous les temps et états est un seul : préserver l’ordre du monde."
+   },
+   {
+    "cible": "texte manifeste sur l’admissibilité de l’abrogation du Coran par le Coran",
+    "note": "Parmi les preuves transmises (naqliyya) : al-Baqara 106, texte manifeste de l’abrogation du Coran par le Coran ; al-Raʿd (الرعد) 39 sur l’effacement et la confirmation des statuts ; al-Naḥl (النَّحْلُ) 101 sur le remplacement d’un signe par un autre ; al-Taḥrīm (تحريم) 1 où l’interdiction de ce qui était permis est elle-même abrogation. La leçon apprend à lire chaque verset comme preuve."
+   },
+   {
+    "cible": "la mission de notre maître Muḥammad (مُحَمَّدٌ), que Dieu prie sur lui et le salue, vers les hommes tous ensemble",
+    "note": "La preuve rationnelle (ʿaqliyya عقلية) est double : l’abrogation n’est pas des impossibles, Dieu agissant libre y pourvoit ; et si l’abrogation n’existait pas, la mission générale de Muḥammad (مُحَمَّدٌ), paix et salut sur lui, ne serait pas établie, puisque sa Législation clôturale abroge les législations antérieures. L’argumentation rationnelle complète la preuve par transmission, modèle de méthode."
+   },
+   {
+    "cible": "Que la preuve levante soit postérieure à la preuve du premier statut et non conjointe à elle",
+    "note": "Les cinq conditions exigées : un statut établi par un discours légal du Livre ou de la Sunna ; une preuve levante elle-même légale, ce qui exclut l’analogie (qiyās قياس), le consensus (ijmāʿ الإجماع) et l’acquittement originaire ; la postériorité de la preuve levante ; un statut non limité à un temps ; et une contradiction telle qu’elle ne puisse être conciliée. Ces conditions protègent la vérification."
+   },
+   {
+    "cible": "la Loi vint aux gens en les élevant degré par degré dans les marches de l’ascension, pour les mener du plus aisé à l’aisé",
+    "note": "La sagesse principale est la gradualité : la communauté naissante traversait une transition pénible, devant abandonner croyances et coutumes ; une religion imposée d’un coup l’aurait détournée. La Loi monta degré par degré, du plus aisé au difficile, jusqu’à l’accomplissement ; s’y ajoutent l’évolution des législations vers la perfection, l’épreuve de l’obligé et la facilité, récompense accrue ou aisance."
+   }
+  ],
+  "points": [
+   "La majorité (jumhūr الجمهور) des savants soutient l’admissibilité et la survenance de l’abrogation (naskh).",
+   "Quatre versets fondent la preuve transmise (naqliyya), cinq conditions gardent son établissement.",
+   "La preuve rationnelle (ʿaqliyya عقلية) s’appuie sur la mission clôturale de Muḥammad (مُحَمَّدٌ).",
+   "Sa sagesse : gradualité, facilité, épreuve de l’obligé et évolution des législations vers la perfection."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "naskh",
+    "fr": "l’abrogation, dont la leçon établit statut, conditions et sagesse",
+    "ar": "النسخ"
+   },
+   {
+    "translit": "ḥukm",
+    "fr": "le statut juridique, objet levé ou établi par l’abrogation",
+    "ar": "حكم"
+   },
+   {
+    "translit": "naqliyya",
+    "fr": "preuve par transmission, versets et hadiths établissant l’abrogation",
+    "ar": "نقلية"
+   },
+   {
+    "translit": "ʿaqliyya",
+    "fr": "preuve rationnelle, fondée sur la possibilité et la mission clôturale",
+    "ar": "عقلية"
+   },
+   {
+    "translit": "jumhūr",
+    "fr": "la majorité des savants, soutien de l’admissibilité de l’abrogation",
+    "ar": "الجمهور"
+   },
+   {
+    "translit": "qiyās",
+    "fr": "l’analogie, exclu comme voie de l’abrogeant",
+    "ar": "قياس"
+   },
+   {
+    "translit": "ijmāʿ",
+    "fr": "le consensus, exclu comme preuve levante de l’abrogation",
+    "ar": "الإجماع"
+   },
+   {
+    "translit": "rubūbiyya",
+    "fr": "la seigneurialité divine, manifestée par la sagesse de l’abrogeant",
+    "ar": "الربوبية"
+   }
+  ],
+  "auteur": "IA-1, tour R894 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "19338": {
+  "resume": "La leçon répond à l’élève qui alléguait une abrogation par le seul effort d’interprétation : les voies de connaissance de l’abrogeant (nāsikh ناسخ) et de l’abrogé (mansūkh منسوخ) sont la transmission explicite, le texte désignant le postérieur, le consensus désignant et la datation par un Compagnon ; cinq voies sont invalidées, dont l’ordre du muṣḥaf (مُصْحَف) ; l’abrogation ne porte que sur les statuts, non sur les dogmes ni les informations pures.",
+  "notes": [
+   {
+    "cible": "qu’à une transmission explicite du Messager de Dieu, que Dieu prie sur lui et le salue, ou d’un Compagnon",
+    "note": "Le texte fondateur d’Ibn al-Ḥiṣār (الحصار), cité dans l’al-Itqān (الِاتْقَان), fixe la règle : on ne remonte qu’à une transmission explicite du Messager, paix et salut sur lui, ou d’un Compagnon, ou à une contradiction certaine jointe à la chronologie ; ni la parole du commun des exégètes ni l’effort (ijtihād اجتهاد) des efforts-interprètes ne fondent l’abrogation, qui lève un statut fixé au temps du Prophète."
+   },
+   {
+    "cible": "Je vous avais interdit la visite des tombeaux: rendez-leur visite",
+    "note": "Première voie : la transmission prophétique explicite, dans le ḥadīth (حَدِيث) de Burayda al-Aslamī (الأسلمي) rapporté par le Ṣaḥīḥ (صحيح) Muslim : la visite des tombeaux interdite fut rendue licite, comme les chairs des offrandes et le nabīdh (النَّبِيذِ). La parole du Prophète, paix et salut sur lui, est texte explicite sur la levée du statut antérieur."
+   },
+   {
+    "cible": "le consensus indique la preuve par laquelle l’abrogation est advenue, il n’est pas lui-même l’abrogeant",
+    "note": "Troisième voie : le consensus de la communauté désigne l’antérieur et le postérieur, sans être lui-même l’abrogeant, comme l’abrogation du jeûne de ʿĀchūrāʾ (عاشوراء) par celui de Ramaḍān (رَمَضَان) ou l’absence d’ablution pour ce qu’a touché le feu, argument fort cité par al-Zarqānī (الزَّرْقَانِيّ) dans son Charḥ (الشرح). Les autres voies : le texte désignant le postérieur (al-Baqara 187) et la datation par un Compagnon."
+   },
+   {
+    "cible": "l’établissement de l’antériorité de l’un des deux textes sur l’autre dans le muṣḥaf (مُصْحَف)",
+    "note": "Cinq voies invalidées : l’effort d’interprétation sans appui, la parole de l’exégète sans preuve, l’antériorité déduite de l’ordonnancement du muṣḥaf (مُصْحَف) qui ne suit pas l’ordre de la descente, l’âge des transmetteurs, la date d’entrée en islam. La scène d’ouverture trouve sa réponse : l’ijtihād (اجتهاد) des savants ne lève jamais un statut ; l’élève apprend la vérification."
+   },
+   {
+    "cible": "Les dogmes: ce sont des réalités exactes et établies, qui n’admettent ni changement ni remplacement",
+    "note": "Le champ : l’abrogation ne porte que sur les ramifications des cultes et des transactions. Les dogmes (ʿaqāʾid عقائد) sont des réalités établies sans remplacement ; les mœurs et les fondements des cultes répondent à un besoin constant ; abroger les informations pures ferait du Législateur un menteur, ce qui est impossible rationnellement et par transmission, selon al-Nisāʾ (النساء) 87 et 122."
+   }
+  ],
+  "points": [
+   "Quatre voies fondent l’abrogation : transmission explicite, texte désignant le postérieur, consensus désignant, datation.",
+   "Le ḥadīth (حَدِيث) de Burayda illustre la levée prophétique : interdit puis rendu licite.",
+   "Cinq voies invalidées, dont l’ordre du muṣḥaf (مُصْحَف), gardent l’élève des allégations sans preuve.",
+   "L’abrogation ne touche ni les dogmes (ʿaqāʾid عقائد), ni les mœurs, ni les informations pures."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "nāsikh",
+    "fr": "l’abrogeant, dont la leçon fixe les voies de connaissance",
+    "ar": "ناسخ"
+   },
+   {
+    "translit": "mansūkh",
+    "fr": "l’abrogé, reconnu par transmission et chronologie",
+    "ar": "منسوخ"
+   },
+   {
+    "translit": "ijtihād",
+    "fr": "l’effort d’interprétation, invalidé comme fondement de l’abrogation",
+    "ar": "اجتهاد"
+   },
+   {
+    "translit": "taʿāruḍ",
+    "fr": "la contradiction des deux preuves, quand l’une établit ce que l’autre nie",
+    "ar": "التعارض"
+   },
+   {
+    "translit": "muṣḥaf",
+    "fr": "le codex coranique, dont l’ordre ne suit pas la descente",
+    "ar": "مُصْحَف"
+   },
+   {
+    "translit": "ʿaqāʾid",
+    "fr": "les dogmes, hors du champ de l’abrogation",
+    "ar": "عقائد"
+   },
+   {
+    "translit": "ḥadīth",
+    "fr": "le récit prophétique, voie de transmission explicite",
+    "ar": "حَدِيث"
+   },
+   {
+    "translit": "sunna",
+    "fr": "la tradition prophétique, abrogeante ou abrogée selon les types",
+    "ar": "سُنَّة"
+   }
+  ],
+  "auteur": "IA-1, tour R894 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "19344": {
+  "resume": "La leçon classe les types d’abrogation (naskh) : du Coran par le Coran selon trois figures, statut et récitation levés ensemble (les dix nourrices), statut seul (al-Mujādala الْمُجَادَلَةُ 12-13), récitation seule (le verset de la lapidation selon ʿUmar عمر) ; du Coran par la Sunna, admissible mais exigeant la transmission en masse (mutawātira المتواتر) et sans survenance établie ; de la Sunna par le Coran (la qibla) et par la Sunna (la visite des tombeaux).",
+  "notes": [
+   {
+    "cible": "L’abrogation dans le Coran peut consister dans le maintien du verset dans le Livre de Dieu avec la décharge de l’obligation du statut qu’il indiquait",
+    "note": "L’analyse répond à la scène d’ouverture : une élève s’étonnait qu’un verset du jeûne fût abrogé tout en demeurant récitée. La réponse fixe les trois figures de l’abrogation du Coran par le Coran : statut et récitation levés ensemble ; statut levé avec maintien de la récitation (tilāwa التلاوة) ; récitation levée avec maintien du statut. Les versets du muṣḥaf (مُصْحَف) restent utiles pour l’inimitabilité."
+   },
+   {
+    "cible": "dix nourrices connues, qui rendent [le mariage] illicite ; puis elles furent abrogées par cinq connues",
+    "note": "Premier type : le ḥadīth (حَدِيث) de la Mère des croyants ʿĀʾicha (عائشة), rapporté par le Ṣaḥīḥ (صحيح) Muslim : dix nourrices puis cinq, récitation et statut levés ensemble. La leçon note sa finesse technique : le récit s’arrête (mawqūf موقوف) à ʿĀʾicha (عائشة) mais a le statut du remontant (marfūʿ المرفوع), car une telle chose ne se dit pas par opinion personnelle."
+   },
+   {
+    "cible": "le statut du premier verset est abrogé par celui du second, alors que la récitation des deux demeure.",
+    "note": "Deuxième type : le statut levé, la récitation maintenue ; exemples de al-Mujādala (الْمُجَادَلَةُ) 12 abrogée par 13, et de al-Baqara 183 sur le jeûne, abrogée par 184 qui accorde rançon au faible, l’exact cas de la scène d’ouverture. C’est le type le plus fréquent, celui qui fonde l’objection et la réponse d’al-Zarqānī (الزَّرْقَانِيّ) en investissement : le verset demeure objet d’adoration et rappel."
+   },
+   {
+    "cible": "parmi ce qui fut descendu sur lui figurait le verset de la lapidation (āyat آيَة al-rajm)",
+    "note": "Troisième type : le récit de ʿUmar (عمر) dans le Ṣaḥīḥ (صحيح) Muslim : le verset de la lapidation fut lu, retenu et compris, le Prophète, paix et salut sur lui, a lapidé et nous avons lapidé après lui ; sa récitation n’a plus d’existence entre les deux couvercles du muṣḥaf (مُصْحَف) mais son statut demeure parfait, non abrogé, gardé contre le délaissement d’une obligation."
+   },
+   {
+    "cible": "rien n’empêche, rationnellement ni légalement, l’abrogation du Coran par la Sunna",
+    "note": "Du Coran par la Sunna : admissibilité défendue par l’imam Mālik (مَالِك), les compagnons d’Abū (أَبُو) Ḥanīfa (حنيفة) et les théologiens, la Sunna étant révélation (waḥy الوحي) ; mais il faut la transmission en masse (mutawātira المتواتر), et l’exemple allégué du testament en faveur d’un héritier est un récit isolé (āḥād الآحاد) qui ne saurait abroger le Coran : admissible, sans survenance établie. La Sunna par le Coran a pour exemple la qibla, et par la Sunna la visite des tombeaux."
+   }
+  ],
+  "points": [
+   "Trois figures du Coran par le Coran : statut et récitation ensemble, statut seul, récitation seule.",
+   "Le récit des dix nourrices illustre la levée totale, avec la nuance mawqūf (موقوف) et marfūʿ (المرفوع).",
+   "Le verset de la lapidation, lu puis disparu du muṣḥaf (مُصْحَف), garde un statut demeuré entier.",
+   "Du Coran par la Sunna : admissible rationnellement, exigeant la transmission en masse (mutawātira المتواتر), sans survenance établie."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "mawqūf",
+    "fr": "récit arrêté sur un Compagnon, ici le récit de ʿĀʾicha",
+    "ar": "موقوف"
+   },
+   {
+    "translit": "marfūʿ",
+    "fr": "récit remontant au Prophète, statut donné au récit arrêté évident",
+    "ar": "المرفوع"
+   },
+   {
+    "translit": "mutawātira",
+    "fr": "transmission en masse, condition exigée pour abroger le Coran",
+    "ar": "المتواتر"
+   },
+   {
+    "translit": "āḥād",
+    "fr": "récit isolé, incapable d’abroger le Livre selon l’avis solide",
+    "ar": "الآحاد"
+   },
+   {
+    "translit": "tilāwa",
+    "fr": "la récitation, levée ou maintenue selon le type d’abrogation",
+    "ar": "التلاوة"
+   },
+   {
+    "translit": "waḥy",
+    "fr": "la révélation, dont la Sunna participe comme le Coran",
+    "ar": "الوحي"
+   },
+   {
+    "translit": "muṣḥaf",
+    "fr": "le codex coranique, entre les deux couvercles duquel le verset a disparu",
+    "ar": "مُصْحَف"
+   },
+   {
+    "translit": "tarabbuṣ",
+    "fr": "le temporisage de la veuve, objet des versets du testament et du deuil",
+    "ar": "التربص"
+   }
+  ],
+  "auteur": "IA-1, tour R894 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "19347": {
+  "resume": "La leçon complète les types d’abrogation (naskh) selon le substitut : l’abrogation avec substitut se diverse en substitut équivalent (l’orientation de Bayt al-Maqdis vers la Maison antique), plus léger (la permission dans les nuits de Ramaḍān رَمَضَان) ou plus lourd ; et l’abrogation sans substitut, comme l’aumône de l’entretien à voix basse (ṣadaqat صَدَقَةٌ al-najwā النجوى) levée par al-Mujādala (الْمُجَادَلَةُ) 13 sans rien imposer en échange.",
+  "notes": [
+   {
+    "cible": "Il est admissible d’abroger le plus lourd vers le plus léger",
+    "note": "Le texte fondateur d’al-Qurṭubī (الْقُرْطُبِيّ), dans l’Al-Jāmiʿ (الْجَامِع) li-aḥkām (لِأَحْكَام) al-Quran, déploie les figures : abroger le plus lourd vers le plus léger, tenir tête à dix remplacé par deux ; le plus léger vers le plus lourd, le jour de ʿĀchūrāʾ (عاشوراء) remplacé par Ramaḍān (رَمَضَان) ; l’équivalent par son équivalent, comme la qibla ; et l’abrogation sans substitut, comme l’aumône de l’entretien à voix basse. Le livre apprend à peser chaque substitution."
+   },
+   {
+    "cible": "Quand un statut juridique est abrogé et remplacé par un autre, ce statut substitutif est ou bien équivalent au premier",
+    "note": "La taxonomie du substitut se fonde sur la pesanteur pour l’obligé lui-même : l’équivalence s’entend de l’obligé, chez qui nulle différence ne subsiste entre abrogé et abrogeant quant à la pesanteur ou la légèreté. Trois types en découlent, chacun illustré ; la distinction évite de confondre la classification avec celle de la leçon précédente, qui portait sur le statut et la récitation (tilāwa التلاوة)."
+   },
+   {
+    "cible": "l’abrogation de l’orientation vers Bayt al-Maqdis, établie par la Sunna (سُنَّة) et abrogée par le Coran",
+    "note": "L’exemple du substitut équivalent est rapporté d’Ibn ʿAbbās (عَبَّاس) dans l’Al-Mustadrak d’al-Ḥākim (الحاكم) : la première chose abrogée du Coran fut l’affaire de la qibla ; le Messager, paix et salut sur lui, priait vers Bayt al-Maqdis, puis Dieu le tourna vers la Maison antique. Le récit montre l’ordre chronologique de la législation et l’équivalence de charge pour l’obligé."
+   },
+   {
+    "cible": "l’abrogation de la prohibition de manger, de boire et d’avoir commerce après le sommeil, durant les nuits de Ramaḍān, par la permission de tout cela",
+    "note": "Le substitut plus léger est illustré par al-Baqara 187 : la nuit du jeûne, le commerce avec les épouses fut rendu licite, levant la prohibition qui valait après le sommeil. L’élève retient le schéma : un statut levé, un statut établi, et la pesée de l’un et l’autre pour l’obligé ; l’évaluation lui demandera d’en produire d’autres exemples."
+   },
+   {
+    "cible": "Puis Il leva cette obligation des gens sans leur en imposer une autre en échange: Il les laissa libres de délaisser le premier statut",
+    "note": "L’abrogation sans substitut est exemplifiée par al-Mujādala (الْمُجَادَلَةُ) 12 : faire précéder l’entretien à voix basse avec le Messager d’une aumône fut levé par le verset 13 sans rien imposer en échange, les gens laissés libres. La classification complète celle du statut et de la récitation : un même couple de versets peut se lire sur les deux axes, ce qui affine le jugement de l’élève."
+   }
+  ],
+  "points": [
+   "Le texte d’al-Qurṭubī (الْقُرْطُبِيّ) classe les substitutions : plus lourd, plus léger, équivalent, ou sans substitut.",
+   "La pesée s’entend de l’obligé lui-même, en pesanteur et en légèreté.",
+   "Bayt al-Maqdis vers la Maison antique illustre le substitut équivalent ; al-Baqara 187 le substitut plus léger.",
+   "Al-Mujādala (الْمُجَادَلَةُ) 13 lève l’aumône de l’entretien (ṣadaqat صَدَقَةٌ al-najwā النجوى) sans substitut."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "naskh",
+    "fr": "l’abrogation, classée ici selon son substitut",
+    "ar": "النسخ"
+   },
+   {
+    "translit": "ṣadaqat",
+    "fr": "l’aumône exigée avant l’entretien privé avec le Messager, puis levée",
+    "ar": "صَدَقَةٌ"
+   },
+   {
+    "translit": "al-najwā",
+    "fr": "l’entretien à voix basse avec le Messager, objet de l’abrogation",
+    "ar": "النجوى"
+   },
+   {
+    "translit": "al-Qurṭubī",
+    "fr": "l’imam exégète, auteur du texte fondateur de la leçon",
+    "ar": "الْقُرْطُبِيّ"
+   },
+   {
+    "translit": "ʿĀchūrāʾ",
+    "fr": "le jeûne du dix de Mouharram, abrogé par celui de Ramaḍān",
+    "ar": "عاشوراء"
+   },
+   {
+    "translit": "Ramaḍān",
+    "fr": "le mois du jeûne prescrit, substitut plus lourd",
+    "ar": "رَمَضَان"
+   },
+   {
+    "translit": "al-Mustadrak",
+    "fr": "recueil d’al-Ḥākim, source du récit d’Ibn ʿAbbās sur la qibla",
+    "ar": "المستدرك على الصحيحين"
+   },
+   {
+    "translit": "ḥadīth",
+    "fr": "le récit prophétique, ici rapporté par al-Ḥākim",
+    "ar": "حَدِيث"
+   }
+  ],
+  "auteur": "IA-1, tour R894 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "19351": {
+  "resume": "Leçon d’activités pour investir et consolider : le texte d’al-Qurṭubī (الْقُرْطُبِيّ) justifie la solidité du chapitre de l’abrogation (nawāzil النوازل, licite et illicite) ; celui de al-Zarqānī (الزَّرْقَانِيّ) répartit les savants entre défaillants, modérés et outranciers ; les situations à trancher récapitulent les voies valides et le champ ; le texte d’Ibn ʿĀchūr (عاشور) sur le « mieux » fait extraire des valeurs : intérêt des gens, dommage écarté, douceur et miséricorde.",
+  "notes": [
+   {
+    "cible": "La connaissance de ce chapitre est solide et son utilité immense: les savants ne sauraient s’en passer",
+    "note": "Al-Qurṭubī (الْقُرْطُبِيّ) en donne la raison : les questions nouvelles (nawāzil النوازل) qui découlent dans les statuts et la connaissance du licite d’avec l’illicite. La synthèse du manuel le dit en une maxime : nul ne peut commenter le Livre de Dieu avant de connaître l’abrogeant et l’abrogé : l’élève compose ensuite le paragraphe qui expose cette importance."
+   },
+   {
+    "cible": "Les savants, dans leur position face à l’abrogeant et l’abrogé, se répartissent entre défaillants (muqaṣṣirūn فالمقصرون), modérés (muqtaṣidūn والمقتصدون) et outranciers (ghālūn والغالون)",
+    "note": "Al-Zarqānī (الزَّرْقَانِيّ) distingue trois positions : les défaillants qui dégagent l’abrogation tout à fait par l’interprétation (taʾwīl التأويل bi-l-takhṣīṣ بالتخصيص), à l’image d’Abū (أَبُو) Muslim al-Iṣfahānī (الأصفهاني) ; les modérés qui l’admettent en ses limites raisonnables, à la mesure de la contradiction des preuves et de la chronologie ; les outranciers qui y font entrer ce qui n’en est pas, comme Abū (أَبُو) Jaʿfar (جعفر) al-Naḥḥās (النحاس) et Ibn Ḥazm (حزم), dont les livres confondaient sens technique et sens général des Anciens."
+   },
+   {
+    "cible": "Un de tes amis estime qu’il suffit, pour admettre l’abrogation, de s’appuyer sur l’ordonnancement du muṣḥaf (مُصْحَف)",
+    "note": "L’activité d’application fait trancher trois situations : l’ordonnancement du muṣḥaf (مُصْحَف) ne fonde pas l’abrogation, l’ordre du codex ne suivant pas la descente ; l’allégation du badāʾ (بدأ) est réfutée par la science divine éternelle ; et l’abrogation n’investit pas tous les domaines, dogmes et informations pures exclus. L’élève justifie chaque position par les leçons précédentes."
+   },
+   {
+    "cible": "le “mieux” peut être par la compréhension de ce qui convient à l’intérêt des gens, ou de ce qui écarte d’eux un dommage",
+    "note": "Le commentaire d’Ibn ʿĀchūr (عاشور) laisse le « mieux » global : intérêt des gens, dommage écarté, heureuses conséquences, ample récompense, douceur envers les obligés aux points de dureté. L’activité en fait extraire deux valeurs et les inscrire dans un tableau coopératif : la sagesse de l’abrogeant devient matière d’éducation aux valeurs, prolongeant la leçon sur ses finalités."
+   }
+  ],
+  "points": [
+   "La connaissance du chapitre sert les questions nouvelles (nawāzil النوازل) et la distinction du licite.",
+   "Trois positions des savants : défaillants, modérés, outranciers, jugées par al-Zarqānī (الزَّرْقَانِيّ).",
+   "Les situations d’application récapitulent les voies valides et le champ de l’abrogation.",
+   "Le « mieux » global d’Ibn ʿĀchūr (عاشور) devient extraction de valeurs et travail coopératif."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "nawāzil",
+    "fr": "les questions nouvelles qui découlent dans les statuts",
+    "ar": "النوازل"
+   },
+   {
+    "translit": "muqtaṣidūn",
+    "fr": "les modérés, admettant l’abrogation en ses limites raisonnables",
+    "ar": "والمقتصدون"
+   },
+   {
+    "translit": "muṭlaq",
+    "fr": "l’absolu, dont la restriction n’est pas l’abrogation",
+    "ar": "مطلق"
+   },
+   {
+    "translit": "taʾwīl",
+    "fr": "l’interprétation, procédé des défaillants pour éluder l’abrogation",
+    "ar": "التأويل"
+   },
+   {
+    "translit": "bi-l-takhṣīṣ",
+    "fr": "par la spécification, voie tentée pour dégager l’abrogation",
+    "ar": "بالتخصيص"
+   },
+   {
+    "translit": "al-Nāsikh",
+    "fr": "titre de l’ouvrage d’al-Naḥḥās sur l’abrogeant et l’abrogé",
+    "ar": "الناسخ"
+   },
+   {
+    "translit": "wa-l-mansūkh",
+    "fr": "l’abrogé, seconde moitié du titre de l’ouvrage",
+    "ar": "والمنسوخ"
+   },
+   {
+    "translit": "muṣḥaf",
+    "fr": "le codex coranique, dont l’ordre ne fonde pas l’abrogation",
+    "ar": "مُصْحَف"
+   }
+  ],
+  "auteur": "IA-1, tour R894 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "19352": {
+  "resume": "La leçon définit le catégorique (muḥkam المحكم) et l’équivoque (mutachābih المتشابه) : deux acceptions techniques du premier, indication non claire pour le second ; trois énoncés réconciliés, le Coran catégorique total, équivoque total, ou part catégorique et part équivoque ; l’origine de la ressemblance est l’occultation du visé, de l’énoncé seul, du sens seul (les équivoques des attributs, al-ṣifāt صفات) ou des deux ensemble.",
+  "notes": [
+   {
+    "cible": "le muḥkam, dans la terminologie de la Loi, se dit en deux sens",
+    "note": "Dans la langue, le muḥkam (المحكم) est nom de patient de l’établissement, dont les sens multiples reviennent à l’empêchement (manʿ المَنْع) ; comme terme technique, il se dit du statut qu’aucune abrogation n’a touché, et du texte dont le sens advient avec clarté. La leçon retient la deuxième acception, la première ayant été traitée dans les leçons sur l’abrogation (naskh) : les corrélats s’éclairent réciproquement."
+   },
+   {
+    "cible": "le mutachābih, en la terminologie, est ce dont l’indication n’est pas claire",
+    "note": "L’équivoque (mutachābih المتشابه) se dit, dans la langue, de la ressemblance conduisant à la confusion : les fruits du Paradis semblables donnés de nouveau, la vache au jaune intense qui réjouit les regards. Techniquement, certains en font ce qui ne se suffit pas à lui-même et exige une explicitation ; le Coran l’atteste en sa parole sur les signes rendus fermes puis détaillés."
+   },
+   {
+    "cible": "le sens de sa fermeté catégorique totale est qu’il est organisé, solide, parfait, robuste, qu’aucune défectuosité n’atteint, ni verbale ni conceptuelle",
+    "note": "Les trois énoncés se réconcilient : Hūd (هُودٌ) 11:1 dit la fermeté catégorique totale, organisée et parfaite ; al-Zumar 39:23 la ressemblance totale, le Livre ressemblant à lui-même en sa fermeté et son inimitabilité (iʿjāz إعجاز) ; Āl (آل) ʿImrān (عمران) 3:7 la part catégorique et la part équivoque. Aucune contradiction : la fermeté parle de la solidité, la ressemblance de la beauté, la division de la clarté."
+   },
+   {
+    "cible": "L’origine de la ressemblance, en général, est l’occultation du visé du Législateur en Sa parole",
+    "note": "L’occultation du visé est de trois sections : l’énoncé seul, simple par l’étrangeté (gharāʾib غرائب) du vocable rare ou l’équivocité (ichtirāk الاشتراك) du serment et de la droite, composée par la concision, l’ampleur (basṭ بسط) ou l’arrangement (tartīb تَرْتِيب), comme les ouvertures détachées ; le sens seul, aux équivoques des attributs (mutachābihāt المتشابهات) ; et l’énoncé avec le sens, comme la maison entrée par ses derrières."
+   },
+   {
+    "cible": "Tout l’équivoque se répartit en trois classes : une classe dont il n’est aucun moyen de parvenir à la connaissance",
+    "note": "En investissement, al-Rāghib (الراغب) al-Iṣfahānī (الأصفهاني), dans l’Al-Mufradāt (المفردات), divise l’équivoque : une classe inaccessible, comme l’heure de la Fin ; une classe accessible, comme les vocables rares ; une classe oscillante, réservée aux bien enracinés dans la science. De là, l’arrêt sur « nul n’en connaît l’interprétation sinon Dieu » et son rattachement aux bien enracinés sont tous deux admissibles : l’élève apprend la latitude des lectures fondées."
+   }
+  ],
+  "points": [
+   "Le muḥkam (المحكم) se dit du statut sans abrogation et du texte clair ; la leçon retient la seconde acception.",
+   "Le mutachābih (المتشابه) est ce dont l’indication n’est pas claire et qui exige explicitation.",
+   "Trois énoncés réconciliés : fermeté totale, ressemblance totale, part catégorique et part équivoque.",
+   "La ressemblance vient de l’énoncé seul, du sens seul ou des deux ensemble, exemples coraniques à l’appui."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "muḥkam",
+    "fr": "le catégorique, texte clair sans occultation",
+    "ar": "المحكم"
+   },
+   {
+    "translit": "mutachābih",
+    "fr": "l’équivoque, texte dont l’indication n’est pas claire",
+    "ar": "المتشابه"
+   },
+   {
+    "translit": "mutachābihāt",
+    "fr": "les équivoques des attributs divins, occultées par le sens seul",
+    "ar": "المتشابهات"
+   },
+   {
+    "translit": "zaygh",
+    "fr": "la déviance, inclination de ceux qui suivent l’équivoque",
+    "ar": "الزّيغ"
+   },
+   {
+    "translit": "ichtirāk",
+    "fr": "l’équivocité d’un vocable entre plusieurs sens",
+    "ar": "الاشتراك"
+   },
+   {
+    "translit": "gharāʾib",
+    "fr": "les étrangetés lexicales, source d’occultation dans l’énoncé simple",
+    "ar": "غرائب"
+   },
+   {
+    "translit": "mathānī",
+    "fr": "les reprises redoublées, trait du Livre similaire en al-Zumar@@al-Zumar@@",
+    "ar": "المثاني"
+   },
+   {
+    "translit": "al-ṣifāt",
+    "fr": "les attributs divins, domaine des équivoques du sens seul",
+    "ar": "صفات"
+   }
+  ],
+  "auteur": "IA-1, tour R894 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "19362": {
+  "resume": "La leçon définit l’inimitabilité (iʿjāz إعجاز) du noble Coran : l’établissement par le Coran de l’incapacité (ʿajz عجز) des créatures à produire ce dont il les a défiées ; elle n’est pas visée pour elle-même, mais pour la vérité du Livre et du Messager. Trois faces : langue et style avec les défis gradués ; composition, harmonie des sourates par portions ; sciences, dogme, culte, mœurs et statuts accordés à la nature (fiṭra الْفِطْرِ).",
+  "notes": [
+   {
+    "cible": "son sens selon l’origine de la langue est: l’établissement par le Coran de l’incapacité (ʿajz عجز) des créatures",
+    "note": "L’inimitabilité est une composition annexive (iḍāfī الإضافي) : le nom d’action s’annexe à son agent, le sens étant l’établissement par le Coran de l’incapacité des créatures de Dieu à produire ce dont il les a défiées. Le visé n’en est pas la mise en incapacité pour elle-même mais sa conséquence : manifester la vérité du Livre et de celui qui l’a apporté, paix et salut sur lui, comme pour tous les miracles des prophètes."
+   },
+   {
+    "cible": "il les mit en incapacité par son style unique et sa méthode de discours inimitable",
+    "note": "Première face : la langue et le style. Le Coran vint avec les lettres et les vocables des Arabes, dans l’arène desquels ils rivalisaient, et les mit en incapacité. Le défi fut gradué : pareil à tout le Coran (al-Isrāʾ الإسراء 88), puis dix sourates forgées (Hūd هُودٌ 13), puis une sourate pareille (Yūnus يُونُسَ 38) ; leur incapacité, à chaque échelon, devint plus ignominieuse."
+   },
+   {
+    "cible": "tu ne peux trouver de différence, quant à la perfection de l’enchaînement, entre les sourates descendues en bloc et les sourates descendues par portions",
+    "note": "Deuxième face : la manière de composition. La sourate al-Baqara, descendue en quelque quatre-vingt-deux portions sur neuf ans, n’offre aucune différence d’édifice avec al-Anʿām (الأنعام) descendue d’un seul tenant ; al-Ḍuḥā (الضحى), Iqraʿ (أَقْرَع) et al-Māʿūn (الماعون), réparties chacune sur deux portions, gardent la même fermeté, unité et harmonie : qui l’ignore croirait la descente d’un seul jet."
+   },
+   {
+    "cible": "un dogme droit qui élève l’aspiration du serviteur, un culte rectiligne qui purifie l’âme humaine",
+    "note": "Troisième face : les sciences et connaissances. Le Coran présente un dogme droit, un culte rectiligne, des mœurs élevées et des statuts personnels, civils et sociaux qui garantissent la société du chaos ; une religion droite qui accompagne la nature primordiale (fiṭra الْفِطْرِ), accorde esprit et corps, réconcilie religion et monde, en mesure et en modération, avec des démonstrations qui éblouissent."
+   },
+   {
+    "cible": "qu’il est un signe permanent, qui ne disparaît pas tant que demeure le monde, avec la prise en charge par Dieu Très-Haut de sa préservation",
+    "note": "En investissement, le juge ʿIyāḍ (عياض), dans l’Al-Chifāʾ (الشَّفَاء), compte le saisissement (rūʿa رُوْعَة) qui saisit les auditeurs, l’aversion des démentants qu’il accroît, et le signe permanent : les autres miracles ont pris fin au terme de leurs temps, mais le Coran demeure, préservé par Dieu, le faux ne lui venant ni de devant ni de derrière ; sa preuve est victorieuse et sa mise en concurrence impossible."
+   }
+  ],
+  "points": [
+   "L’inimitabilité établit l’incapacité (ʿajz عجز) des créatures et vise la vérité du Messager.",
+   "Les défis sont gradués : tout le Coran, dix sourates, une sourate, incapacité croissante.",
+   "La composition garde harmonie et unité entre sourates en bloc et sourates par portions.",
+   "Le Coran est un signe permanent, préservé par Dieu, selon l’Al-Chifāʾ (الشَّفَاء) de ʿIyāḍ (عياض)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "iʿjāz",
+    "fr": "l’inimitabilité, établissement de l’incapacité à imiter le Coran",
+    "ar": "إعجاز"
+   },
+   {
+    "translit": "ʿajz",
+    "fr": "l’incapacité des créatures, noyau du sens de l’inimitabilité",
+    "ar": "عجز"
+   },
+   {
+    "translit": "ḥurūf",
+    "fr": "les lettres, dont les détachées ouvertes indiquent l’inimitabilité",
+    "ar": "الحروف"
+   },
+   {
+    "translit": "muqaṭṭaʿa",
+    "fr": "les lettres détachées en tête de certaines sourates",
+    "ar": "المقطع"
+   },
+   {
+    "translit": "ẓahīr",
+    "fr": "l’auxiliaire, secours dont les djinns et les hommes manqueraient ensemble",
+    "ar": "ظهير"
+   },
+   {
+    "translit": "iftarāhu",
+    "fr": "il l’a forgé, accusation des démentants que le défi réfute",
+    "ar": "افتراه"
+   },
+   {
+    "translit": "fiṭra",
+    "fr": "la nature primordiale, accordée par la religion coranique",
+    "ar": "الْفِطْرِ"
+   },
+   {
+    "translit": "rūʿa",
+    "fr": "le saisissement des auditeurs à l’écoute du Coran",
+    "ar": "رُوْعَة"
+   }
+  ],
+  "auteur": "IA-1, tour R894 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "19453": {
+  "resume": "La leçon prolonge l’inimitabilité (iʿjāz إعجاز) par trois faces : l’inimitabilité de l’invisible (ghaybī الْغَيْبِي), récits du passé, du présent et de l’avenir, comme la victoire des Rūm (الروم) en un petit nombre d’années (sinīn سنين) ; l’inimitabilité scientifique (ʿilmī علمي), allusions aux réalités découvertes, le Coran demeurant livre de guidance ; l’inimitabilité législative (tachrīʿī التشريعي), sept réformes de la vie religieuse et sociale.",
+  "notes": [
+   {
+    "cible": "On entend par là que le noble Coran a compris de nombreuses informations sur des invisibles",
+    "note": "L’inimitabilité de l’invisible (ghaybī الْغَيْبِي) couvre trois temps : le passé lointain, comme le récit de Nūḥ (نُوحٌ), « tu ne les connaissais pas, toi ni ton peuple », et celui de Maryam ; le présent, comme la mosquée de l’inimitié (al-ḍirār ضِرَارَ) ; l’avenir, comme la victoire des Rūm (الروم) en un petit nombre d’années. Le secret : les choses sont advenues comme le Coran en avait informé, dans le détail et le global."
+   },
+   {
+    "cible": "le Coran est livre de guidance et d’inimitabilité, il ne convient donc pas que nous le fassions franchir les limites de la guidance",
+    "note": "Pour l’inimitabilité scientifique (ʿilmī علمي), des considérations gardent la mesure : le Coran ne fait pas des sciences de l’univers son sujet, ni théorie d’astronomie ni chapitre de médecine ; il appelle à la méditation des cieux et de la terre ; il présente les réalités cosmiques comme tenues par Dieu et périssables. L’élève devra se positionner sur la prétention que le Coran contient les théories scientifiques : le livre lui enseigne l’allusion et la guidance, non la théorie."
+   },
+   {
+    "cible": "Le noble Coran est venu avec des législations parfaites et complètes, qui suffisent aux besoins des hommes en toute époque et tout lieu.",
+    "note": "L’inimitabilité législative (tachrīʿī التشريعي) se déploie en sept réformes : dogmes (foi, anges, livres, messagers, Dernier Jour, Destin), cultes qui épurent les âmes, mœurs en degré médian, social fondé sur la famille unique d’Ādam (آدم) et de Ḥawwāʾ (حَوْى), politique de justice absolue, réforme financière par l’économie et le droit, et protection de la femme dans la totalité de ses droits. Les législations suffisent aux besoins des hommes en toute époque et tout lieu."
+   }
+  ],
+  "points": [
+   "Les invisibles du passé, du présent et de l’avenir sont advenus comme le Coran les avait informés.",
+   "Le Coran allude aux réalités scientifiques (nuṭfa النطفة, morceau, os revêtus de chair) sans en faire son sujet.",
+   "Il appelle à la méditation de l’univers et présente les cosmiques comme tenues et périssables devant Dieu.",
+   "Sept réformes législatives (tachrīʿī التشريعي) embrassent la vie religieuse, sociale et familiale."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ghaybī",
+    "fr": "de l’invisible, information sur ce que nul n’avait le moyen de savoir",
+    "ar": "الْغَيْبِي"
+   },
+   {
+    "translit": "ʿilmī",
+    "fr": "scientifique, allusion aux réalités découvertes par la science moderne",
+    "ar": "علمي"
+   },
+   {
+    "translit": "tachrīʿī",
+    "fr": "législative, perfection des statuts suffisants en toute époque",
+    "ar": "التشريعي"
+   },
+   {
+    "translit": "nuṭfa",
+    "fr": "la goutte, première étape de la création de l’homme",
+    "ar": "النطفة"
+   },
+   {
+    "translit": "muḍgha",
+    "fr": "le morceau de chair, étape de l’embryogenèse coranique",
+    "ar": "مُضْغَة"
+   },
+   {
+    "translit": "tibyān",
+    "fr": "l’exposition de toute chose, qualification du Livre en al-Naḥl@@al-Naḥl@@",
+    "ar": "التبيان"
+   },
+   {
+    "translit": "al-ḍirār",
+    "fr": "la mosquée de l’inimitié, invisible du présent connu par révélation",
+    "ar": "ضِرَارَ"
+   },
+   {
+    "translit": "āfāq",
+    "fr": "les horizons, extrémités des cieux et de la terre, signes montrés",
+    "ar": "الآفاق"
+   }
+  ],
+  "auteur": "IA-1, tour R894 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "19462": {
+  "resume": "Leçon d’activités consolidant le premier bloc : al-Rāzī (الرازي) donne les bienfaits des équivoques (mutachābihāt المتشابهات), peine accrue récompensée, sortie de l’imitation servile (taqlīd التقليد), acquisition des sciences ; ʿIyāḍ (عياض) compte l’inlassable douceur de sa récitation et son caractère de Tranchant (faṣl فصل) qui ne lasse ni ne se use ; la troisième activité établit par la fiche coopérative que ses législations embrassent tous les domaines de la vie.",
+  "notes": [
+   {
+    "cible": "quand les équivoques existent, l’accès au vrai est plus difficile et plus pénible, et l’accroissement de la peine exige le surcroît de la récompense.",
+    "note": "Al-Rāzī (الرازي), dans le Mafātīḥ (مفاتيح) al-ghayb, donne trois bienfaits : l’accès au vrai plus pénible exige un surcroît de récompense ; le catégorique (muḥkam المحكم) joint à l’équivoque oblige à la preuve rationnelle et délivre des ténèbres de l’imitation (taqlīd التقليد) ; enfin l’interprétation exige la lexicographie, la syntaxe (naḥw نحو) et les fondements du droit (uṣūl أصول) : les équivoques ont été introduites pour ces bienfaits nombreux, instruction précieuse pour l’élève."
+   },
+   {
+    "cible": "que son lecteur ne s’en lasse pas, et que son auditeur ne s’en dégoûte pas; au contraire, l’application à sa récitation l’accroît en douceur",
+    "note": "Le juge ʿIyāḍ (عياض), dans l’Al-Chifāʾ (الشَّفَاء), dégage une face d’inimitabilité : le Coran ne lasse pas à la reprise, là où le reste des paroles se voit repoussé quand il est répété ; le Tranchant (faṣl فصل) n’est point plaisanterie, ses savants ne se rassasient pas, et les djinns qui l’entendirent s’écrièrent qu’il est admirable (ʿajab عَجْبُ) et guide vers la droiture. L’élève écrit ensuite une lettre à son ami sur ces faces."
+   },
+   {
+    "cible": "Parmi les indices de l’inimitabilité du noble Coran: ses législations qui embrassent tous les domaines de la vie.",
+    "note": "La troisième activité reprend l’inimitabilité législative : la fiche coopérative, remplie en groupes puis présentée au professeur, fait illustrer chaque domaine par des versets tirés de la mémorisation de l’élève. La liaison est explicite avec la leçon précédente : les législations parfaites qui suffisent en toute époque constituent un indice permanent de l’origine divine du Livre."
+   }
+  ],
+  "points": [
+   "Les équivoques (mutachābihāt المتشابهات) élèvent la récompense et délivrent de l’imitation servile.",
+   "L’interprétation exige lexicographie, syntaxe (naḥw نحو) et fondements du droit (uṣūl أصول).",
+   "La récitation coranique ne lasse pas : le Tranchant (faṣl فصل) qui n’est point plaisanterie.",
+   "Les législations du Coran embrassent tous les domaines, indice permanent d’inimitabilité."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "mutachābihāt",
+    "fr": "les équivoques, aux bienfaits nombreux selon al-Rāzī@@al-Rāzī@@",
+    "ar": "المتشابهات"
+   },
+   {
+    "translit": "taqlīd",
+    "fr": "l’imitation servile, dont la preuve rationnelle délivre",
+    "ar": "التقليد"
+   },
+   {
+    "translit": "uṣūl",
+    "fr": "les fondements du droit, science exigée par l’interprétation",
+    "ar": "أصول"
+   },
+   {
+    "translit": "Mafātīḥ",
+    "fr": "les clés de l’invisible, somme d’al-Rāzī@@al-Rāzī@@ citée par le manuel",
+    "ar": "مفاتيح"
+   },
+   {
+    "translit": "al-ghayb",
+    "fr": "l’invisible, objet du commentaire d’al-Rāzī@@al-Rāzī@@",
+    "ar": "الغيب"
+   },
+   {
+    "translit": "faṣl",
+    "fr": "le Tranchant, nom du Coran dans la description prophétique",
+    "ar": "فصل"
+   },
+   {
+    "translit": "ʿajab",
+    "fr": "l’admirable, qualificatif des djinns entendant le Coran",
+    "ar": "عَجْبُ"
+   },
+   {
+    "translit": "al-Jinn",
+    "fr": "la sourate du récit des djinnsauditeurs du Coran",
+    "ar": "الجن"
+   }
+  ],
+  "auteur": "IA-1, tour R894 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "19463": {
+  "resume": "Leçon d’ateliers de soutien clôturant le premier semestre : trois ateliers coopératifs d’une demi-heure, avec animateur et rapporteur ; le premier résume le chapitre de l’abrogation (naskh) en tableau, le second prépare les schémas du catégorique (muḥkam المحكم) et de l’équivoque (mutachābih المتشابه) et de l’inimitabilité (iʿjāz إعجاز), le troisième rassemble les valeurs du semestre ; la préparation préalable lance le chapitre des lectures (qirāʾāt قراءة) par leur définition et leur genèse.",
+  "notes": [
+   {
+    "cible": "Chaque atelier désigne un animateur qui organise la discussion, et un rapporteur qui consigne ce sur quoi l’accord s’est fait.",
+    "note": "La méthode est explicite : trois ateliers, chacun chargé d’une activité, un animateur qui organise la discussion et un rapporteur qui consigne l’accord ; le travail est limité à trente minutes et les résultats sont discutés collectivement puis consignés dans les cahiers. Le manuel forme ainsi les valeurs du dialogue, de la communication et du travail collectif en même temps que les contenus scientifiques."
+   },
+   {
+    "cible": "Il est chargé de résumer le chapitre de l’abrogation (naskh النسخ) dans le tableau ci-dessous:",
+    "note": "Le premier atelier résume l’abrogation (naskh) en tableau : statuts, conditions, voies valides et invalides, types selon le statut et la récitation puis selon le substitut. Le second prépare les schémas organisateurs du catégorique et de l’équivoque puis de l’inimitabilité. L’élève constate la structure du semestre : chaque chapitre est censé être récapitulable en un schéma qu’il sait construire."
+   },
+   {
+    "cible": "Je m’appuie sur les sources et références des sciences du noble Coran et je recherche ce qui suit:",
+    "note": "La préparation préalable oriente vers les sources et références des sciences du Coran pour rechercher la définition des lectures et leur genèse : le basculement vers le troisième grand chapitre de l’année se fait par l’autonomie de recherche. L’élève apprend que la science des lectures se prépare sur les ouvrages, non sur le seul cours."
+   }
+  ],
+  "points": [
+   "Trois ateliers coopératifs avec animateur et rapporteur, trente minutes par activité.",
+   "Le premier atelier résume l’abrogation (naskh), le second schématise muḥkam (المحكم), mutachābih (المتشابه) et iʿjāz (إعجاز).",
+   "Le troisième atelier rassemble les valeurs du semestre et propose des voies pratiques pour s’en orner.",
+   "La préparation préalable lance les lectures (qirāʾāt قراءة) par définition et genèse."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "qirāʾāt",
+    "fr": "les lectures coraniques, chapitre lancé par la préparation préalable",
+    "ar": "قراءة"
+   },
+   {
+    "translit": "qirāʾa",
+    "fr": "la lecture, niveau le plus haut de la divergence attribuée à un imam",
+    "ar": "قراءة"
+   },
+   {
+    "translit": "riwāya",
+    "fr": "la transmission, niveau intermédiaire de la chaîne des lectures",
+    "ar": "رِوَايَة"
+   },
+   {
+    "translit": "ṭarīq",
+    "fr": "la voie, niveau inférieur de la chaîne de transmission",
+    "ar": "طريق"
+   },
+   {
+    "translit": "muḥkam",
+    "fr": "le catégorique, objet du schéma du second atelier",
+    "ar": "المحكم"
+   },
+   {
+    "translit": "mutachābih",
+    "fr": "l’équivoque, corrélative du catégorique dans le même schéma",
+    "ar": "المتشابه"
+   },
+   {
+    "translit": "iʿjāz",
+    "fr": "l’inimitabilité, second schéma du second atelier",
+    "ar": "إعجاز"
+   },
+   {
+    "translit": "naskh",
+    "fr": "l’abrogation, chapitre résumé par le premier atelier",
+    "ar": "النسخ"
+   }
+  ],
+  "auteur": "IA-1, tour R894 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "19466": {
+  "resume": "La leçon définit les lectures (qirāʾāt قراءة) : dans la langue, l’union des lettres dans la psalmodie mesurée (tartīl التَّرْتِيلِ) ; comme terme technique, une doctrine (madhhab) d’un imam lecteur, définie par al-Jazarī (الجزري) comme science articulatoire attribuée à son transmetteur. La genèse tient à la descente selon sept lettres (aḥruf الأحرف) et à la dispersion des Compagnons ; les sept lettres sont plus générales que les sept lectures.",
+  "notes": [
+   {
+    "cible": "Le Coran fut fait descendre selon sept lettres: lisez-en donc ce qui vous est facile",
+    "note": "La scène fondatrice met en jeu ʿUmar (عمر) b. al-Khaṭṭāb (الخطاب) et Hichām (هشام) b. Ḥakīm (الحكيم), divergents sur al-Furqān (الْفُرْقَانُ) : le Prophète, paix et salut sur lui, fit réciter chacun et déclara les deux descendus, puis fixa la règle de facilitation. Le ḥadīth (حَدِيث), rapporté par al-Bukhārī (الْبُخَارِيّ), répond d’avance à la question des élèves : les lectures ne sont pas autre chose que des modes dans les sept lettres."
+   },
+   {
+    "cible": "Les lectures sont la science de la manière d’articuler les mots du Coran et de leurs divergences, attribuée à son transmetteur",
+    "note": "La définition d’al-Jazarī (الجزري), dans son guide des récitants, porte trois éléments : l’articulation des mots, leurs divergences, l’attribution à un transmetteur. La transmission de vive voix est exigée, en chaîne continue : celui qui mémorise le Taysīr (التيسير) ne peut l’enseigner sans l’avoir reçu par audition ; le débutant étudie trois lectures, l’accompli transmet la plus grande part."
+   },
+   {
+    "cible": "La descente de Gabriel avec le noble Coran au Prophète, que Dieu prie sur lui et le salue, selon les sept lettres",
+    "note": "Deux causes fondamentales de la divergence : la descente selon les sept lettres, par audition, d’après le ḥadīth (حَدِيث) d’Ibn ʿAbbās (عَبَّاس) : une lettre d’abord, sept ensuite, en facilitation pour la communauté ; puis la dispersion des Compagnons dans les pays avec des prises différentes, et l’expédition des muṣḥaf (مُصْحَف) par ʿUthmān (عثمان) avec un lecteur concordant par province. La divergence demeure légère au regard des lieux d’accord, dans les limites des sept lettres."
+   },
+   {
+    "cible": "Les sept lettres selon lesquelles le Coran descendit sont plus générales que ces lectures attribuées aux sept imams lecteurs",
+    "note": "Le rapport est d’inclusion : les modes descendus embrassent les sept lectures, les dix et au-delà, et même ce qui fut Coran puis abrogé (naskh) sans parvenir à l’ensemble des lecteurs ; l’avis choisi embrasse tous les modes, les authentiques comme les anomales (chādhdha الشاذ). Makkī (المكي) b. Abī (أَبِي) Ṭālib (طَالِب) dans l’al-Ibāna (الإبانة) tranche : la lecture de Nāfiʿ (نافع) ou de ʿĀṣim (عَاصِم) n’est pas les sept lettres du ḥadīth (حَدِيث)."
+   },
+   {
+    "cible": "si la divergence appartient à l’un des sept ou des dix imams ou leurs semblables, et que les transmissions et les voies concordent",
+    "note": "En investissement, al-Suyūṭī (السُّيُوطِيّ), dans l’al-Itqān (الِاتْقَان), transpose la division des gens du ḥadīth (حَدِيث) aux états de la chaîne des lecteurs : la lecture (qirāʾa قراءة) si la divergence appartient à l’imam, la transmission (riwāya رِوَايَة) à son transmetteur, la voie (ṭarīq طريق) à celui d’après lui, la variante au choix du récitant. L’élève recherche ensuite des exemples de chaque niveau."
+   }
+  ],
+  "points": [
+   "Terme technique : une doctrine (madhhab) d’imam lecteur, divergence de prononciation attribuée à un transmetteur.",
+   "La scène de ʿUmar (عمر) et de Hichām (هشام) fonde la règle : sept lettres, lisez-en ce qui vous est facile.",
+   "Genèse : descente selon sept lettres (aḥruf الأحرف), dispersion des Compagnons, muṣḥaf (مُصْحَف) de ʿUthmān (عثمان).",
+   "Les sept lettres sont plus générales que les lectures des sept imams, et embrassent l’authentique et l’anomale."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "qirāʾāt",
+    "fr": "les lectures coraniques, objet de la définition et de la genèse",
+    "ar": "قراءة"
+   },
+   {
+    "translit": "qirāʾa",
+    "fr": "la lecture, divergence attribuée à l’un des imams lecteurs",
+    "ar": "قراءة"
+   },
+   {
+    "translit": "riwāya",
+    "fr": "la transmission, divergence appartenant au transmetteur de l’imam",
+    "ar": "رِوَايَة"
+   },
+   {
+    "translit": "ṭarīq",
+    "fr": "la voie, divergence au niveau suivant de la chaîne",
+    "ar": "طريق"
+   },
+   {
+    "translit": "aḥruf",
+    "fr": "les sept lettres, modes selon lesquels le Coran descendit",
+    "ar": "الأحرف"
+   },
+   {
+    "translit": "tartīl",
+    "fr": "la psalmodie mesurée, où s’union les lettres et les mots",
+    "ar": "التَّرْتِيلِ"
+   },
+   {
+    "translit": "madhhab",
+    "fr": "la doctrine à laquelle se range un imam des lecteurs",
+    "ar": "مذهب"
+   },
+   {
+    "translit": "Taysīr",
+    "fr": "l’ouvrage de lecture que nul n’enseigne sans l’avoir reçu par audition",
+    "ar": "التيسير"
+   }
+  ],
+  "auteur": "IA-1, tour R894 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "19467": {
+  "resume": "La leçon présente les générations (ṭabaqāt طبقات) des mémorisateurs récitateurs (ḥuffāẓ الحفاظ) : Compagnons envoyés avec les muṣḥaf (مُصْحَف), Successeurs des cinq métropoles, puis imams de la fixation des lectures ; elle expose les nombres, sept, dix et quatorze lectures, sans les enfermer, et la notoriété des sept, fixée par Ibn Mujāhid (مجاهد) au terme du troisième siècle, avec les deux raisons de Makkī (المكي) b. Abī (أَبِي) Ṭālib (طَالِب).",
+  "notes": [
+   {
+    "cible": "L’autorité, dans la transmission du Coran, appartient aux mémorisateurs (ḥuffāẓ الحفاظ)",
+    "note": "Le texte d’Ibn al-Jazarī (الجزري), dans le Charḥ (الشرح) de la Ṭayyibat (طيبة) al-nachr d’al-Nuwayrī (النُّوَيْري), donne le principe : l’autorité appartient aux mémorisateurs, et ʿUthmān (عثمان) expédia chaque muṣḥaf (مُصْحَف) avec un lecteur dont la lecture concordait en la plus grande part. Chaque métropole reçut ainsi une lecture établie par transmission continue depuis le Prophète, paix et salut sur lui."
+   },
+   {
+    "cible": "Puis des hommes se consacrèrent à la prise auprès de ceux-ci: ils veillèrent leur nuit à sa fixation, et lassèrent leur jour à sa transmission",
+    "note": "La fixation des lectures fut l’œuvre d’hommes voués : nuits veillées à la fixation, jours donnés à la transmission, jusqu’à devenir imams à suivre et astres pour se guider. La leçon dresse la carte des Successeurs par ville : Médine, La Mecque, Baṣra (البصر), Kūfa (الكوفة) et le Chām (الشام), avec les fixateurs postérieurs, dont Nāfiʿ (نافع) à Médine et ʿĀṣim (عَاصِم) à Kūfa (الكوفة), préparation directe des leçons sur les sept lecteurs."
+   },
+   {
+    "cible": "Les sept lectures: les lectures attribuées aux sept imams connus",
+    "note": "Les nombres ne sont pas des enfermements : les sept, Nāfiʿ (نافع), ʿĀṣim (عَاصِم), Ḥamza (حمزة), Ibn ʿĀmir (عَامِر), Ibn Kathīr (كثير), Abū (أَبُو) ʿAmr (عمر) et al-Kisāʾī (الكسائي) ; les dix y ajoutent Abū (أَبُو) Jaʿfar (جعفر), Yaʿqūb (يعقوب) et Khalaf ; les quatorze ajoutent encore al-Ḥasan (الحسن) al-Baṣrī (البصري), Ibn Muḥayṣin (مُحَيْصِن), Yaḥyā (يَحْيَى) al-Yazīdī (اليزيدي) et al-Chanbūdhī (الشنبوذي). Les compilateurs, Abū (أَبُو) ʿUbayd (عبيد), Abū (أَبُو) Ḥātim (حاتم) al-Sijistānī (السجستاني) et al-Ṭabarī (الطبري), mentionnent le multiple de ces nombres."
+   },
+   {
+    "cible": "La réponse est qu’ils en fixèrent sept pour deux raisons: la première: ʿUthmān, que Dieu l’agrée, fit écrire sept muṣḥaf et les envoya aux métropoles",
+    "note": "Au terme du troisième siècle, Ibn Mujāhid (مجاهد) rassembla les lectures des sept ; sa restriction fut rencontre et accord du hasard, sans visée. Makkī (المكي) b. Abī (أَبِي) Ṭālib (طَالِب), dans l’al-Ibāna (الإبانة), donne deux raisons : le nombre des muṣḥaf (مُصْحَف) de ʿUthmān (عثمان) aux métropoles, et le nombre des lettres de la descente.."
+   }
+  ],
+  "points": [
+   "L’autorité de transmission appartient aux mémorisateurs (ḥuffāẓ الحفاظ), puis aux fixateurs voués.",
+   "Les Successeurs se répartissent par métropoles : Médine, La Mecque, Baṣra (البصر), Kūfa (الكوفة), Chām (الشام).",
+   "Sept, dix et quatorze lectures sont des notoriétés, non des enfermements des lectures.",
+   "La restriction d’Ibn Mujāhid (مجاهد) aux sept s’explique par les muṣḥaf (مُصْحَف) et les lettres."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ḥuffāẓ",
+    "fr": "les mémorisateurs, dépositaires de l’autorité de transmission",
+    "ar": "الحفاظ"
+   },
+   {
+    "translit": "ṭabaqāt",
+    "fr": "les générations des récitateurs, de Compagnons en Successeurs",
+    "ar": "طبقات"
+   },
+   {
+    "translit": "Charḥ",
+    "fr": "le commentaire, genre du commentaire d’al-Nuwayri",
+    "ar": "الشرح"
+   },
+   {
+    "translit": "al-nachr",
+    "fr": "la dispersion, poème des dix lectures commenté",
+    "ar": "النشر"
+   },
+   {
+    "translit": "al-qirāʾāt",
+    "fr": "les lectures, dont la leçon expose les nombres",
+    "ar": "قراءة"
+   },
+   {
+    "translit": "Nāfiʿ",
+    "fr": "l’imam lecteur de Médine, premier des sept",
+    "ar": "نافع"
+   },
+   {
+    "translit": "Khalaf",
+    "fr": "le dixième lecteur, ajouté aux sept pour former les dix",
+    "ar": "خلف"
+   },
+   {
+    "translit": "al-Chanbūdhī",
+    "fr": "l’un des quatre complétant les quatorze lectures",
+    "ar": "الشنبوذي"
+   }
+  ],
+  "auteur": "IA-1, tour R894 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "19468": {
+  "resume": "La leçon établit que la divergence des lectures (qirāʾāt قراءة) est diversité, non contradiction, sur la preuve d’al-Nisāʾ (النساء) 82 ; elle la classe en trois types, énoncé uni au sens, énoncé et sens unifiables (maliki), énoncé et sens divergents mais concordants (ẓann الظن) ; puis elle dénombre les bienfaits : allègement de la communauté, authentification du Coran, réunion de deux statuts (ṭuhra الطهر et ṭuhhur الطهر), explicitation de vocables et pluralité linguistique.",
+  "notes": [
+   {
+    "cible": "La divergence des lectures et leur diversité ont des bienfaits, parmi eux: l’allègement, la facilitation et l’allègement pour la communauté",
+    "note": "Le texte d’al-Suyūṭī (السُّيُوطِيّ) dans l’al-Itqān (الِاتْقَان) énumère : l’allègement et la facilitation pour la communauté ; l’excellence sur les autres nations, dont aucun livre ne descendit selon plusieurs modes ; la grandeur de la récompense, effort déployé jusqu’aux allongements (maddāt المدّات) et aux inclinaisons vocaliques ; la manifestation du secret de Dieu et de Sa protection contre le remplacement ; et l’extrême de l’inimitabilité par la concision, la diversité tenant lieu de versets."
+   },
+   {
+    "cible": "On entend par divergence des lectures établies par transmission du Prophète, que Dieu prie sur lui et le salue, une divergence de diversité",
+    "note": "La divergence est de diversité, jamais d’opposition, impossible en la parole de Dieu, selon al-Nisāʾ (النساء) 82 : s’il était d’auprès d’un autre que Dieu, ils y trouveraient mainte divergence. Trois types : énoncé différé sens uni, comme al-ṣirāṭ (سِرَاطٍ) lu au ṣād (الصاد) chez Nāfiʿ (نافع), au sīn (سِين) chez Qunbul et au zāy (زَاي) chez Khalaf ; énoncé et sens unifiables, maliki et māliki (مَالِك), Maître et Possesseur ; énoncé et sens divergents mais concordants, ẓann (الظن) certitude ou doute en Yūsuf (يُوسُفُ) 110."
+   },
+   {
+    "cible": "La réunion de deux statuts différents, comme la parole de Dieu Très-Haut:",
+    "note": "Parmi les bienfaits législatifs : ṭuhra (الطهر) et ṭuhhur (الطهر) en al-Baqara 222 exigent ensemble cessation des règles et bain rituel ; l’ajout de « d’une mère » fait l’unanimité sur les frères utérins ; les lectures de la course et de la marche au rappel de Dieu réfutent le soupçon de hâte ; le vocable de la laine cardée éclairé par ṣūf (الصوف) ; et la pluralité linguistique du hamza et des liaisons manifeste la richesse de la langue révélée."
+   }
+  ],
+  "points": [
+   "La divergence est diversité et variété, jamais opposition, preuve d’al-Nisāʾ (النساء) 82.",
+   "Trois types : énoncé uni au sens, énoncé et sens unifiables, énoncé et sens divergents mais concordants.",
+   "maliki et māliki (مَالِك) réunissent deux descriptions convenant ensemble à Dieu.",
+   "Les lectures réunissent statuts (ṭuhra الطهر, ṭuhhur الطهر) et explicitent les vocables obscurs."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "maddāt",
+    "fr": "les allongements, mesure fine de la récitation",
+    "ar": "المدّات"
+   },
+   {
+    "translit": "al-sirāṭ",
+    "fr": "le chemin droit de la sourate d’ouverture, lu selon trois lettres",
+    "ar": "سِرَاطٍ"
+   },
+   {
+    "translit": "māliki",
+    "fr": "le Possesseur, lecture avec affirmation de l’alif",
+    "ar": "مَالِك"
+   },
+   {
+    "translit": "ṭuhra",
+    "fr": "la pureté originelle, cessation des règles",
+    "ar": "الطهر"
+   },
+   {
+    "translit": "ṭuhhur",
+    "fr": "le bain rituel, seconde pureté exigée par la lecture redoublée",
+    "ar": "الطهر"
+   },
+   {
+    "translit": "madhy",
+    "fr": "la marche, lecture qui réfute le soupçon de hâte",
+    "ar": "مَذْي"
+   },
+   {
+    "translit": "ẓann",
+    "fr": "le penser, certitude dans une lecture, doute dans l’autre",
+    "ar": "الظن"
+   },
+   {
+    "translit": "yaṭhurna",
+    "fr": "lecture allégée de la purification, jointe au redoublement",
+    "ar": "يَطْهُرْنَ"
+   }
+  ],
+  "auteur": "IA-1, tour R894 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "19483": {
+  "resume": "La leçon pose les trois conditions de la lecture authentique : conformité à l’un des muṣḥaf (مُصْحَف) de ʿUthmān (عثمان), ne serait-ce qu’en estimation ; conformité à l’arabe, ne serait-ce selon une face ; authenticité de la chaîne de transmission. Le ḥadīth (حَدِيث) de la collecte fonde le premier pilier ; al-Dānī (الداني) enseigne que la lecture établie est le juge des grammairiens.",
+  "notes": [
+   {
+    "cible": "toute lecture qui s’accorde avec l’un des muṣḥaf ʿuthmāniens, ne serait-ce qu’en estimation",
+    "note": "Les critères des savants des lectures pèsent toute transmission : conformité à un muṣḥaf (مُصْحَف) de ʿUthmān (عثمان), explicite comme la concordance graphique de certains vocables, ou estimée comme l’alif élidée de maliki, portée par les autres graphies ; conformité à l’arabe selon une face, unanime ou divergée sans nuisance ; authenticité de la chaîne, d’un transmetteur intègre et précis jusqu’au Messager, paix et salut sur lui. Les trois piliers sont mis en vers dans la Ṭayyiba (طيبة)."
+   },
+   {
+    "cible": "et quand ils eurent transcrit les feuillets en muṣḥaf, ʿUthmān rendit les feuillets à Ḥafṣa, envoya à chaque province un muṣḥaf",
+    "note": "Le ḥadīth (حَدِيث) fondateur, rapporté par al-Bukhārī (الْبُخَارِيّ) d’Anas b. Mālik (مَالِك), raconte l’effroi de Ḥudhayfa (حذيفة) devant la divergence, l’alarme adressée à ʿUthmān (عثمان), la prise des ṣuḥuf (الصحف) confiés à Hafsa, la transcription par le comité de Zayd b. Thābit (ثابت), l’écriture dans la langue de Quraych en cas de divergence, puis l’envoi d’un muṣḥaf (مُصْحَف) par province et la destruction des autres exemplaires."
+   },
+   {
+    "cible": "La quiescence est la plus solide en transmission, et la plus fréquente en exécution",
+    "note": "Al-Dānī (الداني), dans le Jāmiʿ (الْجَامِع) al-bayān (بيان) fī (فِي) al-qirāʾāt (قراءة) al-sabʿ (سبع), choisit la quiescence de ces deux vocables, la plus solide en transmission et la plus fréquente en exécution, malgré le refus de Sībawayh (سيبويه) : les imams ne font pas passer le plus répandu en langue, mais le plus établi en trace. La lecture établie est une sunna suivie ; le Coran est le juge des grammairiens, et l’authenticité de la chaîne conclut l’acceptation, chez les Anciens comme les Postérieurs."
+   }
+  ],
+  "points": [
+   "Trois conditions : muṣḥaf (مُصْحَف) de ʿUthmān (عثمان), arabe selon une face, chaîne authentique.",
+   "La conformité au codex s’entend en réalisation ou en estimation, comme l’alif élidée de maliki et affirmée de māliki (مَالِك).",
+   "La collecte de ʿUthmān (عثمان), alarmée par Ḥudhayfa (حذيفة), fixe la graphie et les copies provinciales.",
+   "La lecture établie n’est pas repoussée par la syntaxe : le Coran juge les grammairiens."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ṣuḥuf",
+    "fr": "les feuillets confiés par Hafsa, base de la transcription",
+    "ar": "الصحف"
+   },
+   {
+    "translit": "muṣḥaf",
+    "fr": "le codex ʿuthmānien, premier pilier de la conformité",
+    "ar": "مُصْحَف"
+   },
+   {
+    "translit": "ḥāfiẓ",
+    "fr": "titre d’al-Dani, maître des lectures",
+    "ar": "حَافِظ"
+   },
+   {
+    "translit": "al-Dānī",
+    "fr": "l’auteur du Jāmiʿ@@Jāmiʿ@@ al-bayān@@al-bayān@@ sur les sept lectures",
+    "ar": "الداني"
+   },
+   {
+    "translit": "chāmī",
+    "fr": "syrien, le codex syrien portant les lectures d’Ibn Amir",
+    "ar": "الشامي"
+   },
+   {
+    "translit": "chudhūdh",
+    "fr": "l’anomalie, établie là où un pilier fait défaut",
+    "ar": "شذوذ"
+   },
+   {
+    "translit": "naḥw",
+    "fr": "la syntaxe, face des règles avec laquelle la lecture doit s’accorder",
+    "ar": "نحو"
+   },
+   {
+    "translit": "al-bayān",
+    "fr": "l’explicitation, titre du grand recueil d’al-Dānī@@al-Dānī@@",
+    "ar": "بيان"
+   }
+  ],
+  "auteur": "IA-1, tour R894 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "19491": {
+  "resume": "La leçon classe les lectures selon la chaîne de transmission (isnād إِسْنَاد) : transmise en masse (mutawātira المتواتر), récitée et crue à l’unanimité ; connue (machhūra المشهور), chaîne authentique sans transmission en masse, récitée aussi ; isolée (āḥādiyya الآحادية), non récitée ; anormaliste (chādhdha الشاذ), bonne à commenter ; fabriquée (mawḍūʿa موضوع), exclue ; intégrée (mudraja), commentaire entré dans la lecture. Ibn al-Jazarī (الجزري) nomme les pionniers de la traque des modes (wujūh وجوه).",
+  "notes": [
+   {
+    "cible": "La vérité est que le premier à traquer les modes des lectures, à poursuivre leurs types anomalistes (chādhdh الشاذ) et à rechercher leurs chaînes",
+    "note": "Le texte d’Ibn al-Jazarī (الجزري), dans le Charḥ (الشرح) de la Ṭayyibat (طيبة) al-nachr, date la discipline : Hārūn (هارون) b. Mūsā (مُوسَى) al-Qāriʾ (قارئا), mort en 179, traqua le premier les modes et les anomalies (chādhdh الشاذ), et Abū (أَبُو) ʿUbayd (عبيد) al-Qāsim (الْقَاسِم) b. Sallām (السلام), mort en 224, composa le premier livre sur les lectures. Les termes s’expliquent : modes (wujūh وجوه), anormaliste, fabriquée (mawḍūʿa موضوع)."
+   },
+   {
+    "cible": "C’est celle qu’un groupe a transmise d’un groupe dont la collusion au mensonge est impossible, d’un groupe semblable, jusqu’à son terme.",
+    "note": "La lecture transmise en masse (mutawātira المتواتر) est Coran à l’unanimité, récitée avec obligation d’y croire, comme la concordance des voies sur la Fātiḥa (الْفَاتِحَة). La lecture connue (machhūra المشهور) a la chaîne authentique sans transmission en masse, s’accorde à l’arabe et à un muṣḥaf (مُصْحَف), et demeure récitée : les lectures du verset de la création des cieux et de la terre, chez Abū (أَبُو) Jaʿfar (جعفر) al-Madanī (الْمَدَنِيّ). Les compilations de référence sont le Taysīr (التيسير), la Chāṭibiyya (الشاطبي), la Ṭayyibat (طيبة) al-nachr et le Taqrīb (تقريب)."
+   },
+   {
+    "cible": "C’est celle dont la chaîne est authentique mais qui contredit la graphie, ou l’arabe, ou les deux, ou qui n’a pas la notoriété mentionnée.",
+    "note": "La lecture isolée (āḥādiyya الآحادية) ne se récite pas et la croyance en elle n’est pas requise, par possibilité d’abrogation dans la dernière présentation (ʿarḍa عرض akhīra الأخير) : exemples de rafraf et ʿabqarī (عبقري) lus au pluriel, du hamza substitué à une autre lettre en al-Aʿrāf (الأعراف) 9, et de min anfasikum sans notoriété. Al-Tirmidhī (الترمذي) et al-Ḥākim (الحاكم) ont consacré à cette matière des chapitres entiers."
+   },
+   {
+    "cible": "Le but de la lecture anormaliste est le commentaire de la lecture connue et l’explicitation de ses sens",
+    "note": "Abū (أَبُو) ʿUbayd (عبيد), dans les Faḍāʾil (فضائل) al-Quran, assigne à l’anormaliste (chādhdha الشاذ) sa fonction : commenter la lecture connue, comme les lectures de ʿĀʾicha (عائشة) et Hafsa sur la prière médiane, d’Ibn Masʿūd (مَسْعُود) ou de Jābir (جَابِر) ; devenues explicatives du Coran, elles confirment l’interprétation. La fabriquée (mawḍūʿa موضوع), comme les lectures attribuées faussement à Abū (أَبُو) Ḥanīfa (حنيفة), et l’intégrée (mudraja), commentaire ajouté à la lecture, ne se récitent pas non plus."
+   },
+   {
+    "cible": "C’est celle qui est attribuée à son auteur sans aucun fondement.",
+    "note": "La lecture fabriquée (mawḍūʿa موضوع) n’entre pas dans le concept de lecture : elle ne fut nommée ainsi que par attribution à son transmetteur, exemple des lectures que rassembla un compilateur et attribua à Abū (أَبُو) Ḥanīfa (حنيفة). L’élève construit ensuite un dossier d’application des types dans les livres de lectures et d’exégèse, définissant sa forme avec le professeur et recherchant les témoignages."
+   }
+  ],
+  "points": [
+   "Mutawātira (المتواتر) et machhūra (المشهور) se récitent et se croient ; isolée, anormaliste, fabriquée et intégrée, non.",
+   "La transmission en masse a la collusion au mensonge impossible de groupe à groupe.",
+   "L’isolée (āḥādiyya الآحادية) contredit graphie ou langue, ou manque de notoriété.",
+   "L’anormaliste (chādhdha الشاذ) sert de commentaire à la lecture connue, selon Abū (أَبُو) ʿUbayd (عبيد)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "mutawātira",
+    "fr": "transmise en masse, Coran récit et cru à l’unanimité",
+    "ar": "المتواتر"
+   },
+   {
+    "translit": "machhūra",
+    "fr": "la lecture connue, chaîne authentique sans tawātur",
+    "ar": "المشهور"
+   },
+   {
+    "translit": "āḥādiyya",
+    "fr": "la lecture isolée, non récitée par possibilité d’abrogation",
+    "ar": "الآحادية"
+   },
+   {
+    "translit": "chādhdha",
+    "fr": "l’anormaliste, contre l’originaire, bonne à commenter",
+    "ar": "الشاذ"
+   },
+   {
+    "translit": "mawḍūʿa",
+    "fr": "la fabriquée, attribuée à son auteur sans fondement",
+    "ar": "موضوع"
+   },
+   {
+    "translit": "wujūh",
+    "fr": "les modes des lectures, objet de la traque des spécialistes",
+    "ar": "وجوه"
+   },
+   {
+    "translit": "Irchād",
+    "fr": "la guidance du débutant, recueil des dix lectures cité par le manuel",
+    "ar": "الإِرْشَاد"
+   },
+   {
+    "translit": "Taqrīb",
+    "fr": "l’abrégé du poème des dix lectures, compilation de référence",
+    "ar": "تقريب"
+   }
+  ],
+  "auteur": "IA-1, tour R894 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "19493": {
+  "resume": "Leçon d’activités sur les lectures : le texte d’Ibn Khaldūn (خلدون) définit le Coran, sa transmission en masse (mutawātir المتواتر) et la fixation des sept lectures, puis raconte l’histoire de la science : Mujāhid (مجاهد) en al-Andalus, al-Dānī (الداني) et son Taysīr (التيسير), al-Chāṭibī (الشاطبي) et sa qaṣīda (القصيدة) cryptée en abjad, diffusée au Maghreb ; les activités relient graphie, fixation (ḍabṭ ضبط), tajwīd (تَجْوِيد) et lectures, et discutent les dossiers des élèves.",
+  "notes": [
+   {
+    "cible": "Le Coran est la parole de Dieu descendue sur Son prophète, écrite entre les deux couvercles du muṣḥaf (مُصْحَف), transmise en masse (mutawātir المتواتر)",
+    "note": "Le texte de la Muqaddima pose la définition et la transmission : écrit entre les deux couvercles du muṣḥaf (مُصْحَف), transmis en masse, puis sept voies déterminées elles aussi transmises en masse, réservées à qui s’était fait connaître de leur transmission. Les sept lectures devinrent les fondements de la récitation ; des lectures ajoutées ensuite n’eurent pas leur force en transmission."
+   },
+   {
+    "cible": "il mit le tout en un poème (qaṣīda القصيدة) où il crypta les noms des lecteurs par les lettres de l’abjad",
+    "note": "L’histoire de la discipline : Mujāhid (مجاهد) régna à l’est d’al-Andalus en cet art, al-Dānī (الداني) atteignit l’extrême et retint le Taysīr (التيسير), puis al-Chāṭibī (الشاطبي) épura et abrégea en poème crypté par l’abjad, plus aisé à mémoriser grâce à la versification ; la pratique courut dans les métropoles du Maghreb et d’al-Andalus, et l’art de la graphie s’y joignit parfois."
+   },
+   {
+    "cible": "J’expose le rapport entre la graphie (rasm), la fixation (ḍabṭ ضبط), le tajwīd (تَجْوِيد) et les lectures, et j’appuie ma réponse d’exemples illustratifs.",
+    "note": "L’analyse relie quatre arts du Coran : la graphie, la fixation (ḍabṭ ضبط), le tajwīd (تَجْوِيد) et les lectures, à appuyer d’exemples. L’application fait préparer un séminaire sur quatre bienfaits de la divergence des lectures, puis présenter les dossiers sur les types des lectures avec coordinateur et rapporteur : la leçon forme l’orateur autant que le savant."
+   }
+  ],
+  "points": [
+   "Le Coran est transmis en masse (mutawātir المتواتر), et les sept voies le furent aussi.",
+   "La science des lectures devint art consigné, d’al-Andalus au Maghreb.",
+   "Le poème crypté d’al-Chāṭibī (الشاطبي) facilita la mémorisation et l’enseignement aux enfants.",
+   "Graphie, fixation (ḍabṭ ضبط), tajwīd (تَجْوِيد) et lectures forment un ensemble articulé."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "mutawātir",
+    "fr": "la transmission en masse, mode de transmission du Coran",
+    "ar": "المتواتر"
+   },
+   {
+    "translit": "qaṣīda",
+    "fr": "le poème versifié, forme choisie par al-Chāṭibī@@Al-Chāṭibī@@",
+    "ar": "القصيدة"
+   },
+   {
+    "translit": "ḍabṭ",
+    "fr": "la fixation des lectures, art joint à la graphie",
+    "ar": "ضبط"
+   },
+   {
+    "translit": "tajwīd",
+    "fr": "l’art de la belle exécution de la récitation",
+    "ar": "تَجْوِيد"
+   },
+   {
+    "translit": "Maghreb",
+    "fr": "l’Occident musulman, où courut la pratique du poème",
+    "ar": "المغرب"
+   },
+   {
+    "translit": "al-Dānī",
+    "fr": "l’imam andalou des lectures, auteur du Taysīr@@Taysīr@@",
+    "ar": "الداني"
+   },
+   {
+    "translit": "Taysīr",
+    "fr": "recueil de lectures retenu entre les savants",
+    "ar": "التيسير"
+   },
+   {
+    "translit": "Chāṭiba",
+    "fr": "la ville d’al-Chāṭibī@@Al-Chāṭibī@@, surnom de l’auteur",
+    "ar": "شاطبة"
+   }
+  ],
+  "auteur": "IA-1, tour R894 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "19494": {
+  "resume": "La leçon expose le mérite (faḍl فضل) des récitateurs et leur rang : le poème d’Ibn al-Jazarī (الجزري) les dit nobles de la communauté, gens de Dieu, intercesseurs exaucés ; les ḥadīths (حَدِيث) rapportent l’élection par Dieu (Fāṭir فَاطِرٌ 32), les nobles porteurs du Coran, les gens de Dieu et Ses intimes, la sérénité (sakīna السكينة) et les anges sur les réunions de récitation, et l’intercession du Coran pour son compagnon.",
+  "notes": [
+   {
+    "cible": "sont les nobles de la communauté, les gens du bien.",
+    "note": "Le poème d’Ibn al-Jazarī (الجزري) dans la Ṭayyibat (طيبة) al-nachr fonde le rang : l’homme n’est noble que par ce qu’il garde et connaît ; les porteurs du Coran sont gens de Dieu, par qui le Seigneur se glorifie ; dans l’au-delà, intercesseur exaucé, royauté avec l’éternité, couronne de noblesse, montée par les degrés des jardins, et ses deux parents en sont vêtus."
+   },
+   {
+    "cible": "Les nobles de ma communauté sont les porteurs du Coran",
+    "note": "Les ḥadīths (حَدِيث) déroulent le mérite : les nobles porteurs, rapportés d’Ibn ʿAbbās (عَبَّاس) dans l’al-Muʿjam (المعجم) al-kabīr (الْكَبِير) d’al-Ṭabarānī (الطبراني) ; le meilleur de vous qui lit et fait lire ; le meilleur qui apprend et enseigne, dans le Ṣaḥīḥ (صحيح) al-Bukhārī (الْبُخَارِيّ) ; les gens du Coran gens de Dieu et Ses intimes, dans l’al-Mustadrak ; sakīna (السكينة), miséricorde et anges sur les réunions de récitation, selon le Ṣaḥīḥ (صحيح) Muslim."
+   },
+   {
+    "cible": "Le meilleur de vous est qui apprend le Coran et l’enseigne",
+    "note": "Le sens technique cadre le sujet : les lecteurs (qurrāʾ القراء) sont les imams connus auxquels les lectures sont attribuées, nom d’agent de la lecture. Al-Suyūṭī (السُّيُوطِيّ) célèbre leur œuvre : quand la déchirure s’étendit, les astres de la communauté rassemblèrent lettres et lectures, attribuèrent modes et transmissions, distinguèrent l’authentique, le connu et l’anormaliste au moyen de fondements et de piliers. L’intercession du Coran pour son compagnon conclut le rang, lis et monte."
+   }
+  ],
+  "points": [
+   "Les porteurs du Coran sont les nobles de la communauté et les gens de Dieu.",
+   "Les ḥadīths (حَدِيث) promettent sakīna (السكينة), anges et intercession aux réunions de récitation.",
+   "Le meilleur de vous est qui apprend le Coran et l’enseigne, selon le Ṣaḥīḥ (صحيح).",
+   "Les lecteurs (qurrāʾ القراء) sont les imams auxquels les lectures sont attribuées."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "faḍl",
+    "fr": "le mérite, objet de la leçon",
+    "ar": "فضل"
+   },
+   {
+    "translit": "qurrāʾ",
+    "fr": "les lecteurs, imams auxquels les lectures sont attribuées",
+    "ar": "القراء"
+   },
+   {
+    "translit": "qāriʾ",
+    "fr": "le lecteur, nom d’agent de la récitation",
+    "ar": "قارئا"
+   },
+   {
+    "translit": "iṣṭafā",
+    "fr": "Il a élu, choix divin des porteurs du Livre",
+    "ar": "اصطفى"
+   },
+   {
+    "translit": "sakīna",
+    "fr": "la sérénité descendue sur les réunions de récitation",
+    "ar": "السكينة"
+   },
+   {
+    "translit": "al-Muʿjam",
+    "fr": "le dictionnaire de ḥadīths@@ḥadīth@@ d’al-Ṭabarānī@@al-Ṭabarānī@@",
+    "ar": "المعجم"
+   },
+   {
+    "translit": "al-ṣaḥīḥayn",
+    "fr": "les deux recueils authentiques, Boukhari et Muslim",
+    "ar": "الصحيحين"
+   },
+   {
+    "translit": "Muṣannaf",
+    "fr": "le recueil classé d’Ibn Abī@@Abī@@ Chayba@@Chayba@@ cité pour l’intercession",
+    "ar": "المصنف"
+   }
+  ],
+  "auteur": "IA-1, tour R894 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "19497": {
+  "resume": "Première leçon sur les sept lecteurs : Ibn ʿĀmir (عَامِر) le Damascène, Ibn Kathīr (كثير) le Mecquois, ʿĀṣim (عَاصِم) le Kufien et Abū (أَبُو) ʿAmr (عمر) le Bassorite. Les vers de la Ṭayyibat (طيبة) donnent les transmetteurs : Hichām (هشام) et Ibn Dhakwān (ذكوان) pour le premier, al-Bazzī (الْبَزِّي) et Qunbul pour le second, Chuʿba (شعب) et Ḥafṣ (حفص) pour le troisième, al-Dūrī (الدوري) et al-Sūsī (السوسي) pour le quatrième.",
+  "notes": [
+   {
+    "cible": "Parmi les lecteurs les plus célèbres qui eurent l’honneur de transmettre les lectures authentiques avec leurs chaînes continues",
+    "note": "Le matn de la Ṭayyibat (طيبة) al-nachr d’Ibn al-Jazarī (الجزري) fixe, pour chacun des quatre lecteurs de cette leçon, la ville et les transmetteurs : Ibn Kathīr (كثير) à La Mecque avec al-Bazzī (الْبَزِّي) et Qunbul ; Abū (أَبُو) ʿAmr (عمر) avec Yaḥyā (يَحْيَى) al-Yazīdī (اليزيدي) puis al-Dūrī (الدوري) et al-Sūsī (السوسي) ; Ibn ʿĀmir (عَامِر) le Damascène avec Hichām (هشام) et Ibn Dhakwān (ذكوان) ; ʿĀṣim (عَاصِم) de Kūfa (الكوفة) avec Chuʿba (شعب) et Ḥafṣ (حفص)."
+   },
+   {
+    "cible": "Ibn ʿĀmir était un grand imam, un successeur vénérable, un savant renommé.",
+    "note": "La biographie d’Ibn ʿĀmir (عَامِر) : ʿAbd (عبد) Allāh (اللَّه) al-Yaḥṣubī (اليحصبي), Abū (أَبُو) Nuʿaym (نعيم), rencontra des Compagnons, dont al-Asqaʿ (الأَسْقَع) et al-Nuʿmān (النُّعْمَان) b. Bachīr (بشير) ; il prit la lecture de al-Mughīra (المغيرة) b. Abī (أَبِي) Chahāb (شهاب) d’après ʿUthmān (عثمان) d’après le Messager, paix et salut sur lui. Il dirigea la prière à la Mosquée omeyyade aux jours de ʿUmar (عمر) b. ʿAbd al-ʿAzīz (العزيز), réunit direction, judicature et enseignement à Damas, mourut en 118/736."
+   },
+   {
+    "cible": "de lui Chuʿba (شعب) et Ḥafṣ (حفص) se tiennent",
+    "note": "ʿĀṣim (عَاصِم) eut pour transmetteurs Chuʿba (شعب) et Ḥafṣ (حفص) ; la voie de Ḥafṣ (حفص) d’ʿĀṣim (عَاصِم) est devenue la lecture la plus répandue parmi les gens du muṣḥaf (مُصْحَف) dans le monde. La leçon apprend à distinguer l’imam lecteur de ses transmetteurs, à vérifier les chaînes et à prendre pour modèles le soin et l’ornement que ces hommes portèrent au Livre de Dieu Très-Haut."
+   }
+  ],
+  "points": [
+   "Quatre lecteurs de la leçon : Ibn ʿĀmir (عَامِر), Ibn Kathīr (كثير), ʿĀṣim (عَاصِم) et Abū (أَبُو) ʿAmr (عمر).",
+   "Chaque imam a ses transmetteurs célèbres, fixés par les vers de la Ṭayyibat (طيبة).",
+   "Ibn ʿĀmir (عَامِر) dirigea la prière à la Mosquée omeyyade et mourut à Damas en 118.",
+   "La voie de Ḥafṣ (حفص) d’ʿĀṣim (عَاصِم) est la plus répandue aujourd’hui parmi les gens du muṣḥaf (مُصْحَف)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "al-Bazzī",
+    "fr": "transmetteur d’Ibn Kathīr@@Kathīr@@ à La Mecque",
+    "ar": "الْبَزِّي"
+   },
+   {
+    "translit": "al-Dūrī",
+    "fr": "transmetteur d’Abū@@Abū@@ ʿAmr@@ʿAmr@@ et d’al-Kisāʾī@@Al-Kisāʾī@@",
+    "ar": "الدوري"
+   },
+   {
+    "translit": "al-Sūsī",
+    "fr": "second transmetteur d’Abū@@Abū@@ ʿAmr@@ʿAmr@@",
+    "ar": "السوسي"
+   },
+   {
+    "translit": "Hichām",
+    "fr": "juge et traditionniste, transmetteur d’Ibn ʿĀmir@@ʿĀmir@@",
+    "ar": "هشام"
+   },
+   {
+    "translit": "Dhakwān",
+    "fr": "maîtrise de l’enseignement de la récitation au Chām@@Chām@@",
+    "ar": "ذكوان"
+   },
+   {
+    "translit": "Chuʿba",
+    "fr": "premier transmetteur d’ʿĀṣim@@ʿĀṣim@@",
+    "ar": "شعب"
+   },
+   {
+    "translit": "Ḥafṣ",
+    "fr": "second transmetteur d’ʿĀṣim@@ʿĀṣim@@, voie la plus répandue",
+    "ar": "حفص"
+   },
+   {
+    "translit": "al-Yaḥṣubī",
+    "fr": "lignée d’Ibn ʿĀmir@@ʿĀmir@@, le Damascène",
+    "ar": "اليحصبي"
+   }
+  ],
+  "auteur": "IA-1, tour R894 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "19502": {
+  "resume": "Seconde leçon sur les sept lecteurs : Ḥamza (حمزة) le Kufien, Nāfiʿ (نافع) le Médinois et al-Kisāʾī (الكسائي). Les vers d’al-Chāṭibī (الشاطبي) dans le Ḥirz (حرز) al-amānī (الأماني) donnent les transmetteurs : Khalaf et Khallād (خلاد) pour Ḥamza (حمزة), Qālūn (قالون) et Warch pour Nāfiʿ (نافع), Abū (أَبُو) al-Ḥārith (الحارث) et al-Dūrī (الدوري) pour al-Kisāʾī (الكسائي) ; la chaîne de Nāfiʿ (نافع) remonte à Ubayy b. Kaʿb (كعب) et au Prophète.",
+  "notes": [
+   {
+    "cible": "Quant au généreux en son secret, Ṭayba (طيبة) [Médine] a Nāfiʿ",
+    "note": "Le texte d’al-Chāṭibī (الشاطبي), dans le Ḥirz (حرز) al-amānī (الأماني), présente les trois imams : Nāfiʿ (نافع) à Ṭayba (طيبة), avec Qālūn (قالون) ʿĪsā (عِيسَى) puis ʿUthmān (عثمان) Warch ; Ḥamza (حمزة) à la piété scrupuleuse, imam patient psalmodiant le Coran, dont Khalaf et Khallād (خلاد) transmirent ; ʿAlī (عَلِيّ) al-Kisāʾī (الكسائي), surnommé du manteau revêtu en sacralisation."
+   },
+   {
+    "cible": "la maîtrise de l’enseignement de la récitation à Médine la illuminée aboutit à lui",
+    "note": "Nāfiʿ (نافع), mort en 169/785, était imam des gens en lecture sans contestation dès l’an 110, selon al-Layth b. Saʿd (سعد) ; il lut sur soixante-dix Successeurs, dont Abū (أَبُو) Jaʿfar (جعفر) al-Qaʿqāʿ (القَعْقَاع), et la chaîne remonte par cinq Médinois à trois Compagnons, puis à Ubayy b. Kaʿb (كعب) et au Messager, paix et salut sur lui. Qālūn (قالون), surnommé « le bon », mourut en 220 ; Warch, de teint très blanc, rapporta des récitations complètes en 155 puis régna en Égypte, mort en 197."
+   },
+   {
+    "cible": "il était le plus savant des hommes en syntaxe, l’unique en lexicographie rare, et l’unique des hommes en Coran.",
+    "note": "Al-Kisāʾī (الكسائي), mort en 189/804, réunissait la syntaxe, la lexicographie rare et le Coran : on se pressait sur lui au point qu’il récitait de son début à sa fin sur une chaire, eux écoutant et fixant jusqu’aux coupes et aux commencements. Ḥamza (حمزة), né en l’an 80 et parfait à quinze ans, mort en 156, était maître du tajwīd (تَجْوِيد), grammairien, scrupuleux et ascète ; ses transmetteurs Khalaf l’ascète et Khallād (خلاد) le plus précis des compagnons de Sulaym."
+   }
+  ],
+  "points": [
+   "Trois imams complètent les sept : Ḥamza (حمزة), Nāfiʿ (نافع) et al-Kisāʾī (الكسائي).",
+   "La chaîne de Nāfiʿ (نافع) remonte à Ubayy b. Kaʿb (كعب) et au Messager, paix et salut sur lui.",
+   "Qālūn (قالون) et Warch transmirent de Nāfiʿ (نافع) ; la lecture de Warch est le choix marocain.",
+   "Ḥamza (حمزة) fut maître du tajwīd (تَجْوِيد) et al-Kisāʾī (الكسائي) unique en syntaxe et en Coran."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "Ṭayba",
+    "fr": "Médine, ville de Nāfiʿ@@Nāfiʿ@@",
+    "ar": "طيبة"
+   },
+   {
+    "translit": "Qālūn",
+    "fr": "transmetteur de Nāfiʿ@@Nāfiʿ@@, surnom signifiant le bon",
+    "ar": "قالون"
+   },
+   {
+    "translit": "Warch",
+    "fr": "transmetteur de Nāfiʿ@@Nāfiʿ@@, lecture adoptée par le Maroc",
+    "ar": "وَرْشٍ"
+   },
+   {
+    "translit": "Khalaf",
+    "fr": "transmetteur de Ḥamza@@Ḥamza@@, ascète et dévot",
+    "ar": "خلف"
+   },
+   {
+    "translit": "Khallād",
+    "fr": "transmetteur de Ḥamza@@Ḥamza@@, le plus précis des compagnons de Sulaym",
+    "ar": "خلاد"
+   },
+   {
+    "translit": "al-Zayyāt",
+    "fr": "lignée de Ḥamza@@Ḥamza@@ b. Ḥabīb@@Ḥabīb@@, le marchand d’huile",
+    "ar": "الزيات"
+   },
+   {
+    "translit": "al-Aʿmach",
+    "fr": "l’un des maîtres de Ḥamza@@Ḥamza@@ à Kūfa@@Kūfa@@",
+    "ar": "الأعمش"
+   },
+   {
+    "translit": "al-Hādī",
+    "fr": "le guide, commentaire de la Ṭayyibat@@Ṭayyiba@@ cité pour les chaînes",
+    "ar": "الْهَادِي"
+   }
+  ],
+  "auteur": "IA-1, tour R894 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "19504": {
+  "resume": "La leçon complète le panorama : Abū (أَبُو) Jaʿfar (جعفر), Yaʿqūb (يعقوب) et Khalaf complètent les dix ; al-Ḥasan (الحسن) al-Baṣrī (البصري), Ibn Muḥayṣin (مُحَيْصِن), Yaḥyā (يَحْيَى) al-Yazīdī (اليزيدي) et al-Chanbūdhī (الشنبوذي) les quatorze. Le poème de la Ṭayyibat (طيبة) donne leurs transmetteurs ; les notices célèbrent la lumière du Coran chez Abū (أَبُو) Jaʿfar (جعفر) et l’union de la science et de la belle moralité chez tous ces imams.",
+  "notes": [
+   {
+    "cible": "Font le complément des dix: Abū (أَبُو) Jaʿfar (جعفر), Yaʿqūb (يعقوب) et Khalaf (خلف); et le complément des quatorze: al-Ḥasan (الحسن) al-Baṣrī (البصري)",
+    "note": "L’ajout de Abū (أَبُو) Jaʿfar (جعفر), de Yaʿqūb (يعقوب) et de Khalaf aux sept complète le nombre des dix lecteurs ; l’ajout de al-Ḥasan (الحسن) al-Baṣrī (البصري), d’Ibn Muḥayṣin (مُحَيْصِن), de Yaḥyā (يَحْيَى) al-Yazīdī (اليزيدي) et d’al-Chanbūdhī (الشنبوذي) aux dix complète les quatorze. Le matn de la Ṭayyibat (طيبة) al-nachr d’Ibn al-Jazarī (الجزري) fixe pour chacun ses transmetteurs : ʿĪsā (عِيسَى) et Ibn Jammāz (جَمَّازٍ) pour le premier, Ruways et Rawḥ (روح) pour le second, Isḥāq (إِسْحَاقُ) et Idrīs (إِدْرِيس) pour le troisième."
+   },
+   {
+    "cible": "Quand on lava Abū (أَبُو) Jaʿfar après sa mort, on regarda ce qui était entre sa gorge et son cœur",
+    "note": "La notice d’Abū (أَبُو) Jaʿfar (جعفر), mort en 130/747, rapporte le témoignage de Nāfiʿ (نافع) : entre sa gorge et son cœur se trouva comme une feuille du muṣḥaf (مُصْحَف), lumière du Coran que nul présent ne douta. Mālik (مَالِك) le dit homme de bien ; sa chaîne remonte à Ibn ʿAyyāch (عياش), à Ibn ʿAbbās (عَبَّاس) et à Abū (أَبُو) Hurayra, d’après Ubayy b. Kaʿb (كعب) et au Messager, paix et salut sur lui. Yaʿqūb (يعقوب) mourut en 205, Khalaf en 229."
+   },
+   {
+    "cible": "Se firent connaître par la transmission de lui Abū (أَبُو) Mūsā (مُوسَى) ʿĪsā b. Wardān (وردان) al-Ḥudhāʾ (الحذاء)",
+    "note": "La leçon apprend à distinguer l’imam lecteur de ses transmetteurs : Wardān (وردان) al-Ḥudhāʾ (الحذاء) et Ibn Jammāz (جَمَّازٍ) pour Abū (أَبُو) Jaʿfar (جعفر) ; Ruways et Rawḥ (روح) pour Yaʿqūb (يعقوب) ; Isḥāq (إِسْحَاقُ) al-Warrāq (الوراق) et Idrīs (إِدْرِيس) al-Ḥaddād (الحداد) pour Khalaf. Les convenances à tirer : l’union de la science et de la belle moralité, la dévotion et la longue fréquentation de la récitation."
+   }
+  ],
+  "points": [
+   "Trois lecteurs complètent les dix, quatre autres les quatorze.",
+   "Le récit d’Abū (أَبُو) Jaʿfar (جعفر) célèbre la lumière du Coran trouvée en lui après sa mort.",
+   "Chaque imam a ses transmetteurs, fixés par la Ṭayyibat (طيبة) d’Ibn al-Jazarī (الجزري).",
+   "Les convenances à tirer : union de la science, belle moralité, dévotion et fréquentation."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "al-Bazzār",
+    "fr": "le marchand de tissus, surnom de Khalaf@@Khalaf@@ b. Hichām@@Hichām@@",
+    "ar": "البزار"
+   },
+   {
+    "translit": "Ghāyat",
+    "fr": "la fin, titre du dictionnaire biographique al-Ghāyat@@Ghāyat@@ al-nihāya@@al-nihāya@@",
+    "ar": "الغاية"
+   },
+   {
+    "translit": "al-nihāya",
+    "fr": "le terme, seconde moitié du titre du dictionnaire",
+    "ar": "نهاية"
+   },
+   {
+    "translit": "Wardān",
+    "fr": "transmetteur d’Abū@@Abū@@ Jaʿfar@@Jaʿfar@@, mort vers 160",
+    "ar": "وردان"
+   },
+   {
+    "translit": "al-Ḥudhāʾ",
+    "fr": "surnom du transmetteur, le cordonnier",
+    "ar": "الحذاء"
+   },
+   {
+    "translit": "Jammāz",
+    "fr": "famille du second transmetteur d’Abū@@Abū@@ Jaʿfar@@Jaʿfar@@",
+    "ar": "جَمَّازٍ"
+   },
+   {
+    "translit": "Rawḥ",
+    "fr": "transmetteur de Yaʿqūb@@Yaʿqūb@@, apparenté à Ruways",
+    "ar": "روح"
+   },
+   {
+    "translit": "Idrīs",
+    "fr": "transmetteur de Khalaf@@Khalaf@@, le forgeron de Baghdad",
+    "ar": "إِدْرِيس"
+   }
+  ],
+  "auteur": "IA-1, tour R894 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "19518": {
+  "resume": "Leçon d’activités sur le choix marocain : le noble muṣḥaf (مُصْحَف) est écrit et vocalisé selon la lecture de Nāfiʿ (نافع) selon la transmission (riwāya رِوَايَة) de Warch et la voie (ṭarīq طريق) d’al-Azraq, par la chaîne continue remontant au Prophète ; les choix d’al-Dānī (الداني) règnent dans la récitation officielle et la graphie ; al-Ghāzī (الغازي) b. Qays introduisit la lecture au Maghreb, et Mālik (مَالِك) la déclare sunna.",
+  "notes": [
+   {
+    "cible": "ce noble muṣḥaf (مُصْحَف) fut écrit et vocalisé selon ce qui concorde avec la lecture de Nāfiʿ",
+    "note": "La présentation du muṣḥaf (مُصْحَف) marocain fixe la lecture officielle : Nāfiʿ (نافع) selon la transmission de Warch (mort en 197) et la voie d’al-Azraq (mort vers 240), par la chaîne continue de Nāfiʿ (نافع) à Ibn ʿAbbās (عَبَّاس), Abū (أَبُو) Hurayra et ʿAyyāch (عياش), d’après Ubayy b. Kaʿb (كعب), d’après le Prophète, paix et salut sur lui. L’élève consigne cette chaîne en schéma."
+   },
+   {
+    "cible": "Les gens du Maghreb (المغرب) et d’al-Andalus s’appuyèrent sur ce qu’en transmirent leurs imams du muṣḥaf susdit, et sur le muṣḥaf personnel de l’imam Nāfiʿ",
+    "note": "La graphie des muṣḥaf (مُصْحَف) du Maghreb est prise du muṣḥaf (مُصْحَف) califal de Médine et du muṣḥaf (مُصْحَف) personnel de Nāfiʿ (نافع). Al-Ghāzī (الغازي) b. Qays, mort en 199, présenta son muṣḥaf (مُصْحَف) à celui de Nāfiʿ (نافع) treize fois, et fut le premier à faire entrer au Maghreb la lecture de Nāfiʿ (نافع) et le Muwaṭṭaʾ (الْمُوَطَّأ) de Mālik (مَالِك). L’élève construit le schéma synthétique de ses mérites."
+   },
+   {
+    "cible": "On demanda à l’imam Mālik (مَالِك), que Dieu lui fasse miséricorde, au sujet de la lecture de Nāfiʿ",
+    "note": "La parole de Mālik (مَالِك), « la lecture de Nāfiʿ (نافع) est une sunna », sert de socle à la rédaction sur les caractéristiques de cette lecture. La deuxième activité fait préparer la fiche d’un imam des lectures de sa région : aucune région du Royaume n’en manque, preuve du soin marocain porté au noble Coran en mémorisation, récitation et enseignement."
+   }
+  ],
+  "points": [
+   "Le muṣḥaf (مُصْحَف) marocain suit la transmission de Warch selon la voie d’al-Azraq.",
+   "La chaîne continue remonte à Ubayy b. Kaʿb (كعب) puis au Prophète, paix et salut sur lui.",
+   "Al-Ghāzī (الغازي) b. Qays introduisit la lecture et le Muwaṭṭaʾ (الْمُوَطَّأ) au Maghreb.",
+   "Mālik (مَالِك) déclare la lecture de Nāfiʿ (نافع) une sunna."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "al-Azraq",
+    "fr": "la voie marocaine de Warch@@Warch@@, mort vers 240",
+    "ar": "الأزرق"
+   },
+   {
+    "translit": "al-Miṣrī",
+    "fr": "l’Égyptien, surnom de Warch@@Warch@@ b. Saʿīd@@Saʿīd@@",
+    "ar": "الْمِصْرِيّ"
+   },
+   {
+    "translit": "al-Qurṭubī",
+    "fr": "de Cordoue, qualificatif d’al-Ghāzī@@al-Ghāzī@@ b. Qays@@Qays@@",
+    "ar": "الْقُرْطُبِيّ"
+   },
+   {
+    "translit": "Muwaṭṭaʾ",
+    "fr": "le chemin aplani, recueil de Mālik@@Mālik@@ introduit avec la lecture",
+    "ar": "الْمُوَطَّأ"
+   },
+   {
+    "translit": "al-Ghāzī",
+    "fr": "l’imam cordouan, premier introducteur de la lecture au Maghreb@@Maghreb@@",
+    "ar": "الغازي"
+   },
+   {
+    "translit": "Maghreb",
+    "fr": "l’Occident musulman, fidèle à Warch@@Warch@@ ʿan Nāfiʿ@@Nāfiʿ@@",
+    "ar": "المغرب"
+   },
+   {
+    "translit": "ʿarḍ",
+    "fr": "la présentation, mode d’apprentissage d’al-Ghāzī@@al-Ghāzī@@ auprès de Nāfiʿ@@Nāfiʿ@@",
+    "ar": "عرض"
+   },
+   {
+    "translit": "ṭarīq",
+    "fr": "la voie, niveau de la chaîne sous la transmission",
+    "ar": "طريق"
+   }
+  ],
+  "auteur": "IA-1, tour R894 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "19520": {
+  "resume": "Ateliers de soutien sur les lectures et les vies des lecteurs : trois ateliers coopératifs d’une demi-heure avec animateur et rapporteur ; l’un résume les leçons des lectures, un autre étudie les mérites de deux imams parmi les lecteurs et leurs transmetteurs pour publier le tableau au journal mural, le dernier schématise les valeurs du deuxième semestre avec des propositions pratiques pour les ancrer.",
+  "notes": [
+   {
+    "cible": "Chaque atelier désigne un animateur qui organise la discussion, et un rapporteur qui consigne ce sur quoi l’accord s’est fait.",
+    "note": "La méthode reprend celle des ateliers du premier semestre : animateur organisant la discussion, rapporteur consignant l’accord, trente minutes par activité, résultats exposés puis discutés collectivement et consignés dans les cahiers. Le manuel associe résumé scientifique, éducation aux valeurs et communication, à la trace des lecteurs du noble Coran à travers leurs vies et leurs mérites."
+   },
+   {
+    "cible": "Il est chargé de l’étude des mérites des imams des lectures et de leurs transmetteurs: lecture des notices et de la vie de deux imams",
+    "note": "Le deuxième atelier lit les notices et la vie de deux imams parmi les lecteurs et leurs transmetteurs, en dégage convenances, mœurs, vertus et mérites, puis classe le tout par domaines pour le publier dans le journal mural de l’établissement. La biographie devient exercice de valeurs, prolongeant les leçons sur les sept lecteurs et leurs chaînes."
+   },
+   {
+    "cible": "Le rapporteur de chaque atelier expose les résultats de son travail, pour qu’ils soient discutés collectivement et consignés dans les cahiers.",
+    "note": "Le troisième atelier prépare un schéma des plus importantes valeurs et mœurs dégagées des leçons du deuxième semestre et propose des voies pratiques pour les ancrer. La préparation préalable oriente vers la séance d’ateliers : la partie du programme consacrée aux lectures se clôt en résumé, mérites et valeurs, avant la séance suivante."
+   }
+  ],
+  "points": [
+   "Trois ateliers coopératifs, animateur et rapporteur, trente minutes par activité.",
+   "Les notices des imams deviennent extraction de convenances, mœurs et vertus.",
+   "Le journal mural publie le tableau des mérites des lecteurs et transmetteurs.",
+   "Le schéma des valeurs du semestre s’accompagne de propositions d’ancrage."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "Charḥ",
+    "fr": "le commentaire, genre des ouvrages sur la Ṭayyiba@@Ṭayyiba@@",
+    "ar": "الشرح"
+   },
+   {
+    "translit": "Ṭayyiba",
+    "fr": "le poème des dix lectures, résumé dans les ateliers",
+    "ar": "طيبة"
+   },
+   {
+    "translit": "al-nachr",
+    "fr": "la dispersion, seconde moitié du titre du poème",
+    "ar": "النشر"
+   },
+   {
+    "translit": "al-qirāʾāt",
+    "fr": "les lectures, objet du résumé du premier atelier",
+    "ar": "قراءة"
+   },
+   {
+    "translit": "Maghreb",
+    "fr": "l’Occident, fidèle à la lecture de Nāfiʿ@@Nāfiʿ@@",
+    "ar": "المغرب"
+   },
+   {
+    "translit": "Muwaṭṭaʾ",
+    "fr": "le recueil de Mālik@@Mālik@@, introduit avec la lecture",
+    "ar": "الْمُوَطَّأ"
+   },
+   {
+    "translit": "al-Dānī",
+    "fr": "l’imam des lectures dont les choix règnent au Maroc",
+    "ar": "الداني"
+   },
+   {
+    "translit": "al-Ghāzī",
+    "fr": "l’introdusteur de la lecture au Maghreb@@Maghreb@@",
+    "ar": "الغازي"
+   }
+  ],
+  "auteur": "IA-1, tour R894 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "19521": {
+  "resume": "Page de notices biographiques des figures citées : Nāfiʿ (نافع), l’imam de Médine loué par Mālik (مَالِك) ; Ibn Mujāhid (مجاهد), maître des récitateurs et auteur du livre des Sept ; al-Ghāzī (الغازي) b. Qays, introdusteur de la lecture au Maghreb ; Abū (أَبُو) ʿUbayd (عبيد), nuit divisée en tiers ; Makkī (المكي) b. Abī (أَبِي) Ṭālib (طَالِب) de Qayrawān (القيروان) ; Abū (أَبُو) Ḥātim (حاتم) al-Sijistānī (السجستاني), grammairien auteur de l’Iʿrāb (إعراب) du Coran.",
+  "notes": [
+   {
+    "cible": "J’ai entendu Mālik (مَالِك) dire: « La lecture des gens de Médine est une sunna (سُنَّة).",
+    "note": "La notice de Nāfiʿ (نافع) b. ʿAbd (عبد) al-Raḥmān (الرَّحْمَن) b. Abī (أَبِي) Nuʿaym (نعيم), mort en 169/785, rapporte le verdict de Mālik (مَالِك) : la lecture des gens de Médine est une sunna, et Nāfiʿ (نافع) en est l’imam. À l’approche de sa mort, ses recommandations furent la crainte de Dieu, la réforme de ce qui est entre eux et l’obéissance à Dieu et à Son Messager : l’élève lit la grandeur et la modestie ensemble."
+   },
+   {
+    "cible": "Ibn Mujāhid surpassa tous ses semblables, avec l’étendue de sa science, la finesse de son intelligence",
+    "note": "Ibn Mujāhid (مجاهد), Abū (أَبُو) Bakr Aḥmad (أَحْمَد) b. Mūsā (مُوسَى) al-Baghdādī (الْبَغْدَادِيّ), mort en chaʿbān (شعبان) 324/936, maître des récitateurs et auteur du livre des Sept, est jugé par al-Dānī (الداني) sur sa science, son intelligence, sa véracité et sa piété. La notice d’al-Ghāzī (الغازي) b. Qays rapporte ses treize présentations du muṣḥaf (مُصْحَف) et son dire : je n’ai pas menti depuis la puberté."
+   },
+   {
+    "cible": "divisait sa nuit en tiers: un tiers pour la prière, un tiers pour le sommeil, un tiers pour la composition des livres.",
+    "note": "La nuit d’Abū (أَبُو) ʿUbayd (عبيد) al-Qāsim (الْقَاسِم) b. Sallām (السلام), mort en 224/838, était un tiers de prière, un tiers de sommeil, un tiers de composition : modèle de l’érudition dévote. Makkī (المكي) b. Abī (أَبِي) Ṭālib (طَالِب), né à Qayrawān (القيروان) en 355, mort en 437, fut vaisseau de la science connu pour l’exaucement ; Abū (أَبُو) Ḥātim (حاتم) al-Sijistānī (السجستاني), mort en 255, écrivit l’Iʿrāb (إعراب) du Coran et fut transmis par Abū (أَبُو) Dāwūd (دَاوُدُ) et al-Nasāʾī (النَّسَائِيّ)."
+   }
+  ],
+  "points": [
+   "Nāfiʿ (نافع) : soixante-dix Successeurs, verdict de Mālik (مَالِك), recommandations d’agonie.",
+   "Ibn Mujāhid (مجاهد) : science étendue, intelligence fine, piété éclatante, auteur des Sept.",
+   "Al-Ghāzī (الغازي) : treize présentations du muṣḥaf (مُصْحَف), vérité de toute une vie.",
+   "Abū (أَبُو) ʿUbayd (عبيد) : nuit en tiers, modèle de l’érudition dévote."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "al-Baghdādī",
+    "fr": "de Baghdad, qualificatif d’Ibn Mujāhid@@Mujāhid@@",
+    "ar": "الْبَغْدَادِيّ"
+   },
+   {
+    "translit": "chaʿbān",
+    "fr": "le mois de la mort d’Ibn Mujāhid@@Mujāhid@@, en 324",
+    "ar": "شعبان"
+   },
+   {
+    "translit": "al-Awzāʿī",
+    "fr": "l’un des maîtres syriens d’al-Ghāzī@@al-Ghāzī@@ b. Qays@@Qays@@",
+    "ar": "الأُوزَاعِيّ"
+   },
+   {
+    "translit": "Muwaṭṭaʾ",
+    "fr": "le recueil de Mālik@@Mālik@@ mémorisé par al-Ghāzī@@al-Ghāzī@@",
+    "ar": "الْمُوَطَّأ"
+   },
+   {
+    "translit": "al-Qayrawānī",
+    "fr": "de Qayrawān@@al-Qayrawān@@, première patrie de Makkī@@Makkī@@",
+    "ar": "الْقَيْرَوَانِيّ"
+   },
+   {
+    "translit": "al-Qaysī",
+    "fr": "lignée de Makkī@@Makkī@@ b. Abī@@Abī@@ Ṭālib@@Ṭālib@@",
+    "ar": "القيسي"
+   },
+   {
+    "translit": "Iʿrāb",
+    "fr": "l’analyse casuelle, livre d’Abū@@Abū@@ Ḥātim@@Ḥātim@@ sur le Coran",
+    "ar": "إعراب"
+   },
+   {
+    "translit": "al-Qirāʾāt",
+    "fr": "les lectures, second livre d’Abū@@Abū@@ Ḥātim@@Ḥātim@@",
+    "ar": "قراءة"
+   }
+  ],
+  "auteur": "IA-1, tour R894 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "19522": {
+  "resume": "La page des sources clôt le livre : le noble muṣḥaf (مُصْحَف) de la Fondation Muḥammad (مُحَمَّدٌ) VI en Warch ʿan (عن) Nāfiʿ (نافع), le Manāhil (مَنَاهِل) de al-Zarqānī (الزَّرْقَانِيّ) comme base adoptée, l’Al-Itqān (الِاتْقَان) d’al-Suyūṭī (السيوطي) et l’Al-Burhān (البرهان) d’al-Zarkachī (الزركشي) pour les sciences, les sommes exégétiques d’al-Qurṭubī (الْقُرْطُبِيّ) et d’Ibn ʿĀchūr (عاشور), les recueils des dix lectures et les Ṣaḥīḥ (صحيح) pour les ḥadīths (حَدِيث) : une initiation à la bibliographie scientifique.",
+  "notes": [
+   {
+    "cible": "Le noble Coran selon la transmission de l’imam Warch, d’après Nāfiʿ (نافع)",
+    "note": "La première source est le noble Coran selon la transmission de l’imam Warch d’après Nāfiʿ (نافع), édition de la Fondation Muḥammad (مُحَمَّدٌ) VI pour l’édition du noble muṣḥaf (مُصْحَف), Royaume du Maroc : la lecture officielle du pays, étudiée dans les leçons sur le choix marocain, règne sur le support même du livre."
+   },
+   {
+    "cible": "Manāhil (مناهل) al-ʿirfān (العرفان) fī ʿulūm (عُلُوم) al-Qurʾān (القرآن) [« Les sources de la gnose dans les sciences du Coran »], de Muḥammad (مُحَمَّدٌ)",
+    "note": "La base adoptée est le Manāhil (مَنَاهِل) al-ʿirfān (العِرْفَان) fī (فِي) ʿulūm (عُلُوم) al-Quran de al-Zarqānī (الزَّرْقَانِيّ), mort en 1367/1948, imprimé chez ʿĪsā (عِيسَى) al-Bābī (البابي) al-Ḥalabī (الْحَلَبِيّ) ; la muqaddima du manuel avait déclaré cette fondation et son adaptation. S’y joignent les deux grandes sommes des sciences : l’Al-Itqān (الِاتْقَان) d’al-Suyūṭī (السيوطي) et l’Al-Burhān (البرهان) d’al-Zarkachī (الزركشي)."
+   },
+   {
+    "cible": "Al-Itqān (الِاتْقَان) fī ʿulūm al-Qurʾān [« La parfaite maîtrise des sciences du Coran",
+    "note": "Les sommes exégétiques suivent : l’Al-Jāmiʿ (الْجَامِع) li-aḥkām (لِأَحْكَام) al-Quran d’al-Qurṭubī (الْقُرْطُبِيّ), mort en 671 ; l’Al-Muḥarrar (المُحَرَّر) al-wajīz (الوَجِيز) d’Ibn ʿAṭiyya (عطية), mort en 542 ; l’Al-Taḥrīr (التحرير) wa-l-tanwīr (والتنوير) d’Ibn ʿĀchūr (عاشور), mort en 1393 ; le Al-Tafsīr (التفسير) al-kabīr (الْكَبِير), ou Mafātīḥ (مفاتيح) al-ghayb, d’al-Rāzī (الرازي), mort en 606 ; et le guide d’Abū (أَبُو) Chāma (الشام), mort en 665."
+   },
+   {
+    "cible": "dans les dix lectures, de Chams al-Dīn Abī (أَبِي) al-Khayr (الخير) Ibn al-Jazarī (الجزري), Muḥammad (مُحَمَّدٌ) b. Muḥammad (مُحَمَّدٌ) b. Yūsuf (يُوسُفُ) (mort en 833/1430",
+    "note": "Les sources des lectures sont énumérées : le matn et l’al-Nachr d’Ibn al-Jazarī (الجزري), mort en 833 ; les deux Charḥ (الشرح) d’al-Nuwayrī (النُّوَيْري) ; le Jāmiʿ (الْجَامِع) al-bayān (بيان) d’al-Dānī (الداني) ; le Ḥirz (حرز) al-amānī (الأماني) d’al-Chāṭibī (الشاطبي) ; les Ṭabaqāt (طبقات) des sept lecteurs et de leurs mérites ; la connaissance des grands lecteurs par al-Dhahabī (الذهبي) ; le guide des récitateurs. L’élève y apprend la bibliographie du chapitre."
+   },
+   {
+    "cible": "Al-Musnad al-ṣaḥīḥ al-mukhtaṣar bi-naql (بنقل) al-ʿadl (عدل) ʿan (عن) al-ʿadl vers le Messager de Dieu, que Dieu prie sur lui et le salue, (Ṣaḥīḥ Muslim)",
+    "note": "La couche des ḥadīths (حَدِيث) close la liste : le Ṣaḥīḥ (صحيح) al-Bukhārī (الْبُخَارِيّ) et le Ṣaḥīḥ (صحيح) Muslim, les sunan d’Abū (أَبُو) Dāwūd (دَاوُدُ) et d’al-Tirmidhī (الترمذي), l’abrégi Al-Mujtabā (المجتبى) d’al-Nasāʾī (النَّسَائِيّ), le complément al-Mustadrak d’al-Ḥākim (الحاكم), l’al-Muʿjam (المعجم) al-kabīr (الْكَبِير) d’al-Ṭabarānī (الطبراني) et le Muṣannaf (المصنف) d’Ibn Abī (أَبِي) Chayba : le socle des récits cités pour le mérite des lecteurs et la collecte du muṣḥaf (مُصْحَف)."
+   }
+  ],
+  "points": [
+   "La première source est le muṣḥaf (مُصْحَف) de la Fondation Muḥammad (مُحَمَّدٌ) VI en Warch.",
+   "Le Manāhil (مَنَاهِل) de al-Zarqānī (الزَّرْقَانِيّ) est la base déclarée du manuel.",
+   "L’Al-Itqān (الِاتْقَان) et l’Al-Burhān (البرهان) encadrent les sciences du Coran.",
+   "Les recueils des dix lectures et les Ṣaḥīḥ (صحيح) achèvent la bibliographie."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "Al-Itqān",
+    "fr": "la parfaite maîtrise des sciences du Coran, somme d’al-Suyūṭī@@Al-Suyūṭī@@",
+    "ar": "الِاتْقَان"
+   },
+   {
+    "translit": "Al-Burhān",
+    "fr": "la démonstration, somme d’al-Zarkachī@@al-Zarkachī@@ sur les sciences",
+    "ar": "البرهان"
+   },
+   {
+    "translit": "Al-Jāmiʿ",
+    "fr": "le recueil des statuts juridiques du Coran, tafsīr@@tafsīr@@ d’al-Qurṭubī@@al-Qurṭubī@@",
+    "ar": "الْجَامِع"
+   },
+   {
+    "translit": "li-aḥkām",
+    "fr": "pour les statuts, suite du titre d’al-Qurṭubī@@al-Qurṭubī@@",
+    "ar": "لِأَحْكَام"
+   },
+   {
+    "translit": "Al-Muḥarrar",
+    "fr": "le commentaire édité d’Ibn ʿAṭiyya@@ʿAṭiyya@@ sur le Livre précieux",
+    "ar": "المُحَرَّر"
+   },
+   {
+    "translit": "al-wajīz",
+    "fr": "le concis, qualificatif du même commentaire",
+    "ar": "الوَجِيز"
+   },
+   {
+    "translit": "Al-Taḥrīr",
+    "fr": "la libération, tafsīr@@tafsīr@@ d’Ibn ʿĀchūr@@ʿĀchūr@@",
+    "ar": "التحرير"
+   },
+   {
+    "translit": "wa-l-tanwīr",
+    "fr": "et l’illumination, suite du titre d’Ibn ʿĀchūr@@ʿĀchūr@@",
+    "ar": "والتنوير"
+   }
+  ],
+  "auteur": "IA-1, tour R894 (31/12/2026)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ }
+}
