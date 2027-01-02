@@ -1,0 +1,243 @@
+{
+ "pdf-mut23h2q-123": {
+  "resume": "La leçon définit l’ʿālī@@ʿālī@@ : hommes de l’isnād@@isnād@@ peu nombreux ; il se divise en un ʿuluww@@ʿuluww@@ absolu et un ʿuluww relatif, par la mémoire (ḥifẓ@@ḥifẓ@@) et la précision (ḍabṭ@@ḍabṭ@@), par l’antériorité de l’audition ; son contraire le nāzil@@nāzil@@, hommes nombreux, dont chaque degré d’abaissement fait pendant aux degrés d’élévation, comme Ibn aṣ-Ṣalāḥ@@aṣ-Ṣalāḥ@@ l’énonça expressément.",
+  "notes": [
+   {
+    "cible": "Le ḥadīth (حَدِيث) ʿālī est donc celui dont le nombre des hommes de l’isnād (إِسْنَاد) fut peu nombreux",
+    "note": "La définition tire le sens du vers : hommes peu nombreux ; l’ʿuluww@@ʿuluww@@ absolu aboutit au Prophète, paix et salut sur lui, par un nombre petit face à un autre isnād@@isnād@@ ; si la chaîne est exacte, elle atteint le degré suprême, sinon l’élévation ne reçoit point d’attention, surtout si elle contient un menteur ; la supériorité est liée à la santé, non au nombre seul."
+   },
+   {
+    "cible": "la proximité d’un imām (إِمَام) parmi les imāms (الإمام) du ḥadīth (حَدِيث) doué d’une qualité élevée",
+    "note": "Le ʿuluww@@ʿuluww@@ relatif a de nombreuses formes : la proximité d’un imām@@imām@@ doué de mémoire (ḥifẓ@@ḥifẓ@@) ou de précision (ḍabṭ@@ḍabṭ@@) ; l’antériorité de l’audition du shaykh ; l’antériorité de l’audition d’un narrateur par rapport à un autre ; chaque forme fait pendant aux degrés d’abaissement que la leçon énumère ensuite."
+   },
+   {
+    "cible": "son contraire est le ḥadīth (حَدِيث) nāzil, c’est-à-dire le ḥadīth (حَدِيث) dont les hommes se firent nombreux",
+    "note": "La définition par le contraire : le nāzil@@nāzil@@ est celui dont les hommes se firent nombreux ; ses degrés font pendant aux degrés du ʿuluww@@ʿuluww@@ : la multiplicité des intermédiaires jusqu’à un imām@@imām@@, la voie hors des Six Livres, la tardiveté de l’audition, la tardiveté de la mort ; Ibn aṣ-Ṣalāḥ@@aṣ-Ṣalāḥ@@ l’énonça expressément."
+   },
+   {
+    "cible": "la prière en commun surpasse la prière de l’individu de vingt-sept degrés (bisabʿ wa-ʿichrīn daraja)",
+    "note": "L’exploitation oppose deux chaînes du même récit : celle de Mālik@@Mālik@@ de Nāfiʿ@@Nāfiʿ@@ et d’Ibn ʿUmar@@ʿUmar@@, courte et élevée ; celle d’al-Bayhaqī@@al-Bayhaqī@@, longue, de al-Chāfiʿī@@al-Chāfiʿī@@ à Mālik@@Mālik@@, de Abī@@Abī@@ al-Zinād@@az-Zinād@@ et de al-Aʿraj@@al-Aʿraj@@ à Abū@@Abū@@ Hurayra ; la comparaison détermine le type d’élévation et d’abaissement et leur utilité dans la pondération."
+   }
+  ],
+  "points": [
+   "L’ʿālī@@ʿālī@@ : hommes peu nombreux en l’isnād@@isnād@@ ; le nāzil@@nāzil@@ : hommes nombreux.",
+   "Le ʿuluww@@ʿuluww@@ est absolu ou relatif : mémoire (ḥifẓ@@ḥifẓ@@), précision (ḍabṭ@@ḍabṭ@@), antériorité d’audition.",
+   "Chaque degré d’abaissement fait pendant à un degré d’élévation, d’après Ibn aṣ-Ṣalāḥ@@aṣ-Ṣalāḥ@@."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ʿālī",
+    "fr": "le récit élevé, dont les hommes de la chaîne sont peu nombreux"
+   },
+   {
+    "translit": "nāzil",
+    "fr": "le récit abaissé, dont les hommes se firent nombreux"
+   },
+   {
+    "translit": "ʿuluww",
+    "fr": "l’élévation, absolue ou relative, de la chaîne"
+   },
+   {
+    "translit": "ḥifẓ",
+    "fr": "la mémoire, qualité élevante chez un imam"
+   },
+   {
+    "translit": "ḍabṭ",
+    "fr": "la précision, seconde qualité élevante de la chaîne"
+   },
+   {
+    "translit": "al-Bayhaqī",
+    "fr": "l’auteur de la longue chaîne de l’exploitation"
+   },
+   {
+    "translit": "al-Chāfiʿī",
+    "fr": "l’imam maillon de la longue chaîne vers Mālik"
+   },
+   {
+    "translit": "al-Aʿraj",
+    "fr": "le maillon qui rapporte d’Abū Hurayra dans la chaîne longue"
+   }
+  ]
+ },
+ "pdf-mut23h2q-124": {
+  "resume": "La leçon définit le mawqūf@@mawqūf@@ : attribué au Compagnon de parole ou d’acte, sans statut d’élévation, connecté ou interrompu ; certains le nomment athar et le marfūʿ@@marfūʿ@@ khabar, mais an-Nawawī@@an-Nawawī@@ emploie l’athar pour les deux ; condition de fond : relever de l’ijtihād@@ijtihād@@ ; la connexion n’est pas une condition, contre al-Ḥākim@@al-Ḥākim@@ ; les recueils en sont abondants, des Muṣannaf@@Muṣannaf@@ aux tafsīr@@tafsīr@@.",
+  "notes": [
+   {
+    "cible": "Le mawqūf est donc le ḥadīth (حَدِيث) qui fut attribué au Compagnon, de son dire ou de son acte",
+    "note": "La définition : attribué au Compagnon de parole ou d’acte, sans statut d’élévation, que sa chaîne fût connectée ou interrompue ; certains nomment le mawqūf@@mawqūf@@ athar et le marfūʿ@@marfūʿ@@ khabar, mais an-Nawawī@@an-Nawawī@@ en son Taqrīb@@at-Taqrīb@@ emploie l’athar pour les deux ensemble ; l’extension aux Successeurs exige la restriction du nom."
+   },
+   {
+    "cible": "On exige du ḥadīth (حَدِيث) mawqūf qu’il relève de l’ijtihād (اجتهاد)",
+    "note": "La condition de fond : relever de l’ijtihād@@ijtihād@@ ; ce qui n’en relève pas reçoit le statut d’élévation, comme le marfūʿ@@marfūʿ@@ ; al-Ḥākim@@al-Ḥākim@@ exige en outre la connexion de la chaîne, mais la masse des muḥaddithūn@@muḥaddithūn@@ la contredit : la connexion n’est point condition du mawqūf@@mawqūf@@, connecté ou non."
+   },
+   {
+    "cible": "le Muṣannaf d’Ibn Abī (أَبِي) Shayba  ; le Muṣannaf de ʿAbd ar-Razzāq",
+    "note": "Les recueils du mawqūf@@mawqūf@@ sont abondants : les Muṣannaf@@Muṣannaf@@ d’Ibn Abī@@Abī@@ Shayba et de ʿAbd@@ʿAbd@@ ar-Razzāq@@ar-Razzāq@@, les tafsīr@@tafsīr@@ d’Ibn Jarīr@@Jarīr@@, d’Ibn Abī@@Abī@@ Ḥātim@@Ḥātim@@ et d’Ibn al-Mundhir ; Ibn Badr al-Mawsili y consacra un livre, l’arrêt sur le suspendu ; l’abondance rend la leçon opératoire pour l’étudiant."
+   },
+   {
+    "cible": "considère (wa-ʿadu) ce que le Compagnon expliqua (mā fas-sarahu aṣ-ṣaḥābī) comme une élévation (rafʾan), il est porté (fa-huwa maḥmūlun) sur les causes",
+    "note": "L’exploitation d’al-ʿIrāqī@@al-ʿIrāqī@@ tranche le cas limite : l’exposé du Compagnon (tafsīruhu@@tafsīruhu@@) reçu comme une élévation est porté sur les causes de la transmission ; le dire du Compagnon il l’éleva, ou il transmet jusqu’au Prophète, élève au jugement ; l’élève apprend à peser l’indice, non la lettre seule."
+   }
+  ],
+  "points": [
+   "Le mawqūf@@mawqūf@@ : attribué au Compagnon de parole ou d’acte, sans statut d’élévation.",
+   "Il doit relever de l’ijtihād@@ijtihād@@ ; ce qui n’en relève pas reçoit le statut d’élévation.",
+   "La connexion n’est point condition, contre al-Ḥākim@@al-Ḥākim@@ ; les recueils en sont abondants."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "mawqūf",
+    "fr": "le suspendu, attribué au Compagnon sans statut d’élévation"
+   },
+   {
+    "translit": "marfūʿ",
+    "fr": "l’élevé, ce que certains opposent au suspendu sous le nom de khabar"
+   },
+   {
+    "translit": "ijtihād",
+    "fr": "l’effort d’interprétation, domaine requis du suspendu"
+   },
+   {
+    "translit": "an-Nawawī",
+    "fr": "l’auteur du Taqrīb qui emploie l’athar pour les deux"
+   },
+   {
+    "translit": "at-Taqrīb",
+    "fr": "le manuel de terminologie où s’établit l’usage de l’athar"
+   },
+   {
+    "translit": "al-Ḥākim",
+    "fr": "l’imam qui exige la connexion du suspendu, contre la masse"
+   },
+   {
+    "translit": "Muṣannaf",
+    "fr": "le recueil classé où abondent les récits suspendus"
+   },
+   {
+    "translit": "Shayba",
+    "fr": "Ibn Abī Shayba, auteur de l’un des grands recueils"
+   }
+  ]
+ },
+ "pdf-mut23h2q-125": {
+  "resume": "La leçon définit le mursal : le Compagnon en tomba, le Suivant l’élève au Prophète explicitement ou par allusion (kināya@@kināya@@) ; définition célèbre chez les muḥaddithūn@@muḥaddithūn@@, restreinte par Ibn Ḥajar@@Ḥajar@@, élargie chez les fuqahāʾ@@fuqahāʾ@@ au transmetteur tombé quel qu’il soit ; statut : Abū@@Abū@@ Ḥanīfa@@Ḥanīfa@@, Mālik@@Mālik@@ et Aḥmad@@Aḥmad@@ argumentent par lui ; la plupart des gens du ḥadīth@@ḥadīth@@ en font un faible non argumenté.",
+  "notes": [
+   {
+    "cible": "Le ḥadīth (حَدِيث) mursal est le ḥadīth (حَدِيث) dont le Compagnon tomba",
+    "note": "La définition célèbre : le Compagnon en tomba, le Suivant l’élève au Prophète, paix et salut sur lui, explicitement ou par allusion (kināya@@kināya@@) ; le Tābiʿī@@tābiʿī@@ peut être petit ou grand, comme Ibn al-Musayyib ; al-Ḥākim@@al-Ḥākim@@ tranche par elle, et le nāẓim@@nāẓim@@ l’adopte ; Ibn Ḥajar@@Ḥajar@@ y ajoute la non-audition du Prophète."
+   },
+   {
+    "cible": "et fut exclu par le tābiʿī le mursal du Compagnon, car il est connecté en isnād (إِسْنَاد), leur narration étant pour la plupart",
+    "note": "La restriction d’Ibn Ḥajar@@Ḥajar@@ : le mursal est ce qu’il n’a pas entendu du Prophète ; l’envoyé converti après la mort, bien que tābiʿī@@tābiʿī@@, est statué connecté ; et le mursal du Compagnon est exclu : les grands Successeurs narrent pour la plupart des Compagnons, et l’anonymat du Compagnon ne nuit point, car tous sont des ʿudūl@@ʿudūl@@."
+   },
+   {
+    "cible": "Le ḥadīth (حَدِيث) mursal est ce dont tomba de son isnād (إِسْنَاد) un transmetteur, ou plusieurs",
+    "note": "La définition large : tout transmetteur tombé, au début, à la fin ou entre les deux, embrasse l’interrompu, le gauchi et le suspendu ; rapportée par Ibn aṣ-Ṣalāḥ@@aṣ-Ṣalāḥ@@ et an-Nawawī@@an-Nawawī@@ d’après les fuqahāʾ@@fuqahāʾ@@ et les uṣūlīyūn@@uṣūlīyūn@@, et par elle jugea ferme al-Khaṭīb@@al-Khaṭīb@@ ; la leçon apprend à départager les définitions."
+   },
+   {
+    "cible": "allèrent Abū (أَبُو) Ḥanīfa, Mālik (مَالِك) et Aḥmad (أَحْمَد), en le célèbre d’après eux, et leurs suiveurs parmi les fuqahāʾ",
+    "note": "Le statut diverge : Abū@@Abū@@ Ḥanīfa@@Ḥanīfa@@, Mālik@@Mālik@@ et Aḥmad@@Aḥmad@@ argumentent par le mursal, l’éloge prophétique de l’ère des Successeurs en fait foi ; la plupart des gens du ḥadīth@@ḥadīth@@ en font un faible non argumenté, pour la méconnaissance de celui qui tomba, jusqu’à des inductions sans fin ; as-Suyūṭī@@as-Suyūṭī@@ tranche le défaut du vers."
+   }
+  ],
+  "points": [
+   "Le mursal : le Compagnon en tomba, le Tābiʿī@@tābiʿī@@ l’élève au Prophète explicitement ou par allusion (kināya@@kināya@@).",
+   "Les définitions se départagent : restreinte par Ibn Ḥajar@@Ḥajar@@, large chez les fuqahāʾ@@fuqahāʾ@@ et les uṣūlīyūn@@uṣūlīyūn@@.",
+   "Le statut : argumentation chez Abū@@Abū@@ Ḥanīfa@@Ḥanīfa@@, Mālik@@Mālik@@ et Aḥmad@@Aḥmad@@ ; faible pour la plupart des traditionnistes.",
+   "Sa réception est dite quand sa consolidation par une voie autre s’accomplit."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "kināya",
+    "fr": "l’allusion, voie indirecte d’élévation au Prophète"
+   },
+   {
+    "translit": "tābiʿī",
+    "fr": "le Suivant qui élève le récit sans le Compagnon"
+   },
+   {
+    "translit": "al-Musayyib",
+    "fr": "le grand Suivant, exemple du mursal des grands"
+   },
+   {
+    "translit": "ʿudūl",
+    "fr": "les justes, tous les Compagnons sans exception"
+   },
+   {
+    "translit": "uṣūlīyūn",
+    "fr": "les tenants des principes, avec les juristes porteurs de la définition large"
+   },
+   {
+    "translit": "Ḥanīfa",
+    "fr": "Abū Ḥanīfa, premier des arguants par le mursal"
+   },
+   {
+    "translit": "Aḥmad",
+    "fr": "Ibn Ḥanbal, troisième des imams arguants selon le célèbre"
+   },
+   {
+    "translit": "as-Suyūṭī",
+    "fr": "l’auteur qui tranche le défaut du vers par l’ignorance du tombé"
+   }
+  ]
+ },
+ "pdf-mut23h2q-126": {
+  "resume": "La leçon définit le gharīb@@gharīb@@ : rapporté par un seul transmetteur ; parent du mufrad, les usages différencient l’absolu (muṭlaq@@muṭlaq@@) et le relatif (nisbī@@nisbī@@) ; divisions selon la santé : gharīb@@gharīb@@ ṣaḥīḥ@@ṣaḥīḥ@@ nombreux, non ṣaḥīḥ@@ṣaḥīḥ@@ dominant et réprouvé par Mālik@@Mālik@@ et Ibn Ḥanbal@@Ḥanbal@@ ; cinq divisions selon l’isnād@@isnād@@ et le matn ; la gharaba et la santé se réunissent, l’exemple d’Umm Zarʿ@@Zarʿ@@.",
+  "notes": [
+   {
+    "cible": "Le ḥadīth (حَدِيث) gharīb est donc le ḥadīth (حَدِيث) que n’a rapporté qu’un seul transmetteur",
+    "note": "La définition : rapporté par un seul transmetteur, seul dans sa narration d’après qui que ce soit ; il est de très proche parenté avec le mufrad, tous deux d’un seul type ; les gens de l’usage (al-iṣṭilāḥ@@al-iṣṭilāḥ@@) différencient par la fréquence de l’emploi : l’absolu (muṭlaq@@muṭlaq@@) et le relatif (nisbī@@nisbī@@) ; le nāẓim@@nāẓim@@ choisit la distinction."
+   },
+   {
+    "cible": "le pire du savoir est le gharīb  ; et le meilleur du savoir est le manifeste",
+    "note": "La première division regarde la santé : le gharīb@@gharīb@@ ṣaḥīḥ@@ṣaḥīḥ@@ est nombreux, comme les mufrads du Ṣaḥīḥ ; le non ṣaḥīḥ@@ṣaḥīḥ@@ est dominant, et un groupe d’imams réprouva sa poursuite : Mālik@@Mālik@@, ʿAbd@@ʿAbd@@ ar-Razzāq@@ar-Razzāq@@ et Ibn Ḥanbal@@Ḥanbal@@, la plupart des insolites venant des faibles (ḍ-ḍuʿafāʾ@@ḍ-ḍuʿafāʾ@@)."
+   },
+   {
+    "cible": "le ḥadīth (حَدِيث) gharīb en isnād (إِسْنَاد) seulement  : comme celui qui serait connu par la narration d’un groupe de Compagnons",
+    "note": "Les cinq divisions selon l’isnād@@isnād@@ et le matn : en tous deux, en le matn sans exemple, en l’isnād@@isnād@@ seulement, d’une partie de la chaîne, ou d’une partie du matn ; ath-Tirmidhī@@at-Tirmidhī@@ dit de ce type : gharīb@@gharīb@@ de ce visage ; l’exposé des défauts (ʿilal@@ʿilal@@) explique sa méthode."
+   },
+   {
+    "cible": "c’est là une gharāba propre à un endroit de l’isnād (إِسْنَاد), et le ḥadīth (حَدِيث) est ṣaḥīḥ",
+    "note": "La gharaba et la santé se réunissent : le récit d’Umm Zarʿ@@Zarʿ@@ est ṣaḥīḥ@@ṣaḥīḥ@@ malgré la solitude d’une partie de la chaîne ; ʿĪsā@@ʿĪsā@@ b. Yūnus@@Yūnus@@ porte le gardé (maḥfūẓ@@maḥfūẓ@@) ; Ibn Rajab défend ath-Tirmidhī@@at-Tirmidhī@@ : la mention des défauts (ʿilal@@ʿilal@@) d’abord, le juste ensuite."
+   }
+  ],
+  "points": [
+   "Le gharīb@@gharīb@@ : rapporté par un seul transmetteur, parent du mufrad absolu et relatif.",
+   "Selon la santé : le gharīb@@gharīb@@ ṣaḥīḥ@@ṣaḥīḥ@@ existe, le non ṣaḥīḥ@@ṣaḥīḥ@@ domine et se réprouve.",
+   "Cinq divisions selon l’isnād@@isnād@@ et le matn ; gharaba et santé peuvent se réunir."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "gharīb",
+    "fr": "l’insolite, rapporté par un seul transmetteur"
+   },
+   {
+    "translit": "gharāʾib",
+    "fr": "les récits insolites, à ne point écrire selon Ibn Ḥanbal"
+   },
+   {
+    "translit": "muṭlaq",
+    "fr": "l’absolu, l’usage le plus fréquent du mufrad"
+   },
+   {
+    "translit": "nisbī",
+    "fr": "le relatif, l’usage le plus fréquent du gharīb"
+   },
+   {
+    "translit": "al-iṣṭilāḥ",
+    "fr": "l’usage des spécialistes, qui différencie les deux termes"
+   },
+   {
+    "translit": "ḍ-ḍuʿafāʾ",
+    "fr": "les faibles, source de la plupart des insolites"
+   },
+   {
+    "translit": "Zarʿ",
+    "fr": "Umm Zarʿ, récit insolite pourtant parfaitement sain"
+   },
+   {
+    "translit": "maḥfūẓ",
+    "fr": "le gardé, la voie connue par la troupe qui oppose la solitude"
+   }
+  ]
+ }
+}

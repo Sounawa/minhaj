@@ -1,0 +1,2176 @@
+{
+ "18649": {
+  "resume": "La présentation pose le programme du livre : initier l’élève de première année secondaire traditionnelle aux sciences du ḥadīth (حَدِيث) par la manẓūma (مَنْظُومَة) d’al-Bayqūnī (البَيْقُونِيّ) et le šarḥ (الشَّرْح) d’al-Zarqānī (الزَّرْقَانِيّ) ; installer les termes techniques et l’aisance pour contrôler les chaînes (asānīd الأسانيد) ; conjuguer le socle théorique (taqrīrī تَقْرِيرِيٌّ) et l’application pratique (taṭbīqī تطبيقي) au service de la véracité (ṣidq صدق), la rigueur (ḍabṭ ضبط) et la vérification.",
+  "notes": [
+   {
+    "cible": "il initie l’étudiant en sciences du hadith à l’importance de cette discipline, le met en possession des termes techniques qu’il ne saurait ignorer",
+    "note": "La présentation fixe trois visées : éveiller au rang des sciences du ḥadīth (حَدِيث), installer les termes techniques que le débutant ne saurait ignorer, et donner l’aisance pour lire les chaînes (asānīd الأسانيد) avec leurs degrés et leurs conditions ; c’est le programme même de l’année, qui ira du madkhal aux espèces du ḥadīth, puis aux notices des savants et aux sources."
+   },
+   {
+    "cible": "selon une approche qui conjugue le socle théorique (taqrīrī تَقْرِيرِيٌّ) et l’application pratique",
+    "note": "La méthode du manuel conjugue la théorie et la pratique : chaque leçon pose le concept au fil du commentaire d’al-Zarqānī (الزَّرْقَانِيّ), puis l’évaluation et l’exploitation le mettent à l’épreuve ; la préparation préalable retient le matn de la leçon suivante. L’élève ne reçoit pas seulement des définitions : il s’exerce à les employer et à distinguer les catégories du ḥadīth (حَدِيث)."
+   },
+   {
+    "cible": "de véracité (ṣidq صدق), de justice (ʿadāla عدالة), de rigueur (ḍabṭ ضبط) et de vérification (tathabbut تثبت)",
+    "note": "Les vertus du traditionniste sont annoncées d’emblée : véracité (ṣidq صدق), justice (ʿadāla عدالة), rigueur (ḍabṭ ضبط), vérification (tathabbut), à la prise (taḥammul تحمل) comme à la restitution (ʾadāʾ أداء) ; elles donnent leur sens aux définitions techniques qui suivront, où la justice et la discipline conditionnent l’acceptation du récit."
+   }
+  ],
+  "points": [
+   "Le livre initie au rang des sciences du ḥadīth (حَدِيث), aux termes techniques et au contrôle des chaînes (asānīd الأسانيد).",
+   "La méthode conjugue le socle théorique (taqrīrī تَقْرِيرِيٌّ) et l’application pratique (taṭbīqī تطبيقي) au fil d’exemples.",
+   "Les valeurs du service de la Sunna : véracité (ṣidq صدق), justice (ʿadāla عدالة), rigueur (ḍabṭ ضبط) et vérification."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "Manẓūma",
+    "fr": "le poème d’al-Bayqūnī qui porte la matière des sciences du ḥadīth",
+    "ar": "مَنْظُومَة"
+   },
+   {
+    "translit": "al-Zarqānī",
+    "fr": "auteur du commentaire qui déroule le sens du poème leçon par leçon",
+    "ar": "الزَّرْقَانِيّ"
+   },
+   {
+    "translit": "riwāya",
+    "fr": "la transmission du récit prophétique, première face de la science",
+    "ar": "رِوَايَة"
+   },
+   {
+    "translit": "dirāya",
+    "fr": "la compréhension des conditions et des états, seconde face de la science",
+    "ar": "الدراية"
+   },
+   {
+    "translit": "taqrīrī",
+    "fr": "le socle théorique de la méthode du manuel, exposé des concepts",
+    "ar": "تَقْرِيرِيٌّ"
+   },
+   {
+    "translit": "taṭbīqī",
+    "fr": "l’application pratique qui met les concepts à l’épreuve",
+    "ar": "تطبيقي"
+   },
+   {
+    "translit": "ṣidq",
+    "fr": "la véracité, première vertu exigée du traditionniste",
+    "ar": "صدق"
+   },
+   {
+    "translit": "taḥammul",
+    "fr": "la prise du récit, premier moment de la transmission",
+    "ar": "تحمل"
+   }
+  ],
+  "auteur": "IA-1, tour R896 (03/01/2027)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2q-112": {
+  "resume": "Le madkhal définit les sciences du ḥadīth (حَدِيث) : règles par lesquelles on connaît les états du sanad et du matn ; certains distinguent la science de la transmission (riwāya رِوَايَة) et celle de la compréhension (dirāya الدراية) ; l’objet en est l’acceptation et le rejet ; la science naquit sous la Révélation, le récit de Khadīja (خَدِيجَة) inaugurant le premier taḥdīth (التحديث).",
+  "notes": [
+   {
+    "cible": "une science dotée de règles, c’est-à-dire de normes, par lesquelles on connaît les états du sand et du matn",
+    "note": "La définition fait l’objet même de l’année : les sciences du ḥadīth (حَدِيث) sont les règles, c’est-à-dire les normes, par lesquelles on connaît les états du sanad et du matn en authenticité, beauté, faiblesse, élévation et descente ; as-Suyūṭī (السيوطي) l’exprime en son alfiyya : la science du ḥadīth, dotée de règles que l’on énonce."
+   },
+   {
+    "cible": "la science du ḥadīth (حَدِيث) propre à la riwāya (رِوَايَة)  : une science qui contient la transmission des paroles du Prophète",
+    "note": "La division reçue distingue la riwāya (رِوَايَة) : transmettre, narrer et fixer les paroles du Prophète, paix et salut sur lui, et la dirāya (الدراية) : connaître les conditions de la narration, les espèces des récits et les états des transmetteurs ; c’est le propos d’Ibn al-Akfani que rapporte as-Suyūṭī (السيوطي) dans le Tadrīb (تدريب) ar-Rāwī (الرَّاوِي)."
+   },
+   {
+    "cible": "L’objet en est le sand et le matn, ou le transmetteur et le transmis, du point de vue de l’acceptation et du rejet",
+    "note": "L’objet de la science est double : le sanad, appui par lequel les ḥuffāẓ (الحفاظ) jugent l’authenticité ou la faiblesse, et le matn, extrémité du sanad où aboutit le propos ; on les considère du point de vue de l’acceptation et du rejet, ce qui réunit dans une même balance toute la terminologie qui suivra, du ṣaḥīḥ (صحيح) au faible."
+   },
+   {
+    "cible": "Les sciences du ḥadīth (حَدِيث) naquirent sous l’ombre de la Révélation noble",
+    "note": "La naissance se lie à la première des āyāt (الآيات) descendue ; le récit de Khadīja (خَدِيجَة), que Dieu soit satisfait d’elle, rapporté par al-Bukhārī (الْبُخَارِيّ), fut le premier taḥdīth (التحديث) venu du plus noble des muḥaddiths (مُحَدِّث) ; et les principes du Livre et de la sunna, vérification des nouvelles, témoins intègres, interdit de l’ouïe passive, en sont la source d’inspiration."
+   }
+  ],
+  "points": [
+   "Les sciences du ḥadīth (حَدِيث) : règles par lesquelles on connaît les états du sanad et du matn.",
+   "La riwāya (رِوَايَة) transmet et fixe le récit ; la dirāya (الدراية) connaît ses conditions et ses hommes.",
+   "La science naquit sous la Révélation noble : le récit de Khadīja (خَدِيجَة) est le premier taḥdīth (التحديث).",
+   "Ses fruits : distinguer l’accepté du rejeté, protéger la sunna et former le sens critique."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ḥadīth",
+    "fr": "tout ce qui fut attribué au Prophète de propos, d’acte ou d’approbation",
+    "ar": "حَدِيث"
+   },
+   {
+    "translit": "matn",
+    "fr": "l’extrémité du sanad où aboutit le propos rapporté",
+    "ar": "مَتْن"
+   },
+   {
+    "translit": "riwāya",
+    "fr": "la science de la transmission du ḥadīth, sa narration et sa fixation",
+    "ar": "رِوَايَة"
+   },
+   {
+    "translit": "dirāya",
+    "fr": "la science qui connaît la réalité de la narration et ses conditions",
+    "ar": "الدراية"
+   },
+   {
+    "translit": "ḥuffāẓ",
+    "fr": "les gardiens de la science, qui s’appuient sur le sanad pour juger",
+    "ar": "الحفاظ"
+   },
+   {
+    "translit": "taḥdīth",
+    "fr": "le fait d’informer, inauguré par le récit de la première descente",
+    "ar": "التحديث"
+   },
+   {
+    "translit": "al-Bukhārī",
+    "fr": "l’imam qui rapporta le récit de Khadīja dans son Ṣaḥīḥ",
+    "ar": "الْبُخَارِيّ"
+   },
+   {
+    "translit": "Khadīja",
+    "fr": "la première des croyantes, consolatrice au début de la Révélation",
+    "ar": "خَدِيجَة"
+   }
+  ],
+  "auteur": "IA-1, tour R896 (03/01/2027)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2q-113": {
+  "resume": "La leçon définit le ṣaḥīḥ (صحيح) : sanad connecté, transmission du juste discipliné, sans écart (chādhdh الشاذ) ni cause taillante (muʿallal مُعَلَّل) ; cinq conditions, trois pour l’isnād (إِسْنَاد) et deux pour le transmetteur, la justice et la discipline du cœur ou du livre ; ses rangs varient selon la discipline des hommes, sommet que forme la chaîne d’or de Mālik (مَالِك) et de Nāfiʿ (نافع).",
+  "notes": [
+   {
+    "cible": "Le ḥadīth (حَدِيث) ṣaḥīḥ est donc ce dont le sand est connecté, à la transmission du juste discipliné venant de son semblable",
+    "note": "La définition tire les quatre qualités du vers : la connexion de l’isnād (إِسْنَاد), la justice du transmetteur, sa discipline, et la sauvegarde de l’écart (chādhdh الشاذ) et de la cause taillante (muʿallal مُعَلَّل) ; l’écart est la contradiction d’un transmetteur accepté contre plus sûr ou plus nombreux que lui ; la cause taillante est une qualité cachée qui porte atteinte à l’authenticité."
+   },
+   {
+    "cible": "que le transmetteur soit juste, la justice est un rang en la religion qui porte son détenteur à persévérer en la piété et la virilité",
+    "note": "Deux conditions regardent le transmetteur : la justice, rang qui porte à persévérer en la piété et la virilité, entendue comme justice de transmission, d’où l’exclusion du non-musulman, du pervers et de l’inconnu ; et la discipline, du cœur, l’audition fixée jusqu’au rappel quand il veut, ou du livre, la garde écrite depuis l’audition jusqu’à la remise."
+   },
+   {
+    "cible": "les plus sains des isnād (إِسْنَاد) sont ce que Mālik (مَالِك) narra de Nāfiʿ (نافع), d’Ibn ʿUmar (عمر)",
+    "note": "La variation en force donne des rangs : au sommet, les plus sains des isnād (إِسْنَاد) selon la parole d’al-Bukhārī (الْبُخَارِيّ), la narration de Mālik (مَالِك) de Nāfiʿ (نافع) et d’Ibn ʿUmar (عمر), dite la chaîne d’or, puis az-Zuhrī (الزهري) de Sālim (سَالِم) de son père ; la pondération tient à des qualités supplémentaires qui exigent d’avancer la narration sur celle qui la suit."
+   },
+   {
+    "cible": "ce sur quoi les deux imams al-Bukhārī et Muslim s’accordèrent à extraire",
+    "note": "Selon le scrupule de l’extraction, le ṣaḥīḥ (صحيح) se range : l’accord des deux imams, puis l’extraction solitaire d’al-Bukhārī (الْبُخَارِيّ), puis celle de Muslim, ce qui tint leur condition, et enfin les conditions d’autrui ; al-ʿIrāqī (العِرَاقِيّ) le compose en son alfiyya, et la masse avance le Ṣaḥīḥ d’al-Bukhārī (الْبُخَارِيّ), condition plus forte, jusqu’à la parole d’ad-Dāraquṭnī (الدارقطني)."
+   }
+  ],
+  "points": [
+   "Le ṣaḥīḥ (صحيح) réunit la connexion du sanad, la justice, la discipline et la sauvegarde de l’écart.",
+   "Cinq conditions : trois pour l’isnād (إِسْنَاد), deux pour le transmetteur, justice de transmission et discipline.",
+   "Les rangs varient selon la discipline des hommes, sommet de la chaîne d’or de Mālik (مَالِك) et de Nāfiʿ (نافع).",
+   "Selon le scrupule d’extraction : l’accord d’al-Bukhārī (الْبُخَارِيّ) et de Muslim d’abord, puis les conditions propres."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ṣaḥīḥ",
+    "fr": "le récit dont toutes les conditions de l’acceptation sont réunies",
+    "ar": "صحيح"
+   },
+   {
+    "translit": "chādhdh",
+    "fr": "l’écart du transmetteur contre plus sûr ou plus nombreux que lui",
+    "ar": "الشاذ"
+   },
+   {
+    "translit": "muʿallal",
+    "fr": "porteur d’une cause cachée qui atteint son authenticité",
+    "ar": "مُعَلَّل"
+   },
+   {
+    "translit": "isnād",
+    "fr": "la chaîne de transmetteurs qui porte le récit jusqu’à son origine",
+    "ar": "إِسْنَاد"
+   },
+   {
+    "translit": "al-Bukhārī",
+    "fr": "premier des deux chaykhs, condition plus forte et plus dure",
+    "ar": "الْبُخَارِيّ"
+   },
+   {
+    "translit": "Muslim",
+    "fr": "second des deux chaykhs, plus doux en la fabrication de son Ṣaḥīḥ",
+    "ar": "مسلم"
+   },
+   {
+    "translit": "Mālik",
+    "fr": "l’imam de Médine, tête de la chaîne d’or par Nāfiʿ",
+    "ar": "مَالِك"
+   },
+   {
+    "translit": "Nāfiʿ",
+    "fr": "l’affranchi d’Ibn ʿUmar, maillon de la chaîne d’or",
+    "ar": "نافع"
+   }
+  ],
+  "auteur": "IA-1, tour R896 (03/01/2027)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2q-114": {
+  "resume": "La leçon rassemble les définitions du ḥasan (الحسن) : celle d’al-Khaṭṭābī (الخطابي), la renommée au-dessous du ṣaḥīḥ (صحيح) ; celle d’at-Tirmidhī (الترمذي), sans accusé de mensonge ni écart ; celle d’Ibn al-Jawzī (الجوزي), faiblesse tolérable ; puis la détermination d’Ibn aṣ-Ṣalāḥ (الصلاح) : deux espèces, le voilé (mustūr الْمَسْتُورُ) non vérifié et le renommé sans rang ; le ḥasan est annexé au ṣaḥīḥ en argumentation, sans la rangée.",
+  "notes": [
+   {
+    "cible": "le ḥasan est ce dont la source de sortie fut connue et dont les hommes firent retentir la renommée",
+    "note": "La première définition, celle d’al-Khaṭṭābī (الخطابي), est celle que reprend le nāẓim (النَّاظِم) en ajoutant : mais non comme ceux du ṣaḥīḥ (صحيح) sont célèbres ; l’adjonction repousse l’objection que la limite ne distinguerait ni d’avec la santé ni d’avec le faible ; la renommée visée demeure en-dessous de celle des hommes du ṣaḥīḥ."
+   },
+   {
+    "cible": "tout ḥadīth (حَدِيث) narré dont l’isnād (إِسْنَاد) ne contient point de personne accusée de mensonge",
+    "note": "La définition d’at-Tirmidhī (الترمذي) pose l’absence d’accusé de mensonge dans l’isnād (إِسْنَاد) et la sauvegarde de l’écart ; on objecte qu’elle ne distingue pas le ḥasan (الحسن) du ṣaḥīḥ (صحيح) et que son Jāmiʿ (الْجَامِع) la contredit ; la réponse d’Ibn aṣ-Ṣalāḥ (الصلاح) : le propos ne vaut que pour le ḥasan (الحسن) seul, non pour les composés comme ḥasan ṣaḥīḥ."
+   },
+   {
+    "cible": "le ḥadīth (حَدِيث) ḥasan est de deux espèces",
+    "note": "La détermination d’Ibn aṣ-Ṣalāḥ (الصلاح) agréé deux espèces : le ḥasan (الحسن) dont l’isnād (إِسْنَاد) contient un voilé (mustūr الْمَسْتُورُ) dont l’aptitude ne fut pas vérifiée, sans négligence ni faillibilité en abondance d’erreurs ; et celui dont le transmetteur est renommé pour véracité sans atteindre la rangée du ṣaḥīḥ (صحيح) ; az-Zarqānī (الزَّرْقَانِيّ) résume : transmetteur juste, discipline légère, ni chādhdh (الشاذ) ni muʿallal (مُعَلَّل)."
+   },
+   {
+    "cible": "Le ḥadīth (حَدِيث) ḥasan partage avec le ḥadīth (حَدِيث) ṣaḥīḥ l’obligation de l’acte",
+    "note": "Le jugement : le ḥasan (الحسن) est annexé au ṣaḥīḥ (صحيح) en argumentation, sans que la rangée ne l’atteigne ; ses rangs varient aussi, du plus haut, la santé dite, comme la narration de ʿAmr (عمر) b. Chuʿayb (شعيب), au plus bas, le ḥasan par autrui ; les exemples de la femme de Banū (بَنُو) Fizāra (الفزار) et du siwāk (سِوَاك) montrent la mutābaʿa (متابعة) qui élève vers la santé."
+   }
+  ],
+  "points": [
+   "Les définitions divergent : renommée au-dessous du ṣaḥīḥ (صحيح) (al-Khaṭṭābī الخطابي), absence d’accusé de mensonge.",
+   "La détermination d’Ibn aṣ-Ṣalāḥ (الصلاح) agréé deux espèces : le voilé (mustūr الْمَسْتُورُ) non vérifié et le renommé sans rang.",
+   "Le ḥasan (الحسن) est annexé au ṣaḥīḥ (صحيح) en argumentation, sans la rangée ; ses rangs varient aussi."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ḥasan",
+    "fr": "le récit au-dessous du ṣaḥīḥ, annexé à l’argumentation sans la rangée",
+    "ar": "الحسن"
+   },
+   {
+    "translit": "ṣaḥīḥ",
+    "fr": "le sommet de l’acceptation, dont le ḥasan demeure en-dessous",
+    "ar": "صحيح"
+   },
+   {
+    "translit": "mustūr",
+    "fr": "le transmetteur voilé dont l’aptitude ne fut pas vérifiée",
+    "ar": "الْمَسْتُورُ"
+   },
+   {
+    "translit": "mutābaʿa",
+    "fr": "la relève d’un transmetteur par son semblable chez son propre chaykh",
+    "ar": "متابعة"
+   },
+   {
+    "translit": "at-Tirmidhī",
+    "fr": "l’imam du Jāmiʿ qui déclara ḥasan des récits élevés par une autre voie",
+    "ar": "الترمذي"
+   },
+   {
+    "translit": "chādhdh",
+    "fr": "l’écart que le ḥasan doit sauvegarder tout comme le ṣaḥīḥ",
+    "ar": "الشاذ"
+   },
+   {
+    "translit": "siwāk",
+    "fr": "la brosse dentaire, objet du ḥasan par lui-même devenu ṣaḥīḥ par autrui",
+    "ar": "سِوَاك"
+   },
+   {
+    "translit": "al-Khaṭṭābī",
+    "fr": "l’auteur de la première définition du ḥasan, la source connue",
+    "ar": "الخطابي"
+   }
+  ],
+  "auteur": "IA-1, tour R896 (03/01/2027)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2q-115": {
+  "resume": "La leçon pose le faible : tout ḥadīth (حَدِيث) au-dessous de la rangée du ḥasan (الحسن), faute d’une des cinq qualités ; cinq causes de faiblesse ; divisions innombrables, cinquante chez Ibn Ḥibbān (حبان) ; les espèces à surnom propre : munqaṭiʿ (منقطع), muʿḍal (المعضل), chādhdh (الشاذ), muʿallal (مُعَلَّل), muḍṭarib (المضطرب), maqṭūʿ (مَقْطُوع) et mawḍūʿ (المَوْضُوع) le pire ; le jugement selon ce qui apparut à l’extrayant, et la réparation par voie autre.",
+  "notes": [
+   {
+    "cible": "Le ḥadīth (حَدِيث) faible est donc, selon ce vers, tout ḥadīth (حَدِيث) qui descendit au-dessous de la rangée du ḥadīth (حَدِيث) ḥasan",
+    "note": "Le faible est tout récit au-dessous de la rangée du ḥasan (الحسن), faute d’une des qualités exigées : la continuité de l’isnād (إِسْنَاد), la justice (ʿadāla عدالة), la discipline (ḍabṭ ضبط), l’absence de l’écart et du défaut (ʿillah علهٍ) ; de là les cinq causes que la leçon énumère, de la rupture du sanad à la cause taillante cachée."
+   },
+   {
+    "cible": "Ḥātim (حاتم) Ibn Ḥibbān divisa le ḥadīth (حَدِيث) faible en près de cinquante divisions",
+    "note": "Les divisions se déduisent par combinaison : ce qui manque d’une qualité fait une division, ce qui manque de deux en fait une autre, et ainsi jusqu’au terme ; Ibn Ḥibbān (حبان) en compta près de cinquante, certains cent vingt-six ; Ibn Ḥajar (الحجر) jugea cette peine de faible utilité ; les espèces à surnom propre sont les plus profitables à retenir."
+   },
+   {
+    "cible": "et le mawḍūʿ, qui est le pire d’entre eux, parce qu’il est mensonge",
+    "note": "Le mawḍūʿ (المَوْضُوع) est le pire des faibles : il est mensonge, là où les autres divisions ne manquent que de qualités sans atteindre l’invention ; la faiblesse n’implique point le mensonge, et le degré varie selon la distance des conditions de la santé ; c’est pourquoi la précaution croît à mesure que le récit descend."
+   },
+   {
+    "cible": "leur visée est en ce qui leur apparut, ou ils agirent selon l’apparence de l’isnād",
+    "note": "Le jugement de faiblesse ou de santé est un jugement selon ce qui apparut à celui qui le porte, sans certitude absolue sur la réalité de l’affaire ; al-ʿIrāqī (العِرَاقِيّ) le détaille pour la majorité des gens du savoir ; de là la réparation du faible : possible lorsqu’une voie autre démente la faiblesse de mémoire, non lorsqu’il est du mensonge ou de la faiblesse forte."
+   }
+  ],
+  "points": [
+   "Le faible est tout récit au-dessous du ḥasan (الحسن), faute d’une des cinq qualités exigées.",
+   "Cinq causes : rupture du sanad, perte de justice (ʿadāla عدالة) ou de discipline (ḍabṭ ضبط), écart, cause taillante.",
+   "Les divisions se déduisent par combinaison ; le mawḍūʿ (المَوْضُوع) est le pire, parce qu’il est mensonge.",
+   "Le jugement porte sur l’apparent : la réparation par une voie autre est possible, non pour le mensonge."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ḍaʿīf",
+    "fr": "le récit qui descend au-dessous de la rangée du ḥasan",
+    "ar": "ضعيف"
+   },
+   {
+    "translit": "ḍaʿf",
+    "fr": "la faiblesse, contraire de la force, racine du degré",
+    "ar": "ضعف"
+   },
+   {
+    "translit": "ḥasan",
+    "fr": "le degré immédiatement supérieur dont le faible manque",
+    "ar": "الحسن"
+   },
+   {
+    "translit": "chādhdh",
+    "fr": "l’écart, l’une des causes qui font tomber dans la faiblesse",
+    "ar": "الشاذ"
+   },
+   {
+    "translit": "mawḍūʿ",
+    "fr": "le fabriqué, pire des faibles parce qu’il est mensonge",
+    "ar": "المَوْضُوع"
+   },
+   {
+    "translit": "muʿallal",
+    "fr": "porteur d’une cause cachée qui atteint l’authenticité",
+    "ar": "مُعَلَّل"
+   },
+   {
+    "translit": "Ḥibbān",
+    "fr": "Abū Ḥātim Ibn Ḥibbān, qui compta près de cinquante divisions",
+    "ar": "حبان"
+   },
+   {
+    "translit": "ḥāfiẓ",
+    "fr": "le gardien de la science, titre des grands vérificateurs",
+    "ar": "حَافِظ"
+   }
+  ],
+  "auteur": "IA-1, tour R896 (03/01/2027)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2q-116": {
+  "resume": "La leçon divise selon celui à qui la chose est ajoutée : le marfūʿ (مَرْفُوع), ajouté au Prophète par parole, acte, approbation ou description, explicite ou par indication ; le maqṭūʿ (مَقْطُوع), ajouté au tābiʿ (تابع) ; la distinction entre le maqṭūʿ, qui regarde le matn, et le munqaṭiʿ (منقطع), chute de l’isnād (إِسْنَاد) ; l’étendue du marfūʿ selon al-Khaṭīb (خطيب), Ibn Ḥajar (الحجر) et Ibn aṣ-Ṣalāḥ (الصلاح).",
+  "notes": [
+   {
+    "cible": "Le marfūʿ est donc le ḥadīth (حَدِيث) qui fut ajouté au Prophète, que la bénédiction et la paix de Dieu soient sur lui",
+    "note": "Le marfūʿ (مَرْفُوع) est le récit ajouté au Prophète, paix et salut sur lui, en son entier, que le Compagnon ou un autre l’isne ; y entrent le continué et le non-continué, comme le mursal et le muʿallaq (المعلق) ; al-Khaṭīb (خطيب) le limite au Compagnon, mais Ibn Ḥajar (الحجر) et Ibn aṣ-Ṣalāḥ (الصلاح) y voient une parole du fréquent et un marfūʿ plus ample que le continué."
+   },
+   {
+    "cible": "Le marfūʿ explicite est que le narrateur énonce expressément l’attribution du ḥadīth (حَدِيث) au Prophète",
+    "note": "Les deux espèces : l’explicite, l’attribution énoncée expressément ; et le marfūʿ (مَرْفُوع) par indication (ḥukman حُكْمًا), où les indices attestent le jugement : verbales, l’élever, l’annoncer, le faire parvenir, ou le dire du Compagnon : de la sunna ; sensibles, le récit d’un Compagnon qui ne prend point des récits israélites, ou l’information d’une récompense ou d’un châtiment spécifié."
+   },
+   {
+    "cible": "Le maqṭūʿ est donc le ḥadīth (حَدِيث) qui fut ajouté au tābiʿ, parole ou acte",
+    "note": "Le maqṭūʿ (مَقْطُوع) est ajouté au tābiʿ (تابع), parole ou acte, sans ce qui profite l’élévation ou l’arrêt ; il est interrompu en le rang d’avec le marfūʿ (مَرْفُوع) et le mawqūf (موقوف) ; les exemples montrent le dire d’al-Ḥasan (الحسن) al-Baṣrī (البصري) et la conduite de Masrūq (مسروق), ajoutée au Suivant seul."
+   },
+   {
+    "cible": "le munqaṭiʿ est des qualités de l’isnād (إِسْنَاد), en lui advient une chute",
+    "note": "La distinction est capitale : le munqaṭiʿ (منقطع) regarde l’isnād (إِسْنَاد), une chute en la chaîne ; le maqṭūʿ (مَقْطُوع) regarde le matn, il atteste celui à qui la chose est ajoutée ; les vérificateurs nomment cette espèce maqṭūʿ, et ce que firent les anciens n’est que permission avant l’établissement de la terminologie, d’après Ibn aṣ-Ṣalāḥ (الصلاح)."
+   }
+  ],
+  "points": [
+   "Le marfūʿ (مَرْفُوع) est ajouté au Prophète, paix et salut sur lui, par parole, acte, approbation ou description.",
+   "Il est explicite ou par indication (ḥukman حُكْمًا), verbale ou sensible, jusqu’à la récompense spécifiée.",
+   "Le maqṭūʿ (مَقْطُوع) est ajouté au tābiʿ (تابع) ; il regarde le matn, non la chaîne, contrairement au munqaṭiʿ (منقطع)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "marfūʿ",
+    "fr": "le récit élevé, ajouté au Prophète en son entier",
+    "ar": "مَرْفُوع"
+   },
+   {
+    "translit": "maqṭūʿ",
+    "fr": "le coupé, ajouté au Suivant sans ce qui profite l’élévation",
+    "ar": "مَقْطُوع"
+   },
+   {
+    "translit": "mawqūf",
+    "fr": "le suspendu, ajouté au Compagnon seul",
+    "ar": "موقوف"
+   },
+   {
+    "translit": "muʿallaq",
+    "fr": "le récit dont des voies font défaut au fond de la chaîne",
+    "ar": "المعلق"
+   },
+   {
+    "translit": "tābiʿ",
+    "fr": "le Suivant qui rencontra le Compagnon discernant et mourut croyant",
+    "ar": "تابع"
+   },
+   {
+    "translit": "ḥukman",
+    "fr": "par indication, l’une des deux espèces du marfūʿ",
+    "ar": "حُكْمًا"
+   },
+   {
+    "translit": "al-Khaṭīb",
+    "fr": "al-Khaṭīb al-Bagdadi, qui limite le marfūʿ au Compagnon",
+    "ar": "خطيب"
+   },
+   {
+    "translit": "Masrūq",
+    "fr": "le Suivant dont la conduite est l’exemple du maqṭūʿ effectif",
+    "ar": "مسروق"
+   }
+  ],
+  "auteur": "IA-1, tour R896 (03/01/2027)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2q-117": {
+  "resume": "La leçon définit le musnad : l’isnād (إِسْنَاد) continué jusqu’au Prophète avec l’élévation, deux conditions réunies ; trois dires en sa définition, d’al-Ḥākim (الحاكم), d’Ibn ʿAbd (عبد) al-Barr et d’al-Khaṭīb (خطيب) ; le muttaṣil (المتصل), continué par l’audition de chaque narrateur jusqu’au Prophète ou au seul Compagnon ; les trois emplois du terme ; la parole d’Ibn Ḥajar (الحجر) : tout musnad est marfūʿ (مَرْفُوع) et muttaṣil, l’inverse n’est point.",
+  "notes": [
+   {
+    "cible": "le livre où furent rassemblés les masānīd (الْمَسَانِيدِ) des Compagnons et leurs récits, chacun à part",
+    "note": "Le terme musnad s’emploie chez les muḥaddiths (مُحَدِّث) en trois sens : le livre où furent rassemblées les chaînes des Compagnons, chacun à part, comme le Musnad d’Aḥmad (أَحْمَد) ; l’isnād (إِسْنَاد) même, le rattachement du récit à celui qui le rapporte ; et le récit visé par le poème, dont la définition admet trois dires."
+   },
+   {
+    "cible": "le ḥadīth (حَدِيث) dont l’isnād (إِسْنَاد) est continué depuis son narrateur jusqu’au Muṣṭafā",
+    "note": "Le premier dire, préféré par Ibn Ḥajar (الحجر) et al-Ḥākim (الحاكم), requiert les deux conditions réunies : la continuation de la chaîne jusqu’au Prophète, paix et salut sur lui, et l’élévation ; si l’une fait défaut, rupture ou arrêt au Compagnon, on ne nomme plus musnad ; le musnad peut être ṣaḥīḥ (صحيح) ou faible, selon le reste des conditions de la santé."
+   },
+   {
+    "cible": "Le muttaṣil est donc le ḥadīth (حَدِيث) que le narrateur entendit de celui qui est au-dessus de lui",
+    "note": "Le muttaṣil (المتصل) est le récit entendu par un sanad continué jusqu’à son extrême terme, arrivant au Prophète ou au seul Compagnon, contre l’apparent du matn ; l’athar de ʿUmar (عمر) sur la répudiée le montre, continué jusqu’au seul Compagnon ; les dires des tābiʿūn (التابعون) ne se nomment point muttaṣil en l’usage absolu, mais le peuvent avec la restriction."
+   },
+   {
+    "cible": "tout musnad est marfūʿ, et tout musnad est muttaṣil, et l’inverse n’est point en les deux",
+    "note": "Ibn Ḥajar (الحجر) départage les trois : le marfūʿ (مَرْفُوع) considère l’état du matn, le muttaṣil (المتصل) celui du sanad, le musnad les deux états ensemble ; il y a donc entre eux généralité et spécialité absolues : tout musnad est marfūʿ et muttaṣil, et l’inverse n’est point en les deux ; c’est la clef pour départager les surnoms du matn et de l’isnād (إِسْنَاد)."
+   }
+  ],
+  "points": [
+   "Le musnad réunit les deux conditions : la continuation de l’isnād (إِسْنَاد) jusqu’au Prophète et l’élévation.",
+   "Il nomme aussi le livre des chaînes des Compagnons, chacun à part, comme le Musnad d’Aḥmad (أَحْمَد).",
+   "Le muttaṣil (المتصل) se continue par l’audition de chaque narrateur, jusqu’au Prophète ou au seul Compagnon.",
+   "Tout musnad est marfūʿ (مَرْفُوع) et muttaṣil (المتصل), l’inverse n’est point, d’après Ibn Ḥajar (الحجر)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "musnad",
+    "fr": "le récit où se réunissent la continuation de la chaîne et l’élévation",
+    "ar": "المسند الصحيح"
+   },
+   {
+    "translit": "muttaṣil",
+    "fr": "le continué par l’audition de chaque narrateur jusqu’à son extrême terme",
+    "ar": "المتصل"
+   },
+   {
+    "translit": "masānīd",
+    "fr": "les chaînes des Compagnons rassemblées, chacun à part",
+    "ar": "الْمَسَانِيدِ"
+   },
+   {
+    "translit": "al-Ḥākim",
+    "fr": "l’auteur du premier dire sur la définition du musnad",
+    "ar": "الحاكم"
+   },
+   {
+    "translit": "Muṣṭafā",
+    "fr": "l’élu, le Prophète, terme extrême de la chaîne",
+    "ar": "مُصْطَفَى"
+   },
+   {
+    "translit": "marfūʿ",
+    "fr": "l’élevé, l’une des deux conditions réunies par le musnad",
+    "ar": "مَرْفُوع"
+   },
+   {
+    "translit": "tābiʿūn",
+    "fr": "les Successeurs, dont les dires ne se nomment point muttaṣil absolument",
+    "ar": "التابعون"
+   },
+   {
+    "translit": "Muwaṭṭaʾ",
+    "fr": "l’ouvrage de Mālik, source des exemples du muttaṣil",
+    "ar": "الْمُوَطَّأ"
+   }
+  ],
+  "auteur": "IA-1, tour R896 (03/01/2027)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2q-118": {
+  "resume": "La leçon définit le musalsal : narrateurs se succédant sur une qualité, une forme, un état ou un dire, de l’entame du sanad à son terme, à la ressemblance de la chaîne ; trois formes : par les états des narrateurs, parole ou acte, ou réunis ; par leurs qualités de parole ou d’acte ; par les qualités de la narration, formules d’accomplissement, temps, lieu ou date ; exemples fixes de la leçon.",
+  "notes": [
+   {
+    "cible": "Le ḥadīth (حَدِيث) musalsal est le ḥadīth (حَدِيث) en lequel se succédèrent les narrateurs sur une qualité, ou une forme, ou un état",
+    "note": "La définition tire le nom de la ressemblance à la chaîne : les narrateurs se succédèrent sur une qualité, une forme, un état ou un dire, de l’entame du sanad à son terme ; le tasalsul rend l’auditeur participant au portage du récit, manifestation du soin des muḥaddiths (مُحَدِّث) envers le ḥadīth (حَدِيث) et des finesses de l’isnād (إِسْنَاد)."
+   },
+   {
+    "cible": "Et Muʿādh le recommanda à aṣ-Ṣanābiḥī, et aṣ-Ṣanābiḥī le recommanda à Abū (أَبُو) ʿAbd ar-Raḥmān (الرَّحْمَٰنُ)",
+    "note": "La première forme est l’état de parole : Muʿādh (معاذ), aimé du Prophète, paix et salut sur lui, recommanda l’invocation derrière chaque prière à aṣ-Ṣanābiḥī (الصنابحي), qui la recommanda à Abū (أَبُو) ʿAbd (عبد) ar-Raḥmān (الرَّحْمَٰنُ), qui la recommanda à ʿUqba (عقب) ; chacun répéta et moi aussi je t’aime ; le récit est musalsal par le dire de chacun des narrateurs."
+   },
+   {
+    "cible": "Il est donc musalsal par l’entrelacement de la main de chacun d’eux avec la main de celui dont il rapporta",
+    "note": "L’état d’acte : la main d’al-Qāsim (الْقَاسِم) s’entrelaça avec celle d’Abū (أَبُو) Hurayra ; la station debout et le sourire sont des descriptions d’acte ; et les deux états peuvent se réunir, comme dans le ḥadīth (حَدِيث) d’Anas, saisie de la barbe avec le dire du décret ; suit le musalsal par les qualités des narrateurs, lecteurs (al-qurrāʾ القراء), ḥuffāẓ (الحفاظ) ou fuqahāʾ (فُقَهَاء)."
+   },
+   {
+    "cible": "Ce en quoi advint la convergence sur une description touchant le temps de la narration",
+    "note": "La troisième forme regarde les qualités de la narration : la convergence sur les formules de l’accomplissement, restreinte par le plus courant à une formule unique, contre al-Ḥākim (الحاكم) ; le temps de la narration, tel le jour de fête d’Ibn ʿAbbās (عَبَّاس) ; le lieu, tel l’exaucement au Multazam ; et la date, tel le dernier de ceux qui rapportèrent du maître."
+   }
+  ],
+  "points": [
+   "Le musalsal : narrateurs se succédant sur une qualité, un état ou un dire, de l’entame du sanad à son terme.",
+   "Trois formes : états de parole ou d’acte, qualités des narrateurs, qualités de la narration.",
+   "Les exemples de Muʿādh (معاذ), d’al-Qāsim (الْقَاسِم) et d’Ibn ʿAbbās (عَبَّاس) fixent les formes en mémoire.",
+   "Le tasalsul rend l’auditeur participant au portage et manifeste le soin des muḥaddiths (مُحَدِّث)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "Muʿādh",
+    "fr": "le Compagnon aimé du Prophète, tête de la chaîne du musalsal de parole",
+    "ar": "معاذ"
+   },
+   {
+    "translit": "aṣ-Ṣanābiḥī",
+    "fr": "celui à qui Muʿādh recommanda l’invocation, maillon du musalsal",
+    "ar": "الصنابحي"
+   },
+   {
+    "translit": "ar-Raḥmān",
+    "fr": "Abū ʿAbd ar-Raḥmān, relais de la recommandation vers ʿUqba",
+    "ar": "الرَّحْمَٰنُ"
+   },
+   {
+    "translit": "ʿUqba",
+    "fr": "le dernier maillon qui reçut la recommandation des prédécesseurs",
+    "ar": "عقب"
+   },
+   {
+    "translit": "al-Qāsim",
+    "fr": "celui dont la main s’entrelaça, exemple du musalsal d’acte",
+    "ar": "الْقَاسِم"
+   },
+   {
+    "translit": "Hurayra",
+    "fr": "Abū Hurayra, narrateur du musalsal par l’entrelacement des mains",
+    "ar": "هريرة"
+   },
+   {
+    "translit": "al-qurrāʾ",
+    "fr": "les lecteurs, l’une des qualités de narrateurs du musalsal",
+    "ar": "القراء"
+   },
+   {
+    "translit": "al-Ḥākim",
+    "fr": "l’imam qui jugea les formules d’accomplissement indicatives de la continuation",
+    "ar": "الحاكم"
+   }
+  ],
+  "auteur": "IA-1, tour R896 (03/01/2027)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2q-119": {
+  "resume": "La leçon divise selon le nombre des voies : l’ʿazīz (عزيز), narré par deux ou trois en toutes les strates du sanad ; le machhūr (المشهور), au-delà de trois ; le gharīb (غَرِيب), d’un seul ; le mutawātir (المتواتر) est écarté, accepté par accord ; la relation de l’ʿazīz au ṣaḥīḥ (صحيح) est l’emboîtement du général et du particulier ; l’izza n’est point condition de validité, contre al-Jubbāʾī (الجبائي) et contre Ibn al-ʿArabī (الْعَرَبِيّ).",
+  "notes": [
+   {
+    "cible": "le ḥadīth (حَدِيث) dont les narrateurs ne descendent point au-dessous de deux, en toutes les strates du sanad",
+    "note": "La définition : narrateurs ne descendant point au-dessous de deux en toutes les strates du sanad ; de là sortent le machhūr (المشهور), trois et plus, et le gharīb (غَرِيب), un seul ; l’exemple des deux chaykhs sur le récit d’Anas : Quṭāda (قُطَادَة) et ʿAbd (عبد) al-ʿAzīz (العزيز) d’après lui, Chuʿba (شعب) et Saʿīd (سَعِيد) d’après Quṭāda, chacun rapportant d’une troupe."
+   },
+   {
+    "cible": "Et au ḥadīth (حَدِيث) mutawātir répond le ḥadīth (حَدِيث) āḥād (الآحاد), qui est de sections",
+    "note": "Le nāẓim (النَّاظِم) écarte le mutawātir (المتواتر) : accepté par l’accord des gens du ḥadīth (حَدِيث), il n’entre pas dans les chapitres de l’acceptation et du rejet ; au mutawātir répond le récit des āḥād (الآحاد), parmi lesquels l’ʿazīz (عزيز), narré par deux ou par trois ; c’est la place de l’ʿazīz (عزيز) dans la division par le nombre des voies."
+   },
+   {
+    "cible": "La majorité des muḥaddiths tient que la relation entre le ḥadīth (حَدِيث) ʿazīz et le ḥadīth (حَدِيث) ṣaḥīḥ est l’emboîtement du général et du particulier",
+    "note": "La relation est l’emboîtement du général et du particulier : les deux qualités se réunissent en ce que rapportèrent deux d’après deux avec les conditions de la validité ; l’ʿazīz (عزيز) s’y singularise sans ces conditions ; ainsi l’izza n’est point condition de la validité, contre al-Jubbāʾī (الجبائي), et contre Ibn al-ʿArabī (الْعَرَبِيّ) qui en fit une condition propre d’al-Bukhārī (الْبُخَارِيّ)."
+   },
+   {
+    "cible": "Ibn al-ʿArabī déclara explicitement, en son commentaire du Ṣaḥīḥ d’al-Bukhārī, que cela est une condition propre d’al-Bukhārī",
+    "note": "Le débat est instructif : Ibn al-ʿArabī (الْعَرَبِيّ) argue du récit d’ʿUmar (عمر) sur les intentions, prononcé en prêche devant les Compagnons ; le contre-rapport répond par la singularité d’ʿAlqama (عَلْقَمَةَ) et ses mutābaʿāt (مُتَابَعَات) non prises en considération ; Ibn Ruchd tranche par le premier récit rapporté ; l’élève apprend à peser les arguments, non à les réciter."
+   }
+  ],
+  "points": [
+   "L’ʿazīz (عزيز) : narrateurs ne descendant point au-dessous de deux en toutes les strates du sanad.",
+   "Le mutawātir (المتواتر) est écarté : accepté par accord, il ne relève pas des chapitres de l’acceptation.",
+   "L’emboîtement avec le ṣaḥīḥ (صحيح) : l’izza n’est point condition de la validité du récit."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ʿazīz",
+    "fr": "le récit rapporté par deux ou trois en toutes les strates du sanad",
+    "ar": "عزيز"
+   },
+   {
+    "translit": "mutawātir",
+    "fr": "le récit dont le nombre rend la concertation en mensonge impossible",
+    "ar": "المتواتر"
+   },
+   {
+    "translit": "āḥād",
+    "fr": "les récits dont le nombre demeure au-dessous du degré du mutawātir",
+    "ar": "الآحاد"
+   },
+   {
+    "translit": "machhūr",
+    "fr": "le célèbre selon l’artisanat, rapporté par plus de trois",
+    "ar": "المشهور"
+   },
+   {
+    "translit": "gharīb",
+    "fr": "l’insolite, rapporté par un seul narrateur",
+    "ar": "غَرِيب"
+   },
+   {
+    "translit": "al-Jubbāʾī",
+    "fr": "le théologien contre qui l’izza n’est pas condition de validité",
+    "ar": "الجبائي"
+   },
+   {
+    "translit": "al-ʿArabī",
+    "fr": "Ibn al-ʿArabī, qui fit de l’izza une condition propre d’al-Bukhārī",
+    "ar": "الْعَرَبِيّ"
+   },
+   {
+    "translit": "mutābaʿāt",
+    "fr": "les suivants d’un transmetteur, non prises en considération ici",
+    "ar": "مُتَابَعَات"
+   }
+  ],
+  "auteur": "IA-1, tour R896 (03/01/2027)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2q-120": {
+  "resume": "La leçon définit le machhūr (المشهور) : rapporté par plus de trois narrateurs en toutes les strates du sanad ; la majorité retient les voies au-delà de deux ; Ibn Ḥajar (الحجر) répond à Ibn Mandeh que la troupe visée est le trois et ce qui le surpasse ; le machhūr est le mustafīḍ (الْمُسْتَفِيضُ) chez une troupe de fuqahāʾ (فُقَهَاء) ; deux sections : artisanale et célèbre sur les langues.",
+  "notes": [
+   {
+    "cible": "le ḥadīth (حَدِيث) que rapportèrent plus de trois narrateurs, en toutes les strates du sanad",
+    "note": "La définition : rapporté par plus de trois narrateurs en toutes les strates ; la majorité retient les voies dénombrées au-delà de deux ; Ibn Ḥajar (الحجر) répond à Ibn Mandeh que la troupe visée est le trois et ce qui le surpasse ; le machhūr (المشهور) est le mustafīḍ (الْمُسْتَفِيضُ) chez une troupe de fuqahāʾ (فُقَهَاء), avec une distinction au commencement et au terme."
+   },
+   {
+    "cible": "le ḥadīth (حَدِيث) machhūr selon l’artisanat, c’est celui dont le definir a précédé",
+    "note": "Les sections : le machhūr (المشهور) selon l’artisanat, celui dont la définition a précédé, l’exemple étant le récit rapporté par une troupe de Compagnons, avec Anas et Quṭāda (قُطَادَة) en tête de voies ; et le célèbre sur les langues, célébrité non artisanale qui embrasse l’isnād (إِسْنَاد) unique, les voies multiples et l’absence totale de chaîne."
+   },
+   {
+    "cible": "d’entre lui est le ṣaḥīḥ, d’entre lui le ḥasan (الحسن), d’entre lui le ḍaʿīf (ضعيف), et d’entre lui le mawḍūʿ (المَوْضُوع) aussi",
+    "note": "Le jugement : le machhūr (المشهور) ne se décrit point ṣaḥīḥ (صحيح) d’entame, que sa célébrité fût artisanale ou non ; après la recherche, il y a d’entre lui la santé, le ḥasan (الحسن), le faible et même le mawḍūʿ (المَوْضُوع) ; la célébrité ne protège point de l’invention, et c’est l’utilité même de l’examen des voies."
+   },
+   {
+    "cible": "le machhūr est plus général que cela, en ce qu’il embrasse le mustafīḍ",
+    "note": "La distinction des fuqahāʾ (فُقَهَاء) : le mustafīḍ (الْمُسْتَفِيضُ) est pareillement diffusé en son commencement et son terme ; le machhūr (المشهور) est plus général, il embrasse le mustafīḍ (الْمُسْتَفِيضُ) et ce dont le nombre d’une strate différa d’une autre ; la nuance prépare la relation du célèbre au mutawātir (المتواتر), question de la recherche finale."
+   }
+  ],
+  "points": [
+   "Le machhūr (المشهور) : rapporté par plus de trois narrateurs en toutes les strates du sanad.",
+   "Deux sections : le machhūr (المشهور) selon l’artisanat et le célèbre sur les langues, sans conditions.",
+   "Le jugement : la célébrité ne vaut pas description ; après recherche, du ṣaḥīḥ (صحيح) au mawḍūʿ (المَوْضُوع)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "machhūr",
+    "fr": "le célèbre selon l’artisanat, rapporté par plus de trois en toute strate",
+    "ar": "المشهور"
+   },
+   {
+    "translit": "mustafīḍ",
+    "fr": "le diffusé pareillement au commencement et au terme chez les fuqahāʾ",
+    "ar": "الْمُسْتَفِيضُ"
+   },
+   {
+    "translit": "fuqahāʾ",
+    "fr": "les juristes, une troupe desquels tient l’équivalence avec le mustafīḍ",
+    "ar": "فُقَهَاء"
+   },
+   {
+    "translit": "Dhukuwān",
+    "fr": "le nomé dans l’exemple du machhūr selon l’artisanat",
+    "ar": "ذكوان"
+   },
+   {
+    "translit": "al-Zuhrī",
+    "fr": "l’exemple d’Ibn Mandeh pour le gharīb du ḥadīth",
+    "ar": "الزهري"
+   },
+   {
+    "translit": "Quṭāda",
+    "fr": "tête des voies multiples de l’exemple artisanal du machhūr",
+    "ar": "قُطَادَة"
+   },
+   {
+    "translit": "ʿAbbās",
+    "fr": "Ibn ʿAbbās, l’une des voies authentiques du récit célèbre",
+    "ar": "عَبَّاس"
+   },
+   {
+    "translit": "al-jihād",
+    "fr": "le livre du Ṣaḥīḥ où est rapporté l’exemple artisanal",
+    "ar": "الجهاد"
+   }
+  ],
+  "auteur": "IA-1, tour R896 (03/01/2027)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2q-121": {
+  "resume": "La leçon définit le muʿanʿan (مُعَنَّعًا) : narré par la formule untel d’untel, sans indication de la prise, de l’information ou de l’audition ; jugement en deux dires : la majorité en fait un muttaṣil (المتصل) sous conditions, préservation du tadlīs (التَّدْلِيس) et rencontre, réduite par Muslim à l’âge commun ; le second dire en fait un mursal jusqu’à preuve de connexion par une autre voie, école de Shuʿba (شعب).",
+  "notes": [
+   {
+    "cible": "le ḥadīth (حَدِيث) qui fut narré par la formule  : « untel d’untel », sans indication de la prise",
+    "note": "La définition : le récit narré par la formule untel d’untel, sans indication de la prise, de l’information ou de l’audition ; la formule fut spécifiée par l’étude parce qu’elle n’explicite point l’audition ; l’exemple de Mālik (مَالِك) en le Muwaṭṭaʾ (الْمُوَطَّأ), d’après Nāfiʿ (نافع), d’après Ibn ʿUmar (عمر), fixe le sens."
+   },
+   {
+    "cible": "la préservation du narrateur muʾanʿan d’avec le tadlīs  ; et le tadlīs est que le narrateur rapporte un ḥadīth (حَدِيث)",
+    "note": "Le premier dire : le muʿanʿan (مُعَنَّعًا) a le statut du muttaṣil (المتصل), école de la majorité, sous conditions : la préservation du tadlīs (التَّدْلِيس), rapporter du chaykh entendu en formule qui admet l’audition et sa non-occurrence ; la rencontre, exigée par al-Bukhārī (الْبُخَارِيّ) et Ibn al-Madīnī (المديني), réduite par Muslim à l’âge commun."
+   },
+   {
+    "cible": "quant à l’imām (إِمَام) Muslim, il ne conditionna point la rencontre, mais se contenta du constat que les deux furent en un seul âge",
+    "note": "Ibn al-Ṣalāḥ (الصلاح) répond à Muslim : les contemporains pratiquent souvent l’irsāl (إرسال) ; as-Samʿānī (السمعاني) conditionne la longue fréquentation, al-Dānī (الداني) la transmission connue, al-Qābisī (القابسي) la rencontre claire ; ces raffinements montrent le soin porté à la connexion, cœur de la validité de la chaîne."
+   },
+   {
+    "cible": "que le muʾanʿan est du type du mursal et du munaqaṭiʿ, fût son narrateur point mudallis",
+    "note": "Le second dire : le muʿanʿan (مُعَنَّعًا) est du type du mursal et du munaqaṭiʿ (منقطع) jusqu’à preuve de connexion par une autre voie, car « ʿan (عن) » ne signale rien des modes de la prise ; l’école de Shuʿba (شعب), la rétractation vers Sufyān (سُفْيَان) al-Thawrī (الثوري), et le rejet par consensus chez al-Nawawī (النووي) closent le débat."
+   }
+  ],
+  "points": [
+   "Le muʿanʿan (مُعَنَّعًا) : narré par untel d’untel, sans indication de la prise ni de l’audition.",
+   "La majorité en fait un muttaṣil (المتصل) sous conditions : préservation du tadlīs (التَّدْلِيس) et rencontre.",
+   "Muslim ne conditionne que l’âge commun ; d’autres exigent la fréquentation et la rencontre claire.",
+   "Le second dire en fait un mursal jusqu’à preuve de connexion par une autre voie."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "muʿanʿan",
+    "fr": "le récit narré par la formule untel d’untel, sans mode de prise",
+    "ar": "مُعَنَّعًا"
+   },
+   {
+    "translit": "ʿanʿana",
+    "fr": "le maṣdar forgé de leur dire untel d’untel",
+    "ar": "عَنْعَنَ"
+   },
+   {
+    "translit": "maṣdar",
+    "fr": "la forme nominale, ici forgée pour nommer la formule",
+    "ar": "مصدر"
+   },
+   {
+    "translit": "tadlīs",
+    "fr": "la dissimulation du chaykh non entendu dans la formule ambiguë",
+    "ar": "التَّدْلِيس"
+   },
+   {
+    "translit": "irsāl",
+    "fr": "l’envoi sans audition, pratiqué par les contemporains",
+    "ar": "إرسال"
+   },
+   {
+    "translit": "al-Tamhīd",
+    "fr": "l’ouvrage d’Ibn ʿAbd al-Barr cité sur les trois conditions",
+    "ar": "التَّمْهِيد"
+   },
+   {
+    "translit": "Shuʿba",
+    "fr": "l’imam de l’école stricte : untel d’untel ne suffit point",
+    "ar": "شعب"
+   },
+   {
+    "translit": "al-Thawrī",
+    "fr": "Sufyān al-Thawrī, tenant de la formule suffisante",
+    "ar": "الثوري"
+   }
+  ],
+  "auteur": "IA-1, tour R896 (03/01/2027)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2q-122": {
+  "resume": "La leçon définit le mubham : un narrateur qui ne fut point nommé, en l’isnād (إِسْنَاد) ou en le matn, mentionné par une caractéristique qui ne spécifie point son identité ; les formules sont nombreuses ; l’équivoque de l’isnād (إِسْنَاد) est la plus importante, du thiqa au mastūr (الْمَسْتُورُ) ; celle du matn détermine le protagoniste, l’abrogeant et l’abrogé, le mérite ; les monographies d’al-Khaṭīb (خطيب) et d’Ibn Bachkuwal l’attestent.",
+  "notes": [
+   {
+    "cible": "le ḥadīth (حَدِيث) en lequel aucun des narrateurs ne fut point nommé, soit en son isnād (إِسْنَاد), soit en son matn",
+    "note": "La définition : un narrateur qui ne fut point nommé d’un nom propre, laqab, kunya ou noms, mentionné par une caractéristique qui ne spécifie point son identité ; les formules sont nombreuses, il me transmit un homme, une femme, un vieillard, le fils d’untel ; toutes sont du type du mubham pour la non-spécification de la personne."
+   },
+   {
+    "cible": "il se peut que ce mubham soit exact (thiqa ثقة), ou faible, ou inconnu (mastūr الْمَسْتُورُ)",
+    "note": "L’équivoque en l’isnād (إِسْنَاد) est de plus grande importance : l’acceptation ou le rejet s’y édifient ; le narrateur équivoqué peut être thiqa, faible ou mastūr (الْمَسْتُورُ) ; par sa connaissance l’ignorance s’éloigne et le récit est traité selon ce qui convient ; l’exemple de Mālik (مَالِك) en le Muwaṭṭaʾ (الْمُوَطَّأ) montre l’homme rendu équivoqué parce que non agréé."
+   },
+   {
+    "cible": "la connaissance du mubham en le matn du ḥadīth (حَدِيث) détient plusieurs utilités",
+    "note": "En le matn, l’équivoque détermine le protagoniste du récit ou l’interrogateur, la connaissance de l’abrogeant et de l’abrogé, et l’établissement d’un mérite pour ce narrateur ; l’exemple de la femme du grand lavage, Asmāʾ (أسماء) chez les uns, Ummahāt (أمهات) bint Chakkal chez d’autres, illustre la divergence de filiation."
+   },
+   {
+    "cible": "al-Khaṭīb al-Baghdādī, que Dieu lui fasse miséricorde, composa son livre",
+    "note": "De cette importance naissent les monographies : al-Khaṭīb (خطيب) al-Baghdādī (الْبَغْدَادِيّ) composa pour l’exposé des équivoques, et Ibn Bachkuwal son livre des confusions ; l’exploitation interroge l’équivoque de l’isnād (إِسْنَاد) chez al-Bukhārī (الْبُخَارِيّ) et sa levée par l’examen des deux versions ; la connaissance des hommes est l’outil même de la vérification."
+   }
+  ],
+  "points": [
+   "Le mubham : un narrateur non nommé, en l’isnād (إِسْنَاد) ou en le matn, sans identité spécifiée.",
+   "En l’isnād (إِسْنَاد) : l’acceptation ou le rejet s’y édifient, du thiqa au mastūr (الْمَسْتُورُ).",
+   "En le matn : le protagoniste, l’abrogeant et l’abrogé, le mérite du narrateur se déterminent.",
+   "Les monographies d’al-Khaṭīb (خطيب) et d’Ibn Bachkuwal consacrent l’attention aux équivoques."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "thiqa",
+    "fr": "l’exact, l’un des états possibles du narrateur équivoqué",
+    "ar": "ثقة"
+   },
+   {
+    "translit": "mastūr",
+    "fr": "l’inconnu dont l’état n’a pas été vérifié",
+    "ar": "الْمَسْتُورُ"
+   },
+   {
+    "translit": "al-Khaṭīb",
+    "fr": "al-Khaṭīb al-Baghdādī, auteur du livre des noms équivoqués",
+    "ar": "خطيب"
+   },
+   {
+    "translit": "al-Baghdādī",
+    "fr": "de Bagdad, l’attribut du compilateur des mubhamāt",
+    "ar": "الْبَغْدَادِيّ"
+   },
+   {
+    "translit": "Churḥabīl",
+    "fr": "le faible visé derrière l’équivoque de l’exemple de Mālik",
+    "ar": "شرحبيل"
+   },
+   {
+    "translit": "Asmāʾ",
+    "fr": "l’une des filiations proposées pour la femme du grand lavage",
+    "ar": "أسماء"
+   },
+   {
+    "translit": "Ummahāt",
+    "fr": "Ummahāt bint Chakkal, l’autre filiation en le Ṣaḥīḥ de Muslim",
+    "ar": "أمهات"
+   },
+   {
+    "translit": "mawlā",
+    "fr": "l’affranchi, maillon de la chaîne citée en l’exploitation",
+    "ar": "مَوْلَى"
+   }
+  ],
+  "auteur": "IA-1, tour R896 (03/01/2027)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2q-123": {
+  "resume": "La leçon définit l’ʿālī (عالي) : hommes de l’isnād (إِسْنَاد) peu nombreux ; il se divise en un ʿuluww (علو) absolu et un ʿuluww relatif, par la mémoire (ḥifẓ حفظ) et la précision (ḍabṭ ضبط), par l’antériorité de l’audition ; son contraire le nāzil (النازل), hommes nombreux, dont chaque degré d’abaissement fait pendant aux degrés d’élévation, comme Ibn aṣ-Ṣalāḥ (الصلاح) l’énonça expressément.",
+  "notes": [
+   {
+    "cible": "Le ḥadīth (حَدِيث) ʿālī est donc celui dont le nombre des hommes de l’isnād (إِسْنَاد) fut peu nombreux",
+    "note": "La définition tire le sens du vers : hommes peu nombreux ; l’ʿuluww (علو) absolu aboutit au Prophète, paix et salut sur lui, par un nombre petit face à un autre isnād (إِسْنَاد) ; si la chaîne est exacte, elle atteint le degré suprême, sinon l’élévation ne reçoit point d’attention, surtout si elle contient un menteur ; la supériorité est liée à la santé, non au nombre seul."
+   },
+   {
+    "cible": "la proximité d’un imām (إِمَام) parmi les imāms (الإمام) du ḥadīth (حَدِيث) doué d’une qualité élevée",
+    "note": "Le ʿuluww (علو) relatif a de nombreuses formes : la proximité d’un imām (إِمَام) doué de mémoire (ḥifẓ حفظ) ou de précision (ḍabṭ ضبط) ; l’antériorité de l’audition du shaykh ; l’antériorité de l’audition d’un narrateur par rapport à un autre ; chaque forme fait pendant aux degrés d’abaissement que la leçon énumère ensuite."
+   },
+   {
+    "cible": "son contraire est le ḥadīth (حَدِيث) nāzil, c’est-à-dire le ḥadīth (حَدِيث) dont les hommes se firent nombreux",
+    "note": "La définition par le contraire : le nāzil (النازل) est celui dont les hommes se firent nombreux ; ses degrés font pendant aux degrés du ʿuluww (علو) : la multiplicité des intermédiaires jusqu’à un imām (إِمَام), la voie hors des Six Livres, la tardiveté de l’audition, la tardiveté de la mort ; Ibn aṣ-Ṣalāḥ (الصلاح) l’énonça expressément."
+   },
+   {
+    "cible": "la prière en commun surpasse la prière de l’individu de vingt-sept degrés (bisabʿ wa-ʿichrīn daraja)",
+    "note": "L’exploitation oppose deux chaînes du même récit : celle de Mālik (مَالِك) de Nāfiʿ (نافع) et d’Ibn ʿUmar (عمر), courte et élevée ; celle d’al-Bayhaqī (الْبَيْهَقِيّ), longue, de al-Chāfiʿī (الشافعي) à Mālik (مَالِك), de Abī (أَبِي) al-Zinād (الزناد) et de al-Aʿraj (الأعرج) à Abū (أَبُو) Hurayra ; la comparaison détermine le type d’élévation et d’abaissement et leur utilité dans la pondération."
+   }
+  ],
+  "points": [
+   "L’ʿālī (عالي) : hommes peu nombreux en l’isnād (إِسْنَاد) ; le nāzil (النازل) : hommes nombreux.",
+   "Le ʿuluww (علو) est absolu ou relatif : mémoire (ḥifẓ حفظ), précision (ḍabṭ ضبط), antériorité d’audition.",
+   "Chaque degré d’abaissement fait pendant à un degré d’élévation, d’après Ibn aṣ-Ṣalāḥ (الصلاح)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "ʿālī",
+    "fr": "le récit élevé, dont les hommes de la chaîne sont peu nombreux",
+    "ar": "عالي"
+   },
+   {
+    "translit": "nāzil",
+    "fr": "le récit abaissé, dont les hommes se firent nombreux",
+    "ar": "النازل"
+   },
+   {
+    "translit": "ʿuluww",
+    "fr": "l’élévation, absolue ou relative, de la chaîne",
+    "ar": "علو"
+   },
+   {
+    "translit": "ḥifẓ",
+    "fr": "la mémoire, qualité élevante chez un imam",
+    "ar": "حفظ"
+   },
+   {
+    "translit": "ḍabṭ",
+    "fr": "la précision, seconde qualité élevante de la chaîne",
+    "ar": "ضبط"
+   },
+   {
+    "translit": "al-Bayhaqī",
+    "fr": "l’auteur de la longue chaîne de l’exploitation",
+    "ar": "الْبَيْهَقِيّ"
+   },
+   {
+    "translit": "al-Chāfiʿī",
+    "fr": "l’imam maillon de la longue chaîne vers Mālik",
+    "ar": "الشافعي"
+   },
+   {
+    "translit": "al-Aʿraj",
+    "fr": "le maillon qui rapporte d’Abū Hurayra dans la chaîne longue",
+    "ar": "الأعرج"
+   }
+  ],
+  "auteur": "IA-1, tour R896 (03/01/2027)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2q-124": {
+  "resume": "La leçon définit le mawqūf (موقوف) : attribué au Compagnon de parole ou d’acte, sans statut d’élévation, connecté ou interrompu ; certains le nomment athar et le marfūʿ (مَرْفُوع) khabar, mais an-Nawawī (النووي) emploie l’athar pour les deux ; condition de fond : relever de l’ijtihād (اجتهاد) ; la connexion n’est pas une condition, contre al-Ḥākim (الحاكم) ; les recueils en sont abondants, des Muṣannaf (المصنف) aux tafsīr (تَفْسِير).",
+  "notes": [
+   {
+    "cible": "Le mawqūf est donc le ḥadīth (حَدِيث) qui fut attribué au Compagnon, de son dire ou de son acte",
+    "note": "La définition : attribué au Compagnon de parole ou d’acte, sans statut d’élévation, que sa chaîne fût connectée ou interrompue ; certains nomment le mawqūf (موقوف) athar et le marfūʿ (مَرْفُوع) khabar, mais an-Nawawī (النووي) en son Taqrīb (تقريب) emploie l’athar pour les deux ensemble ; l’extension aux Successeurs exige la restriction du nom."
+   },
+   {
+    "cible": "On exige du ḥadīth (حَدِيث) mawqūf qu’il relève de l’ijtihād (اجتهاد)",
+    "note": "La condition de fond : relever de l’ijtihād (اجتهاد) ; ce qui n’en relève pas reçoit le statut d’élévation, comme le marfūʿ (مَرْفُوع) ; al-Ḥākim (الحاكم) exige en outre la connexion de la chaîne, mais la masse des muḥaddithūn (المحدثون) la contredit : la connexion n’est point condition du mawqūf (موقوف), connecté ou non."
+   },
+   {
+    "cible": "le Muṣannaf d’Ibn Abī (أَبِي) Shayba  ; le Muṣannaf de ʿAbd ar-Razzāq",
+    "note": "Les recueils du mawqūf (موقوف) sont abondants : les Muṣannaf (المصنف) d’Ibn Abī (أَبِي) Shayba et de ʿAbd (عبد) ar-Razzāq (الرَّزَّاقُ), les tafsīr (تَفْسِير) d’Ibn Jarīr (جرير), d’Ibn Abī (أَبِي) Ḥātim (حاتم) et d’Ibn al-Mundhir ; Ibn Badr al-Mawsili y consacra un livre, l’arrêt sur le suspendu ; l’abondance rend la leçon opératoire pour l’étudiant."
+   },
+   {
+    "cible": "considère (wa-ʿadu) ce que le Compagnon expliqua (mā fas-sarahu aṣ-ṣaḥābī) comme une élévation (rafʾan), il est porté (fa-huwa maḥmūlun) sur les causes",
+    "note": "L’exploitation d’al-ʿIrāqī (العِرَاقِيّ) tranche le cas limite : l’exposé du Compagnon (tafsīruhu تفسيره) reçu comme une élévation est porté sur les causes de la transmission ; le dire du Compagnon il l’éleva, ou il transmet jusqu’au Prophète, élève au jugement ; l’élève apprend à peser l’indice, non la lettre seule."
+   }
+  ],
+  "points": [
+   "Le mawqūf (موقوف) : attribué au Compagnon de parole ou d’acte, sans statut d’élévation.",
+   "Il doit relever de l’ijtihād (اجتهاد) ; ce qui n’en relève pas reçoit le statut d’élévation.",
+   "La connexion n’est point condition, contre al-Ḥākim (الحاكم) ; les recueils en sont abondants."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "mawqūf",
+    "fr": "le suspendu, attribué au Compagnon sans statut d’élévation",
+    "ar": "موقوف"
+   },
+   {
+    "translit": "marfūʿ",
+    "fr": "l’élevé, ce que certains opposent au suspendu sous le nom de khabar",
+    "ar": "مَرْفُوع"
+   },
+   {
+    "translit": "ijtihād",
+    "fr": "l’effort d’interprétation, domaine requis du suspendu",
+    "ar": "اجتهاد"
+   },
+   {
+    "translit": "an-Nawawī",
+    "fr": "l’auteur du Taqrīb qui emploie l’athar pour les deux",
+    "ar": "النووي"
+   },
+   {
+    "translit": "at-Taqrīb",
+    "fr": "le manuel de terminologie où s’établit l’usage de l’athar",
+    "ar": "تقريب"
+   },
+   {
+    "translit": "al-Ḥākim",
+    "fr": "l’imam qui exige la connexion du suspendu, contre la masse",
+    "ar": "الحاكم"
+   },
+   {
+    "translit": "Muṣannaf",
+    "fr": "le recueil classé où abondent les récits suspendus",
+    "ar": "المصنف"
+   },
+   {
+    "translit": "Shayba",
+    "fr": "Ibn Abī Shayba, auteur de l’un des grands recueils",
+    "ar": "شيبة"
+   }
+  ],
+  "auteur": "IA-1, tour R896 (03/01/2027)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2q-125": {
+  "resume": "La leçon définit le mursal : le Compagnon en tomba, le Suivant l’élève au Prophète explicitement ou par allusion (kināya الكناية) ; définition célèbre chez les muḥaddithūn (المحدثون), restreinte par Ibn Ḥajar (الحجر), élargie chez les fuqahāʾ (فُقَهَاء) au transmetteur tombé quel qu’il soit ; statut : Abū (أَبُو) Ḥanīfa (حنيفة), Mālik (مَالِك) et Aḥmad (أَحْمَد) argumentent par lui ; la plupart des gens du ḥadīth (حَدِيث) en font un faible non argumenté.",
+  "notes": [
+   {
+    "cible": "Le ḥadīth (حَدِيث) mursal est le ḥadīth (حَدِيث) dont le Compagnon tomba",
+    "note": "La définition célèbre : le Compagnon en tomba, le Suivant l’élève au Prophète, paix et salut sur lui, explicitement ou par allusion (kināya الكناية) ; le Tābiʿī (تابعي) peut être petit ou grand, comme Ibn al-Musayyib ; al-Ḥākim (الحاكم) tranche par elle, et le nāẓim (النَّاظِم) l’adopte ; Ibn Ḥajar (الحجر) y ajoute la non-audition du Prophète."
+   },
+   {
+    "cible": "et fut exclu par le tābiʿī le mursal du Compagnon, car il est connecté en isnād (إِسْنَاد), leur narration étant pour la plupart",
+    "note": "La restriction d’Ibn Ḥajar (الحجر) : le mursal est ce qu’il n’a pas entendu du Prophète ; l’envoyé converti après la mort, bien que tābiʿī (تابعي), est statué connecté ; et le mursal du Compagnon est exclu : les grands Successeurs narrent pour la plupart des Compagnons, et l’anonymat du Compagnon ne nuit point, car tous sont des ʿudūl (عدول)."
+   },
+   {
+    "cible": "Le ḥadīth (حَدِيث) mursal est ce dont tomba de son isnād (إِسْنَاد) un transmetteur, ou plusieurs",
+    "note": "La définition large : tout transmetteur tombé, au début, à la fin ou entre les deux, embrasse l’interrompu, le gauchi et le suspendu ; rapportée par Ibn aṣ-Ṣalāḥ (الصلاح) et an-Nawawī (النووي) d’après les fuqahāʾ (فُقَهَاء) et les uṣūlīyūn (الأصوليون), et par elle jugea ferme al-Khaṭīb (خطيب) ; la leçon apprend à départager les définitions."
+   },
+   {
+    "cible": "allèrent Abū (أَبُو) Ḥanīfa, Mālik (مَالِك) et Aḥmad (أَحْمَد), en le célèbre d’après eux, et leurs suiveurs parmi les fuqahāʾ",
+    "note": "Le statut diverge : Abū (أَبُو) Ḥanīfa (حنيفة), Mālik (مَالِك) et Aḥmad (أَحْمَد) argumentent par le mursal, l’éloge prophétique de l’ère des Successeurs en fait foi ; la plupart des gens du ḥadīth (حَدِيث) en font un faible non argumenté, pour la méconnaissance de celui qui tomba, jusqu’à des inductions sans fin ; as-Suyūṭī (السيوطي) tranche le défaut du vers."
+   }
+  ],
+  "points": [
+   "Le mursal : le Compagnon en tomba, le Tābiʿī (تابعي) l’élève au Prophète explicitement ou par allusion (kināya الكناية).",
+   "Les définitions se départagent : restreinte par Ibn Ḥajar (الحجر), large chez les fuqahāʾ (فُقَهَاء) et les uṣūlīyūn (الأصوليون).",
+   "Le statut : argumentation chez Abū (أَبُو) Ḥanīfa (حنيفة), Mālik (مَالِك) et Aḥmad (أَحْمَد) ; faible pour la plupart des traditionnistes.",
+   "Sa réception est dite quand sa consolidation par une voie autre s’accomplit."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "kināya",
+    "fr": "l’allusion, voie indirecte d’élévation au Prophète",
+    "ar": "الكناية"
+   },
+   {
+    "translit": "tābiʿī",
+    "fr": "le Suivant qui élève le récit sans le Compagnon",
+    "ar": "تابعي"
+   },
+   {
+    "translit": "al-Musayyib",
+    "fr": "le grand Suivant, exemple du mursal des grands",
+    "ar": "المسيب"
+   },
+   {
+    "translit": "ʿudūl",
+    "fr": "les justes, tous les Compagnons sans exception",
+    "ar": "عدول"
+   },
+   {
+    "translit": "uṣūlīyūn",
+    "fr": "les tenants des principes, avec les juristes porteurs de la définition large",
+    "ar": "الأصوليون"
+   },
+   {
+    "translit": "Ḥanīfa",
+    "fr": "Abū Ḥanīfa, premier des arguants par le mursal",
+    "ar": "حنيفة"
+   },
+   {
+    "translit": "Aḥmad",
+    "fr": "Ibn Ḥanbal, troisième des imams arguants selon le célèbre",
+    "ar": "أَحْمَد"
+   },
+   {
+    "translit": "as-Suyūṭī",
+    "fr": "l’auteur qui tranche le défaut du vers par l’ignorance du tombé",
+    "ar": "السيوطي"
+   }
+  ],
+  "auteur": "IA-1, tour R896 (03/01/2027)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2q-126": {
+  "resume": "La leçon définit le gharīb (غَرِيب) : rapporté par un seul transmetteur ; parent du mufrad, les usages différencient l’absolu (muṭlaq مطلق) et le relatif (nisbī النِّسْبِيُّ) ; divisions selon la santé : gharīb (غَرِيب) ṣaḥīḥ (صحيح) nombreux, non ṣaḥīḥ (صحيح) dominant et réprouvé par Mālik (مَالِك) et Ibn Ḥanbal (حنبل) ; cinq divisions selon l’isnād (إِسْنَاد) et le matn ; la gharaba et la santé se réunissent, l’exemple d’Umm Zarʿ (الزرع).",
+  "notes": [
+   {
+    "cible": "Le ḥadīth (حَدِيث) gharīb est donc le ḥadīth (حَدِيث) que n’a rapporté qu’un seul transmetteur",
+    "note": "La définition : rapporté par un seul transmetteur, seul dans sa narration d’après qui que ce soit ; il est de très proche parenté avec le mufrad, tous deux d’un seul type ; les gens de l’usage (al-iṣṭilāḥ اصطلاح) différencient par la fréquence de l’emploi : l’absolu (muṭlaq مطلق) et le relatif (nisbī النِّسْبِيُّ) ; le nāẓim (النَّاظِم) choisit la distinction."
+   },
+   {
+    "cible": "le pire du savoir est le gharīb  ; et le meilleur du savoir est le manifeste",
+    "note": "La première division regarde la santé : le gharīb (غَرِيب) ṣaḥīḥ (صحيح) est nombreux, comme les mufrads du Ṣaḥīḥ ; le non ṣaḥīḥ (صحيح) est dominant, et un groupe d’imams réprouva sa poursuite : Mālik (مَالِك), ʿAbd (عبد) ar-Razzāq (الرَّزَّاقُ) et Ibn Ḥanbal (حنبل), la plupart des insolites venant des faibles (ḍ-ḍuʿafāʾ الضعفاء)."
+   },
+   {
+    "cible": "le ḥadīth (حَدِيث) gharīb en isnād (إِسْنَاد) seulement  : comme celui qui serait connu par la narration d’un groupe de Compagnons",
+    "note": "Les cinq divisions selon l’isnād (إِسْنَاد) et le matn : en tous deux, en le matn sans exemple, en l’isnād (إِسْنَاد) seulement, d’une partie de la chaîne, ou d’une partie du matn ; ath-Tirmidhī (الترمذي) dit de ce type : gharīb (غَرِيب) de ce visage ; l’exposé des défauts (ʿilal علل) explique sa méthode."
+   },
+   {
+    "cible": "c’est là une gharāba propre à un endroit de l’isnād (إِسْنَاد), et le ḥadīth (حَدِيث) est ṣaḥīḥ",
+    "note": "La gharaba et la santé se réunissent : le récit d’Umm Zarʿ (الزرع) est ṣaḥīḥ (صحيح) malgré la solitude d’une partie de la chaîne ; ʿĪsā (عِيسَى) b. Yūnus (يُونُسَ) porte le gardé (maḥfūẓ المحفوظ) ; Ibn Rajab défend ath-Tirmidhī (الترمذي) : la mention des défauts (ʿilal علل) d’abord, le juste ensuite."
+   }
+  ],
+  "points": [
+   "Le gharīb (غَرِيب) : rapporté par un seul transmetteur, parent du mufrad absolu et relatif.",
+   "Selon la santé : le gharīb (غَرِيب) ṣaḥīḥ (صحيح) existe, le non ṣaḥīḥ (صحيح) domine et se réprouve.",
+   "Cinq divisions selon l’isnād (إِسْنَاد) et le matn ; gharaba et santé peuvent se réunir."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "gharīb",
+    "fr": "l’insolite, rapporté par un seul transmetteur",
+    "ar": "غَرِيب"
+   },
+   {
+    "translit": "gharāʾib",
+    "fr": "les récits insolites, à ne point écrire selon Ibn Ḥanbal",
+    "ar": "غرائب"
+   },
+   {
+    "translit": "muṭlaq",
+    "fr": "l’absolu, l’usage le plus fréquent du mufrad",
+    "ar": "مطلق"
+   },
+   {
+    "translit": "nisbī",
+    "fr": "le relatif, l’usage le plus fréquent du gharīb",
+    "ar": "النِّسْبِيُّ"
+   },
+   {
+    "translit": "al-iṣṭilāḥ",
+    "fr": "l’usage des spécialistes, qui différencie les deux termes",
+    "ar": "اصطلاح"
+   },
+   {
+    "translit": "ḍ-ḍuʿafāʾ",
+    "fr": "les faibles, source de la plupart des insolites",
+    "ar": "الضعفاء"
+   },
+   {
+    "translit": "Zarʿ",
+    "fr": "Umm Zarʿ, récit insolite pourtant parfaitement sain",
+    "ar": "الزرع"
+   },
+   {
+    "translit": "maḥfūẓ",
+    "fr": "le gardé, la voie connue par la troupe qui oppose la solitude",
+    "ar": "المحفوظ"
+   }
+  ],
+  "auteur": "IA-1, tour R896 (03/01/2027)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2q-127": {
+  "resume": "La leçon définit le munqaṭiʿ (منقطع) : sens générique de toute rupture de chaîne, sens machhūr (المشهور) d’un homme tombé du milieu sans succession ; le muʿḍal (المعضل) : deux transmetteurs ou plus tombés du milieu, à la condition de la succession (tawālī توالي) ; la relation est celle du générique au particulier ; l’exemple des trois pierres fixe le premier, celui d’al-Ḥākim (الحاكم) le second.",
+  "notes": [
+   {
+    "cible": "qu’il est le ḥadīth (حَدِيث) dont l’isnād (إِسْنَاد) ne s’est point connecté d’aucune manière",
+    "note": "Le premier sens est générique : toute rupture de chaîne, l’interrompu, le suspendu, le dissimulé, le mursal ; al-Khaṭīb (خطيب), Ibn ʿAbd (عبد) al-Barr et al-Bayqūnī (البَيْقُونِيّ) marchèrent dessus, contre le machhūr (المشهور) ; il est le plus proche de la langue, où la rupture est le contraire de la connexion."
+   },
+   {
+    "cible": "qu’il est le ḥadīth (حَدِيث) d’où sont tombés, du milieu de son isnād (إِسْنَاد), un homme ou plusieurs, sans succession",
+    "note": "Le sens correct et machhūr (المشهور) : un homme ou plusieurs tombés du milieu, sans succession ; al-ʿIrāqī (العِرَاقِيّ) rapporte le désaccord, et Ibn aṣ-Ṣalāḥ (الصلاح) nomme muʿḍal (المعضل) ce qui chute avant le tābiʿī (تابعي) ; l’exemple d’ath-Tirmidhī (الترمذي) sur les trois pierres : Abū (أَبُو) ʿUbayda (عبيد) n’a rien entendu de son père, et son nom même est inconnu."
+   },
+   {
+    "cible": "Le ḥadīth (حَدِيث) muʿḍal est donc le ḥadīth (حَدِيث) d’où sont tombés, du milieu de son isnād (إِسْنَاد), deux transmetteurs ou plus",
+    "note": "La définition : deux transmetteurs ou plus tombés du milieu, à la condition de la succession (tawālī توالي) ; du milieu garde le muʿallaq (المعلق) au début et le mursal à la fin ; il est nommé d’un fatḥ (الفتح) sur le ḍād (ضَاد), parce que le rapporteur le laissa pénible, et celui qui le rapporte d’après lui n’en tire point de profit."
+   },
+   {
+    "cible": "ainsi tout muʿḍal est munqaṭiʿ, et non l’inverse",
+    "note": "La relation au premier sens : générique et particulier, tout muʿḍal (المعضل) est munqaṭiʿ (منقطع) sans restriction (bi-iṭlāq بالطلاق) ; au second sens : un transmetteur ou plusieurs sans succession contre deux avec succession ; le second type du muʿḍal, le rapport du Suivant du Suivant sur un récit suspendu qui est ṣaḥīḥ (صحيح) par une autre voie, en un exemple d’al-Ḥākim (الحاكم)."
+   }
+  ],
+  "points": [
+   "Le munqaṭiʿ (منقطع) : sens générique de toute rupture, sens machhūr (المشهور) d’un homme tombé sans succession.",
+   "Le muʿḍal (المعضل) : deux transmetteurs ou plus tombés du milieu, avec succession (tawālī توالي).",
+   "Tout muʿḍal (المعضل) est munqaṭiʿ (منقطع) et non l’inverse ; le second type passe par le rapport du Suivant du Suivant."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "munqaṭiʿ",
+    "fr": "l’interrompu, dont la chaîne a perdu un maillon sans succession",
+    "ar": "منقطع"
+   },
+   {
+    "translit": "muʿḍal",
+    "fr": "le gauchi, dont deux maillons ou plus ont chuté avec succession",
+    "ar": "المعضل"
+   },
+   {
+    "translit": "tawālī",
+    "fr": "la succession, condition propre du muʿḍal",
+    "ar": "توالي"
+   },
+   {
+    "translit": "al-ʿuḍla",
+    "fr": "la chose grave, racine de langue du terme muʿḍal",
+    "ar": "عَضَلٍ"
+   },
+   {
+    "translit": "dāhiya",
+    "fr": "l’affaire grave, glose linguistique du gauchissement",
+    "ar": "دَاهِيَةٌ"
+   },
+   {
+    "translit": "maḥdhūf",
+    "fr": "l’élidé, le maillon omis de la chaîne",
+    "ar": "المحذوف"
+   },
+   {
+    "translit": "muṣal",
+    "fr": "le ramené, état du récit suspendu devenu élevé par une autre voie",
+    "ar": "مصل"
+   },
+   {
+    "translit": "al-wāqif",
+    "fr": "celui qui s’arrête au Compagnon dans le second type du muʿḍal",
+    "ar": "وَأَقِفُ"
+   }
+  ],
+  "auteur": "IA-1, tour R896 (03/01/2027)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2q-128": {
+  "resume": "La leçon définit le mudallas : le transmetteur dissimule et laisse croire l’audition ; le tadlīs (التَّدْلِيس) est de l’isnād (إِسْنَاد), coupure, jonction ou égalisation, et des shaykhs (ach-chuyūkh شيوخ) décrits sans être connus ; causes : faiblesse du shaykh, petitesse d’âge, insinuation d’abondance ; statut : la formule explicite est acceptée, l’équivoque prend le statut du mursal ; le tadlīs (التَّدْلِيس) des textes est rejeté par consensus.",
+  "notes": [
+   {
+    "cible": "que le transmetteur rapporte de celui dont il a entendu, ce qu’il n’a point entendu de lui, en laissant croire qu’il l’a entendu de lui",
+    "note": "La définition la plus célèbre : rapporter de celui dont il a entendu ce qu’il n’a point entendu de lui ; en sort le mursal caché, le rapport de celui côtoyé sans audition ; la formule doit être ambiguë quant à l’audition, de la part d’un tel, pour ne point tomber au mensonge manifeste ; al-Bayqūnī (البَيْقُونِيّ) l’exprime par la suppression du shaykh."
+   },
+   {
+    "cible": "Le tadlīs de la coupure (tadlīs al-qaṭʿ) : c’est que le transmetteur omette la particule de transmission, s’en tenant au seul nom du shaykh",
+    "note": "Les espèces : la coupure (al-qaṭʿ قطع), omettre la particule et s’en tenir au nom ; la jonction (al-ʿaṭf عطف), déclarer la transmission d’un shaykh entendu et y joindre un autre non entendu ; l’égalisation (at-taswiya), omettre le faible placé entre deux fiables, la plus nuisible des espèces, au péril grave (gharar) ; Ibn Ḥajar (الحجر) la range sous le tadlīs (التَّدْلِيس) de la chaîne."
+   },
+   {
+    "cible": "C’est que [le transmetteur] ne supprime point son shaykh, mais qu’il le décrive par une qualification, un surnom, une généalogie ou une kunya",
+    "note": "Le tadlīs (التَّدْلِيس) des shaykhs (ach-chuyūkh شيوخ) : décrire par une qualification, un surnom, une généalogie ou une kunyā (كُنْيَة) par lesquels il n’est point connu ; plus léger que celui de la chaîne, il partage l’insinuation trompeuse ; al-Khaṭīb (خطيب) rapporte d’al-Ḥasan (الحسن) al-Khallāl (خلال) sous des noms divers ; le péril est la perte de la voie tout entière."
+   },
+   {
+    "cible": "Si le mudallis fiable déclare expressément la connexion, tel",
+    "note": "Le statut : distinction (tafṣīl التفصيل) ; la formule explicite est acceptée, l’équivoque prend le statut du mursal ; école de la plupart des traditionnistes, des fuqahāʾ (فُقَهَاء) et des uṣūliyyūn (الأصوليون), avis d’ach-Chāfiʿī (الشافعي), de Yaḥyā (يَحْيَى) ibn Maʿīn (المعين) et d’Ibn al-Madīnī (المديني) ; le tadlīs (التَّدْلِيس) des textes, mensonge sur l’Envoyé, est rejeté par consensus."
+   }
+  ],
+  "points": [
+   "Le mudallas dissimule et laisse croire l’audition ; le tadlīs (التَّدْلِيس) est de la chaîne ou des shaykhs.",
+   "Trois espèces de chaîne : la coupure, la jonction, l’égalisation, la plus nuisible au péril grave (gharar).",
+   "Statut : formule explicite acceptée, équivoque au statut du mursal ; le tadlīs (التَّدْلِيس) des textes est rejeté par consensus."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "tadlīs",
+    "fr": "la dissimulation, racine du récit dissimulé",
+    "ar": "التَّدْلِيس"
+   },
+   {
+    "translit": "samiʿtu",
+    "fr": "j’ai entendu, la formule explicite qui accepte la transmission",
+    "ar": "سَمِعْتُ"
+   },
+   {
+    "translit": "akhbaranā",
+    "fr": "il nous a informés, seconde formule explicite de connexion",
+    "ar": "أَخْبَرَنَا"
+   },
+   {
+    "translit": "tafṣīl",
+    "fr": "la distinction des formules, fondement du statut du dissimulé",
+    "ar": "التفصيل"
+   },
+   {
+    "translit": "l-kunyā",
+    "fr": "la teknonyme, l’un des procès de description des shaykhs",
+    "ar": "كُنْيَة"
+   },
+   {
+    "translit": "uṣūliyyūn",
+    "fr": "les tenants des principes, école de l’acceptation conditionnelle",
+    "ar": "الأصوليون"
+   },
+   {
+    "translit": "tarjīḥ",
+    "fr": "la préférence demandée par l’exploitation sur le statut",
+    "ar": "الترجيح"
+   },
+   {
+    "translit": "Yaḥyā",
+    "fr": "Yaḥyā ibn Maʿīn, tenant de la distinction des formules",
+    "ar": "يَحْيَى"
+   }
+  ],
+  "auteur": "IA-1, tour R896 (03/01/2027)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2q-129": {
+  "resume": "La leçon définit le chādhdh (الشاذ) : un fiable en contradiction avec la masse des fiables (ath-thiqāt ثقات), à la condition de l’unité de séance (ittiḥād اتحاد) ; les définitions d’al-Ḥākim (الحاكم) et d’al-Khalli sont trop amples selon Ibn aṣ-Ṣalāḥ (الصلاح) ; l’exemple des intentions, fard sans divergence ; l’anomalie (ach-chudhūdh شذوذ) frappe l’isnād (إِسْنَاد) ou le matn, l’exemple d’ʿAbd (عبد) al-Wāḥid (الْوَاحِد) sur les deux inclinaisons la fixe.",
+  "notes": [
+   {
+    "cible": "Le ḥadīth (حَدِيث) chādhdh est donc le ḥadīth (حَدِيث) qu’a rapporté un transmetteur fiable (thiqa (ثقة)) en contradiction avec la masse des transmetteurs fiables",
+    "note": "La définition retenue : un fiable en contradiction avec la masse des fiables (ath-thiqāt ثقات), ou avec celui qui a plus de droit que lui, à la condition de l’unité de la séance de transmission (ittiḥād اتحاد) ; au sens répond le maḥfūẓ (المحفوظ), celui qui l’emporte ; la contradiction touche la chaîne ou le matn, par accroissement (ziyāda زيادة), retranchement (nuqṣān نقصان), avancée (taqdīm تقديم) ou report (taʾkhīr تأخير)."
+   },
+   {
+    "cible": "quant au chādhdh, c’est un ḥadīth (حَدِيث) auquel s’est isolé un transmetteur fiable parmi les fiables",
+    "note": "Les autres définitions : al-Ḥākim (الحاكم) exige l’isolement du fiable sans fondement suivi (aṣl الأصل) ni relève ; al-Khalli se contente de l’isolement, fiable ou non ; trop amples l’une et l’autre selon Ibn aṣ-Ṣalāḥ (الصلاح), embarrassé par l’isolement du juste conservateur retentif, l’exemple des intentions chez ʿUmar (عمر), fard sans divergence."
+   },
+   {
+    "cible": "az-Zuhrī a, pour environ quatre-vingt-dix ḥadīths, qu’il rapporte du Prophète ﷺ de façon exclusive (killa)",
+    "note": "Muslim l’énonce expressément : az-Zuhrī (الزهري) rapporte en exclusivité environ quatre-vingt-dix récits, sans partage d’asānīd (الأسانيد) excellents ; l’isolement du conservateur ne fait donc point l’anomalie (ach-chudhūdh شذوذ) ; l’élève distingue l’infirād (انفراد) supporté de celui qui ne le saurait être, selon Ibn Ḍaqīq (دقيق) al-ʿĪd (العيد)."
+   },
+   {
+    "cible": "ʿAbd al-Wāḥid b. Ziyād s’est donc isolé d’al-Aʿmach et a fait du ḥadīth (حَدِيث) une parole du Prophète ﷺ",
+    "note": "L’exemple de l’anomalie en le matn : ʿAbd (عبد) al-Wāḥid (الْوَاحِد) a fait du récit une parole prophétique ; le gardé (maḥfūẓ المحفوظ) en est l’acte du Prophète, rapporté par al-Bayhaqī (الْبَيْهَقِيّ) et préféré pour sa concordance avec les transmissions de ʿĀʾicha (عائشة) et d’Ibn ʿAbbās (عَبَّاس) ; la leçon enseigne la pondération entre les voies."
+   }
+  ],
+  "points": [
+   "Le chādhdh (الشاذ) : un fiable en contradiction avec la masse des fiables, à l’unité de séance.",
+   "Les définitions d’al-Ḥākim (الحاكم) et d’al-Khalli sont trop amples pour Ibn aṣ-Ṣalāḥ (الصلاح).",
+   "L’anomalie frappe l’isnād (إِسْنَاد) ou le matn ; l’exemple d’ʿAbd (عبد) al-Wāḥid (الْوَاحِد) la fixe en mémoire."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "chādhdh",
+    "fr": "l’anomal, le fiable contredit par la masse des fiables",
+    "ar": "الشاذ"
+   },
+   {
+    "translit": "ath-thiqāt",
+    "fr": "les fiables, masse contre laquelle se mesure l’anomalie",
+    "ar": "ثقات"
+   },
+   {
+    "translit": "ittiḥād",
+    "fr": "l’unité de séance de transmission, condition de la définition",
+    "ar": "اتحاد"
+   },
+   {
+    "translit": "maḥfūẓ",
+    "fr": "le gardé, celui qui l’emporte sur l’anomal",
+    "ar": "المحفوظ"
+   },
+   {
+    "translit": "ach-chudhūdh",
+    "fr": "l’anomalie elle-même, cause de rejet du récit",
+    "ar": "شذوذ"
+   },
+   {
+    "translit": "infirād",
+    "fr": "l’isolement du transmetteur, pas toujours anomal",
+    "ar": "انفراد"
+   },
+   {
+    "translit": "aḥfaẓ",
+    "fr": "plus retentif, l’un des titres de la contradiction",
+    "ar": "أحفظ"
+   },
+   {
+    "translit": "al-muʿtamad",
+    "fr": "le retenu, la définition que l’école choisit",
+    "ar": "المعتمد"
+   }
+  ],
+  "auteur": "IA-1, tour R896 (03/01/2027)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2q-130": {
+  "resume": "La leçon définit le maqlūb (مقلوب) : remplacement (ibdāl الإبدال) d’une expression ou d’un transmetteur par un autre, dans l’isnād (إِسْنَاد) ou le matn, par avancée (taqdīm تقديم) ou report (taʾkhīr تأخير) ; deux divisions : l’inversion de la chaîne et celle du texte, rare ; causes : l’épreuve des transmetteurs, le goût de l’étrangeté, l’oubli ; le qalb volontaire n’est permis que pour l’épreuve et l’enseignement, sinon repoussé (al-mardūd المردود).",
+  "notes": [
+   {
+    "cible": "le ḥadīth (حَدِيث) où s’est produit le remplacement (ibdāl) d’une de ses expressions ou du nom d’un de ses transmetteurs par un autre",
+    "note": "La définition : remplacement (ibdāl الإبدال) d’une expression ou du nom d’un transmetteur par un autre, dans la chaîne ou le matn, par avancée (taqdīm تقديم) ou report (taʾkhīr تأخير) ; la restriction garde le muṣḥaf (مُصْحَف) et l’altéré, où la forme change sans avancée ni report ; l’exemple d’al-Walīd (الوليد) b. Muslim changé en Muslim b. al-Walīd (الوليد) fixe le sens."
+   },
+   {
+    "cible": "l’inversion d’un isnād (إِسْنَاد) dans son intégralité pour un ḥadīth (حَدِيث) déterminé, et son placement sur un autre matn",
+    "note": "Les formes de l’isnād (إِسْنَاد) : l’inversion du nom par avancée ou report ; le remplacement du transmetteur fameux par un autre de sa classe, tel le récit fameux de Sālim (سَالِم) fait de Nāfiʿ (نافع) ; l’inversion intégrale pour éprouver la rétention et la maîtrise, et l’acceptation du souffle (at-talqīn التلقين), l’histoire d’al-Bukhārī (الْبُخَارِيّ) à Bagdād (بغداد)."
+   },
+   {
+    "cible": "et un homme qui fait une aumône et la cache, au point que sa main droite ne sache point ce que dépense sa gauche",
+    "note": "Le maqlūb (مقلوب) du matn est rare : donner à un récit ce qui s’est fameux pour l’autre ; l’exemple des Sept que Dieu couvre chez Muslim, l’ordre des mains inversé sur un transmetteur, la correction conservée dans les deux Ṣaḥīḥ (صحيح) ; l’élève apprend à vérifier les formules reçues contre les voies gardées."
+   },
+   {
+    "cible": "si donc le remplacement survient volontairement, non pour une utilité, mais pour l’étrangeté par exemple, il est des divisions du repoussé",
+    "note": "Le jugement : le qalb volontaire n’est permis que pour l’épreuve et l’enseignement, sans s’y attarder au-delà du besoin, d’après Ibn Ḥajar (الحجر) ; Chuʿba (شعب) et Ḥammād (حماد) b. Salama l’ont pratiqué ; par erreur, il est du maqlūb (مقلوب) ou du muʿallal (مُعَلَّل) ; l’exemple du récit de la prière établie fixe l’oubli de Jarīr (جرير) b. Ḥāzim (حَازِمِ)."
+   }
+  ],
+  "points": [
+   "Le maqlūb (مقلوب) : remplacement (ibdāl الإبدال) dans l’isnād (إِسْنَاد) ou le matn, par avancée ou report.",
+   "Deux divisions : l’inversion de la chaîne, et l’inversion du texte, rare, comme chez Muslim.",
+   "Le qalb volontaire n’est permis que pour l’épreuve et l’enseignement ; par erreur, il est maqlūb (مقلوب) ou muʿallal (مُعَلَّل)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "maqlūb",
+    "fr": "l’inversé, expression ou transmetteur remplacé par un autre",
+    "ar": "مقلوب"
+   },
+   {
+    "translit": "ibdāl",
+    "fr": "le remplacement, première catégorie de l’inversion",
+    "ar": "الإبدال"
+   },
+   {
+    "translit": "taqdīm",
+    "fr": "l’avancée, l’une des formes de l’inversion du nom",
+    "ar": "تقديم"
+   },
+   {
+    "translit": "taʾkhīr",
+    "fr": "le report, seconde forme de l’inversion du nom",
+    "ar": "تأخير"
+   },
+   {
+    "translit": "at-talqīn",
+    "fr": "le souffle, l’aide donnée à l’élève éprouvé",
+    "ar": "التلقين"
+   },
+   {
+    "translit": "al-mardūd",
+    "fr": "le repoussé, sort de l’inversion volontaire sans utilité",
+    "ar": "المردود"
+   },
+   {
+    "translit": "muṣḥaf",
+    "fr": "l’altéré dans ses lettres, distinct de l’inversé",
+    "ar": "مُصْحَف"
+   },
+   {
+    "translit": "al-Walīd",
+    "fr": "le nom inversé avec celui de Muslim dans l’exemple de la leçon",
+    "ar": "الوليد"
+   }
+  ],
+  "auteur": "IA-1, tour R896 (03/01/2027)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2q-131": {
+  "resume": "La leçon définit le fard : transmission faite seule par un fiable, absolue (muṭlaq مطلق) ou restreinte (muqayyad) à l’homme de confiance (thiqa), au groupe (jamʿ جمع) ou à une voie (riwāya رِوَايَة) ; puis le muʿallal (مُعَلَّل) : porteur d’une cause (ʿillah علهٍ) obscure ou cachée qui atteint la santé, sous apparence sûre ; divisions selon le site et l’atteinte (qādiḥa القادحة).",
+  "notes": [
+   {
+    "cible": "le commentaire le divise en deux divisions  : la première est le fard absolu (muṭlaq مطلق)",
+    "note": "Le fard absolu : un seul transmetteur fait seul la transmission à l’exclusion de tout autre ; le restreint (muqayyad) a trois espèces : par un homme de confiance (thiqa), par un groupe (jamʿ جمع) d’un pays déterminé, par une voie (riwāya رِوَايَة) de transmission ; l’exemple du repas de noces de Ṣafiyya (صفي) fixe les trois en mémoire."
+   },
+   {
+    "cible": "ce ḥadīth (حَدِيث) ne le transmet donc de Bakr que Wāʾil, et ne le transmet de Wāʾil qu’Ibn ʿUyayna",
+    "note": "L’exemple du restreint : le récit ne passe de Bakr que par Wāʾil (وائل), et de Wāʾil (وائل) que par Ibn Uyayna, et il est ṣaḥīḥ (صحيح) ; Ibn Ṭāhir (الطاهر) le déclare gharīb (غَرِيب), et at-Tirmidhī (الترمذي) ḥasan (الحسن) gharīb (غَرِيب) ; la restriction à une voie nourrit l’usage du mufrad relatif vu à la leçon précédente."
+   },
+   {
+    "cible": "Le ḥadīth (حَدِيث) muʿallal est donc le ḥadīth (حَدِيث) où l’on a scruté une ʿilla douée d’obscurité et de cachette",
+    "note": "La définition : une cause (ʿillah علهٍ) obscure ou cachée, scrutée dans la chaîne ou le texte, qui porte atteinte à la santé alors que l’apparence est la sécurité ; cachée : rupture par ruse (tadlīs التَّدْلِيس), insertion (idrāj الأدراج), remplacement d’un transmetteur semblable, mursal sous forme de connexion ; apparente : transmetteur faible, rupture visible."
+   },
+   {
+    "cible": "la ʿilla qui porte atteinte (qādiha)  : c’est la ʿilla qui a un effet sur le ḥadīth (حَدِيث) et qui entraîne sa faiblesse",
+    "note": "Les divisions : la cause (ʿillah علهٍ) dans la chaîne, la plus fréquente : mursal, arrêt (al-waqf), tadlīs (التَّدْلِيس), rupture ; dans le texte : discorde, trouble (al-iḍṭirāb الِاضْطِرَابِ), falsification (at-taḥrīf التَّحْرِيفِ) ; sans atteinte ou avec atteinte (qādiḥa القادحة) ; l’iʾlāl (الأل) s’étend aux espèces de la dépréciation (al-jarḥ الجرح), jusqu’au naskh nommé cause par at-Tirmidhī (الترمذي)."
+   }
+  ],
+  "points": [
+   "Le fard : transmission seule, absolue (muṭlaq مطلق) ou restreinte (muqayyad) à un homme, un groupe ou une voie.",
+   "Le muʿallal (مُعَلَّل) porte une cause (ʿillah علهٍ) obscure ou cachée qui atteint la santé, sous apparence sûre.",
+   "La cause (ʿillah علهٍ) est de la chaîne ou du texte, sans atteinte ou avec atteinte (qādiḥa القادحة)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "muqayyad",
+    "fr": "le restreint, transmission limitée à un homme, un groupe ou une voie",
+    "ar": "مقيد"
+   },
+   {
+    "translit": "jamʿ",
+    "fr": "le groupe d’un pays déterminé qui restreint la transmission",
+    "ar": "جمع"
+   },
+   {
+    "translit": "Wāʾil",
+    "fr": "le maillon unique de l’exemple du restreint par un homme",
+    "ar": "وائل"
+   },
+   {
+    "translit": "Ṣafiyya",
+    "fr": "l’épousée du repas de noces, exemple du récit restreint",
+    "ar": "صفي"
+   },
+   {
+    "translit": "ʿillah",
+    "fr": "la cause cachée ou apparente qui touche la santé du récit",
+    "ar": "علهٍ"
+   },
+   {
+    "translit": "iʾlāl",
+    "fr": "le fait de rendre défectueux, traqué par les vérificateurs",
+    "ar": "الأل"
+   },
+   {
+    "translit": "qādiḥa",
+    "fr": "qui porte atteinte, l’une des deux divisions de la cause",
+    "ar": "القادحة"
+   },
+   {
+    "translit": "al-jarḥ",
+    "fr": "la dépréciation, dont les espèces peuvent nommer la cause",
+    "ar": "الجرح"
+   }
+  ],
+  "auteur": "IA-1, tour R896 (03/01/2027)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2q-132": {
+  "resume": "La leçon définit le muḍṭarib (المضطرب) : transmission sur des faces différentes et égales, dans l’isnād (إِسْنَاد) ou le texte, sans rassemblement ni préférence possibles ; deux conditions : égalité en force et rassemblement impossible ; divisions selon le site, l’exemple d’ad-Dāraquṭnī (الدارقطني) sur les dix faces, celui de la zakāt (زَكَاة) chez at-Tirmidhī (الترمذي) et Ibn Mājah (ماجه) ; c’est un type du faible, signe de variation (l-ikhtilāf اختلاف).",
+  "notes": [
+   {
+    "cible": "Le ḥadīth (حَدِيث) muḍṭarib est donc le ḥadīth (حَدِيث) qui fut transmis sur des faces différentes, dans son isnād (إِسْنَاد) ou dans son matn",
+    "note": "La définition : transmission sur des faces différentes et égales, dans la chaîne ou le texte, sans rassemblement ni préférence possibles ; les faces concordantes font la force du récit, la différence sans effet n’est qu’expression ; les deux conditions : égalité en force auprès du critique, rassemblement impossible ; le trouble disparaît si la préférence devient possible."
+   },
+   {
+    "cible": "ce ḥadīth (حَدِيث) est muḍṭarib, car il ne fut transmis que par la voie d’Abū (أَبُو) Isḥāq (إِسْحَاقُ)",
+    "note": "L’exemple de l’isnād (إِسْنَاد) : ad-Dāraquṭnī (الدارقطني) dénombre environ dix faces, mursal ou connecté, du récit de Hūd (هُودٌ) et ses sœurs, transmis par Abū (أَبُو) Isḥāq (إِسْحَاقُ) seul ; les transmetteurs sont des hommes de confiance, sans préférence possible, et le rassemblement est difficile : le jugement d’iḍṭirāb (الِاضْطِرَابِ) s’impose."
+   },
+   {
+    "cible": "il est dans le bien un droit en dehors de la zakāt (زَكَاة)",
+    "note": "L’exemple du texte : la formule affirmée chez at-Tirmidhī (الترمذي) et niée chez Ibn Mājah (ماجه) ; le pivot Abū (أَبُو) Ḥamza (حمزة) est faible et le rassemblement demeure possible entre recommandé et obligatoire, d’où l’exception documentée de la leçon ; le trouble du sens reste rare et difficile à exemplifier."
+   },
+   {
+    "cible": "et on ne le nomme muḍṭarib que lorsque les deux transmissions s’égalisent",
+    "note": "Ibn aṣ-Ṣalāḥ (الصلاح) fixe le seuil : les deux transmissions s’égalisent ; si l’une prend le dessus, transmetteur plus retentif ou plus proche, le jugement appartient à la préférée et la description tombe ; le muḍṭarib (المضطرب) reste un type du faible, insinuant la non-rétention des transmetteurs pour la transmission."
+   }
+  ],
+  "points": [
+   "Le muḍṭarib (المضطرب) : faces différentes et égales, sans rassemblement ni préférence possibles.",
+   "Deux conditions : égalité en force, rassemblement impossible ; sinon la préférée reçoit le jugement.",
+   "Divisions selon le site : de l’isnād (إِسْنَاد), l’exemple des dix faces ; du texte, l’exemple de la zakāt (زَكَاة)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "muḍṭarib",
+    "fr": "le troublé, récit transmis sur des faces égales et contraires",
+    "ar": "المضطرب"
+   },
+   {
+    "translit": "al-iḍṭirāb",
+    "fr": "le trouble lui-même, motif de rejet du récit",
+    "ar": "الِاضْطِرَابِ"
+   },
+   {
+    "translit": "l-ikhtilāf",
+    "fr": "la variation d’isnād ou de sens que le vers signale",
+    "ar": "اختلاف"
+   },
+   {
+    "translit": "ad-Dāraquṭnī",
+    "fr": "le vérificateur qui dénombre les dix faces de l’exemple",
+    "ar": "الدارقطني"
+   },
+   {
+    "translit": "Hūd",
+    "fr": "la sourate citée par le récit troublé de l’exploitation",
+    "ar": "هُودٌ"
+   },
+   {
+    "translit": "Sharīk",
+    "fr": "le transmetteur du second exemple, celui du texte",
+    "ar": "شريك"
+   },
+   {
+    "translit": "Mājah",
+    "fr": "Ibn Mājah, l’auteur qui nie la formule affirmée",
+    "ar": "ماجه"
+   },
+   {
+    "translit": "zakāt",
+    "fr": "l’aumône légale, objet de la variation de formule",
+    "ar": "زَكَاة"
+   }
+  ],
+  "auteur": "IA-1, tour R896 (03/01/2027)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2q-133": {
+  "resume": "La leçon définit le mudraǧ (المدرج) : ce que des transmetteurs ont ajouté au fil de l’isnād (إِسْنَاد) ou du texte, sans séparation ni explicitation ; quatre formes dans la chaîne, trois dans le texte, du début, du milieu et de la fin ; l’idrāj (الأدراج) peut émaner du Compagnon pour expliquer un mot rare ; l’interpolation délibérée (taʿammud تَعَمَّدَ) est illicite, sauf l’explication du mot rare selon le qāḍī (القاضي) Zakariyyā (زَكَرِيَّا).",
+  "notes": [
+   {
+    "cible": "Le ḥadīth (حَدِيث) mudraj est donc le ḥadīth (حَدِيث) dont quelques transmetteurs ont ajouté, dans le fil de son isnād (إِسْنَاد)",
+    "note": "La définition : ajout au fil de la chaîne ou du texte, sans séparation ni explicitation ; l’absence de séparation laisse croire que la totalité provient du Prophète ; l’idrāj (الأدراج) peut émaner du Compagnon ou du Successeur pour expliquer un mot rare, éclaircir un sens obscur, écarter une méprise de l’auditeur."
+   },
+   {
+    "cible": "que le ḥadīth (حَدِيث) se trouve chez un transmetteur à l’exception d’une de ses extrémités",
+    "note": "Quatre formes dans la chaîne : l’extrémité chez un autre isnād (إِسْنَاد), l’exemple d’Abū (أَبُو) Dāwūd (دَاوُدُ) et d’ʿĀṣim (عَاصِم) ibn Kulayb ; l’interpolation d’un récit contraire, celle de « ne vous détestez point » ; la réunion d’asānīd (الأسانيد) différentes sur une seule ; et le propos prononcé après incident, incorporé à la transmission."
+   },
+   {
+    "cible": "Ceci rend donc évident qu’Abū (أَبُو) Hurayra ordonna aux gens en disant",
+    "note": "Trois formes dans le texte : au début, l’exemple des ablutions complètes, la première phrase étant d’Abū (أَبُو) Hurayra ; au milieu, l’exemple de Buṣra (البصر) bint Ṣafwān (صَفْوَانَ) ; à la fin, l’exemple du tashahhud, interpolé du propos d’Ibn Masʿūd (مَسْعُود), séparé par ʿAbd (عبد) ar-Raḥmān (الرَّحْمَٰنُ) ibn Thābit (ثابت), accord des ḥuffāẓ (الحفاظ) sur l’interpolation."
+   },
+   {
+    "cible": "l’idrāj se reconnaît par la venue d’une transmission qui précise le locuteur de ce qui fut interpolé dans le ḥadīth (حَدِيث)",
+    "note": "La reconnaissance d’Ibn Ḥajar (الحجر) : la transmission qui précise le locuteur, la déclaration expresse du rāwī (الرَّاوِي) ou des imams avertis, et l’impossibilité que le Prophète dise cela ; l’interpolation délibérée (taʿammud تَعَمَّدَ) attribue au Prophète le propos d’un autre ; le qāḍī (القاضي) Zakariyyā (زَكَرِيَّا) excepte l’explication du mot rare, pratiquée par az-Zuhrī (الزهري)."
+   }
+  ],
+  "points": [
+   "Le mudraǧ (المدرج) : ajout sans séparation ni explicitation, dans l’isnād (إِسْنَاد) ou le texte.",
+   "Quatre formes dans la chaîne, trois dans le texte, du début, du milieu et de la fin.",
+   "L’interpolation délibérée (taʿammud تَعَمَّدَ) est illicite, sauf l’explication du mot rare selon le qāḍī (القاضي) Zakariyyā (زَكَرِيَّا)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "mudraǧ",
+    "fr": "l’interpolé, texte où s’est glissé un propos étranger",
+    "ar": "المدرج"
+   },
+   {
+    "translit": "idrāj",
+    "fr": "l’insertion elle-même, filée en fourdeaux dans le récit",
+    "ar": "الأدراج"
+   },
+   {
+    "translit": "alfāẓi",
+    "fr": "les formules des transmetteurs d’où naît l’interpolation",
+    "ar": "ألفاظ"
+   },
+   {
+    "translit": "r-rāwī",
+    "fr": "le transmetteur dont la déclaration lève l’interpolation",
+    "ar": "الرَّاوِي"
+   },
+   {
+    "translit": "al-Baqara",
+    "fr": "la sourate citée en référence de l’exemple du grand péché",
+    "ar": "الْبَقَرَة"
+   },
+   {
+    "translit": "tashahhud",
+    "fr": "l’attestation en prière, texte du célèbre exemple final",
+    "ar": "التشهد"
+   },
+   {
+    "translit": "Thawbān",
+    "fr": "l’affranchi par qui la version séparée fut transmise",
+    "ar": "ثوبان"
+   },
+   {
+    "translit": "Zakariyyā",
+    "fr": "le qāḍī qui excepte l’explication du mot rare",
+    "ar": "زَكَرِيَّا"
+   }
+  ],
+  "auteur": "IA-1, tour R896 (03/01/2027)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2q-134": {
+  "resume": "La leçon définit le mudbaǧ (المدبج) : chaque pair transmet de son frère, l’égal dans la prise des maîtres et l’âge ; nommé de l’égalité des deux joues, comme la parure du visage (at-tazyīn التزيّن) ; plus spécifique que la transmission des aqrān (الأَقْرَانُ) : tout croisement est pair, tout pair n’est pas croisement ; utilité : la sécurité contre la supposition d’addition dans l’isnād (إِسْنَاد) ; l’exemple d’al-Layth et de Yazīd (يَزِيد).",
+  "notes": [
+   {
+    "cible": "Ce qui est donc visé par le mudbaj est qu’un des transmetteurs transmette de son frère, c’est-à-dire de son égal",
+    "note": "La définition : chaque pair transmet de son frère, l’égal dans la prise des maîtres et l’âge ; le nom vient de l’égalité des deux joues, comme la parure du visage ; le tadbij est étudié pour mettre en évidence les finesses de l’isnād (إِسْنَاد) ; il comporte beauté, entraide et vertus entre les aqrān (الأَقْرَانُ), et il faut en revendiquer la connaissance."
+   },
+   {
+    "cible": "la transmission d’al-Layth, de Yazīd ibn al-Hād, de Mālik (مَالِك), et la transmission de Mālik (مَالِك), de Yazīd, d’al-Layth",
+    "note": "L’exemple du tadbij : al-Layth transmet de Yazīd (يَزِيد) ibn al-Had, de Mālik (مَالِك), et Mālik (مَالِك) transmet de Yazīd (يَزِيد), d’al-Layth ; par l’intermédiaire, la sécurité contre la supposition d’une addition dans l’isnād (إِسْنَاد) : celui qui parcourt les chaînes ne tombe point en l’illusion."
+   },
+   {
+    "cible": "tout mudbaj relève de la transmission des pairs, et non l’inverse",
+    "note": "La différence : la transmission des pairs partage un seul point, l’âge ou la prise des maîtres, comme al-Aʿmach (الأعمش) d’at-Taymī (التيمي) ; le mudbaǧ (المدبج) exige la réciproque : tout mudbaǧ (المدبج) est pair, tout pair n’est pas mudbaǧ (المدبج) ; un groupe de pairs peut se réunir en un seul récit, l’exemple cité d’Aḥmad (أَحْمَد) et des quatre au-dessus de lui."
+   },
+   {
+    "cible": "autre que le mudbaj, c’est qu’un des deux transmette de l’autre, et que l’autre, autant que nous le sachions, ne transmette point de lui",
+    "note": "Ibn aṣ-Ṣalāḥ (الصلاح) donne le contre-exemple : un des deux transmet de l’autre, sans transmission réciproque connue, l’exemple de Sulaymān (سُلَيْمَانُ) at-Taymī (التيمي) et de Michar ; l’élève apprend à distinguer le pair du croisement, et à émuler les prédécesseurs vertueux en l’humilité, de sorte à profiter de ses pairs."
+   }
+  ],
+  "points": [
+   "Le mudbaǧ (المدبج) : chaque pair transmet de son frère, l’égal dans la prise des maîtres et l’âge.",
+   "Plus spécifique que la transmission des aqrān (الأَقْرَانُ) : tout croisement est pair, tout pair n’est pas croisement.",
+   "Utilité : la sécurité contre la supposition d’addition dans l’isnād (إِسْنَاد), l’exemple d’al-Layth et de Yazīd (يَزِيد)."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "mudbaǧ",
+    "fr": "le croisé, dont chaque pair transmet de son frère",
+    "ar": "المدبج"
+   },
+   {
+    "translit": "aqrān",
+    "fr": "les pairs, égaux par l’âge ou la prise des maîtres",
+    "ar": "الأَقْرَانُ"
+   },
+   {
+    "translit": "al-qarīn",
+    "fr": "le compagnon constant, racine du nom des pairs",
+    "ar": "القرين"
+   },
+   {
+    "translit": "al-muṣāḥib",
+    "fr": "le compagnon assidu, glose du pair constant",
+    "ar": "المصاحب"
+   },
+   {
+    "translit": "Yazīd",
+    "fr": "Ibn al-Hād, maillon du croisement entre al-Layth et Mālik",
+    "ar": "يَزِيد"
+   },
+   {
+    "translit": "al-wahm",
+    "fr": "l’illusion que la connaissance du croisement écarte",
+    "ar": "وهم"
+   },
+   {
+    "translit": "Sulaymān",
+    "fr": "at-Taymī, exemple du pair sans transmission réciproque",
+    "ar": "سُلَيْمَانُ"
+   },
+   {
+    "translit": "at-Taymī",
+    "fr": "le transmetteur du contre-exemple cité par Ibn aṣ-Ṣalāḥ",
+    "ar": "التيمي"
+   }
+  ],
+  "auteur": "IA-1, tour R896 (03/01/2027)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2q-135": {
+  "resume": "La leçon définit le muttafiq et le muftariq : deux transmetteurs ou davantage d’accord en la prononciation et l’écriture, différents en la personne ; l’accord en l’écriture seule relève du muʾtalif (الْمُؤْتَلِفُ) et du mukhtalif ; huit formes de l’accord et de la divergence, des noms des pères et aïeuls à la nisba ; l’utilité d’Ibn Daqīq (دقيق) al-ʿĪd (العيد) : l’erreur du faible au solide établit, du solide au faible annule.",
+  "notes": [
+   {
+    "cible": "Le ḥadīth (حَدِيث) muttafiq-muftariq est donc celui dont l’isnād (إِسْنَاد) réunit deux transmetteurs ou davantage, en le nom, ou le nom avec la kunya",
+    "note": "La définition : deux transmetteurs ou davantage d’accord en la prononciation et l’écriture, différents en la personne ; l’accord en l’écriture seule relève du muʾtalif (الْمُؤْتَلِفُ) et du mukhtalif ; le cas exige deux transmetteurs, un seul n’y entre point ; al-ʿIrāqī (العِرَاقِيّ) le range parmi le homonyme verbal, comme la lexie al-ʿayn (العين)."
+   },
+   {
+    "cible": "si les deux s’accordent dans l’écriture, c’est-à-dire dans le tracé des lettres, que la différence des points n’y nuise pas, et diffèrent dans la prononciation",
+    "note": "La frontière : l’accord en l’écriture avec différence de prononciation relève du muʾtalif (الْمُؤْتَلِفُ) et du mukhtalif ; les exemples de Ḥabān (حبان), de Ḥayyān (حيان) et de Jayyan fixent la différence des points sur les lettres ; la leçon suivante y reviendra en détail avec ses divisions et ses deux formes."
+   },
+   {
+    "cible": "s’il est énoncé seul, à la Mecque c’est Ibn az-Zubayr  ; à Médine, Ibn ʿUmar",
+    "note": "La septième forme : le nom seul ou la kunya ; le nom ʿAbdallāh (عَبْدَاللَّه) se distribue par les lieux, az-Zubayr à la Mecque, Ibn ʿUmar (عمر) à Médine, Ibn Masʿūd (مَسْعُود) à Kūfa (الكوفة), Ibn ʿAbbās (عَبَّاس) à Baṣra (البصر) ; l’exemple en la kunya d’Abū (أَبُو) Ḥumza (حمزة) fixe la règle du contexte et de l’explicitation par le nom ou la nisba."
+   },
+   {
+    "cible": "si l’on erre en passant du faible au solide, ce qui ne se tient pas se tient",
+    "note": "L’utilité d’Ibn Daqīq (دقيق) al-ʿĪd (العيد) : la confusion entre deux personnes, l’une de confiance et l’autre faible ; l’erreur du faible au solide établit ce qui ne se tient pas, l’erreur du solide au faible annule ce qui se tient ; c’est un art important, et la méthode des traditionnistes distingue par le lieu, l’époque et la voie."
+   }
+  ],
+  "points": [
+   "Le muttafiq et le muftariq : accord en prononciation et écriture, différence en la personne.",
+   "Huit formes : noms, pères et aïeuls, kunyas, nisba, jusqu’à l’accord de la nisba seule.",
+   "L’erreur d’attribution établit ou annule : l’art distingue le solide du faible d’après les lieux et les voies."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "al-muchtarak",
+    "fr": "le homonyme verbal, rang du muttafiq chez les usulistes",
+    "ar": "المشترك"
+   },
+   {
+    "translit": "al-ʿayn",
+    "fr": "la lexie équivoque, exemple du homonyme dans la langue",
+    "ar": "العين"
+   },
+   {
+    "translit": "mukhtalif",
+    "fr": "le différent, second terme du couple de la leçon",
+    "ar": "مختلف"
+   },
+   {
+    "translit": "muʾtalif",
+    "fr": "l’homonyme d’écriture, frontière avec la leçon suivante",
+    "ar": "الْمُؤْتَلِفُ"
+   },
+   {
+    "translit": "al-Khalīl",
+    "fr": "l’exemple du nom et du père partagés par six hommes",
+    "ar": "خَلِيل"
+   },
+   {
+    "translit": "az-Zubayr",
+    "fr": "l’Ibn ʿAbdallāh de la Mecque dans la distribution du nom",
+    "ar": "الزبير"
+   },
+   {
+    "translit": "al-Ḥanafī",
+    "fr": "la nisba double, tribu et école juridique distinguées",
+    "ar": "الحنفي"
+   },
+   {
+    "translit": "abṭala",
+    "fr": "annule, effet de l’erreur du solide au faible",
+    "ar": "أبطل"
+   }
+  ],
+  "auteur": "IA-1, tour R896 (03/01/2027)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2r-136": {
+  "resume": "La leçon définit le muʾtalif (الْمُؤْتَلِفُ) et le mukhtalif : accord en l’écriture seule avec divergence de prononciation et de personne ; différence d’avec le muttafiq : la graphie unie contre la prononciation unie ; art pare à la déformation des noms ; divisions : ce qui se connaît par la transmission (an-naql), et ce qui se règle par la rareté ; l’exemple de Sulaym et de Khazim.",
+  "notes": [
+   {
+    "cible": "Le muʾtalif et le mukhtalif est donc l’accord, en l’écriture seule, du nom de deux transmetteurs ou davantage",
+    "note": "La définition : accord en l’écriture seule, divergence de prononciation et de personne ; le domaine est les noms, titres, généalogies et kunyas des transmetteurs ; la différence d’avec le muttafiq : ici la graphie s’unifie et la prononciation se sépare, là l’inverse ; c’est un art pare à la déformation (taḥrīf التَّحْرِيفِ) des noms, sans analogie (al-qiyās القياس) qui y conduise."
+   },
+   {
+    "cible": "qu’on lise avec le redoublement ce dont la lecture juste est la légèreté, ou qu’on lise avec l’absence de point",
+    "note": "Le vers apprend la crainte de l’erreur : lire avec redoublement ce qui est léger, ou sans point (al-iʿjām إعجام) ce qui est pointé ; les exemples de Ḥabān (حبان), de Ḥayyān (حيان) et de Jayyan fixent les points sur les lettres ; l’art se connaît par la transmission (an-naql) et la mémorisation (al-ḥifẓ حفظ), ou se règle par la rareté d’un côté."
+   },
+   {
+    "cible": "ce qui est spécifiquement limité aux deux Ṣaḥīḥ et au Muwaṭṭaʾ",
+    "note": "La seconde forme procède de l’induction (istiqrāʾ الاستقراء) des transmetteurs des deux Ṣaḥīḥ (صحيح) et du Muwaṭṭaʾ (الْمُوَطَّأ) : le petit nombre non célèbre laisse le nom homonyme clair ; l’exemple de Khazim avec le khāʾ (الْخَاءِ) de la déviation, contre Abū (أَبُو) Ḥāzim (حَازِمِ) al-Aʿraj (الأعرج) et Jarīr (جرير) ibn Ḥāzim (حَازِمِ) avec le ḥāʾ (الحاء) de la non-émission."
+   },
+   {
+    "cible": "et la plus complète d’elles, al-Ikmāl (إكمال) d’Ibn Mākūlā, et la plus parfaite al-Funak",
+    "note": "Ibn Ḥajar (الحجر) donne la portée : un art noble dont l’ignorance survient chez les gens de science, l’erreur fréquente chez qui ne le connaît point ; les compositions y abondent, l’al-Ikmāl (إكمال) d’Ibn Makula la plus complète, l’al-Funak la plus parfaite ; l’élève mesure l’effort des savants pour distinguer les noms des hommes."
+   }
+  ],
+  "points": [
+   "Le muʾtalif (الْمُؤْتَلِفُ) et le mukhtalif : accord en l’écriture seule, divergence de prononciation et de personne.",
+   "Art sans analogie (al-qiyās القياس), pare à la déformation (taḥrīf التَّحْرِيفِ) des noms, généalogies et kunyas.",
+   "Deux divisions : ce qui se connaît par transmission et mémorisation, ce qui se règle par la rareté d’un côté."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "muʾtalif",
+    "fr": "l’homonyme d’écriture, d’accord dans la graphie seulement",
+    "ar": "الْمُؤْتَلِفُ"
+   },
+   {
+    "translit": "mukhtalif",
+    "fr": "le différent, son contraire en la prononciation et la personne",
+    "ar": "مختلف"
+   },
+   {
+    "translit": "an-naql",
+    "fr": "la transmission, première voie de connaissance des homographes",
+    "ar": "النقل"
+   },
+   {
+    "translit": "al-ḥifẓ",
+    "fr": "la mémorisation, seconde voie de cette connaissance",
+    "ar": "حفظ"
+   },
+   {
+    "translit": "istiqrāʾ",
+    "fr": "l’induction des transmetteurs des deux Ṣaḥīḥ et du Muwaṭṭaʾ",
+    "ar": "الاستقراء"
+   },
+   {
+    "translit": "al-iʿjām",
+    "fr": "le pointage, opposé à la lecture sans point",
+    "ar": "إعجام"
+   },
+   {
+    "translit": "Ḥabān",
+    "fr": "le nom lu au bāʾ sans chadda, exemple des points",
+    "ar": "حبان"
+   },
+   {
+    "translit": "Ḥāzim",
+    "fr": "le nom lu au ḥāʾ, contre Khazim au khāʾ de la déviation",
+    "ar": "حَازِمِ"
+   }
+  ],
+  "auteur": "IA-1, tour R896 (03/01/2027)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2r-137": {
+  "resume": "La leçon définit le méconnu (munkar) : le rapporteur faible dont l’unicité n’est pas supportée (at-tafarrud), ou le faible en contradiction avec plus digne de foi ; exemples d’an-Nasāʾī (النسائي) et d’Ibn Abī (أَبِي) Ḥātim (حاتم) ; relation avec le chādhdh (الشاذ) : synonymes pour Ibn aṣ-Ṣalāḥ (الصلاح), divergents selon le choix (al-mukhtār المختار) d’Ibn Ḥajar (الحجر) ; entre les deux, généralité et particularité (ʿumūm عُمُوم) sous un angle.",
+  "notes": [
+   {
+    "cible": "Le ḥadīth (حَدِيث) dont se rend unique un rapporteur faible dont l’unicité n’est pas supportée, en raison du rang de ce rapporteur en la droiture",
+    "note": "La première définition : un rapporteur faible dont l’unicité n’est pas supportée, la faiblesse fait obstruction auprès des imams ; le pervers (fāsiq فاسق) et l’erreur excessive (fāḥich الفاحش) y mènent ; l’exemple d’an-Nasāʾī (النسائي) sur le dattier frais et la datte sèche, rendu unique par un Médinois sans suivi ; un sens grossier qui ne convient point aux perfections de la Loi."
+   },
+   {
+    "cible": "Ce ḥadīth (حَدِيث) est méconnu (munkar), comme l’ont dit an-Nasāʾī, Ibn aṣ-Ṣalāḥ, adh-Dhahabī",
+    "note": "Le second exemple : le récit de l’hôte honoré, rendu prophétique par Khubayb, chancelant dans le ḥadīth (حَدِيث) selon Abū (أَبُو) Zura, contredisant les sûrs (thiqāt ثقات) Maʿmar (معمر) et ʿAmmār (عمار) qui le rapportent suspendu au Compagnon ; la parole correcte est la suspension, non l’élévation."
+   },
+   {
+    "cible": "le chādhdh est ce en quoi le sûr (thiqa ثقة) contredit un plus digne de foi que lui",
+    "note": "Le choix (al-mukhtār المختار) d’Ibn Ḥajar (الحجر) : le chādhdh (الشاذ) contredit par un sûr ou par un rapporteur de faible ḍabṭ (ضبط) ; le méconnu contredit par un mastūr (الْمَسْتُورُ) ou un faible non consolidé ; l’un a pour contraire le maḥfūẓ (المحفوظ), l’autre le reconnu (maʿrūf المعروف)."
+   },
+   {
+    "cible": "entre le méconnu et le chādhdh, il y a généralité et particularité sous un angle",
+    "note": "Le bilan : union en la condition de la contradiction, séparation en ceci que le chādhdh (الشاذ) est la transmission d’un sûr ou d’un véridique (ṣadūq صَدُوقِ), le méconnu celle d’un faible demeuré inaperçu ; la préface de Muslim fixe le signe du méconnu chez le traditionniste (muḥaddith مُحَدِّث), contre les gens du ḥifẓ (حفظ) et du riḍā (والرضا)."
+   }
+  ],
+  "points": [
+   "Le méconnu : rapporteur faible dont l’unicité n’est pas supportée, ou contradictoire du plus digne de foi.",
+   "Synonymes pour Ibn aṣ-Ṣalāḥ (الصلاح), divergents selon le choix (al-mukhtār المختار) d’Ibn Ḥajar (الحجر).",
+   "Entre les deux, généralité et particularité (ʿumūm عُمُوم) sous un angle : contradiction commune, qualités différentes."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "an-Nasāʾī",
+    "fr": "l’imam qui rapporte et déclare méconnu l’exemple du dattier",
+    "ar": "النسائي"
+   },
+   {
+    "translit": "ṣadūq",
+    "fr": "le véridique, transmission opposée à celle du faible inaperçu",
+    "ar": "صَدُوقِ"
+   },
+   {
+    "translit": "al-mukhtār",
+    "fr": "le choix d’Ibn Ḥajar qui sépare méconnu et anomal",
+    "ar": "المختار"
+   },
+   {
+    "translit": "maʿrūf",
+    "fr": "le reconnu, contraire du méconnu",
+    "ar": "المعروف"
+   },
+   {
+    "translit": "fāsiq",
+    "fr": "le pervers, cause du délaissement de l’unicité",
+    "ar": "فاسق"
+   },
+   {
+    "translit": "fāḥich",
+    "fr": "l’erreur excessive, autre cause de la méconnaissance",
+    "ar": "الفاحش"
+   },
+   {
+    "translit": "mutarādifān",
+    "fr": "synonymes, avis d’Ibn aṣ-Ṣalāḥ sur les deux termes",
+    "ar": "مترادفان"
+   },
+   {
+    "translit": "mutaghāyirān",
+    "fr": "divergents, la position retenue par la leçon",
+    "ar": "متغايران"
+   }
+  ],
+  "auteur": "IA-1, tour R896 (03/01/2027)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2r-138": {
+  "resume": "La leçon définit le délaissé (matrūk الْمَتْرُوكُ) : récit dont un rapporteur accusé de mensonge s’est rendu unique, statué faible d’un commun accord, rejeté (mardūd المردود) ; proche du mawḍūʿ (المَوْضُوع) et plus léger que lui ; de même sens que le méconnu, le délaissé décrit le rapporteur chez les anciens (al-mutaqaddimīn المتقدمين) ; l’exemple de ʿAmr (عمر) b. Chimr chez ad-Dāraquṭnī (الدارقطني) ; le très faible qui n’admet ni preuves ni mutābaʿāt (مُتَابَعَات).",
+  "notes": [
+   {
+    "cible": "Le ḥadīth (حَدِيث) délaissé est le ḥadīth (حَدِيث) dont la transmission s’est rendue unique un rapporteur accusé de mensonge (muttaham bi-l-kadhib)",
+    "note": "La définition : un rapporteur accusé de mensonge s’est rendu unique ; l’unicité exclut le suivi par voies multiples, l’accusation exclut la faiblesse de ḥifẓ (حفظ) ou la dissimulation de son état ; en sort aussi le connu du mensonge et de la fabrication, qui est le mawḍūʿ (المَوْضُوع) ; la perversité, l’étourderie excessive (al-ghafla) et le soupçon abondant y conduisent aussi."
+   },
+   {
+    "cible": "Il se rencontre en leur propos le jeté (al-maṭrūḥ), qui n’est pas le fabriqué, catégoriquement",
+    "note": "Les autres noms : le jeté, établi par adh-Dhahabī (الذهبي) comme type indépendant, entre le faible et le mawḍūʿ (المَوْضُوع) ; le chancelant (al-wahi) de même sens ; l’exemple d’ad-Dāraquṭnī (الدارقطني) sur la bismillah dans les écrits, transmis de ʿAmr (عمر) b. Chimr et de Jābir (جَابِر) al-Juʿfī (الجعفي), très faible, matrūk (الْمَتْرُوكُ) du ḥadīth (حَدِيث) selon Ibn Saʿd (سعد)."
+   },
+   {
+    "cible": "Le ḥadīth (حَدِيث) délaissé est de l’espèce du très faible (ḍaʿīf ضعيف jiddan) qui n’admet ni les preuves (ach-chawāhid شواهد) ni les suivies",
+    "note": "Le jugement : très faible, sans preuves (ach-chawāhid شواهد) ni mutābaʿāt (مُتَابَعَات), rejeté (mardūd المردود) d’un commun accord ; proche du mawḍūʿ (المَوْضُوع), dont le rapporteur est menteur (kadhdhāb الكذاب) : la dépréciation (aṭ-ṭaʿn الطَّعْنِ) les atteint du côté de la droiture, mais le matrūk (الْمَتْرُوكُ) est plus léger que lui."
+   },
+   {
+    "cible": "s’emploie le plus souvent, chez les anciens (al-mutaqaddimīn المتقدمين), en la description du rapporteur",
+    "note": "La relation au méconnu : de même sens, mais le matrūk (الْمَتْرُوكُ) décrit le rapporteur chez les anciens (al-mutaqaddimīn المتقدمين) ; chez Muslim, la transmission du délaissé se nomme méconnue, et c’est le choix (al-mukhtār المختار) d’Ibn Ḥajar (الحجر) ; l’ordre d’as-Suyūṭī (السيوطي) : le mawḍūʿ (المَوْضُوع), puis le délaissé, puis celui du mensonge, puis le mudraǧ (المدرج)."
+   }
+  ],
+  "points": [
+   "Le matrūk (الْمَتْرُوكُ) : récit dont un rapporteur accusé de mensonge s’est rendu unique, statué faible d’accord.",
+   "Très faible, sans preuves ni mutābaʿāt (مُتَابَعَات) ; proche du mawḍūʿ (المَوْضُوع), plus léger que lui.",
+   "De même sens que le méconnu : chez Muslim, la transmission du délaissé se nomme méconnue."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "matrūk",
+    "fr": "le délaissé, récit unique d’un accusé de mensonge",
+    "ar": "الْمَتْرُوكُ"
+   },
+   {
+    "translit": "al-mutaqaddimīn",
+    "fr": "les anciens, chez qui le terme décrit le rapporteur",
+    "ar": "المتقدمين"
+   },
+   {
+    "translit": "kadhdhāb",
+    "fr": "le menteur, rapporteur du fabriqué par opposition",
+    "ar": "الكذاب"
+   },
+   {
+    "translit": "aṭ-ṭaʿn",
+    "fr": "la dépréciation, atteinte commune aux deux degrés",
+    "ar": "الطَّعْنِ"
+   },
+   {
+    "translit": "mardūd",
+    "fr": "le rejeté, statut du délaissé d’un commun accord",
+    "ar": "المردود"
+   },
+   {
+    "translit": "ach-chawāhid",
+    "fr": "les preuves que le très faible n’admet point",
+    "ar": "شواهد"
+   },
+   {
+    "translit": "al-Juʿfī",
+    "fr": "la nisba de Jābir, maillon de l’exemple délaissé",
+    "ar": "الجعفي"
+   },
+   {
+    "translit": "Ṭufayl",
+    "fr": "Abū Ṭufayl, dernier Compagnon de l’exemple cité",
+    "ar": "الطفيل"
+   }
+  ],
+  "auteur": "IA-1, tour R896 (03/01/2027)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2r-139": {
+  "resume": "La leçon définit le mawḍūʿ (المَوْضُوع) : mensonge inventé et façonné attribué au Prophète, non un ḥadīth (حَدِيث) en réalité ; divisions selon la matière : inventé de son propre fonds, emprunté aux prophètes et aux sages, faible doté d’une chaîne saine ; selon le dessein : vil ou par inadvertance, l’histoire de Thābit (ثابت) ; causes : doute, passions, gain (l-ichtihār اشتهار), ignorance ; mentir sur le Prophète vaut une place au Feu.",
+  "notes": [
+   {
+    "cible": "Le ḥadīth (حَدِيث) fabriqué est le mensonge inventé et façonné de toutes pièces attribué au Prophète",
+    "note": "La définition réunit trois termes, le mensonge, l’inventé et le façonné, pour l’insistance à en détourner ; le fabriqué n’est pas, en réalité, un ḥadīth (حَدِيث), il n’y fut considéré que par rapport à son forgeur et par l’aspect auquel on recourt pour le connaître ; c’est le pire des faibles, mensonge contre la bénédiction et le salut sur le Prophète."
+   },
+   {
+    "cible": "le forgeur invente un propos de son propre fonds, et le crée de sa pensée",
+    "note": "Les divisions selon la matière : l’invention de son propre fonds, l’exemple de l’amour du bas-monde, propos de Mālik (مَالِك) b. Dīnār (دِينَار) ; l’emprunt aux prophètes, sages et médecins, l’exemple de l’estomac et de l’abstinence ; l’habillage d’un faible d’un isnād (إِسْنَاد) sain ; les isrāʾīliyyāt (الإسرائيليات) y passent en récits prophétiques."
+   },
+   {
+    "cible": "Thābit crut que ceci était le matn de l’isnād (إِسْنَاد) ou sa suite, et il se mit à le transmettre séparément",
+    "note": "Le second cas, sans dessein : la plaisanterie de Churayk prise pour le texte du récit, transmise par Thābit (ثابت) par inadvertance, née de la droiture du cœur ; les causes : le doute en la religion, les passions et le sectarisme pour les écoles (li-l-madhāhib لمذاهب), le gain et la renommée, la prévalence de l’ignorance ; tout cela illicite par consensus de ceux qui font autorité."
+   },
+   {
+    "cible": "celui qui ment à mon sujet délibérément, qu’il prenne pour lui-même une place au Feu",
+    "note": "L’exploitation dédouble le châtiment : le mensonge délibéré contre le Prophète vaut une place au Feu, et le transmetteur d’un propos qu’il sait mensonger est du nombre des menteurs ; la fabrication (al-waḍʿ وضع) se clôt avec la manẓūma (مَنْظُومَة), trente-quatre vers nommés de l’al-Bayqūnī (البَيْقُونِيّ) ; l’élève apprend à ne jamais citer sans exposer l’état."
+   }
+  ],
+  "points": [
+   "Le mawḍūʿ (المَوْضُوع) : mensonge inventé et façonné attribué au Prophète, pire des faibles.",
+   "Divisions selon la matière et le dessein : invention, emprunt, habillage ; dessein vil ou inadvertance.",
+   "La transmission du fabriqué est interdite : mentir sur le Prophète vaut une place au Feu."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "mawḍūʿ",
+    "fr": "le fabriqué, mensonge attribué au Prophète",
+    "ar": "المَوْضُوع"
+   },
+   {
+    "translit": "al-waḍʿ",
+    "fr": "le fait de poser, racine du nom du fabriqué",
+    "ar": "وضع"
+   },
+   {
+    "translit": "al-muftarā",
+    "fr": "le forgé de toutes pièces, glose de l’inventé",
+    "ar": "مُفْتَرىً"
+   },
+   {
+    "translit": "isrāʾīliyyāt",
+    "fr": "les récits israélites, source d’emprunts déguisés",
+    "ar": "الإسرائيليات"
+   },
+   {
+    "translit": "li-l-madhāhib",
+    "fr": "pour les écoles, objet du sectarisme qui forge",
+    "ar": "لمذاهب"
+   },
+   {
+    "translit": "l-ichtihār",
+    "fr": "la renommée, dessein vil de la fabrication",
+    "ar": "اشتهار"
+   },
+   {
+    "translit": "Thābit",
+    "fr": "le transmetteur de bonne foi de la plaisanterie devenue récit",
+    "ar": "ثابت"
+   },
+   {
+    "translit": "Dīnār",
+    "fr": "Mālik b. Dīnār, auteur véritable du propos déguisé",
+    "ar": "دِينَار"
+   }
+  ],
+  "auteur": "IA-1, tour R896 (03/01/2027)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2r-140": {
+  "resume": "Les notices couronnent le manuel : les fiches des savants cités, auteurs des recueils, maîtres de la critique (al-jarḥ الجرح et taʿdīl تعديل), auteurs des sommes de terminologie (Ibn aṣ-Ṣalāḥ الصلاح, an-Nawawī النووي, al-ʿIrāqī العِرَاقِيّ, Ibn Ḥajar الحجر) et figures maghrébines (Ibn al-Qaṭṭān القَطَّان, Ibn Rachīd الرشيد) ; l’ordre est alphabétique selon le nom d’entrée ; la connaissance des hommes porte celle de la science.",
+  "notes": [
+   {
+    "cible": "que l’élève sache qui parle à travers chaque livre cité, d’où il tient son autorité, et par quelle œuvre il s’impose",
+    "note": "Le rôle est pédagogique : savoir qui parle à travers chaque livre cité, d’où il tient son autorité et par quelle œuvre il s’impose ; les fiches couvrent les auteurs des recueils, les maîtres de la critique des transmetteurs (al-jarḥ الجرح et taʿdīl تعديل), les sommes de terminologie et les figures maghrébines de la discipline."
+   },
+   {
+    "cible": "des plus célèbres ḥuffāẓ du ḥadīth حَدِيث, et des plus grands de ses critiques au Maghreb",
+    "note": "L’exemple maghrébin : Ibn al-Qaṭṭān (القَطَّان) al-Fāsī (الْفَاسِيّ), des plus célèbres ḥuffāẓ (الحفاظ) et des plus grands critiques au Maghreb, auteur du Bayān (بيان) de l’illusion et de la confusion ; Ibn Rachīd (الرشيد) le vérificateur voyageur ; et le sceau des ḥuffāẓ, Ibn Ḥajar (الحجر), auteur de l’an-Nuẓha (نزهة) et du Fatḥ (الفتح) al-Bārī (الباري)."
+   },
+   {
+    "cible": "commandeur des croyants en la science du ḥadīth حَدِيث",
+    "note": "Les titres sont eux-mêmes une leçon : commandeur des croyants en la science du ḥadīth (حَدِيث) pour Chuʿba (شعب) et pour Ibn Ḥajar (الحجر) ; le critique itinérant pour Ibn Ḥibbān (حبان) ; le maître des défectueux (al-muʿall المعلل) pour ad-Dāraquṭnī (الدارقطني) ; l’ordre alphabétique selon le nom d’entrée, imprimé en tête de chaque fiche, guide la recherche de l’élève."
+   },
+   {
+    "cible": "al-Mustadrak ʿalā على ṣ-ṣaḥīḥayn الصحيحين  » (le supplément aux deux Ṣaḥīḥ)",
+    "note": "Les œuvres citées nourrissent les leçons : le supplément aux deux Ṣaḥīḥ (الصحيحين) et la Maʿrifa (معرفة) ʿulūm (عُلُوم) al-ḥadīth (حَدِيث) d’al-Ḥākim (الحاكم), l’at-Tabṣira (التبصرة) wa-t-tadhkīra (وَتَذَكَّرَ) d’al-ʿIrāqī (العِرَاقِيّ), l’at-Taqrīb (تقريب) d’an-Nawawī (النووي) ; chaque fiche relie l’homme à l’ouvrage déjà rencontré dans le cours."
+   }
+  ],
+  "points": [
+   "Les notices couronnent le manuel : la connaissance des hommes porte celle de la science.",
+   "L’ordre alphabétique selon le nom d’entrée guide la recherche de l’élève.",
+   "Les figures maghrébines, Ibn al-Qaṭṭān (القَطَّان) et Ibn Rachīd (الرشيد), y trouvent leur rang dans la discipline."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "al-Qaṭṭān",
+    "fr": "Ibn al-Qaṭṭān, grand critique du ḥadīth au Maghreb",
+    "ar": "القَطَّان"
+   },
+   {
+    "translit": "al-Fāsī",
+    "fr": "de Fès, la nisba du grand critique maghrébin",
+    "ar": "الْفَاسِيّ"
+   },
+   {
+    "translit": "al-jarḥ",
+    "fr": "la dépréciation des transmetteurs, avec la qualification",
+    "ar": "الجرح"
+   },
+   {
+    "translit": "taʿdīl",
+    "fr": "la qualification des transmetteurs, second volet de la critique",
+    "ar": "تعديل"
+   },
+   {
+    "translit": "ḥuffāẓ",
+    "fr": "les mémorateurs, titre des grands maîtres de la discipline",
+    "ar": "الحفاظ"
+   },
+   {
+    "translit": "an-Nuzha",
+    "fr": "le commentaire par Ibn Ḥajar de son propre poème",
+    "ar": "نزهة"
+   },
+   {
+    "translit": "fatḥ",
+    "fr": "la victoire, titre ouvert de grandes sommes de commentaire",
+    "ar": "الفتح"
+   },
+   {
+    "translit": "al-Bārī",
+    "fr": "le Créateur, objet de la somme d’Ibn Ḥajar sur le Ṣaḥīḥ",
+    "ar": "الباري"
+   }
+  ],
+  "auteur": "IA-1, tour R896 (03/01/2027)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ },
+ "pdf-mut23h2r-141": {
+  "resume": "Les sources clôturent le manuel : quarante et une notices bibliographiques, des recueils canoniques aux lexiques de la langue (aṣ-Ṣiḥāḥ الصحاح) ; l’ordre est alphabétique selon le titre, non selon l’auteur ; chaque fiche porte le titre, l’auteur et ses dates, le vérificateur (al-muḥaqqaq مُحَقَّق), la maison d’édition, la ville et l’année ; les années sont hégiriennes, une seule grégorienne ; la fiche éditoriale s’apprend sur la page de titre de tout livre.",
+  "notes": [
+   {
+    "cible": "L’ordre est alphabétique selon le titre de l’œuvre, non selon le nom de l’auteur",
+    "note": "L’ordre suit le titre, non l’auteur : des entrées en alif aux entrées en nūn (نُون), sur quarante et une notices ; les recueils canoniques, les sommes de terminologie avec leurs commentaires, les dictionnaires du jarḥ (الجرح) et de la taʿdīl (تعديل) et les lexiques de la langue ; chaque titre translittéré s’accompagne de son auteur et de ses dates hégiriennes."
+   },
+   {
+    "cible": "la fiche éditoriale complète, telle que l’élève devra la lire sur la page de titre de tout livre qu’il ouvrira",
+    "note": "La fiche éditoriale est l’objet même de l’apprentissage : titre, auteur et dates, vérificateur (al-muḥaqqaq مُحَقَّق) ou réviseur (aṣ-ṣāḥib صاحب), maison d’édition, ville, numéro et année ; l’élève la lira sur la page de titre de tout livre qu’il ouvrira, discipline de la transmission passée à la bibliographie."
+   },
+   {
+    "cible": "Les années sont hégiriennes de bout en bout, sauf une  : la troisième édition des «  Nukat  » porte l’année 2009",
+    "note": "Les années sont hégiriennes de bout en bout, sauf une, grégorienne, imprimée telle quelle ; le traducteur ajoute les équivalents vers d’après la correspondance usuelle ; quelques entrées n’impriment ni date ni maison, l’absence est dite telle quelle, et les dates manquantes renvoient aux notices du manuel lui-même ; l’honnêteté d’apparat porte jusqu’à la bibliographie."
+   },
+   {
+    "cible": "cette dernière notice referme la liste des sources, et avec elle le manuel tout entier",
+    "note": "La clôture est symbolique : la dernière notice referme la liste des sources et avec elle le manuel tout entier ; l’index des contenus appartient à une autre livraison ; l’élève tient ici la carte des ouvrages traversés depuis le madkhal, des Ṣaḥīḥ (الصحيحين) à l’an-Nuẓha (نزهة), et la bibliographie établit le chemin de la discipline."
+   }
+  ],
+  "points": [
+   "Quarante et une notices bibliographiques clôturent le manuel, de l’alif au nūn (نُون).",
+   "La fiche éditoriale complète s’apprend sur la page de titre de tout livre qu’il ouvrira.",
+   "Les années sont hégiriennes, une seule grégorienne ; l’absence de données est dite telle quelle."
+  ],
+  "vocabulaire": [
+   {
+    "translit": "al-muḥaqqaq",
+    "fr": "le vérificateur, maillon moderne de la chaîne éditoriale",
+    "ar": "مُحَقَّق"
+   },
+   {
+    "translit": "aṣ-ṣāḥib",
+    "fr": "le réviseur, second maillon de la fiche éditoriale",
+    "ar": "صاحب"
+   },
+   {
+    "translit": "aṣ-Ṣiḥāḥ",
+    "fr": "le dictionnaire de la langue cité pour la lexicologie des termes",
+    "ar": "الصحاح"
+   },
+   {
+    "translit": "alif",
+    "fr": "la première lettre, ouverture de l’ordre alphabétique des titres",
+    "ar": "أَلِف"
+   },
+   {
+    "translit": "nūn",
+    "fr": "la lettre qui clôt l’ordre alphabétique des titres",
+    "ar": "نُون"
+   },
+   {
+    "translit": "Tadrīb",
+    "fr": "l’exercice du rapporteur, somme citée aux sources",
+    "ar": "تدريب"
+   },
+   {
+    "translit": "at-Taqrīb",
+    "fr": "le rapprochement d’an-Nawawī, objet du Tadrīb",
+    "ar": "تقريب"
+   },
+   {
+    "translit": "al-Iqtirāḥ",
+    "fr": "la proposition d’Ibn Daqīq, exposé de la terminologie",
+    "ar": "اقتراح"
+   }
+  ],
+  "auteur": "IA-1, tour R896 (03/01/2027)",
+  "avertissement": "Ce commentaire est un guide de lecture du manuel ; en cas de divergence d’expression, le manuel et sa traduction savante font foi."
+ }
+}
